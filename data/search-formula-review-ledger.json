@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T09:48:18.000Z",
-  "catalogCommit": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+  "updatedAt": "2026-12-20T10:50:52.088Z",
+  "catalogCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595",
   "previousVerifiedFormulaRecords": 516,
-  "lastCheckedLookupId": "lookup:anua:494",
+  "lastCheckedLookupId": "lookup:anua:587",
   "nextLookupIds": [
-    "lookup:anua:538",
-    "lookup:anua:586",
-    "lookup:anua:587"
+    "lookup:anua:599",
+    "lookup:aplb:264",
+    "lookup:aplb:290"
   ],
   "deferredLookupIds": [
     {
@@ -105,15 +105,19 @@
     },
     {
       "id": "lookup:anua:586",
-      "reason": "SKU 586의 30ml 제목과 성분은 검색 색인에 보이나 공식 상세 원문을 확인할 수 없음. 같은 명칭의 공식 SKU 596은 30ml·100ml 공용 고시라 SKU 586의 국내 30ml 본품에 연결하기 어려움.",
+      "reason": "등록된 SKU 586 공식 URL은 현행 상품 상세로 확인되지 않으며, 국내 공식몰의 실제 현행 동일명 미스트는 SKU 596에서 30ml·100ml 옵션과 하나의 전체 고시로 판매됨. 기존 검색 ID가 596의 어떤 옵션/이미지에서 파생됐는지 확인되지 않아 전성분을 연결하면 제품 ID 오염 위험이 있음.",
       "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=586",
-      "nextAction": "SKU 586의 공식 상세 원문 또는 동일 국내 30ml 단품의 제품코드와 판독 가능한 뒷면 라벨 대조."
+      "officialResolvedUrl": "https://m.anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=596",
+      "nextAction": "등록 브랜드 전수 대조 작업에서 586·587 검색 ID를 현행 SKU 596의 30ml/100ml 옵션과 대조해 중복·별칭·사진 파생 행을 정리한 뒤, 보존할 ID와 용량이 확정되면 공식 596 고시를 연결.",
+      "checkedAt": "2026-12-20T10:50:52.088Z"
     },
     {
       "id": "lookup:anua:587",
-      "reason": "검색과 브라우저 제목은 30ml인데 공식 SKU 587의 판매 본문은 100ml이며 공용 고시는 30ml·100ml를 함께 표기. 어느 용량과 처방이 기존 검색 ID의 국내 본품에 해당하는지 확정할 수 없음.",
+      "reason": "등록된 SKU 587 공식 URL은 현행 상품 상세로 확인되지 않으며, 국내 공식몰의 실제 현행 동일명 미스트는 SKU 596에서 30ml·100ml 옵션과 하나의 전체 고시로 판매됨. 기존 검색 ID가 596의 어떤 옵션/이미지에서 파생됐는지 확인되지 않아 전성분을 연결하면 제품 ID 오염 위험이 있음.",
       "evidenceUrl": "https://www.anua.kr/product/detail.html?cate_no=1&display_group=5&product_no=587",
-      "nextAction": "SKU가 확인되는 국내 단품 포장 뒷면 또는 공식 30ml·100ml 분리 고시로 검색 용량과 처방 대조."
+      "officialResolvedUrl": "https://m.anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=596",
+      "nextAction": "등록 브랜드 전수 대조 작업에서 586·587 검색 ID를 현행 SKU 596의 30ml/100ml 옵션과 대조해 중복·별칭·사진 파생 행을 정리한 뒤, 보존할 ID와 용량이 확정되면 공식 596 고시를 연결.",
+      "checkedAt": "2026-12-20T10:50:52.088Z"
     },
     {
       "id": "lookup:anua:599",
@@ -9876,7 +9880,7 @@
       "category": "moisturizer",
       "volume": "80ml",
       "sourceUrl": "https://anua.kr/product/detail.html?product_no=538",
-      "checkedAt": "2026-12-04T04:42:59.245Z",
+      "checkedAt": "2026-12-20T10:50:52.088Z",
       "ingredients": [
         "정제수",
         "부틸렌글라이콜",
@@ -9957,12 +9961,14 @@
       ],
       "versionNote": "PC·모바일 공식 SKU 538의 국내 80ml 단품 용량과 전성분 배열이 일치.",
       "status": "verified_official_disclosure",
-      "reused": false,
-      "publication": "merged",
+      "reused": true,
+      "publication": "pending_separate_pr_after_pr_1135",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/480",
       "prHead": "7d32693802f07fac9f15e05c3787158e4f4b1990",
       "workflowRunId": 47268801370,
-      "mergeCommit": "9586c011beb2277c964532dea1a87c523904d802"
+      "mergeCommit": "9586c011beb2277c964532dea1a87c523904d802",
+      "revalidationNote": "2026-12-20 현행 국내 공식 SKU 538에서 제품명·80ml·코스맥스/더파운더즈·65개 전체 전성분 순서가 과거 검수 해시 1afca21e…와 동일함을 재확인. 기존 활성 기록은 재검수 아카이브에 보존되어 있어 PR #1135 병합 뒤 별도 소형 PR로 안전하게 재활성화.",
+      "currentArchiveHash": "1afca21e219be6b01549a72019be55956fee11ecb514b33bab5f16883df8e872"
     },
     {
       "id": "lookup:anua:586",
@@ -9972,16 +9978,19 @@
       "sourceUrl": "https://anua.kr/product/detail.html?product_no=586",
       "evidenceUrl": "https://anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=586",
       "crossCheckUrls": [
-        "https://anua.kr/product/detail.html?cate_no=84&display_group=1&product_no=596"
+        "https://anua.kr/product/detail.html?cate_no=84&display_group=1&product_no=596",
+        "https://m.anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=596"
       ],
-      "reason": "SKU 586의 30ml 제목과 성분은 검색 색인에 보이나 공식 상세 원문을 확인할 수 없음. 같은 명칭의 공식 SKU 596은 30ml·100ml 공용 고시라 SKU 586의 국내 30ml 본품에 연결하기 어려움.",
-      "nextAction": "SKU 586의 공식 상세 원문 또는 동일 국내 30ml 단품의 제품코드와 판독 가능한 뒷면 라벨 대조.",
-      "checkedAt": "2026-12-04T04:48:56.049Z",
+      "reason": "등록된 SKU 586 공식 URL은 현행 상품 상세로 확인되지 않으며, 국내 공식몰의 실제 현행 동일명 미스트는 SKU 596에서 30ml·100ml 옵션과 하나의 전체 고시로 판매됨. 기존 검색 ID가 596의 어떤 옵션/이미지에서 파생됐는지 확인되지 않아 전성분을 연결하면 제품 ID 오염 위험이 있음.",
+      "nextAction": "등록 브랜드 전수 대조 작업에서 586·587 검색 ID를 현행 SKU 596의 30ml/100ml 옵션과 대조해 중복·별칭·사진 파생 행을 정리한 뒤, 보존할 ID와 용량이 확정되면 공식 596 고시를 연결.",
+      "checkedAt": "2026-12-20T10:50:52.088Z",
       "volume": "30ml",
       "market": "KR",
       "version": "검색 카탈로그의 30ml 표기 · 국내 실제 용량/버전 미확인",
-      "status": "unverified",
-      "reused": false
+      "status": "unverified_search_identity_mismatch",
+      "reused": false,
+      "officialResolvedSku": "596",
+      "officialResolvedUrl": "https://m.anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=596"
     },
     {
       "id": "lookup:anua:587",
@@ -9991,16 +10000,19 @@
       "sourceUrl": "https://anua.kr/product/detail.html?product_no=587",
       "evidenceUrl": "https://www.anua.kr/product/detail.html?cate_no=1&display_group=5&product_no=587",
       "crossCheckUrls": [
-        "https://anua.kr/product/detail.html?cate_no=84&display_group=1&product_no=596"
+        "https://anua.kr/product/detail.html?cate_no=84&display_group=1&product_no=596",
+        "https://m.anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=596"
       ],
-      "reason": "검색과 브라우저 제목은 30ml인데 공식 SKU 587의 판매 본문은 100ml이며 공용 고시는 30ml·100ml를 함께 표기. 어느 용량과 처방이 기존 검색 ID의 국내 본품에 해당하는지 확정할 수 없음.",
-      "nextAction": "SKU가 확인되는 국내 단품 포장 뒷면 또는 공식 30ml·100ml 분리 고시로 검색 용량과 처방 대조.",
-      "checkedAt": "2026-12-04T04:48:56.049Z",
+      "reason": "등록된 SKU 587 공식 URL은 현행 상품 상세로 확인되지 않으며, 국내 공식몰의 실제 현행 동일명 미스트는 SKU 596에서 30ml·100ml 옵션과 하나의 전체 고시로 판매됨. 기존 검색 ID가 596의 어떤 옵션/이미지에서 파생됐는지 확인되지 않아 전성분을 연결하면 제품 ID 오염 위험이 있음.",
+      "nextAction": "등록 브랜드 전수 대조 작업에서 586·587 검색 ID를 현행 SKU 596의 30ml/100ml 옵션과 대조해 중복·별칭·사진 파생 행을 정리한 뒤, 보존할 ID와 용량이 확정되면 공식 596 고시를 연결.",
+      "checkedAt": "2026-12-20T10:50:52.088Z",
       "volume": "30ml",
       "market": "KR",
       "version": "검색 카탈로그의 30ml 표기 · 국내 실제 용량/버전 미확인",
-      "status": "unverified",
-      "reused": false
+      "status": "unverified_search_identity_mismatch",
+      "reused": false,
+      "officialResolvedSku": "596",
+      "officialResolvedUrl": "https://m.anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=596"
     },
     {
       "id": "lookup:aperire:12",
@@ -43617,151 +43629,183 @@
       "status": "search_merged_pending_formula_review",
       "publication": "not_submitted",
       "nextAction": "국내 판매본의 전체 고시와 정확한 제품 버전 확인."
+    },
+    {
+      "id": "listed:bcbf63e25ab14e1d458fa21a",
+      "name": "제나벨 핑크 클라우드 클렌징 폼",
+      "brand": "제나벨",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceProductId": "108",
+      "sourceUrl": "https://www.genabelle.co.kr/product/detail.html?cate_no=136&display_group=1&product_no=108",
+      "listingUrl": "https://www.genabelle.co.kr/product/detail.html?cate_no=136&display_group=1&product_no=108",
+      "evidenceUrl": "https://www.genabelle.co.kr/product/detail.html?cate_no=136&display_group=1&product_no=108",
+      "retailerUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000582036104",
+      "market": "KR",
+      "checkedAt": "2026-12-20T10:50:52.088Z",
+      "manufacturer": "엔코스",
+      "responsibleDistributor": "(주)제나랩",
+      "version": "국내 공식몰 SKU 108 · 150ml 단품 · 현행 공식 28성분",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "소듐코코일이세티오네이트",
+        "라우라미도프로필베타인",
+        "다이소듐코코암포다이아세테이트",
+        "소듐클로라이드",
+        "칼라민",
+        "솔비탄올리베이트",
+        "글라이콜다이스테아레이트",
+        "살리실릭애씨드",
+        "글라이콜스테아레이트",
+        "시트릭애씨드",
+        "다이프로필렌글라이콜",
+        "하이드록시아세토페논",
+        "향료",
+        "카프릴릴글라이콜",
+        "헥실렌글라이콜",
+        "다이소듐이디티에이",
+        "에틸헥실글리세린",
+        "부틸렌글라이콜",
+        "다이포타슘글리시리제이트",
+        "1,2-헥산다이올",
+        "약모밀추출물",
+        "병풀추출물",
+        "사탕무뿌리추출물",
+        "토코페롤",
+        "리모넨",
+        "리날룰"
+      ],
+      "hydrationSignal": true,
+      "status": "verified_official_current_disclosure",
+      "reused": false,
+      "versionNote": "현행 공식몰은 향료·리모넨·리날룰을 포함한 28성분을 공개. SSG의 사용기한 2025-10-10 재고 고시는 향료 계열이 없는 25성분으로 배열도 달라 구 처방/재고로 분리하고, 현재 공식 SKU 108 근거를 채택.",
+      "publication": "pending_separate_pr_after_pr_1135",
+      "brandCoverageHandoff": {
+        "observedAt": "2026-12-17T10:50:44.000Z",
+        "status": "matched_and_resolved_current_official_version",
+        "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
+      }
     }
   ],
   "counts": {
-    "searchEligible": 8757,
+    "searchEligible": 8761,
     "verifiedInMain": 589,
-    "pendingInMain": 8168,
-    "verifiedLedgerOnly": 12,
-    "countBasis": "최신 main 239dc0b 기준 검색 대상은 직전 8,756개에 Charmzone 120ml 토너 1개가 추가된 8,757개. main 활성 검수 연결은 589개이며, Anua 494 재연결 PR #1135는 아직 CI 진행 중이라 main 수치에 포함하지 않음."
+    "pendingInMain": 8172,
+    "verifiedLedgerOnly": 13,
+    "countBasis": "최신 main d620c17 기준 검색 대상 8,761개(직전 8,757개 + 청미정 4개). main 활성 검수 연결은 589개. 아누아 494 재연결 PR #1135와 이번 회차 538·제나벨 근거는 아직 main 미병합."
   },
   "catalogCountCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
   "lastBatch": {
-    "checkedAt": "2026-12-20T09:48:18.000Z",
-    "catalogCommit": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+    "checkedAt": "2026-12-20T10:50:52.088Z",
+    "catalogCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595",
     "lookupIds": [
-      "lookup:anua:466",
-      "lookup:anua:468",
-      "lookup:anua:494"
+      "lookup:anua:538",
+      "lookup:anua:586",
+      "lookup:anua:587",
+      "listed:bcbf63e25ab14e1d458fa21a"
     ],
-    "newlyVerifiedSourceIds": [],
+    "newlyVerifiedSourceIds": [
+      "listed:bcbf63e25ab14e1d458fa21a"
+    ],
     "newHolds": [],
     "revalidatedHolds": [
-      "lookup:anua:466",
-      "lookup:anua:468"
+      "lookup:anua:586",
+      "lookup:anua:587"
     ],
     "reusedExistingVerifiedEvidence": [
-      "lookup:anua:494"
+      "lookup:anua:538"
     ],
     "newlyMergedFormulaIds": [],
     "counts": {
-      "newlyVerifiedSources": 0,
+      "newlyVerifiedSources": 1,
       "newHolds": 0,
       "revalidatedHolds": 2,
       "reused": 1,
       "newlyMerged": 0,
-      "pendingInMain": 8168
+      "pendingInMain": 8172
     },
     "nextLookupIds": [
-      "lookup:anua:538",
-      "lookup:anua:586",
-      "lookup:anua:587"
+      "lookup:anua:599",
+      "lookup:aplb:264",
+      "lookup:aplb:290"
     ],
-    "mergeStatus": "pr_1135_current_head_ci_pending",
+    "mergeStatus": "pr_1135_repair_head_final_two_checks_in_progress_next_small_pr_deferred_to_avoid_file_conflict",
     "validation": [
       {
         "pr": 1135,
-        "head": "d12a76a265aa01e9cdb2ba9093d2f4086f6309ff",
+        "head": "e97287161f074ff9bb671dbcbba9d163cfa88618",
         "lookupIds": [
           "lookup:anua:494"
         ],
-        "status": "current_head_ci_pending",
-        "integratedMain": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+        "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
+        "workflowRunIds": [
+          50614700342,
+          50614700384,
+          50614700340,
+          50614700383,
+          50614700349,
+          50614700347,
+          50614700348,
+          50614700418
+        ],
+        "readOnlyReplayRunId": 50614700384,
+        "productAndAppRegressionRunId": 50614700340,
+        "previousFailedHead": "d12a76a265aa01e9cdb2ba9093d2f4086f6309ff",
+        "previousProductAndAppRegressionRunId": 50609814269,
+        "previousReadOnlyReplayRunId": 50609814270,
+        "failureCause": "활성 전성분으로 복구한 lookup:anua:494와 재검수 아카이브 currentlyActive=false가 불일치. 기존 활성 레코드 보존 계약에 맞춰 아카이브 상태만 true로 정합화.",
+        "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
         "productionDeploymentRequested": false
       }
     ],
     "previousBatch": {
-      "checkedAt": "2026-12-20T05:07:31.000Z",
-      "catalogCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+      "checkedAt": "2026-12-20T09:48:18.000Z",
+      "catalogCommit": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
       "lookupIds": [
-        "lookup:anua:434",
-        "lookup:anua:442",
-        "lookup:anua:450"
-      ],
-      "newlyVerifiedSourceIds": [
-        "lookup:anua:442"
-      ],
-      "newHolds": [],
-      "revalidatedHolds": [
-        "lookup:anua:434",
-        "lookup:anua:450"
-      ],
-      "reusedExistingVerifiedEvidence": [],
-      "newlyMergedFormulaIds": [
-        "lookup:anua:395",
-        "lookup:anua:442"
-      ],
-      "counts": {
-        "newlyVerifiedSources": 1,
-        "newHolds": 0,
-        "revalidatedHolds": 2,
-        "reused": 0,
-        "newlyMerged": 2,
-        "pendingInMain": 8167
-      },
-      "nextLookupIds": [
         "lookup:anua:466",
         "lookup:anua:468",
         "lookup:anua:494"
       ],
-      "mergeStatus": "prs_1123_1126_merged_after_full_ci_and_clear_publication_guard",
+      "newlyVerifiedSourceIds": [],
+      "newHolds": [],
+      "revalidatedHolds": [
+        "lookup:anua:466",
+        "lookup:anua:468"
+      ],
+      "reusedExistingVerifiedEvidence": [
+        "lookup:anua:494"
+      ],
+      "newlyMergedFormulaIds": [],
+      "counts": {
+        "newlyVerifiedSources": 0,
+        "newHolds": 0,
+        "revalidatedHolds": 2,
+        "reused": 1,
+        "newlyMerged": 0,
+        "pendingInMain": 8168
+      },
+      "nextLookupIds": [
+        "lookup:anua:538",
+        "lookup:anua:586",
+        "lookup:anua:587"
+      ],
+      "mergeStatus": "pr_1135_current_head_ci_pending",
       "validation": [
         {
-          "pr": 1123,
-          "head": "d8f8c880e0993ea22f8d839fbfbcef11fc225c20",
+          "pr": 1135,
+          "head": "d12a76a265aa01e9cdb2ba9093d2f4086f6309ff",
           "lookupIds": [
-            "lookup:anua:395"
+            "lookup:anua:494"
           ],
-          "status": "merged_after_full_ci_and_clear_publication_guard",
-          "workflowRunIds": [
-            50577573863,
-            50577573885,
-            50577573898,
-            50577573871,
-            50577573883,
-            50577573849,
-            50577573888,
-            50577573866
-          ],
-          "readOnlyReplayRunId": 50577573898,
-          "readOnlyReplayAttempt": 2,
-          "productAndAppRegressionRunId": 50577573883,
-          "mergeCommit": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
-          "productionDeploymentRequested": false,
-          "handedOffToRegisteredBrandAutomation": true
-        },
-        {
-          "pr": 1126,
-          "head": "3a7624f9182c9d9e42554b423bbcf1ed17422196",
-          "lookupIds": [
-            "lookup:anua:442"
-          ],
-          "status": "merged_after_full_ci_read_only_replay_and_clear_publication_guard",
-          "workflowRunIds": [
-            50581898799,
-            50581898810,
-            50581898789,
-            50581898828,
-            50581898819,
-            50581898798,
-            50581898808,
-            50581898800
-          ],
-          "readOnlyReplayRunId": 50581898799,
-          "productAndAppRegressionRunId": 50581898789,
-          "previousFailedHead": "0dbe8328ae682a65586f0eec966daa18f2655d6c",
-          "previousReadOnlyReplayRunId": 50580300373,
-          "previousFailure": "검수 레코드의 대문자 PDRN과 카탈로그의 소문자 pdrn 이름 차이로 exact_volume_needs_review. 제품 ID·250ml·41성분은 일치해 검수 레코드 이름만 기존 카탈로그 표기와 맞춤.",
-          "integratedMain": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
-          "mergeCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
-          "productionDeploymentRequested": false,
-          "handedOffToRegisteredBrandAutomation": true
+          "status": "current_head_ci_pending",
+          "integratedMain": "239dc0bd5ddeed0745776adba53ac1354a775bbb",
+          "productionDeploymentRequested": false
         }
       ],
       "previousBatch": {
-        "checkedAt": "2026-12-20T04:40:00.000Z",
-        "catalogCommit": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
+        "checkedAt": "2026-12-20T05:07:31.000Z",
+        "catalogCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
         "lookupIds": [
           "lookup:anua:434",
           "lookup:anua:442",
@@ -43777,22 +43821,23 @@
         ],
         "reusedExistingVerifiedEvidence": [],
         "newlyMergedFormulaIds": [
-          "lookup:anua:395"
+          "lookup:anua:395",
+          "lookup:anua:442"
         ],
         "counts": {
           "newlyVerifiedSources": 1,
           "newHolds": 0,
           "revalidatedHolds": 2,
           "reused": 0,
-          "newlyMerged": 1,
-          "pendingInMain": 8168
+          "newlyMerged": 2,
+          "pendingInMain": 8167
         },
         "nextLookupIds": [
           "lookup:anua:466",
           "lookup:anua:468",
           "lookup:anua:494"
         ],
-        "mergeStatus": "pr_1123_merged_pr_1126_latest_main_preservation_head_ci_in_progress",
+        "mergeStatus": "prs_1123_1126_merged_after_full_ci_and_clear_publication_guard",
         "validation": [
           {
             "pr": 1123,
@@ -43824,17 +43869,31 @@
             "lookupIds": [
               "lookup:anua:442"
             ],
-            "status": "current_head_ci_in_progress_after_main_preservation_merge",
+            "status": "merged_after_full_ci_read_only_replay_and_clear_publication_guard",
+            "workflowRunIds": [
+              50581898799,
+              50581898810,
+              50581898789,
+              50581898828,
+              50581898819,
+              50581898798,
+              50581898808,
+              50581898800
+            ],
+            "readOnlyReplayRunId": 50581898799,
+            "productAndAppRegressionRunId": 50581898789,
             "previousFailedHead": "0dbe8328ae682a65586f0eec966daa18f2655d6c",
             "previousReadOnlyReplayRunId": 50580300373,
             "previousFailure": "검수 레코드의 대문자 PDRN과 카탈로그의 소문자 pdrn 이름 차이로 exact_volume_needs_review. 제품 ID·250ml·41성분은 일치해 검수 레코드 이름만 기존 카탈로그 표기와 맞춤.",
             "integratedMain": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
-            "productionDeploymentRequested": false
+            "mergeCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
+            "productionDeploymentRequested": false,
+            "handedOffToRegisteredBrandAutomation": true
           }
         ],
         "previousBatch": {
-          "checkedAt": "2026-12-20T04:24:30.000Z",
-          "catalogCommit": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
+          "checkedAt": "2026-12-20T04:40:00.000Z",
+          "catalogCommit": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
           "lookupIds": [
             "lookup:anua:434",
             "lookup:anua:442",
@@ -43849,21 +43908,23 @@
             "lookup:anua:450"
           ],
           "reusedExistingVerifiedEvidence": [],
-          "newlyMergedFormulaIds": [],
+          "newlyMergedFormulaIds": [
+            "lookup:anua:395"
+          ],
           "counts": {
             "newlyVerifiedSources": 1,
             "newHolds": 0,
             "revalidatedHolds": 2,
             "reused": 0,
-            "newlyMerged": 0,
-            "pendingInMain": 8169
+            "newlyMerged": 1,
+            "pendingInMain": 8168
           },
           "nextLookupIds": [
             "lookup:anua:466",
             "lookup:anua:468",
             "lookup:anua:494"
           ],
-          "mergeStatus": "pr_1123_read_only_replay_attempt_2_in_progress_pr_1126_current_head_ci_in_progress",
+          "mergeStatus": "pr_1123_merged_pr_1126_latest_main_preservation_head_ci_in_progress",
           "validation": [
             {
               "pr": 1123,
@@ -43871,7 +43932,7 @@
               "lookupIds": [
                 "lookup:anua:395"
               ],
-              "status": "seven_checks_success_read_only_replay_attempt_2_in_progress",
+              "status": "merged_after_full_ci_and_clear_publication_guard",
               "workflowRunIds": [
                 50577573863,
                 50577573885,
@@ -43885,103 +43946,64 @@
               "readOnlyReplayRunId": 50577573898,
               "readOnlyReplayAttempt": 2,
               "productAndAppRegressionRunId": 50577573883,
-              "integratedMain": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
-              "productionDeploymentRequested": false
+              "mergeCommit": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
+              "productionDeploymentRequested": false,
+              "handedOffToRegisteredBrandAutomation": true
             },
             {
               "pr": 1126,
-              "head": "0dbe8328ae682a65586f0eec966daa18f2655d6c",
+              "head": "3a7624f9182c9d9e42554b423bbcf1ed17422196",
               "lookupIds": [
                 "lookup:anua:442"
               ],
-              "status": "current_head_ci_in_progress",
-              "workflowRunIds": [
-                50580300344,
-                50580300340,
-                50580300316,
-                50580300299,
-                50580300347,
-                50580300328,
-                50580300373,
-                50580300318
-              ],
-              "readOnlyReplayRunId": 50580300373,
-              "productAndAppRegressionRunId": 50580300328,
-              "integratedMain": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
+              "status": "current_head_ci_in_progress_after_main_preservation_merge",
+              "previousFailedHead": "0dbe8328ae682a65586f0eec966daa18f2655d6c",
+              "previousReadOnlyReplayRunId": 50580300373,
+              "previousFailure": "검수 레코드의 대문자 PDRN과 카탈로그의 소문자 pdrn 이름 차이로 exact_volume_needs_review. 제품 ID·250ml·41성분은 일치해 검수 레코드 이름만 기존 카탈로그 표기와 맞춤.",
+              "integratedMain": "e68f33eb14920ff5b2307178cf2b6889fe984db3",
               "productionDeploymentRequested": false
             }
           ],
           "previousBatch": {
-            "checkedAt": "2026-12-20T04:16:46.868Z",
+            "checkedAt": "2026-12-20T04:24:30.000Z",
             "catalogCommit": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
             "lookupIds": [
-              "lookup:anua:403",
-              "lookup:anua:404",
-              "lookup:anua:432"
+              "lookup:anua:434",
+              "lookup:anua:442",
+              "lookup:anua:450"
             ],
             "newlyVerifiedSourceIds": [
-              "lookup:anua:403"
+              "lookup:anua:442"
             ],
             "newHolds": [],
             "revalidatedHolds": [
-              "lookup:anua:404",
-              "lookup:anua:432"
+              "lookup:anua:434",
+              "lookup:anua:450"
             ],
             "reusedExistingVerifiedEvidence": [],
-            "newlyMergedFormulaIds": [
-              "lookup:anua:66",
-              "lookup:anua:297"
-            ],
+            "newlyMergedFormulaIds": [],
             "counts": {
               "newlyVerifiedSources": 1,
               "newHolds": 0,
               "revalidatedHolds": 2,
               "reused": 0,
-              "newlyMerged": 2,
+              "newlyMerged": 0,
               "pendingInMain": 8169
             },
             "nextLookupIds": [
-              "lookup:anua:434",
-              "lookup:anua:442",
-              "lookup:anua:450"
+              "lookup:anua:466",
+              "lookup:anua:468",
+              "lookup:anua:494"
             ],
-            "mergeStatus": "pr_1121_merged_pr_1123_conflict_resolved_replay_attempt_2_and_app_validation_in_progress",
+            "mergeStatus": "pr_1123_read_only_replay_attempt_2_in_progress_pr_1126_current_head_ci_in_progress",
             "validation": [
-              {
-                "pr": 1121,
-                "head": "0f5ca878050f75da5285ae9d9fe16d22d341b2ca",
-                "lookupIds": [
-                  "lookup:anua:66",
-                  "lookup:anua:297"
-                ],
-                "holdLookupIds": [
-                  "lookup:anua:493"
-                ],
-                "status": "merged_after_full_ci_and_clear_publication_guard",
-                "workflowRunIds": [
-                  50566909803,
-                  50566909797,
-                  50566909791,
-                  50566909815,
-                  50566909810,
-                  50566909782,
-                  50566909789,
-                  50566909812
-                ],
-                "readOnlyReplayRunId": 50566909797,
-                "readOnlyReplayAttempt": 2,
-                "productAndAppRegressionRunId": 50566909803,
-                "mergeCommit": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
-                "productionDeploymentRequested": false,
-                "handedOffToRegisteredBrandAutomation": true
-              },
               {
                 "pr": 1123,
                 "head": "d8f8c880e0993ea22f8d839fbfbcef11fc225c20",
                 "lookupIds": [
                   "lookup:anua:395"
                 ],
-                "status": "six_checks_success_app_validation_and_read_only_replay_rerun_in_progress",
+                "status": "seven_checks_success_read_only_replay_attempt_2_in_progress",
                 "workflowRunIds": [
                   50577573863,
                   50577573885,
@@ -43994,45 +44016,68 @@
                 ],
                 "readOnlyReplayRunId": 50577573898,
                 "readOnlyReplayAttempt": 2,
-                "previousCancelledReplayJobId": 156063301017,
-                "rerunReplayJobId": 156070063819,
                 "productAndAppRegressionRunId": 50577573883,
+                "integratedMain": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
+                "productionDeploymentRequested": false
+              },
+              {
+                "pr": 1126,
+                "head": "0dbe8328ae682a65586f0eec966daa18f2655d6c",
+                "lookupIds": [
+                  "lookup:anua:442"
+                ],
+                "status": "current_head_ci_in_progress",
+                "workflowRunIds": [
+                  50580300344,
+                  50580300340,
+                  50580300316,
+                  50580300299,
+                  50580300347,
+                  50580300328,
+                  50580300373,
+                  50580300318
+                ],
+                "readOnlyReplayRunId": 50580300373,
+                "productAndAppRegressionRunId": 50580300328,
                 "integratedMain": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
                 "productionDeploymentRequested": false
               }
             ],
             "previousBatch": {
-              "checkedAt": "2026-12-20T02:56:56.315Z",
-              "catalogCommit": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+              "checkedAt": "2026-12-20T04:16:46.868Z",
+              "catalogCommit": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
               "lookupIds": [
-                "lookup:anua:349",
-                "lookup:anua:350",
-                "lookup:anua:395"
+                "lookup:anua:403",
+                "lookup:anua:404",
+                "lookup:anua:432"
               ],
               "newlyVerifiedSourceIds": [
-                "lookup:anua:395"
+                "lookup:anua:403"
               ],
               "newHolds": [],
               "revalidatedHolds": [
-                "lookup:anua:349",
-                "lookup:anua:350"
+                "lookup:anua:404",
+                "lookup:anua:432"
               ],
               "reusedExistingVerifiedEvidence": [],
-              "newlyMergedFormulaIds": [],
+              "newlyMergedFormulaIds": [
+                "lookup:anua:66",
+                "lookup:anua:297"
+              ],
               "counts": {
                 "newlyVerifiedSources": 1,
                 "newHolds": 0,
                 "revalidatedHolds": 2,
                 "reused": 0,
-                "newlyMerged": 0,
-                "pendingInMain": 8171
+                "newlyMerged": 2,
+                "pendingInMain": 8169
               },
               "nextLookupIds": [
-                "lookup:anua:403",
-                "lookup:anua:404",
-                "lookup:anua:432"
+                "lookup:anua:434",
+                "lookup:anua:442",
+                "lookup:anua:450"
               ],
-              "mergeStatus": "pr_1121_replay_rerun_in_progress_pr_1123_current_head_ci_in_progress",
+              "mergeStatus": "pr_1121_merged_pr_1123_conflict_resolved_replay_attempt_2_and_app_validation_in_progress",
               "validation": [
                 {
                   "pr": 1121,
@@ -44044,7 +44089,7 @@
                   "holdLookupIds": [
                     "lookup:anua:493"
                   ],
-                  "status": "read_only_replay_rerun_in_progress_after_cancelled_attempt",
+                  "status": "merged_after_full_ci_and_clear_publication_guard",
                   "workflowRunIds": [
                     50566909803,
                     50566909797,
@@ -44058,64 +44103,68 @@
                   "readOnlyReplayRunId": 50566909797,
                   "readOnlyReplayAttempt": 2,
                   "productAndAppRegressionRunId": 50566909803,
-                  "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
-                  "productionDeploymentRequested": false
+                  "mergeCommit": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
+                  "productionDeploymentRequested": false,
+                  "handedOffToRegisteredBrandAutomation": true
                 },
                 {
                   "pr": 1123,
-                  "head": "1e5fdc1cbd3212016eb63a839beac44affdbe204",
+                  "head": "d8f8c880e0993ea22f8d839fbfbcef11fc225c20",
                   "lookupIds": [
                     "lookup:anua:395"
                   ],
-                  "status": "current_head_ci_in_progress",
+                  "status": "six_checks_success_app_validation_and_read_only_replay_rerun_in_progress",
                   "workflowRunIds": [
-                    50572759759,
-                    50572759816,
-                    50572759803,
-                    50572759785,
-                    50572759790,
-                    50572759848,
-                    50572759777,
-                    50572759768
+                    50577573863,
+                    50577573885,
+                    50577573898,
+                    50577573871,
+                    50577573883,
+                    50577573849,
+                    50577573888,
+                    50577573866
                   ],
-                  "readOnlyReplayRunId": 50572759785,
-                  "productAndAppRegressionRunId": 50572759759,
-                  "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+                  "readOnlyReplayRunId": 50577573898,
+                  "readOnlyReplayAttempt": 2,
+                  "previousCancelledReplayJobId": 156063301017,
+                  "rerunReplayJobId": 156070063819,
+                  "productAndAppRegressionRunId": 50577573883,
+                  "integratedMain": "05cbe2d94a26b6cef8782d33feb2768a65fe3f3c",
                   "productionDeploymentRequested": false
                 }
               ],
               "previousBatch": {
-                "checkedAt": "2026-12-20T01:51:56.813Z",
-                "catalogCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
+                "checkedAt": "2026-12-20T02:56:56.315Z",
+                "catalogCommit": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
                 "lookupIds": [
-                  "lookup:anua:493",
-                  "lookup:anua:66",
-                  "lookup:anua:297"
+                  "lookup:anua:349",
+                  "lookup:anua:350",
+                  "lookup:anua:395"
                 ],
                 "newlyVerifiedSourceIds": [
-                  "lookup:anua:66",
-                  "lookup:anua:297"
+                  "lookup:anua:395"
                 ],
                 "newHolds": [],
                 "revalidatedHolds": [
-                  "lookup:anua:493"
+                  "lookup:anua:349",
+                  "lookup:anua:350"
                 ],
                 "reusedExistingVerifiedEvidence": [],
                 "newlyMergedFormulaIds": [],
                 "counts": {
-                  "newlyVerifiedSources": 2,
+                  "newlyVerifiedSources": 1,
                   "newHolds": 0,
-                  "revalidatedHolds": 1,
+                  "revalidatedHolds": 2,
                   "reused": 0,
                   "newlyMerged": 0,
                   "pendingInMain": 8171
                 },
                 "nextLookupIds": [
-                  "lookup:anua:349",
-                  "lookup:anua:350",
-                  "lookup:anua:395"
+                  "lookup:anua:403",
+                  "lookup:anua:404",
+                  "lookup:anua:432"
                 ],
-                "mergeStatus": "pr_1121_current_head_ci_in_progress",
+                "mergeStatus": "pr_1121_replay_rerun_in_progress_pr_1123_current_head_ci_in_progress",
                 "validation": [
                   {
                     "pr": 1121,
@@ -44127,7 +44176,7 @@
                     "holdLookupIds": [
                       "lookup:anua:493"
                     ],
-                    "status": "current_head_ci_in_progress",
+                    "status": "read_only_replay_rerun_in_progress_after_cancelled_attempt",
                     "workflowRunIds": [
                       50566909803,
                       50566909797,
@@ -44139,333 +44188,216 @@
                       50566909812
                     ],
                     "readOnlyReplayRunId": 50566909797,
+                    "readOnlyReplayAttempt": 2,
                     "productAndAppRegressionRunId": 50566909803,
-                    "completedSuccessRunIds": [
-                      50566909791,
-                      50566909815,
-                      50566909810,
-                      50566909782,
-                      50566909789,
-                      50566909812
+                    "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
+                    "productionDeploymentRequested": false
+                  },
+                  {
+                    "pr": 1123,
+                    "head": "1e5fdc1cbd3212016eb63a839beac44affdbe204",
+                    "lookupIds": [
+                      "lookup:anua:395"
                     ],
-                    "pendingRunIds": [
-                      50566909803,
-                      50566909797
+                    "status": "current_head_ci_in_progress",
+                    "workflowRunIds": [
+                      50572759759,
+                      50572759816,
+                      50572759803,
+                      50572759785,
+                      50572759790,
+                      50572759848,
+                      50572759777,
+                      50572759768
                     ],
-                    "latestMain": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
+                    "readOnlyReplayRunId": 50572759785,
+                    "productAndAppRegressionRunId": 50572759759,
+                    "latestMain": "9955dbbe3ebbb2d11a69aef088fa1e9ca9fdab14",
                     "productionDeploymentRequested": false
                   }
                 ],
                 "previousBatch": {
-                  "checkedAt": "2026-12-20T00:48:38.920Z",
+                  "checkedAt": "2026-12-20T01:51:56.813Z",
                   "catalogCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
                   "lookupIds": [
-                    "lookup:anua:348",
-                    "lookup:anua:363",
-                    "lookup:anua:402"
+                    "lookup:anua:493",
+                    "lookup:anua:66",
+                    "lookup:anua:297"
                   ],
-                  "newlyVerifiedSourceIds": [],
+                  "newlyVerifiedSourceIds": [
+                    "lookup:anua:66",
+                    "lookup:anua:297"
+                  ],
                   "newHolds": [],
                   "revalidatedHolds": [
-                    "lookup:anua:348",
-                    "lookup:anua:363",
-                    "lookup:anua:402"
+                    "lookup:anua:493"
                   ],
                   "reusedExistingVerifiedEvidence": [],
                   "newlyMergedFormulaIds": [],
                   "counts": {
-                    "newlyVerifiedSources": 0,
+                    "newlyVerifiedSources": 2,
                     "newHolds": 0,
-                    "revalidatedHolds": 3,
+                    "revalidatedHolds": 1,
                     "reused": 0,
                     "newlyMerged": 0,
                     "pendingInMain": 8171
                   },
                   "nextLookupIds": [
-                    "lookup:anua:493",
-                    "lookup:anua:66",
-                    "lookup:anua:297"
+                    "lookup:anua:349",
+                    "lookup:anua:350",
+                    "lookup:anua:395"
                   ],
-                  "mergeStatus": "three_anua_formula_holds_revalidated_no_pr",
-                  "validation": [],
+                  "mergeStatus": "pr_1121_current_head_ci_in_progress",
+                  "validation": [
+                    {
+                      "pr": 1121,
+                      "head": "0f5ca878050f75da5285ae9d9fe16d22d341b2ca",
+                      "lookupIds": [
+                        "lookup:anua:66",
+                        "lookup:anua:297"
+                      ],
+                      "holdLookupIds": [
+                        "lookup:anua:493"
+                      ],
+                      "status": "current_head_ci_in_progress",
+                      "workflowRunIds": [
+                        50566909803,
+                        50566909797,
+                        50566909791,
+                        50566909815,
+                        50566909810,
+                        50566909782,
+                        50566909789,
+                        50566909812
+                      ],
+                      "readOnlyReplayRunId": 50566909797,
+                      "productAndAppRegressionRunId": 50566909803,
+                      "completedSuccessRunIds": [
+                        50566909791,
+                        50566909815,
+                        50566909810,
+                        50566909782,
+                        50566909789,
+                        50566909812
+                      ],
+                      "pendingRunIds": [
+                        50566909803,
+                        50566909797
+                      ],
+                      "latestMain": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
+                      "productionDeploymentRequested": false
+                    }
+                  ],
                   "previousBatch": {
-                    "checkedAt": "2026-12-19T22:49:17.000Z",
-                    "catalogCommit": "42841bd67769dd7cc8cb7ed90e97014cd3f4d73f",
+                    "checkedAt": "2026-12-20T00:48:38.920Z",
+                    "catalogCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
                     "lookupIds": [
-                      "lookup:roundlab:266",
-                      "lookup:anua:252",
-                      "lookup:anua:254"
-                    ],
-                    "newlyVerifiedSourceIds": [],
-                    "newHolds": [
-                      "lookup:roundlab:266",
-                      "lookup:anua:252",
-                      "lookup:anua:254"
-                    ],
-                    "revalidatedHolds": [],
-                    "reusedExistingVerifiedEvidence": [],
-                    "newlyMergedFormulaIds": [],
-                    "counts": {
-                      "newlyVerifiedSources": 0,
-                      "newHolds": 3,
-                      "revalidatedHolds": 0,
-                      "reused": 0,
-                      "newlyMerged": 0,
-                      "pendingInMain": 8164
-                    },
-                    "nextLookupIds": [
                       "lookup:anua:348",
                       "lookup:anua:363",
                       "lookup:anua:402"
                     ],
-                    "mergeStatus": "three_domestic_formula_evidence_holds_no_pr",
+                    "newlyVerifiedSourceIds": [],
+                    "newHolds": [],
+                    "revalidatedHolds": [
+                      "lookup:anua:348",
+                      "lookup:anua:363",
+                      "lookup:anua:402"
+                    ],
+                    "reusedExistingVerifiedEvidence": [],
+                    "newlyMergedFormulaIds": [],
+                    "counts": {
+                      "newlyVerifiedSources": 0,
+                      "newHolds": 0,
+                      "revalidatedHolds": 3,
+                      "reused": 0,
+                      "newlyMerged": 0,
+                      "pendingInMain": 8171
+                    },
+                    "nextLookupIds": [
+                      "lookup:anua:493",
+                      "lookup:anua:66",
+                      "lookup:anua:297"
+                    ],
+                    "mergeStatus": "three_anua_formula_holds_revalidated_no_pr",
                     "validation": [],
                     "previousBatch": {
-                      "checkedAt": "2026-12-17T11:41:38.000Z",
-                      "catalogCommit": "89fea0dc1270ddbe6df0ab82d7c2f252386bdb0e",
+                      "checkedAt": "2026-12-19T22:49:17.000Z",
+                      "catalogCommit": "42841bd67769dd7cc8cb7ed90e97014cd3f4d73f",
                       "lookupIds": [
-                        "lookup:abib:772",
-                        "lookup:anua:253",
-                        "lookup:anua:347"
-                      ],
-                      "newlyVerifiedSourceIds": [],
-                      "newHolds": [],
-                      "revalidatedHolds": [
-                        "lookup:abib:772",
-                        "lookup:anua:253",
-                        "lookup:anua:347"
-                      ],
-                      "reusedExistingVerifiedEvidence": [
-                        "listed:6360979ff31a485a3140337c"
-                      ],
-                      "newlyMergedFormulaIds": [
-                        "listed:6a38d2c607b074020954afba",
-                        "listed:ef9fde475e56b0d6bca0697d",
-                        "listed:f0d3413c481921eaa41c1460",
-                        "listed:f77fdbe5f2196236c9e44332",
-                        "listed:fe34e922b97fe18e61652e20",
-                        "listed:ec8b7dcd48c6f522263a33f1",
-                        "listed:6c085552e831c174e28b5a10"
-                      ],
-                      "reconciledPreviouslyMergedFormulaIds": [
-                        "listed:9c3f7ab3818bb0f10c0969ea",
-                        "listed:75c8cd0ba596ef6af72ed554"
-                      ],
-                      "counts": {
-                        "newlyVerifiedSources": 0,
-                        "newHolds": 0,
-                        "revalidatedHolds": 3,
-                        "reused": 1,
-                        "newlyMerged": 7,
-                        "pendingInMain": 8156
-                      },
-                      "nextLookupIds": [
                         "lookup:roundlab:266",
                         "lookup:anua:252",
                         "lookup:anua:254"
                       ],
-                      "mergeStatus": "pr_1100_merged_pr_1094_reconciled",
-                      "validation": [
-                        {
-                          "pr": 1094,
-                          "head": "45f89c9a1f8e7ed02dee7a85b7b928b098dbf215",
-                          "lookupIds": [
-                            "listed:9c3f7ab3818bb0f10c0969ea",
-                            "listed:75c8cd0ba596ef6af72ed554"
-                          ],
-                          "lookupIdsBefore": [
-                            "listed:9c3f7ab3818bb0f10c0969ea",
-                            "listed:75c8cd0ba596ef6af72ed554"
-                          ],
-                          "lookupIdsAfter": [
-                            "listed:9c3f7ab3818bb0f10c0969ea",
-                            "listed:75c8cd0ba596ef6af72ed554"
-                          ],
-                          "status": "merged_main_handed_off",
-                          "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
-                          "workflowRunIds": [
-                            50012588186,
-                            50012588469,
-                            50012588235,
-                            50012588234,
-                            50012588297,
-                            50012588190,
-                            50012588570,
-                            50012588166
-                          ],
-                          "readOnlyReplayRunId": 50012588186,
-                          "productAndAppRegressionRunId": 50012588235,
-                          "rerunJobId": 154057245152,
-                          "rerunAttemptJobId": 154083304087,
-                          "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
-                          "completedSuccessRunIds": [
-                            50012588469,
-                            50012588234,
-                            50012588297,
-                            50012588190,
-                            50012588570,
-                            50012588166
-                          ],
-                          "previousHead": "34afa0a97678e4badeb253487fbebb7cd8b41880",
-                          "previousReadOnlyReplayRunId": 49979601092,
-                          "previousProductAndAppRegressionRunId": 49979601068,
-                          "failureCause": "이전 읽기 전용 재현 취소 및 최신 main 병합 충돌. 최신 main의 관련 네 파일이 공통 조상과 같은 것을 확인한 뒤 기존 전성분 기록을 보존하며 두 ID만 추가하는 통합 커밋으로 재검증.",
-                          "mergeCommit": "ea5aa3dfa306cdfa8cf125e2a3c809f2d0f20993",
-                          "productionDeploymentRequested": false,
-                          "handedOffToRegisteredBrandAutomation": true
-                        },
-                        {
-                          "pr": 1100,
-                          "head": "e23474d8d55289fff0c19bb7f47b0cf3e239cff8",
-                          "lookupIds": [
-                            "listed:6a38d2c607b074020954afba",
-                            "listed:ef9fde475e56b0d6bca0697d",
-                            "listed:f0d3413c481921eaa41c1460",
-                            "listed:f77fdbe5f2196236c9e44332",
-                            "listed:fe34e922b97fe18e61652e20",
-                            "listed:ec8b7dcd48c6f522263a33f1",
-                            "listed:6c085552e831c174e28b5a10"
-                          ],
-                          "lookupIdsBefore": [
-                            "listed:6a38d2c607b074020954afba",
-                            "listed:ef9fde475e56b0d6bca0697d",
-                            "listed:f0d3413c481921eaa41c1460",
-                            "listed:f77fdbe5f2196236c9e44332",
-                            "listed:fe34e922b97fe18e61652e20",
-                            "listed:ec8b7dcd48c6f522263a33f1",
-                            "listed:6c085552e831c174e28b5a10"
-                          ],
-                          "lookupIdsAfter": [
-                            "listed:6a38d2c607b074020954afba",
-                            "listed:ef9fde475e56b0d6bca0697d",
-                            "listed:f0d3413c481921eaa41c1460",
-                            "listed:f77fdbe5f2196236c9e44332",
-                            "listed:fe34e922b97fe18e61652e20",
-                            "listed:ec8b7dcd48c6f522263a33f1",
-                            "listed:6c085552e831c174e28b5a10"
-                          ],
-                          "status": "merged_main_handed_off",
-                          "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-                          "workflowRunIds": [
-                            50023105168,
-                            50023105545,
-                            50023105260,
-                            50023105110,
-                            50023105125,
-                            50023105167,
-                            50023105186,
-                            50023105176
-                          ],
-                          "readOnlyReplayRunId": 50023105186,
-                          "productAndAppRegressionRunId": 50023105176,
-                          "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
-                          "previousReadOnlyReplayRunId": 50006591125,
-                          "previousProductAndAppRegressionRunId": 50006591078,
-                          "failureCause": "이전 head b1ee4ed의 두 테스트 파일에서 리터럴 역슬래시+n 때문에 Babel 구문 오류. 두 줄바꿈을 실제 개행으로 교체하고 파일 구문 및 7개 추가 ID/전체 기존 처방 보존을 확인.",
-                          "completedSuccessRunIds": [
-                            50012765237,
-                            50012765391,
-                            50012765196,
-                            50012765297
-                          ],
-                          "previousHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
-                          "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
-                          "independentMainChange": true,
-                          "mergeCommit": "89fea0dc1270ddbe6df0ab82d7c2f252386bdb0e",
-                          "productionDeploymentRequested": false,
-                          "handedOffToRegisteredBrandAutomation": true
-                        }
+                      "newlyVerifiedSourceIds": [],
+                      "newHolds": [
+                        "lookup:roundlab:266",
+                        "lookup:anua:252",
+                        "lookup:anua:254"
                       ],
+                      "revalidatedHolds": [],
+                      "reusedExistingVerifiedEvidence": [],
+                      "newlyMergedFormulaIds": [],
+                      "counts": {
+                        "newlyVerifiedSources": 0,
+                        "newHolds": 3,
+                        "revalidatedHolds": 0,
+                        "reused": 0,
+                        "newlyMerged": 0,
+                        "pendingInMain": 8164
+                      },
+                      "nextLookupIds": [
+                        "lookup:anua:348",
+                        "lookup:anua:363",
+                        "lookup:anua:402"
+                      ],
+                      "mergeStatus": "three_domestic_formula_evidence_holds_no_pr",
+                      "validation": [],
                       "previousBatch": {
-                        "checkedAt": "2026-12-17T08:42:59.188Z",
-                        "catalogCommit": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+                        "checkedAt": "2026-12-17T11:41:38.000Z",
+                        "catalogCommit": "89fea0dc1270ddbe6df0ab82d7c2f252386bdb0e",
                         "lookupIds": [
-                          "lookup:skin1004:378",
-                          "lookup:abib:736",
-                          "lookup:abib:770"
-                        ],
-                        "newlyVerifiedSourceIds": [],
-                        "newHolds": [],
-                        "revalidatedHolds": [
-                          "lookup:skin1004:378",
-                          "lookup:abib:736",
-                          "lookup:abib:770"
-                        ],
-                        "reusedExistingVerifiedEvidence": [],
-                        "newlyMergedFormulaIds": [],
-                        "counts": {
-                          "newlyVerifiedSources": 0,
-                          "newHolds": 0,
-                          "revalidatedHolds": 3,
-                          "reused": 0,
-                          "newlyMerged": 0,
-                          "pendingInMain": 8152
-                        },
-                        "nextLookupIds": [
                           "lookup:abib:772",
                           "lookup:anua:253",
                           "lookup:anua:347"
                         ],
-                        "mergeStatus": "two_formula_prs_repaired_awaiting_current_head_checks",
+                        "newlyVerifiedSourceIds": [],
+                        "newHolds": [],
+                        "revalidatedHolds": [
+                          "lookup:abib:772",
+                          "lookup:anua:253",
+                          "lookup:anua:347"
+                        ],
+                        "reusedExistingVerifiedEvidence": [
+                          "listed:6360979ff31a485a3140337c"
+                        ],
+                        "newlyMergedFormulaIds": [
+                          "listed:6a38d2c607b074020954afba",
+                          "listed:ef9fde475e56b0d6bca0697d",
+                          "listed:f0d3413c481921eaa41c1460",
+                          "listed:f77fdbe5f2196236c9e44332",
+                          "listed:fe34e922b97fe18e61652e20",
+                          "listed:ec8b7dcd48c6f522263a33f1",
+                          "listed:6c085552e831c174e28b5a10"
+                        ],
+                        "reconciledPreviouslyMergedFormulaIds": [
+                          "listed:9c3f7ab3818bb0f10c0969ea",
+                          "listed:75c8cd0ba596ef6af72ed554"
+                        ],
+                        "counts": {
+                          "newlyVerifiedSources": 0,
+                          "newHolds": 0,
+                          "revalidatedHolds": 3,
+                          "reused": 1,
+                          "newlyMerged": 7,
+                          "pendingInMain": 8156
+                        },
+                        "nextLookupIds": [
+                          "lookup:roundlab:266",
+                          "lookup:anua:252",
+                          "lookup:anua:254"
+                        ],
+                        "mergeStatus": "pr_1100_merged_pr_1094_reconciled",
                         "validation": [
-                          {
-                            "pr": 1100,
-                            "head": "28c1fbe80182c2f9d6d89d496ffb9da44a5d9f33",
-                            "lookupIds": [
-                              "listed:6a38d2c607b074020954afba",
-                              "listed:ef9fde475e56b0d6bca0697d",
-                              "listed:f0d3413c481921eaa41c1460",
-                              "listed:f77fdbe5f2196236c9e44332",
-                              "listed:fe34e922b97fe18e61652e20",
-                              "listed:ec8b7dcd48c6f522263a33f1",
-                              "listed:6c085552e831c174e28b5a10"
-                            ],
-                            "lookupIdsBefore": [
-                              "listed:6a38d2c607b074020954afba",
-                              "listed:ef9fde475e56b0d6bca0697d",
-                              "listed:f0d3413c481921eaa41c1460",
-                              "listed:f77fdbe5f2196236c9e44332",
-                              "listed:fe34e922b97fe18e61652e20",
-                              "listed:ec8b7dcd48c6f522263a33f1",
-                              "listed:6c085552e831c174e28b5a10"
-                            ],
-                            "lookupIdsAfter": [
-                              "listed:6a38d2c607b074020954afba",
-                              "listed:ef9fde475e56b0d6bca0697d",
-                              "listed:f0d3413c481921eaa41c1460",
-                              "listed:f77fdbe5f2196236c9e44332",
-                              "listed:fe34e922b97fe18e61652e20",
-                              "listed:ec8b7dcd48c6f522263a33f1",
-                              "listed:6c085552e831c174e28b5a10"
-                            ],
-                            "status": "syntax_repair_current_head_ci_in_progress",
-                            "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-                            "workflowRunIds": [
-                              50012765237,
-                              50012765417,
-                              50012765504,
-                              50012765377,
-                              50012765391,
-                              50012765570,
-                              50012765196,
-                              50012765297
-                            ],
-                            "readOnlyReplayRunId": 50012765504,
-                            "productAndAppRegressionRunId": 50012765377,
-                            "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
-                            "previousReadOnlyReplayRunId": 50006591125,
-                            "previousProductAndAppRegressionRunId": 50006591078,
-                            "failureCause": "이전 head b1ee4ed의 두 테스트 파일에서 리터럴 역슬래시+n 때문에 Babel 구문 오류. 두 줄바꿈을 실제 개행으로 교체하고 파일 구문 및 7개 추가 ID/전체 기존 처방 보존을 확인.",
-                            "completedSuccessRunIds": [
-                              50012765237,
-                              50012765391,
-                              50012765196,
-                              50012765297
-                            ],
-                            "previousHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
-                            "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
-                            "independentMainChange": true
-                          },
                           {
                             "pr": 1094,
                             "head": "45f89c9a1f8e7ed02dee7a85b7b928b098dbf215",
@@ -44481,7 +44413,7 @@
                               "listed:9c3f7ab3818bb0f10c0969ea",
                               "listed:75c8cd0ba596ef6af72ed554"
                             ],
-                            "status": "merge_conflict_resolved_current_head_checks_in_progress",
+                            "status": "merged_main_handed_off",
                             "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
                             "workflowRunIds": [
                               50012588186,
@@ -44509,44 +44441,108 @@
                             "previousHead": "34afa0a97678e4badeb253487fbebb7cd8b41880",
                             "previousReadOnlyReplayRunId": 49979601092,
                             "previousProductAndAppRegressionRunId": 49979601068,
-                            "failureCause": "이전 읽기 전용 재현 취소 및 최신 main 병합 충돌. 최신 main의 관련 네 파일이 공통 조상과 같은 것을 확인한 뒤 기존 전성분 기록을 보존하며 두 ID만 추가하는 통합 커밋으로 재검증."
+                            "failureCause": "이전 읽기 전용 재현 취소 및 최신 main 병합 충돌. 최신 main의 관련 네 파일이 공통 조상과 같은 것을 확인한 뒤 기존 전성분 기록을 보존하며 두 ID만 추가하는 통합 커밋으로 재검증.",
+                            "mergeCommit": "ea5aa3dfa306cdfa8cf125e2a3c809f2d0f20993",
+                            "productionDeploymentRequested": false,
+                            "handedOffToRegisteredBrandAutomation": true
+                          },
+                          {
+                            "pr": 1100,
+                            "head": "e23474d8d55289fff0c19bb7f47b0cf3e239cff8",
+                            "lookupIds": [
+                              "listed:6a38d2c607b074020954afba",
+                              "listed:ef9fde475e56b0d6bca0697d",
+                              "listed:f0d3413c481921eaa41c1460",
+                              "listed:f77fdbe5f2196236c9e44332",
+                              "listed:fe34e922b97fe18e61652e20",
+                              "listed:ec8b7dcd48c6f522263a33f1",
+                              "listed:6c085552e831c174e28b5a10"
+                            ],
+                            "lookupIdsBefore": [
+                              "listed:6a38d2c607b074020954afba",
+                              "listed:ef9fde475e56b0d6bca0697d",
+                              "listed:f0d3413c481921eaa41c1460",
+                              "listed:f77fdbe5f2196236c9e44332",
+                              "listed:fe34e922b97fe18e61652e20",
+                              "listed:ec8b7dcd48c6f522263a33f1",
+                              "listed:6c085552e831c174e28b5a10"
+                            ],
+                            "lookupIdsAfter": [
+                              "listed:6a38d2c607b074020954afba",
+                              "listed:ef9fde475e56b0d6bca0697d",
+                              "listed:f0d3413c481921eaa41c1460",
+                              "listed:f77fdbe5f2196236c9e44332",
+                              "listed:fe34e922b97fe18e61652e20",
+                              "listed:ec8b7dcd48c6f522263a33f1",
+                              "listed:6c085552e831c174e28b5a10"
+                            ],
+                            "status": "merged_main_handed_off",
+                            "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+                            "workflowRunIds": [
+                              50023105168,
+                              50023105545,
+                              50023105260,
+                              50023105110,
+                              50023105125,
+                              50023105167,
+                              50023105186,
+                              50023105176
+                            ],
+                            "readOnlyReplayRunId": 50023105186,
+                            "productAndAppRegressionRunId": 50023105176,
+                            "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
+                            "previousReadOnlyReplayRunId": 50006591125,
+                            "previousProductAndAppRegressionRunId": 50006591078,
+                            "failureCause": "이전 head b1ee4ed의 두 테스트 파일에서 리터럴 역슬래시+n 때문에 Babel 구문 오류. 두 줄바꿈을 실제 개행으로 교체하고 파일 구문 및 7개 추가 ID/전체 기존 처방 보존을 확인.",
+                            "completedSuccessRunIds": [
+                              50012765237,
+                              50012765391,
+                              50012765196,
+                              50012765297
+                            ],
+                            "previousHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
+                            "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+                            "independentMainChange": true,
+                            "mergeCommit": "89fea0dc1270ddbe6df0ab82d7c2f252386bdb0e",
+                            "productionDeploymentRequested": false,
+                            "handedOffToRegisteredBrandAutomation": true
                           }
                         ],
                         "previousBatch": {
-                          "checkedAt": "2026-12-17T08:18:23.097Z",
+                          "checkedAt": "2026-12-17T08:42:59.188Z",
                           "catalogCommit": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
                           "lookupIds": [
-                            "lookup:aplb:259",
-                            "lookup:aplb:261",
-                            "listed:9f1c45cbbe49ffcb62284284"
-                          ],
-                          "newlyVerifiedSourceIds": [],
-                          "newHolds": [],
-                          "revalidatedHolds": [],
-                          "reusedExistingVerifiedEvidence": [
-                            "lookup:aplb:259",
-                            "lookup:aplb:261",
-                            "listed:9f1c45cbbe49ffcb62284284"
-                          ],
-                          "newlyMergedFormulaIds": [],
-                          "counts": {
-                            "newlyVerifiedSources": 0,
-                            "newHolds": 0,
-                            "revalidatedHolds": 0,
-                            "reused": 3,
-                            "newlyMerged": 0,
-                            "pendingInMain": 8152
-                          },
-                          "nextLookupIds": [
                             "lookup:skin1004:378",
                             "lookup:abib:736",
                             "lookup:abib:770"
                           ],
-                          "mergeStatus": "pr_1100_latest_head_six_checks_success_product_regression_and_read_only_replay_in_progress",
+                          "newlyVerifiedSourceIds": [],
+                          "newHolds": [],
+                          "revalidatedHolds": [
+                            "lookup:skin1004:378",
+                            "lookup:abib:736",
+                            "lookup:abib:770"
+                          ],
+                          "reusedExistingVerifiedEvidence": [],
+                          "newlyMergedFormulaIds": [],
+                          "counts": {
+                            "newlyVerifiedSources": 0,
+                            "newHolds": 0,
+                            "revalidatedHolds": 3,
+                            "reused": 0,
+                            "newlyMerged": 0,
+                            "pendingInMain": 8152
+                          },
+                          "nextLookupIds": [
+                            "lookup:abib:772",
+                            "lookup:anua:253",
+                            "lookup:anua:347"
+                          ],
+                          "mergeStatus": "two_formula_prs_repaired_awaiting_current_head_checks",
                           "validation": [
                             {
                               "pr": 1100,
-                              "head": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
+                              "head": "28c1fbe80182c2f9d6d89d496ffb9da44a5d9f33",
                               "lookupIds": [
                                 "listed:6a38d2c607b074020954afba",
                                 "listed:ef9fde475e56b0d6bca0697d",
@@ -44556,63 +44552,129 @@
                                 "listed:ec8b7dcd48c6f522263a33f1",
                                 "listed:6c085552e831c174e28b5a10"
                               ],
-                              "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
+                              "lookupIdsBefore": [
+                                "listed:6a38d2c607b074020954afba",
+                                "listed:ef9fde475e56b0d6bca0697d",
+                                "listed:f0d3413c481921eaa41c1460",
+                                "listed:f77fdbe5f2196236c9e44332",
+                                "listed:fe34e922b97fe18e61652e20",
+                                "listed:ec8b7dcd48c6f522263a33f1",
+                                "listed:6c085552e831c174e28b5a10"
+                              ],
+                              "lookupIdsAfter": [
+                                "listed:6a38d2c607b074020954afba",
+                                "listed:ef9fde475e56b0d6bca0697d",
+                                "listed:f0d3413c481921eaa41c1460",
+                                "listed:f77fdbe5f2196236c9e44332",
+                                "listed:fe34e922b97fe18e61652e20",
+                                "listed:ec8b7dcd48c6f522263a33f1",
+                                "listed:6c085552e831c174e28b5a10"
+                              ],
+                              "status": "syntax_repair_current_head_ci_in_progress",
                               "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
-                              "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
-                              "independentMainChange": true,
                               "workflowRunIds": [
-                                50006590996,
-                                50006590977,
-                                50006591125,
-                                50006591078,
-                                50006591059,
-                                50006591375,
-                                50006590987,
-                                50006591092
+                                50012765237,
+                                50012765417,
+                                50012765504,
+                                50012765377,
+                                50012765391,
+                                50012765570,
+                                50012765196,
+                                50012765297
                               ],
+                              "readOnlyReplayRunId": 50012765504,
+                              "productAndAppRegressionRunId": 50012765377,
+                              "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
+                              "previousReadOnlyReplayRunId": 50006591125,
+                              "previousProductAndAppRegressionRunId": 50006591078,
+                              "failureCause": "이전 head b1ee4ed의 두 테스트 파일에서 리터럴 역슬래시+n 때문에 Babel 구문 오류. 두 줄바꿈을 실제 개행으로 교체하고 파일 구문 및 7개 추가 ID/전체 기존 처방 보존을 확인.",
                               "completedSuccessRunIds": [
-                                50006590996,
-                                50006590977,
-                                50006591059,
-                                50006591375,
-                                50006590987,
-                                50006591092
+                                50012765237,
+                                50012765391,
+                                50012765196,
+                                50012765297
                               ],
-                              "readOnlyReplayRunId": 50006591125,
-                              "productAndAppRegressionRunId": 50006591078,
-                              "previousFailedHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
-                              "previousFailure": "신규 인포디플러스 query-param 상품 URL에 기존 path-only ID 단언을 적용했고 기존 검색 전용 테스트가 두 전성분을 계속 null로 기대함. 제품 ID·전성분·추천 격리는 정상이며 회귀 기대값만 현행 활성 상태에 맞춰 수정."
+                              "previousHead": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
+                              "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+                              "independentMainChange": true
+                            },
+                            {
+                              "pr": 1094,
+                              "head": "45f89c9a1f8e7ed02dee7a85b7b928b098dbf215",
+                              "lookupIds": [
+                                "listed:9c3f7ab3818bb0f10c0969ea",
+                                "listed:75c8cd0ba596ef6af72ed554"
+                              ],
+                              "lookupIdsBefore": [
+                                "listed:9c3f7ab3818bb0f10c0969ea",
+                                "listed:75c8cd0ba596ef6af72ed554"
+                              ],
+                              "lookupIdsAfter": [
+                                "listed:9c3f7ab3818bb0f10c0969ea",
+                                "listed:75c8cd0ba596ef6af72ed554"
+                              ],
+                              "status": "merge_conflict_resolved_current_head_checks_in_progress",
+                              "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
+                              "workflowRunIds": [
+                                50012588186,
+                                50012588469,
+                                50012588235,
+                                50012588234,
+                                50012588297,
+                                50012588190,
+                                50012588570,
+                                50012588166
+                              ],
+                              "readOnlyReplayRunId": 50012588186,
+                              "productAndAppRegressionRunId": 50012588235,
+                              "rerunJobId": 154057245152,
+                              "rerunAttemptJobId": 154083304087,
+                              "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+                              "completedSuccessRunIds": [
+                                50012588469,
+                                50012588234,
+                                50012588297,
+                                50012588190,
+                                50012588570,
+                                50012588166
+                              ],
+                              "previousHead": "34afa0a97678e4badeb253487fbebb7cd8b41880",
+                              "previousReadOnlyReplayRunId": 49979601092,
+                              "previousProductAndAppRegressionRunId": 49979601068,
+                              "failureCause": "이전 읽기 전용 재현 취소 및 최신 main 병합 충돌. 최신 main의 관련 네 파일이 공통 조상과 같은 것을 확인한 뒤 기존 전성분 기록을 보존하며 두 ID만 추가하는 통합 커밋으로 재검증."
                             }
                           ],
                           "previousBatch": {
-                            "checkedAt": "2026-12-17T07:43:00.000Z",
-                            "catalogCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+                            "checkedAt": "2026-12-17T08:18:23.097Z",
+                            "catalogCommit": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
                             "lookupIds": [
-                              "listed:ec8b7dcd48c6f522263a33f1",
-                              "listed:6c085552e831c174e28b5a10"
-                            ],
-                            "newlyVerifiedSourceIds": [
-                              "listed:ec8b7dcd48c6f522263a33f1",
-                              "listed:6c085552e831c174e28b5a10"
-                            ],
-                            "newHolds": [],
-                            "revalidatedHolds": [],
-                            "reusedExistingVerifiedEvidence": [],
-                            "newlyMergedFormulaIds": [],
-                            "counts": {
-                              "newlyVerifiedSources": 2,
-                              "newHolds": 0,
-                              "revalidatedHolds": 0,
-                              "reused": 0,
-                              "newlyMerged": 0,
-                              "pendingInMain": 8152
-                            },
-                            "nextLookupIds": [
                               "lookup:aplb:259",
                               "lookup:aplb:261",
                               "listed:9f1c45cbbe49ffcb62284284"
                             ],
-                            "mergeStatus": "pr_1100_regression_expectations_repaired_latest_head_ci_in_progress",
+                            "newlyVerifiedSourceIds": [],
+                            "newHolds": [],
+                            "revalidatedHolds": [],
+                            "reusedExistingVerifiedEvidence": [
+                              "lookup:aplb:259",
+                              "lookup:aplb:261",
+                              "listed:9f1c45cbbe49ffcb62284284"
+                            ],
+                            "newlyMergedFormulaIds": [],
+                            "counts": {
+                              "newlyVerifiedSources": 0,
+                              "newHolds": 0,
+                              "revalidatedHolds": 0,
+                              "reused": 3,
+                              "newlyMerged": 0,
+                              "pendingInMain": 8152
+                            },
+                            "nextLookupIds": [
+                              "lookup:skin1004:378",
+                              "lookup:abib:736",
+                              "lookup:abib:770"
+                            ],
+                            "mergeStatus": "pr_1100_latest_head_six_checks_success_product_regression_and_read_only_replay_in_progress",
                             "validation": [
                               {
                                 "pr": 1100,
@@ -44626,140 +44688,129 @@
                                   "listed:ec8b7dcd48c6f522263a33f1",
                                   "listed:6c085552e831c174e28b5a10"
                                 ],
-                                "status": "ci_in_progress_after_query_id_and_stale_null_expectation_repairs",
+                                "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
                                 "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
+                                "latestMain": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+                                "independentMainChange": true,
                                 "workflowRunIds": [
-                                  50006591375,
-                                  50006591125,
-                                  50006590987,
                                   50006590996,
-                                  50006591078,
-                                  50006591092,
                                   50006590977,
-                                  50006591059
+                                  50006591125,
+                                  50006591078,
+                                  50006591059,
+                                  50006591375,
+                                  50006590987,
+                                  50006591092
                                 ],
                                 "completedSuccessRunIds": [
-                                  50006591059
+                                  50006590996,
+                                  50006590977,
+                                  50006591059,
+                                  50006591375,
+                                  50006590987,
+                                  50006591092
                                 ],
                                 "readOnlyReplayRunId": 50006591125,
                                 "productAndAppRegressionRunId": 50006591078,
                                 "previousFailedHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
-                                "previousReadOnlyReplayRunId": 50003317841,
                                 "previousFailure": "신규 인포디플러스 query-param 상품 URL에 기존 path-only ID 단언을 적용했고 기존 검색 전용 테스트가 두 전성분을 계속 null로 기대함. 제품 ID·전성분·추천 격리는 정상이며 회귀 기대값만 현행 활성 상태에 맞춰 수정."
                               }
                             ],
                             "previousBatch": {
-                              "checkedAt": "2026-12-17T06:43:30.000Z",
-                              "catalogCommit": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
+                              "checkedAt": "2026-12-17T07:43:00.000Z",
+                              "catalogCommit": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
                               "lookupIds": [
-                                "listed:62b8c00011aa762a57d5483e",
-                                "listed:f77fdbe5f2196236c9e44332",
-                                "listed:fe34e922b97fe18e61652e20"
+                                "listed:ec8b7dcd48c6f522263a33f1",
+                                "listed:6c085552e831c174e28b5a10"
                               ],
                               "newlyVerifiedSourceIds": [
-                                "listed:f77fdbe5f2196236c9e44332",
-                                "listed:fe34e922b97fe18e61652e20"
+                                "listed:ec8b7dcd48c6f522263a33f1",
+                                "listed:6c085552e831c174e28b5a10"
                               ],
-                              "newHolds": [
-                                "listed:62b8c00011aa762a57d5483e"
-                              ],
+                              "newHolds": [],
                               "revalidatedHolds": [],
                               "reusedExistingVerifiedEvidence": [],
                               "newlyMergedFormulaIds": [],
                               "counts": {
                                 "newlyVerifiedSources": 2,
-                                "newHolds": 1,
+                                "newHolds": 0,
                                 "revalidatedHolds": 0,
                                 "reused": 0,
                                 "newlyMerged": 0,
                                 "pendingInMain": 8152
                               },
                               "nextLookupIds": [
-                                "listed:ec8b7dcd48c6f522263a33f1",
-                                "listed:6c085552e831c174e28b5a10"
+                                "lookup:aplb:259",
+                                "lookup:aplb:261",
+                                "listed:9f1c45cbbe49ffcb62284284"
                               ],
-                              "mergeStatus": "pr_1100_latest_main_integrated_six_checks_success_product_regression_and_read_only_replay_in_progress",
+                              "mergeStatus": "pr_1100_regression_expectations_repaired_latest_head_ci_in_progress",
                               "validation": [
                                 {
-                                  "pr": 1094,
-                                  "head": "34afa0a97678e4badeb253487fbebb7cd8b41880",
-                                  "lookupIds": [
-                                    "listed:9c3f7ab3818bb0f10c0969ea",
-                                    "listed:75c8cd0ba596ef6af72ed554"
-                                  ],
-                                  "status": "seven_checks_success_read_only_replay_cancelled",
-                                  "readOnlyReplayRunId": 49979601092,
-                                  "productAndAppRegressionRunId": 49979601068
-                                },
-                                {
                                   "pr": 1100,
-                                  "head": "621a6177e940f09a4c91d13b88fb2db177ebb072",
+                                  "head": "b1ee4edce494707e25ea941fd62ba3dc0fb2b61a",
                                   "lookupIds": [
                                     "listed:6a38d2c607b074020954afba",
                                     "listed:ef9fde475e56b0d6bca0697d",
                                     "listed:f0d3413c481921eaa41c1460",
                                     "listed:f77fdbe5f2196236c9e44332",
-                                    "listed:fe34e922b97fe18e61652e20"
+                                    "listed:fe34e922b97fe18e61652e20",
+                                    "listed:ec8b7dcd48c6f522263a33f1",
+                                    "listed:6c085552e831c174e28b5a10"
                                   ],
-                                  "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
-                                  "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
-                                  "previousReadOnlyReplayRunId": 49994875659,
-                                  "previousProductAndAppRegressionRunId": 49994875666,
-                                  "integratedMain": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
+                                  "status": "ci_in_progress_after_query_id_and_stale_null_expectation_repairs",
+                                  "integratedMain": "a17e2ceba38d4b84bc9e35bb7b1af833b84e2b54",
                                   "workflowRunIds": [
-                                    49995668602,
-                                    49995668653,
-                                    49995668569,
-                                    49995668541,
-                                    49995668599,
-                                    49995668572,
-                                    49995668828,
-                                    49995668555
+                                    50006591375,
+                                    50006591125,
+                                    50006590987,
+                                    50006590996,
+                                    50006591078,
+                                    50006591092,
+                                    50006590977,
+                                    50006591059
                                   ],
                                   "completedSuccessRunIds": [
-                                    49995668602,
-                                    49995668653,
-                                    49995668569,
-                                    49995668541,
-                                    49995668572,
-                                    49995668828
+                                    50006591059
                                   ],
-                                  "readOnlyReplayRunId": 49995668555,
-                                  "productAndAppRegressionRunId": 49995668599,
-                                  "previousHead": "b998e5e424ae20b660363a0b4b76e80780e429b5"
+                                  "readOnlyReplayRunId": 50006591125,
+                                  "productAndAppRegressionRunId": 50006591078,
+                                  "previousFailedHead": "ca93024b270bb783921a831efbece2f78bba2ca9",
+                                  "previousReadOnlyReplayRunId": 50003317841,
+                                  "previousFailure": "신규 인포디플러스 query-param 상품 URL에 기존 path-only ID 단언을 적용했고 기존 검색 전용 테스트가 두 전성분을 계속 null로 기대함. 제품 ID·전성분·추천 격리는 정상이며 회귀 기대값만 현행 활성 상태에 맞춰 수정."
                                 }
                               ],
                               "previousBatch": {
-                                "checkedAt": "2026-12-17T05:52:27.000Z",
-                                "catalogCommit": "748f91f5098bdd1c80d5e890600d28d559046d28",
+                                "checkedAt": "2026-12-17T06:43:30.000Z",
+                                "catalogCommit": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
                                 "lookupIds": [
-                                  "listed:6a38d2c607b074020954afba",
-                                  "listed:ef9fde475e56b0d6bca0697d",
-                                  "listed:f0d3413c481921eaa41c1460"
+                                  "listed:62b8c00011aa762a57d5483e",
+                                  "listed:f77fdbe5f2196236c9e44332",
+                                  "listed:fe34e922b97fe18e61652e20"
                                 ],
                                 "newlyVerifiedSourceIds": [
-                                  "listed:6a38d2c607b074020954afba",
-                                  "listed:ef9fde475e56b0d6bca0697d",
-                                  "listed:f0d3413c481921eaa41c1460"
+                                  "listed:f77fdbe5f2196236c9e44332",
+                                  "listed:fe34e922b97fe18e61652e20"
                                 ],
-                                "newHolds": [],
+                                "newHolds": [
+                                  "listed:62b8c00011aa762a57d5483e"
+                                ],
                                 "revalidatedHolds": [],
                                 "reusedExistingVerifiedEvidence": [],
                                 "newlyMergedFormulaIds": [],
                                 "counts": {
-                                  "newlyVerifiedSources": 3,
-                                  "newHolds": 0,
+                                  "newlyVerifiedSources": 2,
+                                  "newHolds": 1,
                                   "revalidatedHolds": 0,
                                   "reused": 0,
                                   "newlyMerged": 0,
                                   "pendingInMain": 8152
                                 },
                                 "nextLookupIds": [
-                                  "listed:62b8c00011aa762a57d5483e",
-                                  "listed:f77fdbe5f2196236c9e44332",
-                                  "listed:fe34e922b97fe18e61652e20"
+                                  "listed:ec8b7dcd48c6f522263a33f1",
+                                  "listed:6c085552e831c174e28b5a10"
                                 ],
-                                "mergeStatus": "pr_1094_replay_rerun_in_progress_pr_1100_two_core_checks_in_progress",
+                                "mergeStatus": "pr_1100_latest_main_integrated_six_checks_success_product_regression_and_read_only_replay_in_progress",
                                 "validation": [
                                   {
                                     "pr": 1094,
@@ -44768,127 +44819,80 @@
                                       "listed:9c3f7ab3818bb0f10c0969ea",
                                       "listed:75c8cd0ba596ef6af72ed554"
                                     ],
-                                    "lookupIdsBefore": [
-                                      "listed:9c3f7ab3818bb0f10c0969ea",
-                                      "listed:75c8cd0ba596ef6af72ed554"
-                                    ],
-                                    "lookupIdsAfter": [
-                                      "listed:9c3f7ab3818bb0f10c0969ea",
-                                      "listed:75c8cd0ba596ef6af72ed554"
-                                    ],
-                                    "status": "read_only_replay_rerun_in_progress_after_previous_cancel",
-                                    "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
-                                    "workflowRunIds": [
-                                      49979601024,
-                                      49979601068,
-                                      49979601120,
-                                      49979601073,
-                                      49979601079,
-                                      49979601054,
-                                      49979601032,
-                                      49979601092
-                                    ],
+                                    "status": "seven_checks_success_read_only_replay_cancelled",
                                     "readOnlyReplayRunId": 49979601092,
-                                    "productAndAppRegressionRunId": 49979601068,
-                                    "rerunJobId": 154057245152,
-                                    "rerunAttemptJobId": 154083304087
+                                    "productAndAppRegressionRunId": 49979601068
                                   },
                                   {
                                     "pr": 1100,
-                                    "head": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
+                                    "head": "621a6177e940f09a4c91d13b88fb2db177ebb072",
                                     "lookupIds": [
                                       "listed:6a38d2c607b074020954afba",
                                       "listed:ef9fde475e56b0d6bca0697d",
-                                      "listed:f0d3413c481921eaa41c1460"
-                                    ],
-                                    "lookupIdsBefore": [
-                                      "listed:6a38d2c607b074020954afba",
-                                      "listed:ef9fde475e56b0d6bca0697d",
-                                      "listed:f0d3413c481921eaa41c1460"
-                                    ],
-                                    "lookupIdsAfter": [
-                                      "listed:6a38d2c607b074020954afba",
-                                      "listed:ef9fde475e56b0d6bca0697d",
-                                      "listed:f0d3413c481921eaa41c1460"
+                                      "listed:f0d3413c481921eaa41c1460",
+                                      "listed:f77fdbe5f2196236c9e44332",
+                                      "listed:fe34e922b97fe18e61652e20"
                                     ],
                                     "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
-                                    "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
+                                    "previousFailedHead": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
+                                    "previousReadOnlyReplayRunId": 49994875659,
+                                    "previousProductAndAppRegressionRunId": 49994875666,
+                                    "integratedMain": "81bb376ef39eab7d76c8ea23adda21d0522b9e17",
                                     "workflowRunIds": [
-                                      49987386947,
-                                      49987386938,
-                                      49987386932,
-                                      49987386969,
-                                      49987386923,
-                                      49987386921,
-                                      49987386939,
-                                      49987386919
+                                      49995668602,
+                                      49995668653,
+                                      49995668569,
+                                      49995668541,
+                                      49995668599,
+                                      49995668572,
+                                      49995668828,
+                                      49995668555
                                     ],
-                                    "readOnlyReplayRunId": 49987386923,
-                                    "productAndAppRegressionRunId": 49987386921
+                                    "completedSuccessRunIds": [
+                                      49995668602,
+                                      49995668653,
+                                      49995668569,
+                                      49995668541,
+                                      49995668572,
+                                      49995668828
+                                    ],
+                                    "readOnlyReplayRunId": 49995668555,
+                                    "productAndAppRegressionRunId": 49995668599,
+                                    "previousHead": "b998e5e424ae20b660363a0b4b76e80780e429b5"
                                   }
                                 ],
                                 "previousBatch": {
-                                  "checkedAt": "2026-12-17T04:52:55.200Z",
+                                  "checkedAt": "2026-12-17T05:52:27.000Z",
                                   "catalogCommit": "748f91f5098bdd1c80d5e890600d28d559046d28",
                                   "lookupIds": [
-                                    "listed:75c8cd0ba596ef6af72ed554",
-                                    "listed:1297f93d41367be6341b026c",
-                                    "listed:4d22c5f6f6b8813f42067e2c"
-                                  ],
-                                  "newlyVerifiedSourceIds": [
-                                    "listed:75c8cd0ba596ef6af72ed554"
-                                  ],
-                                  "newHolds": [
-                                    "listed:1297f93d41367be6341b026c",
-                                    "listed:4d22c5f6f6b8813f42067e2c"
-                                  ],
-                                  "revalidatedHolds": [],
-                                  "reusedExistingVerifiedEvidence": [],
-                                  "newlyMergedFormulaIds": [
-                                    "listed:96a74609f927382bc12610fc",
-                                    "listed:53ee1b28a1d0d8c0d9adc864",
-                                    "listed:f70e1e15d20ef1f46ee85d13"
-                                  ],
-                                  "counts": {
-                                    "newlyVerifiedSources": 1,
-                                    "newHolds": 2,
-                                    "revalidatedHolds": 0,
-                                    "reused": 0,
-                                    "newlyMerged": 3,
-                                    "pendingInMain": 8152
-                                  },
-                                  "nextLookupIds": [
                                     "listed:6a38d2c607b074020954afba",
                                     "listed:ef9fde475e56b0d6bca0697d",
                                     "listed:f0d3413c481921eaa41c1460"
                                   ],
-                                  "mergeStatus": "pr_1090_merged_pr_1094_conflict_resolved_ci_in_progress",
+                                  "newlyVerifiedSourceIds": [
+                                    "listed:6a38d2c607b074020954afba",
+                                    "listed:ef9fde475e56b0d6bca0697d",
+                                    "listed:f0d3413c481921eaa41c1460"
+                                  ],
+                                  "newHolds": [],
+                                  "revalidatedHolds": [],
+                                  "reusedExistingVerifiedEvidence": [],
+                                  "newlyMergedFormulaIds": [],
+                                  "counts": {
+                                    "newlyVerifiedSources": 3,
+                                    "newHolds": 0,
+                                    "revalidatedHolds": 0,
+                                    "reused": 0,
+                                    "newlyMerged": 0,
+                                    "pendingInMain": 8152
+                                  },
+                                  "nextLookupIds": [
+                                    "listed:62b8c00011aa762a57d5483e",
+                                    "listed:f77fdbe5f2196236c9e44332",
+                                    "listed:fe34e922b97fe18e61652e20"
+                                  ],
+                                  "mergeStatus": "pr_1094_replay_rerun_in_progress_pr_1100_two_core_checks_in_progress",
                                   "validation": [
-                                    {
-                                      "pr": 1090,
-                                      "head": "9611eef3f6afb0bd1718ca80edb2649b05e47995",
-                                      "mergeCommit": "748f91f5098bdd1c80d5e890600d28d559046d28",
-                                      "lookupIds": [
-                                        "listed:96a74609f927382bc12610fc",
-                                        "listed:53ee1b28a1d0d8c0d9adc864",
-                                        "listed:f70e1e15d20ef1f46ee85d13"
-                                      ],
-                                      "successfulWorkflowRuns": [
-                                        49969768349,
-                                        49969768217,
-                                        49969768273,
-                                        49969768289,
-                                        49969768215,
-                                        49969768267,
-                                        49969768297,
-                                        49969768231
-                                      ],
-                                      "readOnlyReplayRunId": 49969768349,
-                                      "regressionRunId": 49969768231,
-                                      "status": "merged_after_full_ci_and_clear_publication_guard",
-                                      "productionDeploymentRequested": false,
-                                      "handedOffToRegisteredBrandAutomation": true
-                                    },
                                     {
                                       "pr": 1094,
                                       "head": "34afa0a97678e4badeb253487fbebb7cd8b41880",
@@ -44904,294 +44908,222 @@
                                         "listed:9c3f7ab3818bb0f10c0969ea",
                                         "listed:75c8cd0ba596ef6af72ed554"
                                       ],
-                                      "status": "ci_in_progress_after_second_exact_domestic_formula",
-                                      "integratedMain": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
+                                      "status": "read_only_replay_rerun_in_progress_after_previous_cancel",
+                                      "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
                                       "workflowRunIds": [
-                                        49978741407,
-                                        49978741417,
-                                        49978741410,
-                                        49978741376,
-                                        49978741428,
-                                        49978741399,
-                                        49978741511,
-                                        49978741440
+                                        49979601024,
+                                        49979601068,
+                                        49979601120,
+                                        49979601073,
+                                        49979601079,
+                                        49979601054,
+                                        49979601032,
+                                        49979601092
                                       ],
-                                      "readOnlyReplayRunId": 49978741410,
-                                      "productAndAppRegressionRunId": 49978741399
+                                      "readOnlyReplayRunId": 49979601092,
+                                      "productAndAppRegressionRunId": 49979601068,
+                                      "rerunJobId": 154057245152,
+                                      "rerunAttemptJobId": 154083304087
+                                    },
+                                    {
+                                      "pr": 1100,
+                                      "head": "8eaf45ca6996a2515638a5ce85ef719e356969b8",
+                                      "lookupIds": [
+                                        "listed:6a38d2c607b074020954afba",
+                                        "listed:ef9fde475e56b0d6bca0697d",
+                                        "listed:f0d3413c481921eaa41c1460"
+                                      ],
+                                      "lookupIdsBefore": [
+                                        "listed:6a38d2c607b074020954afba",
+                                        "listed:ef9fde475e56b0d6bca0697d",
+                                        "listed:f0d3413c481921eaa41c1460"
+                                      ],
+                                      "lookupIdsAfter": [
+                                        "listed:6a38d2c607b074020954afba",
+                                        "listed:ef9fde475e56b0d6bca0697d",
+                                        "listed:f0d3413c481921eaa41c1460"
+                                      ],
+                                      "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
+                                      "integratedMain": "748f91f5098bdd1c80d5e890600d28d559046d28",
+                                      "workflowRunIds": [
+                                        49987386947,
+                                        49987386938,
+                                        49987386932,
+                                        49987386969,
+                                        49987386923,
+                                        49987386921,
+                                        49987386939,
+                                        49987386919
+                                      ],
+                                      "readOnlyReplayRunId": 49987386923,
+                                      "productAndAppRegressionRunId": 49987386921
                                     }
                                   ],
                                   "previousBatch": {
-                                    "checkedAt": "2026-12-17T03:46:57.520Z",
-                                    "catalogCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+                                    "checkedAt": "2026-12-17T04:52:55.200Z",
+                                    "catalogCommit": "748f91f5098bdd1c80d5e890600d28d559046d28",
                                     "lookupIds": [
-                                      "listed:7bb14bfac503628db11b6433",
-                                      "listed:9c3f7ab3818bb0f10c0969ea",
-                                      "listed:4c35062be8a77d5f1fa3c0c6"
-                                    ],
-                                    "newlyVerifiedSourceIds": [
-                                      "listed:9c3f7ab3818bb0f10c0969ea"
-                                    ],
-                                    "newHolds": [
-                                      "listed:7bb14bfac503628db11b6433",
-                                      "listed:4c35062be8a77d5f1fa3c0c6"
-                                    ],
-                                    "revalidatedHolds": [
-                                      "listed:a47361f8ada5a8000da89e5c"
-                                    ],
-                                    "reusedExistingVerifiedEvidence": [],
-                                    "newlyMergedFormulaIds": [
-                                      "listed:e03084c1667ab31b2b32d5b6",
-                                      "listed:6f51763e793703577259a336",
-                                      "listed:d21eb8d8b6b46cc9deaffa0c"
-                                    ],
-                                    "counts": {
-                                      "newlyVerifiedSources": 1,
-                                      "newHolds": 2,
-                                      "revalidatedHolds": 1,
-                                      "reused": 0,
-                                      "newlyMerged": 3,
-                                      "pendingInMain": 8153
-                                    },
-                                    "nextLookupIds": [
                                       "listed:75c8cd0ba596ef6af72ed554",
                                       "listed:1297f93d41367be6341b026c",
                                       "listed:4d22c5f6f6b8813f42067e2c"
                                     ],
-                                    "mergeStatus": "pr_1087_merged_prs_1090_1094_ci_pending",
+                                    "newlyVerifiedSourceIds": [
+                                      "listed:75c8cd0ba596ef6af72ed554"
+                                    ],
+                                    "newHolds": [
+                                      "listed:1297f93d41367be6341b026c",
+                                      "listed:4d22c5f6f6b8813f42067e2c"
+                                    ],
+                                    "revalidatedHolds": [],
+                                    "reusedExistingVerifiedEvidence": [],
+                                    "newlyMergedFormulaIds": [
+                                      "listed:96a74609f927382bc12610fc",
+                                      "listed:53ee1b28a1d0d8c0d9adc864",
+                                      "listed:f70e1e15d20ef1f46ee85d13"
+                                    ],
+                                    "counts": {
+                                      "newlyVerifiedSources": 1,
+                                      "newHolds": 2,
+                                      "revalidatedHolds": 0,
+                                      "reused": 0,
+                                      "newlyMerged": 3,
+                                      "pendingInMain": 8152
+                                    },
+                                    "nextLookupIds": [
+                                      "listed:6a38d2c607b074020954afba",
+                                      "listed:ef9fde475e56b0d6bca0697d",
+                                      "listed:f0d3413c481921eaa41c1460"
+                                    ],
+                                    "mergeStatus": "pr_1090_merged_pr_1094_conflict_resolved_ci_in_progress",
                                     "validation": [
                                       {
-                                        "pr": 1087,
-                                        "head": "e73ddabca31a77f1f7d88ebf66864b617ffaa780",
-                                        "mergeCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+                                        "pr": 1090,
+                                        "head": "9611eef3f6afb0bd1718ca80edb2649b05e47995",
+                                        "mergeCommit": "748f91f5098bdd1c80d5e890600d28d559046d28",
                                         "lookupIds": [
-                                          "listed:e03084c1667ab31b2b32d5b6",
-                                          "listed:6f51763e793703577259a336",
-                                          "listed:d21eb8d8b6b46cc9deaffa0c"
+                                          "listed:96a74609f927382bc12610fc",
+                                          "listed:53ee1b28a1d0d8c0d9adc864",
+                                          "listed:f70e1e15d20ef1f46ee85d13"
                                         ],
                                         "successfulWorkflowRuns": [
-                                          49961691618,
-                                          49961691585,
-                                          49961691603,
-                                          49961691631,
-                                          49961691591,
-                                          49961691586,
-                                          49961691605,
-                                          49961691637
+                                          49969768349,
+                                          49969768217,
+                                          49969768273,
+                                          49969768289,
+                                          49969768215,
+                                          49969768267,
+                                          49969768297,
+                                          49969768231
                                         ],
-                                        "readOnlyReplayRunId": 49961691605,
-                                        "regressionRunId": 49961691637,
+                                        "readOnlyReplayRunId": 49969768349,
+                                        "regressionRunId": 49969768231,
                                         "status": "merged_after_full_ci_and_clear_publication_guard",
                                         "productionDeploymentRequested": false,
                                         "handedOffToRegisteredBrandAutomation": true
                                       },
                                       {
-                                        "pr": 1090,
-                                        "head": "9611eef3f6afb0bd1718ca80edb2649b05e47995",
-                                        "lookupIds": [
-                                          "listed:96a74609f927382bc12610fc",
-                                          "listed:53ee1b28a1d0d8c0d9adc864",
-                                          "listed:f70e1e15d20ef1f46ee85d13"
-                                        ],
-                                        "lookupIdsBefore": [
-                                          "listed:96a74609f927382bc12610fc",
-                                          "listed:53ee1b28a1d0d8c0d9adc864",
-                                          "listed:f70e1e15d20ef1f46ee85d13"
-                                        ],
-                                        "lookupIdsAfter": [
-                                          "listed:96a74609f927382bc12610fc",
-                                          "listed:53ee1b28a1d0d8c0d9adc864",
-                                          "listed:f70e1e15d20ef1f46ee85d13"
-                                        ],
-                                        "status": "ci_in_progress_after_main_sync",
-                                        "integratedMain": "f58985a1e0349546a7e8541b3e84cc168f89d004",
-                                        "workflowRunIds": [
-                                          49969768215,
-                                          49969768217,
-                                          49969768273,
-                                          49969768349,
-                                          49969768231,
-                                          49969768267,
-                                          49969768297,
-                                          49969768289
-                                        ],
-                                        "readOnlyReplayRunId": 49969768349,
-                                        "previousAttempt": {
-                                          "head": "d878490fc277034838b6237d6a4eca7e137134f1",
-                                          "readOnlyReplayRunId": 49961690794,
-                                          "productAndAppRegressionRunId": 49961690932,
-                                          "lookupIdsBefore": [
-                                            "listed:96a74609f927382bc12610fc",
-                                            "listed:53ee1b28a1d0d8c0d9adc864",
-                                            "listed:f70e1e15d20ef1f46ee85d13"
-                                          ],
-                                          "lookupIdsAfter": [
-                                            "listed:96a74609f927382bc12610fc",
-                                            "listed:53ee1b28a1d0d8c0d9adc864",
-                                            "listed:f70e1e15d20ef1f46ee85d13"
-                                          ],
-                                          "status": "regression_build_passed_replay_cancelled_before_completion"
-                                        }
-                                      },
-                                      {
                                         "pr": 1094,
-                                        "head": "20fe14bda162e661bb177f3e3f3bef571bcc6a26",
+                                        "head": "34afa0a97678e4badeb253487fbebb7cd8b41880",
                                         "lookupIds": [
-                                          "listed:9c3f7ab3818bb0f10c0969ea"
+                                          "listed:9c3f7ab3818bb0f10c0969ea",
+                                          "listed:75c8cd0ba596ef6af72ed554"
                                         ],
                                         "lookupIdsBefore": [
-                                          "listed:9c3f7ab3818bb0f10c0969ea"
+                                          "listed:9c3f7ab3818bb0f10c0969ea",
+                                          "listed:75c8cd0ba596ef6af72ed554"
                                         ],
                                         "lookupIdsAfter": [
-                                          "listed:9c3f7ab3818bb0f10c0969ea"
+                                          "listed:9c3f7ab3818bb0f10c0969ea",
+                                          "listed:75c8cd0ba596ef6af72ed554"
                                         ],
-                                        "status": "ci_in_progress",
-                                        "integratedMain": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+                                        "status": "ci_in_progress_after_second_exact_domestic_formula",
+                                        "integratedMain": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
                                         "workflowRunIds": [
-                                          49969965328,
-                                          49969965214,
-                                          49969965234,
-                                          49969965222,
-                                          49969965206,
-                                          49969965223,
-                                          49969965232,
-                                          49969965290
+                                          49978741407,
+                                          49978741417,
+                                          49978741410,
+                                          49978741376,
+                                          49978741428,
+                                          49978741399,
+                                          49978741511,
+                                          49978741440
                                         ],
-                                        "readOnlyReplayRunId": 49969965223
+                                        "readOnlyReplayRunId": 49978741410,
+                                        "productAndAppRegressionRunId": 49978741399
                                       }
                                     ],
                                     "previousBatch": {
-                                      "checkedAt": "2026-12-17T01:56:36.693Z",
-                                      "catalogCommit": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
+                                      "checkedAt": "2026-12-17T03:46:57.520Z",
+                                      "catalogCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
                                       "lookupIds": [
-                                        "listed:96a74609f927382bc12610fc",
-                                        "listed:53ee1b28a1d0d8c0d9adc864",
-                                        "listed:f70e1e15d20ef1f46ee85d13"
-                                      ],
-                                      "newlyVerifiedSourceIds": [
-                                        "listed:96a74609f927382bc12610fc",
-                                        "listed:53ee1b28a1d0d8c0d9adc864",
-                                        "listed:f70e1e15d20ef1f46ee85d13"
-                                      ],
-                                      "newHolds": [],
-                                      "revalidatedHolds": [],
-                                      "reusedExistingVerifiedEvidence": [],
-                                      "newlyMergedFormulaIds": [
-                                        "listed:4f26dfd3b33ba8b64c3a4f07",
-                                        "listed:7665f0a43ad06779f3766393",
-                                        "listed:ea2c80513ba7be45f3316853",
-                                        "listed:cd6016a0a638abe866a6ee83",
-                                        "listed:77ea9bfb9f41f9efec8b17a0"
-                                      ],
-                                      "counts": {
-                                        "newlyVerifiedSources": 3,
-                                        "newHolds": 0,
-                                        "revalidatedHolds": 0,
-                                        "reused": 0,
-                                        "newlyMerged": 5,
-                                        "pendingInMain": 8156
-                                      },
-                                      "nextLookupIds": [
                                         "listed:7bb14bfac503628db11b6433",
                                         "listed:9c3f7ab3818bb0f10c0969ea",
                                         "listed:4c35062be8a77d5f1fa3c0c6"
                                       ],
-                                      "mergeStatus": "pr_1074_merged_prs_1087_1090_ci_in_progress",
+                                      "newlyVerifiedSourceIds": [
+                                        "listed:9c3f7ab3818bb0f10c0969ea"
+                                      ],
+                                      "newHolds": [
+                                        "listed:7bb14bfac503628db11b6433",
+                                        "listed:4c35062be8a77d5f1fa3c0c6"
+                                      ],
+                                      "revalidatedHolds": [
+                                        "listed:a47361f8ada5a8000da89e5c"
+                                      ],
+                                      "reusedExistingVerifiedEvidence": [],
+                                      "newlyMergedFormulaIds": [
+                                        "listed:e03084c1667ab31b2b32d5b6",
+                                        "listed:6f51763e793703577259a336",
+                                        "listed:d21eb8d8b6b46cc9deaffa0c"
+                                      ],
+                                      "counts": {
+                                        "newlyVerifiedSources": 1,
+                                        "newHolds": 2,
+                                        "revalidatedHolds": 1,
+                                        "reused": 0,
+                                        "newlyMerged": 3,
+                                        "pendingInMain": 8153
+                                      },
+                                      "nextLookupIds": [
+                                        "listed:75c8cd0ba596ef6af72ed554",
+                                        "listed:1297f93d41367be6341b026c",
+                                        "listed:4d22c5f6f6b8813f42067e2c"
+                                      ],
+                                      "mergeStatus": "pr_1087_merged_prs_1090_1094_ci_pending",
                                       "validation": [
                                         {
-                                          "pr": 1074,
-                                          "head": "6174ad1285ff0b831f704443d9fd2438c5611bc7",
-                                          "lookupIds": [
-                                            "listed:4f26dfd3b33ba8b64c3a4f07",
-                                            "listed:7665f0a43ad06779f3766393",
-                                            "listed:ea2c80513ba7be45f3316853",
-                                            "listed:cd6016a0a638abe866a6ee83",
-                                            "listed:77ea9bfb9f41f9efec8b17a0"
-                                          ],
-                                          "status": "merged_after_full_ci_and_clear_publication_guard",
-                                          "mergeCommit": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
-                                          "workflowRunIds": [
-                                            49940574122,
-                                            49940574131,
-                                            49940574182,
-                                            49940574137,
-                                            49940574193,
-                                            49940574118,
-                                            49940574208,
-                                            49940574206
-                                          ],
-                                          "readOnlyReplayRunId": 49940574206,
-                                          "productAndAppRegressionRunId": 49940574208,
-                                          "userRecordsModified": false,
-                                          "recommendationEligibilityModified": false
-                                        },
-                                        {
                                           "pr": 1087,
-                                          "head": "17bb4d1643921f16d51f63e85cb3ca356a744fcd",
+                                          "head": "e73ddabca31a77f1f7d88ebf66864b617ffaa780",
+                                          "mergeCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
                                           "lookupIds": [
                                             "listed:e03084c1667ab31b2b32d5b6",
                                             "listed:6f51763e793703577259a336",
                                             "listed:d21eb8d8b6b46cc9deaffa0c"
                                           ],
-                                          "status": "ci_in_progress_after_stale_null_expectation_repair_and_main_sync",
-                                          "integratedMain": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
-                                          "workflowRunIds": [
-                                            49953652368,
-                                            49953652370,
-                                            49953652361,
-                                            49953652412,
-                                            49953652376,
-                                            49953652452,
-                                            49953652379,
-                                            49953652389
+                                          "successfulWorkflowRuns": [
+                                            49961691618,
+                                            49961691585,
+                                            49961691603,
+                                            49961691631,
+                                            49961691591,
+                                            49961691586,
+                                            49961691605,
+                                            49961691637
                                           ],
-                                          "readOnlyReplayRunId": 49953652370,
-                                          "productAndAppRegressionRunId": 49953652361,
-                                          "completedSuccessRunIds": [
-                                            49953652368,
-                                            49953652412,
-                                            49953652376,
-                                            49953652452,
-                                            49953652379,
-                                            49953652389
-                                          ],
-                                          "lookupIdsBefore": [
-                                            "listed:e03084c1667ab31b2b32d5b6",
-                                            "listed:6f51763e793703577259a336",
-                                            "listed:d21eb8d8b6b46cc9deaffa0c"
-                                          ],
-                                          "lookupIdsAfter": [
-                                            "listed:e03084c1667ab31b2b32d5b6",
-                                            "listed:6f51763e793703577259a336",
-                                            "listed:d21eb8d8b6b46cc9deaffa0c"
-                                          ],
-                                          "userRecordsModified": false,
-                                          "recommendationEligibilityModified": false
+                                          "readOnlyReplayRunId": 49961691605,
+                                          "regressionRunId": 49961691637,
+                                          "status": "merged_after_full_ci_and_clear_publication_guard",
+                                          "productionDeploymentRequested": false,
+                                          "handedOffToRegisteredBrandAutomation": true
                                         },
                                         {
                                           "pr": 1090,
-                                          "head": "322103bfb215807ef72400770f050e4ddb80909c",
+                                          "head": "9611eef3f6afb0bd1718ca80edb2649b05e47995",
                                           "lookupIds": [
                                             "listed:96a74609f927382bc12610fc",
                                             "listed:53ee1b28a1d0d8c0d9adc864",
                                             "listed:f70e1e15d20ef1f46ee85d13"
                                           ],
-                                          "status": "ci_in_progress_after_source_role_fix_and_main_sync",
-                                          "integratedMain": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
-                                          "previousHead": "c561fd3d7ff5ff74497e49163795f5347fa8f7c9",
-                                          "previousReadOnlyReplayRunId": 49953195783,
-                                          "previousFailure": "이자녹스 공식 제품 식별 URL과 LG 직영 전체 전성분 URL의 역할이 분리되지 않아 officialUrl 변경으로 재검수 대기 판정",
-                                          "workflowRunIds": [
-                                            49954759120,
-                                            49954759088,
-                                            49954759131,
-                                            49954759126,
-                                            49954759181,
-                                            49954759083,
-                                            49954759210,
-                                            49954759146
-                                          ],
-                                          "readOnlyReplayRunId": 49954759126,
-                                          "productAndAppRegressionRunId": 49954759088,
                                           "lookupIdsBefore": [
                                             "listed:96a74609f927382bc12610fc",
                                             "listed:53ee1b28a1d0d8c0d9adc864",
@@ -45202,41 +45134,100 @@
                                             "listed:53ee1b28a1d0d8c0d9adc864",
                                             "listed:f70e1e15d20ef1f46ee85d13"
                                           ],
-                                          "userRecordsModified": false,
-                                          "recommendationEligibilityModified": false
+                                          "status": "ci_in_progress_after_main_sync",
+                                          "integratedMain": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+                                          "workflowRunIds": [
+                                            49969768215,
+                                            49969768217,
+                                            49969768273,
+                                            49969768349,
+                                            49969768231,
+                                            49969768267,
+                                            49969768297,
+                                            49969768289
+                                          ],
+                                          "readOnlyReplayRunId": 49969768349,
+                                          "previousAttempt": {
+                                            "head": "d878490fc277034838b6237d6a4eca7e137134f1",
+                                            "readOnlyReplayRunId": 49961690794,
+                                            "productAndAppRegressionRunId": 49961690932,
+                                            "lookupIdsBefore": [
+                                              "listed:96a74609f927382bc12610fc",
+                                              "listed:53ee1b28a1d0d8c0d9adc864",
+                                              "listed:f70e1e15d20ef1f46ee85d13"
+                                            ],
+                                            "lookupIdsAfter": [
+                                              "listed:96a74609f927382bc12610fc",
+                                              "listed:53ee1b28a1d0d8c0d9adc864",
+                                              "listed:f70e1e15d20ef1f46ee85d13"
+                                            ],
+                                            "status": "regression_build_passed_replay_cancelled_before_completion"
+                                          }
+                                        },
+                                        {
+                                          "pr": 1094,
+                                          "head": "20fe14bda162e661bb177f3e3f3bef571bcc6a26",
+                                          "lookupIds": [
+                                            "listed:9c3f7ab3818bb0f10c0969ea"
+                                          ],
+                                          "lookupIdsBefore": [
+                                            "listed:9c3f7ab3818bb0f10c0969ea"
+                                          ],
+                                          "lookupIdsAfter": [
+                                            "listed:9c3f7ab3818bb0f10c0969ea"
+                                          ],
+                                          "status": "ci_in_progress",
+                                          "integratedMain": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+                                          "workflowRunIds": [
+                                            49969965328,
+                                            49969965214,
+                                            49969965234,
+                                            49969965222,
+                                            49969965206,
+                                            49969965223,
+                                            49969965232,
+                                            49969965290
+                                          ],
+                                          "readOnlyReplayRunId": 49969965223
                                         }
                                       ],
                                       "previousBatch": {
-                                        "checkedAt": "2026-12-17T00:46:30.000Z",
-                                        "catalogCommit": "df92a26e4268119988743c680cedabf7015b18bb",
+                                        "checkedAt": "2026-12-17T01:56:36.693Z",
+                                        "catalogCommit": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
                                         "lookupIds": [
-                                          "listed:e03084c1667ab31b2b32d5b6",
-                                          "listed:6f51763e793703577259a336",
-                                          "listed:d21eb8d8b6b46cc9deaffa0c"
+                                          "listed:96a74609f927382bc12610fc",
+                                          "listed:53ee1b28a1d0d8c0d9adc864",
+                                          "listed:f70e1e15d20ef1f46ee85d13"
                                         ],
                                         "newlyVerifiedSourceIds": [
-                                          "listed:e03084c1667ab31b2b32d5b6",
-                                          "listed:6f51763e793703577259a336",
-                                          "listed:d21eb8d8b6b46cc9deaffa0c"
+                                          "listed:96a74609f927382bc12610fc",
+                                          "listed:53ee1b28a1d0d8c0d9adc864",
+                                          "listed:f70e1e15d20ef1f46ee85d13"
                                         ],
                                         "newHolds": [],
                                         "revalidatedHolds": [],
                                         "reusedExistingVerifiedEvidence": [],
-                                        "newlyMergedFormulaIds": [],
+                                        "newlyMergedFormulaIds": [
+                                          "listed:4f26dfd3b33ba8b64c3a4f07",
+                                          "listed:7665f0a43ad06779f3766393",
+                                          "listed:ea2c80513ba7be45f3316853",
+                                          "listed:cd6016a0a638abe866a6ee83",
+                                          "listed:77ea9bfb9f41f9efec8b17a0"
+                                        ],
                                         "counts": {
                                           "newlyVerifiedSources": 3,
                                           "newHolds": 0,
                                           "revalidatedHolds": 0,
                                           "reused": 0,
-                                          "newlyMerged": 0,
-                                          "pendingInMain": 8161
+                                          "newlyMerged": 5,
+                                          "pendingInMain": 8156
                                         },
                                         "nextLookupIds": [
-                                          "listed:96a74609f927382bc12610fc",
-                                          "listed:53ee1b28a1d0d8c0d9adc864",
-                                          "listed:f70e1e15d20ef1f46ee85d13"
+                                          "listed:7bb14bfac503628db11b6433",
+                                          "listed:9c3f7ab3818bb0f10c0969ea",
+                                          "listed:4c35062be8a77d5f1fa3c0c6"
                                         ],
-                                        "mergeStatus": "formula_pr_ci_in_progress",
+                                        "mergeStatus": "pr_1074_merged_prs_1087_1090_ci_in_progress",
                                         "validation": [
                                           {
                                             "pr": 1074,
@@ -45248,57 +45239,52 @@
                                               "listed:cd6016a0a638abe866a6ee83",
                                               "listed:77ea9bfb9f41f9efec8b17a0"
                                             ],
-                                            "status": "ci_in_progress_main_advanced",
-                                            "integratedMain": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
+                                            "status": "merged_after_full_ci_and_clear_publication_guard",
+                                            "mergeCommit": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
                                             "workflowRunIds": [
-                                              49940574131,
-                                              49940574206,
-                                              49940574193,
-                                              49940574137,
                                               49940574122,
-                                              49940574208,
-                                              49940574118,
-                                              49940574182
-                                            ],
-                                            "readOnlyReplayRunId": 49940574206,
-                                            "productAndAppRegressionRunId": 49940574208,
-                                            "completedSuccessRunIds": [
+                                              49940574131,
                                               49940574182,
                                               49940574137,
                                               49940574193,
-                                              49940574122,
-                                              49940574131,
-                                              49940574118
+                                              49940574118,
+                                              49940574208,
+                                              49940574206
                                             ],
-                                            "latestMain": "df92a26e4268119988743c680cedabf7015b18bb",
+                                            "readOnlyReplayRunId": 49940574206,
+                                            "productAndAppRegressionRunId": 49940574208,
                                             "userRecordsModified": false,
                                             "recommendationEligibilityModified": false
                                           },
                                           {
                                             "pr": 1087,
-                                            "head": "96c4415a96046fa34d74803d3c7102de376548e6",
+                                            "head": "17bb4d1643921f16d51f63e85cb3ca356a744fcd",
                                             "lookupIds": [
                                               "listed:e03084c1667ab31b2b32d5b6",
                                               "listed:6f51763e793703577259a336",
                                               "listed:d21eb8d8b6b46cc9deaffa0c"
                                             ],
-                                            "status": "ci_in_progress",
-                                            "integratedMain": "df92a26e4268119988743c680cedabf7015b18bb",
+                                            "status": "ci_in_progress_after_stale_null_expectation_repair_and_main_sync",
+                                            "integratedMain": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
                                             "workflowRunIds": [
-                                              49944367214,
-                                              49944367148,
-                                              49944367234,
-                                              49944367167,
-                                              49944367385,
-                                              49944367242,
-                                              49944367229,
-                                              49944367166
+                                              49953652368,
+                                              49953652370,
+                                              49953652361,
+                                              49953652412,
+                                              49953652376,
+                                              49953652452,
+                                              49953652379,
+                                              49953652389
                                             ],
-                                            "readOnlyReplayRunId": 49944367385,
-                                            "productAndAppRegressionRunId": 49944367229,
+                                            "readOnlyReplayRunId": 49953652370,
+                                            "productAndAppRegressionRunId": 49953652361,
                                             "completedSuccessRunIds": [
-                                              49944367234,
-                                              49944367166
+                                              49953652368,
+                                              49953652412,
+                                              49953652376,
+                                              49953652452,
+                                              49953652379,
+                                              49953652389
                                             ],
                                             "lookupIdsBefore": [
                                               "listed:e03084c1667ab31b2b32d5b6",
@@ -45312,43 +45298,77 @@
                                             ],
                                             "userRecordsModified": false,
                                             "recommendationEligibilityModified": false
+                                          },
+                                          {
+                                            "pr": 1090,
+                                            "head": "322103bfb215807ef72400770f050e4ddb80909c",
+                                            "lookupIds": [
+                                              "listed:96a74609f927382bc12610fc",
+                                              "listed:53ee1b28a1d0d8c0d9adc864",
+                                              "listed:f70e1e15d20ef1f46ee85d13"
+                                            ],
+                                            "status": "ci_in_progress_after_source_role_fix_and_main_sync",
+                                            "integratedMain": "70c1b2b859cd83cb7d1a95db3d9baa2b9e185eae",
+                                            "previousHead": "c561fd3d7ff5ff74497e49163795f5347fa8f7c9",
+                                            "previousReadOnlyReplayRunId": 49953195783,
+                                            "previousFailure": "이자녹스 공식 제품 식별 URL과 LG 직영 전체 전성분 URL의 역할이 분리되지 않아 officialUrl 변경으로 재검수 대기 판정",
+                                            "workflowRunIds": [
+                                              49954759120,
+                                              49954759088,
+                                              49954759131,
+                                              49954759126,
+                                              49954759181,
+                                              49954759083,
+                                              49954759210,
+                                              49954759146
+                                            ],
+                                            "readOnlyReplayRunId": 49954759126,
+                                            "productAndAppRegressionRunId": 49954759088,
+                                            "lookupIdsBefore": [
+                                              "listed:96a74609f927382bc12610fc",
+                                              "listed:53ee1b28a1d0d8c0d9adc864",
+                                              "listed:f70e1e15d20ef1f46ee85d13"
+                                            ],
+                                            "lookupIdsAfter": [
+                                              "listed:96a74609f927382bc12610fc",
+                                              "listed:53ee1b28a1d0d8c0d9adc864",
+                                              "listed:f70e1e15d20ef1f46ee85d13"
+                                            ],
+                                            "userRecordsModified": false,
+                                            "recommendationEligibilityModified": false
                                           }
                                         ],
                                         "previousBatch": {
-                                          "checkedAt": "2026-12-17T00:24:30.733Z",
-                                          "catalogCommit": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
+                                          "checkedAt": "2026-12-17T00:46:30.000Z",
+                                          "catalogCommit": "df92a26e4268119988743c680cedabf7015b18bb",
                                           "lookupIds": [
-                                            "listed:4f26dfd3b33ba8b64c3a4f07",
-                                            "listed:7665f0a43ad06779f3766393",
-                                            "listed:ea2c80513ba7be45f3316853",
-                                            "listed:cd6016a0a638abe866a6ee83",
-                                            "listed:77ea9bfb9f41f9efec8b17a0"
-                                          ],
-                                          "newlyVerifiedSourceIds": [],
-                                          "newHolds": [],
-                                          "revalidatedHolds": [],
-                                          "reusedExistingVerifiedEvidence": [
-                                            "listed:4f26dfd3b33ba8b64c3a4f07",
-                                            "listed:7665f0a43ad06779f3766393",
-                                            "listed:ea2c80513ba7be45f3316853",
-                                            "listed:cd6016a0a638abe866a6ee83",
-                                            "listed:77ea9bfb9f41f9efec8b17a0"
-                                          ],
-                                          "newlyMergedFormulaIds": [],
-                                          "counts": {
-                                            "newlyVerifiedSources": 0,
-                                            "newHolds": 0,
-                                            "revalidatedHolds": 0,
-                                            "reused": 5,
-                                            "newlyMerged": 0,
-                                            "pendingInMain": 8157
-                                          },
-                                          "nextLookupIds": [
                                             "listed:e03084c1667ab31b2b32d5b6",
                                             "listed:6f51763e793703577259a336",
                                             "listed:d21eb8d8b6b46cc9deaffa0c"
                                           ],
-                                          "mergeStatus": "consolidated_pr_ci_in_progress",
+                                          "newlyVerifiedSourceIds": [
+                                            "listed:e03084c1667ab31b2b32d5b6",
+                                            "listed:6f51763e793703577259a336",
+                                            "listed:d21eb8d8b6b46cc9deaffa0c"
+                                          ],
+                                          "newHolds": [],
+                                          "revalidatedHolds": [],
+                                          "reusedExistingVerifiedEvidence": [],
+                                          "newlyMergedFormulaIds": [],
+                                          "counts": {
+                                            "newlyVerifiedSources": 3,
+                                            "newHolds": 0,
+                                            "revalidatedHolds": 0,
+                                            "reused": 0,
+                                            "newlyMerged": 0,
+                                            "pendingInMain": 8161
+                                          },
+                                          "nextLookupIds": [
+                                            "listed:96a74609f927382bc12610fc",
+                                            "listed:53ee1b28a1d0d8c0d9adc864",
+                                            "listed:f70e1e15d20ef1f46ee85d13"
+                                          ],
+                                          "mergeStatus": "formula_pr_ci_in_progress",
                                           "validation": [
                                             {
                                               "pr": 1074,
@@ -45360,7 +45380,7 @@
                                                 "listed:cd6016a0a638abe866a6ee83",
                                                 "listed:77ea9bfb9f41f9efec8b17a0"
                                               ],
-                                              "status": "ci_in_progress",
+                                              "status": "ci_in_progress_main_advanced",
                                               "integratedMain": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
                                               "workflowRunIds": [
                                                 49940574131,
@@ -45382,66 +45402,76 @@
                                                 49940574131,
                                                 49940574118
                                               ],
-                                              "supersedes": [
-                                                {
-                                                  "pr": 1074,
-                                                  "head": "b2717ced2cce00567c1601bab990c99aeff0f2a6",
-                                                  "result": "superseded_after_cancelled_replay_and_latest_main_conflict"
-                                                },
-                                                {
-                                                  "pr": 1078,
-                                                  "head": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
-                                                  "result": "superseded_by_pr_1074_consolidation"
-                                                },
-                                                {
-                                                  "pr": 1081,
-                                                  "head": "270c1ee4965b406eafb03abddc246215aad67dc3",
-                                                  "result": "superseded_by_pr_1074_consolidation"
-                                                }
+                                              "latestMain": "df92a26e4268119988743c680cedabf7015b18bb",
+                                              "userRecordsModified": false,
+                                              "recommendationEligibilityModified": false
+                                            },
+                                            {
+                                              "pr": 1087,
+                                              "head": "96c4415a96046fa34d74803d3c7102de376548e6",
+                                              "lookupIds": [
+                                                "listed:e03084c1667ab31b2b32d5b6",
+                                                "listed:6f51763e793703577259a336",
+                                                "listed:d21eb8d8b6b46cc9deaffa0c"
+                                              ],
+                                              "status": "ci_in_progress",
+                                              "integratedMain": "df92a26e4268119988743c680cedabf7015b18bb",
+                                              "workflowRunIds": [
+                                                49944367214,
+                                                49944367148,
+                                                49944367234,
+                                                49944367167,
+                                                49944367385,
+                                                49944367242,
+                                                49944367229,
+                                                49944367166
+                                              ],
+                                              "readOnlyReplayRunId": 49944367385,
+                                              "productAndAppRegressionRunId": 49944367229,
+                                              "completedSuccessRunIds": [
+                                                49944367234,
+                                                49944367166
                                               ],
                                               "lookupIdsBefore": [
-                                                "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                "listed:7665f0a43ad06779f3766393",
-                                                "listed:ea2c80513ba7be45f3316853",
-                                                "listed:cd6016a0a638abe866a6ee83",
-                                                "listed:77ea9bfb9f41f9efec8b17a0"
+                                                "listed:e03084c1667ab31b2b32d5b6",
+                                                "listed:6f51763e793703577259a336",
+                                                "listed:d21eb8d8b6b46cc9deaffa0c"
                                               ],
                                               "lookupIdsAfter": [
-                                                "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                "listed:7665f0a43ad06779f3766393",
-                                                "listed:ea2c80513ba7be45f3316853",
-                                                "listed:cd6016a0a638abe866a6ee83",
-                                                "listed:77ea9bfb9f41f9efec8b17a0"
+                                                "listed:e03084c1667ab31b2b32d5b6",
+                                                "listed:6f51763e793703577259a336",
+                                                "listed:d21eb8d8b6b46cc9deaffa0c"
                                               ],
                                               "userRecordsModified": false,
                                               "recommendationEligibilityModified": false
                                             }
                                           ],
                                           "previousBatch": {
-                                            "checkedAt": "2026-12-16T22:43:27.000Z",
-                                            "catalogCommit": "7cde35ade2d653799c16a5987668edf3be944143",
+                                            "checkedAt": "2026-12-17T00:24:30.733Z",
+                                            "catalogCommit": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
                                             "lookupIds": [
-                                              "listed:4786623f0968a0d995df7522",
-                                              "listed:ba01cc6ad777c01d6348e4fd",
-                                              "listed:08c28606d24e7eff12c4becc",
+                                              "listed:4f26dfd3b33ba8b64c3a4f07",
+                                              "listed:7665f0a43ad06779f3766393",
+                                              "listed:ea2c80513ba7be45f3316853",
+                                              "listed:cd6016a0a638abe866a6ee83",
                                               "listed:77ea9bfb9f41f9efec8b17a0"
                                             ],
-                                            "newlyVerifiedSourceIds": [
-                                              "listed:77ea9bfb9f41f9efec8b17a0"
-                                            ],
-                                            "newHolds": [
-                                              "listed:4786623f0968a0d995df7522",
-                                              "listed:ba01cc6ad777c01d6348e4fd",
-                                              "listed:08c28606d24e7eff12c4becc"
-                                            ],
+                                            "newlyVerifiedSourceIds": [],
+                                            "newHolds": [],
                                             "revalidatedHolds": [],
-                                            "reusedExistingVerifiedEvidence": [],
+                                            "reusedExistingVerifiedEvidence": [
+                                              "listed:4f26dfd3b33ba8b64c3a4f07",
+                                              "listed:7665f0a43ad06779f3766393",
+                                              "listed:ea2c80513ba7be45f3316853",
+                                              "listed:cd6016a0a638abe866a6ee83",
+                                              "listed:77ea9bfb9f41f9efec8b17a0"
+                                            ],
                                             "newlyMergedFormulaIds": [],
                                             "counts": {
-                                              "newlyVerifiedSources": 1,
-                                              "newHolds": 3,
+                                              "newlyVerifiedSources": 0,
+                                              "newHolds": 0,
                                               "revalidatedHolds": 0,
-                                              "reused": 0,
+                                              "reused": 5,
                                               "newlyMerged": 0,
                                               "pendingInMain": 8157
                                             },
@@ -45450,151 +45480,255 @@
                                               "listed:6f51763e793703577259a336",
                                               "listed:d21eb8d8b6b46cc9deaffa0c"
                                             ],
-                                            "mergeStatus": "formula_prs_ci_pending",
+                                            "mergeStatus": "consolidated_pr_ci_in_progress",
                                             "validation": [
                                               {
                                                 "pr": 1074,
-                                                "head": "0cf5359c5b83b812f57d0016e0d15624b093da90",
+                                                "head": "6174ad1285ff0b831f704443d9fd2438c5611bc7",
                                                 "lookupIds": [
                                                   "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                  "listed:7665f0a43ad06779f3766393"
+                                                  "listed:7665f0a43ad06779f3766393",
+                                                  "listed:ea2c80513ba7be45f3316853",
+                                                  "listed:cd6016a0a638abe866a6ee83",
+                                                  "listed:77ea9bfb9f41f9efec8b17a0"
                                                 ],
-                                                "status": "ci_pending",
-                                                "previousAttempt": {
+                                                "status": "ci_in_progress",
+                                                "integratedMain": "c2f992c3a20fa6e9451d2a9f4c52c858383c931b",
+                                                "workflowRunIds": [
+                                                  49940574131,
+                                                  49940574206,
+                                                  49940574193,
+                                                  49940574137,
+                                                  49940574122,
+                                                  49940574208,
+                                                  49940574118,
+                                                  49940574182
+                                                ],
+                                                "readOnlyReplayRunId": 49940574206,
+                                                "productAndAppRegressionRunId": 49940574208,
+                                                "completedSuccessRunIds": [
+                                                  49940574182,
+                                                  49940574137,
+                                                  49940574193,
+                                                  49940574122,
+                                                  49940574131,
+                                                  49940574118
+                                                ],
+                                                "supersedes": [
+                                                  {
+                                                    "pr": 1074,
+                                                    "head": "b2717ced2cce00567c1601bab990c99aeff0f2a6",
+                                                    "result": "superseded_after_cancelled_replay_and_latest_main_conflict"
+                                                  },
+                                                  {
+                                                    "pr": 1078,
+                                                    "head": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
+                                                    "result": "superseded_by_pr_1074_consolidation"
+                                                  },
+                                                  {
+                                                    "pr": 1081,
+                                                    "head": "270c1ee4965b406eafb03abddc246215aad67dc3",
+                                                    "result": "superseded_by_pr_1074_consolidation"
+                                                  }
+                                                ],
+                                                "lookupIdsBefore": [
+                                                  "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                  "listed:7665f0a43ad06779f3766393",
+                                                  "listed:ea2c80513ba7be45f3316853",
+                                                  "listed:cd6016a0a638abe866a6ee83",
+                                                  "listed:77ea9bfb9f41f9efec8b17a0"
+                                                ],
+                                                "lookupIdsAfter": [
+                                                  "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                  "listed:7665f0a43ad06779f3766393",
+                                                  "listed:ea2c80513ba7be45f3316853",
+                                                  "listed:cd6016a0a638abe866a6ee83",
+                                                  "listed:77ea9bfb9f41f9efec8b17a0"
+                                                ],
+                                                "userRecordsModified": false,
+                                                "recommendationEligibilityModified": false
+                                              }
+                                            ],
+                                            "previousBatch": {
+                                              "checkedAt": "2026-12-16T22:43:27.000Z",
+                                              "catalogCommit": "7cde35ade2d653799c16a5987668edf3be944143",
+                                              "lookupIds": [
+                                                "listed:4786623f0968a0d995df7522",
+                                                "listed:ba01cc6ad777c01d6348e4fd",
+                                                "listed:08c28606d24e7eff12c4becc",
+                                                "listed:77ea9bfb9f41f9efec8b17a0"
+                                              ],
+                                              "newlyVerifiedSourceIds": [
+                                                "listed:77ea9bfb9f41f9efec8b17a0"
+                                              ],
+                                              "newHolds": [
+                                                "listed:4786623f0968a0d995df7522",
+                                                "listed:ba01cc6ad777c01d6348e4fd",
+                                                "listed:08c28606d24e7eff12c4becc"
+                                              ],
+                                              "revalidatedHolds": [],
+                                              "reusedExistingVerifiedEvidence": [],
+                                              "newlyMergedFormulaIds": [],
+                                              "counts": {
+                                                "newlyVerifiedSources": 1,
+                                                "newHolds": 3,
+                                                "revalidatedHolds": 0,
+                                                "reused": 0,
+                                                "newlyMerged": 0,
+                                                "pendingInMain": 8157
+                                              },
+                                              "nextLookupIds": [
+                                                "listed:e03084c1667ab31b2b32d5b6",
+                                                "listed:6f51763e793703577259a336",
+                                                "listed:d21eb8d8b6b46cc9deaffa0c"
+                                              ],
+                                              "mergeStatus": "formula_prs_ci_pending",
+                                              "validation": [
+                                                {
                                                   "pr": 1074,
-                                                  "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+                                                  "head": "0cf5359c5b83b812f57d0016e0d15624b093da90",
                                                   "lookupIds": [
                                                     "listed:4f26dfd3b33ba8b64c3a4f07",
                                                     "listed:7665f0a43ad06779f3766393"
                                                   ],
-                                                  "status": "superseded_replay_cancelled",
-                                                  "readOnlyReplayRunId": 49889345573,
-                                                  "productAndAppRegressionRunId": 49889345784,
-                                                  "regressionRunId": 49889345784,
-                                                  "lookupIdsBefore": [
-                                                    "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                    "listed:7665f0a43ad06779f3766393"
+                                                  "status": "ci_pending",
+                                                  "previousAttempt": {
+                                                    "pr": 1074,
+                                                    "head": "b9c91378d8149db55c8e1eb000c068cae91c2d55",
+                                                    "lookupIds": [
+                                                      "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                      "listed:7665f0a43ad06779f3766393"
+                                                    ],
+                                                    "status": "superseded_replay_cancelled",
+                                                    "readOnlyReplayRunId": 49889345573,
+                                                    "productAndAppRegressionRunId": 49889345784,
+                                                    "regressionRunId": 49889345784,
+                                                    "lookupIdsBefore": [
+                                                      "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                      "listed:7665f0a43ad06779f3766393"
+                                                    ],
+                                                    "lookupIdsAfter": [
+                                                      "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                      "listed:7665f0a43ad06779f3766393"
+                                                    ]
+                                                  },
+                                                  "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+                                                  "priorAttempts": [
+                                                    {
+                                                      "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
+                                                      "lookupIdsBefore": [
+                                                        "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                        "listed:7665f0a43ad06779f3766393"
+                                                      ],
+                                                      "lookupIdsAfter": [
+                                                        "listed:4f26dfd3b33ba8b64c3a4f07",
+                                                        "listed:7665f0a43ad06779f3766393"
+                                                      ],
+                                                      "workflowRunIds": [
+                                                        49911491174,
+                                                        49911491187,
+                                                        49911491049,
+                                                        49911491093,
+                                                        49911491108,
+                                                        49911491159,
+                                                        49911491040,
+                                                        49911491087
+                                                      ],
+                                                      "readOnlyReplayRunId": 49911491174,
+                                                      "productAndAppRegressionRunId": 49911491093,
+                                                      "result": "success_before_latest_main_sync"
+                                                    }
                                                   ],
-                                                  "lookupIdsAfter": [
-                                                    "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                    "listed:7665f0a43ad06779f3766393"
-                                                  ]
+                                                  "workflowRunIds": [
+                                                    49923704768,
+                                                    49923704771,
+                                                    49923704746,
+                                                    49923704734,
+                                                    49923704977,
+                                                    49923704811,
+                                                    49923704938,
+                                                    49923704784
+                                                  ],
+                                                  "readOnlyReplayRunId": 49923704768,
+                                                  "productAndAppRegressionRunId": 49923704977
                                                 },
-                                                "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
-                                                "priorAttempts": [
-                                                  {
-                                                    "head": "159d6558792c8ce4e2d9845f2b772c86678820a0",
-                                                    "lookupIdsBefore": [
-                                                      "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                      "listed:7665f0a43ad06779f3766393"
-                                                    ],
-                                                    "lookupIdsAfter": [
-                                                      "listed:4f26dfd3b33ba8b64c3a4f07",
-                                                      "listed:7665f0a43ad06779f3766393"
-                                                    ],
-                                                    "workflowRunIds": [
-                                                      49911491174,
-                                                      49911491187,
-                                                      49911491049,
-                                                      49911491093,
-                                                      49911491108,
-                                                      49911491159,
-                                                      49911491040,
-                                                      49911491087
-                                                    ],
-                                                    "readOnlyReplayRunId": 49911491174,
-                                                    "productAndAppRegressionRunId": 49911491093,
-                                                    "result": "success_before_latest_main_sync"
-                                                  }
-                                                ],
-                                                "workflowRunIds": [
-                                                  49923704768,
-                                                  49923704771,
-                                                  49923704746,
-                                                  49923704734,
-                                                  49923704977,
-                                                  49923704811,
-                                                  49923704938,
-                                                  49923704784
-                                                ],
-                                                "readOnlyReplayRunId": 49923704768,
-                                                "productAndAppRegressionRunId": 49923704977
-                                              },
-                                              {
-                                                "pr": 1078,
-                                                "head": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
-                                                "lookupIds": [
-                                                  "listed:ea2c80513ba7be45f3316853",
-                                                  "listed:cd6016a0a638abe866a6ee83"
-                                                ],
-                                                "status": "ci_pending",
-                                                "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
-                                                "priorAttempts": [
-                                                  {
-                                                    "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
-                                                    "lookupIdsBefore": [
-                                                      "listed:ea2c80513ba7be45f3316853",
-                                                      "listed:cd6016a0a638abe866a6ee83"
-                                                    ],
-                                                    "lookupIdsAfter": [
-                                                      "listed:ea2c80513ba7be45f3316853",
-                                                      "listed:cd6016a0a638abe866a6ee83"
-                                                    ],
-                                                    "workflowRunIds": [
-                                                      49912124185,
-                                                      49912124251,
-                                                      49912124181,
-                                                      49912124241,
-                                                      49912124409,
-                                                      49912124260,
-                                                      49912124245,
-                                                      49912124262
-                                                    ],
-                                                    "readOnlyReplayRunId": 49912124185,
-                                                    "productAndAppRegressionRunId": 49912124181,
-                                                    "result": "existing_oazo_lookup_expected_null_for_two_new_verified_records",
-                                                    "failedJobs": [
-                                                      153827877438,
-                                                      153827876728
-                                                    ],
-                                                    "failedTest": "src/utils/oazoDomesticLookup.test.js:29"
-                                                  }
-                                                ],
-                                                "workflowRunIds": [
-                                                  49923716815,
-                                                  49923716808,
-                                                  49923716852,
-                                                  49923716960,
-                                                  49923716959,
-                                                  49923716927,
-                                                  49923716866,
-                                                  49923716963
-                                                ],
-                                                "readOnlyReplayRunId": 49923716960,
-                                                "productAndAppRegressionRunId": 49923716959
-                                              },
-                                              {
-                                                "pr": 1081,
-                                                "head": "270c1ee4965b406eafb03abddc246215aad67dc3",
-                                                "lookupIds": [
-                                                  "listed:77ea9bfb9f41f9efec8b17a0"
-                                                ],
-                                                "status": "ci_pending",
-                                                "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
-                                                "workflowRunIds": [
-                                                  49923841927,
-                                                  49923841936,
-                                                  49923841943,
-                                                  49923841855,
-                                                  49923841827,
-                                                  49923841878,
-                                                  49923841858,
-                                                  49923841803
-                                                ],
-                                                "readOnlyReplayRunId": 49923841943,
-                                                "productAndAppRegressionRunId": 49923841878
-                                              }
-                                            ],
+                                                {
+                                                  "pr": 1078,
+                                                  "head": "c8aff5620f3eeed7c2f9e32983cb4244b4b59367",
+                                                  "lookupIds": [
+                                                    "listed:ea2c80513ba7be45f3316853",
+                                                    "listed:cd6016a0a638abe866a6ee83"
+                                                  ],
+                                                  "status": "ci_pending",
+                                                  "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+                                                  "priorAttempts": [
+                                                    {
+                                                      "head": "da1fab6c9fc216f122a0b6ece79e40e640aa276f",
+                                                      "lookupIdsBefore": [
+                                                        "listed:ea2c80513ba7be45f3316853",
+                                                        "listed:cd6016a0a638abe866a6ee83"
+                                                      ],
+                                                      "lookupIdsAfter": [
+                                                        "listed:ea2c80513ba7be45f3316853",
+                                                        "listed:cd6016a0a638abe866a6ee83"
+                                                      ],
+                                                      "workflowRunIds": [
+                                                        49912124185,
+                                                        49912124251,
+                                                        49912124181,
+                                                        49912124241,
+                                                        49912124409,
+                                                        49912124260,
+                                                        49912124245,
+                                                        49912124262
+                                                      ],
+                                                      "readOnlyReplayRunId": 49912124185,
+                                                      "productAndAppRegressionRunId": 49912124181,
+                                                      "result": "existing_oazo_lookup_expected_null_for_two_new_verified_records",
+                                                      "failedJobs": [
+                                                        153827877438,
+                                                        153827876728
+                                                      ],
+                                                      "failedTest": "src/utils/oazoDomesticLookup.test.js:29"
+                                                    }
+                                                  ],
+                                                  "workflowRunIds": [
+                                                    49923716815,
+                                                    49923716808,
+                                                    49923716852,
+                                                    49923716960,
+                                                    49923716959,
+                                                    49923716927,
+                                                    49923716866,
+                                                    49923716963
+                                                  ],
+                                                  "readOnlyReplayRunId": 49923716960,
+                                                  "productAndAppRegressionRunId": 49923716959
+                                                },
+                                                {
+                                                  "pr": 1081,
+                                                  "head": "270c1ee4965b406eafb03abddc246215aad67dc3",
+                                                  "lookupIds": [
+                                                    "listed:77ea9bfb9f41f9efec8b17a0"
+                                                  ],
+                                                  "status": "ci_pending",
+                                                  "integratedMain": "7cde35ade2d653799c16a5987668edf3be944143",
+                                                  "workflowRunIds": [
+                                                    49923841927,
+                                                    49923841936,
+                                                    49923841943,
+                                                    49923841855,
+                                                    49923841827,
+                                                    49923841878,
+                                                    49923841858,
+                                                    49923841803
+                                                  ],
+                                                  "readOnlyReplayRunId": 49923841943,
+                                                  "productAndAppRegressionRunId": 49923841878
+                                                }
+                                              ],
+                                              "productionDeploymentRequested": false
+                                            },
                                             "productionDeploymentRequested": false
                                           },
                                           "productionDeploymentRequested": false
@@ -45608,11 +45742,11 @@
                                   "productionDeploymentRequested": false
                                 },
                                 "productionDeploymentRequested": false
-                              },
-                              "productionDeploymentRequested": false
+                              }
                             }
                           }
-                        }
+                        },
+                        "productionDeploymentRequested": false
                       },
                       "productionDeploymentRequested": false
                     },
@@ -45621,17 +45755,16 @@
                   "productionDeploymentRequested": false
                 },
                 "productionDeploymentRequested": false
-              },
-              "productionDeploymentRequested": false
-            }
+              }
+            },
+            "productionDeploymentRequested": false
           },
           "productionDeploymentRequested": false
         },
         "productionDeploymentRequested": false
       },
       "productionDeploymentRequested": false
-    },
-    "productionDeploymentRequested": false
+    }
   },
   "mergeCommit": "209bf68c19590330fcc847cbd2eac5541f9ea666",
   "countMethod": "기존 검색 대상 집계에 이번 PR #1070의 검수 연결 순증 3건(세안제 2, 세럼 1)을 적용하고, 최신 main의 verifiedRoutineFormulas.json 직접 레코드 494개를 별도 확인.",
@@ -56433,41 +56566,36 @@
     {
       "pr": 1135,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1135",
-      "head": "d12a76a265aa01e9cdb2ba9093d2f4086f6309ff",
+      "head": "e97287161f074ff9bb671dbcbba9d163cfa88618",
       "lookupIds": [
         "lookup:anua:494"
       ],
-      "status": "ci_pending",
+      "status": "six_checks_success_two_long_checks_in_progress",
       "productionDeploymentRequested": false
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "lookup:anua:466",
-      "lookup:anua:468",
-      "lookup:anua:494"
+      "lookup:anua:599",
+      "lookup:aplb:264",
+      "lookup:aplb:290"
     ],
     "priorityRecheckLookupIds": [],
     "sourceFindings": [
-      "아누아 SKU 466 PDRN 히알루론산 수분 캡슐 미스트 100ml는 현행 공식 고시에 ‘1,2-산다이올’과 ‘스 트렙토코쿠스테르모필루스발효물’ 전사 오류가 남아 정정 고시 또는 동일 국내 라벨 대조가 필요.",
-      "아누아 SKU 468 나이아신아마이드 TXA 브라이트닝 부스터 토너 250ml는 현행 공식 고시에 ‘1,2-산다이올’ 오기가 남아 보류 후보.",
-      "아누아 SKU 494 어성초 77 B3징크 수딩 크림 80ml는 현행 공식몰에서 1,2-헥산다이올 포함 전체 고시가 확인돼 다음 회차 우선 검수 후보."
+      "아누아 538은 현행 공식 80ml·코스맥스/더파운더즈·65성분이 과거 검수 해시와 동일해 재사용 가능.",
+      "아누아 검색 ID 586·587은 현행 공식 SKU 596의 30ml·100ml 옵션과 연결 관계가 불명확해 제품 ID 교정 전 전성분 연결 금지.",
+      "제나벨 핑크 클라우드 클렌징 폼 SKU 108은 현행 공식 28성분을 확인. SSG 사용기한 2025-10-10 고시는 25성분 구 처방으로 분리."
     ],
     "brandHandoffSnapshot": {
-      "checkedAt": "2026-12-17T11:41:38.000Z",
-      "brandLedgerSha": "8d4cf8e75c6faef0c10d99c19e166631fd407377",
-      "identifiedInMain": 79,
-      "addedToQueue": 13,
-      "notInMain": 8,
-      "unmatchedLookupIds": [
-        "listed:5a731032566de6b26f90d351",
-        "listed:1f16856447f494d24e777dee",
-        "listed:94d855edfd57188d34ff0220",
-        "listed:4eb1ba966f8753b5b7c151a3",
-        "listed:ddaca28a1fa0d54a474b4255",
-        "listed:471a0742c25b71aa08a8f1e7",
-        "listed:8fb0668f37c511d9ea4f3cd3",
+      "checkedAt": "2026-12-20T10:50:52.088Z",
+      "brandLedgerSource": "dearsince/registered-brand-coverage",
+      "newlyMatched": [
         "listed:bcbf63e25ab14e1d458fa21a"
+      ],
+      "deduplicatedExisting": [
+        "listed:5ac4eed8de92c29b2be05ef4",
+        "listed:a47361f8ada5a8000da89e5c",
+        "listed:b3511eb38293f19b86407ee4"
       ]
     }
   },
