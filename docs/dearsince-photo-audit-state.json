@@ -24553,5 +24553,79 @@
       "Four existing Derma Factory candidates (listed:22640810b282f82d13a54082, listed:4388ce68ef9ece49240a6041, listed:76bbcf9e17bcc4576edeab27, listed:af3f2a9972936f7d5e5a347b) are retained; official page title and image-link basename/version match; direct visual preview unavailable, no repeated collector decoding or new flags. Browser context unavailable.",
       "No main, product ID, recommendation logic, schedule or deployment changes."
     ]
+  },
+  "photoReferenceResearch20261220_10_vt": {
+    "checkedAt": "2026-12-20",
+    "mainObserved": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
+    "collectionRun": 50563373279,
+    "checkpointBlob": "797fe7a74e469f42d28261bd6f130b16d555a194",
+    "collection": {
+      "effectiveRows": 8827,
+      "missingImageReference": 3970,
+      "missingWithoutRegisteredSource": 3482,
+      "checkpointTotal": 3755,
+      "checkpointReviewRequired": 389,
+      "checkpointTechnicalHold": 149,
+      "checkpointAuditOnly": 3217,
+      "combinedPublicationReviewCandidates": 456,
+      "unreviewedCandidates": 331,
+      "dryRunReady": 0,
+      "attempted": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "reusedReviewedCatalogSourceCount": 0,
+      "sourceDiscoveryPlanRows": 10,
+      "sourceResearchActions": {
+        "find_exact_product_source": 2019,
+        "find_independent_alternative_source": 234,
+        "clarify_product_offer_before_photo": 869,
+        "identify_brand_and_product": 360
+      },
+      "collect": "success",
+      "persist": "success"
+    },
+    "records": [
+      {
+        "id": "listed:2c233831df28e5aa5b7cb203",
+        "name": "VT 피디알엔 글로우 앰플 미스트 100ml",
+        "sourceType": "retailer_reference_only",
+        "sourcePage": "https://www.kurly.com/goods/1001095589",
+        "referenceUrls": [
+          "https://global.oliveyoung.com/product/detail?dataSource=facemist&prdtNo=GA251235961"
+        ],
+        "identityEvidence": "Domestic Kurly lists VT mist 100mL; Global Olive Young distinguishes single 100ml from gift set. No confirmed exact domestic packaging or new image.",
+        "priorReference": "photoReferenceResearch20261216_04",
+        "rightsStatus": "unverified",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find permitted standalone image; do not repeat prior Olive Young images."
+      },
+      {
+        "id": "listed:99eefd5f35e5bc35eae3180f",
+        "name": "VT 피디알엔 에센스 100 30ml",
+        "sourceType": "official_reference_only",
+        "officialPage": "https://vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1038",
+        "sourcePage": "https://globalvt-cosmetics.com/products/pdrn-essence-100",
+        "identityEvidence": "Korean notice 30 mL, official product code VTPD40193; global official page 30ml. No packaging comparison or image binary review.",
+        "rightsStatus": "explicit_reuse_restriction",
+        "rightsEvidence": {
+          "url": "https://globalvt-cosmetics.com/policies/terms-of-service",
+          "article": "22(2)"
+        },
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "nextAction": "Find independently permitted Korean product image."
+      }
+    ],
+    "duplicatesExcluded": [
+      "lookup:vt:1914",
+      "listed:10be02daf5b129a074122",
+      "listed:3c1151c5175161045d57dc4e"
+    ],
+    "newMetadataReferences": 2,
+    "newDirectImageReviews": 0,
+    "newCollectionCandidates": 0,
+    "newApprovals": 0,
+    "newPublications": 0,
+    "diagnostic": "Legacy ledger records have officialPages and images[].url/linkedUrl fields but source_research_queue did not index them. Actual 2026-12-16 records for two VT products appeared as fresh research with empty previousReferenceUrls in run 50563373279. Targeted fix and regression test included; no access or publication gate changes. Existing photos and checkpoint unchanged; no live browser verification."
   }
 }

@@ -568,6 +568,24 @@ class SourceResearchQueueTests(unittest.TestCase):
             self.assertFalse(row['collectionAuthorized'])
             self.assertFalse(row['publicationAllowed'])
 
+    def test_reuses_plural_pages_and_image_links_from_legacy_product_records(self):
+        p={**P,'category':'serum','listingUrl':'https://retailer.example/product/42'}
+        other={**p,'id':'listed:unrelated'}
+        image='https://images.example/one.jpg'
+        linked='https://images.example/one-original.jpg'
+        foreign='https://images.example/unrelated.jpg'
+        prior={'round':{'records':[{'id':p['id'],'officialPages':[U],
+               'images':[{'url':image,'linkedUrl':linked},{'id':other['id'],'url':foreign}],
+               'unrelated':{'url':'https://example.org/irrelevant'}}]}}
+        rows={r['id']:r for r in source_research_queue([p,other],{}, {},set(),{},prior)['rows']}
+        self.assertEqual(rows[p['id']]['previousReferenceUrls'],sorted([U,image,linked]))
+        self.assertEqual(rows[p['id']]['action'],'find_independent_alternative_source')
+        self.assertEqual(rows[other['id']]['previousReferenceUrls'],[])
+        self.assertEqual(rows[other['id']]['action'],'find_exact_product_source')
+        for row in rows.values():
+            self.assertFalse(row['collectionAuthorized'])
+            self.assertFalse(row['publicationAllowed'])
+
     def test_preserves_restrictions_existing_images_and_batch_limit(self):
         p={**P,'category':'serum','listingUrl':U}
         other={**p,'id':'listed:2','category':'sunscreen'}

@@ -553,10 +553,26 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
                         prior.setdefault(str(pid),set()).add(url)
                 # Legacy and current research records store references under different keys.
                 # Associate only explicit per-product reference fields, not arbitrary nested IDs.
-                for ref in value.get('sourceReferences',[]) or []:
-                    url=ref.get('url') if isinstance(ref,dict) else None
-                    if isinstance(url,str) and url.startswith('https://'):
-                        prior.setdefault(str(pid),set()).add(url)
+                # Legacy records use plural page fields and image objects.
+                # Only associate explicit reference fields within this product's
+                # record; a nested reference with another ID cannot leak across.
+                for field in ('officialPages','sourcePages','referenceUrls','alternativePages',
+                              'images','referenceImages','alternativeImages','sourceReferences'):
+                    entries=value.get(field)
+                    if not isinstance(entries,list): continue
+                    for ref in entries:
+                        if isinstance(ref,str):
+                            urls=[ref]
+                        elif isinstance(ref,dict):
+                            child=ref.get('identity')
+                            ref_id=ref.get('id') or (child.get('id') if isinstance(child,dict) else None)
+                            if ref_id is not None and str(ref_id)!=str(pid): continue
+                            urls=[ref.get(k) for k in ('url','linkedUrl','page','image','sourcePage','referencePage','referenceImage')]
+                        else:
+                            continue
+                        for url in urls:
+                            if isinstance(url,str) and url.startswith('https://'):
+                                prior.setdefault(str(pid),set()).add(url)
                 original=value.get('originalCandidate')
                 if isinstance(original,dict):
                     for field in ('page','image'):
