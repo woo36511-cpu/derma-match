@@ -59,7 +59,7 @@ test('DEC20 serial integration: full remote branch-tip audit before any merge',(
 });
 
 
-test('DEC21 four independent batches: read-only current-main reconciliation and all-branch evidence audit',async()=>{
+test('DEC21 five independent batches: read-only reconciliation, all-branch and open-PR audit',async()=>{
  if(process.env.GITHUB_HEAD_REF!=="qualification/audit-four-pending-batches-20261221")return;
  const {mkdtempSync,rmSync}=await import('node:fs');
  const {tmpdir}=await import('node:os');
@@ -67,14 +67,14 @@ test('DEC21 four independent batches: read-only current-main reconciliation and 
  const git=(args,options={})=>execFileSync('git',args,{encoding:'utf8',maxBuffer:64*1024*1024,...options}).trim();
  const base=git(['rev-parse','refs/remotes/origin/main']);
  // The checked-out evaluator must actually correspond to the base being evaluated.
- assert.deepEqual(git(['diff','--name-only',base,'HEAD']).split('\n').filter(Boolean),['scripts/qualification/serialThreeBatches.test.mjs']);
+ assert.deepEqual(git(['diff','--name-only',base,'HEAD']).split('\n').filter(Boolean),['.github/workflows/serial-three-batches.yml','scripts/qualification/serialThreeBatches.test.mjs']);
  const readAt=(ref,path)=>JSON.parse(git(['show',ref+':'+path]));
  const data=n=>readAt(base,'src/data/'+n+'.json');
- const manifest=[["legacy-four-20261220-2345.json","b899a424c148cd7880ea6c237febdfc9471dce35"],["torriden136-spf-20261221-0150.json","be21ab9d2130deb3b23a42cb0e6f1d25559f70f6"],["mediheal1758-1759-spf-20261221-0250.json","b941277bb86cf8e1c47a36c6ce91c4da05b269be"],["fation980-spf-20261221-0445.json","323d97f9784f189223461c704210ab1940003d18"]];
+ const manifest=[["legacy-four-20261220-2345.json","b899a424c148cd7880ea6c237febdfc9471dce35"],["torriden136-spf-20261221-0150.json","be21ab9d2130deb3b23a42cb0e6f1d25559f70f6"],["mediheal1758-1759-spf-20261221-0250.json","b941277bb86cf8e1c47a36c6ce91c4da05b269be"],["fation980-spf-20261221-0445.json","323d97f9784f189223461c704210ab1940003d18"],["fation979-spf-20261221-0750.json","ae7ede2f4021d60dcaa0ca7138dfca640fd0bdb1"]];
  const batches=manifest.map(([name,ref])=>({name,rows:readAt(ref,'scripts/qualification/evidence-batches/'+name)}));
  const ids=batches.flatMap(b=>Object.keys(b.rows)).sort();
- assert.deepEqual(ids,["lookup:etude:31573","lookup:etude:31585","lookup:etude:31586","lookup:fation:980","lookup:mediheal:1758","lookup:mediheal:1759","lookup:numbuzin:26","lookup:torriden:136"]);
- assert.equal(new Set(ids).size,8);
+ assert.deepEqual(ids,["lookup:etude:31573","lookup:etude:31585","lookup:etude:31586","lookup:fation:979","lookup:fation:980","lookup:mediheal:1758","lookup:mediheal:1759","lookup:numbuzin:26","lookup:torriden:136"]);
+ assert.equal(new Set(ids).size,9);
  const main=data('catalogQualificationEvidence'),formulas=data('verifiedRoutineFormulas'),approvals=data('catalogRecommendationApprovals'),alternate=data('basicCareAlternateEvidence');
  const listings=qualificationListings(data('routineLookupProducts'),data('routineLookupExpansion'),data('retailRoutineLookup'),data('listedFormulaSources'));
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
@@ -103,8 +103,34 @@ test('DEC21 four independent batches: read-only current-main reconciliation and 
   const tree=git(['write-tree'],{env});
   const proposed=git(['commit-tree',tree,'-p',base,'-m','Local ephemeral evidence audit only'],{env});
   const report=auditIndependentEvidenceBranches({base,proposed,expectedIds:ids});
-  console.log('DEC21_FOUR_BATCH_HISTORY_AUDIT '+JSON.stringify(report));
+  console.log('DEC21_FIVE_BATCH_HISTORY_AUDIT '+JSON.stringify(report));
   assert.ok(report.branchTips>0&&report.distinctBlobs>0);assert.deepEqual(report.conflicts,[]);
   assert.equal(git(['ls-remote','--heads','origin','refs/heads/main']).split('\t')[0],base,'Main moved during audit; do not use stale result');
  }finally{rmSync(temp,{recursive:true,force:true});}
+});
+
+test('DEC21 open PR ledger guard: read-only exact changed-file comparison',()=>{
+ if(process.env.GITHUB_HEAD_REF!=='qualification/audit-four-pending-batches-20261221')return;
+ const git=(args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:64*1024*1024}).trim();
+ const repo=process.env.GITHUB_REPOSITORY;
+ assert.ok(repo&&process.env.GH_TOKEN,'Read-only GitHub token required to audit open PRs');
+ const list=()=>JSON.parse(execFileSync('gh',['api','--paginate','--slurp','repos/'+repo+'/pulls?state=open&per_page=100'],{encoding:'utf8',maxBuffer:64*1024*1024})).flat();
+ const first=list();
+ const main=git(['rev-parse','refs/remotes/origin/main']);
+ const files=['src/data/catalogQualificationEvidence.json','src/data/basicCareRecommendationApprovals.json','src/data/catalogRecommendationApprovals.json'];
+ const matches=[];
+ for(const p of first){
+  // Read only Git objects; no branch updates on GitHub. Fetch an exact PR ref locally only if needed.
+  for(const [sha,ref] of [[p.head.sha,'refs/pull/'+p.number+'/head'],[p.base.sha,p.base.sha]]){
+   try{git(['cat-file','-e',sha+'^{commit}']);}catch{git(['fetch','--no-tags','origin',ref]);git(['cat-file','-e',sha+'^{commit}']);}
+  }
+  const base=git(['merge-base',p.base.ref==='main'?main:p.base.sha,p.head.sha]);
+  const touched=git(['diff','--name-only',base,p.head.sha]).split('\n').filter(f=>files.includes(f));
+  if(touched.length)matches.push({number:p.number,head:p.head.sha,base:p.base.ref,files:touched});
+ }
+ const snapshot=rows=>rows.map(p=>[p.number,p.head.sha,p.base.ref]).sort((a,b)=>a[0]-b[0]);
+ const after=list();
+ console.log('DEC21_OPEN_LEDGER_AUDIT '+JSON.stringify({main,checked:first.length,matches,stable:JSON.stringify(snapshot(first))===JSON.stringify(snapshot(after))}));
+ assert.deepEqual(snapshot(first),snapshot(after),'Open PR list/head changed during audit; repeat before shared write');
+ assert.equal(git(['ls-remote','--heads','origin','refs/heads/main']).split('\t')[0],main,'Main moved during open PR audit');
 });
