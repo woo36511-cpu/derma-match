@@ -37,5 +37,6 @@ function targetReview({id,formula:f,hash,evidence:e,now=Date.now()}){
  const bands=targetBands[t.value].filter(b=>b!=='oily'||f.category==='cleanser'||tex?.value==='light');
  return {formulaHash:hash,sourceUrl:t.sourceUrl,checkedAt:t.checkedAt,quote:t.quote,target:t.value,bands,textureBasis:bands.includes('oily')&&f.category!=='cleanser'?{value:tex.value,sourceUrl:tex.sourceUrl,checkedAt:tex.checkedAt,quote:tex.quote}:null};
 }
-function matchingTargetRecord(r,level){const b=band(level);return b!==null&&(Object.values(targetScopeBySlot).includes(r.scope)?r.skinTargetReview?.bands?.includes(b)===true:b==='dry');}
-module.exports={deriveCategoryReview,targetReview,band,targetScopeBySlot,matchingTargetRecord,slotCaution};
+const dailyScopeBySlot={cream:'general_adult_daily_formula_moisturizing',cleanser:'general_adult_daily_formula_rinse_off',toner:'general_adult_daily_formula_toner',serum:'general_adult_daily_formula_serum',sunscreen:'general_adult_daily_formula_sunscreen'};
+function matchingTargetRecord(r,level){const b=band(level);return b!==null&&(Object.values(targetScopeBySlot).includes(r.scope)?r.skinTargetReview?.bands?.includes(b)===true:Object.values(dailyScopeBySlot).includes(r.scope)?r.dailyReview?.version==='daily_basic_minimum_v1':b==='dry');}
+module.exports={deriveCategoryReview,targetReview,band,targetScopeBySlot,dailyScopeBySlot,matchingTargetRecord,slotCaution};

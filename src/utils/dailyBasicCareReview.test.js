@@ -8,6 +8,7 @@ const p={id,name:f.name,brand:"가상",category:f.category,officialUrl:sourceUrl
 const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
 const record=daily.buildRecord({id,listing:p,formula:f,hash:fingerprint(f),now});
+const selectBand=(opts,band)=>selectReviewedBasicCare({...opts,inputs:{...opts.inputs,context:{...opts.inputs.context,level:({dry:3,balanced:5,oily:8})[band],mainConcern:band==='oily'?'oiliness':'none'}},confirmation:{...opts.confirmation,dry:band==='dry'}});
 const options={inputs,confirmation,records:[record],listingData:{products:[p]},formulaData:{[id]:f},evidenceData:{},alternateData:{},strictApprovals:[],fingerprint:async f=>fingerprint(f),resolveProduct:()=>p,catalogProduct:()=>undefined,now};
 test("missing size and directions allow a restricted daily candidate without fabricated scores",async()=>{
  const rows=await selectReviewedBasicCare(options);
@@ -25,8 +26,21 @@ test("missing size and directions allow a restricted daily candidate without fab
  ])expect(await selectReviewedBasicCare({...options,...extra})).toEqual([]);
 });
 test("planner gates actual runtime and refuses an unresolved experience identity",async()=>{
- const args={registry:{records:[]},formulas:{[id]:f},listings:options.listingData,evidenceById:{},occupiedCheck:()=>false,select:records=>selectReviewedBasicCare({...options,records}),experienceCheck:async()=>false,experienceUnavailableCheck:async()=>true,allowPractical:true,allowDailyMinimum:true,now};
+ const args={registry:{records:[]},formulas:{[id]:f},listings:options.listingData,evidenceById:{},occupiedCheck:()=>false,select:records=>selectReviewedBasicCare({...options,records}),selectTarget:(records,band)=>selectBand({...options,records},band),experienceCheck:async()=>false,experienceUnavailableCheck:async()=>true,allowPractical:true,allowDailyMinimum:true,now};
  expect((await proposeBasicCareApprovals(args)).added).toEqual([record]);
  expect((await proposeBasicCareApprovals({...args,experienceUnavailableCheck:async()=>false})).added).toEqual([]);
  expect((await proposeBasicCareApprovals({...args,select:async()=>[]})).added).toEqual([]);
+});
+
+test("daily formula scope is eligible in ordinary adult bands, but an unknown profile remains unknown",async()=>{
+ for(const band of ["dry","balanced","oily"]){
+  const rows=await selectBand(options,band);
+  expect(rows).toHaveLength(1);
+  expect(rows[0].formulaFit).toMatchObject({band,match:"unconfirmed",clinicalEfficacyValidated:false});
+ }
+ const old=daily.buildRecord({id,listing:p,formula:f,hash:fingerprint(f),now,legacyDryScope:true});
+ expect(await selectBand({...options,records:[old]},"oily")).toEqual([]);
+ expect(await selectBand({...options,records:[old]},"dry")).toHaveLength(1);
+ expect(await selectBand({...options,records:[{...record,dailyReview:undefined}]},"oily")).toEqual([]);
+ expect(await selectBand({...options,confirmation:{...confirmation,sensitive:true}},"oily")).toEqual([]);
 });

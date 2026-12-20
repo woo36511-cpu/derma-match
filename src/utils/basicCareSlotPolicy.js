@@ -11,7 +11,7 @@ export const basicCareScopeBySlot=Object.freeze({
 });
 export const basicCareSlots=Object.freeze(["cleanser","toner","serum","cream","sunscreen"]);
 export function slotForBasicCareScope(scope){
- return basicCareSlots.find(slot=>basicCareScopeBySlot[slot]===scope||reviewEvidence.targetScopeBySlot[slot]===scope)??null;
+ return basicCareSlots.find(slot=>basicCareScopeBySlot[slot]===scope||reviewEvidence.targetScopeBySlot[slot]===scope||reviewEvidence.dailyScopeBySlot[slot]===scope)??null;
 }
 export const formulaCategoryForSlot=slot=>slot==="cream"?"moisturizer":slot;
 const ordinaryNameExclusion=/클렌징\s*밤|cleansing\s*balm|패드|마스크|필링|스크럽|딥\s*클렌징|모공|미백|레티|여드름|트러블|팩\s*투\s*폼|클레이|떡솝|미스트|버블|스팟|메이크업|눈가\s*전용|리무버|스피큘|spicule|리들\s*샷|reedle\s*shot|니들\s*샷/iu;

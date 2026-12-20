@@ -124,11 +124,11 @@ export async function proposeBasicCareApprovals(args){
   const reviewArgs={id,listing:p,formula:f,hash,evidence:e,alternate,resolved,functionalReviewRecord:functionalRecords[id],now};
   const assessment=daily.assess(reviewArgs),candidate=daily.buildRecord(reviewArgs);
   if(!candidate){stop(assessment.reason??'verified_target_context_not_available');continue;}
-  const expanded=candidate.skinTargetReview;
-  if(expanded&&typeof selectTarget!=='function'){stop('verified_target_context_not_available');continue;}
+  const bands=candidate.skinTargetReview?.bands??(Object.values(reviewEvidence.dailyScopeBySlot).includes(candidate.scope)?['dry','balanced','oily']:['dry']);
+  if(bands.some(b=>b!=='dry')&&typeof selectTarget!=='function'){stop('target_context_not_available');continue;}
   // Validate this record independently against real listing/catalog/context,
   // then validate the combined actual registry in the proposal contract test.
-  const trial=expanded?await Promise.all(expanded.bands.map(b=>selectTarget([candidate],b))):[await select([candidate])];
+  const trial=await Promise.all(bands.map(b=>b==='dry'?select([candidate]):selectTarget([candidate],b)));
   const chosen=trial.map(rows=>rows.find(x=>x.id===id&&x.formulaHash===hash&&x.hydrationLevel===null&&x.texture===null&&x.tolerability==='unconfirmed'&&x.sensitivitySafe===false&&JSON.stringify(x.dailyReview)===JSON.stringify(candidate.dailyReview)));
   if(!chosen[0]||chosen.some(x=>!x)){stop('runtime_eligibility_rejected');continue;}
   const volumeKnown=typeof f.volume==='string'&&/^\d+(?:\.\d+)?(?:ml|g)$/i.test(f.volume);

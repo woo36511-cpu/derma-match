@@ -8,6 +8,9 @@ on:
       - 'src/utils/basicCareApprovedOptions.js'
       - 'src/utils/practicalBasicCareReview.js'
       - 'src/utils/dailyBasicCareReview.js'
+      - 'src/utils/dailyFormulaFit.js'
+      - 'src/utils/dailyFormulaFit.test.js'
+      - 'src/utils/internalCompositionComparison.js'
       - 'src/utils/dailyBasicCareReview.test.js'
       - 'src/utils/qualificationEvidenceBlocker.js'
       - 'src/utils/qualificationCautionReview.js'
@@ -85,7 +88,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Check daily minimum runtime regression
-        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/dailyBasicCareReview.test.js
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/dailyBasicCareReview.test.js src/utils/dailyFormulaFit.test.js
       - name: Check legacy restoration and restricted basic-care runtime
         env:
           CI: 'true'

@@ -87,7 +87,7 @@ function buildRecord(args){
   manufacturerPurpose:resolved.facts.role?.quote??'검수된 제품군에 따른 데일리 기본관리 분류 (효능 실측 아님)',
   ...(resolved.alternateUsed?{evidenceSources:facts.basicCareFactProvenance(resolved.facts,resolved.graded)}:{}),
   hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false,
-  scope:expanded?reviewEvidence.targetScopeBySlot[f.category==='moisturizer'?'cream':f.category]:scopes[f.category],
+  scope:expanded?reviewEvidence.targetScopeBySlot[f.category==='moisturizer'?'cream':f.category]:target||args.legacyDryScope===true?scopes[f.category]:reviewEvidence.dailyScopeBySlot[f.category==='moisturizer'?'cream':f.category],
   ...(expanded?{skinTargetReview:target}:{}),limitations:review.limitations,dailyReview:review};
 }
 module.exports={VERSION,assess,buildRecord,volumeCompatible};

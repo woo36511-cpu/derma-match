@@ -32,14 +32,14 @@ function restorationFamilyBlocked({old,listing,formula,approvals,formulas,eviden
    (a.catalogAudit?.status==='recheck_hold'&&(!priorMeasurementOnly(a)||!eq(formulas[a.lookupId]?.ingredients,formula.ingredients)||evidenceBlocker(evidenceById[a.lookupId])||cautionReview.classifyCautionNotes({formula:formulas[a.lookupId],evidence:evidenceById[a.lookupId]}).status==='unresolved_review'))
  ));
 }
-function buildLegacyBasicRecord({old,listing,formula:f,id,hash,evidence:e,alternate,resolved,functionalReviewRecord,approvals,formulas,evidenceById,now=Date.now(),allowDailyMinimum=false}){
+function buildLegacyBasicRecord({old,listing,formula:f,id,hash,evidence:e,alternate,resolved,functionalReviewRecord,approvals,formulas,evidenceById,now=Date.now(),allowDailyMinimum=false,legacyDryScope=false}){
  if(!priorMeasurementOnly(old)||!identityMatches({old,listing,formula:f,id})||!scopes[f.category]||!Array.isArray(approvals)||
   approvals.filter(a=>a.lookupId===id||a.id===old.id).length!==1||availabilityBlocked(listing,e)||evidenceBlocker(e)||
   restorationFamilyBlocked({old,listing,formula:f,approvals,formulas,evidenceById})||
   !practical.ordinaryFunctional(functional.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalReviewRecord})))return null;
  const factResult=resolved??facts.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate,now});
  if(allowDailyMinimum){
-  const candidate=daily.buildRecord({id,listing,formula:f,hash,evidence:e,alternate,resolved:factResult,functionalReviewRecord,now});
+  const candidate=daily.buildRecord({id,listing,formula:f,hash,evidence:e,alternate,resolved:factResult,functionalReviewRecord,now,legacyDryScope});
   if(!candidate||candidate.skinTargetReview)return null;
   return {...candidate,legacyRestoration:{version,existingId:old.id,previousAudit:JSON.parse(JSON.stringify(old.catalogAudit))}};
  }

@@ -101,6 +101,7 @@ test("current legacy basic restoration proposals pass runtime and experience ide
   if(!active)continue;
   expect(active).toMatchObject({hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
   expect((await selectReviewedBasicCare({...options,confirmation:{...confirmation,sensitive:true}}))).toEqual([]);
+  for(const level of (record.scope.startsWith("general_adult_daily_formula_")?[5,8]:[]))expect((await selectReviewedBasicCare({...options,inputs:{...inputs,context:{...inputs.context,level,mainConcern:level===8?"oiliness":"none"}},confirmation:{...confirmation,dry:false}})).some(x=>x.id===existingId)).toBe(true);
   const reference=getRecheckExperienceProducts([{id:existingId}],[],{[existingId]:{status:"consistent"}}).find(x=>x.id===String(existingId));
   expect(reference?.experienceLookupId).toBe(lookupId);
   expect(fingerprint(reference.catalogFormula)).toBe(record.formulaHash);

@@ -9,6 +9,7 @@ import practical from "./practicalBasicCareReview";
 import qualificationEvidenceBlocker from "./qualificationEvidenceBlocker";
 import restoration from "./legacyBasicCareRestoration";
 import daily from "./dailyBasicCareReview";
+import formulaFit from "./dailyFormulaFit";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -25,7 +26,7 @@ import { browserFingerprint } from "./provisionalCareCandidates";
 import { getRoutineLookupProduct } from "./routineLookup";
 import { getProductById } from "./productCatalog";
 import { relatedBasicCareApprovalConflict } from "./relatedBasicCareApprovalConflict";
-import { basicCareSlots, slotForBasicCareScope, formulaCategoryForSlot, expandedBasicCareGate } from "./basicCareSlotPolicy";
+import { basicCareSlots, basicCareScopeBySlot, slotForBasicCareScope, formulaCategoryForSlot, expandedBasicCareGate } from "./basicCareSlotPolicy";
 
 export const hasReviewedBasicCareRecords = registry.records.some(r=>r.status==="reviewed_basic");
 export function availableBasicCareSlots(records=registry.records,context){
@@ -66,7 +67,7 @@ export function rankBasicCareOptions(rows, context={}){
  const preference=Number.isFinite(context.careNeeds?.lightTextureNeed)&&context.careNeeds.lightTextureNeed>=7?"light":null;
  const classified=rows.map(row=>{if(row.comparisonEvidence){const [result]=tiers.compareDescriptivePreference([{eligible:true,evidence:row.comparisonEvidence}],"texture",preference);return {...row,comparison:result.comparison};}return {...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"};});
  const order={description_matches_preference:0,not_comparable:1,description_differs:2,not_requested:0};
- return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||Number(Boolean(a.cautionIngredients?.length))-Number(Boolean(b.cautionIngredients?.length))||String(a.id).localeCompare(String(b.id)));
+ return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||Number(Boolean(a.cautionIngredients?.length))-Number(Boolean(b.cautionIngredients?.length))||formulaFit.compareFormulaFit(a,b)||String(a.id).localeCompare(String(b.id)));
 }
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
  listingData=currentListings,formulaData=formulas,evidenceData=evidence,alternateData=alternateEvidence,strictApprovals=approvals,
@@ -110,7 +111,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(!hash||hash!==r.formulaHash)continue;
   if(restoring){
    if(previousCatalog.link!==f.sourceUrl||previousCatalog.name!==p.name||previousCatalog.brand!==p.brand||previousCatalog.category!==slot||previousCatalog.volume!==f.volume||previousCatalog.evidence?.domesticFormulaVerified!==true||previousCatalog.evidence?.fullIngredientsVerified!==true||JSON.stringify(previousCatalog.fullIngredients)!==JSON.stringify(f.ingredients))continue;
-   const expected=restoration.buildLegacyBasicRecord({old:strictMatches[0],listing:p,formula:f,id,hash,evidence:e,alternate:alternateData[id],functionalReviewRecord:functionalRecords[id],approvals:strictApprovals,formulas:formulaData,evidenceById:evidenceData,now,allowDailyMinimum:isDaily});
+   const expected=restoration.buildLegacyBasicRecord({old:strictMatches[0],listing:p,formula:f,id,hash,evidence:e,alternate:alternateData[id],functionalReviewRecord:functionalRecords[id],approvals:strictApprovals,formulas:formulaData,evidenceById:evidenceData,now,allowDailyMinimum:isDaily,legacyDryScope:r.scope===basicCareScopeBySlot[slot]});
    if(!expected||JSON.stringify(expected)!==JSON.stringify(r))continue;
   }
   if(Object.values(reviewEvidence.targetScopeBySlot).includes(r.scope)){
@@ -129,7 +130,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   const fact=k=>resolvedFacts.facts[k]?.value??null;
   const directions=fact('useDirections');
   if(isDaily){
-   const expected=daily.buildRecord({id,listing:p,formula:f,hash,evidence:e,alternate:alternateData[id],resolved:resolvedFacts,functionalReviewRecord:functionalRecords[id],now});
+   const expected=daily.buildRecord({id,listing:p,formula:f,hash,evidence:e,alternate:alternateData[id],resolved:resolvedFacts,functionalReviewRecord:functionalRecords[id],now,legacyDryScope:r.scope===basicCareScopeBySlot[slot]});
    const {legacyRestoration,...withoutRestoration}=r;
    if(!expected||JSON.stringify(expected)!==JSON.stringify(withoutRestoration))continue;
    const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
@@ -154,7 +155,7 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    ...(slot==="cleanser"&&{cleanserUsageProfile:cleanserUsageEvidence.readUsageProfile({lookupId:id,formula:f,evidence:e,hash,now})}),
    ...(isPractical&&{practicalReview:r.practicalReview,cautionIngredients:r.practicalReview.cautionIngredients}),
    ...(isDaily&&{dailyReview:r.dailyReview,cautionIngredients:r.dailyReview.cautionIngredients,...(r.dailyReview.sunProtection?{sunProtection:r.dailyReview.sunProtection}:{})}),
-   formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
+   formulaFit:formulaFit.inferDailyFormulaFit({ingredients:f.ingredients,slot,context:inputs.context}),formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
  return rankBasicCareOptions(results,inputs.context);
 }
