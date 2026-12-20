@@ -26533,5 +26533,65 @@
     "newPublication": 0,
     "productionBrowserVerified": false,
     "noChanges": "No main or photo mapping writes, no recommendation/product ID changes, no deployment."
+  },
+  "photoReferenceResearch20261220_20_gs1": {
+    "checkedAt": "2026-12-20",
+    "mainObserved": "5b7f9af5ea0376c7f7cbf3d5a283a143fddab097",
+    "collectionRun": 50618055270,
+    "collection": {
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8856,
+      "missingImageReference": 3970,
+      "missingWithoutRegisteredSource": 3482,
+      "attempted": 0,
+      "newCandidates": 0,
+      "candidateCount": 456,
+      "readyCount": 0,
+      "unreviewedCandidates": 331,
+      "technicalHold": 149,
+      "checkpointReviewRequired": 389,
+      "reusedReviewedCatalogSourceCount": 0,
+      "pythonTestsPassed": 100,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "chromiumLaunch": "success"
+    },
+    "records": {
+      "listed:cd15f9a7ea84195ef948a666": {
+        "id": "listed:cd15f9a7ea84195ef948a666",
+        "brand": "네오젠",
+        "name": "네오젠 리얼 하트리프 수딩 크림",
+        "volume": "80g",
+        "sourceType": "reference_only",
+        "retailerReportedGTIN": "8809653246535",
+        "sourcePages": [
+          "https://prokosmeetika.ee/en/product/52742",
+          "https://www.photopoint.ee/en/facial-care/7905117-neogen-dermalogy-real-heartleaf-soothing-cream",
+          "https://luxiface.com/ko-au/products/neogen-dermalogy-real-heartleaf-soothing-cream-80g"
+        ],
+        "observed": "Three additional retail listings report the same EAN and 80g; Luxiface listing metadata includes barcode and 80g variant. This is metadata corroboration, not independent manufacturer GTIN validation, exact packaging review, or authorized image collection. Existing verified candidate remains unchanged.",
+        "directImageReviewed": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "rightsStatus": "unverified_alternative",
+        "nextAction": "Verify permitted reuse and visual identity before collecting or publishing a replacement."
+      }
+    },
+    "alternativeSourceResearch": {
+      "name": "GS1 Korea 코리안넷 바코드 DB 제휴",
+      "sourcePages": [
+        "https://gs1.koreannet.or.kr/front/koreannet/dbApply.do",
+        "https://m.gs1kr.org/front/service/appl/BcdInfoAllianceBusiness.asp"
+      ],
+      "observed": "Official pages describe contracted API or list-file delivery with product barcode, name, brand, volume, manufacturer and product image among available fields. Initial integration cost and monthly fee negotiated; contract minimum 12 months. Contact 02-6050-1483.",
+      "matchingProductCount": null,
+      "imageReuseScope": null,
+      "contractStatus": "not_established",
+      "downloaded": false,
+      "publicationAllowed": false,
+      "nextAction": "Obtain sample coverage and written thumbnail publication scope, including existing third-party purchase links, before deciding whether to contract. No application or financial commitment made."
+    },
+    "newPublication": 0,
+    "productionBrowserVerified": false
   }
 }
