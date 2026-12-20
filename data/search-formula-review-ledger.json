@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:11:00.000Z",
+  "updatedAt": "2026-12-20T22:13:00.000Z",
   "catalogCommit": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:ad6a9dc97bb5f6f6a1364c94",
@@ -45574,10 +45574,12 @@
       "ingredientCount": 54,
       "hydrationSignal": true,
       "reused": false,
-      "status": "verified_official_declaration_pending_publication",
-      "publication": null,
+      "status": "verified_official_declaration_pending_ci",
+      "publication": "pr_1153_fresh_ci_in_progress",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "publicationPr": 1153,
+      "publicationHead": "9521ebf0df1361a13b3e100f391a524be52738e7"
     },
     {
       "id": "listed:ec9bd1abb64129783da015cc",
@@ -45648,10 +45650,12 @@
       "ingredientCount": 50,
       "hydrationSignal": true,
       "reused": false,
-      "status": "verified_official_declaration_pending_publication",
-      "publication": null,
+      "status": "verified_official_declaration_pending_ci",
+      "publication": "pr_1153_fresh_ci_in_progress",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "publicationPr": 1153,
+      "publicationHead": "9521ebf0df1361a13b3e100f391a524be52738e7"
     },
     {
       "id": "listed:ad6a9dc97bb5f6f6a1364c94",
@@ -45721,10 +45725,12 @@
       "ingredientCount": 49,
       "hydrationSignal": true,
       "reused": false,
-      "status": "verified_official_declaration_pending_publication",
-      "publication": null,
+      "status": "verified_official_declaration_pending_ci",
+      "publication": "pr_1153_fresh_ci_in_progress",
       "recommendationEligibilityModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "publicationPr": 1153,
+      "publicationHead": "9521ebf0df1361a13b3e100f391a524be52738e7"
     }
   ],
   "counts": {
@@ -45763,7 +45769,7 @@
       "listed:e92115b2f2180f546eac41ea",
       "listed:7dc0cac04711c06231fd0f74"
     ],
-    "mergeStatus": "pr_1151_merged_after_eight_successful_workflows_and_clear_publication_guard",
+    "mergeStatus": "pr_1151_merged_pr_1153_fresh_ci_in_progress",
     "validation": [
       {
         "checkedAt": "2026-12-20T22:11:00.000Z",
@@ -45814,6 +45820,69 @@
         "result": "merged_after_eight_fresh_successful_workflows_read_only_replay_rerun_and_clear_publication_guard",
         "productionDeploymentRequested": false,
         "handedOffToRegisteredBrandAutomation": true
+      },
+      {
+        "checkedAt": "2026-12-20T22:13:00.000Z",
+        "pr": 1153,
+        "url": "https://github.com/woo36511-cpu/derma-match/pull/1153",
+        "head": "9521ebf0df1361a13b3e100f391a524be52738e7",
+        "lookupIds": [
+          "listed:8cf76bf9dc99c1bb74ebeef9",
+          "listed:ec9bd1abb64129783da015cc",
+          "listed:ad6a9dc97bb5f6f6a1364c94"
+        ],
+        "status": "fresh_ci_in_progress",
+        "workflowRuns": [
+          {
+            "id": 50686988327,
+            "name": "Basic care approval contract review",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50686988295,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50686988245,
+            "name": "Qualification evidence dry run",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50686988298,
+            "name": "Serial Manyo evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50686988246,
+            "name": "Qualification approval proposal",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50686988257,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50686988343,
+            "name": "Serial Bioderma evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50686988240,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "productionDeploymentRequested": false
       }
     ],
     "counts": {
@@ -58671,7 +58740,70 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
-  "openFormulaPublications": [],
+  "openFormulaPublications": [
+    {
+      "pr": 1153,
+      "url": "https://github.com/woo36511-cpu/derma-match/pull/1153",
+      "head": "9521ebf0df1361a13b3e100f391a524be52738e7",
+      "lookupIds": [
+        "listed:8cf76bf9dc99c1bb74ebeef9",
+        "listed:ec9bd1abb64129783da015cc",
+        "listed:ad6a9dc97bb5f6f6a1364c94"
+      ],
+      "status": "fresh_ci_in_progress",
+      "productionDeploymentRequested": false,
+      "workflowRuns": [
+        {
+          "id": 50686988327,
+          "name": "Basic care approval contract review",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50686988295,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50686988245,
+          "name": "Qualification evidence dry run",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50686988298,
+          "name": "Serial Manyo evidence verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50686988246,
+          "name": "Qualification approval proposal",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50686988257,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50686988343,
+          "name": "Serial Bioderma evidence verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50686988240,
+          "name": "Product and app regression checks",
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:8cf76bf9dc99c1bb74ebeef9",
