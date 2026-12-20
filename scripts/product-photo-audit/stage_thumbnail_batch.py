@@ -87,8 +87,8 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         tasks=[]
         if 'source_reuse_restricted' in reasons:
             tasks.append('find_permitted_alternative_or_obtain_specific_permission')
-        if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing','volume_evidence_missing')):
-            tasks.append('visually_check_exact_product_packaging_and_volume')
+        if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing')):
+            tasks.append('visually_check_exact_product_packaging')
         if 'advertising_text_unverified_or_present' in reasons:
             tasks.append('visually_check_no_added_advertising_text_or_find_replacement')
         if any(x in reasons for x in ('binaryHashVerified_missing','binary_identity_unverified','duplicate_image','invalid_image')):

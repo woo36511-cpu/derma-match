@@ -49,7 +49,6 @@ def merryplanet_sku50(p):
     url=p.get('listingUrl') or p.get('officialUrl') or ''
     return (p.get('id')=='listed:22a9bfd13edc7a9da63e2d16' and p.get('brand')=='메리플래닛'
         and norm(p.get('name',''))==norm('메리플래닛 멜로우 LHA 토너')
-        and volumes(p.get('volume',''))=={(250.0,'ml')}
         and allowed(url,{'merryplanet.co.kr'}) and explicit_sku(url)=='50')
 
 # Scoped aliases and gallery choices verified on the two official Biodance SKU pages.
@@ -61,7 +60,6 @@ def biodance_gallery(p):
     record=BIODANCE_GALLERY.get(p.get('id'))
     url=p.get('listingUrl') or p.get('officialUrl') or ''
     if (record and p.get('brand')=='바이오던스' and norm(p.get('name',''))==norm(record[1])
-        and volumes(p.get('volume',''))==volumes(record[2])
         and allowed(url,{'www.biodance.co.kr'}) and explicit_sku(url)==record[0]):
         return record
     return None
@@ -102,21 +100,11 @@ def expected_volume(p,relaxed=False):
 
 def match(p,title,size='',allow_missing_volume=False,allow_unrecorded_volume=False):
     if explicit_non_single_offer(p.get('name')) or explicit_non_single_offer(title): raise Hold('bundle_or_variant')
-    expected=expected_volume(p,allow_missing_volume); observed=volumes(title)|volumes(size)
-    # Exact SKU 265 lists the number of pads and the net weight together.
-    # Do not generalize ea/g equivalence to other products.
-    gallery=biodance_gallery(p)
-    if gallery and gallery[0]=='265' and observed in ({(60.0,'개')},{(60.0,'개'),(140.0,'g')},{(60.0,'매'),(140.0,'g')}):
-        observed={(60.0,'매')}
-    # An independently registered exact official SKU can have a missing catalog
-    # size even though its product page supplies one. Keep that photo in review,
-    # not publication; a known or ambiguous size never gets this exception.
-    pending_observed=(allow_missing_volume and allow_unrecorded_volume and not expected
-                      and len(observed)==1 and next(iter(observed))[1] in ('ml','g'))
-    if not (len(expected)==1 and observed==expected) and not (allow_missing_volume and len(expected)<=1 and not observed) and not pending_observed:
-        raise Hold('volume_missing_or_mismatch')
+    # Thumbnail identity is product/variant identity, not pack capacity.
+    # Size is retained as catalog metadata, never required to identify a
+    # representative single-product photo. Explicit bundle checks remain.
     if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|본품\s*\+|리필',title,re.I) and not re.search(r'세트|기획|증정|리필',p['name']): raise Hold('bundle_or_variant')
-    keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}
+    keys={namekey(n,p) for n in [p['name'],*(p.get('aliases') or [])]}-{''}
     if namekey(title,p) not in keys: raise Hold('name_mismatch')
 
 def strip_offer_markers(title):
@@ -134,20 +122,14 @@ def strip_offer_markers(title):
 def photo_offer_product(p):
     """Comparison-only projection of an effective catalog row; never mutate its identity."""
     if not explicit_non_single_offer(p.get('name')): return p
-    expected=volumes(p.get('volume',''))
-    if len(expected)!=1 or next(iter(expected))[1] not in ('ml','g'): return None
     clean=strip_offer_markers(p.get('name'))
-    if not clean or not norm(VOL.sub('',clean)): return None
-    observed=volumes(clean)
-    if observed and observed!=expected: return None
+    if not clean or not namekey(clean,p): return None
     return {**p,'name':clean,'aliases':[]}
 
 def same_item_offer_title(p,title,size=''):
-    expected=volumes(p.get('volume',''))
-    if len(expected)!=1 or next(iter(expected))[1] not in ('ml','g'): return None
     if not explicit_non_single_offer(title) or explicit_non_single_offer(p.get('name')): return None
     clean=strip_offer_markers(title)
-    if not clean or volumes(clean)|volumes(size)!=expected: return None
+    if not clean: return None
     try: match(p,clean,size)
     except Hold: return None
     return clean
@@ -238,10 +220,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         raise Hold('canonical_mismatch',{'requestedPageKey':list(page_key(url)),'canonicalHost':host(canonical),'canonicalPath':urlsplit(canonical).path,'canonicalSku':explicit_sku(canonical)})
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
     found=[]; eligible=[]; mismatched_sku=False
-    relaxed=allow_missing_volume and bool(explicit_sku(url))
     offer_review=exact_registered_sku(p,url) or url in (p.get('officialUrl'),p.get('listingUrl'))
-    unrecorded=(relaxed and len(products)<=1 and exact_registered_sku(p,url)
-                and not expected_volume(p,True) and not volumes(p.get('name','')))
     names=h.fields.get('상품명',set())
     sizes=set().union(*(h.fields.get(k,set()) for k in ('용량','내용물의용량','내용물의용량또는중량','용량또는중량')))
     size=' '.join(sorted(sizes))
@@ -249,7 +228,7 @@ def candidate(p,html,url,allow_missing_volume=False):
         if n.get('url') and page_key(urljoin(url,n['url']))!=page_key(url):
             mismatched_sku=True; continue
         eligible.append(n)
-        try: match_photo_page(p,n.get('name',''),str(n.get('size') or '')+' '+size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded,offer_review=offer_review)
+        try: match_photo_page(p,n.get('name',''),str(n.get('size') or '')+' '+size,offer_review=offer_review)
         except Hold: continue
         images=n.get('image',[]); images=images if isinstance(images,list) else [images]
         if images:
@@ -259,25 +238,19 @@ def candidate(p,html,url,allow_missing_volume=False):
                 found.append((urljoin(url,img),n['name'],'jsonld_product_volume_pending' if missing else 'jsonld_product'))
     if len(set(found))==1: return found[0]
     if len(set(found))>1: raise Hold('product_identity_or_image_ambiguous')
-    # Fallback only to a unique explicitly labelled product name and exact volume.
-    # Never override an explicit conflicting product SKU or contradictory JSON-LD volume.
+    # Fallback only to a unique explicitly labelled product name.
+    # Never override an explicit conflicting product SKU or contradictory product name.
     if len(names)==1 and not mismatched_sku and len(eligible)<=1:
         title=next(iter(names)); img=h.meta.get('og:image','')
         if eligible:
             n=eligible[0]
-            observed=volumes(str(n.get('name','')))|volumes(str(n.get('size','')))
-            if observed and observed!=expected_volume(p,relaxed):
-                if not (unrecorded and len(observed)==1 and next(iter(observed))[1] in ('ml','g')):
-                    raise Hold('volume_missing_or_mismatch')
-                # Combine independent size declarations before matching the label.
-                size+=' '+str(n.get('name',''))+' '+str(n.get('size') or '')
             if re.search(r'\d+\s*(?:[x×*+]|입)|세트|기획|증정|리필',str(n.get('name','')),re.I): raise Hold('bundle_or_variant')
             if namekey(n.get('name',''),p)!=namekey(title,p): raise Hold('product_identity_or_image_ambiguous')
-        match(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded)
+        match(p,title,size)
         if img: return (urljoin(url,img),title,'labelled_product_og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'labelled_product_og_review')
     if products: raise Hold('product_identity_or_image_ambiguous')
     title=h.meta.get('og:title',''); img=h.meta.get('og:image','')
-    match_photo_page(p,title,size,allow_missing_volume=relaxed,allow_unrecorded_volume=unrecorded,offer_review=offer_review)
+    match_photo_page(p,title,size,offer_review=offer_review)
     if not img: raise Hold('no_representative_image')
     return (urljoin(url,img),title,'og_volume_pending' if not p.get('volume') or not (volumes(title)|volumes(size)) else 'og_manual_review')
 
@@ -336,7 +309,7 @@ def retailer_config(p,policy):
     e=(policy.get('__retailer_products__') or {}).get(str(p['id']))
     if not isinstance(e,dict) or e.get('accessAllowed') is not True or e.get('collectionAccessDenied') or e.get('publicationAllowed') is True: return None
     if e.get('sourceType') not in ('authorized_distributor','retailer','affiliate_asset'): return None
-    if e.get('identity')!=checkpoint_identity(p) or len(expected_volume(p,True))!=1 or (e.get('gtin') is not None and not gtin_key(e.get('gtin'))): return None
+    if e.get('identity')!=checkpoint_identity(p) or (e.get('gtin') is not None and not gtin_key(e.get('gtin'))): return None
     if not p.get('brand') or not all(isinstance(e.get(k),str) and e[k].strip() for k in ('accessEvidence','identityEvidence','checkedAt','page')): return None
     urls=e.get('image_urls')
     if not isinstance(urls,list) or not urls or not all(isinstance(u,str) for u in urls): return None
@@ -350,7 +323,7 @@ def retailer_candidate(p,html,url,cfg):
     h=Parser(); h.feed(html)
     if h.canonical and encoded_url(urljoin(url,h.canonical))!=encoded_url(url): raise Hold('retailer_canonical_mismatch')
     products=[n for n in nodes(h.ld) if 'Product' in ([n.get('@type')] if isinstance(n.get('@type'),str) else (n.get('@type') or []))]
-    # Unique structured product plus matching brand/name/size; barcode is optional evidence.
+    # Unique structured product plus matching brand/name; barcode is optional source evidence.
     if len(products)!=1: raise Hold('retailer_identity_ambiguous')
     n=products[0]
     # The exact reviewed page was already fetched. A missing structured URL is
@@ -363,17 +336,15 @@ def retailer_candidate(p,html,url,cfg):
     if expected_gtin and any(gtin_key(x)!=expected_gtin for x in barcodes): raise Hold('retailer_gtin_mismatch')
     title=n.get('name','')
     size=str(n.get('size') or '')
-    # A single explicit catalog-title size can substitute for an absent field
-    # for comparison only; never alter the catalog/checkpoint identity or permit
-    # a missing or contradictory observed size on a retailer page.
+    # Size metadata is optional for a representative photo. Keep exact registered
+    # source identity, brand and product name checks; never alter catalog identity.
     inferred=catalog_title_volume(p)
     match_product=p
     if inferred:
         amount,unit=next(iter(inferred))
         match_product={**p,'volume':f'{amount:g}{unit}'}
     same_offer=same_item_offer_title(match_product,title,size) is not None
-    # The sale offer is not the photo. Only exact same-item offers with a
-    # matching single-unit volume enter review; no visual approval is inferred.
+    # The sale offer is not the photo. No visual approval is inferred.
     match_photo_page(match_product,title,size,allow_missing_volume=False,offer_review=True)
     images=n.get('image',[]); images=images if isinstance(images,list) else [images]
     if not images: raise Hold('no_representative_image')
@@ -405,8 +376,8 @@ def independent_retailer_config(p,policy):
 
 def reviewed_title_source_product(p,cfg,url):
     """Strict per-ID official-page comparison; never change catalog identity.
-    A known single-item listing can have a null structured volume. A reviewed
-    title and the live product page must independently agree on name and size.
+    A reviewed title and live product page must independently agree on the
+    product name; package capacity is irrelevant to the image.
     This does not grant access to a new host or approve an image.
     """
     record=(cfg.get('reviewed_title_sources') or {}).get(str(p['id']))
@@ -419,11 +390,14 @@ def reviewed_title_source_product(p,cfg,url):
     official=record.get('officialTitle') or ''
     if explicit_non_single_offer(title) or explicit_non_single_offer(official): return None
     clean=re.sub(r',\s*1\s*개(?=\s*,|\s*$)','',title).strip()
+    if not namekey(clean,p) or namekey(clean,p)!=namekey(official,p): return None
     expected=volumes(clean)|volumes(p.get('volume',''))
-    if len(expected)!=1 or expected!=volumes(official): return None
-    number,unit=next(iter(expected))
-    if unit not in ('ml','g') or namekey(clean,p)!=namekey(official,p): return None
-    return {**p,'name':clean,'volume':f'{number:g}{unit}','aliases':[]}
+    # Maintain legacy optional comparison metadata, not a size gate.
+    size=p.get('volume')
+    if not size and len(expected)==1:
+        number,unit=next(iter(expected))
+        size=f'{number:g}{unit}'
+    return {**p,'name':clean,'volume':size,'aliases':[]}
 
 def collection_source(p,policy):
     if photo_offer_product(p) is None: return None
@@ -461,12 +435,8 @@ def reuse_reviewed_catalog_sources(rows,policy,sources):
         record=sources.get(key) if isinstance(sources,dict) else None
         if not isinstance(record,dict) or record.get('sourceMarket')!='KR' or record.get('formulaLookupId'): continue
         if not p.get('brand') or not p.get('listingUrl') or any(record.get(k)!=p.get(k) for k in ('name','brand','category','listingUrl')): continue
-        expected_volume=volumes(p.get('volume','')); actual_volume=volumes(record.get('volume',''))
-        if len(expected_volume)>1 or len(actual_volume)>1 or (expected_volume and actual_volume and expected_volume!=actual_volume): continue
-        named_size={x for x in volumes(p.get('name','')) if x[1] in ('ml','g','매')}
-        if len(named_size)==1 and any(v and v!=named_size for v in (expected_volume,actual_volume)): continue
-        # Missing size is not a source-discovery veto for an exact reviewed ID.
-        # The collector still checks identity and the actual photo review controls publication.
+        # The exact reviewed product/source record is enough for discovery.
+        # Package capacity cannot veto an otherwise identical product image.
         url=record.get('officialUrl')
         proof=record.get('identityReference')
         try:
@@ -596,10 +566,9 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
         brand=p.get('brand')
         name=p.get('name')
         category=p.get('category')
-        sizes=volumes(p.get('volume') or '') or volumes(name or '')
-        if not brand or not name or not category or len(sizes)!=1:
+        if not brand or not name or not category or not namekey(name,p):
             return None
-        return (norm(brand),norm(name),category,tuple(sorted(sizes)))
+        return (norm(brand),namekey(name,p),category)
     refs={}
     if isinstance(expansion,dict) and expansion.get('market')=='KR' and expansion.get('provenance')=='official_listing_identity_only':
         for p in expansion.get('products',[]):
@@ -628,7 +597,7 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
         work.append({'id':pid,'brand':p.get('brand'),'name':p.get('name'),'volume':p.get('volume'),
                      'category':p.get('category'),'listingUrl':p.get('listingUrl'),'officialUrl':p.get('officialUrl'),
                      'referenceCandidates':hints,'previousReferenceUrls':sorted(known),'action':action,
-                     'query':' '.join(dict.fromkeys(str(v) for v in (p.get('brand'),p.get('name'),p.get('volume')) if v)),
+                     'query':' '.join(dict.fromkeys(str(v) for v in (p.get('brand'),VOL.sub('',p.get('name') or '').strip()) if v)),
                      'collectionAuthorized':False,'publicationAllowed':False})
     # Four core categories remain equal; alternate references remain in the
     # queue, but fresh exact hints and previously unreviewed products come first.
@@ -728,7 +697,7 @@ def failure(attempts, error, now=None):
 def checkpoint_identity(p):
     return {**{k:p.get(k) for k in ('brand','name','volume','listingUrl','officialUrl')},'id':str(p['id'])}
 
-MATCHER_REVISION=16  # Prefer explicitly published secure same-file metadata; never auto-approve.
+MATCHER_REVISION=17  # Capacity-independent representative photo matching; never auto-approve.
 REVISIT_REASONS={'name_mismatch','product_identity_or_image_ambiguous','invalid_record_or_metadata:UnicodeEncodeError','volume_missing_or_mismatch','image_host_or_placeholder','canonical_mismatch'}
 
 def can_revisit(v,policy=None):
@@ -794,7 +763,13 @@ def can_revisit(v,policy=None):
         and d.get('canonicalHost')=='dermafactory.net'
         and d.get('canonicalPath')==urlsplit(source).path and d.get('canonicalSku') is None
         and reviewed_title_source_product(identity,cfg,source) is not None)
-    return bool(missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry or catalog_offer_retry or secure_metadata_retry or canonical_source_retry) and v.get('attempts',0)<5
+    volume_policy_retry=(v.get('reason')=='volume_missing_or_mismatch' and v.get('matcherRevision',1)<17
+        and not cfg.get('collectionAccessDenied') and not v.get('reuseProhibited') and not v.get('takedownRequested'))
+    # Older JSON-LD matching collapsed capacity failures into this generic reason.
+    # Only retry a currently registered source, once per matcher revision.
+    legacy_ambiguous_retry=(v.get('reason')=='product_identity_or_image_ambiguous' and v.get('matcherRevision',1)<17
+        and bool(source) and not cfg.get('collectionAccessDenied') and not v.get('reuseProhibited') and not v.get('takedownRequested'))
+    return bool(volume_policy_retry or legacy_ambiguous_retry or missing_volume_bug or old_matcher or diagnostic_retry or scoped_retry or title_retry or lindsay_retry or merry_retry or biodance_retry or missing_catalog_retry or offer_retry or catalog_offer_retry or secure_metadata_retry or canonical_source_retry) and v.get('attempts',0)<5
 
 def collection_attempt_scope(p, previous, policy):
     """Reset a spent budget only for a confirmed correction or a separately
@@ -842,7 +817,7 @@ def hold_recovery_plan(state):
         if reason in ('robots_disallowed','http_403','http_401','redirect_not_allowed','redirect_requires_explicit_review'):
             action='find_independently_permitted_exact_sku_source'
         elif reason in ('name_mismatch','product_identity_or_image_ambiguous','volume_missing_or_mismatch','canonical_mismatch'):
-            action='compare_exact_sku_title_volume_and_official_alias_evidence'
+            action='compare_exact_product_title_and_official_alias_evidence'
         elif reason in ('image_host_or_placeholder','placeholder_redirect','no_representative_image'):
             action='verify_official_image_path_or_alternate_single_product_image'
         elif reason in ('image_size_or_format','image_decode_failed','invalid_content_type','image_mime_mismatch'):

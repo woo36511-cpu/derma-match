@@ -3,7 +3,7 @@ import argparse, re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config, norm, explicit_non_single_offer
+from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config, namekey, explicit_non_single_offer
 from audit_existing_photos import repair_needed
 
 RESTRICTION_MARKERS=('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown','restricted_commercial_reuse','restricted_source_no_permission')
@@ -51,7 +51,7 @@ def shared_thumbnail_allowed(key,p,a,c,byid,photos,candidates,approvals,policy):
     if not source or source_id==key or shared.get('sourceIdentity')!=checkpoint_identity(source): return False
     if shared.get('sameProductConfirmed') is not True or not isinstance(shared.get('visualEvidence'),str) or not shared['visualEvidence'].strip(): return False
     if not p.get('brand') or not p.get('category') or p.get('brand')!=source.get('brand') or p['category']!=source.get('category'): return False
-    if not p.get('name') or norm(p['name'])!=norm(source.get('name')) or explicit_non_single_offer(p['name']) or explicit_non_single_offer(source.get('name')): return False
+    if not p.get('name') or not namekey(p['name'],p) or namekey(p['name'],p)!=namekey(source.get('name'),source) or explicit_non_single_offer(p['name']) or explicit_non_single_offer(source.get('name')): return False
     image=c.get('image')
     if not image or (source.get('image') or photos.get(source_id))!=image or a.get('image')!=image: return False
     sa=approvals.get(source_id,{})
@@ -133,8 +133,8 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
             bad.append('browser_unverified')
         for field in ('visualEvidence','reviewedAt'):
             if not isinstance(a.get(field),str) or not a[field].strip(): bad.append(field+'_missing')
-        if not direct and c.get('volumeEvidencePending') and not a.get('volumeEvidence'):
-            bad.append('volume_evidence_missing')
+        # Capacity is not a photo eligibility criterion. The exact catalog
+        # identity remains bound to the review; no product records are changed.
         # Preserve good images; allow exact-source visual defect or broken-source repair.
         if p and (p.get('image') or photos.get(key)) and not repair_needed(p,photos,bundled,c): bad.append('existing_photo_preserved')
         if bad:

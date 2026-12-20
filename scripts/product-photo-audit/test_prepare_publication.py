@@ -26,8 +26,8 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.check(photos={'p':'https://example.com/old.jpg'})[0],{'p':'https://example.com/old.jpg'})
         self.assertEqual(self.check(p={**self.p,'image':'https://example.com/old.jpg'})[1]['readyCount'],0)
         self.assertEqual(self.check(photos={'other':self.c['image']})[1]['readyCount'],0)
-    def test_pending_volume_needs_evidence(self):
-        self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True})[1]['readyCount'],0)
+    def test_pending_volume_never_blocks_otherwise_verified_photo(self):
+        self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True})[1]['readyCount'],1)
         self.assertEqual(self.check(c={**self.c,'volumeEvidencePending':True},a={**self.a,'volumeEvidence':'fixture'})[1]['readyCount'],1)
 
     def test_no_separate_permission_flag_for_unrestricted_visual_match(self):
@@ -121,8 +121,8 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(ready(policy={**policy,'__retailer_products__':{'p':{**record,'image_urls':['https://independent.example/other.jpg']}}}),0)
 
     def test_explicit_same_product_size_variant_can_reuse_reviewed_published_photo(self):
-        p={**self.p,'category':'serum'}
-        source={**p,'id':'source','volume':'100ml','listingUrl':'https://example.com/product/2','image':self.c['image']}
+        p={**self.p,'category':'serum','name':'Product 50ml'}
+        source={**p,'id':'source','name':'Product 100ml','volume':'100ml','listingUrl':'https://example.com/product/2','image':self.c['image']}
         c={**self.c,'identity':checkpoint_identity(p)}
         original={**self.a,'identity':checkpoint_identity(source)}
         a={**self.a,'identity':checkpoint_identity(p),'directImageReviewed':True,'sharedThumbnail':{'sourceId':'source','sourceIdentity':checkpoint_identity(source),'sameProductConfirmed':True,'visualEvidence':'same exact named product and representative pack despite size option'}}
