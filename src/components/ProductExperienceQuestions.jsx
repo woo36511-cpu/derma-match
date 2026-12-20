@@ -1,6 +1,9 @@
 import { useEffect, useState } from "react";
 import { DetailDisclosure } from "./DetailDisclosure";
 import { getExperienceQuestionPlan } from "../utils/experienceQuestionPriority";
+import { loadProductExperienceFit } from "../services/productExperience";
+import { browserFingerprint } from "../utils/provisionalCareCandidates";
+import { matchCoverage, prioritizeCoverage } from "../utils/experienceCoverage";
 
 export const blankProductExperience = {
   purchaseSource: "unsure", lightweight: "", moisturizingFeel: "", tightness: "",
@@ -10,26 +13,47 @@ function Rating({ label, positive, negative, value, onChange }) {
   return <label className="block">
     <span className="block font-medium">{label}</span>
     <select value={value} onChange={event => onChange(event.target.value)} className="mt-2 w-full rounded-xl border p-2 sm:w-auto">
-      <option value="">보통이거나 잘 모르겠어요</option>
+      <option value="">잘 모르겠어요 / 응답 안 함</option>
+      <option value="0">보통이었어요</option>
       <option value="1">{positive}</option>
       <option value="-1">{negative}</option>
     </select>
   </label>;
 }
 
-function ProductQuestions({ product, answer, onAnswer }) {
+function ProductQuestions({ product, answer, onAnswer, skinProfile }) {
   const cleanser = product.category === "cleanser";
   const defaultOrder = cleanser ? ["tightness", "moisturizingFeel", "lightweight"] : ["moisturizingFeel", "lightweight"];
   const [plan, setPlan] = useState(null);
+  const profileDry=skinProfile?.skinState?.dryness;
+  const profileOil=skinProfile?.skinState?.oiliness;
+  const profileVersion=skinProfile?.measurementVersion;
   useEffect(() => {
-    let active = true;
+    let active=true;
     setPlan(null);
-    if (product.catalogFormula) getExperienceQuestionPlan(product)
-      .then(result => { if (active) setPlan({product, ...result}); })
-      .catch(() => {});
-    return () => { active = false; };
-  }, [product]);
-  const currentPlan = plan?.product === product ? plan : null;
+    if (!product.catalogFormula) return () => { active=false; };
+    const run=async()=>{
+      const base=await getExperienceQuestionPlan(product);
+      const id=product.experienceLookupId??product.id;
+      let row=null;
+      const f=product.catalogFormula;
+      if (base.verified && f.name===product.name && f.category===product.category &&
+          f.volume===product.volume && f.sourceUrl===product.officialUrl) {
+        const hash=await browserFingerprint(f).catch(()=>null);
+        if (hash) {
+          const rows=await loadProductExperienceFit([id]).catch(()=>[]);
+          row=matchCoverage(rows,{id,volume:product.volume,category:product.category,
+            formulaHash:hash,formulaCheckedAt:product.catalogFormulaCheckedAt},
+            {skinState:{dryness:profileDry,oiliness:profileOil},measurementVersion:profileVersion});
+        }
+      }
+      if(active) setPlan({product,profileDry,profileOil,profileVersion,...prioritizeCoverage(base,row,product.category)});
+    };
+    run().catch(()=>{});
+    return ()=>{active=false;};
+  },[product,profileDry,profileOil,profileVersion]);
+  const currentPlan=plan?.product===product && plan.profileDry===profileDry &&
+    plan.profileOil===profileOil && plan.profileVersion===profileVersion?plan:null;
   const order = currentPlan?.order ?? defaultOrder;
   const questions = {
     lightweight: {label: cleanser ? "얼굴에 펴 바를 때 가볍게 느껴졌나요?" : "바른 직후 가볍게 느껴졌나요?", positive:"가벼웠어요", negative:"무겁게 느껴졌어요"},
@@ -49,13 +73,13 @@ function ProductQuestions({ product, answer, onAnswer }) {
       </select>
     </label>
     {officialUrl && <a href={officialUrl} target="_blank" rel="noreferrer" className="block underline underline-offset-2">공식 제품 정보</a>}
-    <p className="text-sm text-slate-600">공개 정보가 부족한 사용감부터 우선 확인해요. 답할 수 있는 항목만 선택해 주세요.</p>
+    <p className="text-sm text-slate-600">아직 사용감 정보가 충분하지 않은 항목부터 확인해요. 답할 수 있는 항목만 선택해 주세요.</p>
     {order.map(field => <Rating key={field} {...questions[field]} value={answer[field]}
       onChange={value => onAnswer(field, value)} />)}
   </div>;
 }
 
-export function ProductExperienceQuestions({ products, drafts, consented, onConsent, onSelect, onAnswer, onWithdraw, busy, status }) {
+export function ProductExperienceQuestions({ products, drafts, consented, onConsent, onSelect, onAnswer, onWithdraw, busy, status, skinProfile }) {
   const hasSelection = products.some(product => drafts[product.id]);
   return <DetailDisclosure title="써본 제품의 사용감 남기기 (선택)">
     <fieldset disabled={busy} className="space-y-3">
@@ -67,7 +91,7 @@ export function ProductExperienceQuestions({ products, drafts, consented, onCons
           <input type="checkbox" checked={Boolean(drafts[product.id])} onChange={event => onSelect(product.id, event.target.checked)} />
           이 제품을 써봤어요
         </label>
-        {drafts[product.id] && <ProductQuestions product={product} answer={drafts[product.id]}
+        {drafts[product.id] && <ProductQuestions product={product} answer={drafts[product.id]} skinProfile={skinProfile}
           onAnswer={(field, value) => onAnswer(product.id, field, value)} />}
       </fieldset>)}
       {hasSelection && <label className="flex items-start gap-2">
