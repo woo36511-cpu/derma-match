@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:06:00.000Z",
+  "updatedAt": "2026-12-20T16:13:00.000Z",
   "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
   "previousVerifiedFormulaRecords": 519,
   "lastCheckedLookupId": "listed:cedc9a009b53c9fb125ca0e4",
@@ -44818,7 +44818,7 @@
   },
   "catalogCountCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
   "lastBatch": {
-    "checkedAt": "2026-12-20T16:06:00.000Z",
+    "checkedAt": "2026-12-20T16:13:00.000Z",
     "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
     "lookupIds": [
       "listed:e39769dba2e12c4322b3293f",
@@ -44841,7 +44841,7 @@
       "listed:69452e0d1efa0e8c7ce62cb1",
       "listed:e17f1c37ffbf560824470d62"
     ],
-    "mergeStatus": "pr_1140_merged_pr_1144_second_repair_fresh_ci_queued",
+    "mergeStatus": "pr_1140_merged_pr_1144_six_success_core_checks_in_progress",
     "validation": [
       {
         "checkedAt": "2026-12-20T15:55:00.000Z",
@@ -44867,7 +44867,7 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-20T16:06:00.000Z",
+        "checkedAt": "2026-12-20T16:13:00.000Z",
         "pr": 1144,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
         "head": "721b9478231ca032f872e9f5e3106c7d66757cd7",
@@ -44880,54 +44880,54 @@
           {
             "id": 50647307455,
             "name": "Product and app regression checks",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50647307548,
-            "name": "Serial Bioderma evidence verification",
-            "status": "queued",
+            "status": "in_progress",
             "conclusion": null
           },
           {
             "id": 50647307421,
             "name": "Formula publication replay (read only)",
-            "status": "queued",
+            "status": "in_progress",
             "conclusion": null
           },
           {
             "id": 50647307483,
             "name": "Basic care approval contract review",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50647307458,
             "name": "Qualification evidence dry run",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50647307548,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50647307408,
             "name": "Serial evidence three batches verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50647307522,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50647307405,
             "name": "Serial Manyo evidence verification",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50647307522,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "status": "fresh_ci_queued_after_pipeline_fixture_repair",
-        "result": "not_merged_fresh_ci_pending",
+        "status": "six_success_product_regression_and_read_only_replay_in_progress",
+        "result": "not_merged_core_checks_pending",
         "productionDeploymentRequested": false,
         "previousFailedHead": "46a96f725a2dbb38d60f2e94b0932711b8ff05d2",
         "failedWorkflowRuns": [
@@ -57042,8 +57042,8 @@
         "listed:736005af96e30589e429516e",
         "listed:cedc9a009b53c9fb125ca0e4"
       ],
-      "status": "fresh_ci_queued_after_second_repair",
-      "checkedAt": "2026-12-20T16:06:00.000Z"
+      "status": "six_success_core_checks_in_progress",
+      "checkedAt": "2026-12-20T16:13:00.000Z"
     }
   ],
   "nextBatchResearch": {
