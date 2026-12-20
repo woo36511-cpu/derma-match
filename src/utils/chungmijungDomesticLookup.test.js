@@ -17,6 +17,20 @@ const cases = [
     category: "serum",
     volume: "30ml",
     sourceProductId: "572"
+  },
+  {
+    id: "listed:b8096e9f53db5ead4ec1b48b",
+    name: "청미정 보검 선인장 앰플",
+    category: "serum",
+    volume: "50ml",
+    sourceProductId: "472"
+  },
+  {
+    id: "listed:5f437015b5176092f9cd05f0",
+    name: "청미정 카카두플럼 미백에센스 기미 83.5 랩",
+    category: "serum",
+    volume: "80ml",
+    sourceProductId: "463"
   }
 ];
 
