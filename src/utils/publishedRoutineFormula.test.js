@@ -1111,3 +1111,26 @@ test("publishes the corrected current Anua PDRN booster toner disclosure without
   expect(readOfficialFormula(null, { ...product, volume: "150ml" }, checkedAt)).toBeNull();
   expect(getRankedProductCandidates("toner", 5).some(candidate => candidate.id === id)).toBe(false);
 });
+
+test("reuses the current domestic Anua 494 disclosure after exact identity recheck without recommendation eligibility", () => {
+  const id = "lookup:anua:494";
+  const product = getRoutineLookupProduct(id);
+  const formula = publishedFormulas[id];
+  const checkedAt = Date.parse(formula.checkedAt);
+
+  expect(product).toMatchObject({
+    id,
+    name: "아누아 어성초 77 b3징크 수딩 크림",
+    category: "moisturizer",
+    volume: "80ml",
+  });
+  expect(exactRoutineLookupProducts(product.name, "moisturizer")).toContain(product);
+  expect(searchRoutineProducts(product.name, 12, false, ["moisturizer"]).matches).toContain(product);
+  expect(readOfficialFormula(null, product, checkedAt)).toBe(formula);
+  expect(formula.sourceUrl).toBe(product.officialUrl);
+  expect(formula.ingredients).toHaveLength(42);
+  expect(formula.ingredients).toContain("1,2-헥산다이올");
+  expect(formula.ingredients.at(-1)).toBe("쿼세틴");
+  expect(readOfficialFormula(null, { ...product, volume: "50ml" }, checkedAt)).toBeNull();
+  expect(getRankedProductCandidates("moisturizer", 5).some(candidate => candidate.id === id)).toBe(false);
+});
