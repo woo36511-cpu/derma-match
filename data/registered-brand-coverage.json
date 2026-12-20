@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:50:52Z",
+  "updatedAt": "2026-12-20T22:51:08Z",
   "baseCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
   "queue": [
     {
@@ -81624,7 +81624,10 @@
       "latestValidationPassingMainCandidate": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
       "candidateValidationRunId": 50686760145,
       "deploymentRequestedThisRound": false
-    }
+    },
+    "formulaReviewHandoffIds": [
+      "listed:6f9f49f86ad184a6f24eee93"
+    ]
   },
   "formulaReviewHandoffs": [
     {
@@ -83201,6 +83204,21 @@
       "mainCommit": "a4d93bdf5387a17dab619a5a11d56bb3dd40673e",
       "searchPr": 1137,
       "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:6f9f49f86ad184a6f24eee93",
+      "brand": "케어드",
+      "sourceProductId": "126",
+      "volume": "35ml",
+      "sourceUrl": "https://kared.kr/surl/p/126",
+      "observedAt": "2026-12-20T22:51:08Z",
+      "status": "pending_domestic_version_comparison",
+      "observation": "공식 35mL PDRN 오트밀크 세럼 단품 상세와 공식 세트 160의 35mL 세럼 고시에서 성분 목록이 다르게 표시됨. 단품 목록은 발린·메티오닌·아이소류신을 표시하고 세트 목록은 해당 위치에 이 항목들이 없고 부틸렌글라이콜을 표시함. 올리브영 A000001006548 국내 단품의 실제 현행 포장 또는 개정 고시와 대조 요청.",
+      "evidenceUrls": [
+        "https://kared.kr/surl/p/126",
+        "https://www.kared.kr/product/detail.html?cate_no=1&display_group=6&product_no=160",
+        "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006548"
+      ]
     }
   ],
   "existingCatalogScopeIssues": {
