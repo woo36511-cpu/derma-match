@@ -547,7 +547,8 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
                 pid=key
             if pid is not None:
                 for field in ('page','sourcePage','officialPage','alternativePage','sourceUrl','officialReference','image','referenceUrl',
-                              'referencePage','referenceImage','alternativeImage','existingImage','originalImage'):
+                              'referencePage','referenceImage','alternativeImage','existingImage','originalImage',
+                              'officialListingEvidence'):
                     url=value.get(field)
                     if isinstance(url,str) and url.startswith('https://'):
                         prior.setdefault(str(pid),set()).add(url)

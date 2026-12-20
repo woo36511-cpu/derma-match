@@ -586,6 +586,21 @@ class SourceResearchQueueTests(unittest.TestCase):
             self.assertFalse(row['collectionAuthorized'])
             self.assertFalse(row['publicationAllowed'])
 
+    def test_reuses_legacy_official_listing_reference_without_authorizing_collection(self):
+        p={**P,'category':'toner','listingUrl':'https://retailer.example/product/42'}
+        other={**p,'id':'listed:unrelated'}
+        category_page='https://example.com/category/81/'
+        prior={'records':{p['id']:{'id':p['id'],'officialListingEvidence':category_page,
+               'status':'official_listing_title_volume_matched','rightsConfirmed':False}}}
+        rows={r['id']:r for r in source_research_queue([p,other],{}, {},set(),{},prior)['rows']}
+        self.assertEqual(rows[p['id']]['previousReferenceUrls'],[category_page])
+        self.assertEqual(rows[p['id']]['referenceCandidates'],[])
+        self.assertEqual(rows[p['id']]['action'],'find_independent_alternative_source')
+        self.assertEqual(rows[other['id']]['previousReferenceUrls'],[])
+        for row in rows.values():
+            self.assertFalse(row['collectionAuthorized'])
+            self.assertFalse(row['publicationAllowed'])
+
     def test_preserves_restrictions_existing_images_and_batch_limit(self):
         p={**P,'category':'serum','listingUrl':U}
         other={**p,'id':'listed:2','category':'sunscreen'}
