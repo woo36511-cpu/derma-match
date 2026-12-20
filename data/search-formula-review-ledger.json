@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:52:00.000Z",
-  "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
+  "updatedAt": "2026-12-20T17:15:00.000Z",
+  "catalogCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
   "previousVerifiedFormulaRecords": 519,
   "lastCheckedLookupId": "listed:cedc9a009b53c9fb125ca0e4",
   "nextLookupIds": [
@@ -44666,12 +44666,18 @@
       "version": "국내 공식몰 SKU 54 · 30ml 단품 · 현행 공식 전체 고시",
       "ingredientCount": 15,
       "hydrationSignal": true,
-      "status": "verified_official_current_disclosure",
+      "status": "verified_merged_main",
       "reused": false,
-      "publication": "pr_1144_fresh_ci_queued_after_second_repair",
+      "publication": "merged_main_awaiting_production_handoff",
       "formulaHashStatus": "pending_publication_generation",
       "recommendationEligibilityChanged": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "publicationPr": 1144,
+      "publicationHead": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
+      "mainCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "mergeCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "formulaSha256": "78f752985a910460ff23700ff276bec57c5db9b730159703c19b14335b56198a",
+      "recommendationEligibilityModified": false
     },
     {
       "id": "listed:736005af96e30589e429516e",
@@ -44727,12 +44733,18 @@
       "version": "국내 공식몰 SKU 27 · 30ml 단품 · 현행 공식 전체 고시",
       "ingredientCount": 36,
       "hydrationSignal": true,
-      "status": "verified_official_current_disclosure",
+      "status": "verified_merged_main",
       "reused": false,
-      "publication": "pr_1144_fresh_ci_queued_after_second_repair",
+      "publication": "merged_main_awaiting_production_handoff",
       "formulaHashStatus": "pending_publication_generation",
       "recommendationEligibilityChanged": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "publicationPr": 1144,
+      "publicationHead": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
+      "mainCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "mergeCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "formulaSha256": "f8edade5daede8e2b092d9789a6fddcff821e5ab815b81c12106ef2eff6e6d9f",
+      "recommendationEligibilityModified": false
     },
     {
       "id": "listed:cedc9a009b53c9fb125ca0e4",
@@ -44801,25 +44813,31 @@
       "version": "국내 공식몰 SKU 45 · 현행 공식 전체 고시 · 공개 용량 없음",
       "ingredientCount": 50,
       "hydrationSignal": true,
-      "status": "verified_official_current_disclosure",
+      "status": "verified_merged_main",
       "reused": false,
-      "publication": "pr_1144_fresh_ci_queued_after_second_repair",
+      "publication": "merged_main_awaiting_production_handoff",
       "formulaHashStatus": "pending_publication_generation",
       "recommendationEligibilityChanged": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "publicationPr": 1144,
+      "publicationHead": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
+      "mainCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "mergeCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "formulaSha256": "228e129842dc5aa8d8a58ffd2ce0ee2df977663f625ec87bbfcc416fba01cc5b",
+      "recommendationEligibilityModified": false
     }
   ],
   "counts": {
     "searchEligible": 8761,
-    "verifiedInMain": 593,
-    "pendingInMain": 8168,
+    "verifiedInMain": 596,
+    "pendingInMain": 8165,
     "verifiedLedgerOnly": 27,
-    "countBasis": "기존 검색 범위 기준 수치에서 PR #1140의 주닥 토너 1건을 main 검수 완료로 이동하고, 이번 회차 주닥 공식 원문 3건을 원장 전용 검수로 추가. 최신 main 전체 검색 필터·별칭 집계는 미재산정."
+    "countBasis": "기존 검색 범위 기준 수치에서 PR #1140의 주닥 토너 1건과 PR #1144의 주닥 앰플·크림 3건을 main 검수 완료로 이동. 최신 main 전체 검색 필터·별칭 집계는 미재산정."
   },
-  "catalogCountCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
+  "catalogCountCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
   "lastBatch": {
-    "checkedAt": "2026-12-20T16:13:00.000Z",
-    "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
+    "checkedAt": "2026-12-20T17:15:00.000Z",
+    "catalogCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
     "lookupIds": [
       "listed:e39769dba2e12c4322b3293f",
       "listed:736005af96e30589e429516e",
@@ -44834,14 +44852,16 @@
     "newHolds": [],
     "reusedExistingVerifiedEvidence": [],
     "newlyMergedFormulaIds": [
-      "listed:8ccfe24c3c5069277a8280ea"
+      "listed:e39769dba2e12c4322b3293f",
+      "listed:736005af96e30589e429516e",
+      "listed:cedc9a009b53c9fb125ca0e4"
     ],
     "nextLookupIds": [
       "listed:07195f63fb419d14563ee756",
       "listed:69452e0d1efa0e8c7ce62cb1",
       "listed:e17f1c37ffbf560824470d62"
     ],
-    "mergeStatus": "pr_1144_fresh_ci_queued_after_third_repair",
+    "mergeStatus": "pr_1144_merged_after_eight_fresh_successful_workflows_read_only_replay_and_clear_publication_guard",
     "validation": [
       {
         "checkedAt": "2026-12-20T15:55:00.000Z",
@@ -44867,7 +44887,7 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-20T16:52:00.000Z",
+        "checkedAt": "2026-12-20T17:15:00.000Z",
         "pr": 1144,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
         "head": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
@@ -44879,55 +44899,47 @@
         "workflowRuns": [
           {
             "id": 50652525037,
-            "name": "Basic care approval contract review",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50652524996,
-            "name": "Qualification evidence dry run",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50652525103,
-            "name": "Product and app regression checks",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50652525008,
-            "name": "Formula publication replay (read only)",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50652525090,
-            "name": "Serial evidence three batches verification",
-            "status": "queued",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50652524992,
-            "name": "Serial Bioderma evidence verification",
-            "status": "queued",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50652524996,
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50652525012,
-            "name": "Serial Manyo evidence verification",
-            "status": "queued",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50652525090,
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50652525151,
-            "name": "Qualification approval proposal",
-            "status": "queued",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50652525008,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50652525103,
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "status": "fresh_ci_queued_after_third_repair",
-        "result": "not_merged_fresh_ci_pending",
+        "status": "merged",
+        "result": "merged_after_eight_fresh_successful_workflows_read_only_replay_and_clear_publication_guard",
         "productionDeploymentRequested": false,
         "previousFailedHead": "721b9478231ca032f872e9f5e3106c7d66757cd7",
         "failedWorkflowRuns": [
@@ -44961,15 +44973,47 @@
             "repair": "검수된 listed ID 자체·24자리 ID·listingOnly·숫자 공식 상품번호·listing/official URL 동일·게시 레코드의 동일 ID/이름/분류/출처·양쪽 용량 미공개가 모두 일치할 때만 무용량 게시를 허용. 처방 별칭·다른 용량·검색 원본 불일치는 계속 차단.",
             "repairHead": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a"
           }
-        ]
+        ],
+        "mergeCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+        "successfulWorkflowRuns": [
+          50652525037,
+          50652524992,
+          50652524996,
+          50652525012,
+          50652525090,
+          50652525151,
+          50652525008,
+          50652525103
+        ],
+        "readOnlyReplayRunId": 50652525008,
+        "regressionRunId": 50652525103,
+        "mainBefore": "3531261eb57f35d6e2750158ff46acdc77eef17c",
+        "mergeGuard": {
+          "statuses": [
+            "in_progress",
+            "queued",
+            "waiting",
+            "requested",
+            "pending"
+          ],
+          "observedCounts": {
+            "in_progress": 3,
+            "queued": 5,
+            "waiting": 0,
+            "requested": 0,
+            "pending": 0
+          },
+          "result": "no_active_six_hour_catalog_publication"
+        },
+        "handedOffToRegisteredBrandAutomation": true
       }
     ],
     "counts": {
       "newlyVerified": 3,
       "newHolds": 0,
       "reused": 0,
-      "pendingInMain": 8168,
-      "merged": 1
+      "pendingInMain": 8165,
+      "merged": 3
     },
     "previousBatch": {
       "checkedAt": "2026-12-20T14:58:00.000Z",
@@ -45849,7 +45893,7 @@
       }
     }
   },
-  "mergeCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
+  "mergeCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
   "countMethod": "기존 검색 대상 집계에 이번 PR #1070의 검수 연결 순증 3건(세안제 2, 세럼 1)을 적용하고, 최신 main의 verifiedRoutineFormulas.json 직접 레코드 494개를 별도 확인.",
   "outOfScopeLookupIds": [
     {
@@ -53392,13 +53436,13 @@
     },
     "serum": {
       "searchEligible": 2502,
-      "verifiedInMain": 118,
-      "pendingInMain": 2384
+      "verifiedInMain": 120,
+      "pendingInMain": 2382
     },
     "moisturizer": {
       "searchEligible": 2369,
-      "verifiedInMain": 132,
-      "pendingInMain": 2237
+      "verifiedInMain": 133,
+      "pendingInMain": 2236
     },
     "cleanser": {
       "searchEligible": 1825,
@@ -56394,6 +56438,62 @@
       ],
       "status": "merged",
       "productionDeploymentRequested": false
+    },
+    {
+      "checkedAt": "2026-12-20T17:15:00.000Z",
+      "pr": 1144,
+      "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
+      "head": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
+      "mergeCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
+      "lookupIds": [
+        "listed:e39769dba2e12c4322b3293f",
+        "listed:736005af96e30589e429516e",
+        "listed:cedc9a009b53c9fb125ca0e4"
+      ],
+      "successfulWorkflowRuns": [
+        50652525037,
+        50652524992,
+        50652524996,
+        50652525012,
+        50652525090,
+        50652525151,
+        50652525008,
+        50652525103
+      ],
+      "readOnlyReplayRunId": 50652525008,
+      "regressionRunId": 50652525103,
+      "mainBefore": "3531261eb57f35d6e2750158ff46acdc77eef17c",
+      "previousFailedHead": "721b9478231ca032f872e9f5e3106c7d66757cd7",
+      "previousFailedWorkflowRuns": [
+        50647307421,
+        50647307455
+      ],
+      "repair": "정확한 listed ID 자체·숫자 공식 SKU·동일 listing/official URL·양쪽 용량 미공개가 모두 일치할 때만 무용량 직접 전성분을 허용하고 별칭·다른 용량은 계속 차단.",
+      "formulaSha256ByLookupId": {
+        "listed:e39769dba2e12c4322b3293f": "78f752985a910460ff23700ff276bec57c5db9b730159703c19b14335b56198a",
+        "listed:736005af96e30589e429516e": "f8edade5daede8e2b092d9789a6fddcff821e5ab815b81c12106ef2eff6e6d9f",
+        "listed:cedc9a009b53c9fb125ca0e4": "228e129842dc5aa8d8a58ffd2ce0ee2df977663f625ec87bbfcc416fba01cc5b"
+      },
+      "mergeGuard": {
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "observedCounts": {
+          "in_progress": 3,
+          "queued": 5,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "result": "no_active_six_hour_catalog_publication"
+      },
+      "result": "merged_after_eight_fresh_successful_workflows_read_only_replay_and_clear_publication_guard",
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "newSearchIntake": {
@@ -57046,21 +57146,8 @@
   "userRecordsModified": false,
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
-  "countByCategoryStatus": "known_pr_1087_delta_applied; prior category totals not reconciled",
-  "openFormulaPublications": [
-    {
-      "pr": 1144,
-      "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
-      "head": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
-      "lookupIds": [
-        "listed:e39769dba2e12c4322b3293f",
-        "listed:736005af96e30589e429516e",
-        "listed:cedc9a009b53c9fb125ca0e4"
-      ],
-      "status": "fresh_ci_queued_after_third_repair",
-      "checkedAt": "2026-12-20T16:52:00.000Z"
-    }
-  ],
+  "countByCategoryStatus": "known_pr_1087_delta_applied; PR #1144 serum +2 and moisturizer +1 applied; prior category totals not reconciled",
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:07195f63fb419d14563ee756",
