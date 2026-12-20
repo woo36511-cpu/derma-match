@@ -1371,7 +1371,26 @@ test('Eight reviewed December 17 rows: strict serial reconciliation and current 
  for(const id of ids){
   assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
   assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
-  assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id)&&!registry.records.some(p=>p.lookupId===id||p.id===id));
+  assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+  // This historical evidence-only replay must also work after a separate,
+  // independently replayed limited-basic approval. Never treat it as strict.
+  const basicMatches=registry.records.filter(p=>p.lookupId===id||p.id===id);
+  if(basicMatches.length){
+   assert.equal(id,'listed:6f51763e793703577259a336');
+   assert.equal(basicMatches.length,1);
+   const record=basicMatches[0],formula=formulas[id];
+   assert.equal(record.lookupId,id);
+   assert.equal(record.formulaHash,fingerprint(formula));
+   assert.equal(record.name,formula.name);
+   assert.equal(record.volume,formula.volume);
+   assert.equal(record.sourceUrl,formula.sourceUrl);
+   assert.equal(record.status,'reviewed_basic');
+   assert.equal(record.scope,'general_adult_dry_basic_moisturizing_only');
+   assert.equal(record.hydrationLevel,null);
+   assert.equal(record.texture,null);
+   assert.equal(record.tolerability,'unconfirmed');
+   assert.equal(record.sensitivitySafe,false);
+  }
   delete previous[id];
  }
  const otherNames=(await readdir(new URL('./evidence-batches/',import.meta.url))).filter(n=>n.endsWith('.json')&&!names.includes(n));
