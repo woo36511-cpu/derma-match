@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:49:25.946Z",
+  "updatedAt": "2026-12-20T13:43:46.263Z",
   "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
   "previousVerifiedFormulaRecords": 519,
   "lastCheckedLookupId": "lookup:aplb:290",
@@ -43715,7 +43715,7 @@
   },
   "catalogCountCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
   "lastBatch": {
-    "checkedAt": "2026-12-20T12:49:25.946Z",
+    "checkedAt": "2026-12-20T13:43:46.263Z",
     "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
     "lookupIds": [
       "lookup:anua:599",
@@ -43753,7 +43753,7 @@
       "listed:e282a1c6f5929de6be08",
       "listed:0950e4a13e521512ef3c70ca"
     ],
-    "mergeStatus": "pr_1135_merged_pr_1138_ci_pending",
+    "mergeStatus": "pr_1138_test_repaired_fresh_ci_queued",
     "validation": [
       {
         "checkedAt": "2026-12-20T12:49:25.946Z",
@@ -43791,64 +43791,81 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
+        "checkedAt": "2026-12-20T13:43:46.263Z",
         "pr": 1138,
-        "head": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+        "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
         "lookupIds": [
           "lookup:anua:538",
           "listed:bcbf63e25ab14e1d458fa21a"
         ],
-        "status": "ci_pending",
+        "status": "fresh_ci_queued_after_test_repair",
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1138",
-        "workflowRuns": [
+        "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+        "failedWorkflowRuns": [
           {
             "id": 50627138987,
             "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50627138959,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50627138981,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50627138947,
-            "name": "Serial Manyo evidence verification",
-            "status": "in_progress",
-            "conclusion": null
+            "conclusion": "failure"
           },
           {
             "id": 50627138954,
             "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50627138956,
-            "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50627138993,
-            "name": "Serial evidence three batches verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50627139047,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
+            "conclusion": "failure"
           }
-        ]
+        ],
+        "failureCause": "제나벨 108 전성분 연결 후 검색 등록 회귀 테스트가 readOfficialFormula 결과를 계속 null로 기대한 오래된 단언. 제품 ID·검색 분류·추천 미편입은 정상이고 동일 단언 한 건 때문에 두 워크플로가 실패.",
+        "repair": "검색 등록 6개를 데이터로 순회하면서 제나벨 108만 전성분 존재를 기대하도록 비조건부 단언으로 정합화. 다른 5개는 null 기대 유지.",
+        "workflowRuns": [
+          {
+            "id": 50632810788,
+            "name": "Basic care approval contract review",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810810,
+            "name": "Qualification approval proposal",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810794,
+            "name": "Serial Manyo evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810826,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810856,
+            "name": "Serial Bioderma evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810824,
+            "name": "Serial evidence three batches verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810787,
+            "name": "Formula publication replay (read only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50632810786,
+            "name": "Qualification evidence dry run",
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "productionDeploymentRequested": false
       }
     ],
     "previousBatch": {
@@ -55064,64 +55081,81 @@
   "countByCategoryStatus": "known_pr_1087_delta_applied; prior category totals not reconciled",
   "openFormulaPublications": [
     {
+      "checkedAt": "2026-12-20T13:43:46.263Z",
       "pr": 1138,
-      "head": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+      "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
       "lookupIds": [
         "lookup:anua:538",
         "listed:bcbf63e25ab14e1d458fa21a"
       ],
-      "status": "ci_pending",
+      "status": "fresh_ci_queued_after_test_repair",
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1138",
-      "workflowRuns": [
+      "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+      "failedWorkflowRuns": [
         {
           "id": 50627138987,
           "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50627138959,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50627138981,
-          "name": "Qualification approval proposal",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50627138947,
-          "name": "Serial Manyo evidence verification",
-          "status": "in_progress",
-          "conclusion": null
+          "conclusion": "failure"
         },
         {
           "id": 50627138954,
           "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50627138956,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50627138993,
-          "name": "Serial evidence three batches verification",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50627139047,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
+          "conclusion": "failure"
         }
-      ]
+      ],
+      "failureCause": "제나벨 108 전성분 연결 후 검색 등록 회귀 테스트가 readOfficialFormula 결과를 계속 null로 기대한 오래된 단언. 제품 ID·검색 분류·추천 미편입은 정상이고 동일 단언 한 건 때문에 두 워크플로가 실패.",
+      "repair": "검색 등록 6개를 데이터로 순회하면서 제나벨 108만 전성분 존재를 기대하도록 비조건부 단언으로 정합화. 다른 5개는 null 기대 유지.",
+      "workflowRuns": [
+        {
+          "id": 50632810788,
+          "name": "Basic care approval contract review",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810810,
+          "name": "Qualification approval proposal",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810794,
+          "name": "Serial Manyo evidence verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810826,
+          "name": "Product and app regression checks",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810856,
+          "name": "Serial Bioderma evidence verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810824,
+          "name": "Serial evidence three batches verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810787,
+          "name": "Formula publication replay (read only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50632810786,
+          "name": "Qualification evidence dry run",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "productionDeploymentRequested": false
     }
   ],
   "nextBatchResearch": {
