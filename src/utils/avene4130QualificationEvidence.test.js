@@ -1,0 +1,40 @@
+/** @jest-environment node */
+/* global globalThis */
+import {evaluateBatch,fingerprint} from "../../scripts/qualification/evaluate.mjs";
+import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
+import {qualificationListings} from "../../scripts/qualification/qualificationListings.mjs";
+import scopeCheck from "./getAdultFacialScopeIssue";
+import base from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import sources from "../data/listedFormulaSources.json";
+import formulas from "../data/verifiedRoutineFormulas.json";
+import approvals from "../data/catalogRecommendationApprovals.json";
+import evidence from "../data/catalogQualificationEvidence.json";
+import batch from "../../scripts/qualification/evidence-batches/avene4130-role-20261207-2250.json";
+import supplement from "../../scripts/qualification/supplemental-observations/20261207-2250-four-slot-source-followup.json";
+const nativeClone=globalThis.structuredClone;
+beforeAll(()=>{globalThis.structuredClone=value=>JSON.parse(JSON.stringify(value));});
+afterAll(()=>{if(nativeClone)globalThis.structuredClone=nativeClone;else delete globalThis.structuredClone;});
+test("reused Avene role only and alternative-source observations remain separate from approval",()=>{
+ const id="lookup:avene:3282770144130";
+ const listings=qualificationListings(base,expansion,retail,sources);
+ for(const x of [...supplement.records,...supplement.attempts])expect(fingerprint(formulas[x.lookupId])).toBe(x.formulaHash);
+ expect(fingerprint(formulas[id])).toBe(batch[id].formulaHash);
+ expect(Object.keys(batch[id].facts)).toEqual(["role"]);
+ const snapshot=JSON.stringify({formulas,evidence,approvals});
+ const input={main:evidence,batches:[batch],formulas,listings,fingerprint};
+ const merged=mergeEvidence(input);
+ expect(merged.added).toEqual([id]);
+ expect(mergeEvidence({...input,main:merged.evidence}).added).toEqual([]);
+ const before=evaluateBatch({listings,formulas,approvals,evidenceById:evidence,scopeCheck});
+ const after=evaluateBatch({listings,formulas,approvals,evidenceById:merged.evidence,scopeCheck});
+ expect(after.filter(x=>x.lookupId!==id)).toEqual(before.filter(x=>x.lookupId!==id));
+ const row=after.find(x=>x.lookupId===id);
+ expect(row.status).toBe("hold");
+ expect(row.gaps).not.toContain("official_basic_role_unconfirmed");
+ expect(row.gaps).toContain("usage_unconfirmed");
+ expect(row.gaps).toContain("tolerability_review_incomplete");
+ expect(JSON.stringify({formulas,evidence,approvals})).toBe(snapshot);
+ console.log("AVENE_ROLE_AUDIT "+JSON.stringify({id,gaps:row.gaps,added:merged.added,ready:after.filter(x=>x.status==="ready_for_integration").map(x=>x.lookupId)}));
+});
