@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:53:48.138Z",
-  "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
+  "updatedAt": "2026-12-20T14:02:15.735Z",
+  "catalogCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
   "previousVerifiedFormulaRecords": 519,
   "lastCheckedLookupId": "listed:4edc9eb5983a310ed6723d7a",
   "nextLookupIds": [
@@ -9985,14 +9985,14 @@
       "versionNote": "PC·모바일 공식 SKU 538의 국내 80ml 단품 용량과 전성분 배열이 일치.",
       "status": "verified_official_disclosure",
       "reused": true,
-      "publication": "pr_open_ci_pending",
+      "publication": "merged_main_awaiting_operational_handoff",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1138",
-      "prHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
-      "workflowRunId": 47268801370,
-      "mergeCommit": null,
+      "prHead": "269e303c71fe57a50a4601028f7e6f875a6eea14",
+      "workflowRunId": 50632810787,
+      "mergeCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
       "revalidationNote": "2026-12-20 현행 국내 공식 SKU 538에서 제품명·80ml·코스맥스/더파운더즈·65개 전체 전성분 순서가 과거 검수 해시 1afca21e…와 동일함을 재확인. 기존 활성 기록은 재검수 아카이브에 보존되어 있어 PR #1135 병합 뒤 별도 소형 PR로 안전하게 재활성화.",
       "currentArchiveHash": "1afca21e219be6b01549a72019be55956fee11ecb514b33bab5f16883df8e872",
-      "lastSourceRecheckedAt": "2026-12-20T12:49:25.946Z",
+      "lastSourceRecheckedAt": "2026-12-20T14:02:15.735Z",
       "formulaHash": "1afca21e219be6b01549a72019be55956fee11ecb514b33bab5f16883df8e872"
     },
     {
@@ -43705,16 +43705,17 @@
       "status": "verified_official_current_disclosure",
       "reused": false,
       "versionNote": "현행 공식몰은 향료·리모넨·리날룰을 포함한 28성분을 공개. SSG의 사용기한 2025-10-10 재고 고시는 향료 계열이 없는 25성분으로 배열도 달라 구 처방/재고로 분리하고, 현재 공식 SKU 108 근거를 채택.",
-      "publication": "pr_open_ci_pending",
+      "publication": "merged_main_awaiting_operational_handoff",
       "brandCoverageHandoff": {
         "observedAt": "2026-12-17T10:50:44.000Z",
         "status": "matched_and_resolved_current_official_version",
         "mainCommit": "195628e1cfa6273debf10cd29c7463efc09d805d"
       },
-      "lastSourceRecheckedAt": "2026-12-20T12:49:25.946Z",
+      "lastSourceRecheckedAt": "2026-12-20T14:02:15.735Z",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1138",
-      "prHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
-      "mergeCommit": null
+      "prHead": "269e303c71fe57a50a4601028f7e6f875a6eea14",
+      "mergeCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
+      "workflowRunId": 50632810826
     },
     {
       "id": "listed:82ea0a29729332006725",
@@ -44559,21 +44560,47 @@
   ],
   "counts": {
     "searchEligible": 8761,
-    "verifiedInMain": 590,
-    "pendingInMain": 8171,
-    "verifiedLedgerOnly": 27,
-    "countBasis": "이전 검색 범위 기준 수치에서 #1135 활성 1건과 이번 회차 공식 원문 확인 누적 14건을 원장 전용 검수로 추가. 최신 main 전체 검색 필터·별칭 집계는 미재산정."
+    "verifiedInMain": 592,
+    "pendingInMain": 8169,
+    "verifiedLedgerOnly": 25,
+    "countBasis": "기존 검색 범위 기준 수치에 PR #1138의 활성 전성분 2건을 main으로 이동하고, 이번 회차 공식 원문 확인 14건을 원장 전용 검수로 누적. 최신 main 전체 검색 필터·별칭 집계는 미재산정."
   },
   "catalogCountCommit": "ff2c7ecc0a79dc7645238f5ff00ddaa372a888f4",
   "lastBatch": {
-    "checkedAt": "2026-12-20T13:53:48.138Z",
-    "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
+    "checkedAt": "2026-12-20T14:02:15.735Z",
+    "catalogCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
     "lookupIds": [
+      "lookup:anua:538",
+      "listed:bcbf63e25ab14e1d458fa21a",
+      "listed:82ea0a29729332006725",
+      "listed:e282a1c6f5929de6be08",
+      "listed:0950e4a13e521512ef3c70ca",
+      "listed:afbf300c4e30af8f611d3c2d",
+      "listed:eb5a41ab0335e13bdaafaac3",
+      "listed:992d7c72c6aaf24e45707031",
+      "listed:894de3b3bb32b8e37fda1174",
+      "listed:5b3f845d822fc91b94e0ebdf",
+      "listed:734d2ade28035d72072aabd7",
+      "listed:b3971f62e571695dc8b64791",
+      "listed:54d9cc6dbeefc14e9287a491",
+      "listed:aeb74301695032684bd014e1",
       "listed:7e085afef41f370b1e0d318e",
       "listed:80a9ff99a27cdd7f58bef143",
       "listed:4edc9eb5983a310ed6723d7a"
     ],
     "newlyVerifiedSourceIds": [
+      "listed:82ea0a29729332006725",
+      "listed:e282a1c6f5929de6be08",
+      "listed:0950e4a13e521512ef3c70ca",
+      "listed:afbf300c4e30af8f611d3c2d",
+      "listed:eb5a41ab0335e13bdaafaac3",
+      "listed:992d7c72c6aaf24e45707031",
+      "listed:894de3b3bb32b8e37fda1174",
+      "listed:5b3f845d822fc91b94e0ebdf",
+      "listed:734d2ade28035d72072aabd7",
+      "listed:b3971f62e571695dc8b64791",
+      "listed:54d9cc6dbeefc14e9287a491",
+      "listed:aeb74301695032684bd014e1",
       "listed:7e085afef41f370b1e0d318e",
       "listed:80a9ff99a27cdd7f58bef143"
     ],
@@ -44581,119 +44608,111 @@
     "newHolds": [
       "listed:4edc9eb5983a310ed6723d7a"
     ],
-    "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
+    "reusedExistingVerifiedEvidence": [
+      "lookup:anua:538",
+      "listed:bcbf63e25ab14e1d458fa21a"
+    ],
+    "newlyMergedFormulaIds": [
+      "lookup:anua:538",
+      "listed:bcbf63e25ab14e1d458fa21a"
+    ],
     "counts": {
-      "newlyVerifiedSources": 2,
+      "newlyVerifiedSources": 14,
       "newHolds": 1,
       "revalidatedHolds": 0,
-      "reused": 0,
-      "newlyMerged": 0,
-      "pendingInMain": 8171
+      "reused": 2,
+      "newlyMerged": 2,
+      "pendingInMain": 8169
     },
     "nextLookupIds": [
       "listed:8ccfe24c3c5069277a8280ea",
       "listed:c64ca06ce853a6c5e3357ce9",
       "listed:edefff3d7b16db4085f666ab"
     ],
-    "mergeStatus": "two_zeroid_formulas_ledgered_one_joodoc_hold_pr_1138_two_checks_in_progress",
+    "mergeStatus": "pr_1138_merged_new_official_formulas_ledgered_next_publication_batch_ready",
     "validation": [
       {
-        "checkedAt": "2026-12-20T13:48:24.292Z",
+        "checkedAt": "2026-12-20T14:02:15.735Z",
         "pr": 1138,
         "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
+        "mergeCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
         "lookupIds": [
           "lookup:anua:538",
           "listed:bcbf63e25ab14e1d458fa21a"
         ],
-        "status": "six_success_product_regression_and_read_only_replay_in_progress",
-        "workflowRuns": [
-          {
-            "id": 50632810788,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50632810810,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50632810794,
-            "name": "Serial Manyo evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50632810826,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50632810856,
-            "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50632810824,
-            "name": "Serial evidence three batches verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50632810787,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50632810786,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          }
+        "successfulWorkflowRuns": [
+          50632810788,
+          50632810810,
+          50632810794,
+          50632810826,
+          50632810856,
+          50632810824,
+          50632810787,
+          50632810786
         ],
+        "readOnlyReplayRunId": 50632810787,
+        "regressionRunId": 50632810826,
+        "mainBefore": "28c8c5066e4438cc784a37079fe126df6053e6d2",
         "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
-        "failureCause": "제나벨 108 활성화 뒤에도 null을 기대한 단일 회귀 테스트 단언",
-        "repair": "제나벨 108만 전성분 존재를 기대하고 나머지 5개 null 기대를 유지하는 비조건부 단언으로 정합화",
-        "productionDeploymentRequested": false
+        "previousFailedWorkflowRuns": [
+          50627138987,
+          50627138954
+        ],
+        "repair": "제나벨 SKU 108만 활성 전성분 존재를 기대하고 다른 5개 검색 행의 null 기대를 보존하는 비조건부 회귀 단언으로 정합화.",
+        "mergeGuard": {
+          "statuses": [
+            "in_progress",
+            "queued",
+            "waiting",
+            "requested",
+            "pending"
+          ],
+          "observedCounts": {
+            "in_progress": 1,
+            "queued": 5,
+            "waiting": 0,
+            "requested": 0,
+            "pending": 0
+          },
+          "result": "no_active_six_hour_catalog_publication"
+        },
+        "result": "merged_after_eight_fresh_successful_workflows_read_only_replay_and_clear_publication_guard",
+        "productionDeploymentRequested": false,
+        "handedOffToRegisteredBrandAutomation": true
       }
     ],
     "previousBatch": {
-      "checkedAt": "2026-12-20T13:52:46.802Z",
+      "checkedAt": "2026-12-20T13:53:48.138Z",
       "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
       "lookupIds": [
-        "listed:b3971f62e571695dc8b64791",
-        "listed:54d9cc6dbeefc14e9287a491",
-        "listed:aeb74301695032684bd014e1"
+        "listed:7e085afef41f370b1e0d318e",
+        "listed:80a9ff99a27cdd7f58bef143",
+        "listed:4edc9eb5983a310ed6723d7a"
       ],
       "newlyVerifiedSourceIds": [
-        "listed:b3971f62e571695dc8b64791",
-        "listed:54d9cc6dbeefc14e9287a491",
-        "listed:aeb74301695032684bd014e1"
+        "listed:7e085afef41f370b1e0d318e",
+        "listed:80a9ff99a27cdd7f58bef143"
       ],
       "revalidatedHolds": [],
-      "newHolds": [],
+      "newHolds": [
+        "listed:4edc9eb5983a310ed6723d7a"
+      ],
       "reusedExistingVerifiedEvidence": [],
       "newlyMergedFormulaIds": [],
       "counts": {
-        "newlyVerifiedSources": 3,
-        "newHolds": 0,
+        "newlyVerifiedSources": 2,
+        "newHolds": 1,
         "revalidatedHolds": 0,
         "reused": 0,
         "newlyMerged": 0,
         "pendingInMain": 8171
       },
       "nextLookupIds": [
-        "listed:7e085afef41f370b1e0d318e",
-        "listed:80a9ff99a27cdd7f58bef143",
-        "listed:4edc9eb5983a310ed6723d7a"
+        "listed:8ccfe24c3c5069277a8280ea",
+        "listed:c64ca06ce853a6c5e3357ce9",
+        "listed:edefff3d7b16db4085f666ab"
       ],
-      "mergeStatus": "zeroid_official_formulas_ledgered_pr_1138_two_checks_in_progress",
+      "mergeStatus": "two_zeroid_formulas_ledgered_one_joodoc_hold_pr_1138_two_checks_in_progress",
       "validation": [
         {
           "checkedAt": "2026-12-20T13:48:24.292Z",
@@ -44761,17 +44780,17 @@
         }
       ],
       "previousBatch": {
-        "checkedAt": "2026-12-20T13:51:53.189Z",
+        "checkedAt": "2026-12-20T13:52:46.802Z",
         "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
         "lookupIds": [
-          "listed:894de3b3bb32b8e37fda1174",
-          "listed:5b3f845d822fc91b94e0ebdf",
-          "listed:734d2ade28035d72072aabd7"
+          "listed:b3971f62e571695dc8b64791",
+          "listed:54d9cc6dbeefc14e9287a491",
+          "listed:aeb74301695032684bd014e1"
         ],
         "newlyVerifiedSourceIds": [
-          "listed:894de3b3bb32b8e37fda1174",
-          "listed:5b3f845d822fc91b94e0ebdf",
-          "listed:734d2ade28035d72072aabd7"
+          "listed:b3971f62e571695dc8b64791",
+          "listed:54d9cc6dbeefc14e9287a491",
+          "listed:aeb74301695032684bd014e1"
         ],
         "revalidatedHolds": [],
         "newHolds": [],
@@ -44786,11 +44805,11 @@
           "pendingInMain": 8171
         },
         "nextLookupIds": [
-          "listed:b3971f62e571695dc8b64791",
-          "listed:54d9cc6dbeefc14e9287a491",
-          "listed:aeb74301695032684bd014e1"
+          "listed:7e085afef41f370b1e0d318e",
+          "listed:80a9ff99a27cdd7f58bef143",
+          "listed:4edc9eb5983a310ed6723d7a"
         ],
-        "mergeStatus": "genabelle_and_zeroid_official_formulas_ledgered_pr_1138_two_checks_in_progress",
+        "mergeStatus": "zeroid_official_formulas_ledgered_pr_1138_two_checks_in_progress",
         "validation": [
           {
             "checkedAt": "2026-12-20T13:48:24.292Z",
@@ -44858,17 +44877,17 @@
           }
         ],
         "previousBatch": {
-          "checkedAt": "2026-12-20T13:50:15.199Z",
+          "checkedAt": "2026-12-20T13:51:53.189Z",
           "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
           "lookupIds": [
-            "listed:afbf300c4e30af8f611d3c2d",
-            "listed:eb5a41ab0335e13bdaafaac3",
-            "listed:992d7c72c6aaf24e45707031"
+            "listed:894de3b3bb32b8e37fda1174",
+            "listed:5b3f845d822fc91b94e0ebdf",
+            "listed:734d2ade28035d72072aabd7"
           ],
           "newlyVerifiedSourceIds": [
-            "listed:afbf300c4e30af8f611d3c2d",
-            "listed:eb5a41ab0335e13bdaafaac3",
-            "listed:992d7c72c6aaf24e45707031"
+            "listed:894de3b3bb32b8e37fda1174",
+            "listed:5b3f845d822fc91b94e0ebdf",
+            "listed:734d2ade28035d72072aabd7"
           ],
           "revalidatedHolds": [],
           "newHolds": [],
@@ -44883,11 +44902,11 @@
             "pendingInMain": 8171
           },
           "nextLookupIds": [
-            "listed:894de3b3bb32b8e37fda1174",
-            "listed:5b3f845d822fc91b94e0ebdf",
-            "listed:734d2ade28035d72072aabd7"
+            "listed:b3971f62e571695dc8b64791",
+            "listed:54d9cc6dbeefc14e9287a491",
+            "listed:aeb74301695032684bd014e1"
           ],
-          "mergeStatus": "three_more_genabelle_official_formulas_ledgered_pr_1138_two_checks_in_progress",
+          "mergeStatus": "genabelle_and_zeroid_official_formulas_ledgered_pr_1138_two_checks_in_progress",
           "validation": [
             {
               "checkedAt": "2026-12-20T13:48:24.292Z",
@@ -44955,17 +44974,17 @@
             }
           ],
           "previousBatch": {
-            "checkedAt": "2026-12-20T13:48:24.292Z",
+            "checkedAt": "2026-12-20T13:50:15.199Z",
             "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
             "lookupIds": [
-              "listed:82ea0a29729332006725",
-              "listed:e282a1c6f5929de6be08",
-              "listed:0950e4a13e521512ef3c70ca"
+              "listed:afbf300c4e30af8f611d3c2d",
+              "listed:eb5a41ab0335e13bdaafaac3",
+              "listed:992d7c72c6aaf24e45707031"
             ],
             "newlyVerifiedSourceIds": [
-              "listed:82ea0a29729332006725",
-              "listed:e282a1c6f5929de6be08",
-              "listed:0950e4a13e521512ef3c70ca"
+              "listed:afbf300c4e30af8f611d3c2d",
+              "listed:eb5a41ab0335e13bdaafaac3",
+              "listed:992d7c72c6aaf24e45707031"
             ],
             "revalidatedHolds": [],
             "newHolds": [],
@@ -44980,11 +44999,11 @@
               "pendingInMain": 8171
             },
             "nextLookupIds": [
-              "listed:afbf300c4e30af8f611d3c2d",
-              "listed:eb5a41ab0335e13bdaafaac3",
-              "listed:992d7c72c6aaf24e45707031"
+              "listed:894de3b3bb32b8e37fda1174",
+              "listed:5b3f845d822fc91b94e0ebdf",
+              "listed:734d2ade28035d72072aabd7"
             ],
-            "mergeStatus": "three_official_formulas_ledgered_pr_1138_two_checks_in_progress",
+            "mergeStatus": "three_more_genabelle_official_formulas_ledgered_pr_1138_two_checks_in_progress",
             "validation": [
               {
                 "checkedAt": "2026-12-20T13:48:24.292Z",
@@ -45052,222 +45071,320 @@
               }
             ],
             "previousBatch": {
-              "checkedAt": "2026-12-20T13:43:46.263Z",
+              "checkedAt": "2026-12-20T13:48:24.292Z",
               "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
               "lookupIds": [
-                "lookup:anua:599",
-                "lookup:aplb:264",
-                "lookup:aplb:290",
-                "lookup:anua:494",
-                "lookup:anua:538",
-                "listed:bcbf63e25ab14e1d458fa21a"
-              ],
-              "newlyVerifiedSourceIds": [],
-              "revalidatedHolds": [
-                "lookup:anua:599",
-                "lookup:aplb:264",
-                "lookup:aplb:290"
-              ],
-              "newHolds": [],
-              "reusedExistingVerifiedEvidence": [
-                "lookup:anua:494",
-                "lookup:anua:538",
-                "listed:bcbf63e25ab14e1d458fa21a"
-              ],
-              "newlyMergedFormulaIds": [
-                "lookup:anua:494"
-              ],
-              "counts": {
-                "newlyVerifiedSources": 0,
-                "newHolds": 0,
-                "revalidatedHolds": 3,
-                "reused": 3,
-                "newlyMerged": 1,
-                "pendingInMain": 8171
-              },
-              "nextLookupIds": [
                 "listed:82ea0a29729332006725",
                 "listed:e282a1c6f5929de6be08",
                 "listed:0950e4a13e521512ef3c70ca"
               ],
-              "mergeStatus": "pr_1138_test_repaired_fresh_ci_queued",
+              "newlyVerifiedSourceIds": [
+                "listed:82ea0a29729332006725",
+                "listed:e282a1c6f5929de6be08",
+                "listed:0950e4a13e521512ef3c70ca"
+              ],
+              "revalidatedHolds": [],
+              "newHolds": [],
+              "reusedExistingVerifiedEvidence": [],
+              "newlyMergedFormulaIds": [],
+              "counts": {
+                "newlyVerifiedSources": 3,
+                "newHolds": 0,
+                "revalidatedHolds": 0,
+                "reused": 0,
+                "newlyMerged": 0,
+                "pendingInMain": 8171
+              },
+              "nextLookupIds": [
+                "listed:afbf300c4e30af8f611d3c2d",
+                "listed:eb5a41ab0335e13bdaafaac3",
+                "listed:992d7c72c6aaf24e45707031"
+              ],
+              "mergeStatus": "three_official_formulas_ledgered_pr_1138_two_checks_in_progress",
               "validation": [
                 {
-                  "checkedAt": "2026-12-20T12:49:25.946Z",
-                  "pr": 1135,
-                  "head": "e97287161f074ff9bb671dbcbba9d163cfa88618",
-                  "mergeCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
-                  "lookupIds": [
-                    "lookup:anua:494"
-                  ],
-                  "successfulWorkflowRuns": [
-                    50614700384,
-                    50614700342,
-                    50614700383,
-                    50614700349,
-                    50614700347,
-                    50614700348,
-                    50614700418,
-                    50614700340
-                  ],
-                  "readOnlyReplayRunId": 50614700384,
-                  "regressionRunId": 50614700340,
-                  "mainBefore": "a4d93bdf5387a17dab619a5a11d56bb3dd40673e",
-                  "mergeGuard": {
-                    "statuses": [
-                      "in_progress",
-                      "queued",
-                      "waiting",
-                      "requested",
-                      "pending"
-                    ],
-                    "result": "no_active_six_hour_catalog_publication"
-                  },
-                  "result": "merged_after_full_ci_read_only_replay_and_clear_publication_guard",
-                  "productionDeploymentRequested": false,
-                  "handedOffToRegisteredBrandAutomation": true
-                },
-                {
-                  "checkedAt": "2026-12-20T13:43:46.263Z",
+                  "checkedAt": "2026-12-20T13:48:24.292Z",
                   "pr": 1138,
                   "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
                   "lookupIds": [
                     "lookup:anua:538",
                     "listed:bcbf63e25ab14e1d458fa21a"
                   ],
-                  "status": "fresh_ci_queued_after_test_repair",
-                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1138",
-                  "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
-                  "failedWorkflowRuns": [
-                    {
-                      "id": 50627138987,
-                      "name": "Product and app regression checks",
-                      "conclusion": "failure"
-                    },
-                    {
-                      "id": 50627138954,
-                      "name": "Formula publication replay (read only)",
-                      "conclusion": "failure"
-                    }
-                  ],
-                  "failureCause": "제나벨 108 전성분 연결 후 검색 등록 회귀 테스트가 readOfficialFormula 결과를 계속 null로 기대한 오래된 단언. 제품 ID·검색 분류·추천 미편입은 정상이고 동일 단언 한 건 때문에 두 워크플로가 실패.",
-                  "repair": "검색 등록 6개를 데이터로 순회하면서 제나벨 108만 전성분 존재를 기대하도록 비조건부 단언으로 정합화. 다른 5개는 null 기대 유지.",
+                  "status": "six_success_product_regression_and_read_only_replay_in_progress",
                   "workflowRuns": [
                     {
                       "id": 50632810788,
                       "name": "Basic care approval contract review",
-                      "status": "queued",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     },
                     {
                       "id": 50632810810,
                       "name": "Qualification approval proposal",
-                      "status": "queued",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     },
                     {
                       "id": 50632810794,
                       "name": "Serial Manyo evidence verification",
-                      "status": "queued",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     },
                     {
                       "id": 50632810826,
                       "name": "Product and app regression checks",
-                      "status": "queued",
+                      "status": "in_progress",
                       "conclusion": null
                     },
                     {
                       "id": 50632810856,
                       "name": "Serial Bioderma evidence verification",
-                      "status": "queued",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     },
                     {
                       "id": 50632810824,
                       "name": "Serial evidence three batches verification",
-                      "status": "queued",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     },
                     {
                       "id": 50632810787,
                       "name": "Formula publication replay (read only)",
-                      "status": "queued",
+                      "status": "in_progress",
                       "conclusion": null
                     },
                     {
                       "id": 50632810786,
                       "name": "Qualification evidence dry run",
-                      "status": "queued",
-                      "conclusion": null
+                      "status": "completed",
+                      "conclusion": "success"
                     }
                   ],
+                  "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+                  "failureCause": "제나벨 108 활성화 뒤에도 null을 기대한 단일 회귀 테스트 단언",
+                  "repair": "제나벨 108만 전성분 존재를 기대하고 나머지 5개 null 기대를 유지하는 비조건부 단언으로 정합화",
                   "productionDeploymentRequested": false
                 }
               ],
               "previousBatch": {
-                "checkedAt": "2026-12-20T10:50:52.088Z",
-                "catalogCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+                "checkedAt": "2026-12-20T13:43:46.263Z",
+                "catalogCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
                 "lookupIds": [
+                  "lookup:anua:599",
+                  "lookup:aplb:264",
+                  "lookup:aplb:290",
+                  "lookup:anua:494",
                   "lookup:anua:538",
-                  "lookup:anua:586",
-                  "lookup:anua:587",
                   "listed:bcbf63e25ab14e1d458fa21a"
                 ],
-                "newlyVerifiedSourceIds": [
-                  "listed:bcbf63e25ab14e1d458fa21a"
-                ],
-                "newHolds": [],
+                "newlyVerifiedSourceIds": [],
                 "revalidatedHolds": [
-                  "lookup:anua:586",
-                  "lookup:anua:587"
-                ],
-                "reusedExistingVerifiedEvidence": [
-                  "lookup:anua:538"
-                ],
-                "newlyMergedFormulaIds": [],
-                "counts": {
-                  "newlyVerifiedSources": 1,
-                  "newHolds": 0,
-                  "revalidatedHolds": 2,
-                  "reused": 1,
-                  "newlyMerged": 0,
-                  "pendingInMain": 8172
-                },
-                "nextLookupIds": [
                   "lookup:anua:599",
                   "lookup:aplb:264",
                   "lookup:aplb:290"
                 ],
-                "mergeStatus": "pr_1135_repair_head_final_two_checks_in_progress_next_small_pr_deferred_to_avoid_file_conflict",
+                "newHolds": [],
+                "reusedExistingVerifiedEvidence": [
+                  "lookup:anua:494",
+                  "lookup:anua:538",
+                  "listed:bcbf63e25ab14e1d458fa21a"
+                ],
+                "newlyMergedFormulaIds": [
+                  "lookup:anua:494"
+                ],
+                "counts": {
+                  "newlyVerifiedSources": 0,
+                  "newHolds": 0,
+                  "revalidatedHolds": 3,
+                  "reused": 3,
+                  "newlyMerged": 1,
+                  "pendingInMain": 8171
+                },
+                "nextLookupIds": [
+                  "listed:82ea0a29729332006725",
+                  "listed:e282a1c6f5929de6be08",
+                  "listed:0950e4a13e521512ef3c70ca"
+                ],
+                "mergeStatus": "pr_1138_test_repaired_fresh_ci_queued",
                 "validation": [
                   {
+                    "checkedAt": "2026-12-20T12:49:25.946Z",
                     "pr": 1135,
                     "head": "e97287161f074ff9bb671dbcbba9d163cfa88618",
+                    "mergeCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
                     "lookupIds": [
                       "lookup:anua:494"
                     ],
-                    "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
-                    "workflowRunIds": [
-                      50614700342,
+                    "successfulWorkflowRuns": [
                       50614700384,
-                      50614700340,
+                      50614700342,
                       50614700383,
                       50614700349,
                       50614700347,
                       50614700348,
-                      50614700418
+                      50614700418,
+                      50614700340
                     ],
                     "readOnlyReplayRunId": 50614700384,
-                    "productAndAppRegressionRunId": 50614700340,
-                    "previousFailedHead": "d12a76a265aa01e9cdb2ba9093d2f4086f6309ff",
-                    "previousProductAndAppRegressionRunId": 50609814269,
-                    "previousReadOnlyReplayRunId": 50609814270,
-                    "failureCause": "활성 전성분으로 복구한 lookup:anua:494와 재검수 아카이브 currentlyActive=false가 불일치. 기존 활성 레코드 보존 계약에 맞춰 아카이브 상태만 true로 정합화.",
-                    "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+                    "regressionRunId": 50614700340,
+                    "mainBefore": "a4d93bdf5387a17dab619a5a11d56bb3dd40673e",
+                    "mergeGuard": {
+                      "statuses": [
+                        "in_progress",
+                        "queued",
+                        "waiting",
+                        "requested",
+                        "pending"
+                      ],
+                      "result": "no_active_six_hour_catalog_publication"
+                    },
+                    "result": "merged_after_full_ci_read_only_replay_and_clear_publication_guard",
+                    "productionDeploymentRequested": false,
+                    "handedOffToRegisteredBrandAutomation": true
+                  },
+                  {
+                    "checkedAt": "2026-12-20T13:43:46.263Z",
+                    "pr": 1138,
+                    "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
+                    "lookupIds": [
+                      "lookup:anua:538",
+                      "listed:bcbf63e25ab14e1d458fa21a"
+                    ],
+                    "status": "fresh_ci_queued_after_test_repair",
+                    "url": "https://github.com/woo36511-cpu/derma-match/pull/1138",
+                    "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+                    "failedWorkflowRuns": [
+                      {
+                        "id": 50627138987,
+                        "name": "Product and app regression checks",
+                        "conclusion": "failure"
+                      },
+                      {
+                        "id": 50627138954,
+                        "name": "Formula publication replay (read only)",
+                        "conclusion": "failure"
+                      }
+                    ],
+                    "failureCause": "제나벨 108 전성분 연결 후 검색 등록 회귀 테스트가 readOfficialFormula 결과를 계속 null로 기대한 오래된 단언. 제품 ID·검색 분류·추천 미편입은 정상이고 동일 단언 한 건 때문에 두 워크플로가 실패.",
+                    "repair": "검색 등록 6개를 데이터로 순회하면서 제나벨 108만 전성분 존재를 기대하도록 비조건부 단언으로 정합화. 다른 5개는 null 기대 유지.",
+                    "workflowRuns": [
+                      {
+                        "id": 50632810788,
+                        "name": "Basic care approval contract review",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810810,
+                        "name": "Qualification approval proposal",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810794,
+                        "name": "Serial Manyo evidence verification",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810826,
+                        "name": "Product and app regression checks",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810856,
+                        "name": "Serial Bioderma evidence verification",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810824,
+                        "name": "Serial evidence three batches verification",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810787,
+                        "name": "Formula publication replay (read only)",
+                        "status": "queued",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 50632810786,
+                        "name": "Qualification evidence dry run",
+                        "status": "queued",
+                        "conclusion": null
+                      }
+                    ],
                     "productionDeploymentRequested": false
                   }
-                ]
+                ],
+                "previousBatch": {
+                  "checkedAt": "2026-12-20T10:50:52.088Z",
+                  "catalogCommit": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+                  "lookupIds": [
+                    "lookup:anua:538",
+                    "lookup:anua:586",
+                    "lookup:anua:587",
+                    "listed:bcbf63e25ab14e1d458fa21a"
+                  ],
+                  "newlyVerifiedSourceIds": [
+                    "listed:bcbf63e25ab14e1d458fa21a"
+                  ],
+                  "newHolds": [],
+                  "revalidatedHolds": [
+                    "lookup:anua:586",
+                    "lookup:anua:587"
+                  ],
+                  "reusedExistingVerifiedEvidence": [
+                    "lookup:anua:538"
+                  ],
+                  "newlyMergedFormulaIds": [],
+                  "counts": {
+                    "newlyVerifiedSources": 1,
+                    "newHolds": 0,
+                    "revalidatedHolds": 2,
+                    "reused": 1,
+                    "newlyMerged": 0,
+                    "pendingInMain": 8172
+                  },
+                  "nextLookupIds": [
+                    "lookup:anua:599",
+                    "lookup:aplb:264",
+                    "lookup:aplb:290"
+                  ],
+                  "mergeStatus": "pr_1135_repair_head_final_two_checks_in_progress_next_small_pr_deferred_to_avoid_file_conflict",
+                  "validation": [
+                    {
+                      "pr": 1135,
+                      "head": "e97287161f074ff9bb671dbcbba9d163cfa88618",
+                      "lookupIds": [
+                        "lookup:anua:494"
+                      ],
+                      "status": "six_checks_success_product_regression_and_read_only_replay_in_progress",
+                      "workflowRunIds": [
+                        50614700342,
+                        50614700384,
+                        50614700340,
+                        50614700383,
+                        50614700349,
+                        50614700347,
+                        50614700348,
+                        50614700418
+                      ],
+                      "readOnlyReplayRunId": 50614700384,
+                      "productAndAppRegressionRunId": 50614700340,
+                      "previousFailedHead": "d12a76a265aa01e9cdb2ba9093d2f4086f6309ff",
+                      "previousProductAndAppRegressionRunId": 50609814269,
+                      "previousReadOnlyReplayRunId": 50609814270,
+                      "failureCause": "활성 전성분으로 복구한 lookup:anua:494와 재검수 아카이브 currentlyActive=false가 불일치. 기존 활성 레코드 보존 계약에 맞춰 아카이브 상태만 true로 정합화.",
+                      "latestMain": "d620c17a19a765e1caf6f8689c292de9a6cce595",
+                      "productionDeploymentRequested": false
+                    }
+                  ]
+                }
               }
             }
           }
@@ -45275,7 +45392,7 @@
       }
     }
   },
-  "mergeCommit": "28c8c5066e4438cc784a37079fe126df6053e6d2",
+  "mergeCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
   "countMethod": "기존 검색 대상 집계에 이번 PR #1070의 검수 연결 순증 3건(세안제 2, 세럼 1)을 적용하고, 최신 main의 verifiedRoutineFormulas.json 직접 레코드 494개를 별도 확인.",
   "outOfScopeLookupIds": [
     {
@@ -52798,15 +52915,7 @@
       "recoveredLookupId": "lookup:anua:494"
     }
   },
-  "pendingPublication": {
-    "pr": 1138,
-    "head": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
-    "lookupIds": [
-      "lookup:anua:538",
-      "listed:bcbf63e25ab14e1d458fa21a"
-    ],
-    "status": "ci_pending"
-  },
+  "pendingPublication": null,
   "latestObservedProduction": {
     "commit": "67eaa53cb53f5b5bdc9744f7816c0eefa5324d8c",
     "deploymentId": "dpl_7PWTh5bxRr4xyvkkYG7u4C3ZBgDr",
@@ -55768,6 +55877,55 @@
       "result": "merged_after_full_ci_read_only_replay_and_clear_publication_guard",
       "productionDeploymentRequested": false,
       "handedOffToRegisteredBrandAutomation": true
+    },
+    {
+      "checkedAt": "2026-12-20T14:02:15.735Z",
+      "pr": 1138,
+      "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
+      "mergeCommit": "51b96752c922652bdab99a19259ec987fd1c8793",
+      "lookupIds": [
+        "lookup:anua:538",
+        "listed:bcbf63e25ab14e1d458fa21a"
+      ],
+      "successfulWorkflowRuns": [
+        50632810788,
+        50632810810,
+        50632810794,
+        50632810826,
+        50632810856,
+        50632810824,
+        50632810787,
+        50632810786
+      ],
+      "readOnlyReplayRunId": 50632810787,
+      "regressionRunId": 50632810826,
+      "mainBefore": "28c8c5066e4438cc784a37079fe126df6053e6d2",
+      "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
+      "previousFailedWorkflowRuns": [
+        50627138987,
+        50627138954
+      ],
+      "repair": "제나벨 SKU 108만 활성 전성분 존재를 기대하고 다른 5개 검색 행의 null 기대를 보존하는 비조건부 회귀 단언으로 정합화.",
+      "mergeGuard": {
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "observedCounts": {
+          "in_progress": 1,
+          "queued": 5,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "result": "no_active_six_hour_catalog_publication"
+      },
+      "result": "merged_after_eight_fresh_successful_workflows_read_only_replay_and_clear_publication_guard",
+      "productionDeploymentRequested": false,
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "newSearchIntake": {
@@ -56421,85 +56579,7 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "known_pr_1087_delta_applied; prior category totals not reconciled",
-  "openFormulaPublications": [
-    {
-      "checkedAt": "2026-12-20T13:48:24.292Z",
-      "pr": 1138,
-      "head": "269e303c71fe57a50a4601028f7e6f875a6eea14",
-      "lookupIds": [
-        "lookup:anua:538",
-        "listed:bcbf63e25ab14e1d458fa21a"
-      ],
-      "status": "fresh_ci_six_success_two_in_progress",
-      "url": "https://github.com/woo36511-cpu/derma-match/pull/1138",
-      "previousFailedHead": "9aea1c825f412b5903996c811c2cebdfdf06b0f1",
-      "failedWorkflowRuns": [
-        {
-          "id": 50627138987,
-          "name": "Product and app regression checks",
-          "conclusion": "failure"
-        },
-        {
-          "id": 50627138954,
-          "name": "Formula publication replay (read only)",
-          "conclusion": "failure"
-        }
-      ],
-      "failureCause": "제나벨 108 전성분 연결 후 검색 등록 회귀 테스트가 readOfficialFormula 결과를 계속 null로 기대한 오래된 단언. 제품 ID·검색 분류·추천 미편입은 정상이고 동일 단언 한 건 때문에 두 워크플로가 실패.",
-      "repair": "검색 등록 6개를 데이터로 순회하면서 제나벨 108만 전성분 존재를 기대하도록 비조건부 단언으로 정합화. 다른 5개는 null 기대 유지.",
-      "workflowRuns": [
-        {
-          "id": 50632810788,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50632810810,
-          "name": "Qualification approval proposal",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50632810794,
-          "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50632810826,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50632810856,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50632810824,
-          "name": "Serial evidence three batches verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50632810787,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50632810786,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "productionDeploymentRequested": false
-    }
-  ],
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:8ccfe24c3c5069277a8280ea",
