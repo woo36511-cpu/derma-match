@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:13:00.000Z",
+  "updatedAt": "2026-12-20T16:52:00.000Z",
   "catalogCommit": "205d8d76ea52b6d1589241aecef871dabe950b77",
   "previousVerifiedFormulaRecords": 519,
   "lastCheckedLookupId": "listed:cedc9a009b53c9fb125ca0e4",
@@ -44841,7 +44841,7 @@
       "listed:69452e0d1efa0e8c7ce62cb1",
       "listed:e17f1c37ffbf560824470d62"
     ],
-    "mergeStatus": "pr_1140_merged_pr_1144_six_success_core_checks_in_progress",
+    "mergeStatus": "pr_1144_fresh_ci_queued_after_third_repair",
     "validation": [
       {
         "checkedAt": "2026-12-20T15:55:00.000Z",
@@ -44867,10 +44867,10 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-20T16:13:00.000Z",
+        "checkedAt": "2026-12-20T16:52:00.000Z",
         "pr": 1144,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
-        "head": "721b9478231ca032f872e9f5e3106c7d66757cd7",
+        "head": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
         "lookupIds": [
           "listed:e39769dba2e12c4322b3293f",
           "listed:736005af96e30589e429516e",
@@ -44878,66 +44878,71 @@
         ],
         "workflowRuns": [
           {
-            "id": 50647307455,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
+            "id": 50652525037,
+            "name": "Basic care approval contract review",
+            "status": "queued",
             "conclusion": null
           },
+          {
+            "id": 50652524996,
+            "name": "Qualification evidence dry run",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50652525103,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50652525008,
+            "name": "Formula publication replay (read only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50652525090,
+            "name": "Serial evidence three batches verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50652524992,
+            "name": "Serial Bioderma evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50652525012,
+            "name": "Serial Manyo evidence verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50652525151,
+            "name": "Qualification approval proposal",
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "status": "fresh_ci_queued_after_third_repair",
+        "result": "not_merged_fresh_ci_pending",
+        "productionDeploymentRequested": false,
+        "previousFailedHead": "721b9478231ca032f872e9f5e3106c7d66757cd7",
+        "failedWorkflowRuns": [
           {
             "id": 50647307421,
             "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
+            "conclusion": "failure"
           },
           {
-            "id": 50647307483,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50647307458,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50647307548,
-            "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50647307408,
-            "name": "Serial evidence three batches verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50647307405,
-            "name": "Serial Manyo evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50647307522,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "status": "six_success_product_regression_and_read_only_replay_in_progress",
-        "result": "not_merged_core_checks_pending",
-        "productionDeploymentRequested": false,
-        "previousFailedHead": "46a96f725a2dbb38d60f2e94b0932711b8ff05d2",
-        "failedWorkflowRuns": [
-          {
-            "id": 50646540030,
-            "name": "Formula publication replay (read only)",
+            "id": 50647307455,
+            "name": "Product and app regression checks",
             "conclusion": "failure"
           }
         ],
-        "failureCause": "listedFormulaBridge의 기존 인벤토리 계약이 공식 SKU·현재 페이지·전체 전성분을 정확히 검수한 상품도 용량이 비어 있으면 ready에서 제외해, 주닥 SKU 45 추가 후 전체 source seed의 ready 단언이 실패.",
+        "failureCause": "listedFormulaBridge에서 정확한 무용량 직접 검수를 ready로 보존했지만, 앱 readOfficialFormula가 게시 레코드에도 ml/g 용량을 강제해 주닥 SKU 45의 전성분을 null로 반환. 두 워크플로는 같은 joodoc 회귀 단언 2건에서 실패했고 다른 6개 워크플로는 성공.",
         "repair": "공식 SKU 숫자·listing/official/identityReference 페이지가 모두 같은 정확한 단일 상품이고 양쪽 용량이 모두 비어 있을 때만 직접 전성분 연결을 허용. 용량 추정과 무용량 별칭 공유는 계속 차단하고 회귀 테스트 추가.",
         "repairHistory": [
           {
@@ -44945,6 +44950,16 @@
             "failedRunId": 50646933773,
             "failureCause": "파이프라인의 합성 HTML 테스트가 모든 ready 상품에 용량 행이 있다고 가정해, 안전하게 허용된 무용량 직접 검수 상품에 문자열 undefined 용량을 생성하고 자동 원문 파서 통과를 기대함.",
             "repair": "자동 원문 파서 합성 검증은 용량이 공개된 상품에만 유지하고, 무용량 SKU 45가 정확한 직접 검수 경로로 ready에 남는지 별도 단언. 실제 앱 전성분 연결·검색·추천 미편입 검증은 joodoc 회귀 테스트에서 유지."
+          },
+          {
+            "failedHead": "721b9478231ca032f872e9f5e3106c7d66757cd7",
+            "failedRunIds": [
+              50647307421,
+              50647307455
+            ],
+            "failureCause": "listedFormulaBridge에서 정확한 무용량 직접 검수를 ready로 보존했지만, 앱 readOfficialFormula가 게시 레코드에도 ml/g 용량을 강제해 주닥 SKU 45의 전성분을 null로 반환. 두 워크플로는 같은 joodoc 회귀 단언 2건에서 실패했고 다른 6개 워크플로는 성공.",
+            "repair": "검수된 listed ID 자체·24자리 ID·listingOnly·숫자 공식 상품번호·listing/official URL 동일·게시 레코드의 동일 ID/이름/분류/출처·양쪽 용량 미공개가 모두 일치할 때만 무용량 게시를 허용. 처방 별칭·다른 용량·검색 원본 불일치는 계속 차단.",
+            "repairHead": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a"
           }
         ]
       }
@@ -57036,14 +57051,14 @@
     {
       "pr": 1144,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1144",
-      "head": "721b9478231ca032f872e9f5e3106c7d66757cd7",
+      "head": "70216f6dfdd44fffb10afd1149f935fb4cbdec2a",
       "lookupIds": [
         "listed:e39769dba2e12c4322b3293f",
         "listed:736005af96e30589e429516e",
         "listed:cedc9a009b53c9fb125ca0e4"
       ],
-      "status": "six_success_core_checks_in_progress",
-      "checkedAt": "2026-12-20T16:13:00.000Z"
+      "status": "fresh_ci_queued_after_third_repair",
+      "checkedAt": "2026-12-20T16:52:00.000Z"
     }
   ],
   "nextBatchResearch": {
@@ -57094,8 +57109,8 @@
         "status": "verified_official_current_disclosure_pr_open",
         "evidenceUrl": "https://joodoc.com/product/%EC%95%88%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A7%80-egf-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%95%B0%ED%94%8C-30ml/54/category/96/display/1/",
         "ingredientCount": 15,
-        "publication": "pr_1144_fresh_ci_queued_after_second_repair",
-        "nextAction": "PR #1144 수정 head의 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
+        "publication": "pr_1144_fresh_ci_queued_after_third_repair",
+        "nextAction": "PR #1144 head 70216f6의 전체 CI·읽기 전용 게시 재현 성공과 최신 main 호환성 및 병합 가드 확인."
       },
       {
         "id": "listed:736005af96e30589e429516e",
@@ -57103,8 +57118,8 @@
         "status": "verified_official_current_disclosure_pr_open",
         "evidenceUrl": "https://joodoc.com/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EC%9D%B4%EB%93%9C-c-%EC%88%98%EB%94%A9-%EC%95%B0%ED%94%8C-30ml/27/category/96/display/1/",
         "ingredientCount": 36,
-        "publication": "pr_1144_fresh_ci_queued_after_second_repair",
-        "nextAction": "PR #1144 수정 head의 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
+        "publication": "pr_1144_fresh_ci_queued_after_third_repair",
+        "nextAction": "PR #1144 head 70216f6의 전체 CI·읽기 전용 게시 재현 성공과 최신 main 호환성 및 병합 가드 확인."
       },
       {
         "id": "listed:cedc9a009b53c9fb125ca0e4",
@@ -57112,8 +57127,8 @@
         "status": "verified_official_current_disclosure_pr_open",
         "evidenceUrl": "https://joodoc.com/product/%EC%8B%9C%EC%B9%B4-egf-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A6%AC%EC%B9%98-%ED%81%AC%EB%A6%BC/45/category/96/display/1/",
         "ingredientCount": 50,
-        "publication": "pr_1144_fresh_ci_queued_after_second_repair",
-        "nextAction": "PR #1144 수정 head의 전체 CI와 읽기 전용 게시 재현 성공 후 병합 가드 확인."
+        "publication": "pr_1144_fresh_ci_queued_after_third_repair",
+        "nextAction": "PR #1144 head 70216f6의 전체 CI·읽기 전용 게시 재현 성공과 최신 main 호환성 및 병합 가드 확인."
       }
     ]
   },
