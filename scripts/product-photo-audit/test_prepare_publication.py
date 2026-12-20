@@ -119,3 +119,18 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(ready(policy={**policy,'Brand':{**cfg,'image_hosts':['independent.example']}}),0)
         self.assertEqual(ready(policy={**policy,'Brand':{**cfg,'takedownRequested':True}}),0)
         self.assertEqual(ready(policy={**policy,'__retailer_products__':{'p':{**record,'image_urls':['https://independent.example/other.jpg']}}}),0)
+
+    def test_explicit_same_product_size_variant_can_reuse_reviewed_published_photo(self):
+        p={**self.p,'category':'serum'}
+        source={**p,'id':'source','volume':'100ml','listingUrl':'https://example.com/product/2','image':self.c['image']}
+        c={**self.c,'identity':checkpoint_identity(p)}
+        original={**self.a,'identity':checkpoint_identity(source)}
+        a={**self.a,'identity':checkpoint_identity(p),'directImageReviewed':True,'sharedThumbnail':{'sourceId':'source','sourceIdentity':checkpoint_identity(source),'sameProductConfirmed':True,'visualEvidence':'same exact named product and representative pack despite size option'}}
+        def check(a=a,source=source,sa=original,policy=None,extra=None):
+            return prepare([p,source]+(extra or []),{}, {'p':c},{'p':a,'source':sa},policy or {})[1]
+        self.assertIn('p',check()['ready'])
+        self.assertNotIn('p',check(a={**a,'sharedThumbnail':None})['ready'])
+        self.assertNotIn('p',check(source={**source,'name':'Different serum'})['ready'])
+        self.assertNotIn('p',check(sa={**original,'reuseProhibited':True})['ready'])
+        self.assertNotIn('p',check(policy={'Brand':{'rightsStatus':'prior_permission_needed'}})['ready'])
+        self.assertNotIn('p',check(extra=[{**source,'id':'unrelated','name':'Unrelated product'}])['ready'])

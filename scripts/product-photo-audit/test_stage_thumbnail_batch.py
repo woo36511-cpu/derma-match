@@ -102,3 +102,22 @@ class StageTests(unittest.TestCase):
         self.assertEqual(ready(a={**a,'advertisingTextFreeVerified':False}),0)
         self.assertEqual(ready(old={**old,'takedownRequested':True}),0)
         self.assertEqual(ready(policy={'B':policy['B']}),0)
+
+    def test_triage_prioritizes_actual_direct_review_and_routes_dispositions(self):
+        p,s,r=self.run_stage({})
+        self.assertEqual(r['reviewTriage']['immediateReviewIds'],['p'])
+        self.assertEqual(r['reviewQueue'][0]['lane'],'review_image_once')
+        self.assertEqual(r['reviewTriage']['publishedCount'],0)
+        rejected={**self.a,'status':'visual_rejected','directImageReviewed':True,'reviewDisposition':'catalog_scope_review'}
+        p,s,r=self.run_stage({'p':rejected})
+        self.assertNotIn('p',p)
+        self.assertEqual(r['reviewTriage']['laneCounts'],{'catalog_scope_review':1})
+        p,s,r=self.run_stage({'p':{**rejected,'reviewDisposition':'alternate_photo'}})
+        self.assertEqual(r['reviewQueue'][0]['lane'],'alternate_photo')
+        p,s,r=stage([self.p],{}, {},{'p':self.c},{},{},{'B':{'rightsStatus':'prior_permission_needed'}},{})
+        self.assertEqual(r['reviewQueue'][0]['lane'],'permitted_source_alternative')
+        self.assertEqual(r['reviewTriage']['immediateReviewIds'],[])
+        p,s,r=self.run_stage({'p':{**rejected,'image':'https://example.com/changed.jpg'}})
+        self.assertNotEqual(r['reviewQueue'][0]['lane'],'catalog_scope_review')
+        p,s,r=stage([],{}, {},{'p':self.c},{},{},{},{})
+        self.assertEqual(r['reviewQueue'][0]['lane'],'reconcile_identity')

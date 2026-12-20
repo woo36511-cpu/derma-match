@@ -3,7 +3,7 @@ import argparse, re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config
+from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config, norm, explicit_non_single_offer
 from audit_existing_photos import repair_needed
 
 RESTRICTION_MARKERS=('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown','restricted_commercial_reuse','restricted_source_no_permission')
@@ -38,6 +38,31 @@ def independently_permitted_source(p,a,policy):
     except (ValueError,TypeError,AttributeError):
         return False
     return True
+
+def shared_thumbnail_allowed(key,p,a,c,byid,photos,candidates,approvals,policy):
+    """Allow one explicitly verified same-product size-option photo.
+    The source must already be published and independently reviewed. No inferred
+    duplicate mapping, cross-brand/name/category reuse or restricted-source reuse.
+    """
+    shared=a.get('sharedThumbnail')
+    if not p or not isinstance(shared,dict) or a.get('directImageReviewed') is not True: return False
+    source_id=shared.get('sourceId')
+    source=byid.get(source_id)
+    if not source or source_id==key or shared.get('sourceIdentity')!=checkpoint_identity(source): return False
+    if shared.get('sameProductConfirmed') is not True or not isinstance(shared.get('visualEvidence'),str) or not shared['visualEvidence'].strip(): return False
+    if not p.get('brand') or not p.get('category') or p.get('brand')!=source.get('brand') or p['category']!=source.get('category'): return False
+    if not p.get('name') or norm(p['name'])!=norm(source.get('name')) or explicit_non_single_offer(p['name']) or explicit_non_single_offer(source.get('name')): return False
+    image=c.get('image')
+    if not image or (source.get('image') or photos.get(source_id))!=image or a.get('image')!=image: return False
+    sa=approvals.get(source_id,{})
+    if sa.get('identity')!=checkpoint_identity(source) or sa.get('image')!=image or sa.get('status') not in ('approved','visual_verified'): return False
+    if not all(sa.get(flag) is True for flag in ('variantVerified','singleProductVerified','advertisingTextFreeVerified')) or not sa.get('visualEvidence') or not sa.get('reviewedAt'): return False
+    if any(restricted(x) for x in (sa,a,c,policy.get(p['brand'],{}),candidates.get(source_id,{}))): return False
+    # A third distinct owner means the duplicate is not an exact reviewed pair.
+    owners={k for k,v in byid.items() if v.get('image')==image}|{k for k,v in photos.items() if v==image}
+    digest=c.get('sha256')
+    owners|={k for k,v in candidates.items() if v.get('image')==image or (digest and v.get('sha256')==digest)}
+    return owners<={key,source_id}
 
 def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
     policy=policy or {}; bundled=bundled or {}
@@ -76,7 +101,8 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         except (ValueError,TypeError):
             bad.append('invalid_image')
         if image in urls or candidate_urls[image]>1 or hashes[digest]>1:
-            bad.append('duplicate_image')
+            if not shared_thumbnail_allowed(key,p,a,c,byid,photos,candidates,approvals,policy):
+                bad.append('duplicate_image')
         # Explicit restrictions on this image or approval are never overridden.
         # A separately registered, independently licensed asset may be distinct
         # from the restricted brand-mall source, not merely a rehosted copy.
