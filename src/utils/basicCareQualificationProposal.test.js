@@ -42,8 +42,11 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  };
  const proposalArgs={registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now};
  const previous=await proposeBasicCareApprovals(proposalArgs);
- const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
- expect(result.added.slice(0,previous.added.length)).toEqual(previous.added);
+ const practicalResult=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
+ const experienceUnavailableCheck=async p=>{const used=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"consistent"}});return used.length===1&&!used[0].experienceLookupId&&!used[0].catalogFormula;};
+ const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
+ expect(result.added.slice(0,practicalResult.added.length)).toEqual(practicalResult.added);
+ console.log("DAILY_MINIMUM_CENSUS "+JSON.stringify({verified:Object.keys(formulas).length,previous:practicalResult.added.length,current:result.added.length,daily:result.dailyAudit,blocked:result.dailyReviewResults.reduce((a,r)=>{a[r.reason]=(a[r.reason]??0)+1;return a;},{})}));
  console.log("PRACTICAL_BASIC_CARE_BEFORE_AFTER "+JSON.stringify({verified:Object.keys(formulas).length,before:{added:previous.added.length,blocked:previous.blocked.length,needsEvidence:previous.needsEvidence.length},after:{added:result.added.length,blocked:result.blocked.length,needsEvidence:result.needsEvidence.length},practical:result.practicalAudit,approvalEffect:"proposal_only"}));
  expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
  expect(JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence})).toBe(before);
@@ -96,7 +99,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(new Set(comparisons.map(x=>x.id)).size).toBe(comparisons.length);
  expect(comparisons.map(x=>x.id).sort()).toEqual(after.map(x=>x.id).sort());
  for(const p of comparisons){
-  expect(await experienceCheck(p,formulas[p.id])).toBe(true);
+  expect(await experienceCheck(p,formulas[p.id])||Boolean(p.dailyReview&&await experienceUnavailableCheck(p))).toBe(true);
   expect(p.hydrationLevel).toBeNull();expect(p.texture).toBeNull();expect(p.sensitivitySafe).toBe(false);
   expect(p.comparison!=="description_matches_preference"||p.manufacturerFinish==="light").toBe(true);
  }

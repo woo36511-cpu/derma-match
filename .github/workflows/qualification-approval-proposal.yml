@@ -7,6 +7,8 @@ on:
       - 'src/utils/basicCareQualificationProposal.test.js'
       - 'src/utils/basicCareApprovedOptions.js'
       - 'src/utils/practicalBasicCareReview.js'
+      - 'src/utils/dailyBasicCareReview.js'
+      - 'src/utils/dailyBasicCareReview.test.js'
       - 'src/utils/qualificationEvidenceBlocker.js'
       - 'src/utils/qualificationCautionReview.js'
       - 'src/utils/legacyBasicCareRestoration.js'
@@ -58,7 +60,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
@@ -82,6 +84,8 @@ jobs:
           path: ${{ runner.temp }}/unified-review-queue.json
           if-no-files-found: error
           retention-days: 7
+      - name: Check daily minimum runtime regression
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/dailyBasicCareReview.test.js
       - name: Check legacy restoration and restricted basic-care runtime
         env:
           CI: 'true'

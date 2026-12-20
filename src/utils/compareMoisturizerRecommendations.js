@@ -36,12 +36,12 @@ export function compareBasicCareRecommendations({routine,newOptions=[],context={
   const scored=scoreFor(p,context,slot);
   rows.push({id:p.id,name:p.name,volume:p.volume,kind:"established",finish:finishes.has(p.texture)?p.texture:null,finishBasis:"internal_reviewed_profile",
    ingredientSignals:ingredientsFor(p),hydrationSupport:Number.isFinite(p.careProfile?.hydrationSupport)?p.careProfile.hydrationSupport:null,
-   overallFit:scored?.total??null,experienceFit:scored?.parts?.collectedExperienceFit??null});
+   overallFit:scored?.total??null,experienceFit:scored?.parts?.collectedExperienceFit??null,...(slot==="sunscreen"&&{sunProtection:p.sunProtection??null})});
  }
  for(const p of options){
   if(seen.has(String(p.id))||avoids(p.id))continue;
   seen.add(String(p.id));
-  rows.push({id:p.id,name:p.name,volume:p.volume,kind:"basic",finish:finishes.has(p.manufacturerFinish)?p.manufacturerFinish:null,finishBasis:"manufacturer_description",ingredientSignals:ingredientsFor(p),hydrationSupport:null,overallFit:null,experienceFit:null,option:p});
+  rows.push({id:p.id,name:p.name,volume:p.volume,kind:"basic",finish:finishes.has(p.manufacturerFinish)?p.manufacturerFinish:null,finishBasis:finishes.has(p.manufacturerFinish)?"manufacturer_description":"unconfirmed",ingredientSignals:ingredientsFor(p),hydrationSupport:null,overallFit:null,experienceFit:null,option:p,...(slot==="sunscreen"&&{sunProtection:p.sunProtection??null})});
  }
  const compared=rows.map((r,index)=>({...r,index,comparison:!pref?"not_requested":!r.finish?"not_comparable":r.finish===pref?"matches":"differs"}));
  // Unknown does not displace a known match. Preserve existing order on ties,

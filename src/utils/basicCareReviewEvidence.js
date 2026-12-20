@@ -29,7 +29,7 @@ function deriveCategoryReview({id,formula:f,hash,evidence:e,functionalReviewReco
  return {lookupId:id,formulaHash:hash,sourceUrl:f.sourceUrl,reviewedAt,ordinaryUseConfirmed:true,unresolvedCautions:false,format,rinseOff:isCleanser,basis:'derived_reviewed_official_facts_v1',reviewNote:'기존 검증된 공식 사용법·용도·제형 형태·주의사항 및 전성분의 보수적 규칙 검토. 개인 내약성이나 실측 효능 검증이 아님.'};
 }
 const targetBands={dry:['dry'],normal:['balanced'],combination:['balanced'],oily:['oily'],normal_dry:['dry','balanced'],normal_combination:['balanced'],combination_oily:['balanced','oily']};
-const targetScopeBySlot={cream:'general_adult_verified_target_basic_moisturizing_only',cleanser:'general_adult_verified_target_basic_rinse_off_cleansing_only',toner:'general_adult_verified_target_basic_toner_hydration_only',serum:'general_adult_verified_target_basic_serum_hydration_only'};
+const targetScopeBySlot={cream:'general_adult_verified_target_basic_moisturizing_only',cleanser:'general_adult_verified_target_basic_rinse_off_cleansing_only',toner:'general_adult_verified_target_basic_toner_hydration_only',serum:'general_adult_verified_target_basic_serum_hydration_only',sunscreen:'general_adult_verified_target_basic_sunscreen_only'};
 function band(level){return !Number.isFinite(level)||level<1||level>10?null:level<=4?'dry':level<=6?'balanced':'oily';}
 function targetReview({id,formula:f,hash,evidence:e,now=Date.now()}){
  const t=verified(id,f,hash,e,'skinTarget',now),tex=verified(id,f,hash,e,'texture',now);

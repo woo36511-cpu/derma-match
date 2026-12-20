@@ -1,14 +1,15 @@
 import functionalReview from "./qualificationFunctionalReview";
 import functionalRecords from "../data/qualificationFunctionalReviewRecords.json";
 import reviewEvidence from "./basicCareReviewEvidence";
-// Four-slot initial policy: adult dry basic care only. Unknown measures stay unknown.
+// Ordinary adult basic care. Sunscreen daily eligibility uses its separate SPF/PA contract.
 export const basicCareScopeBySlot=Object.freeze({
  cream:"general_adult_dry_basic_moisturizing_only",
  cleanser:"general_adult_dry_basic_rinse_off_cleansing_only",
  toner:"general_adult_dry_basic_toner_hydration_only",
  serum:"general_adult_dry_basic_serum_hydration_only",
+ sunscreen:"general_adult_dry_basic_sunscreen_only",
 });
-export const basicCareSlots=Object.freeze(["cleanser","toner","serum","cream"]);
+export const basicCareSlots=Object.freeze(["cleanser","toner","serum","cream","sunscreen"]);
 export function slotForBasicCareScope(scope){
  return basicCareSlots.find(slot=>basicCareScopeBySlot[slot]===scope||reviewEvidence.targetScopeBySlot[slot]===scope)??null;
 }

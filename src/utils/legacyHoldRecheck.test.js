@@ -87,7 +87,7 @@ test("actual 1475 remains evidence-missing, synthetic face-use record can restor
 // absence of candidates is not a publication event. This artifact is read-only.
 test("current legacy basic restoration proposals pass runtime and experience identity before review",async()=>{
  const now=Date.now();
- const report=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now});
+ const report=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,allowDailyMinimum:true,now});
  const inputs={safety:{blocked:false},context:safe,routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
  const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
  const validated=[];
