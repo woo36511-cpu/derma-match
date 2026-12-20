@@ -17,3 +17,5 @@ The catalog audit reports distinct runtime product IDs with reviewed directions,
 
 ## Reviewed product-specific stage (diagnostic only)
 An explicit current domestic manufacturer designation tied to the same verified formula can identify first, second or standalone cleansing. Only a closed vocabulary of exact reviewed stage labels is accepted; ambiguous, conflicting, negated, or missing stage evidence stays null. The existing role fact must match the verified source, and a directions value without an exact reviewed quote cannot establish stage. The optional explicit stage preference is comparison metadata only: no eligibility change, score change, mandatory second cleanser, survey change, or inference of cleansing strength, irritation, or moisture retention. Existing holds remain in force.
+
+The daily read-only bridge separately reports the runtime product count for each explicitly reviewed stage and unknown, both overall and per subtype. Exact current formula lookup ID, hash and stage flags must match the usage ledger; missing historical stage measurements remain null. No ranking, approval, deployment or scheduler changes.
