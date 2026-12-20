@@ -16,7 +16,7 @@ const adverse=e=>e?.observations?.confirmedAdverseReaction===true||e?.observatio
 // evaluator and the actual runtime gate must both pass. Previous audit stays intact.
 export function recheckLegacyHolds({listings,formulas,approvals,evidenceById={},alternateEvidenceById={},scopeCheck=()=>null,eligibleCheck,now=Date.now()}){
  const byId=new Map(listings.products.map(p=>[p.id,p])),excluded=new Set((listings.discontinued??[]).map(p=>p.id));
- const results=[],proposed=[];
+ const results=[],proposed=[],variantReview=[];
  const family=(a,p,f)=>norm(a.brand)===norm(p.brand)&&norm(a.name)===norm(f.name)&&a.category===slot(f.category);
  for(const old of approvals.filter(p=>p.catalogAudit?.status==='recheck_hold')){
   const id=old.lookupId,f=formulas[id],p=byId.get(id),e=evidenceById[id],alternate=alternateEvidenceById[id],past=old.catalogAudit.remainingGaps;
@@ -26,7 +26,21 @@ export function recheckLegacyHolds({listings,formulas,approvals,evidenceById={},
   const hash=fingerprint(f),{get,conflict}=qualificationFactResolver({lookupId:id,formula:f,hash,evidence:e,alternate,now});
   if(conflict||explicitConflict(e)||adverse(e)||functional.functionalGap(functional.classifyFunctional({id,hash,evidence:e,reviewRecord:records[id]}))){stop('hard_hold',['current_safety_or_source_conflict_review']);continue;}
   // Do not use a missing-data exception to evade another known family safety hold.
-  if(approvals.some(a=>a.lookupId!==id&&family(a,p,f)&&(a.catalogAudit?.status==='reviewed'||a.catalogAudit?.status==='recheck_hold'&&(!Array.isArray(a.catalogAudit.remainingGaps)||!a.catalogAudit.remainingGaps.length||a.catalogAudit.remainingGaps.some(g=>!measurementOnly.has(g))||!eq(formulas[a.lookupId]?.ingredients,f.ingredients)||explicitConflict(evidenceById[a.lookupId])||adverse(evidenceById[a.lookupId]))))){stop('hard_hold',['related_family_conflict_or_duplicate']);continue;}
+  const siblings=approvals.filter(a=>a.lookupId!==id&&family(a,p,f));
+  const reviewedSiblings=siblings.filter(a=>a.catalogAudit?.status==='reviewed');
+  // A separately qualified size is not itself a safety conflict. Still fail
+  // closed on same-size duplicates, changed declarations, or unresolved risks.
+  const validSizeSibling=a=>{
+   const sf=formulas[a.lookupId],sp=byId.get(a.lookupId),se=evidenceById[a.lookupId],sa=alternateEvidenceById[a.lookupId];
+   if(!sf||!sp||!norm(sf.volume)||norm(sf.volume)===norm(f.volume)||!eq(sf.ingredients,f.ingredients)||
+      !Number.isFinite(Date.parse(sf.checkedAt))||Date.parse(sf.checkedAt)>now||now-Date.parse(sf.checkedAt)>90*86400000||
+      a.catalogAudit?.unresolvedSafetySignal===true||a.catalogAudit?.unresolvedConflict===true||explicitConflict(se)||adverse(se))return false;
+   const sh=fingerprint(sf);
+   if(se?.lookupId!==a.lookupId||se.formulaHash!==sh||functional.functionalGap(functional.classifyFunctional({id:a.lookupId,hash:sh,evidence:se,reviewRecord:records[a.lookupId]})))return false;
+   const input={lookupId:a.lookupId,listing:sp,formula:sf,evidence:se,alternate:sa,excluded:excluded.has(a.lookupId),scopeIssue:scopeCheck(sp),now};
+   return evaluate({...input,existing:a}).status==='existing_reviewed'&&evaluate(input).status==='ready_for_integration';
+  };
+  if(siblings.some(a=>a.catalogAudit?.status==='recheck_hold'&&(!Array.isArray(a.catalogAudit.remainingGaps)||!a.catalogAudit.remainingGaps.length||a.catalogAudit.remainingGaps.some(g=>!measurementOnly.has(g))||!eq(formulas[a.lookupId]?.ingredients,f.ingredients)||a.catalogAudit.unresolvedSafetySignal===true||a.catalogAudit.unresolvedConflict===true||explicitConflict(evidenceById[a.lookupId])||adverse(evidenceById[a.lookupId])))||reviewedSiblings.some(a=>!validSizeSibling(a))){stop('hard_hold',['related_family_conflict_or_duplicate']);continue;}
   if(e?.lookupId!==id||e?.formulaHash!==hash){stop('needs_evidence',['current_hash_evidence_missing']);continue;}
   const ordinary=holisticReview({lookupId:id,listing:p,formula:f,hash,evidence:e,get,now,allowUnknownTexture:true,functionalReviewRecord:records[id]});
   if(ordinary.status!=='ready_for_review'){stop('needs_evidence',ordinary.gaps, {formulaHash:hash});continue;}
@@ -40,8 +54,18 @@ export function recheckLegacyHolds({listings,formulas,approvals,evidenceById={},
   // the narrower new profile, so only the newly reviewed draft is active.
   const profile={id:old.id,...draft,link:old.link,catalogAudit:{...draft.catalogAudit,legacyRecheck:{ruleVersion:'legacy-measurement-hold-recheck-v1',previousAudit:JSON.parse(JSON.stringify(old.catalogAudit)),measurementGapsRemainUnmeasured:[...past],previousProfileId:old.id,previousLookupId:id}}};
   if(typeof eligibleCheck!=='function'||!eligibleCheck(profile)){stop('needs_runtime_validation',['runtime_context_and_identity_validation_required'],{formulaHash:hash});continue;}
+  // Do not publish a second ranking entry or transfer measurements just
+  // because two declarations match. Preserve both IDs for variant review.
+  if(reviewedSiblings.length){
+   const representatives=reviewedSiblings.filter(eligibleCheck);
+   if(representatives.length!==1||reviewedSiblings.length!==1){stop('needs_scope_review',['variant_representative_runtime_or_identity_review']);continue;}
+   const representative=representatives[0];
+   variantReview.push({lookupId:id,existingId:old.id,volume:f.volume,formulaHash:hash,representativeLookupId:representative.lookupId,representativeId:representative.id,representativeVolume:representative.volume,representativeFormulaHash:fingerprint(formulas[representative.lookupId]),sameFormulationConfirmed:false,approvalEffect:'none'});
+   stop('ready_for_variant_link_review',['manufacturer_same_formulation_confirmation_required'],{formulaHash:hash,representativeLookupId:representative.lookupId});
+   continue;
+  }
   proposed.push({lookupId:id,existingId:old.id,previous:JSON.parse(JSON.stringify(old)),profile});
   stop('ready_for_restoration_review',[],{formulaHash:hash,recommendationScope:draft.recommendationScope});
  }
- return {version:'legacy-measurement-hold-recheck-v1',results,proposed,counts:results.reduce((a,r)=>(a[r.status]=(a[r.status]??0)+1,a),{}),approvalEffect:'proposal_only',productionEffect:'none'};
+ return {version:'legacy-measurement-hold-recheck-v1',results,proposed,variantReview,counts:results.reduce((a,r)=>(a[r.status]=(a[r.status]??0)+1,a),{}),approvalEffect:'proposal_only',productionEffect:'none'};
 }
