@@ -26593,5 +26593,60 @@
     },
     "newPublication": 0,
     "productionBrowserVerified": false
+  },
+  "photoReferenceResearch20261220_21_bellflower": {
+    "checkedAt": "2026-12-20",
+    "mainObserved": "b62d966c9ca97ea9a15cd8a8f8057d3b35d2b42b",
+    "collectionRun": 50618055270,
+    "latestNativeSchedule": 50591925419,
+    "checkpointSha": "716c8b293d548fc68d94f6745fed5c4deee075b4",
+    "collection": {
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8856,
+      "missingImageReference": 3970,
+      "attempted": 0,
+      "newCandidates": 0,
+      "reusedReviewedCatalogSourceCount": 0,
+      "candidateCount": 456,
+      "readyCount": 0,
+      "technicalHold": 149,
+      "checkpointReviewRequired": 389,
+      "pythonTestsPassed": 100,
+      "mainPhotoMappings": 578
+    },
+    "records": {
+      "listed:c8b0b4d616a50acd767f55": {
+        "id": "listed:c8b0b4d616a50acd767f55",
+        "brand": "벨플라워",
+        "name": "벨플라워 나이아신아마이드 크림 포 블레미쉬 케어",
+        "volume": "30ml",
+        "retailerReportedGTIN": "8809738312841",
+        "sourceType": "authorized_distributor_metadata_reference_only",
+        "sourcePages": [
+          "https://www.asianbeautywholesale.com/en/bellflower-niacinamide-cream-for-blemish-care-30ml/info.html/pid.1134621944",
+          "https://www.asianbeautywholesale.com/en/bellflower-niacinamide-cream-for-blemish-care-30ml/info.html/pid.1100518857"
+        ],
+        "observed": "Both distributor listings give the same barcode and 30ml. Reuse existing official identity and prior YesStyle visual reference; not independent manufacturer validation. Distributor reuse restriction already recorded under photoPublicationVerification20261212_21. No image re-downloaded.",
+        "existingVisualReference": "photoPublicationVerification20261213_08",
+        "directImageReviewedThisRun": false,
+        "publicationAllowed": false,
+        "collectionAuthorized": false,
+        "nextAction": "Check permitted product photo sources using barcode; preserve existing reference evidence."
+      }
+    },
+    "openBeautyFactsLookup": {
+      "codes": [
+        "8809738312841",
+        "8809700320843",
+        "8809653246535"
+      ],
+      "status": "web_reader_unavailable",
+      "matchCount": null,
+      "downloaded": false,
+      "observed": "Product page access failed in web reader. Not a verified absence of products; no retry or bypass. Official API and export remain prospective routes."
+    },
+    "newPublication": 0,
+    "productionBrowserVerified": false
   }
 }
