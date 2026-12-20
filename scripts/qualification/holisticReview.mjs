@@ -1,4 +1,5 @@
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
+import qualificationEvidenceBlocker from '../../src/utils/qualificationEvidenceBlocker.js';
 // Ordinary facial-care comparison, based on historical catalog review practice.
  // All numeric values are conservative routing heuristics, not measured performance.
 export const HOLISTIC_RULE='holistic-ordinary-care-v1';
@@ -58,7 +59,8 @@ export function holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,e
  if(functionalBlock)gaps.push(functionalBlock);
  if(special.test(claims)&&!functionalBlock)gaps.push('separate_special_use_review');
  if(signals.caution.length||functionalReview.additionalActiveReview(f.ingredients))gaps.push('individual_caution_review');
- if(e?.unresolvedConflict===true||o.unresolvedVersionConflict===true||o.unresolvedConflict===true||Object.values(e?.facts??{}).some(x=>x?.unresolvedConflict===true))gaps.push('source_conflict_review');
+ const hardVeto=qualificationEvidenceBlocker(e);
+ if(hardVeto)gaps.push(hardVeto);
  if(cleanser){
   if(!['foam','gel'].includes(value('routineFormat'))||!/폼|거품|젤|foam|gel/iu.test(f.name)||/밀크|오일|워터|미셀라|milk|oil|micellar/iu.test(f.name))gaps.push('rinse_format_review');
   if(!rinse.test(value('useDirections')??'')||!water.test(value('useDirections')??'')||noRinse.test(value('useDirections')??''))gaps.push('water_rinse_review');

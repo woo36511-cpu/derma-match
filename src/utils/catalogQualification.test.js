@@ -9,6 +9,8 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 import { applyRequestedRoutine } from "./requestedRoutine";
 import { products } from "../data/products";
 import { reviewedSunscreen } from "../data/reviewedSunscreen";
+import { getProductEvidenceStatus } from "./productEvidence";
+import { isProductAvailable } from "./productCatalog";
 
 test("a formula-locked profile enters the normal candidate pool and drops on reformulation", () => {
   const [approval] = approvals;
@@ -87,4 +89,22 @@ test("same official SKU URL formatting does not discard an otherwise exact profi
   expect(qualifyCatalogProducts([{...profile,link:"https://carenology95.com/product/detail.html?product_no=365&option=other"}],joined,formulas)).toEqual([]);
   expect(qualifyCatalogProducts([{...profile,link:"https://example.com/product/detail.html?product_no=365"}],joined,formulas)).toEqual([]);
   expect(qualifyCatalogProducts([profile],joined,{...formulas,[profile.lookupId]:{...formula,ingredients:formula.ingredients.slice(1)}})).toEqual([]);
+});
+
+
+test("new explicit conflict or safety hold suppresses recommendation without deleting a previously approved identity",()=>{
+ const [approval]=approvals, formula=formulas[approval.lookupId];
+ const listing=listings.products.find(p=>p.id===approval.lookupId);
+ const args=[ [approval], {products:[listing]}, {[approval.lookupId]:formula} ];
+ const [before]=qualifyCatalogProducts(...args);
+ expect(getProductEvidenceStatus(before).eligible).toBe(true);
+ for(const marker of [{observations:{confirmedAdverseReaction:true}},{facts:{role:{unresolvedConflict:true}}}]){
+  const [after]=qualifyCatalogProducts(...args,{[approval.lookupId]:marker});
+  expect(after.id).toBe(before.id);expect(after.legacyLookupIds).toEqual(before.legacyLookupIds);
+  expect(after.fullIngredients).toEqual(before.fullIngredients);
+  expect(getProductEvidenceStatus(after).eligible).toBe(false);
+  expect(isProductAvailable(after)).toBe(false);
+ }
+ const [stock]=qualifyCatalogProducts([approval],{products:[{...listing,isAvailable:false,availabilityReason:"out_of_stock"}]},{[approval.lookupId]:formula});
+ expect(getProductEvidenceStatus(stock).eligible).toBe(true);
 });

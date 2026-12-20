@@ -4,6 +4,7 @@ import {fingerprint} from './evaluate.mjs';
 import factContract from '../../src/utils/basicCareEvidenceFacts.js';
 import reviewEvidence from '../../src/utils/basicCareReviewEvidence.js';
 import practical from '../../src/utils/practicalBasicCareReview.js';
+import qualificationEvidenceBlocker from '../../src/utils/qualificationEvidenceBlocker.js';
 
 const scopes={cleanser:'general_adult_dry_basic_rinse_off_cleansing_only',toner:'general_adult_dry_basic_toner_hydration_only',serum:'general_adult_dry_basic_serum_hydration_only',moisturizer:'general_adult_dry_basic_moisturizing_only'};
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
@@ -26,6 +27,8 @@ async function proposeLegacyBasicCareApprovals({registry,formulas,evidenceById,s
   if(occupiedCheck(id,f)||[...records,...added].some(x=>x.status==='reviewed_basic'&&sameProduct(f,formulas[x.lookupId]))){stop('duplicate_or_existing_product');continue;}
   if(specialName.test(f.name)){stop('special_use_needs_separate_policy');continue;}
   const hash=fingerprint(f),e=evidenceById[id];
+  const hardVeto=qualificationEvidenceBlocker(e);
+  if(hardVeto){stop(hardVeto);continue;}
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
   if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)){stop(resolvedFacts.reason);continue;}
   const fact=k=>resolvedFacts.facts[k]??null;
@@ -66,14 +69,15 @@ export async function proposeBasicCareApprovals(args){
  const legacy=await proposeLegacyBasicCareApprovals(args);
  if(args.allowPractical!==true)return legacy;
  const {formulas,evidenceById,strictApprovals=[],alternateEvidenceById={},occupiedCheck,select,selectTarget,experienceCheck,now=Date.now()}=args;
- const records=legacy.registry.records,added=[],seen=new Set([...records,...strictApprovals].map(r=>r.lookupId));
+ const records=legacy.registry.records,added=[],practicalResearch=[],seen=new Set([...records,...strictApprovals].map(r=>r.lookupId));
  for(const id of Object.keys(formulas).sort()){
   const f=formulas[id],scope=scopes[f.category];
   if(!scope||seen.has(id)||occupiedCheck(id,f)||[...records,...added].some(r=>r.status==='reviewed_basic'&&sameProduct(f,formulas[r.lookupId])))continue;
   const hash=fingerprint(f),e=evidenceById[id];
   const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
-  const review=practical.derive({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord:functionalRecords[id],now});
-  if(!review)continue;
+  const assessment=practical.assess({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord:functionalRecords[id],now});
+  const review=assessment.review;
+  if(!review){if(assessment.missing.length)practicalResearch.push({lookupId:id,category:f.category,formulaHash:hash,missing:assessment.missing,reason:assessment.reason});continue;}
   const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
   // Do not broaden existing unsupported target contexts. Explicitly submitted
   // invalid/stale target evidence also cannot become the default dry scope.
@@ -94,6 +98,6 @@ export async function proposeBasicCareApprovals(args){
   added.push(candidate);seen.add(id);
  }
  const ids=new Set(added.map(x=>x.lookupId));
- return {...legacy,added:[...legacy.added,...added],blocked:legacy.blocked.filter(x=>!ids.has(x.lookupId)),needsEvidence:legacy.needsEvidence.filter(x=>!ids.has(x.lookupId)),
+ return {...legacy,practicalResearch,added:[...legacy.added,...added],blocked:legacy.blocked.filter(x=>!ids.has(x.lookupId)),needsEvidence:legacy.needsEvidence.filter(x=>!ids.has(x.lookupId)),
   registry:{...legacy.registry,records:[...records,...added]},practicalAudit:{legacyAdded:legacy.added.length,practicalAdded:added.map(r=>({id:r.lookupId,name:r.name,review:r.practicalReview})),approvalEffect:'proposal_only'}};
 }

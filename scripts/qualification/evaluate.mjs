@@ -7,6 +7,7 @@ import sameReviewedProductPage from '../../src/utils/sameReviewedProductPage.js'
 import isReviewedInternalFit from '../../src/utils/reviewedInternalFit.js';
 import { holisticReview } from './holisticReview.mjs';
 import factContract from '../../src/utils/basicCareEvidenceFacts.js';
+import qualificationEvidenceBlocker from '../../src/utils/qualificationEvidenceBlocker.js';
 
 export const RULE_VERSION = 'qualification-draft-v1';
 const categories = new Set(['cleanser','toner','serum','moisturizer','sunscreen']);
@@ -97,11 +98,14 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
   const details = {facts,estimates,...(cleanserUsageProfile && {cleanserUsageProfile})};
   const functional=functionalReview.classifyFunctional({id:lookupId,hash,evidence:e,reviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
   const functionalBlock=functionalReview.functionalGap(functional,{isSun:f.category==='sunscreen'});
+  const hardVeto=qualificationEvidenceBlocker(e);
   if (existing?.catalogAudit?.status === 'reviewed') {
     const locked = same(existing.fullIngredients,f.ingredients) && existing.name===listing.name && existing.volume===f.volume &&
       existing.brand===listing.brand && sameReviewedProductPage(existing.link,f.sourceUrl) && existing.category===(f.category==='moisturizer'?'cream':f.category);
+    if(locked&&hardVeto)return stop('hold',[hardVeto],{...details,existingReviewRequired:true});
     return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],functional.status==='source_conflict'||functional.pendingIdentityReview?{...details,functionalRecheck:functionalBlock}:details);
   }
+  if(hardVeto)return stop('hold',[hardVeto],details);
   const {get,conflict}=qualificationFactResolver({lookupId,formula:f,hash,evidence:e,alternate,now});
   if(conflict)return stop('hold',['alternate_source_conflict_review'],details);
   const gaps = required.filter(k=>!get(k));
