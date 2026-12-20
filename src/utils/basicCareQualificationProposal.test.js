@@ -42,7 +42,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  };
  const proposalArgs={registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now};
  // Replay the December 20 append-only proposal using the actual planner and selectors.
- const proposedIds=["listed:550e659b7334a86d67aaa70d","listed:c7c76ac70457d78fe493c26a","listed:f412bfc59c8bc0901f8e837e","lookup:fation:1022"];
+ const proposedIds=["listed:6f51763e793703577259a336","listed:550e659b7334a86d67aaa70d","listed:c7c76ac70457d78fe493c26a","listed:f412bfc59c8bc0901f8e837e","lookup:fation:1022"];
  const proposedRecords=registry.records.filter(x=>proposedIds.includes(x.lookupId));
  expect(proposedRecords.map(x=>x.lookupId)).toEqual(proposedIds);
  const preProposalRegistry={...registry,records:registry.records.filter(x=>!proposedIds.includes(x.lookupId))};
