@@ -30063,5 +30063,88 @@
     ],
     "additionalReady": 0,
     "operationalPublishedVerified": 0
+  },
+  "photoAlternativeResearch20261221_09": {
+    "checkedAt": "2026-12-21T09:21:36+09:00",
+    "mainObserved": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+    "collectionRun": 50698423463,
+    "checkpointBlob": "ce7e68a3ee741b580d171cb2158a8a47fca62df5",
+    "collection": {
+      "attempted": 0,
+      "candidateCount": 462,
+      "readyProposalCount": 0,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "reviewImageOnce": 1,
+      "collect": "success",
+      "persist": "success"
+    },
+    "production": {
+      "deployment": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "commit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "mappingCount": 594,
+      "mainMappingCount": 594,
+      "exactMapBlobSha": "5b796d9e2bb0361ba135fc8504ff5ed3ac3bd8e1",
+      "alias": "dearsince.vercel.app",
+      "state": "READY",
+      "newBatchDeployed": true,
+      "browserVerified": false,
+      "reason": "Production alias and source photo map match verified; actual search/recommendation rendering remains unverified: browser requires originating context, public web reader unavailable."
+    },
+    "records": [
+      {
+        "id": "listed:06e3f3ff32ea65d2124ffe68",
+        "name": "낫츠 28 레미디 밸런싱 토너",
+        "existingCandidate": {
+          "image": "https://ecimg.cafe24img.com/pg1571b64001342033/nots2024/web/product/big/20250227/8cfabadc6134e35caad9e75f8e5fb50d.png",
+          "sha256": "5877fb9ef5a9ca67c950fbc0b202bf0b57920e0dfa7c2041b670ea3e30060506"
+        },
+        "paths": [
+          {
+            "url": "https://www.gobizkorea.com/mobile/mobileGoodsDetail.do?goods_no=GS2021053102887",
+            "observed": "Manufacturer NOTS Co., LTD listed as seller; 28 Remedy Balancing Face Toner, Korea, 100ml, separate product number GS2021053102887.",
+            "sourceType": "manufacturer_b2b_listing_reference",
+            "rightsStatus": "restricted_source_no_permission",
+            "rightsEvidence": {
+              "url": "https://cqms.gobizkorea.com/mobile/board/termOfService.do",
+              "article": "7.2.1",
+              "scope": "Unauthorized use of site information prohibited unless allowed by terms or separate agreement. No asset permission established; use only reference metadata."
+            },
+            "directImageReviewed": false,
+            "publicationAllowed": false
+          }
+        ],
+        "additionalReady": false,
+        "nextAction": "Seek a new independently attributable permitted source; do not rehost manufacturer B2B assets or conflate variants."
+      },
+      {
+        "id": "listed:d0b204d21befef1b89b68f80",
+        "name": "낫츠 28 레미디 밸런싱 토너 포맨",
+        "existingCandidate": {
+          "image": "https://ecimg.cafe24img.com/pg1571b64001342033/nots2024/web/product/big/20250227/c6ef109b10dffcd71dfab60eb1fbf1d9.png",
+          "sha256": "ebb478c13f5974b3ce876c79451089f3c9987a42ac97fd576eb8b5db50002c43"
+        },
+        "paths": [
+          {
+            "url": "https://www.gobizkorea.com/mobile/mobileGoodsDetail.do?ctgryCode=S0800200110000&goods_no=GS2021053102891",
+            "observed": "Manufacturer NOTS Co., LTD listed as seller; 28 Remedy Balancing Toner For Man, Korea, 60ml; distinct product GS2021053102891. Do not cross-match with regular toner.",
+            "sourceType": "manufacturer_b2b_listing_reference",
+            "rightsStatus": "restricted_source_no_permission",
+            "rightsEvidence": {
+              "url": "https://cqms.gobizkorea.com/mobile/board/termOfService.do",
+              "article": "7.2.1",
+              "scope": "Unauthorized use of site information prohibited unless allowed by terms or separate agreement. No asset permission established; use only reference metadata."
+            },
+            "directImageReviewed": false,
+            "publicationAllowed": false
+          }
+        ],
+        "additionalReady": false,
+        "nextAction": "Seek a new independently attributable permitted source; do not rehost manufacturer B2B assets or conflate variants."
+      }
+    ],
+    "additionalReady": 0,
+    "operationalPublishedVerified": 0,
+    "notes": "Two Derma Factory IDs already present in main photo map; no new replacement or approval recorded for those. Open Beauty Facts product page blocked by robots; no bypass. No new binaries collected. No separate deployment, no main change."
   }
 }
