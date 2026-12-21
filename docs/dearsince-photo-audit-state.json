@@ -31360,5 +31360,70 @@
     "technicalDirectImageReviews": 2,
     "newPublicationEligible": 0,
     "notes": "Only public search and exact web-reader renders checked; no SHA-256 or Chromium receipts for new references; do not infer grant. No photo map, checkpoint or collection policy changed."
+  },
+  "photoSourceGapResearch20261222_0024": {
+    "checkedAt": "2026-12-22T00:24:15+09:00",
+    "mainObserved": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+    "collection": {
+      "runId": 50823080273,
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8891,
+      "missingImageReference": 3969,
+      "missingWithoutRegisteredSource": 3497,
+      "attempted": 2,
+      "newReviewRequired": 2,
+      "candidateCount": 465,
+      "readyCount": 1,
+      "readyId": "listed:ef5e21fd986957ec9bd77006",
+      "reuseUnconfirmed": true,
+      "mainPhotoMappings": 594
+    },
+    "publicationReplay": {
+      "pr": 1116,
+      "head": "a76caf978f153f763b876fdb9fbf6e447a90b8c9",
+      "runId": 50832758672,
+      "status": "in_progress_observed",
+      "unitTests": "success",
+      "fullRegression": "in_progress_observed",
+      "merged": false
+    },
+    "records": [
+      {
+        "id": "listed:c5fbfbab9ee2b2819a452f7d",
+        "name": "네이처리퍼블릭 루트 베리어 하이드로 토너 500ml",
+        "sourcePage": "https://skinsort.com/products/nature-republic/root-barrier-hydro-toner",
+        "termsUrl": "https://skinsort.com/terms-of-service",
+        "termsObserved": "2026-11-26 terms explicitly restrict product image collection and third-party competitive display. Exclude source; do not reuse or collect further.",
+        "disposition": "source_reuse_restricted",
+        "publicationAllowed": false,
+        "nextAction": "Use other sources, not SkinSort."
+      },
+      {
+        "id": "listed:c5fbfbab9ee2b2819a452f7d",
+        "name": "네이처리퍼블릭 루트 베리어 하이드로 토너 500ml",
+        "sourcePage": "https://prtimes.jp/main/html/rd/p/000000071.000083228.html",
+        "sourceType": "official_press_release_reference",
+        "image": "https://prcdn.freetls.fastly.net/release_image/83228/71/83228-71-013f9f4112ba21ac3c3d4ebf12a785a2-1200x1200.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+        "directImageReviewed": true,
+        "visualEvidence": "Image reader displayed white bottle with pink cap labeled ROOT BARRIER HYDRO TONER NMN, 500 mL; no person or separate advertising text, vegetables as props. Japanese official release dated 2026-03-27, Korean formula equivalence not independently verified.",
+        "termsUrl": "https://prtimes.com/main/html/kiyaku",
+        "termsObserved": "Company terms Art.7 and general user terms Art.3 restrict license scope to reporting or private copying/quotation. Commercial catalog thumbnail permission not established.",
+        "rightsStatus": "restricted_scope",
+        "publicationAllowed": false,
+        "sha256": null,
+        "binaryHashVerified": false,
+        "nextAction": "Reference only; find separately licensed exact product asset."
+      },
+      {
+        "id": "listed:ef5e21fd986957ec9bd77006",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000150519",
+        "officialReference": "https://www.somebymi.com/product/detail.html?cate_no=107&display_group=1&product_no=79",
+        "sourceType": "identity_reference",
+        "observed": "Retailer and official product names match; official name 30 Days Miracle Cream 60g. Existing approved evidence source is somebymi.co.kr, not retailer image. Reuse permission for existing asset remains unverified; no repeat visual review or approval change.",
+        "publicationAllowed": false,
+        "nextAction": "Track existing evidence in PR1116 replay and regular publication; verify applicable reuse basis."
+      }
+    ]
   }
 }
