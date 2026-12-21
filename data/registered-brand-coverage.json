@@ -85942,6 +85942,16 @@
           "photoStatus": "representative_image_unverified_pending_independent_review"
         }
       ]
+    },
+    "latestCatalogPublicationBlock": {
+      "checkedAt": "2026-12-21T19:49:27Z",
+      "publicationRunId": 50749686080,
+      "jobId": 156603502018,
+      "head": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+      "status": "combined_catalog_publication_blocked_by_validation",
+      "impact": "정기 카탈로그 게시가 검증 단계에서 중단. 사진 단독 재시도는 게시 차이가 없어 종료. Vercel 운영 배포 이력에는 새 실패가 없고 기존 운영 alias는 유지됨.",
+      "relatedFormulaLedger": "https://github.com/woo36511-cpu/derma-match/commit/ca5f98f7ab7d5ee6a22b6e4c6fa77c35826e8b2b",
+      "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/50749686080"
     }
   },
   "queueExclusions": {
@@ -86021,7 +86031,17 @@
       "mainWorkflowConclusion": "success",
       "status": "deferred_minimum_six_hour_interval",
       "deploymentRequestedThisRound": false,
-      "reason": "12월 22일 03:46:44 KST 운영 요청 이후 최소 6시간 조건. 09:46:44 KST부터 운영 이력 및 최신 main CI 재확인."
+      "reason": "12월 22일 03:46:44 KST 운영 요청 이후 최소 6시간 조건. 09:46:44 KST부터 운영 이력 및 최신 main CI 재확인.",
+      "catalogPublicationObservation": {
+        "checkedAt": "2026-12-21T19:49:27Z",
+        "publicationRunId": 50749686080,
+        "jobId": 156603502018,
+        "head": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+        "status": "combined_catalog_publication_blocked_by_validation",
+        "impact": "정기 카탈로그 게시가 검증 단계에서 중단. 사진 단독 재시도는 게시 차이가 없어 종료. Vercel 운영 배포 이력에는 새 실패가 없고 기존 운영 alias는 유지됨.",
+        "relatedFormulaLedger": "https://github.com/woo36511-cpu/derma-match/commit/ca5f98f7ab7d5ee6a22b6e4c6fa77c35826e8b2b",
+        "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/50749686080"
+      }
     },
     "previousBatch": {
       "checkedAt": "2026-12-21T18:53:19.000Z",
