@@ -31511,5 +31511,143 @@
     "newTechnicalApprovals": 0,
     "newProductionPublications": 0,
     "limitations": "Search previews used only for discovery; one direct image rendered, no new SHA or production browser receipt. Source reuse for existing cream remains unverified; no modification of product IDs/recommendations."
+  },
+  "photoSourceGapResearch20261222_0222": {
+    "checkedAt": "2026-12-22T02:22:55+09:00",
+    "main": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
+    "collection": {
+      "runId": 50846026993,
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommitShort": "4182cd1c3",
+      "checkpointSha": "24895810533061300f2b5fa90b2fd0767e84596f",
+      "effectiveRows": 8891,
+      "missingImageReference": 3969,
+      "missingWithoutRegisteredSource": 3493,
+      "attempted": 0,
+      "technicalHoldCount": 147,
+      "candidateCount": 465,
+      "readyCount": 1,
+      "readyId": "listed:ef5e21fd986957ec9bd77006",
+      "reuseUnconfirmed": true,
+      "mainPhotoMappings": 594,
+      "pythonTests": 109,
+      "appTests": 24,
+      "chromiumSmoke": "success"
+    },
+    "publication": {
+      "pr": 1116,
+      "mergeCommit": "498dc0b58a04538e4e5adfd55df0b46f88f49373",
+      "latestRun": 50818470304,
+      "conclusion": "failure",
+      "recoveryRun": 50854234691,
+      "recoveryOutcome": "Current slot has an attempt or unknown state; no dispatch.",
+      "targetMapped": false,
+      "productionBrowser": "unverified_this_run"
+    },
+    "records": [
+      {
+        "id": "listed:ab7ff63cd86264a7901deee7",
+        "name": "[약산성/딥클렌징] 네오젠 카밍 시카&티트리 클렌징폼 200ml",
+        "identity": {
+          "brand": "네오젠",
+          "name": "[약산성/딥클렌징] 네오젠 카밍 시카&티트리 클렌징폼 200ml",
+          "volume": "200ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000141736",
+          "officialUrl": "https://neogenlab.co.kr/product/%EC%B9%B4%EB%B0%8D-%EC%8B%9C%EC%B9%B4%ED%8A%B8%EB%A6%AC-%EB%AF%B8%EC%85%80%EB%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-200ml/848/",
+          "id": "listed:ab7ff63cd86264a7901deee7"
+        },
+        "existingCandidate": {
+          "url": "https://neogenlab.co.kr/web/product/big/202612/6e91b5c1b67fb5ddb77b28027b734631.jpg",
+          "sha256": "cde35e1dab9fdd5beebd7bceb443234b7737a4e24b232122ad6b0c5d1813adbc",
+          "priorDecode": "JPEG",
+          "directVisualThisRun": "unavailable",
+          "reuse": "restricted",
+          "terms": "https://neogenlab.co.kr/member/agreement.html",
+          "termsEvidence": "Article 20(1)(5) restricts off-service copying/distribution without prior consent; confirmed 2026-12-22; previously recorded in policy."
+        },
+        "alternatives": [
+          {
+            "page": "https://neogenlab.us/products/neogen-dermalogy-calming-cica-tree-micellar-cleansing-foam-200ml",
+            "image": "https://neogenlab.us/cdn/shop/products/200ml_7f67dae8-9962-4a09-88f3-5c0879dbe58a.png?v=1770776454&width=2000",
+            "sourceType": "official_overseas",
+            "directImageViewed": true,
+            "visualEvidence": "White tube with pink lettering, Calming Cicatree Micellar Cleansing Foam, NEOGEN DERMALOGY; no human or additional advertising; product page matches name and size. Some background rendering artifacts; domestic exact photo comparison not available.",
+            "hash": null,
+            "terms": "https://neogenlab.us/policies/terms-of-service",
+            "termsEvidence": "Section 2 restricts copying/exploitation of the service without express written permission.",
+            "reuse": "restricted",
+            "disposition": "reference_only"
+          }
+        ],
+        "nextAction": "Find independent permitted seller/affiliate asset or licensed real product photograph; no retries of blocked domestic image."
+      },
+      {
+        "id": "listed:d6a21a885bf1a5395139b818",
+        "name": "[NEW/씻을수록광채/딥클리어] 네오젠 리얼 나이아신아마이드 모공 버블 클렌징폼 150ml",
+        "identity": {
+          "brand": "네오젠",
+          "name": "[NEW/씻을수록광채/딥클리어] 네오젠 리얼 나이아신아마이드 모공 버블 클렌징폼 150ml",
+          "volume": "150ml",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260421",
+          "officialUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+          "id": "listed:d6a21a885bf1a5395139b818"
+        },
+        "existingCandidate": {
+          "url": "https://neogenlab.co.kr/web/product/big/202612/585cb6144cc5ee2b80dd2a9a569fdf70.jpg",
+          "sha256": "320c2f05417671e7f692a751141723a709dadb5cc6861cdc34576ffdbaa0e370",
+          "priorDecode": "JPEG",
+          "directVisualThisRun": "unavailable",
+          "reuse": "restricted",
+          "terms": "https://neogenlab.co.kr/member/agreement.html",
+          "termsEvidence": "Article 20(1)(5) confirmed."
+        },
+        "alternatives": [
+          {
+            "page": "https://www.hemekolab.com/store/products/13121",
+            "image": "https://d1cnx04b8cgzcv.cloudfront.net/media/products/products/08a26733e3cd4c3281b41da65ddb528d.jpg?quality=95&width=720",
+            "sourceType": "retailer",
+            "directImageViewed": true,
+            "visualEvidence": "Single white pump bottle on foam, label REAL NIACINAMIDE BUBBLE CLEANSER, NEOGEN DERMALOGY, 150 ml; no person or separately added text. Official domestic product page matches name; photo authorship unknown.",
+            "hash": null,
+            "terms": "https://www.hemekolab.com/terms-of-service",
+            "termsEvidence": "Article 27(4) prohibits reuse and third-party provision without prior consent.",
+            "reuse": "restricted",
+            "disposition": "reference_only"
+          },
+          {
+            "page": "https://www.ulta.com/p/real-niacinamide-bubble-cleanser-pimprod2057243?sku=2650921",
+            "image": "https://media.ulta.com/i/ulta/2650921?fmt=auto&h=800&w=800",
+            "sourceType": "retailer",
+            "directImageViewed": false,
+            "visualEvidence": "Search preview depicts matching white pump; original not accessible in web reader, not a verified candidate.",
+            "terms": "https://www.ulta.com/company/terms-and-conditions",
+            "termsEvidence": "License and Access excludes commercial use, copying for third parties and data extraction.",
+            "reuse": "restricted",
+            "disposition": "exclude"
+          }
+        ],
+        "nextAction": "Seek independent permitted product photo; no retries of listed restricted sources."
+      },
+      {
+        "id": "listed:ef5e21fd986957ec9bd77006",
+        "name": "썸바이미 아하 바하 파하 30 데이즈 미라클 크림",
+        "referencePage": "https://somebymi.co.kr/product/detail.html?product_no=79",
+        "referenceEvidence": "Official listing confirms product name and 60g, no new visual review of previously approved image.",
+        "terms": "https://somebymi.com/member/agreement.html",
+        "termsObserved": "Unavailable in web reader. No affirmative reuse grant; original unverified status unchanged.",
+        "alternative": {
+          "page": "https://www.mimo-cosmetics.com/es/aha-bha-pha-30days-miracle-cream",
+          "image": "https://www.mimo-cosmetics.com/media/items/84559-some-_361264d7-7922-43f1-a2eb-1ac1a7a1a43c_800x.jpg",
+          "directImageViewed": false,
+          "terms": "https://www.mimo-cosmetics.com/es/aviso-legal-y-proteccion-de-datos",
+          "termsEvidence": "Prohibits reproduction or redistribution of website elements.",
+          "reuse": "restricted",
+          "disposition": "exclude"
+        },
+        "nextAction": "Track exact existing approval at next authorized six-hour publication; seek permitted asset; no duplicate visual review."
+      }
+    ],
+    "notes": "Two alternative original images directly viewed, no new publish-ready approvals. Direct web-reader image display not independent Chromium receipt or binary hash. Existing candidate decoding and hash preserved. No main change, re-dispatch, or deployment. All active status checks clear before ledger append."
   }
 }
