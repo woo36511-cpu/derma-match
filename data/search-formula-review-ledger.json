@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T18:43:39.000Z",
-  "catalogCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
+  "updatedAt": "2026-12-21T19:43:00.000Z",
+  "catalogCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
   "previousVerifiedFormulaRecords": 528,
-  "lastCheckedLookupId": "listed:669e0a165326ad49e99ff7e1",
+  "lastCheckedLookupId": "listed:2036a9fef7129d7fb5e1d588",
   "nextLookupIds": [
-    "listed:eee545b9a66351e260ddbebf",
-    "listed:fad22ab25d8a04735ada360f",
-    "listed:c3384ecba4258a9df166917f",
-    "listed:2036a9fef7129d7fb5e1d588"
+    "listed:3822c14d018dea06fb52b891",
+    "listed:60f0c1149d11dfdffa73286b",
+    "listed:f92be308990d0679829b53cb",
+    "listed:a6754ad55c054172c1273d5c"
   ],
   "deferredLookupIds": [
     {
@@ -1875,6 +1875,45 @@
       "reason": "국내 55mL 공식 상세에서 상품을 확인했으나 전성분 전문을 확보하지 못함. GS SHOP은 상세 참조로 표기. 과거 리뉴얼 안내와 국내 현행 고시 연결 미확인.",
       "nextAction": "공식 10316 전성분 전체 공개 또는 국내 55mL 본품 뒷면 확보.",
       "checkedAt": "2026-12-21T18:43:39.000Z"
+    },
+    {
+      "id": "listed:eee545b9a66351e260ddbebf",
+      "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13366",
+      "alternateEvidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14020",
+      "reason": "국내 13366은 코스맥스 300mL 본품이나 공개 본문에서 전체 고시를 읽을 수 없음. 14020의 전체 고시는 30mL 기획 구성에 해당.",
+      "nextAction": "공식 300mL 포장 또는 책임판매업자 고시로 300mL와 30mL 기획 토너의 국내 처방 동일성 확인.",
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "listingUrl": "https://www.coupang.com/vp/products/7217978889"
+    },
+    {
+      "id": "listed:fad22ab25d8a04735ada360f",
+      "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10493",
+      "alternateEvidenceUrls": [
+        "https://www.gsshop.com/prd/prd.gs?prdid=1018288625",
+        "https://www.gsshop.com/prd/prd.gs?prdid=1014925146"
+      ],
+      "reason": "공식 10493 국내 180mL 본품 확인. 판매처의 국내 토너 전성분 표가 서로 다름. 1014925146 본문에 리모넨·리날룰이 추가되고 식물 표기도 달라 적용 시점을 확인할 수 없음.",
+      "nextAction": "공식 10493의 전문 고시·국내 현행 포장으로 어느 표가 적용되는지 대조.",
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "listingUrl": "https://www.coupang.com/vp/products/7562960942"
+    },
+    {
+      "id": "listed:2036a9fef7129d7fb5e1d588",
+      "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261830",
+      "alternateEvidenceUrl": "https://www.kurly.com/goods/1000516481",
+      "reason": "30mL 세럼과 쉬머오일 증정 기획. 컬리 국내 30mL 단품 고시 18개 확보. 올리브영 기획의 수입사·본품 고시가 공개 본문에서 확인되지 않아 동일 국내 처방 미확정.",
+      "nextAction": "올리브영 기획의 국내 본품 고시 또는 포장 라벨을 30mL 단품과 대조.",
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261830"
+    },
+    {
+      "id": "listed:c3384ecba4258a9df166917f",
+      "canonicalLookupId": "lookup:nomadia:11",
+      "evidenceUrl": "https://nomadiaskin.kr/product/detail.html?product_no=11",
+      "crossReferenceUrl": "https://www.glowpick.com/products/189827",
+      "reason": "공식 190mL 본품과 글로우픽 190mL의 이름·제형 일치. 공식 검색 SKU 11에 46개 고시를 1건 연결. 글로우픽 ID·페이지를 유지하고 동일 본품의 독립 활성 검수로 중복 집계하지 않음.",
+      "status": "same_product_official_lookup_preferred",
+      "checkedAt": "2026-12-21T19:43:00.000Z"
     }
   ],
   "records": [
@@ -48864,9 +48903,10 @@
       "ingredientCount": 48,
       "reused": false,
       "status": "verified_official_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationStatus": "merged",
       "publicationPr": 1188,
-      "publicationHead": "d155553a878faeac807eb05e5fc4b38dc5b7ce61"
+      "publicationHead": "d155553a878faeac807eb05e5fc4b38dc5b7ce61",
+      "mergeCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef"
     },
     {
       "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 컴비네이션 복합성용 수분크림, 120ml, 1개",
@@ -48968,10 +49008,11 @@
       "ingredientCount": 77,
       "reused": false,
       "status": "verified_official_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationStatus": "merged",
       "comparisonNote": "GS샵 120mL 고시 77개 중 해조 추출물 한 항목이 아니아로 표기됨. 국내 동일 120mL 네이처리퍼블릭 공식몰의 야니아를 채택. 80mL 복합성 SKU 13543 및 지성용 13545와 별도 검수.",
       "publicationPr": 1188,
-      "publicationHead": "d155553a878faeac807eb05e5fc4b38dc5b7ce61"
+      "publicationHead": "d155553a878faeac807eb05e5fc4b38dc5b7ce61",
+      "mergeCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef"
     },
     {
       "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 프레시 지성용 수분크림, 80ml, 1개",
@@ -49063,10 +49104,193 @@
       "ingredientCount": 68,
       "reused": false,
       "status": "verified_official_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationStatus": "merged",
       "comparisonNote": "고시 줄바꿈에서 분리된 원료명만 붙여 옮김.",
       "publicationPr": 1188,
-      "publicationHead": "d155553a878faeac807eb05e5fc4b38dc5b7ce61"
+      "publicationHead": "d155553a878faeac807eb05e5fc4b38dc5b7ce61",
+      "mergeCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef"
+    },
+    {
+      "name": "노마디아 블루 순둥이 클렌징밀크 블루 진정 판테놀 1 클렌징밀크 약산성 무향",
+      "category": "cleanser",
+      "volume": "190ml",
+      "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+      "checkedAt": "2026-12-21T19:42:00.000Z",
+      "ingredients": [
+        "정제수",
+        " 글리세린",
+        " 해바라기씨오일",
+        " 코코-글루코사이드",
+        " 세테아릴알코올",
+        " 세틸에틸헥사노에이트",
+        " 호호바씨오일",
+        " 데실글루코사이드",
+        " C14-22알코올",
+        " 다이아이소스테아릴말레이트",
+        " 판테놀(10,000ppm)",
+        " 스쿠알란",
+        " 구아이아줄렌",
+        " 베타-글루칸",
+        " 세라마이드엔피",
+        " 엑토인",
+        " 베타인",
+        " 알란토인",
+        " 솔비톨",
+        " 퀸즈랜드넛오일",
+        " 1,2-헥산다이올",
+        " 하이드로제네이티드레시틴",
+        " 콜레스테롤",
+        " 유채스테롤",
+        " 피토스테릴/베헤닐/옥틸도데실라우로일글루타메이트",
+        " 폴리글리세릴-10라우레이트",
+        " 리놀레익애씨드",
+        " 마카다미아씨오일",
+        " 하이알루로닉애씨드",
+        " 하이드롤라이즈드하이알루로닉애씨드",
+        " 소듐하이알루로네이트",
+        " 잇꽃씨오일",
+        " 카프릴릭/카프릭트라이글리세라이드",
+        " 솔비탄스테아레이트",
+        " C12-20알킬글루코사이드",
+        " 카보머",
+        " 잔탄검",
+        " 하이드록시아세토페논",
+        " 소듐스테아로일글루타메이트",
+        " 시트릭애씨드",
+        " 에틸헥실글리세린",
+        " 덱스트린",
+        " 트라이소듐에틸렌다이아민다이석시네이트",
+        " 부틸렌글라이콜",
+        " 치자추출물",
+        " 프로판다이올"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://nomadiaskin.kr/product/detail.html?product_no=11",
+      "id": "lookup:nomadia:11",
+      "brand": "노마디아",
+      "listingUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+      "market": "KR",
+      "version": "국내 탠덤스튜디오 공식 11 190mL 단품",
+      "sourceProductId": "11",
+      "ingredientCount": 46,
+      "status": "verified_official_disclosure",
+      "reused": false,
+      "publicationPr": 1193,
+      "publicationHead": "78db8c09fbe64ae8c8bd4b95a78b5bd6a61f073e",
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay"
+    },
+    {
+      "name": "토니모리 그린티 수분 크림",
+      "category": "moisturizer",
+      "volume": "60ml",
+      "sourceUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+      "checkedAt": "2026-12-21T19:42:00.000Z",
+      "ingredients": [
+        "정제수",
+        "프로판다이올",
+        "다이프로필렌글라이콜",
+        "C9-12알케인",
+        "1,2-헥산다이올",
+        "피피지-14부틸에터",
+        "하이드로제네이티드에틸헥실올리베이트",
+        "아라키딜알코올",
+        "녹차추출물(6,566 ppm)",
+        "폴리메틸실세스퀴옥세인",
+        "폴리글리세릴-2스테아레이트",
+        "베헤닐알코올",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "글리세릴스테아레이트",
+        "아라키딜글루코사이드",
+        "스테아릴알코올",
+        "다이메티콘/비닐다이메티콘크로스폴리머",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "다이메티콘올",
+        "트라이실록세인",
+        "알란토인",
+        "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "트로메타민",
+        "베르가모트오일",
+        "리모넨",
+        "잔탄검",
+        "하이드로제네이티드올리브오일불검화물",
+        "다이소듐이디티에이",
+        "오렌지껍질오일",
+        "솔비탄아이소스테아레이트",
+        "폴리솔베이트60",
+        "3-O-에틸아스코빅애씨드",
+        "클레리오일"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+      "id": "listed:c961cc1dbbecdf627795aeef",
+      "brand": "토니모리",
+      "listingUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+      "market": "KR",
+      "version": "국내 공식 TM20250917000151430 60ml 본품",
+      "sourceProductId": "TM20250917000151430",
+      "ingredientCount": 33,
+      "status": "verified_official_disclosure",
+      "reused": false,
+      "publicationPr": 1193,
+      "publicationHead": "78db8c09fbe64ae8c8bd4b95a78b5bd6a61f073e",
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay"
+    },
+    {
+      "name": "토니모리 세라마이드 모찌 토너",
+      "category": "toner",
+      "volume": "100ml",
+      "sourceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+      "checkedAt": "2026-12-21T19:42:00.000Z",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "펜타에리스리틸테트라아이소스테아레이트",
+        "프로판다이올",
+        "폴리글리세린-3",
+        "마카다미아씨오일",
+        "하이드록시아세토페논",
+        "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "하이드로제네이티드폴리(C6-14올레핀)",
+        "하이드로제네이티드폴리데센",
+        "에틸헥실글리세린",
+        "알란토인",
+        "스타이렌/브이피코폴리머",
+        "판테놀",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "트로메타민",
+        "리모넨",
+        "소듐파이테이트",
+        "리날룰",
+        "폴리솔베이트60",
+        "솔비탄아이소스테아레이트",
+        "라반딘오일",
+        "센티드제라늄꽃오일",
+        "멕시칸주니퍼오일",
+        "아이소펜틸다이올",
+        "라벤더오일",
+        "부틸렌글라이콜",
+        "병풀추출물",
+        "레몬껍질오일",
+        "폴리글리세릴-4올리에이트",
+        "세라마이드엔피(5,000 ppb)",
+        "수크로오스팔미테이트",
+        "1,2-헥산다이올"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+      "id": "listed:d5f4582fb7a454fd9419efb3",
+      "brand": "토니모리",
+      "listingUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+      "market": "KR",
+      "version": "국내 공식 TM20260407000152858 100ml 본품",
+      "sourceProductId": "TM20260407000152858",
+      "ingredientCount": 34,
+      "status": "verified_official_disclosure",
+      "reused": false,
+      "publicationPr": 1193,
+      "publicationHead": "78db8c09fbe64ae8c8bd4b95a78b5bd6a61f073e",
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay"
     }
   ],
   "counts": {
@@ -49078,278 +49302,318 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-21T18:43:39.000Z",
-    "catalogCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
+    "checkedAt": "2026-12-21T19:43:00.000Z",
+    "catalogCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
     "lookupIds": [
-      "listed:c587c5617aee08e7202c0e68",
-      "listed:0f1a9e7a250d849ada080372",
-      "listed:2d1f8c45a44a9aea119fbd23",
-      "listed:669e0a165326ad49e99ff7e1",
-      "listed:4d90760f736f5a3d1f7669b3"
-    ],
-    "newlyVerifiedSourceIds": [
-      "listed:0f1a9e7a250d849ada080372",
-      "listed:2d1f8c45a44a9aea119fbd23",
-      "listed:669e0a165326ad49e99ff7e1"
-    ],
-    "newHolds": [
-      {
-        "id": "listed:c587c5617aee08e7202c0e68",
-        "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10316",
-        "reason": "국내 55mL 공식 상세에서 상품을 확인했으나 전성분 전문을 확보하지 못함. GS SHOP은 상세 참조로 표기. 과거 리뉴얼 안내와 국내 현행 고시 연결 미확인.",
-        "nextAction": "공식 10316 전성분 전체 공개 또는 국내 55mL 본품 뒷면 확보.",
-        "checkedAt": "2026-12-21T18:43:39.000Z"
-      },
-      {
-        "id": "listed:4d90760f736f5a3d1f7669b3",
-        "status": "official_renewed_formula_reviewed_existing_listing_link_pending",
-        "nextAction": "올리브영 A000000258792 기획에 담긴 동일 국내 500mL 본품이 현행 리뉴얼 처방인지 전체 고시 또는 동봉 본품 라벨로 확인. 해당 ID 상품명의 용량이 비어 있어 공식 매칭에 필요한 동일 본품 근거도 함께 보완."
-      }
-    ],
-    "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [
-      "listed:0a9391af33fdf048e5452860"
-    ],
-    "pendingPublicationFormulaIds": [
-      "listed:0f1a9e7a250d849ada080372",
-      "listed:2d1f8c45a44a9aea119fbd23",
-      "listed:669e0a165326ad49e99ff7e1"
-    ],
-    "nextLookupIds": [
       "listed:eee545b9a66351e260ddbebf",
       "listed:fad22ab25d8a04735ada360f",
       "listed:c3384ecba4258a9df166917f",
-      "listed:2036a9fef7129d7fb5e1d588"
+      "listed:2036a9fef7129d7fb5e1d588",
+      "listed:c961cc1dbbecdf627795aeef",
+      "listed:d5f4582fb7a454fd9419efb3"
+    ],
+    "newlyVerifiedSourceIds": [
+      "lookup:nomadia:11",
+      "listed:c961cc1dbbecdf627795aeef",
+      "listed:d5f4582fb7a454fd9419efb3"
+    ],
+    "newHolds": [
+      {
+        "id": "listed:eee545b9a66351e260ddbebf",
+        "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13366",
+        "alternateEvidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14020",
+        "reason": "국내 13366은 코스맥스 300mL 본품이나 공개 본문에서 전체 고시를 읽을 수 없음. 14020의 전체 고시는 30mL 기획 구성에 해당.",
+        "nextAction": "공식 300mL 포장 또는 책임판매업자 고시로 300mL와 30mL 기획 토너의 국내 처방 동일성 확인.",
+        "checkedAt": "2026-12-21T19:43:00.000Z",
+        "listingUrl": "https://www.coupang.com/vp/products/7217978889"
+      },
+      {
+        "id": "listed:fad22ab25d8a04735ada360f",
+        "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10493",
+        "alternateEvidenceUrls": [
+          "https://www.gsshop.com/prd/prd.gs?prdid=1018288625",
+          "https://www.gsshop.com/prd/prd.gs?prdid=1014925146"
+        ],
+        "reason": "공식 10493 국내 180mL 본품 확인. 판매처의 국내 토너 전성분 표가 서로 다름. 1014925146 본문에 리모넨·리날룰이 추가되고 식물 표기도 달라 적용 시점을 확인할 수 없음.",
+        "nextAction": "공식 10493의 전문 고시·국내 현행 포장으로 어느 표가 적용되는지 대조.",
+        "checkedAt": "2026-12-21T19:43:00.000Z",
+        "listingUrl": "https://www.coupang.com/vp/products/7562960942"
+      },
+      {
+        "id": "listed:2036a9fef7129d7fb5e1d588",
+        "evidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261830",
+        "alternateEvidenceUrl": "https://www.kurly.com/goods/1000516481",
+        "reason": "30mL 세럼과 쉬머오일 증정 기획. 컬리 국내 30mL 단품 고시 18개 확보. 올리브영 기획의 수입사·본품 고시가 공개 본문에서 확인되지 않아 동일 국내 처방 미확정.",
+        "nextAction": "올리브영 기획의 국내 본품 고시 또는 포장 라벨을 30mL 단품과 대조.",
+        "checkedAt": "2026-12-21T19:43:00.000Z",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261830"
+      }
+    ],
+    "reusedExistingVerifiedEvidence": [],
+    "duplicateIdentityLinks": [
+      {
+        "id": "listed:c3384ecba4258a9df166917f",
+        "canonicalLookupId": "lookup:nomadia:11",
+        "evidenceUrl": "https://nomadiaskin.kr/product/detail.html?product_no=11",
+        "crossReferenceUrl": "https://www.glowpick.com/products/189827",
+        "reason": "공식 190mL 본품과 글로우픽 190mL의 이름·제형 일치. 공식 검색 SKU 11에 46개 고시를 1건 연결. 글로우픽 ID·페이지를 유지하고 동일 본품의 독립 활성 검수로 중복 집계하지 않음.",
+        "status": "same_product_official_lookup_preferred",
+        "checkedAt": "2026-12-21T19:43:00.000Z"
+      }
+    ],
+    "newlyMergedFormulaIds": [
+      "listed:0f1a9e7a250d849ada080372",
+      "listed:2d1f8c45a44a9aea119fbd23",
+      "listed:669e0a165326ad49e99ff7e1"
+    ],
+    "pendingPublicationFormulaIds": [
+      "lookup:nomadia:11",
+      "listed:c961cc1dbbecdf627795aeef",
+      "listed:d5f4582fb7a454fd9419efb3"
+    ],
+    "nextLookupIds": [
+      "listed:3822c14d018dea06fb52b891",
+      "listed:60f0c1149d11dfdffa73286b",
+      "listed:f92be308990d0679829b53cb",
+      "listed:a6754ad55c054172c1273d5c"
     ],
     "counts": {
       "newConfirmedSources": 3,
       "reused": 0,
-      "newlyMerged": 1,
-      "verifiedFormulaRecordsOnMain": 560
+      "newlyMerged": 3,
+      "verifiedFormulaRecordsOnMain": 563,
+      "pendingNextBatch": 4
     },
     "publication": {
-      "pr": 1185,
-      "mergeCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
-      "readOnlyReplayRunId": 50861446254,
+      "pr": 1188,
+      "mergeCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
+      "readOnlyReplayRunId": 50872293613,
       "searchAutomationHandoff": true
     },
     "previousBatch": {
-      "checkedAt": "2026-12-21T17:46:21.000Z",
-      "catalogCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "checkedAt": "2026-12-21T18:43:39.000Z",
+      "catalogCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
       "lookupIds": [
-        "listed:07742a4c60b82a9ba67738f3",
-        "listed:6865a3440d8298a42bad657d",
-        "listed:e13682272519d1248ebcafea",
-        "listed:0a9391af33fdf048e5452860",
-        "listed:db1768a7188ef0f38e9b3f95"
+        "listed:c587c5617aee08e7202c0e68",
+        "listed:0f1a9e7a250d849ada080372",
+        "listed:2d1f8c45a44a9aea119fbd23",
+        "listed:669e0a165326ad49e99ff7e1",
+        "listed:4d90760f736f5a3d1f7669b3"
       ],
       "newlyVerifiedSourceIds": [
-        "listed:0a9391af33fdf048e5452860"
-      ],
-      "newHolds": [
-        {
-          "id": "listed:07742a4c60b82a9ba67738f3",
-          "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13768",
-          "reason": "국내 공식 90mL 본품과 코스맥스 확인. 공식 상세 전성분 팝업 전문 미확보. 기획 판매처와 다른 용량 고시를 본품 처방으로 사용하지 않음.",
-          "nextAction": "공식 13768 전성분 팝업 또는 국내 90mL 포장 뒷면 재확인.",
-          "checkedAt": "2026-12-21T17:46:21.000Z",
-          "listingUrl": "https://www.coupang.com/vp/products/5417012772"
-        },
-        {
-          "id": "listed:6865a3440d8298a42bad657d",
-          "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14783",
-          "reason": "공식 90mL 로즈 옵션과 본사 G마켓 90mL 옵션 확인. 공통 고시가 상세 참조로 표시되어 로즈 전성분 전문 미확보.",
-          "nextAction": "로즈 옵션이 명기된 국내 포장 또는 책임판매업자 고시 확인.",
-          "checkedAt": "2026-12-21T17:46:21.000Z",
-          "listingUrl": "https://www.coupang.com/vp/products/8982758882"
-        },
-        {
-          "id": "listed:e13682272519d1248ebcafea",
-          "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14783",
-          "reason": "공식 90mL 병풀 옵션과 본사 G마켓 90mL 옵션 확인. 공통 고시가 상세 참조로 표시되어 병풀 전성분 전문 미확보.",
-          "nextAction": "병풀 옵션이 명기된 국내 포장 또는 책임판매업자 고시 확인.",
-          "checkedAt": "2026-12-21T17:46:21.000Z",
-          "listingUrl": "https://www.coupang.com/vp/products/8982813284"
-        },
-        {
-          "id": "listed:db1768a7188ef0f38e9b3f95",
-          "evidenceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00079158",
-          "reason": "동일 SKU 50mL 에이블샵 고시에서 정제수 첫 항목 확인. 브랜드 소개의 화분추출물 첫 항목 보고는 이전 회차 인계. 현재 공개 텍스트에서 브랜드 소개 전문 또는 적용일 확인 불가.",
-          "nextAction": "현행 국내 포장 또는 책임판매업자 개정 고시로 적용 시점 대조.",
-          "checkedAt": "2026-12-21T17:46:21.000Z",
-          "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00079158",
-          "alternateEvidenceUrl": "https://missha.com/kr/m/skincare/product_detail?prdmCd=BO00079158",
-          "status": "unverified_domestic_formula_conflict"
-        }
-      ],
-      "reusedExistingVerifiedEvidence": [],
-      "newlyMergedFormulaIds": [
-        "listed:26dcabf5db4dd8d196f5c1a5",
-        "listed:d048a50eb34a62e0632dab21",
-        "listed:362e13595101911d2e2eb6e0",
-        "listed:c5fbfbab9ee2b2819a452f7d"
-      ],
-      "pendingPublicationFormulaIds": [
-        "listed:0a9391af33fdf048e5452860"
-      ],
-      "nextLookupIds": [
-        "listed:c587c5617aee08e7202c0e68",
         "listed:0f1a9e7a250d849ada080372",
         "listed:2d1f8c45a44a9aea119fbd23",
         "listed:669e0a165326ad49e99ff7e1"
       ],
+      "newHolds": [
+        {
+          "id": "listed:c587c5617aee08e7202c0e68",
+          "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10316",
+          "reason": "국내 55mL 공식 상세에서 상품을 확인했으나 전성분 전문을 확보하지 못함. GS SHOP은 상세 참조로 표기. 과거 리뉴얼 안내와 국내 현행 고시 연결 미확인.",
+          "nextAction": "공식 10316 전성분 전체 공개 또는 국내 55mL 본품 뒷면 확보.",
+          "checkedAt": "2026-12-21T18:43:39.000Z"
+        },
+        {
+          "id": "listed:4d90760f736f5a3d1f7669b3",
+          "status": "official_renewed_formula_reviewed_existing_listing_link_pending",
+          "nextAction": "올리브영 A000000258792 기획에 담긴 동일 국내 500mL 본품이 현행 리뉴얼 처방인지 전체 고시 또는 동봉 본품 라벨로 확인. 해당 ID 상품명의 용량이 비어 있어 공식 매칭에 필요한 동일 본품 근거도 함께 보완."
+        }
+      ],
+      "reusedExistingVerifiedEvidence": [],
+      "newlyMergedFormulaIds": [
+        "listed:0a9391af33fdf048e5452860"
+      ],
+      "pendingPublicationFormulaIds": [
+        "listed:0f1a9e7a250d849ada080372",
+        "listed:2d1f8c45a44a9aea119fbd23",
+        "listed:669e0a165326ad49e99ff7e1"
+      ],
+      "nextLookupIds": [
+        "listed:eee545b9a66351e260ddbebf",
+        "listed:fad22ab25d8a04735ada360f",
+        "listed:c3384ecba4258a9df166917f",
+        "listed:2036a9fef7129d7fb5e1d588"
+      ],
       "counts": {
-        "newlyVerified": 1,
-        "newHolds": 4,
+        "newConfirmedSources": 3,
         "reused": 0,
-        "merged": 4,
-        "pendingAtLastCompleteCatalogCount": 8164,
-        "countCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91"
+        "newlyMerged": 1,
+        "verifiedFormulaRecordsOnMain": 560
       },
       "publication": {
         "pr": 1185,
-        "head": "c0029faa571d6c7fb3e0fc1b944b2b30b9f8ddd1",
-        "baseCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
-        "verifiedLookupIds": [
-          "listed:0a9391af33fdf048e5452860"
-        ],
-        "status": "open_waiting_full_ci_and_read_only_replay",
-        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1185",
-        "productionDeploymentRequested": false
+        "mergeCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
+        "readOnlyReplayRunId": 50861446254,
+        "searchAutomationHandoff": true
       },
       "previousBatch": {
-        "checkedAt": "2026-12-21T15:49:34.000Z",
-        "catalogCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+        "checkedAt": "2026-12-21T17:46:21.000Z",
+        "catalogCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
         "lookupIds": [
-          "listed:26dcabf5db4dd8d196f5c1a5",
-          "listed:d048a50eb34a62e0632dab21",
-          "listed:362e13595101911d2e2eb6e0",
-          "listed:c5fbfbab9ee2b2819a452f7d"
-        ],
-        "newlyVerifiedSourceIds": [
-          "listed:26dcabf5db4dd8d196f5c1a5",
-          "listed:d048a50eb34a62e0632dab21",
-          "listed:362e13595101911d2e2eb6e0",
-          "listed:c5fbfbab9ee2b2819a452f7d"
-        ],
-        "newHolds": [],
-        "reusedExistingVerifiedEvidence": [],
-        "newlyMergedFormulaIds": [],
-        "pendingPublicationFormulaIds": [
-          "listed:26dcabf5db4dd8d196f5c1a5",
-          "listed:d048a50eb34a62e0632dab21",
-          "listed:362e13595101911d2e2eb6e0",
-          "listed:c5fbfbab9ee2b2819a452f7d"
-        ],
-        "nextLookupIds": [
           "listed:07742a4c60b82a9ba67738f3",
           "listed:6865a3440d8298a42bad657d",
           "listed:e13682272519d1248ebcafea",
+          "listed:0a9391af33fdf048e5452860",
+          "listed:db1768a7188ef0f38e9b3f95"
+        ],
+        "newlyVerifiedSourceIds": [
           "listed:0a9391af33fdf048e5452860"
         ],
+        "newHolds": [
+          {
+            "id": "listed:07742a4c60b82a9ba67738f3",
+            "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13768",
+            "reason": "국내 공식 90mL 본품과 코스맥스 확인. 공식 상세 전성분 팝업 전문 미확보. 기획 판매처와 다른 용량 고시를 본품 처방으로 사용하지 않음.",
+            "nextAction": "공식 13768 전성분 팝업 또는 국내 90mL 포장 뒷면 재확인.",
+            "checkedAt": "2026-12-21T17:46:21.000Z",
+            "listingUrl": "https://www.coupang.com/vp/products/5417012772"
+          },
+          {
+            "id": "listed:6865a3440d8298a42bad657d",
+            "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14783",
+            "reason": "공식 90mL 로즈 옵션과 본사 G마켓 90mL 옵션 확인. 공통 고시가 상세 참조로 표시되어 로즈 전성분 전문 미확보.",
+            "nextAction": "로즈 옵션이 명기된 국내 포장 또는 책임판매업자 고시 확인.",
+            "checkedAt": "2026-12-21T17:46:21.000Z",
+            "listingUrl": "https://www.coupang.com/vp/products/8982758882"
+          },
+          {
+            "id": "listed:e13682272519d1248ebcafea",
+            "evidenceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14783",
+            "reason": "공식 90mL 병풀 옵션과 본사 G마켓 90mL 옵션 확인. 공통 고시가 상세 참조로 표시되어 병풀 전성분 전문 미확보.",
+            "nextAction": "병풀 옵션이 명기된 국내 포장 또는 책임판매업자 고시 확인.",
+            "checkedAt": "2026-12-21T17:46:21.000Z",
+            "listingUrl": "https://www.coupang.com/vp/products/8982813284"
+          },
+          {
+            "id": "listed:db1768a7188ef0f38e9b3f95",
+            "evidenceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00079158",
+            "reason": "동일 SKU 50mL 에이블샵 고시에서 정제수 첫 항목 확인. 브랜드 소개의 화분추출물 첫 항목 보고는 이전 회차 인계. 현재 공개 텍스트에서 브랜드 소개 전문 또는 적용일 확인 불가.",
+            "nextAction": "현행 국내 포장 또는 책임판매업자 개정 고시로 적용 시점 대조.",
+            "checkedAt": "2026-12-21T17:46:21.000Z",
+            "listingUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00079158",
+            "alternateEvidenceUrl": "https://missha.com/kr/m/skincare/product_detail?prdmCd=BO00079158",
+            "status": "unverified_domestic_formula_conflict"
+          }
+        ],
+        "reusedExistingVerifiedEvidence": [],
+        "newlyMergedFormulaIds": [
+          "listed:26dcabf5db4dd8d196f5c1a5",
+          "listed:d048a50eb34a62e0632dab21",
+          "listed:362e13595101911d2e2eb6e0",
+          "listed:c5fbfbab9ee2b2819a452f7d"
+        ],
+        "pendingPublicationFormulaIds": [
+          "listed:0a9391af33fdf048e5452860"
+        ],
+        "nextLookupIds": [
+          "listed:c587c5617aee08e7202c0e68",
+          "listed:0f1a9e7a250d849ada080372",
+          "listed:2d1f8c45a44a9aea119fbd23",
+          "listed:669e0a165326ad49e99ff7e1"
+        ],
         "counts": {
-          "newlyVerified": 4,
-          "newHolds": 0,
+          "newlyVerified": 1,
+          "newHolds": 4,
           "reused": 0,
-          "merged": 0,
+          "merged": 4,
           "pendingAtLastCompleteCatalogCount": 8164,
           "countCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91"
         },
-        "validation": [
-          {
-            "id": "listed:26dcabf5db4dd8d196f5c1a5",
-            "ingredientCount": 84,
-            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15066",
-            "registeredInPinnedMain": true
-          },
-          {
-            "id": "listed:d048a50eb34a62e0632dab21",
-            "ingredientCount": 40,
-            "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226844",
-            "registeredInPinnedMain": true
-          },
-          {
-            "id": "listed:362e13595101911d2e2eb6e0",
-            "ingredientCount": 80,
-            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15350",
-            "registeredInPinnedMain": true
-          },
-          {
-            "id": "listed:c5fbfbab9ee2b2819a452f7d",
-            "ingredientCount": 58,
-            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15065",
-            "registeredInPinnedMain": true
-          },
-          {
-            "scope": "published_formula_schema_and_bridge",
-            "status": "passed",
-            "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
-            "retainedPriorFormulaRecords": 555,
-            "retainedPriorSourceRecords": 266,
-            "validationRunId": 50838703038,
-            "readOnlyReplayRunId": 50838703111,
-            "workflowStatus": "in_progress_at_last_observation"
-          }
-        ],
-        "previousBatch": {
-          "checkedAt": "2026-12-21T14:34:11.027Z",
-          "catalogCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-          "lookupIds": [
-            "listed:d9f13c7eef4427969bf09bf4"
+        "publication": {
+          "pr": 1185,
+          "head": "c0029faa571d6c7fb3e0fc1b944b2b30b9f8ddd1",
+          "baseCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+          "verifiedLookupIds": [
+            "listed:0a9391af33fdf048e5452860"
           ],
-          "newlyVerifiedSourceIds": [],
-          "newHolds": [],
-          "reusedExistingVerifiedEvidence": [],
-          "newlyMergedFormulaIds": [],
-          "pendingPublicationFormulaIds": [],
-          "nextLookupIds": [
+          "status": "open_waiting_full_ci_and_read_only_replay",
+          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1185",
+          "productionDeploymentRequested": false
+        },
+        "previousBatch": {
+          "checkedAt": "2026-12-21T15:49:34.000Z",
+          "catalogCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+          "lookupIds": [
             "listed:26dcabf5db4dd8d196f5c1a5",
             "listed:d048a50eb34a62e0632dab21",
             "listed:362e13595101911d2e2eb6e0",
             "listed:c5fbfbab9ee2b2819a452f7d"
           ],
+          "newlyVerifiedSourceIds": [
+            "listed:26dcabf5db4dd8d196f5c1a5",
+            "listed:d048a50eb34a62e0632dab21",
+            "listed:362e13595101911d2e2eb6e0",
+            "listed:c5fbfbab9ee2b2819a452f7d"
+          ],
+          "newHolds": [],
+          "reusedExistingVerifiedEvidence": [],
+          "newlyMergedFormulaIds": [],
+          "pendingPublicationFormulaIds": [
+            "listed:26dcabf5db4dd8d196f5c1a5",
+            "listed:d048a50eb34a62e0632dab21",
+            "listed:362e13595101911d2e2eb6e0",
+            "listed:c5fbfbab9ee2b2819a452f7d"
+          ],
+          "nextLookupIds": [
+            "listed:07742a4c60b82a9ba67738f3",
+            "listed:6865a3440d8298a42bad657d",
+            "listed:e13682272519d1248ebcafea",
+            "listed:0a9391af33fdf048e5452860"
+          ],
           "counts": {
-            "newlyVerified": 0,
+            "newlyVerified": 4,
             "newHolds": 0,
             "reused": 0,
             "merged": 0,
-            "rechecked": 1,
-            "existingHoldCauseChanged": 1,
-            "pendingInMain": 8164
+            "pendingAtLastCompleteCatalogCount": 8164,
+            "countCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91"
           },
           "validation": [
             {
-              "id": "listed:d9f13c7eef4427969bf09bf4",
-              "status": "unverified_domestic_formula_conflict",
-              "previousPR": 1179,
-              "mainFormulaExists": false,
-              "observedRetailerIngredientCount": 118,
-              "observedOfficialIngredientCount": 58
+              "id": "listed:26dcabf5db4dd8d196f5c1a5",
+              "ingredientCount": 84,
+              "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15066",
+              "registeredInPinnedMain": true
+            },
+            {
+              "id": "listed:d048a50eb34a62e0632dab21",
+              "ingredientCount": 40,
+              "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226844",
+              "registeredInPinnedMain": true
+            },
+            {
+              "id": "listed:362e13595101911d2e2eb6e0",
+              "ingredientCount": 80,
+              "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15350",
+              "registeredInPinnedMain": true
+            },
+            {
+              "id": "listed:c5fbfbab9ee2b2819a452f7d",
+              "ingredientCount": 58,
+              "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15065",
+              "registeredInPinnedMain": true
+            },
+            {
+              "scope": "published_formula_schema_and_bridge",
+              "status": "passed",
+              "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+              "retainedPriorFormulaRecords": 555,
+              "retainedPriorSourceRecords": 266,
+              "validationRunId": 50838703038,
+              "readOnlyReplayRunId": 50838703111,
+              "workflowStatus": "in_progress_at_last_observation"
             }
           ],
           "previousBatch": {
-            "checkedAt": "2026-12-21T14:18:00Z",
+            "checkedAt": "2026-12-21T14:34:11.027Z",
             "catalogCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
             "lookupIds": [
-              "listed:d525733d04b3493172fc9b22",
-              "listed:d6a21a885bf1a5395139b818",
-              "listed:d9f13c7eef4427969bf09bf4",
-              "listed:ab7ff63cd86264a7901deee7"
-            ],
-            "newlyVerifiedSourceIds": [
-              "listed:d525733d04b3493172fc9b22",
-              "listed:d6a21a885bf1a5395139b818",
-              "listed:ab7ff63cd86264a7901deee7"
-            ],
-            "newHolds": [
               "listed:d9f13c7eef4427969bf09bf4"
             ],
+            "newlyVerifiedSourceIds": [],
+            "newHolds": [],
             "reusedExistingVerifiedEvidence": [],
-            "newlyMergedFormulaIds": [
-              "listed:d525733d04b3493172fc9b22",
-              "listed:d6a21a885bf1a5395139b818",
-              "listed:ab7ff63cd86264a7901deee7"
-            ],
+            "newlyMergedFormulaIds": [],
             "pendingPublicationFormulaIds": [],
             "nextLookupIds": [
               "listed:26dcabf5db4dd8d196f5c1a5",
@@ -49358,61 +49622,27 @@
               "listed:c5fbfbab9ee2b2819a452f7d"
             ],
             "counts": {
-              "newlyVerified": 3,
-              "newHolds": 1,
+              "newlyVerified": 0,
+              "newHolds": 0,
               "reused": 0,
-              "merged": 3,
-              "pendingPublication": 0,
+              "merged": 0,
+              "rechecked": 1,
+              "existingHoldCauseChanged": 1,
               "pendingInMain": 8164
             },
             "validation": [
               {
-                "checkedAt": "2026-12-21T14:18:00Z",
-                "pr": 1179,
-                "url": "https://github.com/woo36511-cpu/derma-match/pull/1179",
-                "base": "eab444d05ed6965aebcf19974035143e2b23f271",
-                "head": "a564024ecb3d19c547af2ca9cda6fbcb809533b8",
-                "mergeCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-                "lookupIds": [
-                  "listed:d525733d04b3493172fc9b22",
-                  "listed:d6a21a885bf1a5395139b818",
-                  "listed:ab7ff63cd86264a7901deee7"
-                ],
-                "heldOutLookupIds": [
-                  "listed:d9f13c7eef4427969bf09bf4"
-                ],
-                "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-                "workflowRunIds": [
-                  50814349087,
-                  50814349181,
-                  50814349249,
-                  50814349847,
-                  50814349075,
-                  50814349097,
-                  50814349090,
-                  50814349077
-                ],
-                "readOnlyReplayRunId": 50814349181,
-                "regressionRunId": 50814349077,
-                "repairCommit": "a564024ecb3d19c547af2ca9cda6fbcb809533b8",
-                "repairReason": "Neogen listed IDs now reuse the exact existing official lookup aliases without replacing active formulas or user records.",
-                "mergeGuard": {
-                  "statuses": [
-                    "in_progress",
-                    "queued",
-                    "waiting",
-                    "requested",
-                    "pending"
-                  ],
-                  "result": "no_active_six_hour_catalog_publication"
-                },
-                "handedOffToRegisteredBrandAutomation": true,
-                "productionDeploymentRequested": false
+                "id": "listed:d9f13c7eef4427969bf09bf4",
+                "status": "unverified_domestic_formula_conflict",
+                "previousPR": 1179,
+                "mainFormulaExists": false,
+                "observedRetailerIngredientCount": 118,
+                "observedOfficialIngredientCount": 58
               }
             ],
             "previousBatch": {
-              "checkedAt": "2026-12-21T11:51:00Z",
-              "catalogCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+              "checkedAt": "2026-12-21T14:18:00Z",
+              "catalogCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
               "lookupIds": [
                 "listed:d525733d04b3493172fc9b22",
                 "listed:d6a21a885bf1a5395139b818",
@@ -49429,14 +49659,11 @@
               ],
               "reusedExistingVerifiedEvidence": [],
               "newlyMergedFormulaIds": [
-                "listed:a7eccbdfa01f03e20e999939",
-                "listed:bb8d9400c79206fea832f594"
-              ],
-              "pendingPublicationFormulaIds": [
                 "listed:d525733d04b3493172fc9b22",
                 "listed:d6a21a885bf1a5395139b818",
                 "listed:ab7ff63cd86264a7901deee7"
               ],
+              "pendingPublicationFormulaIds": [],
               "nextLookupIds": [
                 "listed:26dcabf5db4dd8d196f5c1a5",
                 "listed:d048a50eb34a62e0632dab21",
@@ -49447,41 +49674,18 @@
                 "newlyVerified": 3,
                 "newHolds": 1,
                 "reused": 0,
-                "merged": 2,
-                "pendingPublication": 3,
-                "pendingInMain": 8166
+                "merged": 3,
+                "pendingPublication": 0,
+                "pendingInMain": 8164
               },
               "validation": [
                 {
-                  "checkedAt": "2026-12-21T11:49:00Z",
-                  "pr": 1174,
-                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
-                  "head": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
-                  "lookupIds": [
-                    "listed:a7eccbdfa01f03e20e999939",
-                    "listed:bb8d9400c79206fea832f594"
-                  ],
-                  "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-                  "workflowRunIds": [
-                    50783683961,
-                    50783683929,
-                    50783683876,
-                    50783683923,
-                    50783683974,
-                    50783684314,
-                    50783683987,
-                    50783683962
-                  ],
-                  "mergeCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
-                  "handedOffToRegisteredBrandAutomation": true,
-                  "productionDeploymentRequested": false
-                },
-                {
-                  "checkedAt": "2026-12-21T11:51:00Z",
+                  "checkedAt": "2026-12-21T14:18:00Z",
                   "pr": 1179,
                   "url": "https://github.com/woo36511-cpu/derma-match/pull/1179",
-                  "head": "41e63162022f2c5b336621c886d61542fa53937d",
                   "base": "eab444d05ed6965aebcf19974035143e2b23f271",
+                  "head": "a564024ecb3d19c547af2ca9cda6fbcb809533b8",
+                  "mergeCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
                   "lookupIds": [
                     "listed:d525733d04b3493172fc9b22",
                     "listed:d6a21a885bf1a5395139b818",
@@ -49490,23 +49694,38 @@
                   "heldOutLookupIds": [
                     "listed:d9f13c7eef4427969bf09bf4"
                   ],
-                  "status": "fresh_head_ci_in_progress_four_success_four_in_progress",
+                  "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
                   "workflowRunIds": [
-                    50793841486,
-                    50793841386,
-                    50793841437,
-                    50793841427,
-                    50793841396,
-                    50793841420,
-                    50793841435,
-                    50793841392
+                    50814349087,
+                    50814349181,
+                    50814349249,
+                    50814349847,
+                    50814349075,
+                    50814349097,
+                    50814349090,
+                    50814349077
                   ],
+                  "readOnlyReplayRunId": 50814349181,
+                  "regressionRunId": 50814349077,
+                  "repairCommit": "a564024ecb3d19c547af2ca9cda6fbcb809533b8",
+                  "repairReason": "Neogen listed IDs now reuse the exact existing official lookup aliases without replacing active formulas or user records.",
+                  "mergeGuard": {
+                    "statuses": [
+                      "in_progress",
+                      "queued",
+                      "waiting",
+                      "requested",
+                      "pending"
+                    ],
+                    "result": "no_active_six_hour_catalog_publication"
+                  },
+                  "handedOffToRegisteredBrandAutomation": true,
                   "productionDeploymentRequested": false
                 }
               ],
               "previousBatch": {
-                "checkedAt": "2026-12-21T10:56:00Z",
-                "catalogCommit": "234c4f45fccc84738176449893ff09417ff3c694",
+                "checkedAt": "2026-12-21T11:51:00Z",
+                "catalogCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
                 "lookupIds": [
                   "listed:d525733d04b3493172fc9b22",
                   "listed:d6a21a885bf1a5395139b818",
@@ -49516,22 +49735,19 @@
                 "newlyVerifiedSourceIds": [
                   "listed:d525733d04b3493172fc9b22",
                   "listed:d6a21a885bf1a5395139b818",
-                  "listed:d9f13c7eef4427969bf09bf4",
                   "listed:ab7ff63cd86264a7901deee7"
                 ],
-                "newHolds": [],
+                "newHolds": [
+                  "listed:d9f13c7eef4427969bf09bf4"
+                ],
                 "reusedExistingVerifiedEvidence": [],
                 "newlyMergedFormulaIds": [
-                  "listed:64db7e39f7c7dc29d580c148",
-                  "listed:59a7a1adccda59f1647041c5",
-                  "listed:12ebeec38b07631ccda8debf"
+                  "listed:a7eccbdfa01f03e20e999939",
+                  "listed:bb8d9400c79206fea832f594"
                 ],
                 "pendingPublicationFormulaIds": [
-                  "listed:a7eccbdfa01f03e20e999939",
-                  "listed:bb8d9400c79206fea832f594",
                   "listed:d525733d04b3493172fc9b22",
                   "listed:d6a21a885bf1a5395139b818",
-                  "listed:d9f13c7eef4427969bf09bf4",
                   "listed:ab7ff63cd86264a7901deee7"
                 ],
                 "nextLookupIds": [
@@ -49541,50 +49757,24 @@
                   "listed:c5fbfbab9ee2b2819a452f7d"
                 ],
                 "counts": {
-                  "newlyVerified": 4,
-                  "newHolds": 0,
+                  "newlyVerified": 3,
+                  "newHolds": 1,
                   "reused": 0,
-                  "merged": 3,
-                  "pendingPublication": 6,
-                  "pendingInMain": 8168
+                  "merged": 2,
+                  "pendingPublication": 3,
+                  "pendingInMain": 8166
                 },
                 "validation": [
                   {
-                    "checkedAt": "2026-12-21T10:50:00Z",
-                    "pr": 1172,
-                    "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
-                    "head": "19e9e395cd612d894552eb60d86f356487697e63",
-                    "lookupIds": [
-                      "listed:64db7e39f7c7dc29d580c148",
-                      "listed:59a7a1adccda59f1647041c5",
-                      "listed:12ebeec38b07631ccda8debf"
-                    ],
-                    "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-                    "workflowRunIds": [
-                      50772983750,
-                      50772983824,
-                      50772983720,
-                      50772983828,
-                      50772983731,
-                      50772983714,
-                      50772983744,
-                      50772983734
-                    ],
-                    "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
-                    "handedOffToRegisteredBrandAutomation": true,
-                    "productionDeploymentRequested": false
-                  },
-                  {
-                    "checkedAt": "2026-12-21T10:55:00Z",
+                    "checkedAt": "2026-12-21T11:49:00Z",
                     "pr": 1174,
                     "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
                     "head": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
-                    "base": "234c4f45fccc84738176449893ff09417ff3c694",
                     "lookupIds": [
                       "listed:a7eccbdfa01f03e20e999939",
                       "listed:bb8d9400c79206fea832f594"
                     ],
-                    "status": "resynced_to_latest_main_six_success_two_in_progress",
+                    "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
                     "workflowRunIds": [
                       50783683961,
                       50783683929,
@@ -49595,20 +49785,53 @@
                       50783683987,
                       50783683962
                     ],
+                    "mergeCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+                    "handedOffToRegisteredBrandAutomation": true,
+                    "productionDeploymentRequested": false
+                  },
+                  {
+                    "checkedAt": "2026-12-21T11:51:00Z",
+                    "pr": 1179,
+                    "url": "https://github.com/woo36511-cpu/derma-match/pull/1179",
+                    "head": "41e63162022f2c5b336621c886d61542fa53937d",
+                    "base": "eab444d05ed6965aebcf19974035143e2b23f271",
+                    "lookupIds": [
+                      "listed:d525733d04b3493172fc9b22",
+                      "listed:d6a21a885bf1a5395139b818",
+                      "listed:ab7ff63cd86264a7901deee7"
+                    ],
+                    "heldOutLookupIds": [
+                      "listed:d9f13c7eef4427969bf09bf4"
+                    ],
+                    "status": "fresh_head_ci_in_progress_four_success_four_in_progress",
+                    "workflowRunIds": [
+                      50793841486,
+                      50793841386,
+                      50793841437,
+                      50793841427,
+                      50793841396,
+                      50793841420,
+                      50793841435,
+                      50793841392
+                    ],
                     "productionDeploymentRequested": false
                   }
                 ],
                 "previousBatch": {
-                  "checkedAt": "2026-12-21T10:50:00Z",
+                  "checkedAt": "2026-12-21T10:56:00Z",
                   "catalogCommit": "234c4f45fccc84738176449893ff09417ff3c694",
                   "lookupIds": [
-                    "listed:64db7e39f7c7dc29d580c148",
-                    "listed:59a7a1adccda59f1647041c5",
-                    "listed:12ebeec38b07631ccda8debf",
-                    "listed:a7eccbdfa01f03e20e999939",
-                    "listed:bb8d9400c79206fea832f594"
+                    "listed:d525733d04b3493172fc9b22",
+                    "listed:d6a21a885bf1a5395139b818",
+                    "listed:d9f13c7eef4427969bf09bf4",
+                    "listed:ab7ff63cd86264a7901deee7"
                   ],
-                  "newlyVerifiedSourceIds": [],
+                  "newlyVerifiedSourceIds": [
+                    "listed:d525733d04b3493172fc9b22",
+                    "listed:d6a21a885bf1a5395139b818",
+                    "listed:d9f13c7eef4427969bf09bf4",
+                    "listed:ab7ff63cd86264a7901deee7"
+                  ],
                   "newHolds": [],
                   "reusedExistingVerifiedEvidence": [],
                   "newlyMergedFormulaIds": [
@@ -49618,20 +49841,24 @@
                   ],
                   "pendingPublicationFormulaIds": [
                     "listed:a7eccbdfa01f03e20e999939",
-                    "listed:bb8d9400c79206fea832f594"
-                  ],
-                  "nextLookupIds": [
+                    "listed:bb8d9400c79206fea832f594",
                     "listed:d525733d04b3493172fc9b22",
                     "listed:d6a21a885bf1a5395139b818",
                     "listed:d9f13c7eef4427969bf09bf4",
                     "listed:ab7ff63cd86264a7901deee7"
                   ],
+                  "nextLookupIds": [
+                    "listed:26dcabf5db4dd8d196f5c1a5",
+                    "listed:d048a50eb34a62e0632dab21",
+                    "listed:362e13595101911d2e2eb6e0",
+                    "listed:c5fbfbab9ee2b2819a452f7d"
+                  ],
                   "counts": {
-                    "newlyVerified": 0,
+                    "newlyVerified": 4,
                     "newHolds": 0,
                     "reused": 0,
                     "merged": 3,
-                    "pendingPublication": 2,
+                    "pendingPublication": 6,
                     "pendingInMain": 8168
                   },
                   "validation": [
@@ -49661,7 +49888,7 @@
                       "productionDeploymentRequested": false
                     },
                     {
-                      "checkedAt": "2026-12-21T10:50:00Z",
+                      "checkedAt": "2026-12-21T10:55:00Z",
                       "pr": 1174,
                       "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
                       "head": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
@@ -49670,7 +49897,7 @@
                         "listed:a7eccbdfa01f03e20e999939",
                         "listed:bb8d9400c79206fea832f594"
                       ],
-                      "status": "resynced_to_latest_main_five_success_three_in_progress",
+                      "status": "resynced_to_latest_main_six_success_two_in_progress",
                       "workflowRunIds": [
                         50783683961,
                         50783683929,
@@ -49685,26 +49912,27 @@
                     }
                   ],
                   "previousBatch": {
-                    "checkedAt": "2026-12-21T09:54:14Z",
-                    "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+                    "checkedAt": "2026-12-21T10:50:00Z",
+                    "catalogCommit": "234c4f45fccc84738176449893ff09417ff3c694",
                     "lookupIds": [
-                      "listed:afd2cc542ab824428d2beaed",
+                      "listed:64db7e39f7c7dc29d580c148",
+                      "listed:59a7a1adccda59f1647041c5",
+                      "listed:12ebeec38b07631ccda8debf",
                       "listed:a7eccbdfa01f03e20e999939",
                       "listed:bb8d9400c79206fea832f594"
                     ],
-                    "newlyVerifiedSourceIds": [
-                      "listed:a7eccbdfa01f03e20e999939",
-                      "listed:bb8d9400c79206fea832f594"
-                    ],
-                    "newHolds": [
-                      "listed:afd2cc542ab824428d2beaed"
-                    ],
+                    "newlyVerifiedSourceIds": [],
+                    "newHolds": [],
                     "reusedExistingVerifiedEvidence": [],
-                    "comparativeEvidenceReusedFrom": [
-                      "listed:2d7143b1ba0071665b7be058",
-                      "listed:f5aa351f826ab8c820a61002"
+                    "newlyMergedFormulaIds": [
+                      "listed:64db7e39f7c7dc29d580c148",
+                      "listed:59a7a1adccda59f1647041c5",
+                      "listed:12ebeec38b07631ccda8debf"
                     ],
-                    "newlyMergedFormulaIds": [],
+                    "pendingPublicationFormulaIds": [
+                      "listed:a7eccbdfa01f03e20e999939",
+                      "listed:bb8d9400c79206fea832f594"
+                    ],
                     "nextLookupIds": [
                       "listed:d525733d04b3493172fc9b22",
                       "listed:d6a21a885bf1a5395139b818",
@@ -49712,16 +49940,16 @@
                       "listed:ab7ff63cd86264a7901deee7"
                     ],
                     "counts": {
-                      "newlyVerified": 2,
-                      "newHolds": 1,
+                      "newlyVerified": 0,
+                      "newHolds": 0,
                       "reused": 0,
-                      "comparativeSources": 2,
-                      "merged": 0,
-                      "pendingInMain": 8171
+                      "merged": 3,
+                      "pendingPublication": 2,
+                      "pendingInMain": 8168
                     },
                     "validation": [
                       {
-                        "checkedAt": "2026-12-21T09:54:14Z",
+                        "checkedAt": "2026-12-21T10:50:00Z",
                         "pr": 1172,
                         "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
                         "head": "19e9e395cd612d894552eb60d86f356487697e63",
@@ -49730,7 +49958,7 @@
                           "listed:59a7a1adccda59f1647041c5",
                           "listed:12ebeec38b07631ccda8debf"
                         ],
-                        "status": "fresh_head_ci_in_progress",
+                        "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
                         "workflowRunIds": [
                           50772983750,
                           50772983824,
@@ -49741,93 +49969,72 @@
                           50772983744,
                           50772983734
                         ],
+                        "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
+                        "handedOffToRegisteredBrandAutomation": true,
                         "productionDeploymentRequested": false
                       },
                       {
-                        "checkedAt": "2026-12-21T09:54:14Z",
+                        "checkedAt": "2026-12-21T10:50:00Z",
                         "pr": 1174,
                         "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
-                        "head": "4f98e8a57e2512b804e78b751b84a11756e5f41c",
+                        "head": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
+                        "base": "234c4f45fccc84738176449893ff09417ff3c694",
                         "lookupIds": [
                           "listed:a7eccbdfa01f03e20e999939",
                           "listed:bb8d9400c79206fea832f594"
                         ],
-                        "status": "fresh_head_ci_in_progress",
+                        "status": "resynced_to_latest_main_five_success_three_in_progress",
                         "workflowRunIds": [
-                          50774513716,
-                          50774513801,
-                          50774513681,
-                          50774513717,
-                          50774513932,
-                          50774513797,
-                          50774513799,
-                          50774513780
+                          50783683961,
+                          50783683929,
+                          50783683876,
+                          50783683923,
+                          50783683974,
+                          50783684314,
+                          50783683987,
+                          50783683962
                         ],
                         "productionDeploymentRequested": false
                       }
                     ],
                     "previousBatch": {
-                      "checkedAt": "2026-12-21T09:50:21Z",
+                      "checkedAt": "2026-12-21T09:54:14Z",
                       "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
                       "lookupIds": [
-                        "listed:59a7a1adccda59f1647041c5",
-                        "listed:12ebeec38b07631ccda8debf",
-                        "listed:8b53a9afe99832d483f4ee81",
-                        "listed:e8a797f2a269db78c770e1e3"
-                      ],
-                      "newlyVerifiedSourceIds": [
-                        "listed:59a7a1adccda59f1647041c5",
-                        "listed:12ebeec38b07631ccda8debf"
-                      ],
-                      "newHolds": [],
-                      "maintainedHolds": [
-                        "listed:e8a797f2a269db78c770e1e3"
-                      ],
-                      "reusedExistingVerifiedEvidence": [
-                        "listed:8b53a9afe99832d483f4ee81"
-                      ],
-                      "newlyMergedFormulaIds": [
-                        "listed:b5ab2a5b5deeee21a5850751"
-                      ],
-                      "nextLookupIds": [
                         "listed:afd2cc542ab824428d2beaed",
                         "listed:a7eccbdfa01f03e20e999939",
                         "listed:bb8d9400c79206fea832f594"
                       ],
+                      "newlyVerifiedSourceIds": [
+                        "listed:a7eccbdfa01f03e20e999939",
+                        "listed:bb8d9400c79206fea832f594"
+                      ],
+                      "newHolds": [
+                        "listed:afd2cc542ab824428d2beaed"
+                      ],
+                      "reusedExistingVerifiedEvidence": [],
+                      "comparativeEvidenceReusedFrom": [
+                        "listed:2d7143b1ba0071665b7be058",
+                        "listed:f5aa351f826ab8c820a61002"
+                      ],
+                      "newlyMergedFormulaIds": [],
+                      "nextLookupIds": [
+                        "listed:d525733d04b3493172fc9b22",
+                        "listed:d6a21a885bf1a5395139b818",
+                        "listed:d9f13c7eef4427969bf09bf4",
+                        "listed:ab7ff63cd86264a7901deee7"
+                      ],
                       "counts": {
                         "newlyVerified": 2,
-                        "newHolds": 0,
-                        "maintainedHolds": 1,
-                        "reused": 1,
-                        "merged": 1,
+                        "newHolds": 1,
+                        "reused": 0,
+                        "comparativeSources": 2,
+                        "merged": 0,
                         "pendingInMain": 8171
                       },
                       "validation": [
                         {
-                          "checkedAt": "2026-12-21T09:50:21Z",
-                          "pr": 1167,
-                          "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-                          "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
-                          "lookupIds": [
-                            "listed:b5ab2a5b5deeee21a5850751"
-                          ],
-                          "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-                          "workflowRunIds": [
-                            50764142432,
-                            50764142406,
-                            50764142327,
-                            50764142370,
-                            50764142411,
-                            50764142265,
-                            50764142372,
-                            50764142283
-                          ],
-                          "mergeCommit": "c3f735e9b3fb985c784e9b03a29180b2218f9d1b",
-                          "handedOffToRegisteredBrandAutomation": true,
-                          "productionDeploymentRequested": false
-                        },
-                        {
-                          "checkedAt": "2026-12-21T09:50:21Z",
+                          "checkedAt": "2026-12-21T09:54:14Z",
                           "pr": 1172,
                           "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
                           "head": "19e9e395cd612d894552eb60d86f356487697e63",
@@ -49838,260 +50045,367 @@
                           ],
                           "status": "fresh_head_ci_in_progress",
                           "workflowRunIds": [
-                            50772983824,
-                            50772983828,
                             50772983750,
+                            50772983824,
                             50772983720,
+                            50772983828,
                             50772983731,
                             50772983714,
-                            50772983734,
-                            50772983744
+                            50772983744,
+                            50772983734
+                          ],
+                          "productionDeploymentRequested": false
+                        },
+                        {
+                          "checkedAt": "2026-12-21T09:54:14Z",
+                          "pr": 1174,
+                          "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
+                          "head": "4f98e8a57e2512b804e78b751b84a11756e5f41c",
+                          "lookupIds": [
+                            "listed:a7eccbdfa01f03e20e999939",
+                            "listed:bb8d9400c79206fea832f594"
+                          ],
+                          "status": "fresh_head_ci_in_progress",
+                          "workflowRunIds": [
+                            50774513716,
+                            50774513801,
+                            50774513681,
+                            50774513717,
+                            50774513932,
+                            50774513797,
+                            50774513799,
+                            50774513780
                           ],
                           "productionDeploymentRequested": false
                         }
                       ],
                       "previousBatch": {
-                        "checkedAt": "2026-12-21T08:55:00.000Z",
-                        "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
+                        "checkedAt": "2026-12-21T09:50:21Z",
+                        "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
                         "lookupIds": [
-                          "listed:425ca529a94da85d9e041017",
-                          "listed:64db7e39f7c7dc29d580c148",
-                          "listed:3e640c48f15592c5000c8480",
-                          "listed:42d7c355da5301ca7383e95c"
-                        ],
-                        "newlyVerifiedSourceIds": [
-                          "listed:64db7e39f7c7dc29d580c148"
-                        ],
-                        "newHolds": [
-                          "listed:425ca529a94da85d9e041017",
-                          "listed:3e640c48f15592c5000c8480",
-                          "listed:42d7c355da5301ca7383e95c"
-                        ],
-                        "reusedExistingVerifiedEvidence": [],
-                        "newlyMergedFormulaIds": [],
-                        "nextLookupIds": [
                           "listed:59a7a1adccda59f1647041c5",
                           "listed:12ebeec38b07631ccda8debf",
                           "listed:8b53a9afe99832d483f4ee81",
                           "listed:e8a797f2a269db78c770e1e3"
                         ],
+                        "newlyVerifiedSourceIds": [
+                          "listed:59a7a1adccda59f1647041c5",
+                          "listed:12ebeec38b07631ccda8debf"
+                        ],
+                        "newHolds": [],
+                        "maintainedHolds": [
+                          "listed:e8a797f2a269db78c770e1e3"
+                        ],
+                        "reusedExistingVerifiedEvidence": [
+                          "listed:8b53a9afe99832d483f4ee81"
+                        ],
+                        "newlyMergedFormulaIds": [
+                          "listed:b5ab2a5b5deeee21a5850751"
+                        ],
+                        "nextLookupIds": [
+                          "listed:afd2cc542ab824428d2beaed",
+                          "listed:a7eccbdfa01f03e20e999939",
+                          "listed:bb8d9400c79206fea832f594"
+                        ],
                         "counts": {
-                          "newlyVerified": 1,
-                          "newHolds": 3,
-                          "reused": 0,
-                          "merged": 0,
-                          "pendingInMain": 8165
+                          "newlyVerified": 2,
+                          "newHolds": 0,
+                          "maintainedHolds": 1,
+                          "reused": 1,
+                          "merged": 1,
+                          "pendingInMain": 8171
                         },
                         "validation": [
                           {
-                            "checkedAt": "2026-12-21T08:55:00.000Z",
+                            "checkedAt": "2026-12-21T09:50:21Z",
                             "pr": 1167,
                             "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
                             "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
                             "lookupIds": [
                               "listed:b5ab2a5b5deeee21a5850751"
                             ],
-                            "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
+                            "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
                             "workflowRunIds": [
-                              50764142283,
-                              50764142406,
                               50764142432,
-                              50764142372,
+                              50764142406,
                               50764142327,
                               50764142370,
                               50764142411,
-                              50764142265
+                              50764142265,
+                              50764142372,
+                              50764142283
                             ],
+                            "mergeCommit": "c3f735e9b3fb985c784e9b03a29180b2218f9d1b",
+                            "handedOffToRegisteredBrandAutomation": true,
                             "productionDeploymentRequested": false
                           },
                           {
-                            "checkedAt": "2026-12-21T08:55:00.000Z",
+                            "checkedAt": "2026-12-21T09:50:21Z",
                             "pr": 1172,
                             "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
-                            "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+                            "head": "19e9e395cd612d894552eb60d86f356487697e63",
                             "lookupIds": [
-                              "listed:64db7e39f7c7dc29d580c148"
+                              "listed:64db7e39f7c7dc29d580c148",
+                              "listed:59a7a1adccda59f1647041c5",
+                              "listed:12ebeec38b07631ccda8debf"
                             ],
                             "status": "fresh_head_ci_in_progress",
                             "workflowRunIds": [
-                              50764008847,
-                              50764008815,
-                              50764008841,
-                              50764008814,
-                              50764008886,
-                              50764008820,
-                              50764008875,
-                              50764008915
+                              50772983824,
+                              50772983828,
+                              50772983750,
+                              50772983720,
+                              50772983731,
+                              50772983714,
+                              50772983734,
+                              50772983744
                             ],
                             "productionDeploymentRequested": false
                           }
                         ],
                         "previousBatch": {
-                          "checkedAt": "2026-12-21T07:50:09.588Z",
-                          "catalogCommit": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+                          "checkedAt": "2026-12-21T08:55:00.000Z",
+                          "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
                           "lookupIds": [
-                            "listed:0a551963262c6df77ecd3607",
-                            "listed:d071aa3d42790c0a8ef2ec47",
-                            "listed:99dd34cfc822068d61b70c76",
-                            "listed:55770b9f588719d7b007c43c"
-                          ],
-                          "newlyVerifiedSourceIds": [
-                            "listed:d071aa3d42790c0a8ef2ec47"
-                          ],
-                          "newHolds": [
-                            "listed:0a551963262c6df77ecd3607",
-                            "listed:99dd34cfc822068d61b70c76",
-                            "listed:55770b9f588719d7b007c43c"
-                          ],
-                          "reusedExistingVerifiedEvidence": [],
-                          "newlyMergedFormulaIds": [],
-                          "nextLookupIds": [
                             "listed:425ca529a94da85d9e041017",
                             "listed:64db7e39f7c7dc29d580c148",
                             "listed:3e640c48f15592c5000c8480",
                             "listed:42d7c355da5301ca7383e95c"
+                          ],
+                          "newlyVerifiedSourceIds": [
+                            "listed:64db7e39f7c7dc29d580c148"
+                          ],
+                          "newHolds": [
+                            "listed:425ca529a94da85d9e041017",
+                            "listed:3e640c48f15592c5000c8480",
+                            "listed:42d7c355da5301ca7383e95c"
+                          ],
+                          "reusedExistingVerifiedEvidence": [],
+                          "newlyMergedFormulaIds": [],
+                          "nextLookupIds": [
+                            "listed:59a7a1adccda59f1647041c5",
+                            "listed:12ebeec38b07631ccda8debf",
+                            "listed:8b53a9afe99832d483f4ee81",
+                            "listed:e8a797f2a269db78c770e1e3"
                           ],
                           "counts": {
                             "newlyVerified": 1,
                             "newHolds": 3,
                             "reused": 0,
                             "merged": 0,
-                            "pendingInMain": 8160
+                            "pendingInMain": 8165
                           },
                           "validation": [
                             {
-                              "checkedAt": "2026-12-21T07:50:09.588Z",
+                              "checkedAt": "2026-12-21T08:55:00.000Z",
                               "pr": 1167,
                               "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-                              "head": "93471e56710c8044b4fda6b75de96dfa76f59238",
+                              "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
                               "lookupIds": [
                                 "listed:b5ab2a5b5deeee21a5850751"
                               ],
+                              "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
+                              "workflowRunIds": [
+                                50764142283,
+                                50764142406,
+                                50764142432,
+                                50764142372,
+                                50764142327,
+                                50764142370,
+                                50764142411,
+                                50764142265
+                              ],
+                              "productionDeploymentRequested": false
+                            },
+                            {
+                              "checkedAt": "2026-12-21T08:55:00.000Z",
+                              "pr": 1172,
+                              "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
+                              "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+                              "lookupIds": [
+                                "listed:64db7e39f7c7dc29d580c148"
+                              ],
                               "status": "fresh_head_ci_in_progress",
                               "workflowRunIds": [
-                                50753774955,
-                                50753774877,
-                                50753775185,
-                                50753774885,
-                                50753774956,
-                                50753774891,
-                                50753774882,
-                                50753774909
+                                50764008847,
+                                50764008815,
+                                50764008841,
+                                50764008814,
+                                50764008886,
+                                50764008820,
+                                50764008875,
+                                50764008915
                               ],
                               "productionDeploymentRequested": false
                             }
                           ],
                           "previousBatch": {
-                            "checkedAt": "2026-12-21T05:49:18.917Z",
-                            "catalogCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+                            "checkedAt": "2026-12-21T07:50:09.588Z",
+                            "catalogCommit": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
                             "lookupIds": [
-                              "listed:cf5183bf58a2c12f06c4cf49",
-                              "listed:8f1aa8fd9afb359e110af0f4",
-                              "listed:c67a4994bb372fcc4c343056",
-                              "listed:837eaf85df68dc93c9c8d839"
-                            ],
-                            "newlyVerifiedSourceIds": [
-                              "listed:cf5183bf58a2c12f06c4cf49",
-                              "listed:8f1aa8fd9afb359e110af0f4",
-                              "listed:c67a4994bb372fcc4c343056",
-                              "listed:837eaf85df68dc93c9c8d839"
-                            ],
-                            "newHolds": [],
-                            "reusedExistingVerifiedEvidence": [],
-                            "newlyMergedFormulaIds": [
-                              "listed:c9c67c4b51c6fea7777dc2c8"
-                            ],
-                            "nextLookupIds": [
                               "listed:0a551963262c6df77ecd3607",
                               "listed:d071aa3d42790c0a8ef2ec47",
                               "listed:99dd34cfc822068d61b70c76",
                               "listed:55770b9f588719d7b007c43c"
                             ],
+                            "newlyVerifiedSourceIds": [
+                              "listed:d071aa3d42790c0a8ef2ec47"
+                            ],
+                            "newHolds": [
+                              "listed:0a551963262c6df77ecd3607",
+                              "listed:99dd34cfc822068d61b70c76",
+                              "listed:55770b9f588719d7b007c43c"
+                            ],
+                            "reusedExistingVerifiedEvidence": [],
+                            "newlyMergedFormulaIds": [],
+                            "nextLookupIds": [
+                              "listed:425ca529a94da85d9e041017",
+                              "listed:64db7e39f7c7dc29d580c148",
+                              "listed:3e640c48f15592c5000c8480",
+                              "listed:42d7c355da5301ca7383e95c"
+                            ],
                             "counts": {
-                              "newlyVerified": 4,
-                              "newHolds": 0,
+                              "newlyVerified": 1,
+                              "newHolds": 3,
                               "reused": 0,
-                              "merged": 1,
-                              "pendingInMain": 8162
+                              "merged": 0,
+                              "pendingInMain": 8160
                             },
                             "validation": [
                               {
-                                "pr": 1164,
-                                "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
-                                "head": "7e7c4c201c62b095e5736242fc1265fc92ecd845",
-                                "mergeCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-                                "lookupIds": [
-                                  "listed:c9c67c4b51c6fea7777dc2c8"
-                                ],
-                                "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-                                "workflowRunIds": [
-                                  50729874916,
-                                  50729874895,
-                                  50729874938,
-                                  50729874941,
-                                  50729874970,
-                                  50729874971,
-                                  50729874898,
-                                  50729874881
-                                ],
-                                "productionDeploymentRequested": false,
-                                "handedOffToRegisteredBrandAutomation": true
-                              },
-                              {
-                                "checkedAt": "2026-12-21T05:49:18.917Z",
-                                "pr": 1166,
-                                "url": "https://github.com/woo36511-cpu/derma-match/pull/1166",
-                                "head": "b639409c20f0a04431509dd4b4f8330f1a4980d6",
-                                "lookupIds": [
-                                  "listed:dbfa99cfc251f0ea72cfec3b",
-                                  "listed:555ce1cfb704d27f7f7c21f9",
-                                  "listed:3a7f06d7dabb321c374274d3"
-                                ],
-                                "status": "synced_to_main_586a849_fresh_ci_in_progress_with_40_minute_replay",
-                                "workflowRunIds": [
-                                  50737870430,
-                                  50737870510,
-                                  50737870442,
-                                  50737870490,
-                                  50737870424,
-                                  50737870426,
-                                  50737870429,
-                                  50737870527
-                                ],
-                                "priorReplayRunId": 50727921036,
-                                "priorReplayConclusion": "cancelled_at_25_minute_timeout",
-                                "productionDeploymentRequested": false
-                              },
-                              {
-                                "checkedAt": "2026-12-21T05:49:18.917Z",
+                                "checkedAt": "2026-12-21T07:50:09.588Z",
                                 "pr": 1167,
                                 "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-                                "head": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
+                                "head": "93471e56710c8044b4fda6b75de96dfa76f59238",
                                 "lookupIds": [
                                   "listed:b5ab2a5b5deeee21a5850751"
                                 ],
-                                "status": "seven_success_replay_cancelled_at_25_minute_timeout_waiting_for_pr_1166_serial_merge_and_resync",
-                                "priorReplayRunId": 50730067531,
+                                "status": "fresh_head_ci_in_progress",
+                                "workflowRunIds": [
+                                  50753774955,
+                                  50753774877,
+                                  50753775185,
+                                  50753774885,
+                                  50753774956,
+                                  50753774891,
+                                  50753774882,
+                                  50753774909
+                                ],
                                 "productionDeploymentRequested": false
                               }
                             ],
                             "previousBatch": {
-                              "checkedAt": "2026-12-21T04:44:43Z",
-                              "catalogCommit": "f125df98a81613a5414f008417af04632415d0c7",
+                              "checkedAt": "2026-12-21T05:49:18.917Z",
+                              "catalogCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
                               "lookupIds": [
-                                "listed:c2321f3b5f653bf195ece323",
-                                "listed:3d6f9379e434f159511c3ba4",
-                                "listed:e03fca2a2d826906c0cb13c6",
-                                "listed:85f22d6cadb8465072595e5e",
-                                "listed:bdde0ca8b62a478d2fb6b035",
-                                "listed:b5ab2a5b5deeee21a5850751"
+                                "listed:cf5183bf58a2c12f06c4cf49",
+                                "listed:8f1aa8fd9afb359e110af0f4",
+                                "listed:c67a4994bb372fcc4c343056",
+                                "listed:837eaf85df68dc93c9c8d839"
+                              ],
+                              "newlyVerifiedSourceIds": [
+                                "listed:cf5183bf58a2c12f06c4cf49",
+                                "listed:8f1aa8fd9afb359e110af0f4",
+                                "listed:c67a4994bb372fcc4c343056",
+                                "listed:837eaf85df68dc93c9c8d839"
+                              ],
+                              "newHolds": [],
+                              "reusedExistingVerifiedEvidence": [],
+                              "newlyMergedFormulaIds": [
+                                "listed:c9c67c4b51c6fea7777dc2c8"
+                              ],
+                              "nextLookupIds": [
+                                "listed:0a551963262c6df77ecd3607",
+                                "listed:d071aa3d42790c0a8ef2ec47",
+                                "listed:99dd34cfc822068d61b70c76",
+                                "listed:55770b9f588719d7b007c43c"
                               ],
                               "counts": {
-                                "newlyVerified": 1,
-                                "newHolds": 5,
+                                "newlyVerified": 4,
+                                "newHolds": 0,
                                 "reused": 0,
-                                "merged": 0,
-                                "pendingInMain": 8158
+                                "merged": 1,
+                                "pendingInMain": 8162
+                              },
+                              "validation": [
+                                {
+                                  "pr": 1164,
+                                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
+                                  "head": "7e7c4c201c62b095e5736242fc1265fc92ecd845",
+                                  "mergeCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+                                  "lookupIds": [
+                                    "listed:c9c67c4b51c6fea7777dc2c8"
+                                  ],
+                                  "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
+                                  "workflowRunIds": [
+                                    50729874916,
+                                    50729874895,
+                                    50729874938,
+                                    50729874941,
+                                    50729874970,
+                                    50729874971,
+                                    50729874898,
+                                    50729874881
+                                  ],
+                                  "productionDeploymentRequested": false,
+                                  "handedOffToRegisteredBrandAutomation": true
+                                },
+                                {
+                                  "checkedAt": "2026-12-21T05:49:18.917Z",
+                                  "pr": 1166,
+                                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1166",
+                                  "head": "b639409c20f0a04431509dd4b4f8330f1a4980d6",
+                                  "lookupIds": [
+                                    "listed:dbfa99cfc251f0ea72cfec3b",
+                                    "listed:555ce1cfb704d27f7f7c21f9",
+                                    "listed:3a7f06d7dabb321c374274d3"
+                                  ],
+                                  "status": "synced_to_main_586a849_fresh_ci_in_progress_with_40_minute_replay",
+                                  "workflowRunIds": [
+                                    50737870430,
+                                    50737870510,
+                                    50737870442,
+                                    50737870490,
+                                    50737870424,
+                                    50737870426,
+                                    50737870429,
+                                    50737870527
+                                  ],
+                                  "priorReplayRunId": 50727921036,
+                                  "priorReplayConclusion": "cancelled_at_25_minute_timeout",
+                                  "productionDeploymentRequested": false
+                                },
+                                {
+                                  "checkedAt": "2026-12-21T05:49:18.917Z",
+                                  "pr": 1167,
+                                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
+                                  "head": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
+                                  "lookupIds": [
+                                    "listed:b5ab2a5b5deeee21a5850751"
+                                  ],
+                                  "status": "seven_success_replay_cancelled_at_25_minute_timeout_waiting_for_pr_1166_serial_merge_and_resync",
+                                  "priorReplayRunId": 50730067531,
+                                  "productionDeploymentRequested": false
+                                }
+                              ],
+                              "previousBatch": {
+                                "checkedAt": "2026-12-21T04:44:43Z",
+                                "catalogCommit": "f125df98a81613a5414f008417af04632415d0c7",
+                                "lookupIds": [
+                                  "listed:c2321f3b5f653bf195ece323",
+                                  "listed:3d6f9379e434f159511c3ba4",
+                                  "listed:e03fca2a2d826906c0cb13c6",
+                                  "listed:85f22d6cadb8465072595e5e",
+                                  "listed:bdde0ca8b62a478d2fb6b035",
+                                  "listed:b5ab2a5b5deeee21a5850751"
+                                ],
+                                "counts": {
+                                  "newlyVerified": 1,
+                                  "newHolds": 5,
+                                  "reused": 0,
+                                  "merged": 0,
+                                  "pendingInMain": 8158
+                                }
                               }
                             }
                           }
@@ -50102,26 +50416,26 @@
                 }
               }
             }
+          },
+          "publication": {
+            "pr": 1183,
+            "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+            "baseCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+            "verifiedLookupIds": [
+              "listed:26dcabf5db4dd8d196f5c1a5",
+              "listed:d048a50eb34a62e0632dab21",
+              "listed:362e13595101911d2e2eb6e0",
+              "listed:c5fbfbab9ee2b2819a452f7d"
+            ],
+            "status": "open_waiting_full_ci_and_read_only_replay",
+            "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1183",
+            "productionDeploymentRequested": false
           }
-        },
-        "publication": {
-          "pr": 1183,
-          "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
-          "baseCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
-          "verifiedLookupIds": [
-            "listed:26dcabf5db4dd8d196f5c1a5",
-            "listed:d048a50eb34a62e0632dab21",
-            "listed:362e13595101911d2e2eb6e0",
-            "listed:c5fbfbab9ee2b2819a452f7d"
-          ],
-          "status": "open_waiting_full_ci_and_read_only_replay",
-          "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1183",
-          "productionDeploymentRequested": false
         }
       }
     }
   },
-  "mergeCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
+  "mergeCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
   "countMethod": "직전 회차 최신 main 8,790개 검색 대상과 활성 전성분 626개 대조 결과 유지. 그린티 재검수는 신규 활성화가 없으며 기존 보류 사유를 국내 고시 처방 충돌로 갱신.",
   "outOfScopeLookupIds": [
     {
@@ -57820,6 +58134,75 @@
       "mainCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
       "mainPriorFormulaRecordsRetained": 555,
       "nextAction": "구달 6241 공식 고시의 정확한 국내 원문과 자동 파서의 전문 인식 여부 재대조."
+    },
+    "latestNatureRepublicMoisturizerReplay": {
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "pr": 1188,
+      "head": "d155553a878faeac807eb05e5fc4b38dc5b7ce61",
+      "testedMerge": "3e36134008cef8f637b770367b5a77f653955a6c",
+      "runId": 50872293613,
+      "sourceRunId": 50862605298,
+      "previousRunId": 50861446254,
+      "previousSourceRunId": 50845016259,
+      "before": 563,
+      "after": 295,
+      "reviewOnly": 271,
+      "priorReviewOnly": 268,
+      "unchangedReviewOnly": 268,
+      "removed": [],
+      "changedReasons": [],
+      "newlyReviewOnly": [
+        {
+          "id": "listed:26dcabf5db4dd8d196f5c1a5",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-21T17:55:02.641Z",
+          "savedCheckedAt": "2026-12-21T15:49:34.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "ingredient_text_rejected_by_parser",
+          "declarationState": "unparseable",
+          "safetyReason": null
+        },
+        {
+          "id": "listed:362e13595101911d2e2eb6e0",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-21T17:55:02.641Z",
+          "savedCheckedAt": "2026-12-21T15:49:34.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "declarationState": "unparseable",
+          "safetyReason": null
+        },
+        {
+          "id": "listed:c5fbfbab9ee2b2819a452f7d",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-21T17:55:02.641Z",
+          "savedCheckedAt": "2026-12-21T15:49:34.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "declarationState": "unparseable",
+          "safetyReason": null
+        }
+      ],
+      "retainedOnMain": [
+        "listed:26dcabf5db4dd8d196f5c1a5",
+        "listed:362e13595101911d2e2eb6e0",
+        "listed:c5fbfbab9ee2b2819a452f7d"
+      ],
+      "mainCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
+      "scope": "읽기 전용 재현에서만 발생. 3개는 #1183으로 이미 확인한 제품이며, 이번 재현에서 처음 추가된 보류 판정임. 기존 원장 이슈의 동일 원인으로 갱신.",
+      "nextAction": "루트 베리어 리페어 세럼·컴포트 크림·하이드로 토너의 공식 자료와 자동 파서 결과 재대조. 공식 처방 변경·단종을 검증하고 게시 후 실제 활성 ID 손실 여부 확인."
     }
   },
   "pendingPublication": null,
@@ -61145,6 +61528,24 @@
         "changedReasons": [],
         "priorRecordsRetained": 559
       }
+    },
+    {
+      "pr": 1188,
+      "head": "d155553a878faeac807eb05e5fc4b38dc5b7ce61",
+      "baseCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
+      "verifiedLookupIds": [
+        "listed:0f1a9e7a250d849ada080372",
+        "listed:2d1f8c45a44a9aea119fbd23",
+        "listed:669e0a165326ad49e99ff7e1"
+      ],
+      "status": "merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1188",
+      "productionDeploymentRequested": false,
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "mergeCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
+      "readOnlyReplayRunId": 50872293613,
+      "regressionRunId": 50872293476,
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "newSearchIntake": {
@@ -61840,46 +62241,39 @@
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
   "openFormulaPublications": [
     {
-      "pr": 1188,
-      "head": "d155553a878faeac807eb05e5fc4b38dc5b7ce61",
-      "baseCommit": "6b35705f73903d357a976a09aa10035a19ac1682",
+      "pr": 1193,
+      "head": "78db8c09fbe64ae8c8bd4b95a78b5bd6a61f073e",
+      "baseCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
       "verifiedLookupIds": [
-        "listed:0f1a9e7a250d849ada080372",
-        "listed:2d1f8c45a44a9aea119fbd23",
-        "listed:669e0a165326ad49e99ff7e1"
+        "lookup:nomadia:11",
+        "listed:c961cc1dbbecdf627795aeef",
+        "listed:d5f4582fb7a454fd9419efb3"
       ],
       "status": "open_waiting_full_ci_and_read_only_replay",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1188",
-      "productionDeploymentRequested": false
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1193"
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:eee545b9a66351e260ddbebf",
-      "listed:fad22ab25d8a04735ada360f",
-      "listed:c3384ecba4258a9df166917f",
-      "listed:2036a9fef7129d7fb5e1d588"
-    ],
-    "status": "resume_pending_nature_republic_rows",
-    "newBrandIntake": [
       "listed:3822c14d018dea06fb52b891",
       "listed:60f0c1149d11dfdffa73286b",
       "listed:f92be308990d0679829b53cb",
       "listed:a6754ad55c054172c1273d5c"
-    ]
+    ],
+    "status": "registered_brand_search_intake_pending_exact_korean_disclosures"
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-    "total": 4605,
-    "unique": 4605,
+    "catalogCommit": "6cae16261ee0240d113495d8d93c53b746e55269",
+    "total": 4630,
+    "unique": 4630,
     "idLengthCounts": {
       "20": 2,
       "21": 48,
       "22": 15,
       "23": 17,
-      "24": 4523
+      "24": 4548
     },
-    "directVerified": 257
+    "directVerified": 265
   },
   "pendingBrandFormulaHandoffs": {
     "listed:db1768a7188ef0f38e9b3f95": {
@@ -62012,7 +62406,44 @@
         "1,2-헥산다이올"
       ],
       "ingredientCount": 34,
-      "nextAction": "올리브영 A000000258792 기획에 담긴 동일 국내 500mL 본품이 현행 리뉴얼 처방인지 전체 고시 또는 동봉 본품 라벨로 확인. 해당 ID 상품명의 용량이 비어 있어 공식 매칭에 필요한 동일 본품 근거도 함께 보완."
+      "nextAction": "올리브영 A000000258792 기획에 담긴 동일 국내 500mL 본품이 현행 리뉴얼 처방인지 전체 고시 또는 동봉 본품 라벨로 확인. 해당 ID 상품명의 용량이 비어 있어 공식 매칭에 필요한 동일 본품 근거도 함께 보완.",
+      "sameOrderOfficial100mlObservation": {
+        "checkedAt": "2026-12-21T19:43:00.000Z",
+        "evidenceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+        "notes": "공식 100mL·500mL의 고시 순서 일치. 동일 농도·처방 공유 및 올리브영 기획 적용은 추가 근거 대기."
+      }
+    },
+    "listed:c961cc1dbbecdf627795aeef": {
+      "id": "listed:c961cc1dbbecdf627795aeef",
+      "name": "토니모리 그린티 수분 크림",
+      "brand": "토니모리",
+      "category": "moisturizer",
+      "volume": "60ml",
+      "sourceProductId": "TM20250917000151430",
+      "sourceUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+      "searchPr": 1186,
+      "mainCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
+      "status": "verified_official_disclosure_pending_publication",
+      "observedAt": "2026-12-21T18:53:19.000Z",
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "publicationPr": 1193,
+      "evidenceUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430"
+    },
+    "listed:d5f4582fb7a454fd9419efb3": {
+      "id": "listed:d5f4582fb7a454fd9419efb3",
+      "name": "토니모리 세라마이드 모찌 토너",
+      "brand": "토니모리",
+      "category": "toner",
+      "volume": "100ml",
+      "sourceProductId": "TM20260407000152858",
+      "sourceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+      "searchPr": 1186,
+      "mainCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
+      "status": "verified_official_disclosure_pending_publication",
+      "observedAt": "2026-12-21T18:53:19.000Z",
+      "checkedAt": "2026-12-21T19:43:00.000Z",
+      "publicationPr": 1193,
+      "evidenceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858"
     }
   }
 }
