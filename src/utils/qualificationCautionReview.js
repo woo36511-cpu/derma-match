@@ -12,7 +12,9 @@ function classifyCautionNotes({formula,evidence}={}){
  for(const note of notes){
   // Match the recorded observation format, not arbitrary text containing
   // "향료". Require precisely the stated ingredient(s) in this formula.
-  const match=typeof note==='string'&&/^기존 검수 기록에 (.+) 표시; 실제 자극도 미확인$/u.exec(note.normalize('NFKC').trim());
+  const normalized=typeof note==='string'?note.normalize('NFKC').trim():'';
+  const match=/^기존 검수 기록에 (.+) 표시; 실제 자극도 미확인$/u.exec(normalized)
+    || /^(.+) 표시; 농도·실제 내약성 미확인$/u.exec(normalized);
   if(!match)return {status:'unresolved_review',ingredients:[]};
   const names=match[1].split(/[,·]/u).map(x=>x.trim());
   if(!names.length||names.some(x=>!ordinary.test(x)||!actual.some(y=>key(y)===key(x))))return {status:'unresolved_review',ingredients:[]};
