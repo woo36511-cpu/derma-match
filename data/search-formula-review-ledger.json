@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T04:06:39.386Z",
+  "updatedAt": "2026-12-21T04:09:53.980Z",
   "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:794ddc79143678e55ee31016",
@@ -46573,7 +46573,7 @@
   },
   "catalogCountCommit": "74479627672d897c92a17050540bef7510d43cf2",
   "lastBatch": {
-    "checkedAt": "2026-12-21T04:06:39.386Z",
+    "checkedAt": "2026-12-21T04:09:53.980Z",
     "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
     "lookupIds": [
       "listed:08f9f129559d4223d1c9a46d",
@@ -46601,17 +46601,17 @@
       "listed:555ce1cfb704d27f7f7c21f9",
       "listed:3a7f06d7dabb321c374274d3"
     ],
-    "mergeStatus": "pr_1164_and_pr_1165_repair_heads_six_success_two_long_checks_in_progress",
+    "mergeStatus": "pr_1164_replay_attempt_2_and_pr_1165_repair_head_long_checks_in_progress",
     "validation": [
       {
-        "checkedAt": "2026-12-21T04:06:39.386Z",
+        "checkedAt": "2026-12-21T04:09:53.980Z",
         "pr": 1164,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
         "head": "7d9f9e592eb5467eff673cb881173aec3bb58d8b",
         "lookupIds": [
           "listed:c9c67c4b51c6fea7777dc2c8"
         ],
-        "status": "six_success_regression_and_read_only_replay_in_progress_after_stale_test_repair",
+        "status": "seven_success_read_only_replay_attempt_2_in_progress_after_timeout",
         "workflowRuns": [
           {
             "id": 50722815694,
@@ -46650,14 +46650,14 @@
             "conclusion": "success"
           },
           {
-            "id": 50722815709,
-            "name": "Formula publication replay (read only)",
-            "status": "completed",
-            "conclusion": "cancelled"
-          },
-          {
             "id": 50722815702,
             "name": "Product and app regression checks",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50722815709,
+            "name": "Formula publication replay (read only)",
             "status": "in_progress",
             "conclusion": null
           }
@@ -46665,16 +46665,21 @@
         "readOnlyReplayRunId": 50722815709,
         "regressionRunId": 50722815702,
         "productionDeploymentRequested": false,
-        "previousFailedHead": "6f155ce49089898d5377b99265fcafdf95de920d",
-        "previousFailedWorkflowRuns": [
-          50717387605,
-          50717387535
-        ],
-        "failureCause": "케어존 시카 토너 검수 연결 후 기존 회귀 테스트가 전성분을 계속 null로 기대해 두 장기 워크플로의 공통 앱 테스트가 실패.",
-        "repair": "검수 완료 시카 토너의 전성분 존재와 미검수 모공 토너의 null을 별도 비조건부 테스트로 분리."
+        "priorReplayAttempt": {
+          "runId": 50722815709,
+          "attempt": 1,
+          "conclusion": "cancelled",
+          "cause": "workflow timeout-minutes 25 reached during Formula and catalog regression",
+          "startedAt": "2026-12-21T03:40:52Z",
+          "completedAt": "2026-12-21T04:06:09Z"
+        },
+        "readOnlyReplayAttempt": 2,
+        "rerunRequestedAt": "2026-12-21T04:09:53.980Z",
+        "failureCause": "검수 데이터가 아니라 25분 워크플로 시간 제한으로 읽기 전용 재현 1차 실행이 취소됨.",
+        "repair": "같은 head의 취소된 replay 작업만 재실행. 제품·앱 회귀와 나머지 7개 검사는 성공 상태를 유지."
       },
       {
-        "checkedAt": "2026-12-21T04:06:39.386Z",
+        "checkedAt": "2026-12-21T04:09:53.980Z",
         "pr": 1165,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1165",
         "head": "0d42b04ff2a6616104d71eb696a175bc93f029b2",
@@ -46740,8 +46745,8 @@
         "previousFailedWorkflowRuns": [
           50723164094
         ],
-        "failureCause": "코스노리 검수 레코드에는 저장하지 않는 id 필드까지 toMatchObject가 기대해 전성분 연결 2건이 데이터와 무관하게 실패.",
-        "repair": "id는 조회 입력으로만 사용하고 name·category·volume·sourceUrl 등 실제 전성분 레코드 필드만 대조하도록 수정."
+        "failureCause": "코스노리 테스트가 전성분 레코드에 저장하지 않는 id 필드까지 기대해 2건 실패.",
+        "repair": "id는 조회 입력으로만 쓰고 실제 전성분 레코드 필드만 대조."
       }
     ],
     "counts": {
@@ -60259,14 +60264,14 @@
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
   "openFormulaPublications": [
     {
-      "checkedAt": "2026-12-21T04:06:39.386Z",
+      "checkedAt": "2026-12-21T04:09:53.980Z",
       "pr": 1164,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
       "head": "7d9f9e592eb5467eff673cb881173aec3bb58d8b",
       "lookupIds": [
         "listed:c9c67c4b51c6fea7777dc2c8"
       ],
-      "status": "six_success_regression_and_read_only_replay_in_progress_after_stale_test_repair",
+      "status": "seven_success_read_only_replay_attempt_2_in_progress_after_timeout",
       "workflowRuns": [
         {
           "id": 50722815694,
@@ -60305,14 +60310,14 @@
           "conclusion": "success"
         },
         {
-          "id": 50722815709,
-          "name": "Formula publication replay (read only)",
-          "status": "completed",
-          "conclusion": "cancelled"
-        },
-        {
           "id": 50722815702,
           "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50722815709,
+          "name": "Formula publication replay (read only)",
           "status": "in_progress",
           "conclusion": null
         }
@@ -60320,16 +60325,21 @@
       "readOnlyReplayRunId": 50722815709,
       "regressionRunId": 50722815702,
       "productionDeploymentRequested": false,
-      "previousFailedHead": "6f155ce49089898d5377b99265fcafdf95de920d",
-      "previousFailedWorkflowRuns": [
-        50717387605,
-        50717387535
-      ],
-      "failureCause": "케어존 시카 토너 검수 연결 후 기존 회귀 테스트가 전성분을 계속 null로 기대해 두 장기 워크플로의 공통 앱 테스트가 실패.",
-      "repair": "검수 완료 시카 토너의 전성분 존재와 미검수 모공 토너의 null을 별도 비조건부 테스트로 분리."
+      "priorReplayAttempt": {
+        "runId": 50722815709,
+        "attempt": 1,
+        "conclusion": "cancelled",
+        "cause": "workflow timeout-minutes 25 reached during Formula and catalog regression",
+        "startedAt": "2026-12-21T03:40:52Z",
+        "completedAt": "2026-12-21T04:06:09Z"
+      },
+      "readOnlyReplayAttempt": 2,
+      "rerunRequestedAt": "2026-12-21T04:09:53.980Z",
+      "failureCause": "검수 데이터가 아니라 25분 워크플로 시간 제한으로 읽기 전용 재현 1차 실행이 취소됨.",
+      "repair": "같은 head의 취소된 replay 작업만 재실행. 제품·앱 회귀와 나머지 7개 검사는 성공 상태를 유지."
     },
     {
-      "checkedAt": "2026-12-21T04:06:39.386Z",
+      "checkedAt": "2026-12-21T04:09:53.980Z",
       "pr": 1165,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1165",
       "head": "0d42b04ff2a6616104d71eb696a175bc93f029b2",
@@ -60395,8 +60405,8 @@
       "previousFailedWorkflowRuns": [
         50723164094
       ],
-      "failureCause": "코스노리 검수 레코드에는 저장하지 않는 id 필드까지 toMatchObject가 기대해 전성분 연결 2건이 데이터와 무관하게 실패.",
-      "repair": "id는 조회 입력으로만 사용하고 name·category·volume·sourceUrl 등 실제 전성분 레코드 필드만 대조하도록 수정."
+      "failureCause": "코스노리 테스트가 전성분 레코드에 저장하지 않는 id 필드까지 기대해 2건 실패.",
+      "repair": "id는 조회 입력으로만 쓰고 실제 전성분 레코드 필드만 대조."
     }
   ],
   "nextBatchResearch": {
