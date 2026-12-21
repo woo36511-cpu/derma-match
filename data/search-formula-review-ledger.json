@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:55:00.000Z",
+  "updatedAt": "2026-12-21T03:00:00.000Z",
   "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:c9c67c4b51c6fea7777dc2c8",
@@ -46295,9 +46295,9 @@
       "ingredientCount": 16,
       "hydrationSignal": true,
       "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1164_fresh_ci_in_progress",
+      "publication": "pr_1164_fresh_ci_queued_after_url_role_repair",
       "publicationPr": 1164,
-      "publicationHead": "af8e7e851fea73e6ba05a1ffaf779985c893bc16",
+      "publicationHead": "6f155ce49089898d5377b99265fcafdf95de920d",
       "reused": false,
       "recommendationEligibilityModified": false,
       "userRecordsModified": false
@@ -46337,7 +46337,7 @@
       "listed:bd2ef031a94051945279f3db",
       "listed:a371c9e2b34dc35107af0a61"
     ],
-    "mergeStatus": "pr_1163_merged_pr_1164_fresh_ci_in_progress",
+    "mergeStatus": "pr_1163_merged_pr_1164_repaired_fresh_ci_queued",
     "validation": [
       {
         "checkedAt": "2026-12-21T02:55:00.000Z",
@@ -46366,67 +46366,74 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-21T02:55:00.000Z",
+        "checkedAt": "2026-12-21T03:00:00.000Z",
         "pr": 1164,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
-        "head": "af8e7e851fea73e6ba05a1ffaf779985c893bc16",
+        "head": "6f155ce49089898d5377b99265fcafdf95de920d",
         "lookupIds": [
           "listed:c9c67c4b51c6fea7777dc2c8"
         ],
-        "status": "fresh_ci_in_progress",
+        "status": "fresh_ci_queued_after_url_role_repair",
         "workflowRuns": [
           {
-            "id": 50716978011,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50716977961,
-            "name": "Serial evidence three batches verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50716977969,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50716977990,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50716978013,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50716978002,
+            "id": 50717387618,
             "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
+            "status": "queued",
+            "conclusion": null
           },
           {
-            "id": 50716977978,
+            "id": 50717387535,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50717387593,
+            "name": "Qualification approval proposal",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50717387548,
+            "name": "Serial evidence three batches verification",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50717387537,
             "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
+            "status": "queued",
+            "conclusion": null
           },
           {
-            "id": 50716978004,
+            "id": 50717387521,
             "name": "Serial Manyo evidence verification",
-            "status": "completed",
-            "conclusion": "success"
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50717387605,
+            "name": "Formula publication replay (read only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50717387546,
+            "name": "Basic care approval contract review",
+            "status": "queued",
+            "conclusion": null
           }
         ],
-        "readOnlyReplayRunId": 50716978011,
-        "regressionRunId": 50716977990,
-        "productionDeploymentRequested": false
+        "readOnlyReplayRunId": 50717387605,
+        "regressionRunId": 50717387535,
+        "productionDeploymentRequested": false,
+        "previousFailure": {
+          "head": "af8e7e851fea73e6ba05a1ffaf779985c893bc16",
+          "runId": 50716978011,
+          "result": "failure",
+          "cause": "연결표 officialUrl이 SSG 고시 URL이고 활성 전성분 sourceUrl이 올리브영 상품 URL이라 읽기 전용 재현에서 동일 제품 ID의 officialUrl 변경으로 판정됨. before 541, after 281, pending 263; 케어존 ID는 changed=[officialUrl], reviewStatus=official_source_needs_review.",
+          "repair": "제품 ID·용량·전성분은 유지하고 officialUrl을 검색 원본 올리브영 A000000200229로 맞춤. SSG 두 고시는 identityReference와 secondaryIdentityReference로 보존."
+        }
       }
     ],
     "counts": {
@@ -59812,64 +59819,71 @@
     {
       "pr": 1164,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
-      "head": "af8e7e851fea73e6ba05a1ffaf779985c893bc16",
+      "head": "6f155ce49089898d5377b99265fcafdf95de920d",
       "base": "74479627672d897c92a17050540bef7510d43cf2",
       "lookupIds": [
         "listed:c9c67c4b51c6fea7777dc2c8"
       ],
-      "status": "fresh_ci_in_progress",
+      "status": "fresh_ci_queued_after_url_role_repair",
       "workflowRuns": [
         {
-          "id": 50716978011,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50716977961,
-          "name": "Serial evidence three batches verification",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50716977969,
-          "name": "Qualification approval proposal",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50716977990,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50716978013,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50716978002,
+          "id": 50717387618,
           "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "queued",
+          "conclusion": null
         },
         {
-          "id": 50716977978,
+          "id": 50717387535,
+          "name": "Product and app regression checks",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50717387593,
+          "name": "Qualification approval proposal",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50717387548,
+          "name": "Serial evidence three batches verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50717387537,
           "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "queued",
+          "conclusion": null
         },
         {
-          "id": 50716978004,
+          "id": 50717387521,
           "name": "Serial Manyo evidence verification",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50717387605,
+          "name": "Formula publication replay (read only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 50717387546,
+          "name": "Basic care approval contract review",
+          "status": "queued",
+          "conclusion": null
         }
       ],
-      "readOnlyReplayRunId": 50716978011,
-      "regressionRunId": 50716977990,
+      "readOnlyReplayRunId": 50717387605,
+      "regressionRunId": 50717387535,
+      "previousFailure": {
+        "head": "af8e7e851fea73e6ba05a1ffaf779985c893bc16",
+        "runId": 50716978011,
+        "result": "failure",
+        "cause": "연결표 officialUrl이 SSG 고시 URL이고 활성 전성분 sourceUrl이 올리브영 상품 URL이라 읽기 전용 재현에서 동일 제품 ID의 officialUrl 변경으로 판정됨. before 541, after 281, pending 263; 케어존 ID는 changed=[officialUrl], reviewStatus=official_source_needs_review.",
+        "repair": "제품 ID·용량·전성분은 유지하고 officialUrl을 검색 원본 올리브영 A000000200229로 맞춤. SSG 두 고시는 identityReference와 secondaryIdentityReference로 보존."
+      },
       "productionDeploymentRequested": false
     }
   ],
