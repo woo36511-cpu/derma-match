@@ -26,3 +26,14 @@ test.each(ids)('reviewed foam requires identity and never overrides balm scope: 
   }
   expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
 });
+
+// EDIT.B official product 61: marketed gel, not evidence of performance or cleansing stage.
+test('reviewed EDIT.B gel is descriptive metadata only',()=>{
+  const id='listed:59a7a1adccda59f1647041c5', row=officialFormats[id], p=getRoutineLookupProduct(id);
+  expect(p).toMatchObject({name:row.name,volume:row.volume,listingUrl:row.sourceUrl});
+  const exact=getSearchableCleanserEntries().filter(x=>x.id===getCanonicalRoutineProductId(id));
+  expect(exact).toHaveLength(1);
+  expect(exact[0].cleanserClassification).toEqual({subCategory:'gel',classificationBasis:'official_format_reviewed'});
+  expect(row.approvalEffect).toBe('none');
+  expect(classifyCleanser({...p,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
+});
