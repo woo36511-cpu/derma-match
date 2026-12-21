@@ -30252,4 +30252,106 @@
       }
     ]
   }
+,
+  "photoAlternativeResearch20261221_12": {
+    "checkedAt": "2026-12-21 KST",
+    "mainObserved": "74479627672d897c92a17050540bef7510d43cf2",
+    "collectionRun": 50713493326,
+    "checkpointBlob": "f59f8bfe1f64f104840bb0c339bc503e965e1825",
+    "collection": {
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8870,
+      "missingImageReference": 3956,
+      "attempted": 0,
+      "candidateCount": 462,
+      "readyProposalCount": 0,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "reviewImageOnce": 1,
+      "reconcileIdentity": 2,
+      "catalogScopeReview": 2
+    },
+    "recoveryRun": 50719037269,
+    "recoveryOutcome": "Recent or active collection; no recovery needed",
+    "production": {
+      "deployment": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "state": "READY",
+      "alias": "dearsince.vercel.app",
+      "commit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "mappingCount": 594,
+      "mainMappingCount": 594,
+      "mapBlob": "5b796d9e2bb0361ba135fc8504ff5ed3ac3bd8e1",
+      "browserVerified": false,
+      "reason": "Browser connector requires originating context; no actual UI rendering receipt."
+    },
+    "records": [
+      {
+        "id": "listed:0474c48f6ef5524c292df994",
+        "name": "리엔케이 에센셜 하이드라 스킨 소프너",
+        "existingCandidate": {
+          "image": "https://www.re-nk.co.kr/web/product/big/202602/c41c467c00bc19c9cb1b2edbfa7fd921.png",
+          "sha256": "510ebf38af7419f775950b1ad8009327a0b8b240ea7699abaf8099c4a98854b2"
+        },
+        "paths": [
+          {
+            "url": "https://yeoinsesang.com/product/detail.html?cate_no=527&display_group=1&product_no=7948",
+            "observed": "Exact product title and 150ml, product page 7948. Direct image URL and visual comparison not verified. No independent capture or reuse basis established.",
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          },
+          {
+            "url": "https://www.gagamall.net/m/product.html?GfDT=aG53WA%3D%3D&branduid=131821&mcode=002&scode=&search=&xcode=137",
+            "observed": "Exact product title and 150ml, item 131821. Image reference appears in text; actual image URL and rendering not verified.",
+            "rightsEvidence": {
+              "url": "https://www.gagamall.net/m/contract.html",
+              "article": "22",
+              "scope": "Prior consent required for commercial reuse of mall-owned intellectual property; asset origin unverified."
+            },
+            "rightsStatus": "restricted_mall_owned_material_reference_only",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Look for a new independently attributable photo or licensed feed; no repeated collection of the existing restricted image."
+      },
+      {
+        "id": "listed:023d27d353ed7c1338653f90",
+        "name": "모나이트 버가못 프레쉬 클렌징 오일",
+        "existingCandidate": {
+          "image": "https://www.yourmornight.com/web/product/big/202607/f53034c894558746aa43ac2637150899.jpg",
+          "sha256": "d67417a936a401a189469ff53292736e1e15de9a6718dbc499cbe9d2c6031d61"
+        },
+        "paths": [
+          {
+            "url": "https://yourmornight.com/",
+            "observed": "Brand site lists Musinsa, 29CM, A-Land, Wonderplace, Common Ground and 10x10 among channels. Exact product listing search on Musinsa/29CM did not establish a matching product asset. Channel list is not a reuse grant.",
+            "directImageReviewed": false,
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Check another listed sales channel for exact product and image provenance; no inferred approval."
+      },
+      {
+        "id": "listed:0581cf7acf153ecdae041deb",
+        "name": "린제이 페이셜 트리트먼트 모이스처 랩 크림",
+        "existingCandidate": {
+          "image": "https://cafe24img.poxo.com/rimsworld/web/product/big/202109/2d0231b600f2ad3ad8d2eed1e8a471b4.jpg",
+          "sha256": "210c16daa6bc2c64f574139c7d390c97a290511ac0bac2c4dbf43cc149965d7a"
+        },
+        "paths": [
+          {
+            "url": "https://lindsay.co.kr/index.html",
+            "observed": "Brand homepage lists exact facial treatment moisture wrap cream 80g. Other matching search results are same official product no. 2196; no independent alternative photo verified.",
+            "rightsStatus": "unverified",
+            "publicationAllowed": false
+          }
+        ],
+        "nextAction": "Seek distinct permitted retailer or licensed image rather than duplicate official mall links."
+      }
+    ],
+    "newVisualReviews": 0,
+    "newApprovals": 0,
+    "publicationPerformed": false
+  }
 }
