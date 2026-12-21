@@ -149,3 +149,28 @@ class PublicationTests(unittest.TestCase):
         self.assertFalse(report['fourChecks']['p']['technicalPass'])
         _, report=self.check(a={**self.a,'productionBrowserVerified':False})
         self.assertFalse(report['fourChecks']['p']['checks']['loadsNormally'])
+
+    def test_direct_external_catalog_review_without_permission_or_second_source_record(self):
+        page='https://catalog.example/product/1'
+        image='https://cdn.catalog.example/photo.jpg'
+        c={**self.c,'page':page,'image':image,'sha256':None}
+        a={**self.a,'status':'visual_verified','sourcePage':page,'sourceName':'Catalog',
+           'image':image,'sha256':None,'directImageReviewed':True,'rightsConfirmed':False,
+           'reuseBasis':None,'rightsEvidence':None,'binaryHashVerified':False,
+           'productionBrowserVerified':False,'browserEvidence':None}
+        cfg={'rightsStatus':'prior_permission_needed','page_hosts':['example.com']}
+        def report(a=a,c=c,cfg=cfg,policy=None,known=None):
+            return prepare([self.p],{}, {'p':c},{'p':a},policy or {'Brand':cfg},known_assets=known)[1]
+        r=report()
+        self.assertEqual(r['ready'],['p'])
+        self.assertEqual(r['reuseUnconfirmedReady'],['p'])
+        self.assertEqual(r['sourceRightsDisposition']['p'],'direct_external_source_reuse_unconfirmed')
+        for bad in ({'reuseProhibited':True},{'takedownRequested':True},{'directImageReviewed':False},
+                    {'sourcePage':'https://catalog.example/product/2'},
+                    {'sourceName':None},{'advertisingTextFreeVerified':False}):
+            self.assertEqual(report(a={**a,**bad})['readyCount'],0)
+        self.assertEqual(report(cfg={**cfg,'image_hosts':['cdn.catalog.example']})['readyCount'],0)
+        self.assertEqual(report(cfg={'rightsStatus':'prior_permission_needed'})['readyCount'],0)
+        self.assertEqual(report(known={('url','cdn.catalog.example','/photo.jpg')})['readyCount'],0)
+        policy={'Brand':cfg,'__retailer_products__':{'p':{'page':page,'image_urls':[image],'reuseProhibited':True}}}
+        self.assertEqual(report(policy=policy)['readyCount'],0)
