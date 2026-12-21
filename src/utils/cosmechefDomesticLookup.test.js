@@ -32,8 +32,25 @@ test.each(products)("keeps the domestic COSMECHEF product searchable by its stab
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, ["sunscreen"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(getRankedProductCandidates(category, 20).map(candidate => candidate.id)).not.toContain(id);
+});
+
+test.each([
+  "listed:cc53f0a6b9f5a4419885648e",
+  "listed:28715f1ae88ae221d8760e27",
+  "listed:794ddc79143678e55ee31016"
+])("keeps the unreviewed COSMECHEF formula pending: %s", id => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+});
+
+test.each([
+  ["listed:dbfa99cfc251f0ea72cfec3b", "코스메쉐프 백당고 막걸리 광채 앰플 미스트", "serum", "100ml", 45],
+  ["listed:555ce1cfb704d27f7f7c21f9", "코스메쉐프 백당고 막걸리 백옥빛 크림", "moisturizer", "50ml", 53],
+  ["listed:3a7f06d7dabb321c374274d3", "코스메쉐프 흑당고 진액 영양 탄력크림", "moisturizer", "50ml", 29]
+])("connects the reviewed domestic COSMECHEF formula without changing recommendation eligibility: %s", (id, name, category, volume, ingredientCount) => {
+  const formula = readOfficialFormula(null, getRoutineLookupProduct(id));
+  expect(formula).toMatchObject({ name, category, volume });
+  expect(formula.ingredients).toHaveLength(ingredientCount);
 });
 
 test.each([
