@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:15:42.584Z",
-  "baseCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+  "updatedAt": "2026-12-21T04:49:42Z",
+  "baseCommit": "f125df98a81613a5414f008417af04632415d0c7",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "코스알엑스",
+  "nextBrandKey": "코이",
   "counts": {
     "queue": 477,
-    "brandsChecked": 374,
+    "brandsChecked": 376,
     "brandsFullyCovered": 34,
-    "newCandidates": 435,
-    "pendingPublication": 292
+    "newCandidates": 441,
+    "pendingPublication": 297
   },
   "brands": {
     "스콧해미쉬": {
@@ -2847,14 +2847,15 @@
         "observation": "기존 5건 일치. 독립 판매처 전수 범위는 대조 대기."
       },
       "lastFaceCareRecheck": {
-        "checkedAt": "2026-12-20T11:49:49.443Z",
+        "checkedAt": "2026-12-21T04:49:42Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "pagesChecked": [
           1
         ],
         "lastPage": 1,
         "listed": 5,
-        "notes": "공식 Face Care 공개 목록 5건을 기존 ID와 재대조. 기존 Face Care 후보 신규 없음. 독립 국내 판매처 전수 범위는 대기."
+        "notes": "공식 Face Care 5건은 기존 원장과 일치. 올리브영 비오텀 클렌징 밀크 200ml는 기존 A000000112714와 동일. 독립 브랜드관 전수 범위 유지.",
+        "additionalSource": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000112714"
       }
     },
     "프랭클리": {
@@ -80708,19 +80709,276 @@
         }
       ],
       "newCandidates": 6
+    },
+    "코스알엑스": {
+      "brand": "코스알엑스",
+      "checkedAt": "2026-12-21T04:49:42Z",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://www.cosrx.co.kr/product/list.html?cate_no=70&sort_method=1",
+          "scope": "국내 공식몰 유형별 전체 목록",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "lastPage": 5,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/product/list.html?cate_no=77",
+          "scope": "세안제",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/product/list.html?cate_no=74",
+          "scope": "부스터/토너",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/product/list.html?cate_no=72",
+          "scope": "앰플/세럼",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosrx.co.kr/product/list.html?cate_no=109",
+          "scope": "로션/크림",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_checked"
+        }
+      ],
+      "matchedExistingIds": [
+        "lookup:cosrx:737",
+        "lookup:cosrx:249",
+        "lookup:cosrx:375",
+        "lookup:cosrx:403",
+        "lookup:cosrx:201",
+        "lookup:cosrx:162",
+        "lookup:cosrx:732",
+        "lookup:cosrx:776",
+        "lookup:cosrx:175"
+      ],
+      "unconfirmedProducts": [
+        {
+          "sourceProductId": "171",
+          "name": "코스알엑스 아하 7 화이트헤드 파워 리퀴드",
+          "brand": "코스알엑스",
+          "volume": "100ml",
+          "candidateCategory": "toner",
+          "sourceUrl": "https://cosrx.co.kr/product/%EC%95%84%ED%95%98-7-%ED%99%94%EC%9D%B4%ED%8A%B8%ED%97%A4%EB%93%9C-%ED%8C%8C%EC%9B%8C-%EB%A6%AC%ED%80%B4%EB%93%9C-100ml/171/category/74/display/1/",
+          "checkedAt": "2026-12-21T04:49:42Z",
+          "discontinuedStatus": "unconfirmed",
+          "status": "hold_exact_legacy_listing_and_toner_classification",
+          "nextAction": "기존 공식몰 SKU 198과 조회 ID·용량·구성 대조 후 현행 국내 토너 분류 확인. 공식 카테고리와 아모레몰 공개 단품 상세 근거 연계.",
+          "corroborationUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=001281000008&onlineProdSn=61929"
+        }
+      ],
+      "newCandidates": 1,
+      "notes": "국내 공식몰 유형별·네 제품군 목록 페이지 확인. 독립 판매처 전체와 개별 SKU 전수 대조는 계속 필요. 눈가 전용 아이크림은 제외."
+    },
+    "코스톡": {
+      "brand": "코스톡",
+      "checkedAt": "2026-12-21T04:49:42Z",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://costok.co.kr/product/list.html?cate_no=43",
+          "scope": "전체상품",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://costok.co.kr/product/list.html?cate_no=30",
+          "scope": "클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://costok.co.kr/product/list.html?cate_no=29",
+          "scope": "스킨케어: 토너·앰플·크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        }
+      ],
+      "matchedExistingIds": [
+        "listed:61101adb8d68713be21da52b",
+        "listed:a41bb909f25282e8d1bdeca1"
+      ],
+      "candidates": [
+        {
+          "id": "listed:ebc2d7241802a4028a81957d",
+          "name": "코스톡 비건 텐션 업 클렌징 폼",
+          "brand": "코스톡",
+          "brandAlias": "COSTOK",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "18",
+          "listingUrl": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=18",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T04:49:42Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "open_ci_in_progress",
+          "pr": 1168,
+          "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202312/cde562671f00c37a8f3e7907fd86b87f.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=18",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:f32c3baaafda5470b9ead064",
+          "name": "코스톡 톡톡 딥클렌징 폼",
+          "brand": "코스톡",
+          "brandAlias": "COSTOK",
+          "category": "cleanser",
+          "volume": "50ml",
+          "sourceProductId": "12",
+          "listingUrl": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=12",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T04:49:42Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "open_ci_in_progress",
+          "pr": 1168,
+          "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202102/649b01c710e2d4c5053a3f84a9ab115e.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=12",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:2c9304e85ca641ffb7ea6cf4",
+          "name": "코스톡 톡톡 딥클렌징 폼",
+          "brand": "코스톡",
+          "brandAlias": "COSTOK",
+          "category": "cleanser",
+          "volume": "250ml",
+          "sourceProductId": "11",
+          "listingUrl": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=11",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T04:49:42Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "open_ci_in_progress",
+          "pr": 1168,
+          "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202102/ca85fb363f6b8a1717b118bae6d3e5a0.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=11",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:5f5365871c89e224ec7d7816",
+          "name": "코스톡 타임리스 테카 드롭 크림",
+          "brand": "코스톡",
+          "brandAlias": "COSTOK",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "17",
+          "listingUrl": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=17",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T04:49:42Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "open_ci_in_progress",
+          "pr": 1168,
+          "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202202/40206948d7757041c86a4ccda45e9e94.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=17",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:a1e117248fc886cc76f16fe2",
+          "name": "코스톡 타임리스 테카 드롭 앰플",
+          "brand": "코스톡",
+          "brandAlias": "COSTOK",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "15",
+          "listingUrl": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=15",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T04:49:42Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "open_ci_in_progress",
+          "pr": 1168,
+          "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202112/354daf8be48c33a8b1475c0449e44741.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=15",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        }
+      ],
+      "newCandidates": 5,
+      "unconfirmedProducts": [
+        {
+          "sourceProductId": "21",
+          "name": "톡톡 수딩 모이스처 크림 50ml 1+1",
+          "sourceUrl": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=21",
+          "status": "hold_bundle_and_base_identity"
+        },
+        {
+          "sourceProductId": "9",
+          "name": "톡톡 수딩 아쿠아 크림",
+          "sourceUrl": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=9",
+          "status": "existing_name_match_volume_unconfirmed"
+        }
+      ],
+      "notes": "전체·세안·스킨케어 공식 목록 마지막 페이지 확인. 톡톡 딥클렌징 폼 50/250ml는 별도 판매 옵션으로 등록 후보, 동일 처방 미확정. 독립 국내 판매처 범위는 미확인."
     }
   },
   "publication": {
     "checkedAt": "2026-12-21T02:15:42.584Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-21T02:15:42.584Z",
+      "checkedAt": "2026-12-21T04:49:42Z",
       "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
       "readyState": "READY",
-      "latestMain": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "latestMain": "f125df98a81613a5414f008417af04632415d0c7",
+      "latestMainValidationRunId": 50727587414,
+      "latestMainValidationConclusion": "success",
+      "operatingToMainRelationship": "ahead",
       "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
-      "requestCreated": false
+      "requestCreated": false,
+      "productionSearchVerifiedThisRun": 0
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -80903,7 +81161,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
     "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-    "aliasCheckedAt": "2026-12-21T02:15:42.584Z",
+    "aliasCheckedAt": "2026-12-21T04:49:42Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -80930,7 +81188,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+    "latestUnpublishedMain": "f125df98a81613a5414f008417af04632415d0c7",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -82223,6 +82481,111 @@
           "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
         }
       ]
+    },
+    "searchRegistrationPendingCostok": {
+      "pr": 1168,
+      "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+      "status": "open_ci_in_progress",
+      "lookupIds": [
+        "listed:ebc2d7241802a4028a81957d",
+        "listed:f32c3baaafda5470b9ead064",
+        "listed:2c9304e85ca641ffb7ea6cf4",
+        "listed:5f5365871c89e224ec7d7816",
+        "listed:a1e117248fc886cc76f16fe2"
+      ],
+      "workflowRuns": [
+        {
+          "id": 50730653992,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50730653972,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50730654049,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50730654076,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    "brandSearchEvidenceHandoffCostok": {
+      "pr": 1168,
+      "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+      "status": "pending_search_merge",
+      "items": [
+        {
+          "id": "listed:ebc2d7241802a4028a81957d",
+          "name": "코스톡 비건 텐션 업 클렌징 폼",
+          "brand": "코스톡",
+          "category": "cleanser",
+          "sourceProductId": "18",
+          "officialUrl": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=18",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202312/cde562671f00c37a8f3e7907fd86b87f.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=18",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:f32c3baaafda5470b9ead064",
+          "name": "코스톡 톡톡 딥클렌징 폼",
+          "brand": "코스톡",
+          "category": "cleanser",
+          "sourceProductId": "12",
+          "officialUrl": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=12",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202102/649b01c710e2d4c5053a3f84a9ab115e.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=12",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:2c9304e85ca641ffb7ea6cf4",
+          "name": "코스톡 톡톡 딥클렌징 폼",
+          "brand": "코스톡",
+          "category": "cleanser",
+          "sourceProductId": "11",
+          "officialUrl": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=11",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202102/ca85fb363f6b8a1717b118bae6d3e5a0.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=11",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:5f5365871c89e224ec7d7816",
+          "name": "코스톡 타임리스 테카 드롭 크림",
+          "brand": "코스톡",
+          "category": "moisturizer",
+          "sourceProductId": "17",
+          "officialUrl": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=17",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202202/40206948d7757041c86a4ccda45e9e94.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=17",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        },
+        {
+          "id": "listed:a1e117248fc886cc76f16fe2",
+          "name": "코스톡 타임리스 테카 드롭 앰플",
+          "brand": "코스톡",
+          "category": "serum",
+          "sourceProductId": "15",
+          "officialUrl": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=15",
+          "representativeImageUrl": "https://costok.co.kr/web/product/big/202112/354daf8be48c33a8b1475c0449e44741.jpg",
+          "imageSource": "https://costok.co.kr/product/detail.html?cate_no=29&display_group=1&product_no=15",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_formula_review_after_main_registration"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -82230,93 +82593,69 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-21T02:15:42.584Z",
-    "latestObservedMain": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+    "checkedAt": "2026-12-21T04:49:42Z",
+    "latestObservedMain": "f125df98a81613a5414f008417af04632415d0c7",
     "checkedBrands": [
-      "코스메쉐프"
+      "코스알엑스",
+      "코스톡"
     ],
-    "recheckedBrands": [],
+    "recheckedBrands": [
+      "비오투름"
+    ],
     "newCandidates": 6,
-    "newCandidateProductLines": [
-      "코스메쉐프 흑당고 진액 영양 60초 고체 세안팩",
-      "코스메쉐프 수향 세콜지 클렌징 오일",
-      "코스메쉐프 백당고 막걸리 광채 버블 에센스",
-      "코스메쉐프 백당고 막걸리 광채 앰플 미스트",
-      "코스메쉐프 백당고 막걸리 백옥빛 크림",
-      "코스메쉐프 흑당고 진액 영양 탄력크림"
+    "newCandidateProductLines": 5,
+    "unsubmittedCandidates": [
+      {
+        "sourceProductId": "171",
+        "name": "코스알엑스 아하 7 화이트헤드 파워 리퀴드",
+        "brand": "코스알엑스",
+        "volume": "100ml",
+        "candidateCategory": "toner",
+        "sourceUrl": "https://cosrx.co.kr/product/%EC%95%84%ED%95%98-7-%ED%99%94%EC%9D%B4%ED%8A%B8%ED%97%A4%EB%93%9C-%ED%8C%8C%EC%9B%8C-%EB%A6%AC%ED%80%B4%EB%93%9C-100ml/171/category/74/display/1/",
+        "checkedAt": "2026-12-21T04:49:42Z",
+        "discontinuedStatus": "unconfirmed",
+        "status": "hold_exact_legacy_listing_and_toner_classification",
+        "nextAction": "기존 공식몰 SKU 198과 조회 ID·용량·구성 대조 후 현행 국내 토너 분류 확인. 공식 카테고리와 아모레몰 공개 단품 상세 근거 연계.",
+        "corroborationUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=001281000008&onlineProdSn=61929"
+      }
     ],
-    "mainSearchRegistered": 8,
-    "mainSearchRegisteredIds": [
-      "listed:bd2ef031a94051945279f3db",
-      "listed:a371c9e2b34dc35107af0a61",
-      "listed:cc53f0a6b9f5a4419885648e",
-      "listed:28715f1ae88ae221d8760e27",
-      "listed:794ddc79143678e55ee31016",
-      "listed:dbfa99cfc251f0ea72cfec3b",
-      "listed:555ce1cfb704d27f7f7c21f9",
-      "listed:3a7f06d7dabb321c374274d3"
-    ],
+    "mainSearchRegistered": 0,
+    "mainSearchRegisteredIds": [],
     "productionSearchVerified": 0,
     "productionSearchVerifiedIds": [],
-    "nextBrandKey": "코스알엑스",
+    "nextBrandKey": "코이",
     "blockedSources": [],
-    "unconfirmedSources": [],
+    "unconfirmedSources": [
+      "비오투름 독립 국내 브랜드관 전수",
+      "코스알엑스·코스톡 독립 판매처 전수"
+    ],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 374,
+      "brandsChecked": 376,
       "brandsFullyCovered": 34,
-      "newCandidates": 435,
-      "pendingPublication": 292,
-      "percent": 78.4
+      "newCandidates": 441,
+      "pendingPublication": 297
     },
     "searchPrs": [
       {
-        "pr": 1160,
-        "head": "97433e493edccd464da6561d67abbb82764a7ce7",
-        "status": "merged_main_awaiting_production",
-        "mergeCommit": "df4d4bc3d26ee5ee87aa8e5ac995809b65f9e1e4",
-        "lookupIds": [
-          "listed:bd2ef031a94051945279f3db",
-          "listed:a371c9e2b34dc35107af0a61"
-        ]
-      },
-      {
-        "pr": 1162,
-        "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
-        "status": "merged_main_awaiting_production",
-        "mergeCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
-        "workflowRunIds": [
-          50709569199,
-          50709569178,
-          50709569188,
-          50709569255
-        ],
-        "lookupIds": [
-          "listed:cc53f0a6b9f5a4419885648e",
-          "listed:28715f1ae88ae221d8760e27",
-          "listed:794ddc79143678e55ee31016",
-          "listed:dbfa99cfc251f0ea72cfec3b",
-          "listed:555ce1cfb704d27f7f7c21f9",
-          "listed:3a7f06d7dabb321c374274d3"
-        ]
+        "pr": 1168,
+        "head": "773c16ca01e904f4ebb5fb987860b5d2e5122c62",
+        "status": "open_ci_in_progress"
       }
     ],
     "production": {
-      "checkedAt": "2026-12-21T02:15:42.584Z",
-      "requestedAt": "2026-12-20T23:46:42.084Z",
-      "target": "production",
-      "sha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-      "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
-      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-21T04:49:42Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
       "readyState": "READY",
+      "latestMain": "f125df98a81613a5414f008417af04632415d0c7",
+      "latestMainValidationRunId": 50727587414,
+      "latestMainValidationConclusion": "success",
+      "operatingToMainRelationship": "ahead",
       "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
       "requestCreated": false,
-      "deploymentRequestedThisRound": false,
-      "status": "ready_alias_previous_slot_minimum_interval_wait",
-      "productionSearchVerifiedThisRun": 0,
-      "allProductsVerified": false
+      "productionSearchVerifiedThisRun": 0
     }
   },
   "formulaReviewHandoffs": [
