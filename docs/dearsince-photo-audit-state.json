@@ -31649,5 +31649,57 @@
       }
     ],
     "notes": "Two alternative original images directly viewed, no new publish-ready approvals. Direct web-reader image display not independent Chromium receipt or binary hash. Existing candidate decoding and hash preserved. No main change, re-dispatch, or deployment. All active status checks clear before ledger append."
+  },
+  "photoSourceGapResearch20261222_0323": {
+    "checkedAt": "2026-12-22T03:23:11+09:00",
+    "mainObserved": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+    "collection": {
+      "runId": 50863562143,
+      "collect": "success",
+      "persist": "success",
+      "checkpointCommit": "992d0c9edf0d921e99ac2e2e9b3f5e78f86c4995",
+      "checkpointSha": "d1257ef353930b035c427c160ff8d05982584200",
+      "effectiveRows": 8907,
+      "missingImageReference": 3985,
+      "missingWithoutRegisteredSource": 3509,
+      "attempted": 2,
+      "candidateCount": 465,
+      "technicalHoldCount": 149,
+      "permittedSourceAlternative": 330,
+      "readyCount": 1,
+      "readyId": "listed:ef5e21fd986957ec9bd77006",
+      "mainPhotoMappings": 594,
+      "pythonTests": 109,
+      "appTests": 24,
+      "chromiumSmoke": "success"
+    },
+    "publication": {
+      "pr": 1116,
+      "merged": true,
+      "targetMapped": false,
+      "recoveryRun": 50866635394,
+      "outcome": "Current slot has an attempt or unknown state; no dispatch",
+      "productionBrowser": "unverified_this_run"
+    },
+    "records": [
+      {
+        "id": "listed:ef5e21fd986957ec9bd77006",
+        "name": "썸바이미 아하.바하.파하 30데이즈 미라클 크림 60g",
+        "referencePage": "https://somebymi.co.kr/product/detail.html?product_no=79",
+        "sourcePage": "https://ae.iherb.com/pr/some-by-mi-aha-bha-pha-30-days-miracle-cream-2-11-oz-60-g/95241",
+        "image": "https://s3.images-iherb.com/smi/smi33422/l/25.jpg",
+        "sourceType": "retailer_reference",
+        "visualEvidence": "Direct image URL opened in web reader; green jar, black cap, white printed label identifies AHA BHA PHA 30 DAYS MIRACLE CREAM, SOME BY MI, 60 g. Single product, no person or separate promotional overlay.",
+        "visualMatch": true,
+        "termsUrl": "https://www.iherb.com/info/terms-of-use",
+        "termsObserved": "Section 13 restricts materials including pictures to personal/non-commercial use and requires express written authorization for copying/republication. Affiliate terms limit licenses to program participation.",
+        "rightsStatus": "prior_permission_needed",
+        "publicationAllowed": false,
+        "sha256": null,
+        "robotsStatus": "unverified; no automated collection registered",
+        "nextAction": "Do not reuse iHerb image without applicable licensed asset; original official candidate remains separate, reuse unverified. Seek independently permitted source or applicable brand/affiliate license."
+      }
+    ],
+    "notes": "No new publication approval; no main or deployment changes."
   }
 }
