@@ -656,6 +656,10 @@ test("directory candidates are published only after their official catalog yield
     await writeReview({ ...review, attemptedAt: "2026-11-29T16:00:00Z" });
     run("publish", report);
     assert.equal((await readPublished()).products[0].volume, "100ml");
+    await writeReview({ ...review, ingredients: ["판테놀"] });
+    run("publish", report);
+    assert.equal((await readPublished()).products[0].volume, "100ml",
+      "a fresh review with a different formula cannot rewrite a verified identity");
     await writeReview(review);
     run("publish", report);
     assert.equal((await readPublished()).products[0].volume, "120ml");
