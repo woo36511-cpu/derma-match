@@ -26,6 +26,7 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
  const basicDeferred=index(basicPlan.priorityQueue.flatMap(g=>g.deferred),'basic deferred');
  const holisticDeferred=index(strictReport.holisticQueue.flatMap(g=>g.deferredReview),'holistic deferred');
  const legacyBasic=index(legacyReport.basicRestorationReviews??[],'legacy basic review');
+ const dailyResults=index(basicPlan.dailyReviewResults??[],'daily minimum review');
  const ids=Object.keys(formulas).sort();
  if(evaluations.size!==ids.length||ids.some(id=>!evaluations.has(id)))throw Error('Incomplete formula census');
  for(const map of [strictAdded,basicAdded,strictQueue,basicQueue,strictDeferred,strictBlocked,basicBlocked,basicDeferred,holisticDeferred,practicalResearch]){
@@ -35,7 +36,7 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
   const f=formulas[lookupId],e=evaluations.get(lookupId),s=strictQueue.get(lookupId),b=basicQueue.get(lookupId),
    sd=strictDeferred.get(lookupId),sb=strictBlocked.get(lookupId),bb=basicBlocked.get(lookupId),
    bd=basicDeferred.get(lookupId),hd=holisticDeferred.get(lookupId),old=legacy.get(lookupId),
-   existing=existingStrict.get(lookupId),limited=existingBasic.get(lookupId);
+   existing=existingStrict.get(lookupId),limited=existingBasic.get(lookupId),daily=dailyResults.get(lookupId);
   const sp=strictAdded.get(lookupId),bp=basicAdded.get(lookupId),pr=practicalResearch.get(lookupId);
   // Cross-check readiness against the exact formula and existing identities.
   // The strict workflow publishes at most one registry proposal at a time;
@@ -46,7 +47,7 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
   const hard=[...(e.gaps??[]),...([bb?.reason,bd?.reason].filter(Boolean))].filter(x=>hardGaps.has(x));
   if((sp||bp)&&hard.length)throw Error('Unresolved identity or safety veto: '+lookupId);
   const routeInfo={strict:{status:e.status,gaps:e.gaps??[],queueGaps:s?.gaps??[],deferred:sd?.reason??null,blocked:sb?.reason??null,holisticGaps:hd?.gaps??[]},
-   basic:{missing:b?.missing??[],practicalMissing:pr?.missing??[],blocked:bb?.reason??null,deferred:bd?.reason??null,proposed:!!bp},legacy:old?{status:old.status,gaps:old.gaps,cautionIngredients:old.cautionIngredients??[],functionalLabelStatus:old.functionalLabelStatus??null}:null};
+   basic:{missing:b?.missing??[],practicalMissing:pr?.missing??[],blocked:bb?.reason??null,deferred:bd?.reason??null,proposed:!!bp,dailyReason:daily?.reason??null},legacy:old?{status:old.status,gaps:old.gaps,cautionIngredients:old.cautionIngredients??[],functionalLabelStatus:old.functionalLabelStatus??null}:null};
   const common={lookupId,name:f.name,category:f.category,sourceUrl:f.sourceUrl,formulaHash:e.formulaHash??null,routeInfo};
   const row=(lane,reason,missing=[])=>({...common,lane,reason,missing});
   if(old||existing?.catalogAudit?.status==='recheck_hold'){
@@ -61,6 +62,12 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
   if(sp)return row('ready_strict','runtime_validated_proposal');
   if(bp)return row('ready_basic','runtime_validated_proposal');
   if(sd)return row('identity_review',sd.reason);
+  if(daily){
+   if(daily.reason==='special_use_outside_daily_scope')return row('excluded',daily.reason);
+   if(daily.reason==='daily_current_formula_review')return row('collect_basic',daily.reason,['current_verified_formula']);
+   if(daily.reason==='official_spf_pa_review')return row('collect_basic',daily.reason,['official_spf_pa']);
+   return row('policy_review',daily.reason);
+  }
   // A basic-ready product never returns to the strict evidence worklist. When
   // both paths still need evidence, collect once for basic-care first. The raw
   // stricter gaps are retained for later scope upgrades, not erased.
