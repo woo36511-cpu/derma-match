@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:49:52Z",
-  "baseCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+  "updatedAt": "2026-12-21T10:43:06.351Z",
+  "baseCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "클랍",
+  "nextBrandKey": "클럽맨피노드",
   "counts": {
     "queue": 477,
-    "brandsChecked": 385,
+    "brandsChecked": 386,
     "brandsFullyCovered": 36,
-    "newCandidates": 455,
-    "pendingPublication": 305
+    "newCandidates": 458,
+    "pendingPublication": 308
   },
   "brands": {
     "스콧해미쉬": {
@@ -81766,10 +81766,166 @@
           "formulaReviewStatus": "unverified_pending_search_merge"
         }
       ]
+    },
+    "클랍": {
+      "brand": "클랍",
+      "aliases": [
+        "KLAPP"
+      ],
+      "checkedAt": "2026-12-21T10:43:06.351Z",
+      "status": "partial",
+      "categories": [
+        "cleanser",
+        "toner",
+        "serum",
+        "moisturizer"
+      ],
+      "sources": [
+        {
+          "url": "https://klappkorea.com/product/list.html?cate_no=61",
+          "scope": "공식 전체 상품",
+          "pagesChecked": [
+            1
+          ],
+          "lastPageObserved": 5,
+          "status": "partial_last_page_not_reached",
+          "listed": 172
+        },
+        {
+          "url": "https://klappkorea.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/80/",
+          "scope": "공식 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "listed": 11
+        },
+        {
+          "url": "https://klappkorea.com/category/%ED%86%A0%EB%84%88/81/",
+          "scope": "공식 토너",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "listedObserved": 15
+        },
+        {
+          "url": "https://klappkorea.com/category/%EC%95%B0%ED%94%8C/84/",
+          "scope": "공식 앰플",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://klappkorea.com/category/%EC%84%B8%EB%9F%BC/85/",
+          "scope": "공식 세럼",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://klappkorea.com/category/%ED%81%AC%EB%A6%BC/89/",
+          "scope": "공식 크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial"
+        },
+        {
+          "url": "https://klapp.co.kr/default/contact/page01.php",
+          "scope": "독일 클랍 공식 수입원 우리코스메틱 확인",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "checked"
+        }
+      ],
+      "unconfirmed": [
+        "공식 전체상품 172개는 5페이지 중 1페이지만 대조해 전수 완료 아님.",
+        "토너·앰플·세럼·크림 카테고리의 실제 마지막 페이지와 나머지 상품 대조 필요.",
+        "에스테틱 대용량·프로그램·트리트먼트 중 성인 얼굴용 단품과 전문가용 범위 분리 필요."
+      ],
+      "newCandidates": 3,
+      "candidates": [
+        {
+          "id": "listed:2d9e6ae558a2838baac9a0146",
+          "name": "클랍 클린&액티브 클렌징 로션",
+          "brand": "클랍",
+          "brandAlias": "KLAPP",
+          "category": "cleanser",
+          "volume": "250ml",
+          "sourceProductId": "129",
+          "listingUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-%ED%81%B4%EB%A6%B0%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%A1%9C%EC%85%98-250ml/129/category/80/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out_temporary_or_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1177,
+          "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+          "representativeImageUrl": "https://klappkorea.com/web/product/small/202411/469dda101ae197d9565a116bfdc6750a.jpg",
+          "imageSource": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-%ED%81%B4%EB%A6%B0%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%A1%9C%EC%85%98-250ml/129/category/80/display/1/",
+          "photoReviewStatus": "official_source_image_connected_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_search_merge"
+        },
+        {
+          "id": "listed:5b6ec1f79a0bfefcede8c27cf88f4ad",
+          "name": "클랍 A 클래식 리바이탈 세럼",
+          "brand": "클랍",
+          "brandAlias": "KLAPP",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "121",
+          "listingUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out_temporary_or_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1177,
+          "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+          "representativeImageUrl": "https://klappkorea.com/web/product/small/202511/7b2cb04a828c38536cdefdd8321ede0d.png",
+          "imageSource": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
+          "photoReviewStatus": "official_source_image_connected_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_search_merge"
+        },
+        {
+          "id": "listed:3367a49912f1ef037fc9fbf827d62e6",
+          "name": "클랍 A 클래식 크림",
+          "brand": "클랍",
+          "brandAlias": "KLAPP",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "122",
+          "listingUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%AC%EB%A6%BC-50ml/122/category/61/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out_temporary_or_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1177,
+          "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+          "representativeImageUrl": "https://klappkorea.com/web/product/small/202606/31a59bfcf2460d4e3a81456631c8c3e7.jpg",
+          "imageSource": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%AC%EB%A6%BC-50ml/122/category/61/display/1/",
+          "photoReviewStatus": "official_source_image_connected_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_search_merge"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-21T09:49:52Z",
+    "checkedAt": "2026-12-21T10:43:06.351Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-21T06:47:04.000Z",
       "requestedAt": "2026-12-21T06:43:09.474Z",
@@ -83475,7 +83631,7 @@
       "checkedAt": "2026-12-21T09:49:52Z",
       "pr": 1173,
       "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
-      "status": "open_ci_in_progress",
+      "status": "merged_main_pending_production",
       "items": [
         {
           "id": "listed:b6f3ff402f3e43da014f3839",
@@ -83491,12 +83647,88 @@
           "checkedAt": "2026-12-21T09:49:52Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "available_or_unconfirmed",
-          "registration": "open_ci_in_progress",
+          "registration": "merged",
           "pr": 1173,
           "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
           "representativeImageUrl": "https://klavuu.com/web/product/small/202511/3f777e0ab4f981505375522db17c8f17.jpg",
           "imageSource": "https://klavuu.com/product/%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8E%84%EC%84%B8%EC%9D%B4%EC%85%98-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95-%ED%8E%84-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-140ml/889/category/438/display/1/",
           "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "merged_search_pending_formula_review",
+          "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4"
+        }
+      ],
+      "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4"
+    },
+    "brandSearchEvidenceHandoffKlapp": {
+      "checkedAt": "2026-12-21T10:43:06.351Z",
+      "pr": 1177,
+      "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "id": "listed:2d9e6ae558a2838baac9a0146",
+          "name": "클랍 클린&액티브 클렌징 로션",
+          "brand": "클랍",
+          "brandAlias": "KLAPP",
+          "category": "cleanser",
+          "volume": "250ml",
+          "sourceProductId": "129",
+          "listingUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-%ED%81%B4%EB%A6%B0%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%A1%9C%EC%85%98-250ml/129/category/80/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out_temporary_or_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1177,
+          "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+          "representativeImageUrl": "https://klappkorea.com/web/product/small/202411/469dda101ae197d9565a116bfdc6750a.jpg",
+          "imageSource": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-%ED%81%B4%EB%A6%B0%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%A1%9C%EC%85%98-250ml/129/category/80/display/1/",
+          "photoReviewStatus": "official_source_image_connected_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_search_merge"
+        },
+        {
+          "id": "listed:5b6ec1f79a0bfefcede8c27cf88f4ad",
+          "name": "클랍 A 클래식 리바이탈 세럼",
+          "brand": "클랍",
+          "brandAlias": "KLAPP",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "121",
+          "listingUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out_temporary_or_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1177,
+          "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+          "representativeImageUrl": "https://klappkorea.com/web/product/small/202511/7b2cb04a828c38536cdefdd8321ede0d.png",
+          "imageSource": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
+          "photoReviewStatus": "official_source_image_connected_pending_independent_photo_review",
+          "formulaReviewStatus": "unverified_pending_search_merge"
+        },
+        {
+          "id": "listed:3367a49912f1ef037fc9fbf827d62e6",
+          "name": "클랍 A 클래식 크림",
+          "brand": "클랍",
+          "brandAlias": "KLAPP",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "122",
+          "listingUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%AC%EB%A6%BC-50ml/122/category/61/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out_temporary_or_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1177,
+          "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+          "representativeImageUrl": "https://klappkorea.com/web/product/small/202606/31a59bfcf2460d4e3a81456631c8c3e7.jpg",
+          "imageSource": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%AC%EB%A6%BC-50ml/122/category/61/display/1/",
+          "photoReviewStatus": "official_source_image_connected_pending_independent_photo_review",
           "formulaReviewStatus": "unverified_pending_search_merge"
         }
       ]
@@ -83507,73 +83739,55 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-21T09:49:52Z",
-    "latestObservedMain": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+    "checkedAt": "2026-12-21T10:43:06.351Z",
+    "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
     "checkedBrands": [
-      "크리니크",
-      "크리스티나",
-      "클라뷰"
+      "클랍"
     ],
-    "recheckedBrands": [
-      "비오투름"
-    ],
-    "newCandidates": 1,
-    "mainSearchRegistered": 7,
+    "recheckedBrands": [],
+    "newCandidates": 3,
+    "mainSearchRegistered": 1,
     "mainSearchRegisteredIds": [
-      "listed:648c05850cffb62ba83be7b8",
-      "listed:30def96123a121a749d8a3d3",
-      "listed:0363c50935fa33b328c76b8d",
-      "listed:aab5aedd4eca32138094042d",
-      "listed:0467732e4ac61a8174b49252",
-      "listed:8c2a8aed0cce6a3ef32b45dc",
-      "listed:b7a9f5ff58e28a4f68120e9f"
+      "listed:b6f3ff402f3e43da014f3839"
     ],
     "productionSearchVerified": 0,
     "productionSearchVerifiedIds": [],
-    "nextBrandKey": "클랍",
+    "nextBrandKey": "클럽맨피노드",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 한국 사이트는 판매처 연결 화면. 올리브영 브랜드관 공개 화면에서 전체 카테고리·마지막 페이지 확인 불가.",
-      "로션 125ml는 단품/기획 혼합 SKU 및 로션+ 버전의 독립 국내 단품 식별 보완 필요.",
-      "공식 판매처 하위 라인으로 일부 확인. 브랜드 전체·공개 사이트맵 최종 범위 미확인.",
-      "테라스킨 HA 30ml 상품 81은 원문 직접 조회에서 확인이 되지 않아 재대조 대기.",
-      "클렌징과 스킨케어 목록 마지막 페이지 확인. 기존 수집기 cate_no=471과 전체상품·공개 사이트맵은 미확인.",
-      "기획 구성 및 나머지 공식 브랜드 라인 대조 필요."
+      "공식 전체상품 172개는 5페이지 중 1페이지만 대조해 전수 완료 아님.",
+      "토너·앰플·세럼·크림 카테고리의 실제 마지막 페이지와 나머지 상품 대조 필요.",
+      "에스테틱 대용량·프로그램·트리트먼트 중 성인 얼굴용 단품과 전문가용 범위 분리 필요."
     ],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 385,
+      "brandsChecked": 386,
       "brandsFullyCovered": 36,
-      "newCandidates": 455,
-      "pendingPublication": 305
+      "newCandidates": 458,
+      "pendingPublication": 308
     },
     "searchPrs": [
       {
-        "pr": 1171,
-        "head": "d7c8e02bf258ff765b58efee1f065fed04399ac1",
-        "status": "merged_main_pending_production",
-        "mergeCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
-        "workflowRunIds": [
-          50762731566,
-          50762731603,
-          50762731602,
-          50762731623
-        ]
-      },
-      {
         "pr": 1173,
         "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
-        "status": "open_ci_in_progress",
+        "status": "merged_main_pending_production",
+        "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
         "workflowRunIds": [
           50773701183,
           50773701311,
           50773701312,
           50773701498
         ]
+      },
+      {
+        "pr": 1177,
+        "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3",
+        "status": "open_ci_pending",
+        "workflowRunIds": []
       }
     ],
     "production": {
-      "checkedAt": "2026-12-21T09:49:52Z",
+      "checkedAt": "2026-12-21T10:43:06.351Z",
       "target": "production",
       "sha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
       "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
@@ -83581,15 +83795,14 @@
       "aliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
       "aliasCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
       "readyState": "READY",
-      "latestObservedMain": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+      "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
       "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
       "requestCreated": false,
       "deploymentRequestedThisRound": false,
       "status": "deferred_minimum_six_hour_interval",
       "productionSearchVerifiedThisRun": 0,
       "allProductsVerified": false,
-      "reason": "직전 요청 15:43:09 KST. 6시간 간격으로 21:43:09 KST 이후 판단 가능.",
-      "latestMainValidateWorkflowRunId": 50773233324
+      "reason": "직전 요청 15:43:09 KST. 6시간 간격으로 21:43:09 KST 이후 판단 가능."
     }
   },
   "formulaReviewHandoffs": [
@@ -85537,9 +85750,50 @@
       "sourceProductId": "889",
       "sourceUrl": "https://klavuu.com/product/%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8E%84%EC%84%B8%EC%9D%B4%EC%85%98-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95-%ED%8E%84-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-140ml/889/category/438/display/1/",
       "observedAt": "2026-12-21T09:49:52Z",
-      "status": "pending_search_merge",
+      "status": "merged_search_pending_formula_review",
       "searchPr": 1173,
-      "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574"
+      "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
+      "mainCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+      "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4"
+    },
+    {
+      "id": "listed:2d9e6ae558a2838baac9a0146",
+      "brand": "클랍",
+      "name": "클랍 클린&액티브 클렌징 로션",
+      "volume": "250ml",
+      "category": "cleanser",
+      "sourceProductId": "129",
+      "sourceUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-%ED%81%B4%EB%A6%B0%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%A1%9C%EC%85%98-250ml/129/category/80/display/1/",
+      "observedAt": "2026-12-21T10:43:06.351Z",
+      "status": "pending_search_merge",
+      "searchPr": 1177,
+      "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3"
+    },
+    {
+      "id": "listed:5b6ec1f79a0bfefcede8c27cf88f4ad",
+      "brand": "클랍",
+      "name": "클랍 A 클래식 리바이탈 세럼",
+      "volume": "30ml",
+      "category": "serum",
+      "sourceProductId": "121",
+      "sourceUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
+      "observedAt": "2026-12-21T10:43:06.351Z",
+      "status": "pending_search_merge",
+      "searchPr": 1177,
+      "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3"
+    },
+    {
+      "id": "listed:3367a49912f1ef037fc9fbf827d62e6",
+      "brand": "클랍",
+      "name": "클랍 A 클래식 크림",
+      "volume": "50ml",
+      "category": "moisturizer",
+      "sourceProductId": "122",
+      "sourceUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%AC%EB%A6%BC-50ml/122/category/61/display/1/",
+      "observedAt": "2026-12-21T10:43:06.351Z",
+      "status": "pending_search_merge",
+      "searchPr": 1177,
+      "head": "341d699b3cb20946f1a4639ea69fdaf58fdd04c3"
     }
   ],
   "existingCatalogScopeIssues": {
