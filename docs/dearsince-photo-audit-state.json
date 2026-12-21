@@ -30251,8 +30251,7 @@
         "nextAction": "Find an allowed photo of Acerola version, not the newer Kakadu version; do not infer same revision from same volume/name."
       }
     ]
-  }
-,
+  },
   "photoAlternativeResearch20261221_12": {
     "checkedAt": "2026-12-21 KST",
     "mainObserved": "74479627672d897c92a17050540bef7510d43cf2",
@@ -30455,6 +30454,123 @@
         "nextAction": "Seek new independently captured or licensed product-specific photo; verify exact product and actual rendering once. Do not repeat known restricted source or failed direct page.",
         "additionalReady": false
       }
+    ]
+  },
+  "photoAlternativeResearch20261221_1421": {
+    "checkedAt": "2026-12-21T14:21:42+09:00",
+    "mainObserved": "f125df98a81613a5414f008417af04632415d0c7",
+    "collectionRun": 50733729857,
+    "checkpointCommit": "c6d7cbcfcd429171c1b70bc4931f72d59b8dcf64",
+    "checkpointBlob": "170f11274c0163627223be77e2e821db9d8847ca",
+    "collection": {
+      "collect": "success",
+      "persist": "success",
+      "event": "workflow_dispatch",
+      "nativeScheduleLatest": 50713493326,
+      "recoveryRun": 50733696042,
+      "effectiveRows": 8870,
+      "missingImageReference": 3956,
+      "attempted": 0,
+      "candidateCount": 462,
+      "technicalHold": 144,
+      "readyCount": 0,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "reviewImageOnce": 1,
+      "pythonTestsPassed": 109,
+      "appTestsPassed": 24,
+      "chromiumLaunch": "passed",
+      "checkpointTotalIds": 3797,
+      "checkpointReviewRequired": 395,
+      "checkpointHoldIncludingAuditAndUnconfigured": 3402,
+      "mainPhotoMappings": 594
+    },
+    "production": {
+      "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+      "commit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
+      "mappingCount": 594,
+      "state": "READY",
+      "browserVerified": false,
+      "reason": "Public web reader could not open app; browser extension requires originating context. No UI display verified."
+    },
+    "records": [
+      {
+        "id": "listed:09ed1532d83ace6cb45e23b4",
+        "name": "그레이멜린 마데카소사이드 앰플",
+        "existingImage": "https://www.graymelin.com/web/product/big/202611/8d5ec360fad8ae81c16eafec2830a3df.jpg",
+        "existingSha256": "49f0d7970b4e92d27e91e4b86b80dddc862d3474dbf38e70aaa0657365de74db",
+        "paths": [
+          {
+            "url": "https://sweetcorea.com/en-gb/product/GRAYMELIN-Madecassoside-Ampoule?tag=GRAYMELIN",
+            "sourceType": "retailer",
+            "observed": "Product code GRAYMELIN-2008479, name and 50ml confirmed in public page. No image link exposed in web text; visual, packaging revision and independent origin unverified.",
+            "termsUrl": "https://sweetcorea.com/en-gb/information/terms",
+            "termsObserved": "Published order/shipping terms did not specify a photo license; not a reuse grant. No automated access permission inferred.",
+            "nextAction": "Find permissible actual photo URL or independent photo evidence; do not repeat unchanged official binary."
+          },
+          {
+            "url": "https://testerkorea.com/Mobile/Product/Detail/view/pid/12497/cid/106",
+            "sourceType": "retailer",
+            "observed": "Matching name and 50ml; image link not fetched because Article 23 restriction was found.",
+            "termsUrl": "https://testerkorea.com/About/agreement",
+            "rightsStatus": "explicit_source_restriction",
+            "nextAction": "Exclude this source from reuse."
+          },
+          {
+            "url": "https://skintory.co/products/graymelin_madecassoside_ampoule",
+            "sourceType": "reference",
+            "observed": "Brand and serum name confirmed; actual image and origin not verified.",
+            "nextAction": "Reference only; seek permitted independent photo."
+          }
+        ],
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:23e1fcdd4f9ebe72381b1633",
+        "name": "그레이멜린 옐로우푸드 대용량 토너",
+        "existingImage": "https://www.graymelin.com/web/product/big/202609/11bd86c744f5ce38fdb06e8fdb84fdce.jpg",
+        "existingSha256": "f4ecaf322db1b9bcb1a2bd9a794b605881278701765c48d0c97696415d533605",
+        "paths": [
+          {
+            "url": "https://ggcosmeticsmm.com/product/graymelin-yellow-food-toner500-ml/",
+            "sourceType": "retailer",
+            "observed": "Myanmar retailer identifies Graymelin Yellow Food Toner 500ml. Three linked images rendered directly in web reader. All show matching labeled bottle and fruit props, no person or separately inserted ad text. Second photo most clearly identifies full upright bottle. Independent photographer/original asset origin, actual Korean version and permission to automate or reuse not established; stylized photos could be original brand assets. robots.txt not accessible in web reader; no automated collection performed.",
+            "images": [
+              {
+                "url": "https://ggcosmeticsmm.com/wp-content/uploads/2024/05/viber_image_2024-05-26_03-15-32-029-600x900.jpg",
+                "visual": "Tilted orange-toned bottle, label and brand legible, fruit background."
+              },
+              {
+                "url": "https://ggcosmeticsmm.com/wp-content/uploads/2024/05/viber_image_2024-05-26_03-15-31-972-600x600.jpg",
+                "visual": "Upright full yellow toner bottle with black cap and white label; fruit props; no model or inserted ad text."
+              },
+              {
+                "url": "https://ggcosmeticsmm.com/wp-content/uploads/2024/05/viber_image_2024-05-26_03-15-32-080-600x600.jpg",
+                "visual": "Tilted bottle in fruit background; label partially obscured by reflections."
+              }
+            ],
+            "rightsStatus": "unverified",
+            "binarySha256": null,
+            "nextAction": "Verify independently created photo provenance or find licensed replacement; do not approve on filename alone."
+          },
+          {
+            "url": "https://inkeedecoder.com/products/graymelin-yellow-food-toner",
+            "sourceType": "reference",
+            "imageUrl": "https://incidecoder-content.storage.googleapis.com/365ab159-cc60-491b-9133-0f9bfcaf33de/products/graymelin-yellow-food-toner/graymelin-yellow-food-toner_front_photo_original.jpeg",
+            "observed": "Directly rendered white-background full bottle, label and brand visible, no person or added ad text. Page has user-submitted product entry but does not establish photographer ownership. Terms expressly prohibit commercial reuse and data mining; no further automated fetch or posting.",
+            "termsUrl": "https://inkeedecoder.com/termsofservice",
+            "rightsStatus": "explicit_source_restriction",
+            "binarySha256": null,
+            "nextAction": "Exclude source for publication."
+          }
+        ],
+        "publicationAllowed": false
+      }
+    ],
+    "notes": [
+      "Four alternative image URLs directly rendered for one product; none approved. Two other Graymelin official identities checked but no new eligible independent image.",
+      "The previously known EGF image still could not be opened directly; no approval or new binary assertion made.",
+      "Existing collector evidence and approvals preserved; no main change or separate deployment."
     ]
   }
 }
