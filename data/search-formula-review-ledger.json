@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:49:49.234Z",
+  "updatedAt": "2026-12-21T04:06:39.386Z",
   "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:794ddc79143678e55ee31016",
@@ -46344,7 +46344,7 @@
         "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518"
       ],
       "market": "KR",
-      "checkedAt": "2026-12-21T03:49:49.234Z",
+      "checkedAt": "2026-12-21T04:06:39.386Z",
       "version": "국내 공식 상품 518 · 120ml · 그레이스클럽 책임판매",
       "versionNote": "코스노리 국내 공식몰 상품정보고시에서 제품명·용량·한국 제조·책임판매업자와 41개 전체 전성분 순서를 직접 확인했다.",
       "ingredients": [
@@ -46393,9 +46393,9 @@
       "ingredientCount": 41,
       "hydrationSignal": true,
       "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1165_six_success_two_in_progress",
+      "publication": "pr_1165_repair_head_six_success_two_in_progress",
       "publicationPr": 1165,
-      "publicationHead": "5e1de8abff51f3442b62369f2d5f9c6d08ce86ce",
+      "publicationHead": "0d42b04ff2a6616104d71eb696a175bc93f029b2",
       "reused": false,
       "recommendationEligibilityModified": false,
       "userRecordsModified": false
@@ -46414,7 +46414,7 @@
         "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=1&product_no=152"
       ],
       "market": "KR",
-      "checkedAt": "2026-12-21T03:49:49.234Z",
+      "checkedAt": "2026-12-21T04:06:39.386Z",
       "version": "국내 공식 상품 152 · 150ml · 그레이스클럽 책임판매",
       "versionNote": "코스노리 국내 공식몰 상품정보고시에서 제품명·용량·한국 제조·책임판매업자와 58개 전체 전성분 순서를 직접 확인했다.",
       "ingredients": [
@@ -46480,9 +46480,9 @@
       "ingredientCount": 58,
       "hydrationSignal": false,
       "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1165_six_success_two_in_progress",
+      "publication": "pr_1165_repair_head_six_success_two_in_progress",
       "publicationPr": 1165,
-      "publicationHead": "5e1de8abff51f3442b62369f2d5f9c6d08ce86ce",
+      "publicationHead": "0d42b04ff2a6616104d71eb696a175bc93f029b2",
       "reused": false,
       "recommendationEligibilityModified": false,
       "userRecordsModified": false
@@ -46573,7 +46573,7 @@
   },
   "catalogCountCommit": "74479627672d897c92a17050540bef7510d43cf2",
   "lastBatch": {
-    "checkedAt": "2026-12-21T03:49:49.234Z",
+    "checkedAt": "2026-12-21T04:06:39.386Z",
     "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
     "lookupIds": [
       "listed:08f9f129559d4223d1c9a46d",
@@ -46601,10 +46601,10 @@
       "listed:555ce1cfb704d27f7f7c21f9",
       "listed:3a7f06d7dabb321c374274d3"
     ],
-    "mergeStatus": "pr_1164_and_pr_1165_six_success_two_long_checks_in_progress",
+    "mergeStatus": "pr_1164_and_pr_1165_repair_heads_six_success_two_long_checks_in_progress",
     "validation": [
       {
-        "checkedAt": "2026-12-21T03:49:49.234Z",
+        "checkedAt": "2026-12-21T04:06:39.386Z",
         "pr": 1164,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
         "head": "7d9f9e592eb5467eff673cb881173aec3bb58d8b",
@@ -46620,22 +46620,10 @@
             "conclusion": "success"
           },
           {
-            "id": 50722815709,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
             "id": 50722815703,
             "name": "Basic care approval contract review",
             "status": "completed",
             "conclusion": "success"
-          },
-          {
-            "id": 50722815702,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
           },
           {
             "id": 50722815690,
@@ -46660,6 +46648,18 @@
             "name": "Qualification approval proposal",
             "status": "completed",
             "conclusion": "success"
+          },
+          {
+            "id": 50722815709,
+            "name": "Formula publication replay (read only)",
+            "status": "completed",
+            "conclusion": "cancelled"
+          },
+          {
+            "id": 50722815702,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
           }
         ],
         "readOnlyReplayRunId": 50722815709,
@@ -46670,72 +46670,78 @@
           50717387605,
           50717387535
         ],
-        "failureCause": "케어존 시카 토너 검수 연결 후 carezoneDomesticLookup.test.js가 해당 ID의 전성분을 여전히 null로 기대해 전체 회귀와 읽기 전용 재현의 공통 앱 테스트가 실패.",
-        "repair": "검수 완료 시카 토너는 전성분 존재를, 다음 미검수 모공 토너는 null을 각각 비조건부 테스트로 분리. 제품 ID·분류·전성분·추천 미편입은 변경하지 않음."
+        "failureCause": "케어존 시카 토너 검수 연결 후 기존 회귀 테스트가 전성분을 계속 null로 기대해 두 장기 워크플로의 공통 앱 테스트가 실패.",
+        "repair": "검수 완료 시카 토너의 전성분 존재와 미검수 모공 토너의 null을 별도 비조건부 테스트로 분리."
       },
       {
-        "checkedAt": "2026-12-21T03:49:49.234Z",
+        "checkedAt": "2026-12-21T04:06:39.386Z",
         "pr": 1165,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1165",
-        "head": "5e1de8abff51f3442b62369f2d5f9c6d08ce86ce",
+        "head": "0d42b04ff2a6616104d71eb696a175bc93f029b2",
         "lookupIds": [
           "listed:bd2ef031a94051945279f3db",
           "listed:a371c9e2b34dc35107af0a61"
         ],
-        "status": "six_success_regression_and_read_only_replay_in_progress",
+        "status": "repair_head_six_success_regression_and_read_only_replay_in_progress",
         "workflowRuns": [
           {
-            "id": 50723164019,
+            "id": 50724891676,
             "name": "Serial Bioderma evidence verification",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 50723164059,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50723164094,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50723164051,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50723164101,
+            "id": 50724891632,
             "name": "Qualification evidence dry run",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 50723164060,
-            "name": "Qualification approval proposal",
+            "id": 50724891643,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50724891640,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50724891666,
+            "name": "Basic care approval contract review",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 50723163983,
+            "id": 50724891717,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50724891651,
             "name": "Serial Manyo evidence verification",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "id": 50723164023,
-            "name": "Serial evidence three batches verification",
+            "id": 50724891633,
+            "name": "Qualification approval proposal",
             "status": "completed",
             "conclusion": "success"
           }
         ],
-        "readOnlyReplayRunId": 50723164059,
-        "regressionRunId": 50723164094,
-        "productionDeploymentRequested": false
+        "readOnlyReplayRunId": 50724891643,
+        "regressionRunId": 50724891640,
+        "productionDeploymentRequested": false,
+        "previousFailedHead": "5e1de8abff51f3442b62369f2d5f9c6d08ce86ce",
+        "previousFailedWorkflowRuns": [
+          50723164094
+        ],
+        "failureCause": "코스노리 검수 레코드에는 저장하지 않는 id 필드까지 toMatchObject가 기대해 전성분 연결 2건이 데이터와 무관하게 실패.",
+        "repair": "id는 조회 입력으로만 사용하고 name·category·volume·sourceUrl 등 실제 전성분 레코드 필드만 대조하도록 수정."
       }
     ],
     "counts": {
@@ -60253,7 +60259,7 @@
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
   "openFormulaPublications": [
     {
-      "checkedAt": "2026-12-21T03:49:49.234Z",
+      "checkedAt": "2026-12-21T04:06:39.386Z",
       "pr": 1164,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
       "head": "7d9f9e592eb5467eff673cb881173aec3bb58d8b",
@@ -60269,22 +60275,10 @@
           "conclusion": "success"
         },
         {
-          "id": 50722815709,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
           "id": 50722815703,
           "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
-        },
-        {
-          "id": 50722815702,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
         },
         {
           "id": 50722815690,
@@ -60309,6 +60303,18 @@
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 50722815709,
+          "name": "Formula publication replay (read only)",
+          "status": "completed",
+          "conclusion": "cancelled"
+        },
+        {
+          "id": 50722815702,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
       "readOnlyReplayRunId": 50722815709,
@@ -60319,72 +60325,78 @@
         50717387605,
         50717387535
       ],
-      "failureCause": "케어존 시카 토너 검수 연결 후 carezoneDomesticLookup.test.js가 해당 ID의 전성분을 여전히 null로 기대해 전체 회귀와 읽기 전용 재현의 공통 앱 테스트가 실패.",
-      "repair": "검수 완료 시카 토너는 전성분 존재를, 다음 미검수 모공 토너는 null을 각각 비조건부 테스트로 분리. 제품 ID·분류·전성분·추천 미편입은 변경하지 않음."
+      "failureCause": "케어존 시카 토너 검수 연결 후 기존 회귀 테스트가 전성분을 계속 null로 기대해 두 장기 워크플로의 공통 앱 테스트가 실패.",
+      "repair": "검수 완료 시카 토너의 전성분 존재와 미검수 모공 토너의 null을 별도 비조건부 테스트로 분리."
     },
     {
-      "checkedAt": "2026-12-21T03:49:49.234Z",
+      "checkedAt": "2026-12-21T04:06:39.386Z",
       "pr": 1165,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1165",
-      "head": "5e1de8abff51f3442b62369f2d5f9c6d08ce86ce",
+      "head": "0d42b04ff2a6616104d71eb696a175bc93f029b2",
       "lookupIds": [
         "listed:bd2ef031a94051945279f3db",
         "listed:a371c9e2b34dc35107af0a61"
       ],
-      "status": "six_success_regression_and_read_only_replay_in_progress",
+      "status": "repair_head_six_success_regression_and_read_only_replay_in_progress",
       "workflowRuns": [
         {
-          "id": 50723164019,
+          "id": 50724891676,
           "name": "Serial Bioderma evidence verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 50723164059,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50723164094,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 50723164051,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 50723164101,
+          "id": 50724891632,
           "name": "Qualification evidence dry run",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 50723164060,
-          "name": "Qualification approval proposal",
+          "id": 50724891643,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50724891640,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50724891666,
+          "name": "Basic care approval contract review",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 50723163983,
+          "id": 50724891717,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50724891651,
           "name": "Serial Manyo evidence verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 50723164023,
-          "name": "Serial evidence three batches verification",
+          "id": 50724891633,
+          "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "readOnlyReplayRunId": 50723164059,
-      "regressionRunId": 50723164094,
-      "productionDeploymentRequested": false
+      "readOnlyReplayRunId": 50724891643,
+      "regressionRunId": 50724891640,
+      "productionDeploymentRequested": false,
+      "previousFailedHead": "5e1de8abff51f3442b62369f2d5f9c6d08ce86ce",
+      "previousFailedWorkflowRuns": [
+        50723164094
+      ],
+      "failureCause": "코스노리 검수 레코드에는 저장하지 않는 id 필드까지 toMatchObject가 기대해 전성분 연결 2건이 데이터와 무관하게 실패.",
+      "repair": "id는 조회 입력으로만 사용하고 name·category·volume·sourceUrl 등 실제 전성분 레코드 필드만 대조하도록 수정."
     }
   ],
   "nextBatchResearch": {
@@ -60396,34 +60408,22 @@
     "priorityRecheckLookupIds": [],
     "sourceFindings": [
       {
-        "id": "listed:08f9f129559d4223d1c9a46d",
-        "status": "unverified_official_page_omits_readable_full_ingredient_declaration",
-        "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1075931225"
+        "id": "listed:dbfa99cfc251f0ea72cfec3b",
+        "status": "official_face_mist_identity_confirmed_full_formula_not_text_readable",
+        "evidenceUrl": "https://cosmechef.com/product/detail.html?cate_no=252&display_group=1&product_no=872",
+        "note": "공식 사용법에서 세안 후 얼굴 첫 단계 미스트로 확인. 외부 45성분 표는 교차 실마리만 확보."
       },
       {
-        "id": "listed:bd2ef031a94051945279f3db",
-        "status": "verified_domestic_formula_pending_ci",
-        "evidenceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518"
+        "id": "listed:555ce1cfb704d27f7f7c21f9",
+        "status": "official_identity_confirmed_full_formula_not_text_readable",
+        "evidenceUrl": "https://cosmechef.com/product/detail.html?cate_no=248&display_group=1&product_no=303",
+        "note": "공식 50ml 크림 식별. 외부 53성분 표는 교차 실마리만 확보."
       },
       {
-        "id": "listed:a371c9e2b34dc35107af0a61",
-        "status": "verified_domestic_formula_pending_ci",
-        "evidenceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=1&product_no=152"
-      },
-      {
-        "id": "listed:cc53f0a6b9f5a4419885648e",
-        "status": "unverified_official_page_omits_readable_full_ingredient_declaration",
-        "evidenceUrl": "https://cosmechef.com/product/detail.html?cate_no=1&display_group=29&product_no=906"
-      },
-      {
-        "id": "listed:28715f1ae88ae221d8760e27",
-        "status": "unverified_official_page_omits_readable_full_ingredient_declaration",
-        "evidenceUrl": "https://cosmechef.com/product/detail.html?cate_no=248&display_group=1&product_no=653"
-      },
-      {
-        "id": "listed:794ddc79143678e55ee31016",
-        "status": "unverified_official_page_omits_readable_full_ingredient_declaration",
-        "evidenceUrl": "https://cosmechef.com/product/detail.html?cate_no=250&display_group=1&product_no=654"
+        "id": "listed:3a7f06d7dabb321c374274d3",
+        "status": "official_identity_confirmed_full_formula_not_text_readable",
+        "evidenceUrl": "https://cosmechef.com/product/detail.html?cate_no=255&display_group=1&product_no=169",
+        "note": "공식 50ml 크림 식별. 판매처 29성분 표는 2023 제조본으로 현행 버전 확인 전 채택 보류."
       }
     ]
   },
