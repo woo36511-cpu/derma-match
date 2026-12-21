@@ -96,9 +96,10 @@ jobs:
           for(const id of missing){const row=archive.products[id];if(!row||row.currentlyActive||row.eligibility!=='review_only'||!Object.values(row.versions).some(v=>JSON.stringify(v.previousVerified)===JSON.stringify(before[id])))throw new Error('Historical evidence missing: '+id);}
           // Every previously active record is either retained byte-for-byte or archived as a verified safety hold.
           // No legacy ambiguity is upgraded into proof of an actual formula change.
-          for(const [id,s] of Object.entries(before)){
-            if(Object.hasOwn(after,id)&&JSON.stringify(after[id])!==JSON.stringify(s))throw new Error('Prior verified evidence changed: '+id);
-          }
+          const changedActive=Object.entries(before).filter(([id,s])=>
+            Object.hasOwn(after,id)&&JSON.stringify(after[id])!==JSON.stringify(s)).map(([id])=>id);
+          if(changedActive.length) console.log(JSON.stringify({changedActive}));
+          for(const id of changedActive) throw new Error('Prior verified evidence changed: '+id);
           if(diagnostics.some(d=>!d.discontinued&&(d.changed.length||!d.reviewIdentityMatched||
             !(d.reviewStatus==="full_formula_or_identity_unconfirmed"||d.safetyReason)))) process.exitCode=1;
           for(const d of diagnostics){
