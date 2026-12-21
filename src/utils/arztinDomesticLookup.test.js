@@ -113,6 +113,58 @@ test.each(cases)('preserves Arztin domestic search and routine access for $id wi
   expect(searchRoutineProducts(name, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(name, 12, false, [otherCategory]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(products.some(candidate => candidate.id === id)).toBe(false);
+});
+
+const reviewedCleanserId = 'listed:b5ab2a5b5deeee21a5850751';
+
+test.each(cases.filter(({ id }) => id !== reviewedCleanserId))('keeps the unreviewed Arztin formula pending for $id', ({ id }) => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+});
+
+test('connects the domestic 165ml pure bubble cleanser disclosure in the declared order', () => {
+  const product = getRoutineLookupProduct(reviewedCleanserId);
+  const formula = readOfficialFormula(null, product);
+  expect(formula).toMatchObject({
+    name: product.name,
+    volume: '165ml',
+    category: 'cleanser',
+    sourceUrl: 'https://www.arztinshop.com/product/detail.html?cate_no=83&display_group=1&product_no=379',
+    ingredients: [
+      "정제수",
+      "글리세린",
+      "다이소듐코코암포다이아세테이트",
+      "폴리글리세릴-4카프레이트",
+      "코카미도프로필하이드록시설테인",
+      "소듐클로라이드",
+      "폴리글리세릴-10라우레이트",
+      "폴리글리세릴-10미리스테이트",
+      "포타슘코코일글리시네이트",
+      "락토바실러스/소이밀크발효여과물",
+      "프로판다이올",
+      "돌콩수",
+      "프로필렌글라이콜",
+      "바실러스/소이빈발효추출물",
+      "콩추출물",
+      "부틸렌글라이콜",
+      "시트릭애씨드",
+      "트로메타민",
+      "레시틴",
+      "커피콩추출물",
+      "하이드롤라이즈드콩단백질추출물",
+      "팥추출물",
+      "녹두씨추출물",
+      "하이드롤라이즈드완두콩단백질",
+      "피토스테롤",
+      "올리브오일",
+      "스쿠알란",
+      "시어버터",
+      "세라마이드엔피",
+      "헥실렌글라이콜",
+      "다이소듐이디티에이",
+      "카프릴릴글라이콜",
+      "1,2-헥산다이올",
+      "에틸헥실글리세린"
+    ],
+  });
 });

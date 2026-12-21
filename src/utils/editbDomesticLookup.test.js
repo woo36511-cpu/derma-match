@@ -101,7 +101,95 @@ test.each(cases)('preserves EDIT.B search and routine access for $id without rec
 
 const reviewedId = 'listed:64db7e39f7c7dc29d580c148';
 
-test.each(cases.filter(({ id }) => id !== reviewedId))('keeps the unreviewed EDIT.B formula pending for $id', ({ id }) => {
+const cleanserDisclosures = [
+  {
+    "id": "listed:59a7a1adccda59f1647041c5",
+    "volume": "150ml",
+    "sourceUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%EB%8B%B9%EA%B7%BC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/61/category/63/display/1/",
+    "ingredients": [
+      "정제수",
+      "소듐C14-16올레핀설포네이트",
+      "다이실록세인",
+      "글리세린",
+      "다이소듐라우레스설포석시네이트",
+      "아크릴레이트코폴리머",
+      "트로메타민",
+      "포타슘코코일글리시네이트",
+      "테트라데센",
+      "향료",
+      "헥사데센",
+      "하이드록시아세토페논",
+      "포타슘코코에이트",
+      "잔탄검",
+      "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+      "살리실릭애씨드",
+      "당근수(980ppm)",
+      "에틸헥실글리세린",
+      "카올린",
+      "벤토나이트",
+      "다이소듐이디티에이",
+      "1,2-헥산다이올",
+      "아이비고드열매추출물",
+      "한련초추출물",
+      "부틸렌글라이콜",
+      "인도멀구슬나무잎추출물",
+      "인도멀구슬나무꽃추출물",
+      "울금뿌리추출물",
+      "소듐하이알루로네이트",
+      "병풀추출물",
+      "홀리바질잎추출물",
+      "호장근뿌리추출물",
+      "알란토인",
+      "당근추출물(10ppm)",
+      "황금추출물",
+      "녹차추출물",
+      "스페인감초뿌리추출물",
+      "메틸프로판다이올",
+      "참산호말추출물",
+      "마트리카리아꽃추출물",
+      "로즈마리잎추출물",
+      "포도추출물",
+      "사탕수수추출물",
+      "사과추출물"
+    ]
+  },
+  {
+    "id": "listed:12ebeec38b07631ccda8debf",
+    "volume": "30매",
+    "sourceUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%ED%95%98%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C/52/category/63/display/1/",
+    "ingredients": [
+      "정제수",
+      "세틸에틸헥사노에이트",
+      "메틸프로판다이올",
+      "폴리글리세릴-6카프릴레이트",
+      "폴리글리세릴-10라우레이트",
+      "소듐벤조에이트",
+      "판테놀",
+      "알란토인",
+      "카프릴릴글라이콜",
+      "시트릭애씨드",
+      "다이포타슘글리시리제이트",
+      "소듐시트레이트",
+      "해바라기씨오일",
+      "아보카도오일",
+      "살구씨오일",
+      "부틸렌글라이콜",
+      "1,2-헥산다이올",
+      "포도추출물",
+      "버지니아풍년화추출물",
+      "녹차추출물",
+      "얌빈뿌리추출물",
+      "꽃양배추추출물",
+      "당아욱잎추출물",
+      "아이슬란드이끼추출물",
+      "칼라민"
+    ]
+  }
+];
+
+const reviewedIds = new Set([reviewedId, ...cleanserDisclosures.map(({ id }) => id)]);
+
+test.each(cases.filter(({ id }) => !reviewedIds.has(id)))('keeps the unreviewed EDIT.B formula pending for $id', ({ id }) => {
   expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
 });
 
@@ -163,5 +251,16 @@ test('connects the domestic 100ml panthenol cream disclosure in the declared ord
           "소듐하이알루로네이트크로스폴리머(0.0001ppm)",
           "포타슘하이알루로네이트(0.00002ppm)"
     ],
+  });
+});
+
+test.each(cleanserDisclosures)('connects the full domestic cleanser disclosure for $id', ({ id, volume, sourceUrl, ingredients }) => {
+  const product = getRoutineLookupProduct(id);
+  expect(readOfficialFormula(null, product)).toMatchObject({
+    name: product.name,
+    category: 'cleanser',
+    volume,
+    sourceUrl,
+    ingredients,
   });
 });
