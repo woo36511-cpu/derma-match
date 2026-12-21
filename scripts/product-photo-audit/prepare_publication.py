@@ -117,6 +117,19 @@ def independent_source_basis(p,a,policy,known_assets=None):
     if e.get('assetOrigin')=='independent_capture' and isinstance(e.get('assetOriginEvidence'),str) and e['assetOriginEvidence'].strip():
         if isinstance(a.get('independentImageEvidence'),str) and a['independentImageEvidence'].strip():
             return 'independent_source_reuse_unconfirmed'
+    # A registered, directly reviewed distinct merchant asset may be
+    # technically eligible without a second independent-capture affidavit.
+    # Require the actual decoded digest for comparison with known restricted
+    # assets; this is not proof of an onward copyright licence.
+    if (e.get('assetOrigin') in (None,'unknown','independent_capture')
+            and a.get('directImageReviewed') is True
+            and re.fullmatch(r'[a-f0-9]{64}',str(a.get('sha256') or ''))
+            and a.get('variantVerified') is True
+            and a.get('singleProductVerified') is True
+            and a.get('advertisingTextFreeVerified') is True
+            and isinstance(a.get('visualEvidence'),str) and a['visualEvidence'].strip()
+            and a.get('reviewedAt')):
+        return 'registered_source_reuse_unconfirmed'
     return None
 
 def independently_permitted_source(p,a,policy,known_assets=None):
@@ -186,6 +199,7 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, know
     reasons={}
     ready=[]
     source_review={}
+    four_checks={}
     known_assets=set(known_assets or ()) | scoped_restricted_assets(rows,candidates,approvals,policy)
     # Diagnose every collected candidate, including those with no review record yet.
     review_ids={k for k,v in candidates.items() if v.get('status')=='review_required'}
@@ -242,12 +256,24 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, know
         # identity remains bound to the review; no product records are changed.
         # Preserve good images; allow exact-source visual defect or broken-source repair.
         if p and (p.get('image') or photos.get(key)) and not repair_needed(p,photos,bundled,c): bad.append('existing_photo_preserved')
+        # The four user-facing questions summarize actual evidence, not guesses.
+        # Operational/source safeguards remain separately visible so a technical
+        # pass is never mistaken for a permission grant or a publication.
+        groups={
+            'sameProduct': {'identity_changed','visual_identity_unverified','variantVerified_missing','approval_evidence_missing','binary_identity_unverified','duplicate_image'},
+            'identifiable': {'visual_identity_unverified','singleProductVerified_missing','visualEvidence_missing','reviewedAt_missing','approval_evidence_missing','binary_identity_unverified'},
+            'cleanProductImage': {'visual_identity_unverified','singleProductVerified_missing','advertising_text_unverified_or_present','approval_evidence_missing'},
+            'loadsNormally': {'invalid_image','binary_identity_unverified','binaryHashVerified_missing','browser_unverified'},
+        }
+        checks={name:not bool(set(bad)&group) for name,group in groups.items()}
+        four_checks[key]={'checks':checks,'technicalPass':all(checks.values()),'sourceDisposition':disposition,
+                          'otherBlocks':[reason for reason in bad if not any(reason in group for group in groups.values())]}
         if bad:
             reasons[key]=bad
         else:
             result[key]=image
             ready.append(key)
-    return result, {'ready':ready,'readyCount':len(ready),'candidateCount':sum(v.get('status')=='review_required' for v in candidates.values()),'approvalCount':len(approvals),'holds':reasons,'sourceRightsDisposition':source_review,'sourceRightsCounts':dict(Counter(source_review.values())),'publicationPerformed':False,'reuseUnconfirmedReady':[k for k in ready if approvals[k].get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not approvals[k].get('rightsEvidence')]}
+    return result, {'ready':ready,'readyCount':len(ready),'candidateCount':sum(v.get('status')=='review_required' for v in candidates.values()),'approvalCount':len(approvals),'holds':reasons,'sourceRightsDisposition':source_review,'sourceRightsCounts':dict(Counter(source_review.values())),'fourChecks':four_checks,'fourCheckPassCount':sum(x['technicalPass'] for x in four_checks.values()),'publicationPerformed':False,'reuseUnconfirmedReady':[k for k in ready if approvals[k].get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not approvals[k].get('rightsEvidence')]}
 
 if __name__=='__main__':
     a=argparse.ArgumentParser()
