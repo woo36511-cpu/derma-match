@@ -49,8 +49,9 @@ test.each([
     sourceUrl: "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=1&product_no=152"
   }
 ])("connects the reviewed domestic COSNORI formula without changing recommendation eligibility: $id", expected => {
-  const product = getRoutineLookupProduct(expected.id);
-  expect(readOfficialFormula(null, product)).toMatchObject(expected);
+  const { id, ...formula } = expected;
+  const product = getRoutineLookupProduct(id);
+  expect(readOfficialFormula(null, product)).toMatchObject(formula);
 });
 
 test.each(["lookup:cosnori:339", "lookup:cosnori:569", "listed:e1b7a04168e5bf1c686428b9"])(
