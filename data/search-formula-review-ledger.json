@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:52:00.000Z",
+  "updatedAt": "2026-12-21T02:47:22.000Z",
   "catalogCommit": "fc92e17ef4047bd2a58d9bad4dadb538ef0c6b30",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:4ff3d86885951aea7849cd0d",
@@ -46215,8 +46215,8 @@
   },
   "catalogCountCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
   "lastBatch": {
-    "checkedAt": "2026-12-21T01:52:00.000Z",
-    "catalogCommit": "fc92e17ef4047bd2a58d9bad4dadb538ef0c6b30",
+    "checkedAt": "2026-12-21T02:47:22.000Z",
+    "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
     "lookupIds": [
       "listed:5f437015b5176092f9cd05f0",
       "listed:2b74172f45bac1e023875d31",
@@ -46235,14 +46235,15 @@
       "listed:7dc0cac04711c06231fd0f74"
     ],
     "newlyMergedFormulaIds": [
-      "listed:7dc0cac04711c06231fd0f74"
+      "listed:2b74172f45bac1e023875d31",
+      "listed:4ff3d86885951aea7849cd0d"
     ],
     "nextLookupIds": [
       "listed:a86557dc3aec24ddc7934def",
       "listed:cb28c2b70f5b20334be2c564",
       "listed:c9c67c4b51c6fea7777dc2c8"
     ],
-    "mergeStatus": "pr_1157_merged_pr_1163_fresh_ci_in_progress",
+    "mergeStatus": "pr_1163_merged_two_formulas",
     "validation": [
       {
         "checkedAt": "2026-12-21T01:52:00.000Z",
@@ -46270,66 +46271,40 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-21T01:52:00.000Z",
+        "checkedAt": "2026-12-21T02:47:22.000Z",
         "pr": 1163,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1163",
-        "head": "80f786af076f75528de0c0e15ece561c2f8a04e0",
+        "head": "91cf534190b45181a97a3a77d76d056e5ace0f43",
         "lookupIds": [
           "listed:2b74172f45bac1e023875d31",
           "listed:4ff3d86885951aea7849cd0d"
         ],
-        "status": "fresh_ci_in_progress",
-        "workflowRuns": [
-          {
-            "id": 50710060569,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50710060570,
-            "name": "Serial evidence three batches verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50710060552,
-            "name": "Serial Manyo evidence verification",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50710060713,
-            "name": "Formula publication replay (read only)",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50710060535,
-            "name": "Serial Bioderma evidence verification",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 50710060534,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50710060568,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 50710060524,
-            "name": "Qualification evidence dry run",
-            "status": "in_progress",
-            "conclusion": null
-          }
+        "status": "merged",
+        "productionDeploymentRequested": false,
+        "mergeCommit": "74479627672d897c92a17050540bef7510d43cf2",
+        "successfulWorkflowRuns": [
+          50711468640,
+          50711468524,
+          50711468556,
+          50711468521,
+          50711468544,
+          50711468532,
+          50711468547,
+          50711468557
         ],
-        "productionDeploymentRequested": false
+        "readOnlyReplayRunId": 50711468557,
+        "regressionRunId": 50711468547,
+        "mergeGuard": {
+          "statuses": [
+            "in_progress",
+            "queued",
+            "waiting",
+            "requested",
+            "pending"
+          ],
+          "result": "no_active_six_hour_catalog_publication"
+        },
+        "handedOffToRegisteredBrandAutomation": true
       }
     ],
     "counts": {
@@ -46337,9 +46312,9 @@
       "newHolds": 1,
       "reused": 0,
       "reconciledPriorMerge": 1,
-      "merged": 1,
-      "pendingInMain": 8156,
-      "pendingCountBasis": "최신 main 검색 8765건 - 활성 전성분 609건"
+      "merged": 2,
+      "pendingInMain": 8160,
+      "pendingCountBasis": "직전 최신 검색 8765건 + 신규 검색 6건 - 활성 전성분 순증 2건"
     },
     "previousBatch": {
       "checkedAt": "2026-12-21T00:52:37.633Z",
