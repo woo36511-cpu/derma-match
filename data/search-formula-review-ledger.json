@@ -5,10 +5,10 @@
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:c5fbfbab9ee2b2819a452f7d",
   "nextLookupIds": [
-    "listed:eee545b9a66351e260ddbebf",
-    "listed:fad22ab25d8a04735ada360f",
-    "listed:c3384ecba4258a9df166917f",
-    "listed:2036a9fef7129d7fb5e1d588"
+    "listed:07742a4c60b82a9ba67738f3",
+    "listed:6865a3440d8298a42bad657d",
+    "listed:e13682272519d1248ebcafea",
+    "listed:0a9391af33fdf048e5452860"
   ],
   "deferredLookupIds": [
     {
@@ -1829,6 +1829,11 @@
         "https://kotiful.app/p/A000000251819",
         "https://themaric.kr/en/p/GA260641226/"
       ]
+    },
+    {
+      "id": "listed:1fbe61055cad85da410c49c5",
+      "reason": "판매 목록에 150ml 10개 묶음으로 표시. 국내 동일 본품 단품 및 버전 확인 후 해당 본품의 검수 기록 재사용 여부 대조.",
+      "evidenceUrl": "https://www.coupang.com/vp/products/8194916372"
     }
   ],
   "records": [
@@ -48684,10 +48689,10 @@
       "listed:c5fbfbab9ee2b2819a452f7d"
     ],
     "nextLookupIds": [
-      "listed:eee545b9a66351e260ddbebf",
-      "listed:fad22ab25d8a04735ada360f",
-      "listed:c3384ecba4258a9df166917f",
-      "listed:2036a9fef7129d7fb5e1d588"
+      "listed:07742a4c60b82a9ba67738f3",
+      "listed:6865a3440d8298a42bad657d",
+      "listed:e13682272519d1248ebcafea",
+      "listed:0a9391af33fdf048e5452860"
     ],
     "counts": {
       "newlyVerified": 4,
@@ -48721,6 +48726,16 @@
         "ingredientCount": 58,
         "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15065",
         "registeredInPinnedMain": true
+      },
+      {
+        "scope": "published_formula_schema_and_bridge",
+        "status": "passed",
+        "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+        "retainedPriorFormulaRecords": 555,
+        "retainedPriorSourceRecords": 266,
+        "validationRunId": 50838703038,
+        "readOnlyReplayRunId": 50838703111,
+        "workflowStatus": "in_progress_at_last_observation"
       }
     ],
     "previousBatch": {
@@ -61201,12 +61216,22 @@
   ],
   "nextBatchResearch": {
     "lookupIds": [
+      "listed:07742a4c60b82a9ba67738f3",
+      "listed:6865a3440d8298a42bad657d",
+      "listed:e13682272519d1248ebcafea",
+      "listed:0a9391af33fdf048e5452860",
+      "listed:c587c5617aee08e7202c0e68",
+      "listed:0f1a9e7a250d849ada080372",
+      "listed:2d1f8c45a44a9aea119fbd23",
+      "listed:669e0a165326ad49e99ff7e1"
+    ],
+    "status": "check_earlier_unreviewed_nature_republic_rows_before_advancing",
+    "resumeAfterLookupIds": [
       "listed:eee545b9a66351e260ddbebf",
       "listed:fad22ab25d8a04735ada360f",
       "listed:c3384ecba4258a9df166917f",
       "listed:2036a9fef7129d7fb5e1d588"
-    ],
-    "status": "continue_oldest_unreviewed_and_recheck_search_handoffs_after_merge"
+    ]
   },
   "listedCatalogSnapshot": {
     "catalogCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
