@@ -2,6 +2,7 @@ import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile } from "node:fs/promises";
+import { formulaHash } from "./formula-review-safety.mjs";
 import { officialListingImage, stores } from "./sync-official-routine-catalog.mjs";
 
 const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
@@ -59,7 +60,8 @@ for (const candidate of fresh.products) {
       review.volume === nextVolume && review.officialUrl === url.href &&
       Number.isFinite(Date.parse(formulaReport?.checkedAt)) && review.attemptedAt === formulaReport.checkedAt &&
       Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt) &&
-      Array.isArray(review.ingredients) && review.ingredients.length > 0;
+      Array.isArray(review.ingredients) && review.ingredients.length > 0 &&
+      formulaHash(review.ingredients) === formulaHash(saved.ingredients);
     if (!freshExact) continue;
   }
   if (old?.volume && candidate.volume && old.volume !== candidate.volume) {
