@@ -31757,5 +31757,72 @@
     "productionBlankCount": null,
     "productionVerification": "Public web reader could not open app; Vercel deployment metadata only; no separate deployment",
     "notes": "No repeated exact image visual review. New public search identified Olive Young product detail for Dermafactory EGF 30ml but source already in catalog; no new approval. Existing 130 preserved records not re-reviewed. All existing deployment and access guards retained."
+  },
+  "photoPublicationVerification20261222_0820": {
+    "checkedAt": "2026-12-22T08:20:00+09:00",
+    "collectionRun": 50921445076,
+    "collectionMain": "897754b6a0c05a45af09e4fa5fc1af478096ac3c",
+    "checkpointBlob": "0f1948c64cd288052ad51b6b23e97b3553eec754",
+    "checkpointCommit": "878f019fa5491f48273ad1f0b75104ad779645de",
+    "collectPersist": "success",
+    "effectiveRows": 8940,
+    "missingImageReference": 4017,
+    "linkedByReference": 4923,
+    "missingWithoutRegisteredSource": 3537,
+    "attempted": 0,
+    "newCandidates": 0,
+    "existingPhotoAuditCheckedThisRun": 20,
+    "sourceHealthyNotProductionRendering": 552,
+    "candidateCount": 465,
+    "readyCount": 3,
+    "twoCheckPassCount": 3,
+    "reviewQueueCount": 462,
+    "lanes": {
+      "permitted_source_alternative": 328,
+      "existing_photo_preserved": 130,
+      "reconcile_identity": 2,
+      "catalog_scope_review": 2
+    },
+    "readyIds": [
+      "listed:0f9c27636c7182580504ca37",
+      "listed:6ee9ce825d65b656530fa6",
+      "listed:aff11229bf1c9588151b51"
+    ],
+    "reuseBasis": "unverified",
+    "mainPhotoCount": 595,
+    "previouslyPublishedId": "listed:ef5e21fd986957ec9bd77006",
+    "fallbackPr": {
+      "number": 1199,
+      "head": "87644e060e6cbb1b94126fda5afbfc0974ecd615",
+      "checks": "5 completed success",
+      "mergedSha": "9c28f4c4365b9a9d4a91c2d1c16a6f7ac1cbd8fd"
+    },
+    "publicationRun": 50905525262,
+    "publicationOutcome": "success but skipped catalog write because slot already committed",
+    "publicationRecoveryRun": 50922337505,
+    "publicationRecoveryOutcome": "Current slot has an attempt or unknown state; no dispatch.",
+    "productionLatestReadySha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+    "productionDeployment": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+    "productionFullRenderCount": null,
+    "productionBlankCount": null,
+    "productionVerification": "Vercel alias metadata still points to previous release; public web reader could not load site, no live render verification; no separate deployment",
+    "records": {
+      "listed:43d4ba06a8c104805eee310d": {
+        "name": "디오디너리 만델릭 애시드 10% + HA",
+        "status": "existing reference retained; new terms version checked",
+        "referencePage": "https://theordinary.com/en-kr/mandelic-acid-10-ha-exfoliator-100429.html",
+        "retailerPage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000141306",
+        "rightsPolicy": "https://www.oliveyoung.co.kr/store/company/terms.do",
+        "rightsStatus": "explicit commercial reuse restriction, v5.0 effective 2026-12-21 article 29(2); restriction also present in preceding v4.1",
+        "imageUrlsAlreadyRecorded": [
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014130602ko.jpg?l=ko",
+          "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014130603ko.jpg?l=ko"
+        ],
+        "visualStatus": "unverified; web reader access failed",
+        "publicationAllowed": false,
+        "nextAction": "Do not repeat same failed reader path; seek distinct permitted asset."
+      }
+    },
+    "notes": "No new photo approval or independent deployment. Previous healthy IDs excluded. Current 3 proposals are full collection dry-run results, not production publication. Existing merged #1191/#1192 remain unchanged."
   }
 }
