@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T17:48:59.000Z",
-  "baseCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+  "updatedAt": "2026-12-21T18:53:19.000Z",
+  "baseCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,13 +2386,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "토리든",
+  "nextBrandKey": "톤28",
   "counts": {
     "queue": 476,
-    "brandsChecked": 394,
+    "brandsChecked": 397,
     "brandsFullyCovered": 36,
-    "newCandidates": 478,
-    "pendingPublication": 323
+    "newCandidates": 485,
+    "pendingPublication": 328
   },
   "brands": {
     "스콧해미쉬": {
@@ -2811,18 +2811,22 @@
         "checkedAt": "2026-12-07T18:49:11Z"
       },
       "latestFaceCareRecheck": {
-        "checkedAt": "2026-12-21T09:49:52Z",
-        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "checkedAt": "2026-12-21T18:53:19.000Z",
+        "sourceUrl": "https://bioturm.co.kr/category/face-care/119/",
+        "pagesChecked": [
+          1
+        ],
         "lastPage": 1,
         "listed": 5,
-        "matchedExistingIds": [
+        "existingIds": [
           "lookup:bioturm:950",
           "lookup:bioturm:951",
+          "lookup:bioturm:957",
           "listed:d32e6c6c75899def33124d8c",
-          "listed:26a417f7e89af509fb469061",
-          "lookup:bioturm:957"
+          "listed:26a417f7e89af509fb469061"
         ],
-        "newCandidates": 0
+        "newCandidates": 0,
+        "unconfirmed": "독립 국내 판매처 브랜드관 전수 범위"
       },
       "latestSourceRecheck": {
         "checkedAt": "2026-12-08T18:51:59.487Z",
@@ -41608,6 +41612,11 @@
         "listed": 7,
         "newCandidates": 0,
         "observation": "기존 스킨케어 7행과 일치. 무신사 30ml 정규 단독 판매를 입증할 독립 공식 공개 상세 미확인."
+      },
+      "latestPublicScopeRecheck": {
+        "checkedAt": "2026-12-21T18:53:19.000Z",
+        "url": "https://minic.store/product/list.html?cate_no=60",
+        "scope": "공식 스킨케어 공개 목록. 200mL 진정 원 스텝과 150mL 모공 클렌저 확인. 30mL 별도 정규 본품 미확인. 기존 무신사 403 경로 재요청 없음."
       }
     },
     "미샤": {
@@ -41936,6 +41945,11 @@
           "https://www.ssg.com/disp/brandShop.ssg?brandId=2000013723",
           "https://www.ssg.com/item/itemView.ssg?itemId=1000058398786"
         ]
+      },
+      "latestPublicScopeRecheck": {
+        "checkedAt": "2026-12-21T18:53:19.000Z",
+        "url": "https://www.ssg.com/disp/brandShop.ssg?brandId=2000013723",
+        "scope": "공개 조회 도구로 브랜드관 대조. 전체 국내 얼굴용 단품 범위와 상세 미확인. 기존 후보 유지."
       }
     },
     "미프": {
@@ -82794,7 +82808,13 @@
           "imageSource": "https://www.theralogic.co.kr/product/%EB%A7%88%EB%8D%B0%EC%85%80-%EB%8D%94%EB%A7%88-%EB%A6%AC%ED%8E%98%EC%96%B4-b5-%EB%B2%84%EB%B8%94%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/143/category/95/display/1/",
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
           "formulaReviewStatus": "queued_for_independent_review",
-          "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2"
+          "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+          "production": {
+            "status": "verified",
+            "commit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+            "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+            "verifiedAt": "2026-12-21T18:53:19.000Z"
+          }
         },
         {
           "name": "테라로직 펜타마이드 리얼 브라이트닝 10C 클렌징폼",
@@ -82840,7 +82860,13 @@
           "imageSource": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
           "formulaReviewStatus": "queued_for_independent_review",
-          "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2"
+          "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+          "production": {
+            "status": "verified",
+            "commit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+            "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+            "verifiedAt": "2026-12-21T18:53:19.000Z"
+          }
         },
         {
           "name": "테라로직 피토세라 프로 안티옥시던트 10X 토너",
@@ -82934,13 +82960,14 @@
           "checkedAt": "2026-12-21T17:48:59.000Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "purchase_control_present_stock_unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "pr": 1186,
           "head": "2cfd2f25adfb3c2f12b8ea1019b9438d6559774b",
           "representativeImageUrl": "https://d384glw2wph2ce.cloudfront.net/green-tea-moisturizing-cream-thumb-00-06.webp",
           "imageSource": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
-          "formulaReviewStatus": "awaiting_search_merge"
+          "formulaReviewStatus": "search_merged_pending_formula_review",
+          "mergeCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129"
         },
         {
           "id": "listed:d5f4582fb7a454fd9419efb3",
@@ -82956,13 +82983,14 @@
           "checkedAt": "2026-12-21T17:48:59.000Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "purchase_control_present_stock_unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "pr": 1186,
           "head": "2cfd2f25adfb3c2f12b8ea1019b9438d6559774b",
           "representativeImageUrl": "https://d384glw2wph2ce.cloudfront.net/IMG1775xlB540459035.webp",
           "imageSource": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
-          "formulaReviewStatus": "awaiting_search_merge"
+          "formulaReviewStatus": "search_merged_pending_formula_review",
+          "mergeCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129"
         }
       ]
     },
@@ -83018,10 +83046,406 @@
         "올리브영 브랜드관의 전수 범위 및 별도 공개 사이트맵 미확인."
       ],
       "candidates": []
+    },
+    "토리든": {
+      "brand": "토리든",
+      "aliases": [
+        "Torriden"
+      ],
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=005",
+          "scope": "공식 전체상품 유형",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_number_observed"
+        },
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=001",
+          "scope": "공식 전제품 판매 목록 공개 범위",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "listed_range_checked_end_unconfirmed"
+        },
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=005009",
+          "scope": "공식 세안제",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "first_public_page_checked"
+        },
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=005002",
+          "scope": "공식 토너·미스트",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "first_public_page_checked"
+        },
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=005003",
+          "scope": "공식 세럼·에센스",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "first_public_page_checked"
+        },
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=005004",
+          "scope": "공식 로션·크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "first_public_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002820",
+          "scope": "국내 판매처 브랜드관",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "public_first_page_checked"
+        },
+        {
+          "url": "https://www.torriden.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_document_unavailable"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 005009와 전체의 클렌징 폼·밀크·워터·오일·시카 젤과 팩을 기존 공식 및 검색 ID와 대조. 증정 행사 제외. 밸런스풀 팩 120g 대 기존 판매처 제목 120ml는 단위 불일치로 별도 검토.",
+        "toner": "공식 005002에서 다이브인 300mL, 솔리드인 200mL, 시카 및 비타C와 기존 ID 대조.",
+        "serum": "공식 005003에서 다이브인 50mL, 더메이징 NAD·레티노이드·PDRN, 밸런스풀, 비타C 대조.",
+        "moisturizer": "공식 005004에서 다이브인 인텐시브 튜브(2468), 기존 80mL 크림·100mL 수딩, 밸런스풀 및 솔리드인 확인."
+      },
+      "unconfirmed": [
+        "공식 카테고리별 실제 끝 페이지 및 올리브영 전체 수록 범위",
+        "밸런스풀 팩 120g 및 120ml의 판매 옵션 동일성. 기존 제품 ID를 별도 신규로 세지 않음."
+      ],
+      "candidates": []
+    },
+    "토코보": {
+      "brand": "토코보",
+      "aliases": [
+        "TOCOBO"
+      ],
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://tocobo.co.kr/category/all-product/24",
+          "scope": "공식 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://tocobo.co.kr/category/cleansing/47/",
+          "scope": "공식 세안",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://tocobo.co.kr/category/skincare/50/",
+          "scope": "공식 토너·세럼·크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://tocobo.co.kr/product/list.html?cate_no=43",
+          "scope": "수집기 지정 공개 경로",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_document_unavailable"
+        },
+        {
+          "url": "https://tocobo.co.kr/product/list.html?cate_no=61",
+          "scope": "수집기 지정 공개 경로",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_document_unavailable"
+        },
+        {
+          "url": "https://tocobo.co.kr/product/list.html?cate_no=64",
+          "scope": "수집기 지정 공개 경로",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_document_unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A006331",
+          "scope": "국내 판매처 브랜드관 공개 표기",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "public_brand_index_partial"
+        },
+        {
+          "url": "https://tocobo.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_document_unavailable"
+        }
+      ],
+      "categories": {
+        "cleanser": "5개 표시 행 중 세트·미니 제외. 폼 28·오일 67 유지, 파우더 85 신규.",
+        "toner": "16·36·80·84 기존 ID 확인. 미니 듀오 제외.",
+        "serum": "17·83 기존 ID 확인.",
+        "moisturizer": "18·81 기존 ID 확인, 눈가 전용 51은 기존 범위 제외."
+      },
+      "unconfirmed": [
+        "국내 판매처 브랜드관 전체와 수집기 구 경로 43·61·64의 현재 응답 범위."
+      ],
+      "candidates": [
+        {
+          "id": "listed:98d83bcf0b767ec7de39a2ab",
+          "name": "토코보 시카 카밍 파우더 워시",
+          "brand": "토코보",
+          "brandAlias": "TOCOBO",
+          "category": "cleanser",
+          "volume": "50g",
+          "sourceProductId": "85",
+          "listingUrl": "https://tocobo.co.kr/product/detail.html?cate_no=47&display_group=1&product_no=85",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://tocobo.co.kr/web/product/big/202406/3321d75716df8f8ef0aef1854b9b797d.png",
+          "imageSource": "https://tocobo.co.kr/product/detail.html?cate_no=47&display_group=1&product_no=85"
+        }
+      ]
+    },
+    "톡스앤필": {
+      "brand": "톡스앤필",
+      "aliases": [
+        "TOXNFILL",
+        "톡스앤필 코스메틱"
+      ],
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "status": "partial",
+      "sources": [
+        {
+          "url": "https://www.toxnfillcosmetic.com/category/products/66/",
+          "scope": "공식 전체 카탈로그 첫 화면",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "load_more_end_unconfirmed"
+        },
+        {
+          "url": "https://www.toxnfillcosmetic.com/category/all/62/",
+          "scope": "공식 ALL 첫 화면",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "load_more_end_unconfirmed"
+        },
+        {
+          "url": "https://www.toxnfillcosmetic.com/category/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84/63/",
+          "scope": "공식 톡스앤필 단독 브랜드관",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "public_first_page_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A012432",
+          "scope": "올리브영 브랜드관",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "public_brand_index_partial"
+        },
+        {
+          "url": "https://www.toxnfillcosmetic.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_document_unavailable"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 105·106 국내 단일 본품 상세 확인. 식별된 이름·유형·상품번호로 접수. 용량 확인 대기.",
+        "toner": "33 토너패드 130g.",
+        "serum": "30 히알루론 부스팅 앰플 신규. 31 판테놀 세럼의 기존 검색 ID 유지.",
+        "moisturizer": "32 코어크림 50mL와 35 판테놀 밤 30mL 신규. 얼굴 보습밤 30mL는 공식몰과 국내 판매처 분류로 확인."
+      },
+      "unconfirmed": [
+        "공식 전체 더보기와 올리브영의 끝 범위",
+        "105·106의 공개 본문 용량 미표기. 별도 상품번호와 본품 이미지로 식별. 실제 판매처 재고 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:3d450f10c0addd8c99705a4b",
+          "name": "톡스앤필 더마 프레쉬 캐모마일 젤 클렌저",
+          "brand": "톡스앤필",
+          "brandAlias": "TOXNFILL",
+          "category": "cleanser",
+          "sourceProductId": "106",
+          "listingUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/106/category/66/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "conflicting_purchase_and_sold_out_controls_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20261204/56a6747fc0f3bb82c49db206cfe32baa.jpg",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/106/category/66/display/1/"
+        },
+        {
+          "id": "listed:06495d5f94a19c881a1d9698",
+          "name": "톡스앤필 더마모이스춰 토닝 밀크 클렌저",
+          "brand": "톡스앤필",
+          "brandAlias": "TOXNFILL",
+          "category": "cleanser",
+          "sourceProductId": "105",
+          "listingUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0-%ED%86%A0%EB%8B%9D-%EB%B0%80%ED%81%AC-%ED%81%B4%EB%A0%8C%EC%A0%80/105/category/66/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "conflicting_purchase_and_sold_out_controls_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20261204/530839c382a74498a52d451228fcb505.jpg",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0-%ED%86%A0%EB%8B%9D-%EB%B0%80%ED%81%AC-%ED%81%B4%EB%A0%8C%EC%A0%80/105/category/66/display/1/"
+        },
+        {
+          "id": "listed:b1cbe5ce192806111a02bd23",
+          "name": "톡스앤필 아쿠아 세라마이드 토너패드",
+          "brand": "톡스앤필",
+          "brandAlias": "TOXNFILL",
+          "category": "toner",
+          "volume": "130g",
+          "sourceProductId": "33",
+          "listingUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%95%84%EC%BF%A0%EC%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-130g/33/category/63/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20260610/f4b17bb4e126b4a5c7b0e5233ac22012.jpg",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%95%84%EC%BF%A0%EC%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-130g/33/category/63/display/1/"
+        },
+        {
+          "id": "listed:3ffbce0abd83aeb49e1d24e2",
+          "name": "톡스앤필 히알루론 부스팅 앰플",
+          "brand": "톡스앤필",
+          "brandAlias": "TOXNFILL",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "30",
+          "listingUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0-%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%95%B0%ED%94%8C-30ml/30/category/63/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20250417/b5a1af6b2e7d7b4f590bb8eea5c549d3.png",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0-%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%95%B0%ED%94%8C-30ml/30/category/63/display/1/"
+        },
+        {
+          "id": "listed:adc07a69add260520747bb84",
+          "name": "톡스앤필 세라마이드 코어크림",
+          "brand": "톡스앤필",
+          "brandAlias": "TOXNFILL",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "32",
+          "listingUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%BD%94%EC%96%B4%ED%81%AC%EB%A6%BC-50ml/32/category/63/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20250417/f64bf83b65bd8017852dfc222ad93372.png",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%BD%94%EC%96%B4%ED%81%AC%EB%A6%BC-50ml/32/category/63/display/1/"
+        },
+        {
+          "id": "listed:1488ae086a8217d431e5522c",
+          "name": "톡스앤필 판테놀 밤",
+          "brand": "톡스앤필",
+          "brandAlias": "TOXNFILL",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceProductId": "35",
+          "listingUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%8C%90%ED%85%8C%EB%86%80-%EB%B0%A4-30ml/35/category/63/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T18:53:19.000Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1189,
+          "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
+          "representativeImageUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20250417/3735847489e36377ca177c4db2199598.png",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%8C%90%ED%85%8C%EB%86%80-%EB%B0%A4-30ml/35/category/63/display/1/",
+          "classificationEvidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000610626008",
+          "classificationEvidence": "국내 판매처 고시의 사용부위 얼굴, 보습 제형 밤, 30mL. 공식 단품 ID 35를 채택. 15mL 별도 제품과 합치지 않음."
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-21T17:48:59.000Z",
+    "checkedAt": "2026-12-21T18:53:19.000Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-21T06:47:04.000Z",
       "requestedAt": "2026-12-21T06:43:09.474Z",
@@ -83048,89 +83472,29 @@
       "allProductsVerified": false
     },
     "latestBrandCycleDeployment": {
-      "request": {
-        "checkedAt": "2026-12-21T06:47:04.000Z",
-        "requestedAt": "2026-12-21T06:43:09.474Z",
-        "createdAt": "2026-12-21T06:43:09.474Z",
-        "readyAt": "2026-12-21T06:43:48.610Z",
-        "target": "production",
-        "sha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-        "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-        "alias": "dearsince.vercel.app",
-        "aliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-        "aliasCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-        "previousAliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
-        "previousReadySha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-        "readyState": "READY",
-        "slotStartedAt": "2026-12-21T01:15:00.000Z",
-        "mainWorkflowRunId": 50737783179,
-        "mainWorkflowConclusion": "success",
-        "latestObservedMain": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
-        "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
-        "requestCreated": true,
-        "deploymentRequestedThisRound": true,
-        "status": "ready_alias_and_representative_ui_verified",
-        "productionSearchVerifiedThisRun": 5,
-        "allProductsVerified": false
-      },
-      "verification": {
-        "verifiedAt": "2026-12-21T06:47:04.000Z",
-        "commit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-        "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-        "domain": "dearsince.vercel.app",
-        "samples": [
-          {
-            "id": "listed:ebc2d7241802a4028a81957d",
-            "name": "코스톡 비건 텐션 업 클렌징 폼",
-            "volume": "120ml",
-            "category": "cleanser",
-            "observed": "운영 검색 결과, 판매처 링크 및 내 루틴에 담기 표시"
-          },
-          {
-            "id": "listed:f32c3baaafda5470b9ead064",
-            "name": "코스톡 톡톡 딥클렌징 폼",
-            "volume": "50ml",
-            "category": "cleanser",
-            "observed": "운영 검색 결과, 판매처 링크 및 내 루틴에 담기 표시"
-          },
-          {
-            "id": "listed:2c9304e85ca641ffb7ea6cf4",
-            "name": "코스톡 톡톡 딥클렌징 폼",
-            "volume": "250ml",
-            "category": "cleanser",
-            "observed": "운영 검색 결과, 판매처 링크 및 내 루틴에 담기 표시"
-          },
-          {
-            "id": "listed:5f5365871c89e224ec7d7816",
-            "name": "코스톡 타임리스 테카 드롭 크림",
-            "volume": "50ml",
-            "category": "moisturizer",
-            "observed": "운영 검색 결과, 판매처 링크 및 내 루틴에 담기 표시"
-          },
-          {
-            "id": "listed:a1e117248fc886cc76f16fe2",
-            "name": "코스톡 타임리스 테카 드롭 앰플",
-            "volume": "50ml",
-            "category": "serum",
-            "observed": "운영 검색 결과, 판매처 링크 및 내 루틴에 담기 표시"
-          }
-        ],
-        "formulaSamples": [
-          {
-            "id": "listed:c9c67c4b51c6fea7777dc2c8",
-            "name": "케어존 리큐어 노르데나우 시카 토너",
-            "observed": "국내 전성분 확인됨과 내 루틴에 담기 표시"
-          }
-        ],
-        "photoSamples": [
-          {
-            "id": "listed:8ba269da160e035c8b091079",
-            "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
-            "observed": "검색 결과에서 사진과 바닐라코 상세 출처 표시"
-          }
-        ],
-        "allProductsVerified": false
-      }
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "target": "production",
+      "sha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "readyState": "READY",
+      "createdAt": "2026-12-21T18:46:44.184Z",
+      "requestedAt": "2026-12-21T18:46:44.184Z",
+      "readyAt": "2026-12-21T18:47:29.995Z",
+      "slotStartedAt": "2026-12-21T13:15:00.000Z",
+      "previousAliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "previousReadySha": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "mainWorkflowRunId": 50861201626,
+      "mainWorkflowConclusion": "success",
+      "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false,
+      "reason": "배포 판단 시 최신 main의 검사가 진행 중이어서 당시 최신 전체 CI 성공 main SHA를 선택. 토니모리 #1186은 배포 요청 이후 병합."
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
@@ -83156,8 +83520,8 @@
       "listed:992d7c72c6aaf24e45707031",
       "listed:894de3b3bb32b8e37fda1174"
     ],
-    "latestReadyProductionCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
-    "latestReadyProductionAt": "2026-12-21T12:44:19.893Z",
+    "latestReadyProductionCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+    "latestReadyProductionAt": "2026-12-21T18:47:29.995Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -83171,7 +83535,7 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+    "productionCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
     "productionVerifiedAt": "2026-12-21T06:47:04.000Z",
     "productionDomain": "dearsince.vercel.app",
     "productionCatalogCount": 8875,
@@ -83192,8 +83556,33 @@
       "listed:e2466f5caec94654f89b46ac"
     ],
     "productionLedgerRowsMarked": 114,
-    "productionDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+    "productionDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
     "latestProductionRequest": {
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "target": "production",
+      "sha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "readyState": "READY",
+      "createdAt": "2026-12-21T18:46:44.184Z",
+      "requestedAt": "2026-12-21T18:46:44.184Z",
+      "readyAt": "2026-12-21T18:47:29.995Z",
+      "slotStartedAt": "2026-12-21T13:15:00.000Z",
+      "previousAliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "previousReadySha": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "mainWorkflowRunId": 50861201626,
+      "mainWorkflowConclusion": "success",
+      "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false,
+      "reason": "배포 판단 시 최신 main의 검사가 진행 중이어서 당시 최신 전체 CI 성공 main SHA를 선택. 토니모리 #1186은 배포 요청 이후 병합."
+    },
+    "previousProductionRequest": {
       "checkedAt": "2026-12-21T12:48:12Z",
       "target": "production",
       "sha": "eab444d05ed6965aebcf19974035143e2b23f271",
@@ -83217,29 +83606,11 @@
       "productionSearchVerifiedThisRun": 3,
       "allProductsVerified": false
     },
-    "previousProductionRequest": {
-      "checkedAt": "2026-12-20T18:51:34.000Z",
-      "reason": "current_slot_already_used_and_minimum_six_hour_interval_not_reached",
-      "aliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-      "aliasCommit": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
-      "readyState": "READY",
-      "lastRequestAt": "2026-12-20T17:45:40.092Z",
-      "nextProductionEligibleAt": "2026-12-20T23:45:40.092Z",
-      "latestMain": "9b0063507b1064c27f214b8424e2715156c54dcd",
-      "mainValidationRunId": 50663005837,
-      "mainValidationConclusion": null,
-      "deploymentRequestedThisRound": false,
-      "requestedAt": "2026-12-20T17:45:40.092Z",
-      "sha": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
-      "deploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-      "status": "ready_alias_and_representative_ui_verified",
-      "productionSearchVerifiedThisRun": 2
-    },
-    "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
+    "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-    "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
-    "aliasCheckedAt": "2026-12-21T12:48:12Z",
+    "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+    "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+    "aliasCheckedAt": "2026-12-21T18:53:19.000Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -83728,7 +84099,7 @@
     ],
     "latestFailedProductionRequest": null,
     "lastProductionRequestCheckAt": "2026-12-17T04:45:13.977Z",
-    "productionSearchVerifiedThisRun": 3,
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
@@ -83850,14 +84221,29 @@
     "newPrValidationRunId": 48635653554,
     "newPrMergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "latestObservedProductionRequest": {
-      "checkedAt": "2026-12-21T09:49:52Z",
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "target": "production",
+      "sha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
       "alias": "dearsince.vercel.app",
-      "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-      "commit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+      "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
       "readyState": "READY",
-      "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
-      "requestCreatedThisRound": false,
-      "reason": "minimum_six_hour_interval_not_elapsed"
+      "createdAt": "2026-12-21T18:46:44.184Z",
+      "requestedAt": "2026-12-21T18:46:44.184Z",
+      "readyAt": "2026-12-21T18:47:29.995Z",
+      "slotStartedAt": "2026-12-21T13:15:00.000Z",
+      "previousAliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "previousReadySha": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "mainWorkflowRunId": 50861201626,
+      "mainWorkflowConclusion": "success",
+      "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false,
+      "reason": "배포 판단 시 최신 main의 검사가 진행 중이어서 당시 최신 전체 CI 성공 main SHA를 선택. 토니모리 #1186은 배포 요청 이후 병합."
     },
     "latestProductionDisplayRegression": {
       "observedAt": "2026-12-06T16:59:26Z",
@@ -83951,54 +84337,31 @@
       ]
     },
     "latestProductionUiVerification": {
-      "verifiedAt": "2026-12-21T12:48:12Z",
-      "commit": "eab444d05ed6965aebcf19974035143e2b23f271",
-      "deploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "verifiedAt": "2026-12-21T18:53:19.000Z",
+      "commit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
       "domain": "dearsince.vercel.app",
-      "productionCatalogCount": 8892,
       "samples": [
         {
-          "id": "listed:2d9e6ae558a2838baac9a014",
-          "name": "클랍 클린&액티브 클렌징 로션",
+          "id": "listed:f92be308990d0679829b53cb",
+          "name": "테라로직 히알시카 토탈 모이스처 10D 토너",
+          "category": "toner",
+          "volume": "500ml",
+          "observed": "운영 토너 검색 카드·전성분 검수 전·내 루틴에 담기 표시"
+        },
+        {
+          "id": "listed:3822c14d018dea06fb52b891",
+          "name": "테라로직 마데셀 더마 리페어 B5 버블폼 클렌저",
           "category": "cleanser",
-          "volume": "250ml",
-          "observed": "운영 검색 카드·판매처 링크·내 루틴에 담기 표시"
-        },
-        {
-          "id": "listed:5b6ec1f79a0bfefcede8c27c",
-          "name": "클랍 A 클래식 리바이탈 세럼",
-          "category": "serum",
-          "volume": "30ml",
-          "observed": "운영 검색 카드·판매처 링크·내 루틴에 담기 표시"
-        },
-        {
-          "id": "listed:3367a49912f1ef037fc9fbf8",
-          "name": "클랍 A 클래식 크림",
-          "category": "moisturizer",
-          "volume": "50ml",
-          "observed": "운영 검색 카드·판매처 링크·내 루틴에 담기 표시"
+          "volume": "150ml",
+          "observed": "운영 세안제 검색 카드·전성분 검수 전·내 루틴에 담기 표시"
         }
       ],
       "formulaDisplaySamples": [
         {
-          "id": "listed:a7eccbdfa01f03e20e999939",
-          "name": "가쉬 타겟티드 브라이트닝 겔 미스트 100ml",
+          "id": "listed:26dcabf5db4dd8d196f5c1a5",
+          "name": "네이처리퍼블릭 루트 베리어 리페어 세럼 50ml",
           "observed": "국내 전성분 확인됨"
-        },
-        {
-          "id": "listed:bb8d9400c79206fea832f594",
-          "name": "가쉬 타겟티드 블레미쉬 겔 미스트 100ml",
-          "observed": "국내 전성분 확인됨"
-        }
-      ],
-      "photoSamples": [
-        {
-          "id": "listed:8ba269da160e035c8b091079",
-          "observed": "이미지와 바닐라코 공식 상세 출처 표시"
-        },
-        {
-          "id": "listed:ccf042dab47cc72cc3ae0c20",
-          "observed": "이미지와 바닐라코 공식 상세 출처 표시"
         }
       ],
       "allProductsVerified": false
@@ -84371,14 +84734,13 @@
     "previousOverconservativeNextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
     "latestProductionRequestStatus": "ready_alias_and_representative_ui_verified",
     "latestProductionSearchSpotCheck": {
-      "id": "listed:041164faea168777a10b9952",
-      "name": "에스테덤 셀룰러 컨센트레이트 세럼",
-      "volume": "30ml",
-      "category": "serum",
-      "commit": "766d1f8f4cadba0acfc58781bcde93afb50e7fb3",
-      "deploymentId": "dpl_23WNgzgL1FQwpLvJVXFp2hQWoeiS",
-      "verifiedAt": "2026-12-14T22:47:28Z",
-      "observed": "검색 결과에 세럼·앰플·에센스 30ml, 전성분 검수 전 및 내 루틴에 담기 버튼"
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "commit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "ids": [
+        "listed:f92be308990d0679829b53cb",
+        "listed:3822c14d018dea06fb52b891"
+      ]
     },
     "searchRegistrationUpcoming": {
       "pr": 1158,
@@ -84396,7 +84758,7 @@
       ]
     },
     "readyState": "READY",
-    "latestMain": "eab444d05ed6965aebcf19974035143e2b23f271",
+    "latestMain": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
     "requestCreated": true,
     "reason": "production_ready_and_alias_verified",
     "photoPublicationHandoff": {
@@ -84912,22 +85274,29 @@
       "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
     },
     "latestObservedProductionGate": {
-      "checkedAt": "2026-12-21T14:49:58.518Z",
-      "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-      "eligibleMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-      "mainWorkflowRunId": 50820334822,
-      "mainWorkflowConclusion": "success",
-      "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-      "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "target": "production",
+      "sha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-21T12:43:39.413Z",
-      "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
+      "createdAt": "2026-12-21T18:46:44.184Z",
+      "requestedAt": "2026-12-21T18:46:44.184Z",
+      "readyAt": "2026-12-21T18:47:29.995Z",
       "slotStartedAt": "2026-12-21T13:15:00.000Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "status": "deferred_minimum_six_hour_interval",
-      "deploymentRequestedThisRound": false,
-      "reason": "직전 운영 요청 21:43:39 KST. 현재 22:15 구간의 요청은 12월 22일 03:43:39 KST 이후에 두 배포 조건을 다시 확인."
+      "previousAliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "previousReadySha": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "mainWorkflowRunId": 50861201626,
+      "mainWorkflowConclusion": "success",
+      "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false,
+      "reason": "배포 판단 시 최신 main의 검사가 진행 중이어서 당시 최신 전체 CI 성공 main SHA를 선택. 토니모리 #1186은 배포 요청 이후 병합."
     },
     "brandSearchEvidenceHandoffKeenoniks": {
       "checkedAt": "2026-12-21T14:49:58.518Z",
@@ -85084,6 +85453,121 @@
           "photoStatus": "official_source_reference_pending_independent_photo_review"
         }
       ]
+    },
+    "brandSearchEvidenceHandoffTonymoly": {
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "searchPr": 1186,
+      "mergeCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
+      "status": "merged_search_independent_photo_review_pending",
+      "products": [
+        {
+          "id": "listed:c961cc1dbbecdf627795aeef",
+          "name": "토니모리 그린티 수분 크림",
+          "brand": "토니모리",
+          "category": "moisturizer",
+          "sourceProductId": "TM20250917000151430",
+          "officialDetailUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+          "representativeImageCandidateUrl": "https://d384glw2wph2ce.cloudfront.net/green-tea-moisturizing-cream-thumb-00-06.webp",
+          "imageSource": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:d5f4582fb7a454fd9419efb3",
+          "name": "토니모리 세라마이드 모찌 토너",
+          "brand": "토니모리",
+          "category": "toner",
+          "sourceProductId": "TM20260407000152858",
+          "officialDetailUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+          "representativeImageCandidateUrl": "https://d384glw2wph2ce.cloudfront.net/IMG1775xlB540459035.webp",
+          "imageSource": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        }
+      ]
+    },
+    "brandSearchEvidenceHandoffTocoboToxnfill": {
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "searchPr": 1189,
+      "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
+      "status": "pending_search_merge_and_independent_photo_review",
+      "products": [
+        {
+          "id": "listed:98d83bcf0b767ec7de39a2ab",
+          "name": "토코보 시카 카밍 파우더 워시",
+          "brand": "토코보",
+          "category": "cleanser",
+          "sourceProductId": "85",
+          "officialDetailUrl": "https://tocobo.co.kr/product/detail.html?cate_no=47&display_group=1&product_no=85",
+          "representativeImageCandidateUrl": "https://tocobo.co.kr/web/product/big/202406/3321d75716df8f8ef0aef1854b9b797d.png",
+          "imageSource": "https://tocobo.co.kr/product/detail.html?cate_no=47&display_group=1&product_no=85",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:3d450f10c0addd8c99705a4b",
+          "name": "톡스앤필 더마 프레쉬 캐모마일 젤 클렌저",
+          "brand": "톡스앤필",
+          "category": "cleanser",
+          "sourceProductId": "106",
+          "officialDetailUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/106/category/66/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20261204/56a6747fc0f3bb82c49db206cfe32baa.jpg",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88-%ED%94%84%EB%A0%88%EC%89%AC-%EC%BA%90%EB%AA%A8%EB%A7%88%EC%9D%BC-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/106/category/66/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:06495d5f94a19c881a1d9698",
+          "name": "톡스앤필 더마모이스춰 토닝 밀크 클렌저",
+          "brand": "톡스앤필",
+          "category": "cleanser",
+          "sourceProductId": "105",
+          "officialDetailUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0-%ED%86%A0%EB%8B%9D-%EB%B0%80%ED%81%AC-%ED%81%B4%EB%A0%8C%EC%A0%80/105/category/66/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20261204/530839c382a74498a52d451228fcb505.jpg",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EB%8D%94%EB%A7%88%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0-%ED%86%A0%EB%8B%9D-%EB%B0%80%ED%81%AC-%ED%81%B4%EB%A0%8C%EC%A0%80/105/category/66/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:b1cbe5ce192806111a02bd23",
+          "name": "톡스앤필 아쿠아 세라마이드 토너패드",
+          "brand": "톡스앤필",
+          "category": "toner",
+          "sourceProductId": "33",
+          "officialDetailUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%95%84%EC%BF%A0%EC%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-130g/33/category/63/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20260610/f4b17bb4e126b4a5c7b0e5233ac22012.jpg",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%95%84%EC%BF%A0%EC%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-130g/33/category/63/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:3ffbce0abd83aeb49e1d24e2",
+          "name": "톡스앤필 히알루론 부스팅 앰플",
+          "brand": "톡스앤필",
+          "category": "serum",
+          "sourceProductId": "30",
+          "officialDetailUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0-%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%95%B0%ED%94%8C-30ml/30/category/63/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20250417/b5a1af6b2e7d7b4f590bb8eea5c549d3.png",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0-%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%95%B0%ED%94%8C-30ml/30/category/63/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:adc07a69add260520747bb84",
+          "name": "톡스앤필 세라마이드 코어크림",
+          "brand": "톡스앤필",
+          "category": "moisturizer",
+          "sourceProductId": "32",
+          "officialDetailUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%BD%94%EC%96%B4%ED%81%AC%EB%A6%BC-50ml/32/category/63/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20250417/f64bf83b65bd8017852dfc222ad93372.png",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%BD%94%EC%96%B4%ED%81%AC%EB%A6%BC-50ml/32/category/63/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:1488ae086a8217d431e5522c",
+          "name": "톡스앤필 판테놀 밤",
+          "brand": "톡스앤필",
+          "category": "moisturizer",
+          "sourceProductId": "35",
+          "officialDetailUrl": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%8C%90%ED%85%8C%EB%86%80-%EB%B0%A4-30ml/35/category/63/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg1872b95910820091/bbglab/web/product/small/20250417/3735847489e36377ca177c4db2199598.png",
+          "imageSource": "https://www.toxnfillcosmetic.com/product/%ED%86%A1%EC%8A%A4%EC%95%A4%ED%95%84-%ED%8C%90%ED%85%8C%EB%86%80-%EB%B0%A4-30ml/35/category/63/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -85091,151 +85575,148 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-21T17:48:59.000Z",
-    "latestObservedMain": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+    "checkedAt": "2026-12-21T18:53:19.000Z",
+    "latestObservedMain": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
     "checkedBrands": [
-      "토니모리",
-      "토르홉"
+      "토리든",
+      "토코보",
+      "톡스앤필"
     ],
     "recheckedBrands": [
-      "비오투름"
+      "비오투름",
+      "미닉",
+      "미샤"
     ],
-    "newCandidates": 2,
-    "mainSearchRegistered": 4,
+    "newCandidates": 7,
+    "mainSearchRegistered": 2,
     "mainSearchRegisteredIds": [
-      "listed:3822c14d018dea06fb52b891",
-      "listed:60f0c1149d11dfdffa73286b",
-      "listed:f92be308990d0679829b53cb",
-      "listed:a6754ad55c054172c1273d5c"
+      "listed:c961cc1dbbecdf627795aeef",
+      "listed:d5f4582fb7a454fd9419efb3"
     ],
-    "productionSearchVerified": 0,
-    "productionSearchVerifiedIds": [],
-    "nextBrandKey": "토리든",
+    "productionSearchVerified": 2,
+    "productionSearchVerifiedIds": [
+      "listed:f92be308990d0679829b53cb",
+      "listed:3822c14d018dea06fb52b891"
+    ],
+    "nextBrandKey": "톤28",
     "blockedSources": [],
     "unconfirmedSources": [
-      "공식 신규·온라인 전용 카테고리와 올리브영 전체의 마지막 페이지 및 별도 기초 카테고리 미확인.",
-      "올리브영 브랜드관의 전수 범위 및 별도 공개 사이트맵 미확인."
+      "공식 카테고리별 실제 끝 페이지 및 올리브영 전체 수록 범위",
+      "밸런스풀 팩 120g 및 120ml의 판매 옵션 동일성. 기존 제품 ID를 별도 신규로 세지 않음.",
+      "국내 판매처 브랜드관 전체와 수집기 구 경로 43·61·64의 현재 응답 범위.",
+      "공식 전체 더보기와 올리브영의 끝 범위",
+      "105·106의 공개 본문 용량 미표기. 별도 상품번호와 본품 이미지로 식별. 실제 판매처 재고 미확인."
     ],
     "cumulativeProgress": {
       "queue": 476,
-      "brandsChecked": 394,
+      "brandsChecked": 397,
       "brandsFullyCovered": 36,
-      "newCandidates": 478,
-      "pendingPublication": 323
+      "newCandidates": 485,
+      "pendingPublication": 328
     },
     "searchPrs": [
       {
-        "pr": 1184,
-        "head": "dc9348d2e76093cd675e46f707923fd9c0cc313a",
+        "pr": 1186,
+        "head": "2cfd2f25adfb3c2f12b8ea1019b9438d6559774b",
         "status": "merged_main_pending_production",
-        "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+        "mergeCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
         "workflowRunIds": [
-          50850579970,
-          50850579855,
-          50850580037,
-          50850580977
+          50861864383,
+          50861864423,
+          50861864241,
+          50861864198
         ]
       },
       {
-        "pr": 1186,
-        "head": "2cfd2f25adfb3c2f12b8ea1019b9438d6559774b",
+        "pr": 1189,
+        "head": "13b80ce4a840db06dab6d0e1d54ff069d8ee30d2",
         "status": "open_ci_pending"
       }
     ],
     "production": {
-      "checkedAt": "2026-12-21T17:48:59.000Z",
-      "latestObservedMain": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
-      "eligibleMain": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
-      "mainWorkflowRunId": 50849814897,
-      "mainWorkflowConclusion": "success",
-      "newMainValidationRunId": 50861201626,
-      "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-      "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "target": "production",
+      "sha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "alias": "dearsince.vercel.app",
+      "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+      "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-21T12:43:39.413Z",
-      "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
+      "createdAt": "2026-12-21T18:46:44.184Z",
+      "requestedAt": "2026-12-21T18:46:44.184Z",
+      "readyAt": "2026-12-21T18:47:29.995Z",
       "slotStartedAt": "2026-12-21T13:15:00.000Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "status": "deferred_minimum_six_hour_interval",
-      "deploymentRequestedThisRound": false,
-      "reason": "직전 운영 요청 12월 21일 21:43:39 KST. 12월 22일 03:43:39 KST 이후 최신 main의 CI와 운영 요청 이력을 다시 확인."
+      "previousAliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "previousReadySha": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "mainWorkflowRunId": 50861201626,
+      "mainWorkflowConclusion": "success",
+      "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
+      "requestCreated": true,
+      "deploymentRequestedThisRound": true,
+      "status": "ready_alias_and_representative_ui_verified",
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false,
+      "reason": "배포 판단 시 최신 main의 검사가 진행 중이어서 당시 최신 전체 CI 성공 main SHA를 선택. 토니모리 #1186은 배포 요청 이후 병합."
     },
     "previousBatch": {
-      "checkedAt": "2026-12-21T16:51:27.000Z",
-      "latestObservedMain": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
+      "checkedAt": "2026-12-21T17:48:59.000Z",
+      "latestObservedMain": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
       "checkedBrands": [
-        "키오스킨",
-        "테라로직"
+        "토니모리",
+        "토르홉"
       ],
       "recheckedBrands": [
         "비오투름"
       ],
-      "newCandidates": 4,
-      "mainSearchRegistered": 12,
+      "newCandidates": 2,
+      "mainSearchRegistered": 4,
       "mainSearchRegisteredIds": [
-        "listed:1f342664fc6d81b2cac81d67",
-        "listed:a130c649d83bccec49f4475f",
-        "listed:160019cd8da02d0e319b5f8a",
-        "listed:a26b7e2dc29b6dd836519163",
-        "listed:d4bb929a27ba62e8dbb351b2",
-        "listed:bddf9350b32fdfaf7dddf6e9",
-        "listed:2f9cf3d9079afbbe05a5eb11",
-        "listed:f6dbe9b87b011eebcbd72f2e",
-        "listed:9e58c8190830b60a91bf7b4c",
-        "listed:76436e1ec8fa0de081c3b34c",
-        "listed:7c321cffb307d440b561610a",
-        "listed:db1768a7188ef0f38e9b3f95"
+        "listed:3822c14d018dea06fb52b891",
+        "listed:60f0c1149d11dfdffa73286b",
+        "listed:f92be308990d0679829b53cb",
+        "listed:a6754ad55c054172c1273d5c"
       ],
       "productionSearchVerified": 0,
       "productionSearchVerifiedIds": [],
-      "nextBrandKey": "토니모리",
+      "nextBrandKey": "토리든",
       "blockedSources": [],
       "unconfirmedSources": [
-        "오래된 전체 목록 색인에 두 번째 페이지가 표기되지만 현재 목록은 1페이지만 표시. 과거 2페이지와 독립 판매처 전체 범위 미확인.",
-        "딥 클리어 클렌징 오일 96과 밀키스킨 리얼 클렌징폼 30은 과거 목록에 보이나 공식 상세를 열 수 없어 현행 국내 단품·단종 상태 확인 대기.",
-        "공식 제품군 필터가 같은 카탈로그를 서버에서 반환해 필터별 마지막 페이지 및 올리브영 브랜드관 전체 범위 미확인.",
-        "공식 185·371·380·133 상세의 정확한 본품 옵션 및 기획품 동일성 대조 대기."
+        "공식 신규·온라인 전용 카테고리와 올리브영 전체의 마지막 페이지 및 별도 기초 카테고리 미확인.",
+        "올리브영 브랜드관의 전수 범위 및 별도 공개 사이트맵 미확인."
       ],
       "cumulativeProgress": {
         "queue": 476,
-        "brandsChecked": 392,
+        "brandsChecked": 394,
         "brandsFullyCovered": 36,
-        "newCandidates": 476,
-        "pendingPublication": 321
+        "newCandidates": 478,
+        "pendingPublication": 323
       },
       "searchPrs": [
         {
-          "pr": 1182,
-          "head": "5d0e5622bebf60bd0febe9cef0b2eca7a6944937",
+          "pr": 1184,
+          "head": "dc9348d2e76093cd675e46f707923fd9c0cc313a",
           "status": "merged_main_pending_production",
-          "mergeCommit": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
+          "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
           "workflowRunIds": [
-            50827120188,
-            50827120249,
-            50827120228,
-            50827120209
+            50850579970,
+            50850579855,
+            50850580037,
+            50850580977
           ]
         },
         {
-          "pr": 1184,
-          "head": "dc9348d2e76093cd675e46f707923fd9c0cc313a",
-          "status": "open_ci_pending",
-          "workflowRunIds": [
-            50850580977,
-            50850580037,
-            50850579970,
-            50850579855
-          ]
+          "pr": 1186,
+          "head": "2cfd2f25adfb3c2f12b8ea1019b9438d6559774b",
+          "status": "open_ci_pending"
         }
       ],
       "production": {
-        "checkedAt": "2026-12-21T16:51:27.000Z",
-        "latestObservedMain": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
-        "eligibleMain": "498dc0b58a04538e4e5adfd55df0b46f88f49373",
-        "mainWorkflowRunId": 50844864227,
+        "checkedAt": "2026-12-21T17:48:59.000Z",
+        "latestObservedMain": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+        "eligibleMain": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
+        "mainWorkflowRunId": 50849814897,
         "mainWorkflowConclusion": "success",
-        "newMainValidationRunId": 50849814897,
+        "newMainValidationRunId": 50861201626,
         "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
         "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
         "readyState": "READY",
@@ -85246,54 +85727,57 @@
         "activeProductionRequests": 0,
         "status": "deferred_minimum_six_hour_interval",
         "deploymentRequestedThisRound": false,
-        "reason": "직전 운영 요청 12월 21일 21:43:39 KST. 12월 22일 03:43:39 KST부터 최신 CI와 배포 가드를 다시 확인."
+        "reason": "직전 운영 요청 12월 21일 21:43:39 KST. 12월 22일 03:43:39 KST 이후 최신 main의 CI와 운영 요청 이력을 다시 확인."
       },
       "previousBatch": {
-        "checkedAt": "2026-12-21T14:53:35.266Z",
-        "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+        "checkedAt": "2026-12-21T16:51:27.000Z",
+        "latestObservedMain": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
         "checkedBrands": [
-          "키노닉스",
-          "키엘"
+          "키오스킨",
+          "테라로직"
         ],
         "recheckedBrands": [
-          "비오투름",
-          "미샤",
-          "미닉"
+          "비오투름"
         ],
-        "newCandidates": 12,
-        "mainSearchRegistered": 2,
+        "newCandidates": 4,
+        "mainSearchRegistered": 12,
         "mainSearchRegisteredIds": [
-          "listed:2d950f60d6c76dbd37556b12",
-          "listed:54deccbe9153c60318be74d8"
+          "listed:1f342664fc6d81b2cac81d67",
+          "listed:a130c649d83bccec49f4475f",
+          "listed:160019cd8da02d0e319b5f8a",
+          "listed:a26b7e2dc29b6dd836519163",
+          "listed:d4bb929a27ba62e8dbb351b2",
+          "listed:bddf9350b32fdfaf7dddf6e9",
+          "listed:2f9cf3d9079afbbe05a5eb11",
+          "listed:f6dbe9b87b011eebcbd72f2e",
+          "listed:9e58c8190830b60a91bf7b4c",
+          "listed:76436e1ec8fa0de081c3b34c",
+          "listed:7c321cffb307d440b561610a",
+          "listed:db1768a7188ef0f38e9b3f95"
         ],
-        "mainSearchRegistrationBasis": "기존 원장에 CI 대기였던 #1180의 최신 main 등록 확인",
         "productionSearchVerified": 0,
         "productionSearchVerifiedIds": [],
-        "nextBrandKey": "키오스킨",
+        "nextBrandKey": "토니모리",
         "blockedSources": [],
         "unconfirmedSources": [
-          "올리브영 브랜드관 본문 상품 행·마지막 페이지",
-          "공개 사이트맵의 실제 상품 범위",
-          "기존 올리브영 원더 레미디 세라마이드 고보습 크림 50ml와 공식 상품 163의 국내 표시 차이 및 동일 버전",
-          "전체상품·에센스·크림의 나머지 실제 페이지",
-          "맨 케어 및 독립 국내 판매처 전체",
-          "보이는 다른 SKU·옵션의 개별 상품 상세와 리뉴얼 동일성. 수퍼 소프트 크림 75ml 옵션 별도 대조 대기.",
-          "미샤 공식 전체 및 SSG 앰풀 스킨 상세",
-          "미닉 30ml 클렌저 정규 단품"
+          "오래된 전체 목록 색인에 두 번째 페이지가 표기되지만 현재 목록은 1페이지만 표시. 과거 2페이지와 독립 판매처 전체 범위 미확인.",
+          "딥 클리어 클렌징 오일 96과 밀키스킨 리얼 클렌징폼 30은 과거 목록에 보이나 공식 상세를 열 수 없어 현행 국내 단품·단종 상태 확인 대기.",
+          "공식 제품군 필터가 같은 카탈로그를 서버에서 반환해 필터별 마지막 페이지 및 올리브영 브랜드관 전체 범위 미확인.",
+          "공식 185·371·380·133 상세의 정확한 본품 옵션 및 기획품 동일성 대조 대기."
         ],
         "cumulativeProgress": {
           "queue": 476,
-          "brandsChecked": 390,
+          "brandsChecked": 392,
           "brandsFullyCovered": 36,
-          "newCandidates": 472,
-          "pendingPublication": 317
+          "newCandidates": 476,
+          "pendingPublication": 321
         },
-        "latestQueueBasis": "기본·공식 확장·판매처 브랜드를 기존 별칭 기준으로 대조. 기존 476개는 신규 발굴 대기 야무 1개 포함. 비긴스 및 퓨리토는 기존 키 유지.",
         "searchPrs": [
           {
             "pr": 1182,
             "head": "5d0e5622bebf60bd0febe9cef0b2eca7a6944937",
-            "status": "open_ci_in_progress",
+            "status": "merged_main_pending_production",
+            "mergeCommit": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
             "workflowRunIds": [
               50827120188,
               50827120249,
@@ -85302,18 +85786,24 @@
             ]
           },
           {
-            "pr": 1180,
-            "head": "029c039e7b82ab80e8c384928ef0210707372341",
-            "status": "merged_main_pending_production",
-            "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
+            "pr": 1184,
+            "head": "dc9348d2e76093cd675e46f707923fd9c0cc313a",
+            "status": "open_ci_pending",
+            "workflowRunIds": [
+              50850580977,
+              50850580037,
+              50850579970,
+              50850579855
+            ]
           }
         ],
         "production": {
-          "checkedAt": "2026-12-21T14:49:58.518Z",
-          "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-          "eligibleMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
-          "mainWorkflowRunId": 50820334822,
+          "checkedAt": "2026-12-21T16:51:27.000Z",
+          "latestObservedMain": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
+          "eligibleMain": "498dc0b58a04538e4e5adfd55df0b46f88f49373",
+          "mainWorkflowRunId": 50844864227,
           "mainWorkflowConclusion": "success",
+          "newMainValidationRunId": 50849814897,
           "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
           "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
           "readyState": "READY",
@@ -85324,176 +85814,255 @@
           "activeProductionRequests": 0,
           "status": "deferred_minimum_six_hour_interval",
           "deploymentRequestedThisRound": false,
-          "reason": "직전 운영 요청 21:43:39 KST. 현재 22:15 구간의 요청은 12월 22일 03:43:39 KST 이후에 두 배포 조건을 다시 확인."
+          "reason": "직전 운영 요청 12월 21일 21:43:39 KST. 12월 22일 03:43:39 KST부터 최신 CI와 배포 가드를 다시 확인."
         },
         "previousBatch": {
-          "checkedAt": "2026-12-21T12:48:12Z",
-          "latestObservedMain": "eab444d05ed6965aebcf19974035143e2b23f271",
+          "checkedAt": "2026-12-21T14:53:35.266Z",
+          "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
           "checkedBrands": [
-            "클럽맨피노드",
-            "클리어디어"
+            "키노닉스",
+            "키엘"
           ],
           "recheckedBrands": [
-            "비오투름"
+            "비오투름",
+            "미샤",
+            "미닉"
           ],
-          "newCandidates": 2,
-          "mainSearchRegistered": 3,
+          "newCandidates": 12,
+          "mainSearchRegistered": 2,
           "mainSearchRegisteredIds": [
-            "listed:2d9e6ae558a2838baac9a014",
-            "listed:5b6ec1f79a0bfefcede8c27c",
-            "listed:3367a49912f1ef037fc9fbf8"
+            "listed:2d950f60d6c76dbd37556b12",
+            "listed:54deccbe9153c60318be74d8"
           ],
-          "mainSearchRegistrationBasis": "이전 원장에 미병합으로 남았던 #1177의 main 병합 확인",
-          "productionSearchVerified": 3,
-          "productionSearchVerifiedIds": [
-            "listed:2d9e6ae558a2838baac9a014",
-            "listed:5b6ec1f79a0bfefcede8c27c",
-            "listed:3367a49912f1ef037fc9fbf8"
-          ],
-          "nextBrandKey": "키노닉스",
+          "mainSearchRegistrationBasis": "기존 원장에 CI 대기였던 #1180의 최신 main 등록 확인",
+          "productionSearchVerified": 0,
+          "productionSearchVerifiedIds": [],
+          "nextBrandKey": "키오스킨",
           "blockedSources": [],
           "unconfirmedSources": [
-            "클럽맨피노드 올리브영 브랜드관 상품 행 및 마지막 페이지",
-            "클리어디어 국내 판매처 범위·일부 구성의 동일성",
-            "비오투름 국내 판매처 전수 범위"
-          ],
-          "normalizedAliases": [
-            {
-              "from": "클레어스",
-              "to": "디어클레어스",
-              "existingRecordReused": true
-            }
+            "올리브영 브랜드관 본문 상품 행·마지막 페이지",
+            "공개 사이트맵의 실제 상품 범위",
+            "기존 올리브영 원더 레미디 세라마이드 고보습 크림 50ml와 공식 상품 163의 국내 표시 차이 및 동일 버전",
+            "전체상품·에센스·크림의 나머지 실제 페이지",
+            "맨 케어 및 독립 국내 판매처 전체",
+            "보이는 다른 SKU·옵션의 개별 상품 상세와 리뉴얼 동일성. 수퍼 소프트 크림 75ml 옵션 별도 대조 대기.",
+            "미샤 공식 전체 및 SSG 앰풀 스킨 상세",
+            "미닉 30ml 클렌저 정규 단품"
           ],
           "cumulativeProgress": {
             "queue": 476,
-            "brandsChecked": 388,
+            "brandsChecked": 390,
             "brandsFullyCovered": 36,
-            "newCandidates": 460,
-            "pendingPublication": 307
+            "newCandidates": 472,
+            "pendingPublication": 317
           },
+          "latestQueueBasis": "기본·공식 확장·판매처 브랜드를 기존 별칭 기준으로 대조. 기존 476개는 신규 발굴 대기 야무 1개 포함. 비긴스 및 퓨리토는 기존 키 유지.",
           "searchPrs": [
             {
-              "pr": 1177,
-              "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
-              "status": "merged_and_production_search_verified",
-              "mergeCommit": "07298913c1f855e538b363507ff819d769157e08"
+              "pr": 1182,
+              "head": "5d0e5622bebf60bd0febe9cef0b2eca7a6944937",
+              "status": "open_ci_in_progress",
+              "workflowRunIds": [
+                50827120188,
+                50827120249,
+                50827120228,
+                50827120209
+              ]
             },
             {
               "pr": 1180,
               "head": "029c039e7b82ab80e8c384928ef0210707372341",
-              "status": "ci_in_progress",
-              "workflowRunIds": [
-                50803876753,
-                50803876798,
-                50803876966,
-                50803876769
-              ]
-            },
-            {
-              "pr": 1181,
-              "head": "cc896e4f9a168a84220a401c18bcbaaa0e86d1bf",
-              "status": "scope_correction_ci_pending",
-              "workflowRunIds": [
-                50804506136,
-                50804506064,
-                50804506116
-              ]
+              "status": "merged_main_pending_production",
+              "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
             }
           ],
           "production": {
-            "checkedAt": "2026-12-21T12:48:12Z",
-            "target": "production",
-            "sha": "eab444d05ed6965aebcf19974035143e2b23f271",
-            "deploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-            "alias": "dearsince.vercel.app",
+            "checkedAt": "2026-12-21T14:49:58.518Z",
+            "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+            "eligibleMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+            "mainWorkflowRunId": 50820334822,
+            "mainWorkflowConclusion": "success",
             "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
             "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
             "readyState": "READY",
-            "createdAt": "2026-12-21T12:43:39.413Z",
-            "requestedAt": "2026-12-21T12:43:39.413Z",
-            "readyAt": "2026-12-21T12:44:19.893Z",
-            "slotStartedAt": "2026-12-21T07:15:00.000Z",
-            "previousAliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-            "previousReadySha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-            "mainWorkflowRunId": 50793274522,
-            "mainWorkflowConclusion": "success",
+            "lastRequestAt": "2026-12-21T12:43:39.413Z",
             "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
-            "requestCreated": true,
-            "deploymentRequestedThisRound": true,
-            "status": "ready_alias_and_representative_ui_verified",
-            "productionSearchVerifiedThisRun": 3,
-            "allProductsVerified": false
+            "slotStartedAt": "2026-12-21T13:15:00.000Z",
+            "currentSlotExistingRequests": 0,
+            "activeProductionRequests": 0,
+            "status": "deferred_minimum_six_hour_interval",
+            "deploymentRequestedThisRound": false,
+            "reason": "직전 운영 요청 21:43:39 KST. 현재 22:15 구간의 요청은 12월 22일 03:43:39 KST 이후에 두 배포 조건을 다시 확인."
           },
           "previousBatch": {
-            "checkedAt": "2026-12-21T10:44:48.948Z",
-            "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+            "checkedAt": "2026-12-21T12:48:12Z",
+            "latestObservedMain": "eab444d05ed6965aebcf19974035143e2b23f271",
             "checkedBrands": [
-              "클랍"
+              "클럽맨피노드",
+              "클리어디어"
             ],
-            "recheckedBrands": [],
-            "newCandidates": 3,
-            "mainSearchRegistered": 1,
+            "recheckedBrands": [
+              "비오투름"
+            ],
+            "newCandidates": 2,
+            "mainSearchRegistered": 3,
             "mainSearchRegisteredIds": [
-              "listed:b6f3ff402f3e43da014f3839"
+              "listed:2d9e6ae558a2838baac9a014",
+              "listed:5b6ec1f79a0bfefcede8c27c",
+              "listed:3367a49912f1ef037fc9fbf8"
             ],
-            "productionSearchVerified": 0,
-            "productionSearchVerifiedIds": [],
-            "nextBrandKey": "클럽맨피노드",
+            "mainSearchRegistrationBasis": "이전 원장에 미병합으로 남았던 #1177의 main 병합 확인",
+            "productionSearchVerified": 3,
+            "productionSearchVerifiedIds": [
+              "listed:2d9e6ae558a2838baac9a014",
+              "listed:5b6ec1f79a0bfefcede8c27c",
+              "listed:3367a49912f1ef037fc9fbf8"
+            ],
+            "nextBrandKey": "키노닉스",
             "blockedSources": [],
             "unconfirmedSources": [
-              "공식 전체상품 172개는 5페이지 중 1페이지만 대조해 전수 완료 아님.",
-              "토너·앰플·세럼·크림 카테고리의 실제 마지막 페이지와 나머지 상품 대조 필요.",
-              "에스테틱 대용량·프로그램·트리트먼트 중 성인 얼굴용 단품과 전문가용 범위 분리 필요."
+              "클럽맨피노드 올리브영 브랜드관 상품 행 및 마지막 페이지",
+              "클리어디어 국내 판매처 범위·일부 구성의 동일성",
+              "비오투름 국내 판매처 전수 범위"
+            ],
+            "normalizedAliases": [
+              {
+                "from": "클레어스",
+                "to": "디어클레어스",
+                "existingRecordReused": true
+              }
             ],
             "cumulativeProgress": {
-              "queue": 477,
-              "brandsChecked": 386,
+              "queue": 476,
+              "brandsChecked": 388,
               "brandsFullyCovered": 36,
-              "newCandidates": 458,
-              "pendingPublication": 308
+              "newCandidates": 460,
+              "pendingPublication": 307
             },
             "searchPrs": [
               {
-                "pr": 1173,
-                "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
-                "status": "merged_main_pending_production",
-                "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+                "pr": 1177,
+                "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
+                "status": "merged_and_production_search_verified",
+                "mergeCommit": "07298913c1f855e538b363507ff819d769157e08"
+              },
+              {
+                "pr": 1180,
+                "head": "029c039e7b82ab80e8c384928ef0210707372341",
+                "status": "ci_in_progress",
                 "workflowRunIds": [
-                  50773701183,
-                  50773701311,
-                  50773701312,
-                  50773701498
+                  50803876753,
+                  50803876798,
+                  50803876966,
+                  50803876769
                 ]
               },
               {
-                "pr": 1177,
-                "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
-                "status": "open_ci_rerun_after_id_fix",
-                "workflowRunIds": [],
-                "previousFailedRunIds": [
-                  50782712064,
-                  50782712086
-                ],
-                "failureCause": "신규 listed ID 길이 오기(25/31자리)를 24자리 규칙으로 정규화"
+                "pr": 1181,
+                "head": "cc896e4f9a168a84220a401c18bcbaaa0e86d1bf",
+                "status": "scope_correction_ci_pending",
+                "workflowRunIds": [
+                  50804506136,
+                  50804506064,
+                  50804506116
+                ]
               }
             ],
             "production": {
-              "checkedAt": "2026-12-21T10:43:06.351Z",
+              "checkedAt": "2026-12-21T12:48:12Z",
               "target": "production",
-              "sha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-              "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+              "sha": "eab444d05ed6965aebcf19974035143e2b23f271",
+              "deploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
               "alias": "dearsince.vercel.app",
-              "aliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-              "aliasCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+              "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+              "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
               "readyState": "READY",
+              "createdAt": "2026-12-21T12:43:39.413Z",
+              "requestedAt": "2026-12-21T12:43:39.413Z",
+              "readyAt": "2026-12-21T12:44:19.893Z",
+              "slotStartedAt": "2026-12-21T07:15:00.000Z",
+              "previousAliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+              "previousReadySha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+              "mainWorkflowRunId": 50793274522,
+              "mainWorkflowConclusion": "success",
+              "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
+              "requestCreated": true,
+              "deploymentRequestedThisRound": true,
+              "status": "ready_alias_and_representative_ui_verified",
+              "productionSearchVerifiedThisRun": 3,
+              "allProductsVerified": false
+            },
+            "previousBatch": {
+              "checkedAt": "2026-12-21T10:44:48.948Z",
               "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
-              "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
-              "requestCreated": false,
-              "deploymentRequestedThisRound": false,
-              "status": "deferred_minimum_six_hour_interval",
-              "productionSearchVerifiedThisRun": 0,
-              "allProductsVerified": false,
-              "reason": "직전 요청 15:43:09 KST. 6시간 간격으로 21:43:09 KST 이후 판단 가능."
+              "checkedBrands": [
+                "클랍"
+              ],
+              "recheckedBrands": [],
+              "newCandidates": 3,
+              "mainSearchRegistered": 1,
+              "mainSearchRegisteredIds": [
+                "listed:b6f3ff402f3e43da014f3839"
+              ],
+              "productionSearchVerified": 0,
+              "productionSearchVerifiedIds": [],
+              "nextBrandKey": "클럽맨피노드",
+              "blockedSources": [],
+              "unconfirmedSources": [
+                "공식 전체상품 172개는 5페이지 중 1페이지만 대조해 전수 완료 아님.",
+                "토너·앰플·세럼·크림 카테고리의 실제 마지막 페이지와 나머지 상품 대조 필요.",
+                "에스테틱 대용량·프로그램·트리트먼트 중 성인 얼굴용 단품과 전문가용 범위 분리 필요."
+              ],
+              "cumulativeProgress": {
+                "queue": 477,
+                "brandsChecked": 386,
+                "brandsFullyCovered": 36,
+                "newCandidates": 458,
+                "pendingPublication": 308
+              },
+              "searchPrs": [
+                {
+                  "pr": 1173,
+                  "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
+                  "status": "merged_main_pending_production",
+                  "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+                  "workflowRunIds": [
+                    50773701183,
+                    50773701311,
+                    50773701312,
+                    50773701498
+                  ]
+                },
+                {
+                  "pr": 1177,
+                  "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
+                  "status": "open_ci_rerun_after_id_fix",
+                  "workflowRunIds": [],
+                  "previousFailedRunIds": [
+                    50782712064,
+                    50782712086
+                  ],
+                  "failureCause": "신규 listed ID 길이 오기(25/31자리)를 24자리 규칙으로 정규화"
+                }
+              ],
+              "production": {
+                "checkedAt": "2026-12-21T10:43:06.351Z",
+                "target": "production",
+                "sha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+                "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+                "alias": "dearsince.vercel.app",
+                "aliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+                "aliasCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+                "readyState": "READY",
+                "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+                "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
+                "requestCreated": false,
+                "deploymentRequestedThisRound": false,
+                "status": "deferred_minimum_six_hour_interval",
+                "productionSearchVerifiedThisRun": 0,
+                "allProductsVerified": false,
+                "reason": "직전 요청 15:43:09 KST. 6시간 간격으로 21:43:09 KST 이후 판단 가능."
+              }
             }
           }
         }
@@ -87604,6 +88173,32 @@
       "observedAt": "2026-12-21T17:48:59.000Z",
       "observation": "공식 500mL 설명의 리뉴얼 안내와 기존 검색에 연결된 올리브영 500mL 기획을 대조. 리뉴얼 전후 국내 고시 동일성은 미확인.",
       "status": "renewal_signal_pending_formula_review"
+    },
+    {
+      "id": "listed:c961cc1dbbecdf627795aeef",
+      "name": "토니모리 그린티 수분 크림",
+      "brand": "토니모리",
+      "category": "moisturizer",
+      "volume": "60ml",
+      "sourceProductId": "TM20250917000151430",
+      "sourceUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+      "searchPr": 1186,
+      "mainCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
+      "status": "search_merged_pending_formula_review",
+      "observedAt": "2026-12-21T18:53:19.000Z"
+    },
+    {
+      "id": "listed:d5f4582fb7a454fd9419efb3",
+      "name": "토니모리 세라마이드 모찌 토너",
+      "brand": "토니모리",
+      "category": "toner",
+      "volume": "100ml",
+      "sourceProductId": "TM20260407000152858",
+      "sourceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+      "searchPr": 1186,
+      "mainCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129",
+      "status": "search_merged_pending_formula_review",
+      "observedAt": "2026-12-21T18:53:19.000Z"
     }
   ],
   "existingCatalogScopeIssues": {
