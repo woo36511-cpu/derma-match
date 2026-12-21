@@ -147,16 +147,39 @@ def source_rights_disposition(p,a,c,policy,known_assets=None):
         return 'restricted_mall_source'
     if (asset_keys(a)|asset_keys(c)) & (known_assets or set()):
         return 'known_restricted_asset'
+    # A selected retailer's own explicit restrictions apply even where the
+    # manufacturer also has a restriction.
+    e=(policy.get('__retailer_products__') or {}).get(str((p or {}).get('id')))
+    if isinstance(e,dict) and restricted(e) and page==e.get('page') and image in e.get('image_urls',[]):
+        return 'explicit_asset_restriction'
     if restricted(cfg):
         basis=independent_source_basis(p,a,policy,known_assets)
         if basis and (not c.get('page') or c['page']==a.get('sourcePage')) and image==a.get('image'):
             return basis
+        # A known manufacturer-mall restriction is not a blanket restriction
+        # on every other site's product images. An exact, manually opened
+        # external catalog page and direct product-image review may be staged
+        # with unresolved onward rights; this is NOT a permission finding.
+        # Unknown scope and known/ambiguous mall assets remain blocked.
+        has_scope=bool(cfg.get('page_hosts') or cfg.get('termsUrl') or cfg.get('officialSource'))
+        try:
+            direct_external=(has_scope and page==a.get('sourcePage') and image==a.get('image')
+                and bool(page) and allowed(page,{host(page)}) and bool(host(page))
+                and bool(image) and allowed(image,{host(image)}) and bool(host(image))
+                and not ambiguous_image_host(cfg,image)
+                and a.get('directImageReviewed') is True
+                and a.get('status') in ('approved','visual_verified')
+                and isinstance(a.get('sourceName'),str) and a['sourceName'].strip()
+                and isinstance(a.get('visualEvidence'),str) and a['visualEvidence'].strip()
+                and a.get('reviewedAt') and a.get('variantVerified') is True
+                and a.get('singleProductVerified') is True
+                and a.get('advertisingTextFreeVerified') is True
+                and not (isinstance(e,dict) and e.get('assetOrigin')=='copied'))
+        except (ValueError,TypeError):
+            direct_external=False
+        if direct_external:
+            return 'direct_external_source_reuse_unconfirmed'
         return 'source_origin_unresolved'
-    # Even without a brand-mall restriction, a registered retailer may impose
-    # its own restriction. The restriction belongs to the selected asset/page.
-    e=(policy.get('__retailer_products__') or {}).get(str((p or {}).get('id')))
-    if isinstance(e,dict) and restricted(e) and page==e.get('page') and image in e.get('image_urls',[]):
-        return 'explicit_asset_restriction'
     return 'no_known_selected_source_restriction'
 
 SOURCE_BLOCKS={'takedown','explicit_asset_restriction','known_restricted_asset','restricted_mall_source','source_origin_unresolved'}
