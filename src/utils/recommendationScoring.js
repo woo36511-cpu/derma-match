@@ -1,3 +1,4 @@
+import formulaFit from "./dailyFormulaFit";
 import { getCleanserReviewedComparison } from './cleanserReviewedComparison';
 import { classifyCleanser } from './cleanserTaxonomy';
 import { getApprovedExperienceFit } from "./approvedExperienceFit";
@@ -214,6 +215,27 @@ export function compareInternalCompositionTies(ranked,scores,userContext={}){
   return result;
 }
 
+// A formula signal may break an exact, otherwise comparable existing-score tie.
+// Never grant eligibility, replace user feedback, or alter a measured/reviewed score.
+export function compareDailyFormulaFitTies(ranked,scores,userContext={}){
+ if(userContext.isSensitive!==false||userContext.troubleScore!==0||!['none','dehydration','oiliness'].includes(userContext.mainConcern)||userContext.irritated?.length||userContext.reactionProductId!=null||userContext.reactionIngredientFamilies?.length||userContext.currentFamilies?.some(x=>['unknown','acid','retinoid','benzoyl','medicine'].includes(x))||userContext.careNeeds?.inflammationCareNeed>=6||userContext.careNeeds?.soothingNeed>=7||userContext.careNeeds?.barrierCareNeed>=7||userContext.careNeeds?.congestionCareNeed>=6)return ranked;
+ const groups=new Map(),result=[...ranked];
+ ranked.forEach((p,i)=>{
+  const s=scores.get(p.id);
+  if(!s?.evidence?.eligible||s.evidence.formulaVerified!==true||p.catalogAudit?.status!=='reviewed'||!['toner','serum','cream','sunscreen'].includes(p.category))return;
+  const fit=formulaFit.inferDailyFormulaFit({ingredients:p.fullIngredients,slot:p.category,context:userContext});
+  if(!fit||(fit.match==='unconfirmed'&&!fit.supportMatches.length))return;
+  const key=JSON.stringify([p.category,s.total,s.moistureDistance,p.beginnerFriendly,p.sensitivitySafe,getConcernMatchScore(p,userContext.mainConcern),p.texture,p.recommendationScope,s.parts]);
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push({p,i,formulaFit:fit});
+ });
+ for(const group of groups.values()){
+  const sorted=[...group].sort((a,b)=>formulaFit.compareFormulaFit(a,b)||a.i-b.i);
+  group.forEach((x,j)=>{result[x.i]=sorted[j].p;});
+ }
+ return result;
+}
+
 export function sortProductsForRecommendation(
   productList,
   currentLevel,
@@ -261,7 +283,7 @@ export function sortProductsForRecommendation(
 
     return bBeginner - aBeginner || (a.id ?? 0) - (b.id ?? 0);
   });
-  return preferComparablePrice(compareInternalCompositionTies(ranked,scores,userContext), product => scores.get(product.id).total, userContext.pricePreference);
+  return preferComparablePrice(compareDailyFormulaFitTies(compareInternalCompositionTies(ranked,scores,userContext),scores,{...userContext,level:currentLevel}), product => scores.get(product.id).total, userContext.pricePreference);
 }
 
 export function sortProductsForDisplay(productList, currentLevel) {
