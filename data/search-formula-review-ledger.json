@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:00:00.000Z",
+  "updatedAt": "2026-12-21T03:10:00.000Z",
   "catalogCommit": "74479627672d897c92a17050540bef7510d43cf2",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:c9c67c4b51c6fea7777dc2c8",
@@ -46295,7 +46295,7 @@
       "ingredientCount": 16,
       "hydrationSignal": true,
       "status": "verified_domestic_formula_pending_ci",
-      "publication": "pr_1164_fresh_ci_queued_after_url_role_repair",
+      "publication": "pr_1164_six_success_two_in_progress",
       "publicationPr": 1164,
       "publicationHead": "6f155ce49089898d5377b99265fcafdf95de920d",
       "reused": false,
@@ -46337,7 +46337,7 @@
       "listed:bd2ef031a94051945279f3db",
       "listed:a371c9e2b34dc35107af0a61"
     ],
-    "mergeStatus": "pr_1163_merged_pr_1164_repaired_fresh_ci_queued",
+    "mergeStatus": "pr_1163_merged_pr_1164_six_success_two_in_progress",
     "validation": [
       {
         "checkedAt": "2026-12-21T02:55:00.000Z",
@@ -46366,62 +46366,62 @@
         "handedOffToRegisteredBrandAutomation": true
       },
       {
-        "checkedAt": "2026-12-21T03:00:00.000Z",
+        "checkedAt": "2026-12-21T03:10:00.000Z",
         "pr": 1164,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
         "head": "6f155ce49089898d5377b99265fcafdf95de920d",
         "lookupIds": [
           "listed:c9c67c4b51c6fea7777dc2c8"
         ],
-        "status": "fresh_ci_queued_after_url_role_repair",
+        "status": "six_success_regression_and_read_only_replay_in_progress",
         "workflowRuns": [
-          {
-            "id": 50717387618,
-            "name": "Serial Bioderma evidence verification",
-            "status": "queued",
-            "conclusion": null
-          },
           {
             "id": 50717387535,
             "name": "Product and app regression checks",
-            "status": "queued",
+            "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 50717387593,
-            "name": "Qualification approval proposal",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50717387548,
-            "name": "Serial evidence three batches verification",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 50717387537,
-            "name": "Qualification evidence dry run",
-            "status": "queued",
-            "conclusion": null
+            "id": 50717387618,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50717387521,
             "name": "Serial Manyo evidence verification",
-            "status": "queued",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50717387537,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 50717387605,
             "name": "Formula publication replay (read only)",
-            "status": "queued",
+            "status": "in_progress",
             "conclusion": null
           },
           {
             "id": 50717387546,
             "name": "Basic care approval contract review",
-            "status": "queued",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50717387548,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50717387593,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
         "readOnlyReplayRunId": 50717387605,
@@ -59824,55 +59824,55 @@
       "lookupIds": [
         "listed:c9c67c4b51c6fea7777dc2c8"
       ],
-      "status": "fresh_ci_queued_after_url_role_repair",
+      "status": "six_success_regression_and_read_only_replay_in_progress",
       "workflowRuns": [
-        {
-          "id": 50717387618,
-          "name": "Serial Bioderma evidence verification",
-          "status": "queued",
-          "conclusion": null
-        },
         {
           "id": 50717387535,
           "name": "Product and app regression checks",
-          "status": "queued",
+          "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 50717387593,
-          "name": "Qualification approval proposal",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 50717387548,
-          "name": "Serial evidence three batches verification",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 50717387537,
-          "name": "Qualification evidence dry run",
-          "status": "queued",
-          "conclusion": null
+          "id": 50717387618,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 50717387521,
           "name": "Serial Manyo evidence verification",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50717387537,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 50717387605,
           "name": "Formula publication replay (read only)",
-          "status": "queued",
+          "status": "in_progress",
           "conclusion": null
         },
         {
           "id": 50717387546,
           "name": "Basic care approval contract review",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50717387548,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50717387593,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "readOnlyReplayRunId": 50717387605,
