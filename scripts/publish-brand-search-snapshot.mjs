@@ -53,15 +53,10 @@ for (const candidate of fresh.products) {
     saved.category === old.category && saved.sourceUrl === old.officialUrl &&
     Number.isFinite(Date.parse(saved.checkedAt)) && Array.isArray(saved.ingredients) && saved.ingredients.length > 0;
   const nextVolume = candidate.volume === undefined ? old?.volume : candidate.volume;
-  if (oldVerified && (name !== old.name || nextVolume !== old.volume || url.href !== old.officialUrl)) {
-    const review = formulaReport?.products?.[id];
-    const freshExact = review?.status === "formula_analysis_ready_for_review" && review.name === name &&
-      review.volume === nextVolume && review.officialUrl === url.href &&
-      Number.isFinite(Date.parse(formulaReport?.checkedAt)) && review.attemptedAt === formulaReport.checkedAt &&
-      Date.parse(review.attemptedAt) >= Date.parse(saved.checkedAt) &&
-      Array.isArray(review.ingredients) && review.ingredients.length > 0;
-    if (!freshExact) continue;
-  }
+  // A discovery snapshot cannot repurpose an existing verified ID, even when the
+  // newly parsed ingredient order happens to match. Keep the reviewed identity,
+  // volume and source URL; publish a separately verified option under its own ID.
+  if (oldVerified && (name !== old.name || nextVolume !== old.volume || url.href !== old.officialUrl)) continue;
   if (old?.volume && candidate.volume && old.volume !== candidate.volume) {
     // A listing-only size change can describe an option or bundle. Require a fresh, exact detail review.
     const review = formulaReport?.products?.[id];
