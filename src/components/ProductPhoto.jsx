@@ -17,10 +17,7 @@ function BrandFallback({ brand, logo, name, className }) {
     {logo && !logoFailed ? <img src={logo.image} alt={`${brand} 브랜드 로고`} title={`브랜드 식별용 로고 · 출처: ${logo.source}`}
       loading="lazy" referrerPolicy="no-referrer" onError={() => setLogoFailed(true)} className="mx-auto max-h-12 w-full object-contain" />
       : brand ? <span className="w-full break-words text-xs font-semibold leading-tight" title={brand}>{brand}</span>
-      : <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-5 w-5">
-        <rect x="3" y="4" width="18" height="16" rx="3" />
-        <path d="m4 17 5-5 4 4 3-3 5 4" />
-      </svg>}
+      : <span className="w-full break-words text-xs font-semibold leading-tight" title={name}>{typeof name === "string" && name.trim() ? name.trim() : "제품명 미확인"}</span>}
     <span className="max-w-full truncate text-[10px] leading-tight" title={name}>사진 없음</span>
   </div>;
 }
