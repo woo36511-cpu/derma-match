@@ -30646,5 +30646,42 @@
       "PR #529 and #1147 already merged; evidence-only PR #470 remains open; no whole-pilot merge.",
       "No main or deployment change."
     ]
+  },
+  "photoAlternativeResearch20261221_1624": {
+    "checkedAt": "2026-12-21T16:24:00+09:00",
+    "mainObserved": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+    "collectionRun": 50745532259,
+    "checkpointBlob": "f2e8729bc5a8e51e2269cbe0da1e7d5ccf67ad71",
+    "collection": {
+      "effectiveRows": 8876,
+      "missingImageReference": 3962,
+      "attempted": 0,
+      "candidateCount": 462,
+      "readyCount": 0,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "pythonTestsPassed": 109,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 594
+    },
+    "records": [
+      {
+        "id": "listed:c9e4f0b515cac020daa538ce",
+        "name": "마미케어 율무크림",
+        "sourceType": "retailer_manufacturer_answer",
+        "reference": "https://mommy-care.co.kr/product/%EC%9C%A8%EB%AC%B4%ED%81%AC%EB%A6%BC/1108/category/234/display/1/",
+        "url": "https://m.gsshop.com/prd/prd.gs?bnclick=main-r70_rbst70_LowestCateBestItems&iid=S0jEeGeUtLny0&mseq=421819-50&prdid=1049237148&rank=50&sectSeq=1661616",
+        "observed": "Public GS SHOP product Q&A contains supplier answer attributed to Mommy Care dated 2026-04-10: jar and tube shipped interchangeably during packaging renewal, same ingredients and volume. Separate answer 2026-11-03 states white 15g tube and orange tube same ingredients and effects. Official 1108 lists 50g/80g tube. Evidence supports packaging-only renewal as of supplier statements; not proof of every historic jar batch, image reuse permission, or independent image origin. Prior three direct reviews retained, no re-download. No new image directly reviewed in this run.",
+        "rightsStatus": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Reassess prior jar photos for exact product identity using dated supplier answer; verify actual chosen retailer asset provenance and restrictions."
+      }
+    ],
+    "publicationFailure": {
+      "run": 50749686080,
+      "job": 156603502018,
+      "head": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+      "observed": "Combined candidate failed eight listedFormulaBridge.test.cjs tests (Sidmool, Cicago, SKINFOOD x2, VT, VT/GASH, MISSHA, rdrd); isolated restaging failed because no photo changes available. No separate deploy or main write. Formula failures outside photo scope; do not bypass."
+    }
   }
 }
