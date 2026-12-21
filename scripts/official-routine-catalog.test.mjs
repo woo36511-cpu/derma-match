@@ -662,8 +662,9 @@ test("directory candidates are published only after their official catalog yield
       "a fresh review with a different formula cannot rewrite a verified identity");
     await writeReview(review);
     run("publish", report);
-    assert.equal((await readPublished()).products[0].volume, "120ml");
-    assert.equal((await readPublished()).products[0].aliases, undefined);
+    assert.equal((await readPublished()).products[0].volume, "100ml",
+      "a matching ingredient order cannot repurpose the verified product ID");
+    assert.deepEqual((await readPublished()).products[0].aliases, aliases);
 
     await writeFile(sitemap, '<urlset><url><loc>https://fixturebrand.com/product/워터-선크림-50ml/4/</loc></url></urlset>');
     run("sync");
