@@ -44,6 +44,30 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  const previous=await proposeBasicCareApprovals(proposalArgs);
  const practicalResult=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
  const experienceUnavailableCheck=async p=>{const used=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"consistent"}});return used.length===1&&!used[0].experienceLookupId&&!used[0].catalogFormula;};
+ // Replay the exact authorized December 21 cohort; the former five-record
+ // proposal is a subset. The immutable identity manifest excludes seven later proposals.
+ const authorized=registry.records.slice(5,227);
+ expect(authorized).toHaveLength(222);
+ expect(new Set(authorized.map(p=>p.lookupId)).size).toBe(222);
+ expect(createHash("sha256").update(JSON.stringify(authorized.map(p=>[p.lookupId,p.formulaHash]))).digest("hex")).toBe("01bf8de9eaf0b6fbbf8a3b7dc3dea03a5b0e9447deac0c115038cc2f06490f10");
+ const authorizedIds=new Set(authorized.map(p=>p.lookupId));
+ const preCohort={...registry,records:registry.records.filter(p=>!authorizedIds.has(p.lookupId))};
+ const replay=await proposeBasicCareApprovals({...proposalArgs,registry:preCohort,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
+ expect(replay.added.filter(p=>authorizedIds.has(p.lookupId))).toEqual(authorized);
+ const bands=["dry","balanced","oily"];
+ const byBand=Object.fromEntries(await Promise.all(bands.map(async band=>[band,await selectTarget(registry.records,band)])));
+ for(const record of authorized){
+  expect(record.formulaHash).toBe(await fingerprint(formulas[record.lookupId]));
+  const allowed=record.skinTargetReview?.bands??(Object.values(reviewEvidence.dailyScopeBySlot).includes(record.scope)?bands:["dry"]);
+  const actual=bands.filter(band=>byBand[band].some(p=>p.id===record.lookupId&&p.formulaHash===record.formulaHash));
+  expect(actual.sort()).toEqual([...allowed].sort());
+  const candidate=byBand[actual[0]].find(p=>p.id===record.lookupId);
+  expect(candidate).toMatchObject({formulaHash:record.formulaHash,hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+  expect(await experienceCheck(candidate,formulas[record.lookupId])||Boolean(record.dailyReview&&await experienceUnavailableCheck(candidate))).toBe(true);
+ }
+ expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,priorProductReaction:true},records:registry.records,fingerprint,now})).some(p=>authorizedIds.has(p.id))).toBe(false);
+ expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:registry.records,fingerprint,now})).some(p=>authorizedIds.has(p.id))).toBe(false);
+ console.log("DEC21_AUTHORIZED_222_REPLAY "+JSON.stringify({matched:authorized.length,mainApprovalEffect:"proposal_only",productionEffect:"none",bandCounts:Object.fromEntries(bands.map(band=>[band,byBand[band].filter(p=>authorizedIds.has(p.id)).length]))}));
  const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
  expect(result.added.slice(0,practicalResult.added.length)).toEqual(practicalResult.added);
  console.log("DAILY_MINIMUM_CENSUS "+JSON.stringify({verified:Object.keys(formulas).length,previous:practicalResult.added.length,current:result.added.length,daily:result.dailyAudit,blocked:result.dailyReviewResults.reduce((a,r)=>{a[r.reason]=(a[r.reason]??0)+1;return a;},{})}));
