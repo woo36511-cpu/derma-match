@@ -142,9 +142,18 @@ class StageTests(unittest.TestCase):
         self.assertEqual(photos['p'],image)
         self.assertEqual(sources['p']['reuseBasis'],'unverified')
         self.assertEqual(report['sourceRightsDisposition']['p'],'independent_source_reuse_unconfirmed')
-        for bad in ({**record,'assetOriginEvidence':None},{**record,'assetOrigin':'unknown'},{**record,'reuseProhibited':True}):
+        for relaxed in ({**record,'assetOriginEvidence':None},{**record,'assetOrigin':'unknown'}):
+            moved,meta,diag=evaluate(record=relaxed)
+            self.assertEqual(moved['p'],image)
+            self.assertEqual(meta['p']['reuseBasis'],'unverified')
+            self.assertEqual(diag['sourceRightsDisposition']['p'],'registered_source_reuse_unconfirmed')
+        moved,meta,diag=evaluate(a={**a,'independentImageEvidence':None})
+        self.assertEqual(moved['p'],image)
+        self.assertEqual(diag['sourceRightsDisposition']['p'],'registered_source_reuse_unconfirmed')
+        for bad in ({**record,'reuseProhibited':True},{**record,'assetOrigin':'copied'}):
             self.assertNotIn('p',evaluate(record=bad)[0])
-        self.assertNotIn('p',evaluate(a={**a,'independentImageEvidence':None})[0])
+        self.assertNotIn('p',evaluate(a={**a,'independentImageEvidence':None,'sha256':None})[0])
+        self.assertNotIn('p',evaluate(a={**a,'independentImageEvidence':None,'directImageReviewed':False})[0])
         self.assertNotIn('p',evaluate(a={**a,'sha256':old['sha256']})[0])
         # Same restricted path is still prohibited even with a different query
         # and source storefront; a new URL alone does not establish independence.
