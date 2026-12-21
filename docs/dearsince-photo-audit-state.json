@@ -31425,5 +31425,91 @@
         "nextAction": "Track existing evidence in PR1116 replay and regular publication; verify applicable reuse basis."
       }
     ]
+  },
+  "photoSourceGapResearch20261222_0118": {
+    "checkedAt": "2026-12-22T01:18:50+09:00",
+    "main": "498dc0b58a04538e4e5adfd55df0b46f88f49373",
+    "collection": {
+      "runId": 50823080273,
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8891,
+      "missingImageReference": 3969,
+      "missingWithoutRegisteredSource": 3497,
+      "attempted": 2,
+      "candidateCount": 465,
+      "readyCount": 1,
+      "readyId": "listed:ef5e21fd986957ec9bd77006",
+      "reuseUnconfirmed": true,
+      "mainPhotoMappings": 594
+    },
+    "publicationReplay": {
+      "pr": 1116,
+      "head": "a76caf978f153f763b876fdb9fbf6e447a90b8c9",
+      "runId": 50832758672,
+      "ciRunId": 50832758744,
+      "checks": "6 completed success",
+      "replay": "success; photo-only full regression; exact 1 ID staged; no catalog changes",
+      "stagedId": "listed:ef5e21fd986957ec9bd77006",
+      "stagedImage": "https://somebymi.co.kr/web/product/big/202412/a999d301185a29d914f5127d74345f2f.jpg",
+      "mainDeltaBeforeMerge": "26 commits; only cleanserOfficialFormats.json and cleanserTaxonomyReviewedFoam20261221SearchIndex.test.js; independent of changed publication lane code; mergeable clean",
+      "merged": true,
+      "mergeCommit": "498dc0b58a04538e4e5adfd55df0b46f88f49373",
+      "mainTargetMapped": false,
+      "productionDeployment": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "productionSha": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "productionNewImageVerified": false,
+      "latestPublicationFailure": {
+        "runId": 50818470304,
+        "reason": "combined regression 8 failures; readyCount 0; isolated fallback empty; not a valid no-op",
+        "scope": "formula/catalog owner; do not hide failure"
+      },
+      "notes": "No separate deployment or dispatch; no-op only when preparation and validation succeeded; failed preparation/regression remains closed; actual production publication and reuse basis not established."
+    },
+    "records": [
+      {
+        "id": "listed:d048a50eb34a62e0632dab21",
+        "name": "네이처리퍼블릭 비타페어C PDRN 광채 세럼 30ml",
+        "referencePage": "https://www.naturerepublic.com/goods/goods/view?no=14605",
+        "sourcePage": "https://www.dodoskin.com/products/nature-republic-vitapair-c-pdrn-radiance-serum-30ml",
+        "image": "https://www.dodoskin.com/cdn/shop/files/NATUREREPUBLICVitapairCPDRNRadianceSerum30ml-1.webp?v=1744597014&width=3000",
+        "sourceType": "retailer_reference",
+        "directImageReviewed": true,
+        "visualEvidence": "Actual image URL rendered in web reader: single yellow transparent bottle white cap; NATURE REPUBLIC VITAPAIR C PDRN RADIANCE SERUM 30 mL label, white background, no person or added promotion. Official product name/30ml and seller title match. Independent origin not established; no hash measured.",
+        "termsUrl": "https://www.dodoskin.com/products/nature-republic-vitapair-c-pdrn-radiance-serum-30ml",
+        "termsObserved": "Product page Citation Image Copyright Statement expressly prohibits unauthorized use or reproduction of all site images.",
+        "disposition": "source_reuse_restricted",
+        "publicationAllowed": false,
+        "sha256": null,
+        "nextAction": "Exclude this source; do not repeat or rehost."
+      },
+      {
+        "id": "listed:d048a50eb34a62e0632dab21",
+        "name": "네이처리퍼블릭 비타페어C PDRN 광채 세럼 30ml",
+        "sourcePage": "https://mapetitecoree.com/en/products/nature-republic-vitapair-c-pdrn-radiance-serum-30ml",
+        "imageSearchCandidate": "https://mapetitecoree.com/cdn/shop/files/NATURE-REPUBLIC-Vitapair-C-PDRN-Radiance-Serum-30ml-Ma-Petite-Coree.png?v=1747478558",
+        "directImageReviewed": false,
+        "termsUrl": "https://mapetitecoree.com/en/pages/mentions-legales",
+        "termsObserved": "Section 7 expressly restricts reproduction/publication without prior written authorization; website terms personal noncommercial use.",
+        "disposition": "source_reuse_restricted",
+        "publicationAllowed": false,
+        "nextAction": "Exclude source; no image download or further review."
+      },
+      {
+        "id": "listed:d048a50eb34a62e0632dab21",
+        "name": "네이처리퍼블릭 비타페어C PDRN 광채 세럼 30ml",
+        "sourcePage": "https://gloviaonline.com/products/nature-republic-vitapair-c-pdrn-radiance-serum-30ml",
+        "imageSearchCandidate": "https://gloviaonline.com/cdn/shop/files/product_images_1758721226.73898406408039064_5155146361758721290.jpg?v=1758721460&width=1946",
+        "directImageReviewed": false,
+        "termsUrl": "https://gloviaonline.com/policies/legal-notice",
+        "termsObserved": "Intellectual Property Rights explicitly covers product images and prohibits copying/reproduction/distribution without prior written consent.",
+        "disposition": "source_reuse_restricted",
+        "publicationAllowed": false,
+        "nextAction": "Exclude source; investigate separately licensed or original capture only."
+      }
+    ],
+    "newTechnicalApprovals": 0,
+    "newProductionPublications": 0,
+    "limitations": "Search previews used only for discovery; one direct image rendered, no new SHA or production browser receipt. Source reuse for existing cream remains unverified; no modification of product IDs/recommendations."
   }
 }
