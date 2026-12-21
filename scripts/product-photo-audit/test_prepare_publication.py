@@ -134,3 +134,18 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn('p',check(sa={**original,'reuseProhibited':True})['ready'])
         self.assertNotIn('p',check(policy={'Brand':{'rightsStatus':'prior_permission_needed'}})['ready'])
         self.assertNotIn('p',check(extra=[{**source,'id':'unrelated','name':'Unrelated product'}])['ready'])
+
+    def test_four_user_checks_reported_separately_from_source_blocks(self):
+        _, report=self.check(a={**self.a,'rightsConfirmed':False,'reuseBasis':None,'rightsEvidence':None})
+        self.assertEqual(report['fourCheckPassCount'],1)
+        self.assertEqual(report['readyCount'],1)
+        self.assertTrue(all(report['fourChecks']['p']['checks'].values()))
+        _, report=self.check(a={**self.a,'reuseProhibited':True})
+        self.assertTrue(report['fourChecks']['p']['technicalPass'])
+        self.assertEqual(report['readyCount'],0)
+        self.assertIn('source_reuse_restricted',report['fourChecks']['p']['otherBlocks'])
+        _, report=self.check(a={**self.a,'advertisingTextFreeVerified':False})
+        self.assertFalse(report['fourChecks']['p']['checks']['cleanProductImage'])
+        self.assertFalse(report['fourChecks']['p']['technicalPass'])
+        _, report=self.check(a={**self.a,'productionBrowserVerified':False})
+        self.assertFalse(report['fourChecks']['p']['checks']['loadsNormally'])
