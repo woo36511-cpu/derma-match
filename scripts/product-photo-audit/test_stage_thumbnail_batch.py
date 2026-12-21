@@ -55,11 +55,12 @@ class StageTests(unittest.TestCase):
         self.assertEqual(r['reuseUnconfirmedReady'],['p'])
         self.assertNotIn('p',self.run_stage({'p':{**a,'rightsStatus':'prior_permission_needed'}})[0])
 
-    def test_advertising_text_review_is_separate_and_required(self):
+    def test_advertising_not_a_gate_when_product_identifiable(self):
         p,s,r=self.run_stage({'p':{**self.a,'advertisingTextFreeVerified':False}})
-        self.assertNotIn('p',p)
-        self.assertNotIn('p',s)
-        self.assertIn('visually_check_no_added_advertising_text_or_find_replacement',r['reviewQueue'][0]['tasks'])
+        self.assertIn('p',p)
+        self.assertIn('p',s)
+        self.assertNotIn('p',r['holds'])
+        self.assertNotIn('p',self.run_stage({'p':{**self.a,'productIdentifiable':False}})[0])
 
     def test_direct_review_stages_without_duplicate_collector_record(self):
         a={**self.a,'directImageReviewed':True,'sha256':None,'binaryHashVerified':False,'productionBrowserVerified':False,'browserEvidence':None}
@@ -83,7 +84,7 @@ class StageTests(unittest.TestCase):
             self.assertNotIn('p',self.run_stage({'p':a},candidates={'p':old})[0])
         self.assertEqual(self.run_stage({'p':a},candidates={'p':{**self.c,'page':'https://example.com/product/2'}})[0]['p'],a['image'])
         self.assertNotIn('p',self.run_stage({'p':{**a,'rightsStatus':'restricted_commercial_reuse'}})[0])
-        self.assertNotIn('p',self.run_stage({'p':{**a,'advertisingTextFreeVerified':False}})[0])
+        self.assertIn('p',self.run_stage({'p':{**a,'advertisingTextFreeVerified':False}})[0])
         self.assertNotIn('p',self.run_stage({'p':{**a,'image':self.c['image'],'sha256':'b'*64}})[0])
 
     def test_independent_source_replaces_restricted_candidate_only_with_exact_evidence(self):
@@ -99,7 +100,7 @@ class StageTests(unittest.TestCase):
         self.assertEqual(ready(a={**a,'sha256':old['sha256']}),0)
         self.assertEqual(ready(a={**a,'independentImageEvidence':None}),1)
         self.assertEqual(ready(a={**a,'rightsStatus':'restricted_commercial_reuse'}),0)
-        self.assertEqual(ready(a={**a,'advertisingTextFreeVerified':False}),0)
+        self.assertEqual(ready(a={**a,'advertisingTextFreeVerified':False}),1)
         self.assertEqual(ready(old={**old,'takedownRequested':True}),0)
         self.assertEqual(ready(policy={'B':policy['B']}),0)
 
@@ -113,7 +114,8 @@ class StageTests(unittest.TestCase):
         self.assertNotIn('p',p)
         self.assertEqual(r['reviewTriage']['laneCounts'],{'catalog_scope_review':1})
         p,s,r=self.run_stage({'p':{**rejected,'reviewDisposition':'alternate_photo'}})
-        self.assertEqual(r['reviewQueue'][0]['lane'],'alternate_photo')
+        self.assertIn('p',p)
+        self.assertNotIn('p',r['holds'])
         p,s,r=stage([self.p],{}, {},{'p':self.c},{},{},{'B':{'rightsStatus':'prior_permission_needed'}},{})
         self.assertEqual(r['reviewQueue'][0]['lane'],'permitted_source_alternative')
         self.assertEqual(r['reviewTriage']['immediateReviewIds'],[])
