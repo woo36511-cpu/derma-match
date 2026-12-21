@@ -7,6 +7,8 @@ on:
       - '.github/workflows/photo-publication-isolation-replay.yml'
       - 'scripts/select-publication-lane*'
       - 'scripts/*publication*.sh'
+      - 'scripts/product-photo-audit/**'
+      - '.github/workflows/product-photo-collection.yml'
 permissions:
   contents: read
   actions: read

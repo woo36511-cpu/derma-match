@@ -48,7 +48,7 @@ export function getCategoryLabel(key) {
 }
 
 export function isProductAvailable(product) {
-  return !!product && product.isAvailable !== false && !isDiscontinued(product);
+  return !!product && !product.qualificationReviewBlock && product.isAvailable !== false && !isDiscontinued(product);
 }
 
 export function isValidProductLink(link) {

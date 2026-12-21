@@ -39,3 +39,33 @@ test('actual 1391 evidence batch is append-only and replays the native integrato
  assert.deepEqual(merged.evidence,published);
  assert.deepEqual(merged.addedFacts.map(x=>x.field).sort(),Object.keys(batch[id].facts).sort());
 });
+
+test('formula-confirmed ordinary caution and label do not imply adverse effects or need numerical scores',()=>{
+ const f={...formula,hydrationSignal:true,ingredients:[...formula.ingredients,'향료']};
+ const historical={...old,fullIngredients:f.ingredients};
+ const e={...evidence,formulaHash:fingerprint(f),observations:{functionalClaim:'주름개선 및 미백기능성 표시; 효과 수치 미확인',cautionSignal:'기존 검수 기록에 향료 표시; 실제 자극도 미확인'}};
+ const a={...args,formulas:{[id]:f},approvals:[historical],evidenceById:{[id]:e}};
+ const before=JSON.stringify(a),r=recheckLegacyHolds(a);
+ assert.equal(r.results[0].status,'needs_basic_runtime_validation');
+ assert.deepEqual(r.results[0].cautionIngredients,['향료']);
+ assert.equal(r.proposed.length,0);
+ const [proposal]=r.basicRestorationReviews;
+ assert.equal(proposal.record.legacyRestoration.existingId,42);
+ assert.deepEqual(proposal.record.legacyRestoration.previousAudit,historical.catalogAudit);
+ assert.equal(proposal.record.hydrationLevel,null);assert.equal(proposal.record.texture,null);
+ assert.equal(proposal.record.tolerability,'unconfirmed');assert.equal(proposal.record.sensitivitySafe,false);
+ assert.equal(JSON.stringify(a),before);
+ const check=next=>recheckLegacyHolds({...a,evidenceById:{[id]:next}});
+ const {facialUse,...withoutFace}=e.facts;
+ const missing=check({...e,facts:{...withoutFace,useDirections:fact('피부에 펴 바름','피부에 펴 바름')}});
+ assert.equal(missing.results[0].status,'needs_evidence');
+ assert.deepEqual(missing.results[0].gaps,['official_face_use']);
+ for(const obs of [{confirmedAdverseReaction:true},{unresolvedVersionConflict:true}]) {
+  const blocked=check({...e,observations:{...e.observations,...obs}});
+  assert.equal(blocked.results[0].status,'hard_hold');assert.equal(blocked.basicRestorationReviews.length,0);
+ }
+ for(const cautionSignal of ['기존 검수 기록에 향료 표시; 실제 부작용 확인','기존 검수 기록에 에탄올 표시; 실제 자극도 미확인']){
+  const unknown=check({...e,observations:{...e.observations,cautionSignal}});
+  assert.equal(unknown.results[0].status,'needs_policy_review');assert.equal(unknown.basicRestorationReviews.length,0);
+ }
+});

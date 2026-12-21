@@ -88,3 +88,12 @@ test("related held pack size blocks an otherwise eligible independent basic prod
  expect((await select()).map(x=>x.id)).toContain(id);
  expect((await select({strictApprovals:[prior]})).map(x=>x.id)).not.toContain(id);
 });
+
+test("previous legacy basic record cannot ignore a new explicit safety or fact conflict",async()=>{
+ const e=require("../data/catalogQualificationEvidence.json");
+ const id="lookup:aestura:1117",row=e[id];
+ expect((await select()).map(r=>r.id)).toContain(id);
+ for(const changed of [{...row,observations:{...row.observations,confirmedAdverseReaction:true}},{...row,facts:{...row.facts,role:{...row.facts.role,unresolvedConflict:true}}}]){
+  expect((await select({evidenceData:{...e,[id]:changed}})).some(r=>r.id===id)).toBe(false);
+ }
+});
