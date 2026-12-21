@@ -30946,5 +30946,138 @@
     "notes": [
       "No direct image approval, main or deployment change. Existing checkpoint and evidence unchanged. No re-download of known candidates."
     ]
+  },
+  "photoSourceGapResearch20261221_2215": {
+    "checkedAt": "2026-12-21T22:15:29+09:00",
+    "mainObserved": "f13b50ef99aac3fa475b1fd1c0ff832670d54c97",
+    "collection": {
+      "runId": 50807762606,
+      "collect": "success",
+      "persist": "success",
+      "checkpointBlob": "f8f1cedb138d70c46a54429e3558c02d9cc32278",
+      "effectiveRows": 8892,
+      "missingImageReference": 3968,
+      "missingWithoutRegisteredSource": 3494,
+      "attempted": 3,
+      "readyCount": 0,
+      "candidateCount": 462,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "mainPhotoMappings": 594,
+      "testsPython": 109,
+      "testsApp": 24
+    },
+    "records": [
+      {
+        "id": "listed:c5fbfbab9ee2b2819a452f7d",
+        "name": "루트 베리어 하이드로 토너",
+        "brand": "네이처리퍼블릭",
+        "attemptedSource": "https://www.naturerepublic.com/goods/goods/view?no=15065",
+        "status": "hold",
+        "reason": "http_403",
+        "attempts": 1,
+        "sourceType": "official_reference",
+        "observed": "Current durable checkpoint confirms exact registered page was attempted; access denied. No independent alternative confirmed from fresh search.",
+        "nextAction": "Find independently permitted retailer or licensed asset; do not retry same denied origin.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:d048a50eb34a62e0632dab21",
+        "name": "비타페어C PDRN 광채 세럼",
+        "brand": "네이처리퍼블릭",
+        "attemptedSource": "https://www.naturerepublic.com/goods/goods/view?no=14605",
+        "status": "hold",
+        "reason": "http_403",
+        "attempts": 1,
+        "sourceType": "retailer_reference",
+        "alternativeReferences": [
+          "https://www.ssg.com/item/itemView.ssg?itemId=1000674760966"
+        ],
+        "observed": "SSG product name and 30ml match; page lists Nature Republic seller store, so independent capture and reuse are unverified.",
+        "nextAction": "Look for independently produced or specifically authorized image, not brand-store rehosting.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:c587c5617aee08e7202c0e68",
+        "name": "리얼 스퀴즈 알로에베라 크림",
+        "brand": "네이처리퍼블릭",
+        "attemptedSource": "https://www.naturerepublic.com/goods/goods/view?no=10316",
+        "status": "hold",
+        "reason": "http_403",
+        "attempts": 1,
+        "sourceType": "retailer_reference",
+        "alternativeReferences": [
+          "https://www.ssg.com/item/itemView.ssg?itemId=1000012628212",
+          "https://www.gsshop.com/prd/prd.gs?lsectid=1660621&lseq=405302&prdid=17512696&rank=57&sectid=1660621",
+          "https://www.lotteon.com/p/product/LD167773149"
+        ],
+        "observed": "Product name matches; first two are brand seller/store references. Actual image provenance and package identity unverified. Not independent image proof.",
+        "nextAction": "Find permitted separately produced asset; do not approve from seller name alone.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:0741bba36a7b0c9e025b0e69",
+        "brand": "닥터디퍼런트",
+        "name": "CEQ 항산화 기미 세럼",
+        "sourceType": "official_reference",
+        "url": "https://www.drdifferent.com/product/detail.html?cate_no=110&display_group=1&product_no=18",
+        "observed": "Official CEQ serum product 18 and 30ml disclosure confirmed; catalog 15ml is not a photo rejection criterion; visual product/version and actual image not confirmed.",
+        "robotsStatus": "unverified_in_web_reader",
+        "nextAction": "Check permitted source and actual product image once.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:3a36bfda1fa258efbc132825",
+        "brand": "메디큐브",
+        "name": "제로 모공 펩타이드 수분크림",
+        "sourceType": "official_reference",
+        "url": "https://themedicube.co.kr/product/detail.html?product_no=3031",
+        "observed": "Official exact product name and 60ml confirmed; product 3031.",
+        "robotsStatus": "unverified_in_web_reader",
+        "nextAction": "Confirm permitted source and actual image before authorization.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:ef5e21fd986957ec9bd77006",
+        "brand": "썸바이미",
+        "name": "아하 바하 파하 30 데이즈 미라클 크림",
+        "sourceType": "official_reference",
+        "url": "https://somebymi.co.kr/product/detail.html?product_no=79",
+        "observed": "Official disclosure matches product name, 60g, product 79.",
+        "robotsStatus": "unverified_in_web_reader",
+        "nextAction": "Confirm permitted source and actual image before authorization.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      },
+      {
+        "id": "listed:6d704bc77712d29f53aea167",
+        "brand": "케어놀로지",
+        "name": "비파인 더 아크 포어 딥 클렌저",
+        "sourceType": "official_reference",
+        "url": "https://carenology95.com/product/detail.html?cate_no=43&display_group=1&product_no=324",
+        "observed": "Official name and product 324, 135ml confirmed; catalog 120ml is not a photo rejection criterion. Other version differences unverified.",
+        "robotsStatus": "unverified_in_web_reader",
+        "nextAction": "Confirm same product appearance and permissible source.",
+        "directImageReviewed": false,
+        "rightsStatus": "unverified",
+        "publicationAllowed": false
+      }
+    ],
+    "notes": [
+      "Exact three Nature Republic policy URLs have attemptedSource and HTTP 403 holds in checkpoint; earlier zero-attempt run was not proof of a matcher failure.",
+      "Derma Factory EGF image direct open was unavailable; existing decoded hash retained, no new approval or download. Open Beauty Facts product search blocked by robots in web tool; no bypass attempted.",
+      "No changes to collection policy, main, IDs, recommendation, deployment, or schedule."
+    ]
   }
 }
