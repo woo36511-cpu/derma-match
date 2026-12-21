@@ -29,6 +29,8 @@ const lashListings = new Set([
 module.exports = function getAdultFacialScopeIssue(product) {
   const name = String(product?.name ?? "").normalize("NFKC");
   const scope = product?.usageArea;
+  // The Korean importer lists Clubman SKU 31 as eau de toilette, not a facial toner.
+  if (product?.id === "listed:712fd3285cc831717ef3ac05") return "향수 제외 범위";
   // Exclude only explicit cleansing balms; retain saved IDs and original catalog records.
   // Dr.Ceuracle 1529 is explicitly described as melting balm-to-foam on its domestic product page:
   // https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1529
