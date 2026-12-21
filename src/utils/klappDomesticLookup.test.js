@@ -5,7 +5,7 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 
 const listings = [
   {
-    "id": "listed:2d9e6ae558a2838baac9a0146",
+    "id": "listed:2d9e6ae558a2838baac9a014",
     "name": "클랍 클린&액티브 클렌징 로션",
     "brand": "클랍",
     "brandAlias": "KLAPP",
@@ -18,7 +18,7 @@ const listings = [
     "formulaVerified": false
   },
   {
-    "id": "listed:5b6ec1f79a0bfefcede8c27cf88f4ad",
+    "id": "listed:5b6ec1f79a0bfefcede8c27c",
     "name": "클랍 A 클래식 리바이탈 세럼",
     "brand": "클랍",
     "brandAlias": "KLAPP",
@@ -31,7 +31,7 @@ const listings = [
     "formulaVerified": false
   },
   {
-    "id": "listed:3367a49912f1ef037fc9fbf827d62e6",
+    "id": "listed:3367a49912f1ef037fc9fbf8",
     "name": "클랍 A 클래식 크림",
     "brand": "클랍",
     "brandAlias": "KLAPP",
