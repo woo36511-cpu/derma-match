@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:48:12Z",
-  "baseCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+  "updatedAt": "2026-12-21T14:49:58.518Z",
+  "baseCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,13 +2386,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "키노닉스",
+  "nextBrandKey": "키오스킨",
   "counts": {
     "queue": 476,
-    "brandsChecked": 388,
+    "brandsChecked": 390,
     "brandsFullyCovered": 36,
-    "newCandidates": 460,
-    "pendingPublication": 307
+    "newCandidates": 471,
+    "pendingPublication": 316
   },
   "brands": {
     "스콧해미쉬": {
@@ -2786,11 +2786,21 @@
         }
       ],
       "faceCareRecheck": {
-        "checkedAt": "2026-12-21T12:48:12Z",
+        "checkedAt": "2026-12-21T14:49:58.518Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
-        "listed": 5,
+        "pagesChecked": [
+          1
+        ],
         "lastPage": 1,
-        "observation": "공식 Face Care의 5종이 기존 확인 범위와 일치. 국내 판매처 전수는 미확인."
+        "listed": 5,
+        "matchedExistingIds": [
+          "lookup:bioturm:950",
+          "lookup:bioturm:951",
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061",
+          "lookup:bioturm:957"
+        ],
+        "observation": "공식 목록의 5종이 기존 검색과 일치. 독립 국내 판매처 전수 및 사이트맵 범위 미확인 유지."
       },
       "latestRevisit": {
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
@@ -82021,13 +82031,17 @@
           "checkedAt": "2026-12-21T12:48:12Z",
           "stockStatus": "public_order_option_visible",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged",
           "pr": 1180,
           "head": "029c039e7b82ab80e8c384928ef0210707372341",
           "officialDetailUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-200ml/570/category/165/display/1/",
           "representativeImageCandidateUrl": "https://cleardea.com/web/product/small/202610/31d9ef64ecd618983c10e96724453cda.jpg",
           "imageSource": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-200ml/570/category/165/display/1/",
-          "photoStatus": "source_linked_image_candidate_pending_photo_review"
+          "photoStatus": "source_linked_image_candidate_pending_photo_review",
+          "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303",
+          "production": {
+            "status": "pending_current_production"
+          }
         },
         {
           "id": "listed:54deccbe9153c60318be74d8",
@@ -82043,13 +82057,17 @@
           "checkedAt": "2026-12-21T12:48:12Z",
           "stockStatus": "public_order_option_visible",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged",
           "pr": 1180,
           "head": "029c039e7b82ab80e8c384928ef0210707372341",
           "officialDetailUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
           "representativeImageCandidateUrl": "https://cleardea.com/web/product/small/202610/95df66802c6be4b37aaeff024f964efd.jpg",
           "imageSource": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
-          "photoStatus": "source_linked_image_candidate_pending_photo_review"
+          "photoStatus": "source_linked_image_candidate_pending_photo_review",
+          "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303",
+          "production": {
+            "status": "pending_current_production"
+          }
         }
       ],
       "unconfirmed": [
@@ -82101,10 +82119,392 @@
       ],
       "candidates": [],
       "scopeFollowUpId": "listed:712fd3285cc831717ef3ac05"
+    },
+    "키노닉스": {
+      "brand": "키노닉스",
+      "aliases": [
+        "Keenoniks"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-21",
+      "categories": {
+        "cleanser": "공식 클렌징패드 1쪽 끝, 정규 본품 2건",
+        "toner": "토너&미스트 1쪽 및 토너패드 2쪽 끝, 정규 본품 3건",
+        "serum": "앰플&에센스 1쪽 끝, 단품 1건",
+        "moisturizer": "크림 1쪽 끝, 누락 단품 1건 및 기존 크림 대응 후보 1건"
+      },
+      "sources": [
+        {
+          "url": "https://www.keenoniks.co.kr/product/list.html?cate_no=92",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listed": 36
+        },
+        {
+          "url": "https://www.keenoniks.co.kr/product/list.html?cate_no=54",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.keenoniks.co.kr/product/list.html?cate_no=101",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.keenoniks.co.kr/product/list.html?cate_no=93",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "url": "https://www.keenoniks.co.kr/product/list.html?cate_no=65",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.keenoniks.co.kr/product/list.html?cate_no=24",
+          "lastPage": 1
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002957",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "올리브영 브랜드관 본문 상품 행·마지막 페이지",
+        "공개 사이트맵의 실제 상품 범위",
+        "기존 올리브영 원더 레미디 세라마이드 고보습 크림 50ml와 공식 상품 163의 국내 표시 차이 및 동일 버전"
+      ],
+      "identityReview": [
+        {
+          "id": "listed:291232530dc850d1aeac4ff5",
+          "sourceProductId": "163",
+          "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EA%B3%A0%EB%B3%B4%EC%8A%B5-%ED%81%AC%EB%A6%BC-50ml/163/category/24/display/1/",
+          "reason": "제품군·용량이 대응하며 원더 레미디 명칭 차이는 기존 ID로 대조 대기. 신규 수량 제외."
+        }
+      ],
+      "candidates": [
+        {
+          "name": "키노닉스 히비스커스 오일 클렌징패드",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "cleanser",
+          "volume": "70매",
+          "sourceProductId": "313",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+          "id": "listed:1f342664fc6d81b2cac81d67",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202601/98ef2ca792949b90b8cc0f3323226f43.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        },
+        {
+          "name": "키노닉스 모링가 원스텝 클렌징 패드",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "cleanser",
+          "volume": "70매",
+          "sourceProductId": "160",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+          "id": "listed:a130c649d83bccec49f4475f",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202501/882feb2067ad2ae48a7bb2593e48b7d5.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        },
+        {
+          "name": "키노닉스 양배추 각질 진정 패드",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "toner",
+          "volume": "70매",
+          "sourceProductId": "11",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+          "id": "listed:160019cd8da02d0e319b5f8a",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202501/6564337dd86f0aa4305ddf089bd3bd23.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        },
+        {
+          "name": "키노닉스 아줄렌 수분 밀착 패드",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "toner",
+          "volume": "80매",
+          "sourceProductId": "131",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+          "id": "listed:a26b7e2dc29b6dd836519163",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202501/6a2238ae3dff6f09faaea30f99c4599e.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        },
+        {
+          "name": "키노닉스 세라마이드 오로라 듀이 토너",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "toner",
+          "volume": "300ml",
+          "sourceProductId": "275",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+          "id": "listed:d4bb929a27ba62e8dbb351b2",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202507/5c46f3b2f14a92b2eaa72286ffa8e5c2.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        },
+        {
+          "name": "키노닉스 비타 씨 브라이트닝 세럼",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "272",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+          "id": "listed:bddf9350b32fdfaf7dddf6e9",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202504/1f833da01da4e704930bd893b87137c3.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        },
+        {
+          "name": "키노닉스 양배추 진정 수딩 크림",
+          "brand": "키노닉스",
+          "brandAlias": "Keenoniks",
+          "category": "moisturizer",
+          "volume": "60ml",
+          "sourceProductId": "170",
+          "listingUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EC%A7%84%EC%A0%95-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-60ml/170/category/24/display/1/",
+          "id": "listed:2f9cf3d9079afbbe05a5eb11",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "purchase_control_present_stock_unconfirmed",
+          "registration": "open_ci_pending",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+          "representativeImageUrl": "https://www.keenoniks.co.kr/web/product/small/202305/426bf2a3f5019f99c0361a625aa29cbe.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EC%A7%84%EC%A0%95-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-60ml/170/category/24/display/1/",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge"
+        }
+      ]
+    },
+    "키엘": {
+      "brand": "키엘",
+      "aliases": [
+        "KIEHL'S",
+        "KIEHLS"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-21",
+      "categories": {
+        "cleanser": "클렌저·스크럽 목록 7개 행, 미드나잇 오일 단품 확인",
+        "toner": "토너 목록 8개 행, 밀크 필링 토너 단품 확인",
+        "serum": "에센스 13 표시 중 첫 12개 카드, 수퍼 세럼 단품 확인",
+        "moisturizer": "보습 목록 9개 카드, 크림 목록 14 표시 중 첫 12개 카드, 수퍼 소프트 크림 단품 확인"
+      },
+      "sources": [
+        {
+          "url": "https://www.kiehls.co.kr/kr/site-map.html",
+          "status": "category_links_read"
+        },
+        {
+          "url": "https://www.kiehls.co.kr/kr/skincare/view-all-skincare",
+          "status": "partial",
+          "lastPage": null
+        },
+        {
+          "url": "https://www.kiehls.co.kr/kr/view-all-skincare/cleansers-scrubs",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 7
+        },
+        {
+          "url": "https://www.kiehls.co.kr/kr/view-all-skincare/toners",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 8
+        },
+        {
+          "url": "https://www.kiehls.co.kr/kr/view-all-skincare/moisturizers",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 9
+        },
+        {
+          "url": "https://www.kiehls.co.kr/kr/view-all-skincare/essence",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "next_link_returned_first_page"
+        },
+        {
+          "url": "https://www.kiehls.co.kr/kr/view-all-skincare/cream",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "next_page_unconfirmed"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A015993",
+          "status": "partial",
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "전체상품·에센스·크림의 나머지 실제 페이지",
+        "맨 케어 및 독립 국내 판매처 전체",
+        "보이는 다른 SKU·옵션의 개별 상품 상세와 리뉴얼 동일성. 수퍼 소프트 크림 75ml 옵션 별도 대조 대기."
+      ],
+      "candidates": [
+        {
+          "brand": "키엘",
+          "brandAlias": "Kiehl's",
+          "sourceProductId": "KHL919",
+          "name": "키엘 미드나잇 클렌징오일",
+          "category": "cleanser",
+          "volume": "175ml",
+          "listingUrl": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9E%87-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/KHL919.html?dwvar_KHL919_size=175_ml",
+          "id": "listed:f6dbe9b87b011eebcbd72f2e",
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_at_official_detail",
+          "registration": "open_ci_pending",
+          "representativeImageUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/ko_KR/dwb8823730/HK-product/KHL919/3605971307928.webp?q=70&sfrm=jpg&sh=68&sm=cut&sw=68",
+          "imageSource": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9E%87-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/KHL919.html?dwvar_KHL919_size=175_ml",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1"
+        },
+        {
+          "brand": "키엘",
+          "brandAlias": "Kiehl's",
+          "sourceProductId": "WW0115KIE",
+          "name": "키엘 밀크 필링 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "listingUrl": "https://www.kiehls.co.kr/kr/daily-refining-milk-peel-toner/WW0115KIE.html?dwvar_WW0115KIE_size=200ml",
+          "id": "listed:9e58c8190830b60a91bf7b4c",
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_at_official_detail",
+          "registration": "open_ci_pending",
+          "representativeImageUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/default/dw72002e03/Kiehls_ECOMM_2000/2020_product/4935421740692_milkpeel.webp?q=70&sfrm=png&sh=340&sm=cut&sw=340",
+          "imageSource": "https://www.kiehls.co.kr/kr/daily-refining-milk-peel-toner/WW0115KIE.html?dwvar_WW0115KIE_size=200ml",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1"
+        },
+        {
+          "brand": "키엘",
+          "brandAlias": "Kiehl's",
+          "sourceProductId": "WW0116KIE",
+          "name": "키엘 수퍼 세럼",
+          "category": "serum",
+          "volume": "50ml",
+          "listingUrl": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%84%B8%EB%9F%BC/WW0116KIE.html?dwvar_WW0116KIE_size=50ml",
+          "id": "listed:76436e1ec8fa0de081c3b34c",
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_at_official_detail",
+          "registration": "open_ci_pending",
+          "representativeImageUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/ko_KR/dw31848de1/Kiehls_ECOMM_2000/SKIN_CARE/Serums/WW0116KIE/3605972256249-Vital-Skin-Strengthening-Super-Serum-50ml.webp?q=70&sfrm=png&sh=340&sm=cut&sw=340",
+          "imageSource": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%84%B8%EB%9F%BC/WW0116KIE.html?dwvar_WW0116KIE_size=50ml",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1"
+        },
+        {
+          "brand": "키엘",
+          "brandAlias": "Kiehl's",
+          "sourceProductId": "WW0250KIE",
+          "name": "키엘 수퍼 소프트 크림",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "listingUrl": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%86%8C%ED%94%84%ED%8A%B8-%ED%81%AC%EB%A6%BC/WW0250KIE.html?dwvar_WW0250KIE_size=50ml",
+          "id": "listed:7c321cffb307d440b561610a",
+          "checkedAt": "2026-12-21T14:49:58.518Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_at_official_detail",
+          "registration": "open_ci_pending",
+          "representativeImageUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/default/dw42e16c07/images/face-moisturizers/WW0250KIE/3605972834768%20_1.webp?q=70&sfrm=jpg&sh=340&sm=cut&sw=340",
+          "imageSource": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%86%8C%ED%94%84%ED%8A%B8-%ED%81%AC%EB%A6%BC/WW0250KIE.html?dwvar_WW0250KIE_size=50ml",
+          "photoReviewStatus": "official_source_reference_pending_independent_photo_review",
+          "formulaReviewStatus": "awaiting_search_merge",
+          "pr": 1182,
+          "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-21T12:48:12Z",
+    "checkedAt": "2026-12-21T14:49:58.518Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-21T06:47:04.000Z",
       "requestedAt": "2026-12-21T06:43:09.474Z",
@@ -82349,7 +82749,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "f125df98a81613a5414f008417af04632415d0c7",
+    "latestUnpublishedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -83002,24 +83402,27 @@
     },
     "currentRoundProductionSearchVerified": 0,
     "currentRoundFormulaResultsCounted": 0,
-    "pendingReason": "minimum_six_hour_interval_not_reached_current_1615_kst_slot_unused",
+    "pendingReason": "deferred_minimum_six_hour_interval",
     "mainExactLookupVerified": 3,
     "mainCatalogCount": 4192,
     "mainWorkflowRunId": 50793274522,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
-        "pr": 1170,
-        "head": "21355308d33d5aac86e12ad6eaaff32291b306d8",
-        "mergeCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
-        "items": 5,
+        "pr": 1180,
+        "head": "029c039e7b82ab80e8c384928ef0210707372341",
+        "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303",
+        "lookupIds": [
+          "listed:2d950f60d6c76dbd37556b12",
+          "listed:54deccbe9153c60318be74d8"
+        ],
         "status": "merged_main_pending_production"
       }
     ],
     "reconciledMergedSearchPrs": [
       739
     ],
-    "mainSearchRegisteredThisRun": 3,
+    "mainSearchRegisteredThisRun": 2,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -83129,9 +83532,9 @@
       "productionCatalogDisplayedCount": 8571
     },
     "searchRegistrationPending": {
-      "pr": 1173,
-      "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
-      "items": 1,
+      "pr": 1182,
+      "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+      "items": 11,
       "status": "open_ci_in_progress"
     },
     "mainWorkflowConclusion": null,
@@ -83966,7 +84369,7 @@
       "checkedAt": "2026-12-21T12:48:12Z",
       "searchPr": 1180,
       "head": "029c039e7b82ab80e8c384928ef0210707372341",
-      "status": "pending_search_merge_and_independent_photo_review",
+      "status": "merged_main_pending_production_and_independent_photo_review",
       "products": [
         {
           "id": "listed:2d950f60d6c76dbd37556b12",
@@ -83988,6 +84391,162 @@
           "imageSource": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
           "photoStatus": "source_linked_image_candidate_pending_photo_review"
         }
+      ],
+      "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
+    },
+    "latestObservedProductionGate": {
+      "checkedAt": "2026-12-21T14:49:58.518Z",
+      "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+      "eligibleMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+      "mainWorkflowRunId": 50820334822,
+      "mainWorkflowConclusion": "success",
+      "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "readyState": "READY",
+      "lastRequestAt": "2026-12-21T12:43:39.413Z",
+      "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
+      "slotStartedAt": "2026-12-21T13:15:00.000Z",
+      "currentSlotExistingRequests": 0,
+      "activeProductionRequests": 0,
+      "status": "deferred_minimum_six_hour_interval",
+      "deploymentRequestedThisRound": false,
+      "reason": "직전 운영 요청 21:43:39 KST. 현재 22:15 구간의 요청은 12월 22일 03:43:39 KST 이후에 두 배포 조건을 다시 확인."
+    },
+    "brandSearchEvidenceHandoffKeenoniks": {
+      "checkedAt": "2026-12-21T14:49:58.518Z",
+      "searchPr": 1182,
+      "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+      "status": "pending_search_merge_and_independent_photo_review",
+      "products": [
+        {
+          "id": "listed:1f342664fc6d81b2cac81d67",
+          "name": "키노닉스 히비스커스 오일 클렌징패드",
+          "brand": "키노닉스",
+          "category": "cleanser",
+          "sourceProductId": "313",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202601/98ef2ca792949b90b8cc0f3323226f43.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:a130c649d83bccec49f4475f",
+          "name": "키노닉스 모링가 원스텝 클렌징 패드",
+          "brand": "키노닉스",
+          "category": "cleanser",
+          "sourceProductId": "160",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202501/882feb2067ad2ae48a7bb2593e48b7d5.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:160019cd8da02d0e319b5f8a",
+          "name": "키노닉스 양배추 각질 진정 패드",
+          "brand": "키노닉스",
+          "category": "toner",
+          "sourceProductId": "11",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202501/6564337dd86f0aa4305ddf089bd3bd23.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:a26b7e2dc29b6dd836519163",
+          "name": "키노닉스 아줄렌 수분 밀착 패드",
+          "brand": "키노닉스",
+          "category": "toner",
+          "sourceProductId": "131",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202501/6a2238ae3dff6f09faaea30f99c4599e.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:d4bb929a27ba62e8dbb351b2",
+          "name": "키노닉스 세라마이드 오로라 듀이 토너",
+          "brand": "키노닉스",
+          "category": "toner",
+          "sourceProductId": "275",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202507/5c46f3b2f14a92b2eaa72286ffa8e5c2.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:bddf9350b32fdfaf7dddf6e9",
+          "name": "키노닉스 비타 씨 브라이트닝 세럼",
+          "brand": "키노닉스",
+          "category": "serum",
+          "sourceProductId": "272",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202504/1f833da01da4e704930bd893b87137c3.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:2f9cf3d9079afbbe05a5eb11",
+          "name": "키노닉스 양배추 진정 수딩 크림",
+          "brand": "키노닉스",
+          "category": "moisturizer",
+          "sourceProductId": "170",
+          "officialDetailUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EC%A7%84%EC%A0%95-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-60ml/170/category/24/display/1/",
+          "representativeImageCandidateUrl": "https://www.keenoniks.co.kr/web/product/small/202305/426bf2a3f5019f99c0361a625aa29cbe.jpg",
+          "imageSource": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EC%A7%84%EC%A0%95-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-60ml/170/category/24/display/1/",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        }
+      ]
+    },
+    "brandSearchEvidenceHandoffKiehls": {
+      "checkedAt": "2026-12-21T14:49:58.518Z",
+      "searchPr": 1182,
+      "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+      "status": "pending_search_merge_and_independent_photo_review",
+      "products": [
+        {
+          "id": "listed:f6dbe9b87b011eebcbd72f2e",
+          "name": "키엘 미드나잇 클렌징오일",
+          "brand": "키엘",
+          "category": "cleanser",
+          "sourceProductId": "KHL919",
+          "officialDetailUrl": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9E%87-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/KHL919.html?dwvar_KHL919_size=175_ml",
+          "representativeImageCandidateUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/ko_KR/dwb8823730/HK-product/KHL919/3605971307928.webp?q=70&sfrm=jpg&sh=68&sm=cut&sw=68",
+          "imageSource": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9E%87-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/KHL919.html?dwvar_KHL919_size=175_ml",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:9e58c8190830b60a91bf7b4c",
+          "name": "키엘 밀크 필링 토너",
+          "brand": "키엘",
+          "category": "toner",
+          "sourceProductId": "WW0115KIE",
+          "officialDetailUrl": "https://www.kiehls.co.kr/kr/daily-refining-milk-peel-toner/WW0115KIE.html?dwvar_WW0115KIE_size=200ml",
+          "representativeImageCandidateUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/default/dw72002e03/Kiehls_ECOMM_2000/2020_product/4935421740692_milkpeel.webp?q=70&sfrm=png&sh=340&sm=cut&sw=340",
+          "imageSource": "https://www.kiehls.co.kr/kr/daily-refining-milk-peel-toner/WW0115KIE.html?dwvar_WW0115KIE_size=200ml",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:76436e1ec8fa0de081c3b34c",
+          "name": "키엘 수퍼 세럼",
+          "brand": "키엘",
+          "category": "serum",
+          "sourceProductId": "WW0116KIE",
+          "officialDetailUrl": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%84%B8%EB%9F%BC/WW0116KIE.html?dwvar_WW0116KIE_size=50ml",
+          "representativeImageCandidateUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/ko_KR/dw31848de1/Kiehls_ECOMM_2000/SKIN_CARE/Serums/WW0116KIE/3605972256249-Vital-Skin-Strengthening-Super-Serum-50ml.webp?q=70&sfrm=png&sh=340&sm=cut&sw=340",
+          "imageSource": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%84%B8%EB%9F%BC/WW0116KIE.html?dwvar_WW0116KIE_size=50ml",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        },
+        {
+          "id": "listed:7c321cffb307d440b561610a",
+          "name": "키엘 수퍼 소프트 크림",
+          "brand": "키엘",
+          "category": "moisturizer",
+          "sourceProductId": "WW0250KIE",
+          "officialDetailUrl": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%86%8C%ED%94%84%ED%8A%B8-%ED%81%AC%EB%A6%BC/WW0250KIE.html?dwvar_WW0250KIE_size=50ml",
+          "representativeImageCandidateUrl": "https://www.kiehls.co.kr/dw/image/v2/AARM_PRD/on/demandware.static/-/Sites-kiehls-master-catalog/default/dw42e16c07/images/face-moisturizers/WW0250KIE/3605972834768%20_1.webp?q=70&sfrm=jpg&sh=340&sm=cut&sw=340",
+          "imageSource": "https://www.kiehls.co.kr/kr/%ED%82%A4%EC%97%98-%EC%88%98%ED%8D%BC-%EC%86%8C%ED%94%84%ED%8A%B8-%ED%81%AC%EB%A6%BC/WW0250KIE.html?dwvar_WW0250KIE_size=50ml",
+          "photoStatus": "official_source_reference_pending_independent_photo_review"
+        }
       ]
     }
   },
@@ -83996,173 +84555,248 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-21T12:48:12Z",
-    "latestObservedMain": "eab444d05ed6965aebcf19974035143e2b23f271",
+    "checkedAt": "2026-12-21T14:49:58.518Z",
+    "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
     "checkedBrands": [
-      "클럽맨피노드",
-      "클리어디어"
+      "키노닉스",
+      "키엘"
     ],
     "recheckedBrands": [
       "비오투름"
     ],
-    "newCandidates": 2,
-    "mainSearchRegistered": 3,
+    "newCandidates": 11,
+    "mainSearchRegistered": 2,
     "mainSearchRegisteredIds": [
-      "listed:2d9e6ae558a2838baac9a014",
-      "listed:5b6ec1f79a0bfefcede8c27c",
-      "listed:3367a49912f1ef037fc9fbf8"
+      "listed:2d950f60d6c76dbd37556b12",
+      "listed:54deccbe9153c60318be74d8"
     ],
-    "mainSearchRegistrationBasis": "이전 원장에 미병합으로 남았던 #1177의 main 병합 확인",
-    "productionSearchVerified": 3,
-    "productionSearchVerifiedIds": [
-      "listed:2d9e6ae558a2838baac9a014",
-      "listed:5b6ec1f79a0bfefcede8c27c",
-      "listed:3367a49912f1ef037fc9fbf8"
-    ],
-    "nextBrandKey": "키노닉스",
+    "mainSearchRegistrationBasis": "기존 원장에 CI 대기였던 #1180의 최신 main 등록 확인",
+    "productionSearchVerified": 0,
+    "productionSearchVerifiedIds": [],
+    "nextBrandKey": "키오스킨",
     "blockedSources": [],
     "unconfirmedSources": [
-      "클럽맨피노드 올리브영 브랜드관 상품 행 및 마지막 페이지",
-      "클리어디어 국내 판매처 범위·일부 구성의 동일성",
-      "비오투름 국내 판매처 전수 범위"
-    ],
-    "normalizedAliases": [
-      {
-        "from": "클레어스",
-        "to": "디어클레어스",
-        "existingRecordReused": true
-      }
+      "올리브영 브랜드관 본문 상품 행·마지막 페이지",
+      "공개 사이트맵의 실제 상품 범위",
+      "기존 올리브영 원더 레미디 세라마이드 고보습 크림 50ml와 공식 상품 163의 국내 표시 차이 및 동일 버전",
+      "전체상품·에센스·크림의 나머지 실제 페이지",
+      "맨 케어 및 독립 국내 판매처 전체",
+      "보이는 다른 SKU·옵션의 개별 상품 상세와 리뉴얼 동일성. 수퍼 소프트 크림 75ml 옵션 별도 대조 대기."
     ],
     "cumulativeProgress": {
       "queue": 476,
-      "brandsChecked": 388,
+      "brandsChecked": 390,
       "brandsFullyCovered": 36,
-      "newCandidates": 460,
-      "pendingPublication": 307
+      "newCandidates": 471,
+      "pendingPublication": 316
     },
+    "latestQueueBasis": "기본·공식 확장·판매처 브랜드를 기존 별칭 기준으로 대조. 기존 476개는 신규 발굴 대기 야무 1개 포함. 비긴스 및 퓨리토는 기존 키 유지.",
     "searchPrs": [
       {
-        "pr": 1177,
-        "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
-        "status": "merged_and_production_search_verified",
-        "mergeCommit": "07298913c1f855e538b363507ff819d769157e08"
+        "pr": 1182,
+        "head": "6446e6f9e41ff24e52ead8bc38aa9677c07bced1",
+        "status": "open_ci_in_progress",
+        "workflowRunIds": [
+          50826639767,
+          50826639627,
+          50826639998,
+          50826639417
+        ]
       },
       {
         "pr": 1180,
         "head": "029c039e7b82ab80e8c384928ef0210707372341",
-        "status": "ci_in_progress",
-        "workflowRunIds": [
-          50803876753,
-          50803876798,
-          50803876966,
-          50803876769
-        ]
-      },
-      {
-        "pr": 1181,
-        "head": "cc896e4f9a168a84220a401c18bcbaaa0e86d1bf",
-        "status": "scope_correction_ci_pending",
-        "workflowRunIds": [
-          50804506136,
-          50804506064,
-          50804506116
-        ]
+        "status": "merged_main_pending_production",
+        "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
       }
     ],
     "production": {
-      "checkedAt": "2026-12-21T12:48:12Z",
-      "target": "production",
-      "sha": "eab444d05ed6965aebcf19974035143e2b23f271",
-      "deploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-      "alias": "dearsince.vercel.app",
+      "checkedAt": "2026-12-21T14:49:58.518Z",
+      "latestObservedMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+      "eligibleMain": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
+      "mainWorkflowRunId": 50820334822,
+      "mainWorkflowConclusion": "success",
       "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
       "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
       "readyState": "READY",
-      "createdAt": "2026-12-21T12:43:39.413Z",
-      "requestedAt": "2026-12-21T12:43:39.413Z",
-      "readyAt": "2026-12-21T12:44:19.893Z",
-      "slotStartedAt": "2026-12-21T07:15:00.000Z",
-      "previousAliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-      "previousReadySha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-      "mainWorkflowRunId": 50793274522,
-      "mainWorkflowConclusion": "success",
+      "lastRequestAt": "2026-12-21T12:43:39.413Z",
       "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
-      "requestCreated": true,
-      "deploymentRequestedThisRound": true,
-      "status": "ready_alias_and_representative_ui_verified",
-      "productionSearchVerifiedThisRun": 3,
-      "allProductsVerified": false
+      "slotStartedAt": "2026-12-21T13:15:00.000Z",
+      "currentSlotExistingRequests": 0,
+      "activeProductionRequests": 0,
+      "status": "deferred_minimum_six_hour_interval",
+      "deploymentRequestedThisRound": false,
+      "reason": "직전 운영 요청 21:43:39 KST. 현재 22:15 구간의 요청은 12월 22일 03:43:39 KST 이후에 두 배포 조건을 다시 확인."
     },
     "previousBatch": {
-      "checkedAt": "2026-12-21T10:44:48.948Z",
-      "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+      "checkedAt": "2026-12-21T12:48:12Z",
+      "latestObservedMain": "eab444d05ed6965aebcf19974035143e2b23f271",
       "checkedBrands": [
-        "클랍"
+        "클럽맨피노드",
+        "클리어디어"
       ],
-      "recheckedBrands": [],
-      "newCandidates": 3,
-      "mainSearchRegistered": 1,
+      "recheckedBrands": [
+        "비오투름"
+      ],
+      "newCandidates": 2,
+      "mainSearchRegistered": 3,
       "mainSearchRegisteredIds": [
-        "listed:b6f3ff402f3e43da014f3839"
+        "listed:2d9e6ae558a2838baac9a014",
+        "listed:5b6ec1f79a0bfefcede8c27c",
+        "listed:3367a49912f1ef037fc9fbf8"
       ],
-      "productionSearchVerified": 0,
-      "productionSearchVerifiedIds": [],
-      "nextBrandKey": "클럽맨피노드",
+      "mainSearchRegistrationBasis": "이전 원장에 미병합으로 남았던 #1177의 main 병합 확인",
+      "productionSearchVerified": 3,
+      "productionSearchVerifiedIds": [
+        "listed:2d9e6ae558a2838baac9a014",
+        "listed:5b6ec1f79a0bfefcede8c27c",
+        "listed:3367a49912f1ef037fc9fbf8"
+      ],
+      "nextBrandKey": "키노닉스",
       "blockedSources": [],
       "unconfirmedSources": [
-        "공식 전체상품 172개는 5페이지 중 1페이지만 대조해 전수 완료 아님.",
-        "토너·앰플·세럼·크림 카테고리의 실제 마지막 페이지와 나머지 상품 대조 필요.",
-        "에스테틱 대용량·프로그램·트리트먼트 중 성인 얼굴용 단품과 전문가용 범위 분리 필요."
+        "클럽맨피노드 올리브영 브랜드관 상품 행 및 마지막 페이지",
+        "클리어디어 국내 판매처 범위·일부 구성의 동일성",
+        "비오투름 국내 판매처 전수 범위"
+      ],
+      "normalizedAliases": [
+        {
+          "from": "클레어스",
+          "to": "디어클레어스",
+          "existingRecordReused": true
+        }
       ],
       "cumulativeProgress": {
-        "queue": 477,
-        "brandsChecked": 386,
+        "queue": 476,
+        "brandsChecked": 388,
         "brandsFullyCovered": 36,
-        "newCandidates": 458,
-        "pendingPublication": 308
+        "newCandidates": 460,
+        "pendingPublication": 307
       },
       "searchPrs": [
         {
-          "pr": 1173,
-          "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
-          "status": "merged_main_pending_production",
-          "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+          "pr": 1177,
+          "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
+          "status": "merged_and_production_search_verified",
+          "mergeCommit": "07298913c1f855e538b363507ff819d769157e08"
+        },
+        {
+          "pr": 1180,
+          "head": "029c039e7b82ab80e8c384928ef0210707372341",
+          "status": "ci_in_progress",
           "workflowRunIds": [
-            50773701183,
-            50773701311,
-            50773701312,
-            50773701498
+            50803876753,
+            50803876798,
+            50803876966,
+            50803876769
           ]
         },
         {
-          "pr": 1177,
-          "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
-          "status": "open_ci_rerun_after_id_fix",
-          "workflowRunIds": [],
-          "previousFailedRunIds": [
-            50782712064,
-            50782712086
-          ],
-          "failureCause": "신규 listed ID 길이 오기(25/31자리)를 24자리 규칙으로 정규화"
+          "pr": 1181,
+          "head": "cc896e4f9a168a84220a401c18bcbaaa0e86d1bf",
+          "status": "scope_correction_ci_pending",
+          "workflowRunIds": [
+            50804506136,
+            50804506064,
+            50804506116
+          ]
         }
       ],
       "production": {
-        "checkedAt": "2026-12-21T10:43:06.351Z",
+        "checkedAt": "2026-12-21T12:48:12Z",
         "target": "production",
-        "sha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-        "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+        "sha": "eab444d05ed6965aebcf19974035143e2b23f271",
+        "deploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
         "alias": "dearsince.vercel.app",
-        "aliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-        "aliasCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+        "aliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+        "aliasCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
         "readyState": "READY",
+        "createdAt": "2026-12-21T12:43:39.413Z",
+        "requestedAt": "2026-12-21T12:43:39.413Z",
+        "readyAt": "2026-12-21T12:44:19.893Z",
+        "slotStartedAt": "2026-12-21T07:15:00.000Z",
+        "previousAliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+        "previousReadySha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+        "mainWorkflowRunId": 50793274522,
+        "mainWorkflowConclusion": "success",
+        "nextProductionEligibleAt": "2026-12-21T18:43:39.413Z",
+        "requestCreated": true,
+        "deploymentRequestedThisRound": true,
+        "status": "ready_alias_and_representative_ui_verified",
+        "productionSearchVerifiedThisRun": 3,
+        "allProductsVerified": false
+      },
+      "previousBatch": {
+        "checkedAt": "2026-12-21T10:44:48.948Z",
         "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
-        "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
-        "requestCreated": false,
-        "deploymentRequestedThisRound": false,
-        "status": "deferred_minimum_six_hour_interval",
-        "productionSearchVerifiedThisRun": 0,
-        "allProductsVerified": false,
-        "reason": "직전 요청 15:43:09 KST. 6시간 간격으로 21:43:09 KST 이후 판단 가능."
+        "checkedBrands": [
+          "클랍"
+        ],
+        "recheckedBrands": [],
+        "newCandidates": 3,
+        "mainSearchRegistered": 1,
+        "mainSearchRegisteredIds": [
+          "listed:b6f3ff402f3e43da014f3839"
+        ],
+        "productionSearchVerified": 0,
+        "productionSearchVerifiedIds": [],
+        "nextBrandKey": "클럽맨피노드",
+        "blockedSources": [],
+        "unconfirmedSources": [
+          "공식 전체상품 172개는 5페이지 중 1페이지만 대조해 전수 완료 아님.",
+          "토너·앰플·세럼·크림 카테고리의 실제 마지막 페이지와 나머지 상품 대조 필요.",
+          "에스테틱 대용량·프로그램·트리트먼트 중 성인 얼굴용 단품과 전문가용 범위 분리 필요."
+        ],
+        "cumulativeProgress": {
+          "queue": 477,
+          "brandsChecked": 386,
+          "brandsFullyCovered": 36,
+          "newCandidates": 458,
+          "pendingPublication": 308
+        },
+        "searchPrs": [
+          {
+            "pr": 1173,
+            "head": "a7aa0853b4a664f321fd75790f30e6e480b6c574",
+            "status": "merged_main_pending_production",
+            "mergeCommit": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+            "workflowRunIds": [
+              50773701183,
+              50773701311,
+              50773701312,
+              50773701498
+            ]
+          },
+          {
+            "pr": 1177,
+            "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
+            "status": "open_ci_rerun_after_id_fix",
+            "workflowRunIds": [],
+            "previousFailedRunIds": [
+              50782712064,
+              50782712086
+            ],
+            "failureCause": "신규 listed ID 길이 오기(25/31자리)를 24자리 규칙으로 정규화"
+          }
+        ],
+        "production": {
+          "checkedAt": "2026-12-21T10:43:06.351Z",
+          "target": "production",
+          "sha": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+          "deploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+          "alias": "dearsince.vercel.app",
+          "aliasDeploymentId": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+          "aliasCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+          "readyState": "READY",
+          "latestObservedMain": "8d59c3926e62e1affd2f8837d4174b1e557002f4",
+          "nextProductionEligibleAt": "2026-12-21T12:43:09.474Z",
+          "requestCreated": false,
+          "deploymentRequestedThisRound": false,
+          "status": "deferred_minimum_six_hour_interval",
+          "productionSearchVerifiedThisRun": 0,
+          "allProductsVerified": false,
+          "reason": "직전 요청 15:43:09 KST. 6시간 간격으로 21:43:09 KST 이후 판단 가능."
+        }
       }
     }
   },
@@ -86158,6 +86792,32 @@
       "searchPr": 1177,
       "head": "ac7e5c511cba0e7d31ffca38936d179284b2ef9f",
       "mainCommit": "07298913c1f855e538b363507ff819d769157e08"
+    },
+    {
+      "id": "listed:2d950f60d6c76dbd37556b12",
+      "name": "클리어디어 히아줄렌 카밍 토너",
+      "brand": "클리어디어",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "570",
+      "sourceUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-200ml/570/category/165/display/1/",
+      "observedAt": "2026-12-21T14:49:58.518Z",
+      "status": "search_merged_pending_formula_review",
+      "searchPr": 1180,
+      "mainCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
+    },
+    {
+      "id": "listed:54deccbe9153c60318be74d8",
+      "name": "클리어디어 히아줄렌 블레미쉬 로션",
+      "brand": "클리어디어",
+      "category": "moisturizer",
+      "volume": "150ml",
+      "sourceProductId": "603",
+      "sourceUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
+      "observedAt": "2026-12-21T14:49:58.518Z",
+      "status": "search_merged_pending_formula_review",
+      "searchPr": 1180,
+      "mainCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -86729,6 +87389,8 @@
     "잇퍼",
     "제이엠솔루션",
     "체이싱래빗",
-    "야무"
+    "야무",
+    "키노닉스",
+    "키엘"
   ]
 }
