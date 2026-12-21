@@ -61,3 +61,23 @@ test("unregistered brand uses ordinary brand text and resets when the product ch
   rerender(<ProductPhoto product={{ name: "B", brand: "이니스프리" }} />);
   expect(screen.getByRole("img", { name: "이니스프리 브랜드 로고" })).toBeVisible();
 });
+
+
+test("missing brand and photo visibly identify the product by its confirmed name", () => {
+  render(<ProductPhoto product={{ name: "브랜드 미확인 수분 크림", brand: " " }} />);
+  expect(screen.getByText("브랜드 미확인 수분 크림")).toBeVisible();
+  expect(screen.getByText("사진 없음")).toBeVisible();
+  expect(screen.queryByRole("img")).not.toBeInTheDocument();
+});
+
+test("broken photo with no brand falls back to the product name", () => {
+  render(<ProductPhoto product={{ name: "테스트 토너", image: "https://example.test/broken.jpg" }} />);
+  fireEvent.error(screen.getByRole("img", { name: "테스트 토너" }));
+  expect(screen.getByText("테스트 토너")).toBeVisible();
+  expect(screen.queryByRole("img")).not.toBeInTheDocument();
+});
+
+test("unidentified product has a nonempty honest fallback", () => {
+  render(<ProductPhoto product={{}} />);
+  expect(screen.getByText("제품명 미확인")).toBeVisible();
+});
