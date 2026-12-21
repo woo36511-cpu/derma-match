@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T19:43:00.000Z",
+  "updatedAt": "2026-12-21T19:49:27Z",
   "catalogCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:2036a9fef7129d7fb5e1d588",
@@ -58203,6 +58203,36 @@
       "mainCommit": "3a3921e7d536bd7c0a551e2f3b59de408b227bef",
       "scope": "읽기 전용 재현에서만 발생. 3개는 #1183으로 이미 확인한 제품이며, 이번 재현에서 처음 추가된 보류 판정임. 기존 원장 이슈의 동일 원인으로 갱신.",
       "nextAction": "루트 베리어 리페어 세럼·컴포트 크림·하이드로 토너의 공식 자료와 자동 파서 결과 재대조. 공식 처방 변경·단종을 검증하고 게시 후 실제 활성 ID 손실 여부 확인."
+    },
+    "latestScheduledValidationBlock": {
+      "observedAt": "2026-12-21T19:49:27Z",
+      "publicationRunId": 50749686080,
+      "jobId": 156603502018,
+      "runHead": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+      "combinedRegressionsFailed": [
+        "Sidmool 77426 connects the domestic 250ml formula without recommendation approval",
+        "reviewed Cicago domestic formulas keep exact listed IDs without recommendation approval",
+        "reviewed SKINFOOD domestic cleanser formulas keep exact listed IDs without recommendation approval",
+        "reviewed SKINFOOD emulsion keeps its exact listed ID without recommendation approval",
+        "reviewed VT listed formulas enter qualification under stable listed IDs without recommendation approval",
+        "current VT and GASH domestic formulas enter qualification without recommendation approval",
+        "reviewed MISSHA formulas keep exact domestic IDs without recommendation approval",
+        "reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval"
+      ],
+      "failedTestCount": 8,
+      "relatedReplay": {
+        "runId": 50872293613,
+        "sourceRunId": 50862605298,
+        "reviewOnly": 271,
+        "addedReviewOnlyIds": [
+          "listed:26dcabf5db4dd8d196f5c1a5",
+          "listed:362e13595101911d2e2eb6e0",
+          "listed:c5fbfbab9ee2b2819a452f7d"
+        ]
+      },
+      "currentMainRemovalsAmongNewReplayIds": 0,
+      "photoOnlyFallback": "no photo delta, workflow stopped before publication",
+      "nextAction": "기존 #664·#541과 중복 없이 공식 고시·정확한 원본 식별을 재검증할 세 건을 이어서 조사하고 게시 전후 활성 ID를 대조. 실제 충돌·단종·변경은 기존 차단 유지."
     }
   },
   "pendingPublication": null,
