@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:54:14Z",
-  "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+  "updatedAt": "2026-12-21T10:50:00Z",
+  "catalogCommit": "234c4f45fccc84738176449893ff09417ff3c694",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:bb8d9400c79206fea832f594",
   "nextLookupIds": [
@@ -47355,7 +47355,7 @@
       "sourceProductId": "56",
       "checkedAt": "2026-12-21T08:55:00.000Z",
       "market": "KR",
-      "status": "verified_domestic_formula_pending_publication",
+      "status": "verified_domestic_formula_merged_main",
       "sourceUrl": "https://editb.co.kr/product/%EC%88%98%EB%B6%84-%EC%9E%A5%EB%B2%BD-%ED%8C%A1-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%8C%90%ED%85%8C%EB%86%80-%ED%81%AC%EB%A6%BC/56/category/63/display/1/",
       "version": "국내 상품 56 · 100ml · ㈜엔코스 제조 / ㈜삐아 책임판매",
       "ingredients": [
@@ -47418,7 +47418,9 @@
       ],
       "reused": false,
       "publicationPr": 1172,
-      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63"
+      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63",
+      "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
+      "publicationStatus": "merged_after_eight_successful_workflows_and_clear_publication_guard"
     },
     {
       "id": "listed:3e640c48f15592c5000c8480",
@@ -47522,10 +47524,12 @@
       "version": "국내 61 · 150ml · 메가코스 제조 / 삐아 책임판매",
       "market": "KR",
       "ingredientCount": 44,
-      "status": "verified_domestic_formula_pending_publication",
+      "status": "verified_domestic_formula_merged_main",
       "reused": false,
       "publicationPr": 1172,
-      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63"
+      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63",
+      "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
+      "publicationStatus": "merged_after_eight_successful_workflows_and_clear_publication_guard"
     },
     {
       "name": "에딧비 조이풀 하트 올인원 클렌징 패드",
@@ -47573,10 +47577,12 @@
       "version": "국내 52 · 30매/55g · 에딧비 국내 판매 고시 143004631",
       "market": "KR",
       "ingredientCount": 25,
-      "status": "verified_domestic_formula_pending_publication",
+      "status": "verified_domestic_formula_merged_main",
       "reused": false,
       "publicationPr": 1172,
-      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63"
+      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63",
+      "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
+      "publicationStatus": "merged_after_eight_successful_workflows_and_clear_publication_guard"
     },
     {
       "id": "listed:afd2cc542ab824428d2beaed",
@@ -47656,7 +47662,8 @@
       "status": "verified_domestic_formula_pending_publication",
       "reused": false,
       "publicationPr": 1174,
-      "publicationHead": "4f98e8a57e2512b804e78b751b84a11756e5f41c"
+      "publicationHead": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
+      "publicationStatus": "resynced_to_main_234c4f4_five_success_three_in_progress"
     },
     {
       "name": "[진정/흔적케어] 가쉬 타겟티드 블레미쉬 겔 미스트 100ml",
@@ -47723,38 +47730,40 @@
       "status": "verified_domestic_formula_pending_publication",
       "reused": false,
       "publicationPr": 1174,
-      "publicationHead": "4f98e8a57e2512b804e78b751b84a11756e5f41c"
+      "publicationHead": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
+      "publicationStatus": "resynced_to_main_234c4f4_five_success_three_in_progress"
     }
   ],
   "counts": {
     "searchEligible": 8789,
-    "verifiedInMain": 618,
-    "pendingInMain": 8171,
+    "verifiedInMain": 621,
+    "pendingInMain": 8168,
     "verifiedLedgerOnly": 35,
-    "countBasis": "이전 검색 집계에 #1171 신규 ID 7개와 #1167 실제 연결 1건을 대조해 반영. 전수 재집계는 다음 검수에서 확인."
+    "countBasis": "최신 검색 집계 8,789개를 유지하고, #1172에서 국내 원문 검수 완료 3개가 main에 실제 병합된 상태를 반영. #1174의 가쉬 2개는 최신 main 통합 head CI 진행 중이라 main 미반영으로 분리."
   },
   "catalogCountCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
   "lastBatch": {
-    "checkedAt": "2026-12-21T09:54:14Z",
-    "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+    "checkedAt": "2026-12-21T10:50:00Z",
+    "catalogCommit": "234c4f45fccc84738176449893ff09417ff3c694",
     "lookupIds": [
-      "listed:afd2cc542ab824428d2beaed",
+      "listed:64db7e39f7c7dc29d580c148",
+      "listed:59a7a1adccda59f1647041c5",
+      "listed:12ebeec38b07631ccda8debf",
       "listed:a7eccbdfa01f03e20e999939",
       "listed:bb8d9400c79206fea832f594"
     ],
-    "newlyVerifiedSourceIds": [
-      "listed:a7eccbdfa01f03e20e999939",
-      "listed:bb8d9400c79206fea832f594"
-    ],
-    "newHolds": [
-      "listed:afd2cc542ab824428d2beaed"
-    ],
+    "newlyVerifiedSourceIds": [],
+    "newHolds": [],
     "reusedExistingVerifiedEvidence": [],
-    "comparativeEvidenceReusedFrom": [
-      "listed:2d7143b1ba0071665b7be058",
-      "listed:f5aa351f826ab8c820a61002"
+    "newlyMergedFormulaIds": [
+      "listed:64db7e39f7c7dc29d580c148",
+      "listed:59a7a1adccda59f1647041c5",
+      "listed:12ebeec38b07631ccda8debf"
     ],
-    "newlyMergedFormulaIds": [],
+    "pendingPublicationFormulaIds": [
+      "listed:a7eccbdfa01f03e20e999939",
+      "listed:bb8d9400c79206fea832f594"
+    ],
     "nextLookupIds": [
       "listed:d525733d04b3493172fc9b22",
       "listed:d6a21a885bf1a5395139b818",
@@ -47762,16 +47771,16 @@
       "listed:ab7ff63cd86264a7901deee7"
     ],
     "counts": {
-      "newlyVerified": 2,
-      "newHolds": 1,
+      "newlyVerified": 0,
+      "newHolds": 0,
       "reused": 0,
-      "comparativeSources": 2,
-      "merged": 0,
-      "pendingInMain": 8171
+      "merged": 3,
+      "pendingPublication": 2,
+      "pendingInMain": 8168
     },
     "validation": [
       {
-        "checkedAt": "2026-12-21T09:54:14Z",
+        "checkedAt": "2026-12-21T10:50:00Z",
         "pr": 1172,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
         "head": "19e9e395cd612d894552eb60d86f356487697e63",
@@ -47780,7 +47789,7 @@
           "listed:59a7a1adccda59f1647041c5",
           "listed:12ebeec38b07631ccda8debf"
         ],
-        "status": "fresh_head_ci_in_progress",
+        "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
         "workflowRunIds": [
           50772983750,
           50772983824,
@@ -47791,93 +47800,72 @@
           50772983744,
           50772983734
         ],
+        "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
+        "handedOffToRegisteredBrandAutomation": true,
         "productionDeploymentRequested": false
       },
       {
-        "checkedAt": "2026-12-21T09:54:14Z",
+        "checkedAt": "2026-12-21T10:50:00Z",
         "pr": 1174,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
-        "head": "4f98e8a57e2512b804e78b751b84a11756e5f41c",
+        "head": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
+        "base": "234c4f45fccc84738176449893ff09417ff3c694",
         "lookupIds": [
           "listed:a7eccbdfa01f03e20e999939",
           "listed:bb8d9400c79206fea832f594"
         ],
-        "status": "fresh_head_ci_in_progress",
+        "status": "resynced_to_latest_main_five_success_three_in_progress",
         "workflowRunIds": [
-          50774513716,
-          50774513801,
-          50774513681,
-          50774513717,
-          50774513932,
-          50774513797,
-          50774513799,
-          50774513780
+          50783683961,
+          50783683929,
+          50783683876,
+          50783683923,
+          50783683974,
+          50783684314,
+          50783683987,
+          50783683962
         ],
         "productionDeploymentRequested": false
       }
     ],
     "previousBatch": {
-      "checkedAt": "2026-12-21T09:50:21Z",
+      "checkedAt": "2026-12-21T09:54:14Z",
       "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
       "lookupIds": [
-        "listed:59a7a1adccda59f1647041c5",
-        "listed:12ebeec38b07631ccda8debf",
-        "listed:8b53a9afe99832d483f4ee81",
-        "listed:e8a797f2a269db78c770e1e3"
-      ],
-      "newlyVerifiedSourceIds": [
-        "listed:59a7a1adccda59f1647041c5",
-        "listed:12ebeec38b07631ccda8debf"
-      ],
-      "newHolds": [],
-      "maintainedHolds": [
-        "listed:e8a797f2a269db78c770e1e3"
-      ],
-      "reusedExistingVerifiedEvidence": [
-        "listed:8b53a9afe99832d483f4ee81"
-      ],
-      "newlyMergedFormulaIds": [
-        "listed:b5ab2a5b5deeee21a5850751"
-      ],
-      "nextLookupIds": [
         "listed:afd2cc542ab824428d2beaed",
         "listed:a7eccbdfa01f03e20e999939",
         "listed:bb8d9400c79206fea832f594"
       ],
+      "newlyVerifiedSourceIds": [
+        "listed:a7eccbdfa01f03e20e999939",
+        "listed:bb8d9400c79206fea832f594"
+      ],
+      "newHolds": [
+        "listed:afd2cc542ab824428d2beaed"
+      ],
+      "reusedExistingVerifiedEvidence": [],
+      "comparativeEvidenceReusedFrom": [
+        "listed:2d7143b1ba0071665b7be058",
+        "listed:f5aa351f826ab8c820a61002"
+      ],
+      "newlyMergedFormulaIds": [],
+      "nextLookupIds": [
+        "listed:d525733d04b3493172fc9b22",
+        "listed:d6a21a885bf1a5395139b818",
+        "listed:d9f13c7eef4427969bf09bf4",
+        "listed:ab7ff63cd86264a7901deee7"
+      ],
       "counts": {
         "newlyVerified": 2,
-        "newHolds": 0,
-        "maintainedHolds": 1,
-        "reused": 1,
-        "merged": 1,
+        "newHolds": 1,
+        "reused": 0,
+        "comparativeSources": 2,
+        "merged": 0,
         "pendingInMain": 8171
       },
       "validation": [
         {
-          "checkedAt": "2026-12-21T09:50:21Z",
-          "pr": 1167,
-          "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-          "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
-          "lookupIds": [
-            "listed:b5ab2a5b5deeee21a5850751"
-          ],
-          "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-          "workflowRunIds": [
-            50764142432,
-            50764142406,
-            50764142327,
-            50764142370,
-            50764142411,
-            50764142265,
-            50764142372,
-            50764142283
-          ],
-          "mergeCommit": "c3f735e9b3fb985c784e9b03a29180b2218f9d1b",
-          "handedOffToRegisteredBrandAutomation": true,
-          "productionDeploymentRequested": false
-        },
-        {
-          "checkedAt": "2026-12-21T09:50:21Z",
+          "checkedAt": "2026-12-21T09:54:14Z",
           "pr": 1172,
           "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
           "head": "19e9e395cd612d894552eb60d86f356487697e63",
@@ -47888,260 +47876,367 @@
           ],
           "status": "fresh_head_ci_in_progress",
           "workflowRunIds": [
-            50772983824,
-            50772983828,
             50772983750,
+            50772983824,
             50772983720,
+            50772983828,
             50772983731,
             50772983714,
-            50772983734,
-            50772983744
+            50772983744,
+            50772983734
+          ],
+          "productionDeploymentRequested": false
+        },
+        {
+          "checkedAt": "2026-12-21T09:54:14Z",
+          "pr": 1174,
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
+          "head": "4f98e8a57e2512b804e78b751b84a11756e5f41c",
+          "lookupIds": [
+            "listed:a7eccbdfa01f03e20e999939",
+            "listed:bb8d9400c79206fea832f594"
+          ],
+          "status": "fresh_head_ci_in_progress",
+          "workflowRunIds": [
+            50774513716,
+            50774513801,
+            50774513681,
+            50774513717,
+            50774513932,
+            50774513797,
+            50774513799,
+            50774513780
           ],
           "productionDeploymentRequested": false
         }
       ],
       "previousBatch": {
-        "checkedAt": "2026-12-21T08:55:00.000Z",
-        "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
+        "checkedAt": "2026-12-21T09:50:21Z",
+        "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
         "lookupIds": [
-          "listed:425ca529a94da85d9e041017",
-          "listed:64db7e39f7c7dc29d580c148",
-          "listed:3e640c48f15592c5000c8480",
-          "listed:42d7c355da5301ca7383e95c"
-        ],
-        "newlyVerifiedSourceIds": [
-          "listed:64db7e39f7c7dc29d580c148"
-        ],
-        "newHolds": [
-          "listed:425ca529a94da85d9e041017",
-          "listed:3e640c48f15592c5000c8480",
-          "listed:42d7c355da5301ca7383e95c"
-        ],
-        "reusedExistingVerifiedEvidence": [],
-        "newlyMergedFormulaIds": [],
-        "nextLookupIds": [
           "listed:59a7a1adccda59f1647041c5",
           "listed:12ebeec38b07631ccda8debf",
           "listed:8b53a9afe99832d483f4ee81",
           "listed:e8a797f2a269db78c770e1e3"
         ],
+        "newlyVerifiedSourceIds": [
+          "listed:59a7a1adccda59f1647041c5",
+          "listed:12ebeec38b07631ccda8debf"
+        ],
+        "newHolds": [],
+        "maintainedHolds": [
+          "listed:e8a797f2a269db78c770e1e3"
+        ],
+        "reusedExistingVerifiedEvidence": [
+          "listed:8b53a9afe99832d483f4ee81"
+        ],
+        "newlyMergedFormulaIds": [
+          "listed:b5ab2a5b5deeee21a5850751"
+        ],
+        "nextLookupIds": [
+          "listed:afd2cc542ab824428d2beaed",
+          "listed:a7eccbdfa01f03e20e999939",
+          "listed:bb8d9400c79206fea832f594"
+        ],
         "counts": {
-          "newlyVerified": 1,
-          "newHolds": 3,
-          "reused": 0,
-          "merged": 0,
-          "pendingInMain": 8165
+          "newlyVerified": 2,
+          "newHolds": 0,
+          "maintainedHolds": 1,
+          "reused": 1,
+          "merged": 1,
+          "pendingInMain": 8171
         },
         "validation": [
           {
-            "checkedAt": "2026-12-21T08:55:00.000Z",
+            "checkedAt": "2026-12-21T09:50:21Z",
             "pr": 1167,
             "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
             "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
             "lookupIds": [
               "listed:b5ab2a5b5deeee21a5850751"
             ],
-            "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
+            "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
             "workflowRunIds": [
-              50764142283,
-              50764142406,
               50764142432,
-              50764142372,
+              50764142406,
               50764142327,
               50764142370,
               50764142411,
-              50764142265
+              50764142265,
+              50764142372,
+              50764142283
             ],
+            "mergeCommit": "c3f735e9b3fb985c784e9b03a29180b2218f9d1b",
+            "handedOffToRegisteredBrandAutomation": true,
             "productionDeploymentRequested": false
           },
           {
-            "checkedAt": "2026-12-21T08:55:00.000Z",
+            "checkedAt": "2026-12-21T09:50:21Z",
             "pr": 1172,
             "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
-            "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+            "head": "19e9e395cd612d894552eb60d86f356487697e63",
             "lookupIds": [
-              "listed:64db7e39f7c7dc29d580c148"
+              "listed:64db7e39f7c7dc29d580c148",
+              "listed:59a7a1adccda59f1647041c5",
+              "listed:12ebeec38b07631ccda8debf"
             ],
             "status": "fresh_head_ci_in_progress",
             "workflowRunIds": [
-              50764008847,
-              50764008815,
-              50764008841,
-              50764008814,
-              50764008886,
-              50764008820,
-              50764008875,
-              50764008915
+              50772983824,
+              50772983828,
+              50772983750,
+              50772983720,
+              50772983731,
+              50772983714,
+              50772983734,
+              50772983744
             ],
             "productionDeploymentRequested": false
           }
         ],
         "previousBatch": {
-          "checkedAt": "2026-12-21T07:50:09.588Z",
-          "catalogCommit": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+          "checkedAt": "2026-12-21T08:55:00.000Z",
+          "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
           "lookupIds": [
-            "listed:0a551963262c6df77ecd3607",
-            "listed:d071aa3d42790c0a8ef2ec47",
-            "listed:99dd34cfc822068d61b70c76",
-            "listed:55770b9f588719d7b007c43c"
-          ],
-          "newlyVerifiedSourceIds": [
-            "listed:d071aa3d42790c0a8ef2ec47"
-          ],
-          "newHolds": [
-            "listed:0a551963262c6df77ecd3607",
-            "listed:99dd34cfc822068d61b70c76",
-            "listed:55770b9f588719d7b007c43c"
-          ],
-          "reusedExistingVerifiedEvidence": [],
-          "newlyMergedFormulaIds": [],
-          "nextLookupIds": [
             "listed:425ca529a94da85d9e041017",
             "listed:64db7e39f7c7dc29d580c148",
             "listed:3e640c48f15592c5000c8480",
             "listed:42d7c355da5301ca7383e95c"
+          ],
+          "newlyVerifiedSourceIds": [
+            "listed:64db7e39f7c7dc29d580c148"
+          ],
+          "newHolds": [
+            "listed:425ca529a94da85d9e041017",
+            "listed:3e640c48f15592c5000c8480",
+            "listed:42d7c355da5301ca7383e95c"
+          ],
+          "reusedExistingVerifiedEvidence": [],
+          "newlyMergedFormulaIds": [],
+          "nextLookupIds": [
+            "listed:59a7a1adccda59f1647041c5",
+            "listed:12ebeec38b07631ccda8debf",
+            "listed:8b53a9afe99832d483f4ee81",
+            "listed:e8a797f2a269db78c770e1e3"
           ],
           "counts": {
             "newlyVerified": 1,
             "newHolds": 3,
             "reused": 0,
             "merged": 0,
-            "pendingInMain": 8160
+            "pendingInMain": 8165
           },
           "validation": [
             {
-              "checkedAt": "2026-12-21T07:50:09.588Z",
+              "checkedAt": "2026-12-21T08:55:00.000Z",
               "pr": 1167,
               "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-              "head": "93471e56710c8044b4fda6b75de96dfa76f59238",
+              "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
               "lookupIds": [
                 "listed:b5ab2a5b5deeee21a5850751"
               ],
+              "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
+              "workflowRunIds": [
+                50764142283,
+                50764142406,
+                50764142432,
+                50764142372,
+                50764142327,
+                50764142370,
+                50764142411,
+                50764142265
+              ],
+              "productionDeploymentRequested": false
+            },
+            {
+              "checkedAt": "2026-12-21T08:55:00.000Z",
+              "pr": 1172,
+              "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
+              "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+              "lookupIds": [
+                "listed:64db7e39f7c7dc29d580c148"
+              ],
               "status": "fresh_head_ci_in_progress",
               "workflowRunIds": [
-                50753774955,
-                50753774877,
-                50753775185,
-                50753774885,
-                50753774956,
-                50753774891,
-                50753774882,
-                50753774909
+                50764008847,
+                50764008815,
+                50764008841,
+                50764008814,
+                50764008886,
+                50764008820,
+                50764008875,
+                50764008915
               ],
               "productionDeploymentRequested": false
             }
           ],
           "previousBatch": {
-            "checkedAt": "2026-12-21T05:49:18.917Z",
-            "catalogCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+            "checkedAt": "2026-12-21T07:50:09.588Z",
+            "catalogCommit": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
             "lookupIds": [
-              "listed:cf5183bf58a2c12f06c4cf49",
-              "listed:8f1aa8fd9afb359e110af0f4",
-              "listed:c67a4994bb372fcc4c343056",
-              "listed:837eaf85df68dc93c9c8d839"
-            ],
-            "newlyVerifiedSourceIds": [
-              "listed:cf5183bf58a2c12f06c4cf49",
-              "listed:8f1aa8fd9afb359e110af0f4",
-              "listed:c67a4994bb372fcc4c343056",
-              "listed:837eaf85df68dc93c9c8d839"
-            ],
-            "newHolds": [],
-            "reusedExistingVerifiedEvidence": [],
-            "newlyMergedFormulaIds": [
-              "listed:c9c67c4b51c6fea7777dc2c8"
-            ],
-            "nextLookupIds": [
               "listed:0a551963262c6df77ecd3607",
               "listed:d071aa3d42790c0a8ef2ec47",
               "listed:99dd34cfc822068d61b70c76",
               "listed:55770b9f588719d7b007c43c"
             ],
+            "newlyVerifiedSourceIds": [
+              "listed:d071aa3d42790c0a8ef2ec47"
+            ],
+            "newHolds": [
+              "listed:0a551963262c6df77ecd3607",
+              "listed:99dd34cfc822068d61b70c76",
+              "listed:55770b9f588719d7b007c43c"
+            ],
+            "reusedExistingVerifiedEvidence": [],
+            "newlyMergedFormulaIds": [],
+            "nextLookupIds": [
+              "listed:425ca529a94da85d9e041017",
+              "listed:64db7e39f7c7dc29d580c148",
+              "listed:3e640c48f15592c5000c8480",
+              "listed:42d7c355da5301ca7383e95c"
+            ],
             "counts": {
-              "newlyVerified": 4,
-              "newHolds": 0,
+              "newlyVerified": 1,
+              "newHolds": 3,
               "reused": 0,
-              "merged": 1,
-              "pendingInMain": 8162
+              "merged": 0,
+              "pendingInMain": 8160
             },
             "validation": [
               {
-                "pr": 1164,
-                "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
-                "head": "7e7c4c201c62b095e5736242fc1265fc92ecd845",
-                "mergeCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-                "lookupIds": [
-                  "listed:c9c67c4b51c6fea7777dc2c8"
-                ],
-                "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-                "workflowRunIds": [
-                  50729874916,
-                  50729874895,
-                  50729874938,
-                  50729874941,
-                  50729874970,
-                  50729874971,
-                  50729874898,
-                  50729874881
-                ],
-                "productionDeploymentRequested": false,
-                "handedOffToRegisteredBrandAutomation": true
-              },
-              {
-                "checkedAt": "2026-12-21T05:49:18.917Z",
-                "pr": 1166,
-                "url": "https://github.com/woo36511-cpu/derma-match/pull/1166",
-                "head": "b639409c20f0a04431509dd4b4f8330f1a4980d6",
-                "lookupIds": [
-                  "listed:dbfa99cfc251f0ea72cfec3b",
-                  "listed:555ce1cfb704d27f7f7c21f9",
-                  "listed:3a7f06d7dabb321c374274d3"
-                ],
-                "status": "synced_to_main_586a849_fresh_ci_in_progress_with_40_minute_replay",
-                "workflowRunIds": [
-                  50737870430,
-                  50737870510,
-                  50737870442,
-                  50737870490,
-                  50737870424,
-                  50737870426,
-                  50737870429,
-                  50737870527
-                ],
-                "priorReplayRunId": 50727921036,
-                "priorReplayConclusion": "cancelled_at_25_minute_timeout",
-                "productionDeploymentRequested": false
-              },
-              {
-                "checkedAt": "2026-12-21T05:49:18.917Z",
+                "checkedAt": "2026-12-21T07:50:09.588Z",
                 "pr": 1167,
                 "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-                "head": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
+                "head": "93471e56710c8044b4fda6b75de96dfa76f59238",
                 "lookupIds": [
                   "listed:b5ab2a5b5deeee21a5850751"
                 ],
-                "status": "seven_success_replay_cancelled_at_25_minute_timeout_waiting_for_pr_1166_serial_merge_and_resync",
-                "priorReplayRunId": 50730067531,
+                "status": "fresh_head_ci_in_progress",
+                "workflowRunIds": [
+                  50753774955,
+                  50753774877,
+                  50753775185,
+                  50753774885,
+                  50753774956,
+                  50753774891,
+                  50753774882,
+                  50753774909
+                ],
                 "productionDeploymentRequested": false
               }
             ],
             "previousBatch": {
-              "checkedAt": "2026-12-21T04:44:43Z",
-              "catalogCommit": "f125df98a81613a5414f008417af04632415d0c7",
+              "checkedAt": "2026-12-21T05:49:18.917Z",
+              "catalogCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
               "lookupIds": [
-                "listed:c2321f3b5f653bf195ece323",
-                "listed:3d6f9379e434f159511c3ba4",
-                "listed:e03fca2a2d826906c0cb13c6",
-                "listed:85f22d6cadb8465072595e5e",
-                "listed:bdde0ca8b62a478d2fb6b035",
-                "listed:b5ab2a5b5deeee21a5850751"
+                "listed:cf5183bf58a2c12f06c4cf49",
+                "listed:8f1aa8fd9afb359e110af0f4",
+                "listed:c67a4994bb372fcc4c343056",
+                "listed:837eaf85df68dc93c9c8d839"
+              ],
+              "newlyVerifiedSourceIds": [
+                "listed:cf5183bf58a2c12f06c4cf49",
+                "listed:8f1aa8fd9afb359e110af0f4",
+                "listed:c67a4994bb372fcc4c343056",
+                "listed:837eaf85df68dc93c9c8d839"
+              ],
+              "newHolds": [],
+              "reusedExistingVerifiedEvidence": [],
+              "newlyMergedFormulaIds": [
+                "listed:c9c67c4b51c6fea7777dc2c8"
+              ],
+              "nextLookupIds": [
+                "listed:0a551963262c6df77ecd3607",
+                "listed:d071aa3d42790c0a8ef2ec47",
+                "listed:99dd34cfc822068d61b70c76",
+                "listed:55770b9f588719d7b007c43c"
               ],
               "counts": {
-                "newlyVerified": 1,
-                "newHolds": 5,
+                "newlyVerified": 4,
+                "newHolds": 0,
                 "reused": 0,
-                "merged": 0,
-                "pendingInMain": 8158
+                "merged": 1,
+                "pendingInMain": 8162
+              },
+              "validation": [
+                {
+                  "pr": 1164,
+                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
+                  "head": "7e7c4c201c62b095e5736242fc1265fc92ecd845",
+                  "mergeCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+                  "lookupIds": [
+                    "listed:c9c67c4b51c6fea7777dc2c8"
+                  ],
+                  "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
+                  "workflowRunIds": [
+                    50729874916,
+                    50729874895,
+                    50729874938,
+                    50729874941,
+                    50729874970,
+                    50729874971,
+                    50729874898,
+                    50729874881
+                  ],
+                  "productionDeploymentRequested": false,
+                  "handedOffToRegisteredBrandAutomation": true
+                },
+                {
+                  "checkedAt": "2026-12-21T05:49:18.917Z",
+                  "pr": 1166,
+                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1166",
+                  "head": "b639409c20f0a04431509dd4b4f8330f1a4980d6",
+                  "lookupIds": [
+                    "listed:dbfa99cfc251f0ea72cfec3b",
+                    "listed:555ce1cfb704d27f7f7c21f9",
+                    "listed:3a7f06d7dabb321c374274d3"
+                  ],
+                  "status": "synced_to_main_586a849_fresh_ci_in_progress_with_40_minute_replay",
+                  "workflowRunIds": [
+                    50737870430,
+                    50737870510,
+                    50737870442,
+                    50737870490,
+                    50737870424,
+                    50737870426,
+                    50737870429,
+                    50737870527
+                  ],
+                  "priorReplayRunId": 50727921036,
+                  "priorReplayConclusion": "cancelled_at_25_minute_timeout",
+                  "productionDeploymentRequested": false
+                },
+                {
+                  "checkedAt": "2026-12-21T05:49:18.917Z",
+                  "pr": 1167,
+                  "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
+                  "head": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
+                  "lookupIds": [
+                    "listed:b5ab2a5b5deeee21a5850751"
+                  ],
+                  "status": "seven_success_replay_cancelled_at_25_minute_timeout_waiting_for_pr_1166_serial_merge_and_resync",
+                  "priorReplayRunId": 50730067531,
+                  "productionDeploymentRequested": false
+                }
+              ],
+              "previousBatch": {
+                "checkedAt": "2026-12-21T04:44:43Z",
+                "catalogCommit": "f125df98a81613a5414f008417af04632415d0c7",
+                "lookupIds": [
+                  "listed:c2321f3b5f653bf195ece323",
+                  "listed:3d6f9379e434f159511c3ba4",
+                  "listed:e03fca2a2d826906c0cb13c6",
+                  "listed:85f22d6cadb8465072595e5e",
+                  "listed:bdde0ca8b62a478d2fb6b035",
+                  "listed:b5ab2a5b5deeee21a5850751"
+                ],
+                "counts": {
+                  "newlyVerified": 1,
+                  "newHolds": 5,
+                  "reused": 0,
+                  "merged": 0,
+                  "pendingInMain": 8158
+                }
               }
             }
           }
@@ -48149,7 +48244,7 @@
       }
     }
   },
-  "mergeCommit": "f125df98a81613a5414f008417af04632415d0c7",
+  "mergeCommit": "234c4f45fccc84738176449893ff09417ff3c694",
   "countMethod": "기존 검색 대상 집계에 이번 PR #1070의 검수 연결 순증 3건(세안제 2, 세럼 1)을 적용하고, 최신 main의 verifiedRoutineFormulas.json 직접 레코드 494개를 별도 확인.",
   "outOfScopeLookupIds": [
     {
@@ -59742,47 +59837,25 @@
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
   "openFormulaPublications": [
     {
-      "checkedAt": "2026-12-21T09:54:14Z",
-      "pr": 1172,
-      "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
-      "head": "19e9e395cd612d894552eb60d86f356487697e63",
-      "lookupIds": [
-        "listed:64db7e39f7c7dc29d580c148",
-        "listed:59a7a1adccda59f1647041c5",
-        "listed:12ebeec38b07631ccda8debf"
-      ],
-      "status": "fresh_head_ci_in_progress",
-      "workflowRunIds": [
-        50772983750,
-        50772983824,
-        50772983720,
-        50772983828,
-        50772983731,
-        50772983714,
-        50772983744,
-        50772983734
-      ],
-      "productionDeploymentRequested": false
-    },
-    {
-      "checkedAt": "2026-12-21T09:54:14Z",
+      "checkedAt": "2026-12-21T10:50:00Z",
       "pr": 1174,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1174",
-      "head": "4f98e8a57e2512b804e78b751b84a11756e5f41c",
+      "head": "d51b8a4028f7dbe2d9eeef17bdf39d98d64cd24e",
+      "base": "234c4f45fccc84738176449893ff09417ff3c694",
       "lookupIds": [
         "listed:a7eccbdfa01f03e20e999939",
         "listed:bb8d9400c79206fea832f594"
       ],
-      "status": "fresh_head_ci_in_progress",
+      "status": "resynced_to_latest_main_five_success_three_in_progress",
       "workflowRunIds": [
-        50774513716,
-        50774513801,
-        50774513681,
-        50774513717,
-        50774513932,
-        50774513797,
-        50774513799,
-        50774513780
+        50783683961,
+        50783683929,
+        50783683876,
+        50783683923,
+        50783683974,
+        50783684314,
+        50783683987,
+        50783683962
       ],
       "productionDeploymentRequested": false
     }
