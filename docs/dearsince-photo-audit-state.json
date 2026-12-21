@@ -30572,5 +30572,79 @@
       "The previously known EGF image still could not be opened directly; no approval or new binary assertion made.",
       "Existing collector evidence and approvals preserved; no main change or separate deployment."
     ]
+  },
+  "photoAlternativeResearch20261221_1521": {
+    "checkedAt": "2026-12-21T15:21:07+09:00",
+    "mainObserved": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+    "collectionRun": 50733729857,
+    "checkpointBlob": "170f11274c0163627223be77e2e821db9d8847ca",
+    "collection": {
+      "effectiveRows": 8870,
+      "missingImageReference": 3956,
+      "attempted": 0,
+      "candidateCount": 462,
+      "readyCount": 0,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 129,
+      "pythonTestsPassed": 109,
+      "appTestsPassed": 24,
+      "mainPhotoMappings": 594,
+      "latestNativeSchedule": 50713493326,
+      "recoveryRun": 50740579476,
+      "recoveryResult": "Recent or active collection; no recovery needed; no dispatch"
+    },
+    "records": [
+      {
+        "id": "listed:c9e4f0b515cac020daa538ce",
+        "name": "마미케어 율무크림",
+        "existingImage": "https://mommy-care.co.kr/web/product/big/202512/3a613c1f0560c41e6e6fdb91f67c43aa.jpg",
+        "existingSha256": "e92e338afb3ff6e94fb37b80443cecc92979703d4c4440606040ccd228de270d",
+        "reference": "https://mommy-care.co.kr/product/detail.html?product_no=1108",
+        "observed": "Official product 1108 lists 50g and 80g tube options. Do not reject volume alone; distinguish jar packaging and possible reformulation from current tube. Existing official binary hash retained; no repeat download.",
+        "paths": [
+          {
+            "url": "https://www.kurly.com/goods/1000618188",
+            "sourceType": "retailer",
+            "imageUrl": "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/a7ff9f29-12d3-4a32-b46f-c78e376a4c92.jpg",
+            "observed": "Direct public image opened: orange jar of Mommy Care Yulmu Cream 50g with lid on neutral background; no person or added ad. Official current product 1108 specifies tube options, so exact packaging revision not established. Retailer page identifies Olive International as responsible distributor. Terms URL loaded but body not exposed; independent origin and rights unverified.",
+            "termsUrl": "https://www.kurly.com/user-terms/agreement",
+            "rightsStatus": "unverified",
+            "directImageReviewed": true,
+            "binarySha256": null
+          },
+          {
+            "url": "https://www.musinsa.com/products/4586358",
+            "sourceType": "retailer",
+            "images": [
+              {
+                "url": "https://image.msscdn.net/thumbnails/images/goods_img/20241104/4586358/4586358_17573201972827_big.jpg?w=1200",
+                "visual": "Jar and matching carton, identical product second open jar, grain prop, no model or added ad."
+              },
+              {
+                "url": "https://image.msscdn.net/thumbnails/images/prd_img/20241104/4586358/detail_4586358_17307096998483_big.png?w=1200",
+                "visual": "Two orange jars among grain, product label, no person or added ad."
+              }
+            ],
+            "observed": "Both actual images opened; jar packaging, not tube. Independent origin, exact current revision and usage rights not established.",
+            "rightsStatus": "unverified",
+            "binarySha256": null
+          },
+          {
+            "url": "https://www.lotteon.com/p/product/LO2601680181?ch_dtl_no=1000548&ch_no=100173&dp_infw_cd=CHT&entryPoint=pcs&sitmNo=LO2601680181_2601680182",
+            "sourceType": "retailer",
+            "observed": "Search listing explicitly identifies 50g tube; direct page had no readable lines, image unavailable. Do not bypass.",
+            "rightsStatus": "unverified",
+            "directImageReviewed": false
+          }
+        ],
+        "nextAction": "Find another actual tube image with provenance and verify current packaging/identity; no repeated download of known binary.",
+        "publicationAllowed": false
+      }
+    ],
+    "notes": [
+      "Three alternative images visually reviewed; all show jar, not verified current tube packaging. No publication approval or automated extraction performed.",
+      "PR #529 and #1147 already merged; evidence-only PR #470 remains open; no whole-pilot merge.",
+      "No main or deployment change."
+    ]
   }
 }
