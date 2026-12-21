@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:43:29.076Z",
-  "baseCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+  "updatedAt": "2026-12-21T02:15:42.584Z",
+  "baseCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "코스메쉐프",
+  "nextBrandKey": "코스알엑스",
   "counts": {
     "queue": 477,
-    "brandsChecked": 373,
-    "brandsFullyCovered": 33,
-    "newCandidates": 429,
-    "pendingPublication": 286
+    "brandsChecked": 374,
+    "brandsFullyCovered": 34,
+    "newCandidates": 435,
+    "pendingPublication": 292
   },
   "brands": {
     "스콧해미쉬": {
@@ -80459,12 +80459,14 @@
           "checkedAt": "2026-12-21T00:43:29.076Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "sold_out",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_awaiting_production",
           "pr": 1160,
           "head": "97433e493edccd464da6561d67abbb82764a7ce7",
           "representativeImageUrl": "https://www.cosnori.com/web/product/small/202606/32a5c43133365fda5c0f439d25f9f0ea.jpg",
           "imageSource": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=518",
-          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review",
+          "mainCommit": "df4d4bc3d26ee5ee87aa8e5ac995809b65f9e1e4",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z"
         },
         {
           "id": "listed:a371c9e2b34dc35107af0a61",
@@ -80481,26 +80483,242 @@
           "checkedAt": "2026-12-21T00:43:29.076Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "sold_out",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_awaiting_production",
           "pr": 1160,
           "head": "97433e493edccd464da6561d67abbb82764a7ce7",
           "representativeImageUrl": "https://www.cosnori.com/web/product/small/202409/9e945d56ee749ede4538c35e91c029f5.jpg",
           "imageSource": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=152",
-          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review",
+          "mainCommit": "df4d4bc3d26ee5ee87aa8e5ac995809b65f9e1e4",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z"
         }
       ],
       "newCandidates": 2
+    },
+    "코스메쉐프": {
+      "brand": "코스메쉐프",
+      "aliases": [
+        "COSMECHEF"
+      ],
+      "checkedAt": "2026-12-21T02:15:42.584Z",
+      "status": "complete",
+      "categories": {
+        "cleanser": "공식 전체상품 2페이지와 클렌징/세안팩 마지막 1페이지를 대조. 기존 검색과 세트·중복을 제외하고 고체 세안팩 105g 및 클렌징 오일 200mL 2건을 신규 등록.",
+        "toner": "공식 전체상품·상품유형·네 대상 카테고리를 마지막 페이지까지 대조했으나 독립 토너 본품은 확인되지 않음.",
+        "serum": "공식 전체상품 2페이지와 앰플/에센스 마지막 1페이지를 대조. 기존 검색 3건을 유지하고 버블 에센스 120mL 및 앰플 미스트 100mL 2건을 신규 등록.",
+        "moisturizer": "공식 전체상품 2페이지와 크림/밤 마지막 1페이지를 대조. 기존 딱밤 ID를 유지하고 얼굴용 크림 50mL 2건을 신규 등록. 선크림·립·웰컴키트는 제외."
+      },
+      "sources": [
+        {
+          "url": "https://cosmechef.com/product/list.html?cate_no=248",
+          "scope": "국내 공식몰 전체상품",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "listed": 52,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cosmechef.com/product/list.html?cate_no=257",
+          "scope": "국내 공식몰 클렌징/세안팩",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 9,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cosmechef.com/product/list.html?cate_no=256",
+          "scope": "국내 공식몰 앰플/에센스",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 12,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://cosmechef.com/product/list.html?cate_no=258",
+          "scope": "국내 공식몰 크림/밤",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked"
+        }
+      ],
+      "matchedExistingIds": [
+        "listed:94d9786a83b6da78059fcc34",
+        "listed:6d24c9f9f6bb8f0cdd00d72b",
+        "listed:d37ed240609a464d03a47b94",
+        "listed:da55156be0ee4cc50b3e7bbd"
+      ],
+      "excluded": [
+        "웰컴키트·세트·중복 프로모션 행은 동일 본품으로 별도 집계하지 않음.",
+        "선크림·립·메이크업·헤어/바디·이너뷰티·미용소품과 얼굴용도가 확인되지 않은 팩은 범위 밖."
+      ],
+      "unconfirmed": [],
+      "candidates": [
+        {
+          "id": "listed:cc53f0a6b9f5a4419885648e",
+          "name": "코스메쉐프 흑당고 진액 영양 60초 고체 세안팩",
+          "brand": "코스메쉐프",
+          "brandAlias": "COSMECHEF",
+          "category": "cleanser",
+          "volume": "105g",
+          "sourceProductId": "906",
+          "listingUrl": "https://cosmechef.com/product/detail.html?cate_no=257&display_group=1&product_no=906",
+          "image": "https://cosmechef.com/web/product/big/202612/4aefec05064b22bcac175d327afed2ca.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T02:15:42.584Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "merged_awaiting_production",
+          "pr": 1162,
+          "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+          "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z",
+          "representativeImageUrl": "https://cosmechef.com/web/product/big/202612/4aefec05064b22bcac175d327afed2ca.jpg",
+          "imageSource": "https://cosmechef.com/product/detail.html?cate_no=257&display_group=1&product_no=906",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        },
+        {
+          "id": "listed:28715f1ae88ae221d8760e27",
+          "name": "코스메쉐프 수향 세콜지 클렌징 오일",
+          "brand": "코스메쉐프",
+          "brandAlias": "COSMECHEF",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "653",
+          "listingUrl": "https://cosmechef.com/product/detail.html?cate_no=257&display_group=1&product_no=653",
+          "image": "https://cosmechef.com/web/product/big/202612/875835baa1dcf26477dc49c6e8e59547.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T02:15:42.584Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out",
+          "registration": "merged_awaiting_production",
+          "pr": 1162,
+          "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+          "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z",
+          "representativeImageUrl": "https://cosmechef.com/web/product/big/202612/875835baa1dcf26477dc49c6e8e59547.jpg",
+          "imageSource": "https://cosmechef.com/product/detail.html?cate_no=257&display_group=1&product_no=653",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        },
+        {
+          "id": "listed:794ddc79143678e55ee31016",
+          "name": "코스메쉐프 백당고 막걸리 광채 버블 에센스",
+          "brand": "코스메쉐프",
+          "brandAlias": "COSMECHEF",
+          "category": "serum",
+          "volume": "120ml",
+          "sourceProductId": "654",
+          "listingUrl": "https://cosmechef.com/product/detail.html?cate_no=256&display_group=1&product_no=654",
+          "image": "https://cosmechef.com/web/product/big/202612/a8618b613bc4ea6b106dd5168edb88be.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T02:15:42.584Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "merged_awaiting_production",
+          "pr": 1162,
+          "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+          "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z",
+          "representativeImageUrl": "https://cosmechef.com/web/product/big/202612/a8618b613bc4ea6b106dd5168edb88be.jpg",
+          "imageSource": "https://cosmechef.com/product/detail.html?cate_no=256&display_group=1&product_no=654",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        },
+        {
+          "id": "listed:dbfa99cfc251f0ea72cfec3b",
+          "name": "코스메쉐프 백당고 막걸리 광채 앰플 미스트",
+          "brand": "코스메쉐프",
+          "brandAlias": "COSMECHEF",
+          "category": "serum",
+          "volume": "100ml",
+          "sourceProductId": "872",
+          "listingUrl": "https://cosmechef.com/product/detail.html?cate_no=256&display_group=1&product_no=872",
+          "image": "https://cosmechef.com/web/product/big/202612/ff61dd11d8b66ad6028e3767b154b6ac.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T02:15:42.584Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "merged_awaiting_production",
+          "pr": 1162,
+          "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+          "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z",
+          "representativeImageUrl": "https://cosmechef.com/web/product/big/202612/ff61dd11d8b66ad6028e3767b154b6ac.jpg",
+          "imageSource": "https://cosmechef.com/product/detail.html?cate_no=256&display_group=1&product_no=872",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        },
+        {
+          "id": "listed:555ce1cfb704d27f7f7c21f9",
+          "name": "코스메쉐프 백당고 막걸리 백옥빛 크림",
+          "brand": "코스메쉐프",
+          "brandAlias": "COSMECHEF",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "303",
+          "listingUrl": "https://cosmechef.com/product/detail.html?cate_no=258&display_group=1&product_no=303",
+          "image": "https://cosmechef.com/web/product/big/202612/4415e298ec9dc9f0b6839978d09d99cf.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T02:15:42.584Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "merged_awaiting_production",
+          "pr": 1162,
+          "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+          "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z",
+          "representativeImageUrl": "https://cosmechef.com/web/product/big/202612/4415e298ec9dc9f0b6839978d09d99cf.jpg",
+          "imageSource": "https://cosmechef.com/product/detail.html?cate_no=258&display_group=1&product_no=303",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        },
+        {
+          "id": "listed:3a7f06d7dabb321c374274d3",
+          "name": "코스메쉐프 흑당고 진액 영양 탄력크림",
+          "brand": "코스메쉐프",
+          "brandAlias": "COSMECHEF",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "169",
+          "listingUrl": "https://cosmechef.com/product/detail.html?cate_no=258&display_group=1&product_no=169",
+          "image": "https://cosmechef.com/web/product/big/202612/5cfecd945dfa4ed77ccbbf48529b375e.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T02:15:42.584Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "available_or_unconfirmed",
+          "registration": "merged_awaiting_production",
+          "pr": 1162,
+          "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+          "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+          "mergedConfirmedAt": "2026-12-21T02:15:42.584Z",
+          "representativeImageUrl": "https://cosmechef.com/web/product/big/202612/5cfecd945dfa4ed77ccbbf48529b375e.jpg",
+          "imageSource": "https://cosmechef.com/product/detail.html?cate_no=258&display_group=1&product_no=169",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        }
+      ],
+      "newCandidates": 6
     }
   },
   "publication": {
-    "checkedAt": "2026-12-20T12:43:32.802Z",
+    "checkedAt": "2026-12-21T02:15:42.584Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-21T00:43:29.076Z",
-      "reason": "current_slot_used_and_minimum_six_hour_interval_not_reached",
+      "checkedAt": "2026-12-21T02:15:42.584Z",
+      "reason": "minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
       "readyState": "READY",
-      "latestMain": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+      "latestMain": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
       "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
       "requestCreated": false
     },
@@ -80577,7 +80795,7 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "03718a6a2b79d461106282be6a1968db6fa336e7",
+    "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
     "newlyMerged": [
       "listed:8a50ea84810f6e51e9cd7fd6",
       "listed:d8b37adabb7d95115ab2a229",
@@ -80685,7 +80903,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
     "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-    "aliasCheckedAt": "2026-12-21T00:43:29.076Z",
+    "aliasCheckedAt": "2026-12-21T02:15:42.584Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -80712,7 +80930,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+    "latestUnpublishedMain": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -82012,72 +82230,79 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-21T00:43:29.076Z",
-    "latestObservedMain": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+    "checkedAt": "2026-12-21T02:15:42.584Z",
+    "latestObservedMain": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
     "checkedBrands": [
-      "코스노리"
+      "코스메쉐프"
     ],
     "recheckedBrands": [],
-    "newCandidates": 2,
+    "newCandidates": 6,
     "newCandidateProductLines": [
-      "코스노리 피디알엔 리페어 에센셜 플루이드",
-      "코스노리 마이크로 액티브 클렌징 폼"
+      "코스메쉐프 흑당고 진액 영양 60초 고체 세안팩",
+      "코스메쉐프 수향 세콜지 클렌징 오일",
+      "코스메쉐프 백당고 막걸리 광채 버블 에센스",
+      "코스메쉐프 백당고 막걸리 광채 앰플 미스트",
+      "코스메쉐프 백당고 막걸리 백옥빛 크림",
+      "코스메쉐프 흑당고 진액 영양 탄력크림"
     ],
-    "mainSearchRegistered": 2,
+    "mainSearchRegistered": 8,
     "mainSearchRegisteredIds": [
-      "listed:c9c67c4b51c6fea7777dc2c8",
-      "listed:08f9f129559d4223d1c9a46d"
+      "listed:bd2ef031a94051945279f3db",
+      "listed:a371c9e2b34dc35107af0a61",
+      "listed:cc53f0a6b9f5a4419885648e",
+      "listed:28715f1ae88ae221d8760e27",
+      "listed:794ddc79143678e55ee31016",
+      "listed:dbfa99cfc251f0ea72cfec3b",
+      "listed:555ce1cfb704d27f7f7c21f9",
+      "listed:3a7f06d7dabb321c374274d3"
     ],
     "productionSearchVerified": 0,
     "productionSearchVerifiedIds": [],
-    "nextBrandKey": "코스메쉐프",
+    "nextBrandKey": "코스알엑스",
     "blockedSources": [],
-    "unconfirmedSources": [
-      "코스노리 공개 사이트맵 원문"
-    ],
+    "unconfirmedSources": [],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 373,
-      "brandsFullyCovered": 33,
-      "newCandidates": 429,
-      "pendingPublication": 286,
-      "percent": 78
+      "brandsChecked": 374,
+      "brandsFullyCovered": 34,
+      "newCandidates": 435,
+      "pendingPublication": 292,
+      "percent": 78.4
     },
     "searchPrs": [
       {
-        "pr": 1158,
-        "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
-        "status": "merged_main_awaiting_production",
-        "mergeCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
-        "workflowRunIds": [
-          50697045122,
-          50697045056,
-          50697045044,
-          50697045058
-        ],
-        "lookupIds": [
-          "listed:c9c67c4b51c6fea7777dc2c8",
-          "listed:08f9f129559d4223d1c9a46d"
-        ]
-      },
-      {
         "pr": 1160,
         "head": "97433e493edccd464da6561d67abbb82764a7ce7",
-        "status": "open_ci_pending",
-        "workflowRuns": [
-          50702635078,
-          50702635421,
-          50702635117,
-          50702635079
-        ],
+        "status": "merged_main_awaiting_production",
+        "mergeCommit": "df4d4bc3d26ee5ee87aa8e5ac995809b65f9e1e4",
         "lookupIds": [
           "listed:bd2ef031a94051945279f3db",
           "listed:a371c9e2b34dc35107af0a61"
         ]
+      },
+      {
+        "pr": 1162,
+        "head": "e0e6935b9feb2188adae539e3b7cb787ed8974f0",
+        "status": "merged_main_awaiting_production",
+        "mergeCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+        "workflowRunIds": [
+          50709569199,
+          50709569178,
+          50709569188,
+          50709569255
+        ],
+        "lookupIds": [
+          "listed:cc53f0a6b9f5a4419885648e",
+          "listed:28715f1ae88ae221d8760e27",
+          "listed:794ddc79143678e55ee31016",
+          "listed:dbfa99cfc251f0ea72cfec3b",
+          "listed:555ce1cfb704d27f7f7c21f9",
+          "listed:3a7f06d7dabb321c374274d3"
+        ]
       }
     ],
     "production": {
-      "checkedAt": "2026-12-21T00:43:29.076Z",
+      "checkedAt": "2026-12-21T02:15:42.584Z",
       "requestedAt": "2026-12-20T23:46:42.084Z",
       "target": "production",
       "sha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
@@ -83684,6 +83909,110 @@
         "https://www.kared.kr/product/detail.html?cate_no=1&display_group=6&product_no=160",
         "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006548"
       ]
+    },
+    {
+      "id": "listed:cc53f0a6b9f5a4419885648e",
+      "brand": "코스메쉐프",
+      "name": "코스메쉐프 흑당고 진액 영양 60초 고체 세안팩",
+      "category": "cleanser",
+      "volume": "105g",
+      "sourceProductId": "906",
+      "sourceUrl": "https://cosmechef.com/product/detail.html?cate_no=257&display_group=1&product_no=906",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "searchPr": 1162,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:28715f1ae88ae221d8760e27",
+      "brand": "코스메쉐프",
+      "name": "코스메쉐프 수향 세콜지 클렌징 오일",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceProductId": "653",
+      "sourceUrl": "https://cosmechef.com/product/detail.html?cate_no=257&display_group=1&product_no=653",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "searchPr": 1162,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:794ddc79143678e55ee31016",
+      "brand": "코스메쉐프",
+      "name": "코스메쉐프 백당고 막걸리 광채 버블 에센스",
+      "category": "serum",
+      "volume": "120ml",
+      "sourceProductId": "654",
+      "sourceUrl": "https://cosmechef.com/product/detail.html?cate_no=256&display_group=1&product_no=654",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "searchPr": 1162,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:dbfa99cfc251f0ea72cfec3b",
+      "brand": "코스메쉐프",
+      "name": "코스메쉐프 백당고 막걸리 광채 앰플 미스트",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "872",
+      "sourceUrl": "https://cosmechef.com/product/detail.html?cate_no=256&display_group=1&product_no=872",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "searchPr": 1162,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:555ce1cfb704d27f7f7c21f9",
+      "brand": "코스메쉐프",
+      "name": "코스메쉐프 백당고 막걸리 백옥빛 크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "303",
+      "sourceUrl": "https://cosmechef.com/product/detail.html?cate_no=258&display_group=1&product_no=303",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "searchPr": 1162,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:3a7f06d7dabb321c374274d3",
+      "brand": "코스메쉐프",
+      "name": "코스메쉐프 흑당고 진액 영양 탄력크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "169",
+      "sourceUrl": "https://cosmechef.com/product/detail.html?cate_no=258&display_group=1&product_no=169",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "55fcd6834fad973ee5c6d5b816a4fda2302312f3",
+      "searchPr": 1162,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:bd2ef031a94051945279f3db",
+      "brand": "코스노리",
+      "name": "코스노리 피디알엔 리페어 에센셜 플루이드",
+      "category": "moisturizer",
+      "volume": "120ml",
+      "sourceProductId": "518",
+      "sourceUrl": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=518",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "df4d4bc3d26ee5ee87aa8e5ac995809b65f9e1e4",
+      "searchPr": 1160,
+      "status": "merged_search_pending_formula_review"
+    },
+    {
+      "id": "listed:a371c9e2b34dc35107af0a61",
+      "brand": "코스노리",
+      "name": "코스노리 마이크로 액티브 클렌징 폼",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceProductId": "152",
+      "sourceUrl": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=152",
+      "observedAt": "2026-12-21T02:15:42.584Z",
+      "mainCommit": "df4d4bc3d26ee5ee87aa8e5ac995809b65f9e1e4",
+      "searchPr": 1160,
+      "status": "merged_search_pending_formula_review"
     }
   ],
   "existingCatalogScopeIssues": {
