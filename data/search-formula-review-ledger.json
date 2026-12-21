@@ -1,14 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:55:00.000Z",
-  "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
+  "updatedAt": "2026-12-21T09:50:21Z",
+  "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
   "previousVerifiedFormulaRecords": 528,
-  "lastCheckedLookupId": "listed:42d7c355da5301ca7383e95c",
+  "lastCheckedLookupId": "listed:e8a797f2a269db78c770e1e3",
   "nextLookupIds": [
-    "listed:59a7a1adccda59f1647041c5",
-    "listed:12ebeec38b07631ccda8debf",
-    "listed:8b53a9afe99832d483f4ee81",
-    "listed:e8a797f2a269db78c770e1e3"
+    "listed:afd2cc542ab824428d2beaed",
+    "listed:a7eccbdfa01f03e20e999939",
+    "listed:bb8d9400c79206fea832f594"
   ],
   "deferredLookupIds": [
     {
@@ -32258,7 +32257,17 @@
         "https://www.ssg.com/item/itemView.ssg?itemId=1000384119483"
       ],
       "handoffObservedAt": "2026-12-12T12:27:29Z",
-      "version": "국내 옵션 식별, 처방 버전 미확정"
+      "version": "국내 옵션 식별, 처방 버전 미확정",
+      "latestRecheck": {
+        "checkedAt": "2026-12-21T09:50:21Z",
+        "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+        "observation": "공식 페이지의 200ml·400ml 공통 성분 22개와 기존 국내 판매처 200ml 20개 고시가 계속 상충. 올리브영 A000000159838 공개 본문에서 처방 연결 불가.",
+        "evidenceUrls": [
+          "https://www.eau-thermale-avene.co.kr/p/keulrinangseu-keulrenjing-jel-3282770207774-dc3af3fd",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159838",
+          "https://www.ssg.com/item/itemView.ssg?itemId=1000384119483"
+        ]
+      }
     },
     {
       "id": "listed:762e1433f6c555b97514ecfe",
@@ -46998,10 +47007,14 @@
       "market": "KR",
       "version": "국내 상품 379 · 165ml · 그린코스 제조 / 에르쯔틴 책임판매",
       "ingredientCount": 34,
-      "status": "verified_domestic_formula_pending_ci",
+      "status": "verified_domestic_formula_merged_main",
       "publicationPr": 1167,
-      "publicationHead": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
-      "reused": false
+      "publicationHead": "498462d36caab66bc226bb8be937ddc8debd9c8d",
+      "reused": false,
+      "publication": "merged_main",
+      "mergeCommit": "c3f735e9b3fb985c784e9b03a29180b2218f9d1b",
+      "regressionRunId": 50764142372,
+      "readOnlyReplayRunId": 50764142283
     },
     {
       "id": "listed:cf5183bf58a2c12f06c4cf49",
@@ -47381,7 +47394,9 @@
         "https://editb.co.kr/product/%EC%88%98%EB%B6%84-%EC%9E%A5%EB%B2%BD-%ED%8C%A1-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%8C%90%ED%85%8C%EB%86%80-%ED%81%AC%EB%A6%BC/56/category/63/display/1/",
         "https://zigzag.kr/catalog/products/149063668"
       ],
-      "reused": false
+      "reused": false,
+      "publicationPr": 1172,
+      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63"
     },
     {
       "id": "listed:3e640c48f15592c5000c8480",
@@ -47420,258 +47435,463 @@
         "https://editb.co.kr/product/%EC%A7%84%EC%A0%95-%ED%86%A1-%EC%8B%9C%EC%B9%B4-%EC%96%B4%EC%84%B1%EC%B4%88-%ED%8A%B8%EB%9F%AC%EB%B8%94-%ED%8C%A8%EB%93%9C/54/category/63/display/1/",
         "https://item.gmarket.co.kr/Item?goodsCode=4794998834"
       ]
+    },
+    {
+      "name": "에딧비 조이풀 당근 포밍 젤 클렌저",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%EB%8B%B9%EA%B7%BC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/61/category/63/display/1/",
+      "checkedAt": "2026-12-21T09:44:09Z",
+      "ingredients": [
+        "정제수",
+        "소듐C14-16올레핀설포네이트",
+        "다이실록세인",
+        "글리세린",
+        "다이소듐라우레스설포석시네이트",
+        "아크릴레이트코폴리머",
+        "트로메타민",
+        "포타슘코코일글리시네이트",
+        "테트라데센",
+        "향료",
+        "헥사데센",
+        "하이드록시아세토페논",
+        "포타슘코코에이트",
+        "잔탄검",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "살리실릭애씨드",
+        "당근수(980ppm)",
+        "에틸헥실글리세린",
+        "카올린",
+        "벤토나이트",
+        "다이소듐이디티에이",
+        "1,2-헥산다이올",
+        "아이비고드열매추출물",
+        "한련초추출물",
+        "부틸렌글라이콜",
+        "인도멀구슬나무잎추출물",
+        "인도멀구슬나무꽃추출물",
+        "울금뿌리추출물",
+        "소듐하이알루로네이트",
+        "병풀추출물",
+        "홀리바질잎추출물",
+        "호장근뿌리추출물",
+        "알란토인",
+        "당근추출물(10ppm)",
+        "황금추출물",
+        "녹차추출물",
+        "스페인감초뿌리추출물",
+        "메틸프로판다이올",
+        "참산호말추출물",
+        "마트리카리아꽃추출물",
+        "로즈마리잎추출물",
+        "포도추출물",
+        "사탕수수추출물",
+        "사과추출물"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%EB%8B%B9%EA%B7%BC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/61/category/63/display/1/",
+      "id": "listed:59a7a1adccda59f1647041c5",
+      "brand": "에딧비",
+      "listingUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%EB%8B%B9%EA%B7%BC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/61/category/63/display/1/",
+      "sourceProductId": "61",
+      "evidenceUrls": [
+        "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%EB%8B%B9%EA%B7%BC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/61/category/63/display/1/"
+      ],
+      "version": "국내 61 · 150ml · 메가코스 제조 / 삐아 책임판매",
+      "market": "KR",
+      "ingredientCount": 44,
+      "status": "verified_domestic_formula_pending_publication",
+      "reused": false,
+      "publicationPr": 1172,
+      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63"
+    },
+    {
+      "name": "에딧비 조이풀 하트 올인원 클렌징 패드",
+      "category": "cleanser",
+      "volume": "30매",
+      "sourceUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%ED%95%98%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C/52/category/63/display/1/",
+      "checkedAt": "2026-12-21T09:44:09Z",
+      "ingredients": [
+        "정제수",
+        "세틸에틸헥사노에이트",
+        "메틸프로판다이올",
+        "폴리글리세릴-6카프릴레이트",
+        "폴리글리세릴-10라우레이트",
+        "소듐벤조에이트",
+        "판테놀",
+        "알란토인",
+        "카프릴릴글라이콜",
+        "시트릭애씨드",
+        "다이포타슘글리시리제이트",
+        "소듐시트레이트",
+        "해바라기씨오일",
+        "아보카도오일",
+        "살구씨오일",
+        "부틸렌글라이콜",
+        "1,2-헥산다이올",
+        "포도추출물",
+        "버지니아풍년화추출물",
+        "녹차추출물",
+        "얌빈뿌리추출물",
+        "꽃양배추추출물",
+        "당아욱잎추출물",
+        "아이슬란드이끼추출물",
+        "칼라민"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://zigzag.kr/catalog/products/143004631",
+      "id": "listed:12ebeec38b07631ccda8debf",
+      "brand": "에딧비",
+      "listingUrl": "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%ED%95%98%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C/52/category/63/display/1/",
+      "sourceProductId": "52",
+      "evidenceUrls": [
+        "https://editb.co.kr/product/%EC%A1%B0%EC%9D%B4%ED%92%80-%ED%95%98%ED%8A%B8-%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C/52/category/63/display/1/",
+        "https://zigzag.kr/catalog/products/143004631"
+      ],
+      "version": "국내 52 · 30매/55g · 에딧비 국내 판매 고시 143004631",
+      "market": "KR",
+      "ingredientCount": 25,
+      "status": "verified_domestic_formula_pending_publication",
+      "reused": false,
+      "publicationPr": 1172,
+      "publicationHead": "19e9e395cd612d894552eb60d86f356487697e63"
     }
   ],
   "counts": {
-    "searchEligible": 8782,
-    "verifiedInMain": 617,
-    "pendingInMain": 8165,
-    "verifiedLedgerOnly": 32,
-    "countBasis": "최신 main 5d2942f 기준 검색 8,782건·활성 전성분 617건·원장 검수 완료 게시 전 32건. 이 회차 에딧비 상품 56 검수 완료 및 PR #1172 게시 대기, 에르쯔틴 상품 379 PR #1167 최신 main 재동기화 후 재검증 대기."
+    "searchEligible": 8789,
+    "verifiedInMain": 618,
+    "pendingInMain": 8171,
+    "verifiedLedgerOnly": 33,
+    "countBasis": "이전 검색 집계에 #1171 신규 ID 7개와 #1167 실제 연결 1건을 대조해 반영. 전수 재집계는 다음 검수에서 확인."
   },
-  "catalogCountCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
+  "catalogCountCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
   "lastBatch": {
-    "checkedAt": "2026-12-21T08:55:00.000Z",
-    "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
+    "checkedAt": "2026-12-21T09:50:21Z",
+    "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
     "lookupIds": [
-      "listed:425ca529a94da85d9e041017",
-      "listed:64db7e39f7c7dc29d580c148",
-      "listed:3e640c48f15592c5000c8480",
-      "listed:42d7c355da5301ca7383e95c"
-    ],
-    "newlyVerifiedSourceIds": [
-      "listed:64db7e39f7c7dc29d580c148"
-    ],
-    "newHolds": [
-      "listed:425ca529a94da85d9e041017",
-      "listed:3e640c48f15592c5000c8480",
-      "listed:42d7c355da5301ca7383e95c"
-    ],
-    "reusedExistingVerifiedEvidence": [],
-    "newlyMergedFormulaIds": [],
-    "nextLookupIds": [
       "listed:59a7a1adccda59f1647041c5",
       "listed:12ebeec38b07631ccda8debf",
       "listed:8b53a9afe99832d483f4ee81",
       "listed:e8a797f2a269db78c770e1e3"
     ],
+    "newlyVerifiedSourceIds": [
+      "listed:59a7a1adccda59f1647041c5",
+      "listed:12ebeec38b07631ccda8debf"
+    ],
+    "newHolds": [],
+    "maintainedHolds": [
+      "listed:e8a797f2a269db78c770e1e3"
+    ],
+    "reusedExistingVerifiedEvidence": [
+      "listed:8b53a9afe99832d483f4ee81"
+    ],
+    "newlyMergedFormulaIds": [
+      "listed:b5ab2a5b5deeee21a5850751"
+    ],
+    "nextLookupIds": [
+      "listed:afd2cc542ab824428d2beaed",
+      "listed:a7eccbdfa01f03e20e999939",
+      "listed:bb8d9400c79206fea832f594"
+    ],
     "counts": {
-      "newlyVerified": 1,
-      "newHolds": 3,
-      "reused": 0,
-      "merged": 0,
-      "pendingInMain": 8165
+      "newlyVerified": 2,
+      "newHolds": 0,
+      "maintainedHolds": 1,
+      "reused": 1,
+      "merged": 1,
+      "pendingInMain": 8171
     },
     "validation": [
       {
-        "checkedAt": "2026-12-21T08:55:00.000Z",
+        "checkedAt": "2026-12-21T09:50:21Z",
         "pr": 1167,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
         "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
         "lookupIds": [
           "listed:b5ab2a5b5deeee21a5850751"
         ],
-        "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
+        "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
         "workflowRunIds": [
-          50764142283,
-          50764142406,
           50764142432,
-          50764142372,
+          50764142406,
           50764142327,
           50764142370,
           50764142411,
-          50764142265
+          50764142265,
+          50764142372,
+          50764142283
         ],
+        "mergeCommit": "c3f735e9b3fb985c784e9b03a29180b2218f9d1b",
+        "handedOffToRegisteredBrandAutomation": true,
         "productionDeploymentRequested": false
       },
       {
-        "checkedAt": "2026-12-21T08:55:00.000Z",
+        "checkedAt": "2026-12-21T09:50:21Z",
         "pr": 1172,
         "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
-        "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+        "head": "19e9e395cd612d894552eb60d86f356487697e63",
         "lookupIds": [
-          "listed:64db7e39f7c7dc29d580c148"
+          "listed:64db7e39f7c7dc29d580c148",
+          "listed:59a7a1adccda59f1647041c5",
+          "listed:12ebeec38b07631ccda8debf"
         ],
         "status": "fresh_head_ci_in_progress",
         "workflowRunIds": [
-          50764008847,
-          50764008815,
-          50764008841,
-          50764008814,
-          50764008886,
-          50764008820,
-          50764008875,
-          50764008915
+          50772983824,
+          50772983828,
+          50772983750,
+          50772983720,
+          50772983731,
+          50772983714,
+          50772983734,
+          50772983744
         ],
         "productionDeploymentRequested": false
       }
     ],
     "previousBatch": {
-      "checkedAt": "2026-12-21T07:50:09.588Z",
-      "catalogCommit": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+      "checkedAt": "2026-12-21T08:55:00.000Z",
+      "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
       "lookupIds": [
-        "listed:0a551963262c6df77ecd3607",
-        "listed:d071aa3d42790c0a8ef2ec47",
-        "listed:99dd34cfc822068d61b70c76",
-        "listed:55770b9f588719d7b007c43c"
-      ],
-      "newlyVerifiedSourceIds": [
-        "listed:d071aa3d42790c0a8ef2ec47"
-      ],
-      "newHolds": [
-        "listed:0a551963262c6df77ecd3607",
-        "listed:99dd34cfc822068d61b70c76",
-        "listed:55770b9f588719d7b007c43c"
-      ],
-      "reusedExistingVerifiedEvidence": [],
-      "newlyMergedFormulaIds": [],
-      "nextLookupIds": [
         "listed:425ca529a94da85d9e041017",
         "listed:64db7e39f7c7dc29d580c148",
         "listed:3e640c48f15592c5000c8480",
         "listed:42d7c355da5301ca7383e95c"
+      ],
+      "newlyVerifiedSourceIds": [
+        "listed:64db7e39f7c7dc29d580c148"
+      ],
+      "newHolds": [
+        "listed:425ca529a94da85d9e041017",
+        "listed:3e640c48f15592c5000c8480",
+        "listed:42d7c355da5301ca7383e95c"
+      ],
+      "reusedExistingVerifiedEvidence": [],
+      "newlyMergedFormulaIds": [],
+      "nextLookupIds": [
+        "listed:59a7a1adccda59f1647041c5",
+        "listed:12ebeec38b07631ccda8debf",
+        "listed:8b53a9afe99832d483f4ee81",
+        "listed:e8a797f2a269db78c770e1e3"
       ],
       "counts": {
         "newlyVerified": 1,
         "newHolds": 3,
         "reused": 0,
         "merged": 0,
-        "pendingInMain": 8160
+        "pendingInMain": 8165
       },
       "validation": [
         {
-          "checkedAt": "2026-12-21T07:50:09.588Z",
+          "checkedAt": "2026-12-21T08:55:00.000Z",
           "pr": 1167,
           "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-          "head": "93471e56710c8044b4fda6b75de96dfa76f59238",
+          "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
           "lookupIds": [
             "listed:b5ab2a5b5deeee21a5850751"
           ],
+          "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
+          "workflowRunIds": [
+            50764142283,
+            50764142406,
+            50764142432,
+            50764142372,
+            50764142327,
+            50764142370,
+            50764142411,
+            50764142265
+          ],
+          "productionDeploymentRequested": false
+        },
+        {
+          "checkedAt": "2026-12-21T08:55:00.000Z",
+          "pr": 1172,
+          "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
+          "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+          "lookupIds": [
+            "listed:64db7e39f7c7dc29d580c148"
+          ],
           "status": "fresh_head_ci_in_progress",
           "workflowRunIds": [
-            50753774955,
-            50753774877,
-            50753775185,
-            50753774885,
-            50753774956,
-            50753774891,
-            50753774882,
-            50753774909
+            50764008847,
+            50764008815,
+            50764008841,
+            50764008814,
+            50764008886,
+            50764008820,
+            50764008875,
+            50764008915
           ],
           "productionDeploymentRequested": false
         }
       ],
       "previousBatch": {
-        "checkedAt": "2026-12-21T05:49:18.917Z",
-        "catalogCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+        "checkedAt": "2026-12-21T07:50:09.588Z",
+        "catalogCommit": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
         "lookupIds": [
-          "listed:cf5183bf58a2c12f06c4cf49",
-          "listed:8f1aa8fd9afb359e110af0f4",
-          "listed:c67a4994bb372fcc4c343056",
-          "listed:837eaf85df68dc93c9c8d839"
-        ],
-        "newlyVerifiedSourceIds": [
-          "listed:cf5183bf58a2c12f06c4cf49",
-          "listed:8f1aa8fd9afb359e110af0f4",
-          "listed:c67a4994bb372fcc4c343056",
-          "listed:837eaf85df68dc93c9c8d839"
-        ],
-        "newHolds": [],
-        "reusedExistingVerifiedEvidence": [],
-        "newlyMergedFormulaIds": [
-          "listed:c9c67c4b51c6fea7777dc2c8"
-        ],
-        "nextLookupIds": [
           "listed:0a551963262c6df77ecd3607",
           "listed:d071aa3d42790c0a8ef2ec47",
           "listed:99dd34cfc822068d61b70c76",
           "listed:55770b9f588719d7b007c43c"
         ],
+        "newlyVerifiedSourceIds": [
+          "listed:d071aa3d42790c0a8ef2ec47"
+        ],
+        "newHolds": [
+          "listed:0a551963262c6df77ecd3607",
+          "listed:99dd34cfc822068d61b70c76",
+          "listed:55770b9f588719d7b007c43c"
+        ],
+        "reusedExistingVerifiedEvidence": [],
+        "newlyMergedFormulaIds": [],
+        "nextLookupIds": [
+          "listed:425ca529a94da85d9e041017",
+          "listed:64db7e39f7c7dc29d580c148",
+          "listed:3e640c48f15592c5000c8480",
+          "listed:42d7c355da5301ca7383e95c"
+        ],
         "counts": {
-          "newlyVerified": 4,
-          "newHolds": 0,
+          "newlyVerified": 1,
+          "newHolds": 3,
           "reused": 0,
-          "merged": 1,
-          "pendingInMain": 8162
+          "merged": 0,
+          "pendingInMain": 8160
         },
         "validation": [
           {
-            "pr": 1164,
-            "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
-            "head": "7e7c4c201c62b095e5736242fc1265fc92ecd845",
-            "mergeCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
-            "lookupIds": [
-              "listed:c9c67c4b51c6fea7777dc2c8"
-            ],
-            "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
-            "workflowRunIds": [
-              50729874916,
-              50729874895,
-              50729874938,
-              50729874941,
-              50729874970,
-              50729874971,
-              50729874898,
-              50729874881
-            ],
-            "productionDeploymentRequested": false,
-            "handedOffToRegisteredBrandAutomation": true
-          },
-          {
-            "checkedAt": "2026-12-21T05:49:18.917Z",
-            "pr": 1166,
-            "url": "https://github.com/woo36511-cpu/derma-match/pull/1166",
-            "head": "b639409c20f0a04431509dd4b4f8330f1a4980d6",
-            "lookupIds": [
-              "listed:dbfa99cfc251f0ea72cfec3b",
-              "listed:555ce1cfb704d27f7f7c21f9",
-              "listed:3a7f06d7dabb321c374274d3"
-            ],
-            "status": "synced_to_main_586a849_fresh_ci_in_progress_with_40_minute_replay",
-            "workflowRunIds": [
-              50737870430,
-              50737870510,
-              50737870442,
-              50737870490,
-              50737870424,
-              50737870426,
-              50737870429,
-              50737870527
-            ],
-            "priorReplayRunId": 50727921036,
-            "priorReplayConclusion": "cancelled_at_25_minute_timeout",
-            "productionDeploymentRequested": false
-          },
-          {
-            "checkedAt": "2026-12-21T05:49:18.917Z",
+            "checkedAt": "2026-12-21T07:50:09.588Z",
             "pr": 1167,
             "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-            "head": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
+            "head": "93471e56710c8044b4fda6b75de96dfa76f59238",
             "lookupIds": [
               "listed:b5ab2a5b5deeee21a5850751"
             ],
-            "status": "seven_success_replay_cancelled_at_25_minute_timeout_waiting_for_pr_1166_serial_merge_and_resync",
-            "priorReplayRunId": 50730067531,
+            "status": "fresh_head_ci_in_progress",
+            "workflowRunIds": [
+              50753774955,
+              50753774877,
+              50753775185,
+              50753774885,
+              50753774956,
+              50753774891,
+              50753774882,
+              50753774909
+            ],
             "productionDeploymentRequested": false
           }
         ],
         "previousBatch": {
-          "checkedAt": "2026-12-21T04:44:43Z",
-          "catalogCommit": "f125df98a81613a5414f008417af04632415d0c7",
+          "checkedAt": "2026-12-21T05:49:18.917Z",
+          "catalogCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
           "lookupIds": [
-            "listed:c2321f3b5f653bf195ece323",
-            "listed:3d6f9379e434f159511c3ba4",
-            "listed:e03fca2a2d826906c0cb13c6",
-            "listed:85f22d6cadb8465072595e5e",
-            "listed:bdde0ca8b62a478d2fb6b035",
-            "listed:b5ab2a5b5deeee21a5850751"
+            "listed:cf5183bf58a2c12f06c4cf49",
+            "listed:8f1aa8fd9afb359e110af0f4",
+            "listed:c67a4994bb372fcc4c343056",
+            "listed:837eaf85df68dc93c9c8d839"
+          ],
+          "newlyVerifiedSourceIds": [
+            "listed:cf5183bf58a2c12f06c4cf49",
+            "listed:8f1aa8fd9afb359e110af0f4",
+            "listed:c67a4994bb372fcc4c343056",
+            "listed:837eaf85df68dc93c9c8d839"
+          ],
+          "newHolds": [],
+          "reusedExistingVerifiedEvidence": [],
+          "newlyMergedFormulaIds": [
+            "listed:c9c67c4b51c6fea7777dc2c8"
+          ],
+          "nextLookupIds": [
+            "listed:0a551963262c6df77ecd3607",
+            "listed:d071aa3d42790c0a8ef2ec47",
+            "listed:99dd34cfc822068d61b70c76",
+            "listed:55770b9f588719d7b007c43c"
           ],
           "counts": {
-            "newlyVerified": 1,
-            "newHolds": 5,
+            "newlyVerified": 4,
+            "newHolds": 0,
             "reused": 0,
-            "merged": 0,
-            "pendingInMain": 8158
+            "merged": 1,
+            "pendingInMain": 8162
+          },
+          "validation": [
+            {
+              "pr": 1164,
+              "url": "https://github.com/woo36511-cpu/derma-match/pull/1164",
+              "head": "7e7c4c201c62b095e5736242fc1265fc92ecd845",
+              "mergeCommit": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
+              "lookupIds": [
+                "listed:c9c67c4b51c6fea7777dc2c8"
+              ],
+              "status": "merged_after_eight_successful_workflows_and_clear_publication_guard",
+              "workflowRunIds": [
+                50729874916,
+                50729874895,
+                50729874938,
+                50729874941,
+                50729874970,
+                50729874971,
+                50729874898,
+                50729874881
+              ],
+              "productionDeploymentRequested": false,
+              "handedOffToRegisteredBrandAutomation": true
+            },
+            {
+              "checkedAt": "2026-12-21T05:49:18.917Z",
+              "pr": 1166,
+              "url": "https://github.com/woo36511-cpu/derma-match/pull/1166",
+              "head": "b639409c20f0a04431509dd4b4f8330f1a4980d6",
+              "lookupIds": [
+                "listed:dbfa99cfc251f0ea72cfec3b",
+                "listed:555ce1cfb704d27f7f7c21f9",
+                "listed:3a7f06d7dabb321c374274d3"
+              ],
+              "status": "synced_to_main_586a849_fresh_ci_in_progress_with_40_minute_replay",
+              "workflowRunIds": [
+                50737870430,
+                50737870510,
+                50737870442,
+                50737870490,
+                50737870424,
+                50737870426,
+                50737870429,
+                50737870527
+              ],
+              "priorReplayRunId": 50727921036,
+              "priorReplayConclusion": "cancelled_at_25_minute_timeout",
+              "productionDeploymentRequested": false
+            },
+            {
+              "checkedAt": "2026-12-21T05:49:18.917Z",
+              "pr": 1167,
+              "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
+              "head": "dcfcf4a4e2533925d56fb00e351f2ac37225c89e",
+              "lookupIds": [
+                "listed:b5ab2a5b5deeee21a5850751"
+              ],
+              "status": "seven_success_replay_cancelled_at_25_minute_timeout_waiting_for_pr_1166_serial_merge_and_resync",
+              "priorReplayRunId": 50730067531,
+              "productionDeploymentRequested": false
+            }
+          ],
+          "previousBatch": {
+            "checkedAt": "2026-12-21T04:44:43Z",
+            "catalogCommit": "f125df98a81613a5414f008417af04632415d0c7",
+            "lookupIds": [
+              "listed:c2321f3b5f653bf195ece323",
+              "listed:3d6f9379e434f159511c3ba4",
+              "listed:e03fca2a2d826906c0cb13c6",
+              "listed:85f22d6cadb8465072595e5e",
+              "listed:bdde0ca8b62a478d2fb6b035",
+              "listed:b5ab2a5b5deeee21a5850751"
+            ],
+            "counts": {
+              "newlyVerified": 1,
+              "newHolds": 5,
+              "reused": 0,
+              "merged": 0,
+              "pendingInMain": 8158
+            }
           }
         }
       }
@@ -58578,642 +58798,660 @@
     }
   ],
   "newSearchIntake": {
-    "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
-    "observedAt": "2026-12-21T08:55:00.000Z",
-    "latestPr": 1170,
+    "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+    "observedAt": "2026-12-21T09:50:21Z",
+    "latestPr": 1171,
     "searchPrs": [
-      1170
+      1171
     ],
     "lookupIds": [
-      "listed:f43f0f24c13dc2fd3def5313",
-      "listed:448902b325999e9466252262",
-      "listed:a6d543b36c3f02cd26ae2f41",
-      "listed:af79771b62531b11cf43fa2f",
-      "listed:e3c7c6b042415eee311c54bf"
+      "listed:648c05850cffb62ba83be7b8",
+      "listed:30def96123a121a749d8a3d3",
+      "listed:0363c50935fa33b328c76b8d",
+      "listed:aab5aedd4eca32138094042d",
+      "listed:0467732e4ac61a8174b49252",
+      "listed:8c2a8aed0cce6a3ef32b45dc",
+      "listed:b7a9f5ff58e28a4f68120e9f"
     ],
     "status": "merged_search_only_rows_queued_after_older_formula_review_queue",
     "previousIntake": {
-      "catalogCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
-      "observedAt": "2026-12-21T00:52:37.633Z",
-      "latestPr": 1158,
+      "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
+      "observedAt": "2026-12-21T08:55:00.000Z",
+      "latestPr": 1170,
       "searchPrs": [
-        1098,
-        1105,
-        1137,
-        1143,
-        1158
+        1170
       ],
       "lookupIds": [
-        "listed:395fd61c8c6bac2466236eba",
-        "listed:3cc6a32a8808a7a543f7315f",
-        "listed:400c0a58637e74f5062cb23d",
-        "listed:7645be7b7ebc7603b452508e",
-        "listed:b7c7df2dbe8ec0c344f05781",
-        "listed:7da2ec527828952c8888f5fa",
-        "listed:071fc0c64b26e90fd2cc9124",
-        "listed:8a50ea84810f6e51e9cd7fd6",
-        "listed:d8b37adabb7d95115ab2a229",
-        "listed:81e8109368dba62e3bffee71",
-        "listed:445d2b69a9b41054bad6979e",
-        "listed:24f3a3d894c389f9bb8ef241",
-        "listed:662e41ad59157a36e1a5fb93",
-        "listed:82ea0a29729332006725",
-        "listed:e282a1c6f5929de6be08",
-        "listed:0950e4a13e521512ef3c70ca",
-        "listed:afbf300c4e30af8f611d3c2d",
-        "listed:eb5a41ab0335e13bdaafaac3",
-        "listed:992d7c72c6aaf24e45707031",
-        "listed:894de3b3bb32b8e37fda1174",
-        "listed:5b3f845d822fc91b94e0ebdf",
-        "listed:734d2ade28035d72072aabd7",
-        "listed:b3971f62e571695dc8b64791",
-        "listed:54d9cc6dbeefc14e9287a491",
-        "listed:aeb74301695032684bd014e1",
-        "listed:7e085afef41f370b1e0d318e",
-        "listed:80a9ff99a27cdd7f58bef143",
-        "listed:4edc9eb5983a310ed6723d7a",
-        "listed:8ccfe24c3c5069277a8280ea",
-        "listed:c64ca06ce853a6c5e3357ce9",
-        "listed:edefff3d7b16db4085f666ab",
-        "listed:e39769dba2e12c4322b3293f",
-        "listed:736005af96e30589e429516e",
-        "listed:cedc9a009b53c9fb125ca0e4",
-        "listed:07195f63fb419d14563ee756",
-        "listed:69452e0d1efa0e8c7ce62cb1",
-        "listed:e17f1c37ffbf560824470d62",
-        "listed:ba562e81be89b385f6f0e314",
-        "listed:56e1b9af7352f032d0e4e72a",
-        "listed:8b3baf80cb4639b902faca63",
-        "listed:1aef618752cbac812a68cdea",
-        "listed:80a778ed0ecd05501506e24c",
-        "listed:5ab78c0973bbb47da4e10560",
-        "listed:04e414bd4bd8cd3eb1e85eb2",
-        "listed:4b7ca304747c3c17d2b95a9f",
-        "listed:c6a1ebe0d2d371d742e35bed",
-        "listed:8cf76bf9dc99c1bb74ebeef9",
-        "listed:ec9bd1abb64129783da015cc",
-        "listed:ad6a9dc97bb5f6f6a1364c94",
-        "listed:e92115b2f2180f546eac41ea",
-        "listed:7dc0cac04711c06231fd0f74",
-        "listed:07d43bb00b625c341cea4dca",
-        "listed:9a23e34476f85b503a600fa",
-        "listed:59c66da094f97013b499a542",
-        "listed:b8096e9f53db5ead4ec1b48b",
-        "listed:5f437015b5176092f9cd05f0",
-        "listed:2b74172f45bac1e023875d31",
-        "listed:4ff3d86885951aea7849cd0d",
-        "listed:a86557dc3aec24ddc7934def",
-        "listed:cb28c2b70f5b20334be2c564",
-        "listed:c9c67c4b51c6fea7777dc2c8",
-        "listed:08f9f129559d4223d1c9a46d"
+        "listed:f43f0f24c13dc2fd3def5313",
+        "listed:448902b325999e9466252262",
+        "listed:a6d543b36c3f02cd26ae2f41",
+        "listed:af79771b62531b11cf43fa2f",
+        "listed:e3c7c6b042415eee311c54bf"
       ],
-      "notInMain": [
-        "listed:5a731032566de6b26f90d351",
-        "listed:1f16856447f494d24e777dee",
-        "listed:94d855edfd57188d34ff0220",
-        "listed:4eb1ba966f8753b5b7c151a3",
-        "listed:ddaca28a1fa0d54a474b4255",
-        "listed:471a0742c25b71aa08a8f1e7",
-        "listed:8fb0668f37c511d9ea4f3cd3"
-      ],
-      "status": "carezone_two_search_only_rows_queued_for_next_formula_cycle",
+      "status": "merged_search_only_rows_queued_after_older_formula_review_queue",
       "previousIntake": {
-        "latestPr": 1095,
-        "catalogCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
-        "observedAt": "2026-12-17T04:52:55.200Z",
-        "lookupIds": [
-          "listed:ec8b7dcd48c6f522263a33f1",
-          "listed:6c085552e831c174e28b5a10"
+        "catalogCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+        "observedAt": "2026-12-21T00:52:37.633Z",
+        "latestPr": 1158,
+        "searchPrs": [
+          1098,
+          1105,
+          1137,
+          1143,
+          1158
         ],
-        "status": "reviewed_two_verified_in_pr_1100_ci_pending",
+        "lookupIds": [
+          "listed:395fd61c8c6bac2466236eba",
+          "listed:3cc6a32a8808a7a543f7315f",
+          "listed:400c0a58637e74f5062cb23d",
+          "listed:7645be7b7ebc7603b452508e",
+          "listed:b7c7df2dbe8ec0c344f05781",
+          "listed:7da2ec527828952c8888f5fa",
+          "listed:071fc0c64b26e90fd2cc9124",
+          "listed:8a50ea84810f6e51e9cd7fd6",
+          "listed:d8b37adabb7d95115ab2a229",
+          "listed:81e8109368dba62e3bffee71",
+          "listed:445d2b69a9b41054bad6979e",
+          "listed:24f3a3d894c389f9bb8ef241",
+          "listed:662e41ad59157a36e1a5fb93",
+          "listed:82ea0a29729332006725",
+          "listed:e282a1c6f5929de6be08",
+          "listed:0950e4a13e521512ef3c70ca",
+          "listed:afbf300c4e30af8f611d3c2d",
+          "listed:eb5a41ab0335e13bdaafaac3",
+          "listed:992d7c72c6aaf24e45707031",
+          "listed:894de3b3bb32b8e37fda1174",
+          "listed:5b3f845d822fc91b94e0ebdf",
+          "listed:734d2ade28035d72072aabd7",
+          "listed:b3971f62e571695dc8b64791",
+          "listed:54d9cc6dbeefc14e9287a491",
+          "listed:aeb74301695032684bd014e1",
+          "listed:7e085afef41f370b1e0d318e",
+          "listed:80a9ff99a27cdd7f58bef143",
+          "listed:4edc9eb5983a310ed6723d7a",
+          "listed:8ccfe24c3c5069277a8280ea",
+          "listed:c64ca06ce853a6c5e3357ce9",
+          "listed:edefff3d7b16db4085f666ab",
+          "listed:e39769dba2e12c4322b3293f",
+          "listed:736005af96e30589e429516e",
+          "listed:cedc9a009b53c9fb125ca0e4",
+          "listed:07195f63fb419d14563ee756",
+          "listed:69452e0d1efa0e8c7ce62cb1",
+          "listed:e17f1c37ffbf560824470d62",
+          "listed:ba562e81be89b385f6f0e314",
+          "listed:56e1b9af7352f032d0e4e72a",
+          "listed:8b3baf80cb4639b902faca63",
+          "listed:1aef618752cbac812a68cdea",
+          "listed:80a778ed0ecd05501506e24c",
+          "listed:5ab78c0973bbb47da4e10560",
+          "listed:04e414bd4bd8cd3eb1e85eb2",
+          "listed:4b7ca304747c3c17d2b95a9f",
+          "listed:c6a1ebe0d2d371d742e35bed",
+          "listed:8cf76bf9dc99c1bb74ebeef9",
+          "listed:ec9bd1abb64129783da015cc",
+          "listed:ad6a9dc97bb5f6f6a1364c94",
+          "listed:e92115b2f2180f546eac41ea",
+          "listed:7dc0cac04711c06231fd0f74",
+          "listed:07d43bb00b625c341cea4dca",
+          "listed:9a23e34476f85b503a600fa",
+          "listed:59c66da094f97013b499a542",
+          "listed:b8096e9f53db5ead4ec1b48b",
+          "listed:5f437015b5176092f9cd05f0",
+          "listed:2b74172f45bac1e023875d31",
+          "listed:4ff3d86885951aea7849cd0d",
+          "listed:a86557dc3aec24ddc7934def",
+          "listed:cb28c2b70f5b20334be2c564",
+          "listed:c9c67c4b51c6fea7777dc2c8",
+          "listed:08f9f129559d4223d1c9a46d"
+        ],
+        "notInMain": [
+          "listed:5a731032566de6b26f90d351",
+          "listed:1f16856447f494d24e777dee",
+          "listed:94d855edfd57188d34ff0220",
+          "listed:4eb1ba966f8753b5b7c151a3",
+          "listed:ddaca28a1fa0d54a474b4255",
+          "listed:471a0742c25b71aa08a8f1e7",
+          "listed:8fb0668f37c511d9ea4f3cd3"
+        ],
+        "status": "carezone_two_search_only_rows_queued_for_next_formula_cycle",
         "previousIntake": {
-          "latestPr": 1085,
-          "catalogCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
-          "observedAt": "2026-12-17T03:46:57.520Z",
+          "latestPr": 1095,
+          "catalogCommit": "6c37c3c1bb6b3c875e72f674658a0102adfdfefc",
+          "observedAt": "2026-12-17T04:52:55.200Z",
           "lookupIds": [
-            "listed:1297f93d41367be6341b026c",
-            "listed:4d22c5f6f6b8813f42067e2c",
-            "listed:6a38d2c607b074020954afba",
-            "listed:ef9fde475e56b0d6bca0697d"
+            "listed:ec8b7dcd48c6f522263a33f1",
+            "listed:6c085552e831c174e28b5a10"
           ],
-          "status": "queued_after_older_isaknox_items",
+          "status": "reviewed_two_verified_in_pr_1100_ci_pending",
           "previousIntake": {
-            "catalogCommit": "4178292a8aac26a2bfce4898178dff757a727e2e",
-            "latestPr": 1053,
-            "previousPrs": [
-              1045
-            ],
+            "latestPr": 1085,
+            "catalogCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+            "observedAt": "2026-12-17T03:46:57.520Z",
             "lookupIds": [
-              "listed:b0579c1e704c6ea31d25f252",
-              "listed:0c5643eae548548ddf1bcb8c",
-              "listed:460cac629ae177ed39de2bd4",
-              "listed:899cb35d6b20d37949510a0f",
-              "listed:3c8b28e9b88792fa4485d5e4",
-              "listed:37b24037b7739d130d2b25f9",
-              "listed:7ad3b7289b7cdce153f0ae43",
-              "listed:1ce242e4ee81a2622f042768"
+              "listed:1297f93d41367be6341b026c",
+              "listed:4d22c5f6f6b8813f42067e2c",
+              "listed:6a38d2c607b074020954afba",
+              "listed:ef9fde475e56b0d6bca0697d"
             ],
-            "observedAt": "2026-12-16T13:31:26.509Z",
-            "status": "queued_for_next_formula_cycle_after_older_wellage_batch",
+            "status": "queued_after_older_isaknox_items",
             "previousIntake": {
-              "catalogCommit": "9bc4dcd16c939bd57cebeee591b33c88bf0daebf",
-              "latestPr": 1034,
-              "lookupIds": [
-                "listed:26bbc76190c4d1528ae121e2",
-                "listed:b97a2ec28e1a415d28584628",
-                "listed:c3a2c4442d4e2e384a35f6ee",
-                "listed:da64bc476a0ad07e82b59452",
-                "listed:ad2c21b50aca72b095d2b402",
-                "listed:c8976b34df71016afd926390"
+              "catalogCommit": "4178292a8aac26a2bfce4898178dff757a727e2e",
+              "latestPr": 1053,
+              "previousPrs": [
+                1045
               ],
-              "observedAt": "2026-12-16T03:49:11.604Z",
-              "status": "queued_for_next_formula_cycle_after_older_priority_rechecks",
+              "lookupIds": [
+                "listed:b0579c1e704c6ea31d25f252",
+                "listed:0c5643eae548548ddf1bcb8c",
+                "listed:460cac629ae177ed39de2bd4",
+                "listed:899cb35d6b20d37949510a0f",
+                "listed:3c8b28e9b88792fa4485d5e4",
+                "listed:37b24037b7739d130d2b25f9",
+                "listed:7ad3b7289b7cdce153f0ae43",
+                "listed:1ce242e4ee81a2622f042768"
+              ],
+              "observedAt": "2026-12-16T13:31:26.509Z",
+              "status": "queued_for_next_formula_cycle_after_older_wellage_batch",
               "previousIntake": {
-                "catalogCommit": "42d75207f7a80a38931530678a0f01f813164484",
-                "latestPr": 1032,
+                "catalogCommit": "9bc4dcd16c939bd57cebeee591b33c88bf0daebf",
+                "latestPr": 1034,
                 "lookupIds": [
-                  "listed:95aa1206c43797bfb25cdf77",
-                  "listed:a4dc6edc950f1ff08aa703d4",
-                  "listed:06549da2e95b5a853d9267be"
+                  "listed:26bbc76190c4d1528ae121e2",
+                  "listed:b97a2ec28e1a415d28584628",
+                  "listed:c3a2c4442d4e2e384a35f6ee",
+                  "listed:da64bc476a0ad07e82b59452",
+                  "listed:ad2c21b50aca72b095d2b402",
+                  "listed:c8976b34df71016afd926390"
                 ],
-                "observedAt": "2026-12-16T02:52:08Z",
-                "status": "checked_current_search_catalog_against_formula_and_handoff",
+                "observedAt": "2026-12-16T03:49:11.604Z",
+                "status": "queued_for_next_formula_cycle_after_older_priority_rechecks",
                 "previousIntake": {
-                  "catalogCommit": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
-                  "latestPr": 1028,
-                  "previousPrs": [
-                    1024,
-                    1026
-                  ],
+                  "catalogCommit": "42d75207f7a80a38931530678a0f01f813164484",
+                  "latestPr": 1032,
                   "lookupIds": [
-                    "listed:e92f7395dddb4cb46319f124",
-                    "listed:30d3a0f6b102b42ed5fcf62e",
-                    "listed:6016cac5f50c8551bbe50b6b",
-                    "listed:016a168022a2b69641b48541",
-                    "listed:96d257b51e096ea87840d904",
-                    "listed:2bc1382c8baba5f629f72ca8"
+                    "listed:95aa1206c43797bfb25cdf77",
+                    "listed:a4dc6edc950f1ff08aa703d4",
+                    "listed:06549da2e95b5a853d9267be"
                   ],
-                  "status": "merged_search_only_queue_after_current_ofbase_batch",
-                  "observedAt": "2026-12-16T00:46:30.000Z",
+                  "observedAt": "2026-12-16T02:52:08Z",
+                  "status": "checked_current_search_catalog_against_formula_and_handoff",
                   "previousIntake": {
-                    "catalogCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
-                    "latestPr": 1014,
-                    "lookupIds": [
-                      "listed:4891e935ee1b0dc4a3b8f412",
-                      "listed:be836a474b392cb7c5243294",
-                      "listed:de22c662367d4a19802cec03",
-                      "listed:09f6a6c5085db024416b00a7",
-                      "listed:dc9be3e10b2f411f0b99f907"
+                    "catalogCommit": "7d4090b67a15bd82ef7fc73e4e8f3e344242a334",
+                    "latestPr": 1028,
+                    "previousPrs": [
+                      1024,
+                      1026
                     ],
-                    "status": "merged_search_only_queue_for_next_formula_cycle",
+                    "lookupIds": [
+                      "listed:e92f7395dddb4cb46319f124",
+                      "listed:30d3a0f6b102b42ed5fcf62e",
+                      "listed:6016cac5f50c8551bbe50b6b",
+                      "listed:016a168022a2b69641b48541",
+                      "listed:96d257b51e096ea87840d904",
+                      "listed:2bc1382c8baba5f629f72ca8"
+                    ],
+                    "status": "merged_search_only_queue_after_current_ofbase_batch",
+                    "observedAt": "2026-12-16T00:46:30.000Z",
                     "previousIntake": {
-                      "pr": 984,
-                      "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
-                      "observedAt": "2026-12-15T11:22:14.854Z",
+                      "catalogCommit": "6c8e25ca4874e356305fad48c0b060c63fbed5f4",
+                      "latestPr": 1014,
                       "lookupIds": [
-                        "listed:e841a7725722cec378a86f78",
-                        "listed:82b94c90d0d1ab0ebb4d377a",
-                        "listed:4937b1af2b4fc989d733944c",
-                        "listed:8ecacb528b7f5c153590a7c1",
                         "listed:4891e935ee1b0dc4a3b8f412",
-                        "listed:be836a474b392cb7c5243294"
+                        "listed:be836a474b392cb7c5243294",
+                        "listed:de22c662367d4a19802cec03",
+                        "listed:09f6a6c5085db024416b00a7",
+                        "listed:dc9be3e10b2f411f0b99f907"
                       ],
-                      "status": "checked_against_existing_records_and_current_retail",
+                      "status": "merged_search_only_queue_for_next_formula_cycle",
                       "previousIntake": {
-                        "pr": 947,
-                        "catalogCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
+                        "pr": 984,
+                        "catalogCommit": "4545a6a3054f16160b9b256a7116bb0425deb90b",
+                        "observedAt": "2026-12-15T11:22:14.854Z",
                         "lookupIds": [
-                          "listed:a76fd4f9701188f079f0a31c",
-                          "listed:ad15782ede8a6f050d06e6f5",
-                          "listed:e17e8bd1a95afff7e81f4e27",
-                          "listed:5ba0c4ff96cc53379687b562",
-                          "listed:44e522a3451370e59ddf07bd",
-                          "listed:64fd13f4a7a90302d080a7b4",
-                          "listed:3e23c960c7b66aefd7564a8b",
-                          "listed:276edccff5de4a0e60509172",
-                          "listed:7f459bb7649792112b231bc9",
-                          "listed:32660faf43cebfa584fdaa23"
+                          "listed:e841a7725722cec378a86f78",
+                          "listed:82b94c90d0d1ab0ebb4d377a",
+                          "listed:4937b1af2b4fc989d733944c",
+                          "listed:8ecacb528b7f5c153590a7c1",
+                          "listed:4891e935ee1b0dc4a3b8f412",
+                          "listed:be836a474b392cb7c5243294"
                         ],
-                        "status": "eligible_for_source_review_after_older_queue",
-                        "observedAt": "2026-12-14T11:49:00.880Z",
+                        "status": "checked_against_existing_records_and_current_retail",
                         "previousIntake": {
-                          "pr": 940,
-                          "previousPrs": [
-                            924,
-                            930,
-                            936
-                          ],
-                          "catalogCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
+                          "pr": 947,
+                          "catalogCommit": "a5db4c9ab381e16a623f6497f199f61e6e9edde4",
                           "lookupIds": [
-                            "listed:0a551963262c6df77ecd3607",
-                            "listed:d071aa3d42790c0a8ef2ec47",
-                            "listed:c2321f3b5f653bf195ece323",
-                            "listed:3d6f9379e434f159511c3ba4",
-                            "listed:e03fca2a2d826906c0cb13c6",
-                            "listed:85f22d6cadb8465072595e5e",
-                            "listed:bdde0ca8b62a478d2fb6b035",
-                            "listed:b5ab2a5b5deeee21a5850751",
-                            "listed:cf5183bf58a2c12f06c4cf49",
-                            "listed:8f1aa8fd9afb359e110af0f4",
-                            "listed:c67a4994bb372fcc4c343056",
-                            "listed:837eaf85df68dc93c9c8d839"
+                            "listed:a76fd4f9701188f079f0a31c",
+                            "listed:ad15782ede8a6f050d06e6f5",
+                            "listed:e17e8bd1a95afff7e81f4e27",
+                            "listed:5ba0c4ff96cc53379687b562",
+                            "listed:44e522a3451370e59ddf07bd",
+                            "listed:64fd13f4a7a90302d080a7b4",
+                            "listed:3e23c960c7b66aefd7564a8b",
+                            "listed:276edccff5de4a0e60509172",
+                            "listed:7f459bb7649792112b231bc9",
+                            "listed:32660faf43cebfa584fdaa23"
                           ],
-                          "status": "queued_after_older_unreviewed_registered_products",
-                          "observedAt": "2026-12-14T08:52:59.883Z",
+                          "status": "eligible_for_source_review_after_older_queue",
+                          "observedAt": "2026-12-14T11:49:00.880Z",
                           "previousIntake": {
-                            "pr": 930,
+                            "pr": 940,
                             "previousPrs": [
-                              924
+                              924,
+                              930,
+                              936
                             ],
-                            "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+                            "catalogCommit": "90e65328408ad6e39fcad34e6d3d48130057b380",
                             "lookupIds": [
-                              "listed:5d122e92346a236fab52a5c8",
-                              "listed:fe3c4282fb74f76d43fd8e1e",
-                              "listed:f51b50ed3846a69bda1700c3",
-                              "listed:18e2d5cff1ae8263d3e76715",
-                              "listed:f9603e0c724cc8983724d466",
-                              "listed:5294e2135958d7079e68e497",
-                              "listed:1d1a1463d9853189e463582b",
-                              "listed:7cf04d632749714a88cb163f",
-                              "listed:63d09d02fd27d15aa478faa1",
-                              "listed:9ddf9257c44a7550234bea25",
-                              "listed:1fe9713d31b659c9bec6e07d",
-                              "listed:fcf47ac6fcaa30d329d67752",
-                              "listed:fb336cca6f42d3329ccfd094",
-                              "listed:2b812a9271d0be6e291a7908"
+                              "listed:0a551963262c6df77ecd3607",
+                              "listed:d071aa3d42790c0a8ef2ec47",
+                              "listed:c2321f3b5f653bf195ece323",
+                              "listed:3d6f9379e434f159511c3ba4",
+                              "listed:e03fca2a2d826906c0cb13c6",
+                              "listed:85f22d6cadb8465072595e5e",
+                              "listed:bdde0ca8b62a478d2fb6b035",
+                              "listed:b5ab2a5b5deeee21a5850751",
+                              "listed:cf5183bf58a2c12f06c4cf49",
+                              "listed:8f1aa8fd9afb359e110af0f4",
+                              "listed:c67a4994bb372fcc4c343056",
+                              "listed:837eaf85df68dc93c9c8d839"
                             ],
                             "status": "queued_after_older_unreviewed_registered_products",
-                            "observedAt": "2026-12-14T03:20:17.944Z",
+                            "observedAt": "2026-12-14T08:52:59.883Z",
                             "previousIntake": {
-                              "pr": 911,
-                              "catalogCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41",
+                              "pr": 930,
+                              "previousPrs": [
+                                924
+                              ],
+                              "catalogCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
                               "lookupIds": [
-                                "listed:299b33ca16e25b5ce19795a9",
-                                "listed:bd9792273af89cb8a267bd25",
-                                "listed:461e3f24c6aace7e913c7704"
+                                "listed:5d122e92346a236fab52a5c8",
+                                "listed:fe3c4282fb74f76d43fd8e1e",
+                                "listed:f51b50ed3846a69bda1700c3",
+                                "listed:18e2d5cff1ae8263d3e76715",
+                                "listed:f9603e0c724cc8983724d466",
+                                "listed:5294e2135958d7079e68e497",
+                                "listed:1d1a1463d9853189e463582b",
+                                "listed:7cf04d632749714a88cb163f",
+                                "listed:63d09d02fd27d15aa478faa1",
+                                "listed:9ddf9257c44a7550234bea25",
+                                "listed:1fe9713d31b659c9bec6e07d",
+                                "listed:fcf47ac6fcaa30d329d67752",
+                                "listed:fb336cca6f42d3329ccfd094",
+                                "listed:2b812a9271d0be6e291a7908"
                               ],
                               "status": "queued_after_older_unreviewed_registered_products",
-                              "observedAt": "2026-12-13T18:47:30Z",
+                              "observedAt": "2026-12-14T03:20:17.944Z",
                               "previousIntake": {
-                                "pr": 894,
-                                "previousPrs": [
-                                  886,
-                                  884,
-                                  885
-                                ],
-                                "catalogCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
+                                "pr": 911,
+                                "catalogCommit": "bac0221df77472e6fd13c2b242861e0f140e1a41",
                                 "lookupIds": [
-                                  "listed:493176fa2169e8d62a9743ca",
-                                  "listed:aa3946266096244df3e1460b",
-                                  "listed:d5c9f38df60393e5e18fd70a",
-                                  "listed:a5d8d85ba0d18f9d7f8861e0",
-                                  "listed:19d8ba7c12285d5a6a7e97b1",
-                                  "listed:cf50c279188e5859fe6e2098",
-                                  "listed:d3c3cbe1a06c28ec9376b0ed",
-                                  "listed:947101b6cab3c01bbd8f4ba5",
-                                  "listed:58f73a592bfcb1ab852a5395",
-                                  "listed:550e659b7334a86d67aaa70d",
-                                  "listed:c797807ce4eeb8fa6db157be",
-                                  "listed:443c76e3bb38912458bf695f",
-                                  "listed:f7912b74e7f3f08356d69687",
-                                  "listed:be4d8c3855e159c1e28c9cde",
-                                  "listed:60d1d3a10d17056978f92c34"
+                                  "listed:299b33ca16e25b5ce19795a9",
+                                  "listed:bd9792273af89cb8a267bd25",
+                                  "listed:461e3f24c6aace7e913c7704"
                                 ],
-                                "status": "queued_from_merged_main_search_catalog",
-                                "observedAt": "2026-12-13T08:50:03.206Z",
+                                "status": "queued_after_older_unreviewed_registered_products",
+                                "observedAt": "2026-12-13T18:47:30Z",
                                 "previousIntake": {
-                                  "pr": 886,
+                                  "pr": 894,
                                   "previousPrs": [
+                                    886,
                                     884,
                                     885
                                   ],
-                                  "catalogCommit": "8cbb422e88ecb0e96869140d66c4cd9961bd03be",
+                                  "catalogCommit": "268028a00956d22bbd69b0d7593dbee0650b0b9f",
                                   "lookupIds": [
-                                    "listed:6ef5789c5047bd7b1072828a",
-                                    "listed:cc81c5d1bb9a16d49a8d57a7",
-                                    "listed:250e0cfec0b4b79ebbff9266",
-                                    "listed:e1c227afa707817dff82cb86",
-                                    "listed:96cefc47d9f5c76dcf8a5c8b",
-                                    "listed:20d86545965a410dfb57f35f",
-                                    "listed:129d4ae0714e7f1afaec0ada",
-                                    "listed:13b5df3b6330160dcab887f5",
-                                    "listed:c47ca2d3206422f9e8ec8235",
-                                    "listed:fdacd3514fb1114b52d36951",
-                                    "listed:b85ca7a938dbb562958a461b",
-                                    "listed:0ffa0e841aa4f0dc7d4310b7"
+                                    "listed:493176fa2169e8d62a9743ca",
+                                    "listed:aa3946266096244df3e1460b",
+                                    "listed:d5c9f38df60393e5e18fd70a",
+                                    "listed:a5d8d85ba0d18f9d7f8861e0",
+                                    "listed:19d8ba7c12285d5a6a7e97b1",
+                                    "listed:cf50c279188e5859fe6e2098",
+                                    "listed:d3c3cbe1a06c28ec9376b0ed",
+                                    "listed:947101b6cab3c01bbd8f4ba5",
+                                    "listed:58f73a592bfcb1ab852a5395",
+                                    "listed:550e659b7334a86d67aaa70d",
+                                    "listed:c797807ce4eeb8fa6db157be",
+                                    "listed:443c76e3bb38912458bf695f",
+                                    "listed:f7912b74e7f3f08356d69687",
+                                    "listed:be4d8c3855e159c1e28c9cde",
+                                    "listed:60d1d3a10d17056978f92c34"
                                   ],
-                                  "status": "queued_after_older_unreviewed_registered_products",
-                                  "observedAt": "2026-12-13T05:25:44Z",
+                                  "status": "queued_from_merged_main_search_catalog",
+                                  "observedAt": "2026-12-13T08:50:03.206Z",
                                   "previousIntake": {
-                                    "pr": 883,
-                                    "latestPr": 883,
-                                    "catalogCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
+                                    "pr": 886,
+                                    "previousPrs": [
+                                      884,
+                                      885
+                                    ],
+                                    "catalogCommit": "8cbb422e88ecb0e96869140d66c4cd9961bd03be",
                                     "lookupIds": [
-                                      "listed:d170f9c93e95135109d70df9",
-                                      "listed:42c3ecd18e299590047f2104",
-                                      "listed:ac852b50752bf74dc56373a8"
+                                      "listed:6ef5789c5047bd7b1072828a",
+                                      "listed:cc81c5d1bb9a16d49a8d57a7",
+                                      "listed:250e0cfec0b4b79ebbff9266",
+                                      "listed:e1c227afa707817dff82cb86",
+                                      "listed:96cefc47d9f5c76dcf8a5c8b",
+                                      "listed:20d86545965a410dfb57f35f",
+                                      "listed:129d4ae0714e7f1afaec0ada",
+                                      "listed:13b5df3b6330160dcab887f5",
+                                      "listed:c47ca2d3206422f9e8ec8235",
+                                      "listed:fdacd3514fb1114b52d36951",
+                                      "listed:b85ca7a938dbb562958a461b",
+                                      "listed:0ffa0e841aa4f0dc7d4310b7"
                                     ],
                                     "status": "queued_after_older_unreviewed_registered_products",
-                                    "observedAt": "2026-12-13T02:48:54.355Z",
+                                    "observedAt": "2026-12-13T05:25:44Z",
                                     "previousIntake": {
-                                      "pr": 879,
-                                      "latestPr": 879,
-                                      "catalogCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+                                      "pr": 883,
+                                      "latestPr": 883,
+                                      "catalogCommit": "c8c7db4e8482bd6bd805024f3f63288e9ef54c06",
                                       "lookupIds": [
-                                        "listed:9cb2446bfe2bd8c746918b6e",
-                                        "listed:c69f8d66a14df62e62b2188f",
-                                        "listed:ffff767d128ba05b9b8c45c3",
-                                        "listed:c0a87efbace0831b3efe5b35"
+                                        "listed:d170f9c93e95135109d70df9",
+                                        "listed:42c3ecd18e299590047f2104",
+                                        "listed:ac852b50752bf74dc56373a8"
                                       ],
                                       "status": "queued_after_older_unreviewed_registered_products",
+                                      "observedAt": "2026-12-13T02:48:54.355Z",
                                       "previousIntake": {
-                                        "pr": 870,
-                                        "latestPr": 870,
-                                        "catalogCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
+                                        "pr": 879,
+                                        "latestPr": 879,
+                                        "catalogCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
                                         "lookupIds": [
-                                          "listed:db7081701ab22d6eca8db8c5",
-                                          "listed:b4afdc5e19a85fa944e655a7",
-                                          "listed:dcdec319dc587b050b461a81"
+                                          "listed:9cb2446bfe2bd8c746918b6e",
+                                          "listed:c69f8d66a14df62e62b2188f",
+                                          "listed:ffff767d128ba05b9b8c45c3",
+                                          "listed:c0a87efbace0831b3efe5b35"
                                         ],
-                                        "status": "reviewed_two_verified_ledger_only_one_version_currency_hold",
+                                        "status": "queued_after_older_unreviewed_registered_products",
                                         "previousIntake": {
-                                          "pr": 858,
-                                          "latestPr": 858,
-                                          "catalogCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
+                                          "pr": 870,
+                                          "latestPr": 870,
+                                          "catalogCommit": "5d4710fcee51d8b69aee72311a855e4bb5134819",
                                           "lookupIds": [
-                                            "listed:a44014cb994fe52571fc8b96",
-                                            "listed:a09e67190652c8efab5833b7",
-                                            "listed:6d8a525fed0968f759a04ed3"
+                                            "listed:db7081701ab22d6eca8db8c5",
+                                            "listed:b4afdc5e19a85fa944e655a7",
+                                            "listed:dcdec319dc587b050b461a81"
                                           ],
-                                          "status": "queued_for_next_formula_cycle",
+                                          "status": "reviewed_two_verified_ledger_only_one_version_currency_hold",
                                           "previousIntake": {
-                                            "pr": 856,
-                                            "latestPr": 856,
-                                            "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
+                                            "pr": 858,
+                                            "latestPr": 858,
+                                            "catalogCommit": "b24c92efb6106052d80094e2e33cedc32f7ad9fe",
                                             "lookupIds": [
-                                              "listed:f2fc8c97cd861259235d4aeb",
-                                              "listed:879293810ccbb3dae7089bd4",
-                                              "listed:35fcfc0b62cb8e65cbabddb5",
-                                              "listed:5946e5fedf8fa323239d16e0"
+                                              "listed:a44014cb994fe52571fc8b96",
+                                              "listed:a09e67190652c8efab5833b7",
+                                              "listed:6d8a525fed0968f759a04ed3"
                                             ],
-                                            "status": "four_official_disclosures_verified_pr_open",
+                                            "status": "queued_for_next_formula_cycle",
                                             "previousIntake": {
-                                              "pr": 845,
-                                              "latestPr": 845,
-                                              "catalogCommit": "c342c43bbb7471a7c9477798c3f12bd0af2e96d9",
+                                              "pr": 856,
+                                              "latestPr": 856,
+                                              "catalogCommit": "8f2ad9b3b30fe931ad0bd4993510a4444a8263cd",
                                               "lookupIds": [
-                                                "listed:ef970879c55040d5052c6edb",
-                                                "listed:55deeb13ce6014c6a5ad3443"
+                                                "listed:f2fc8c97cd861259235d4aeb",
+                                                "listed:879293810ccbb3dae7089bd4",
+                                                "listed:35fcfc0b62cb8e65cbabddb5",
+                                                "listed:5946e5fedf8fa323239d16e0"
                                               ],
-                                              "status": "athe_serum_verified_pr_pending_cleanser_full_declaration_pending",
+                                              "status": "four_official_disclosures_verified_pr_open",
                                               "previousIntake": {
-                                                "pr": 841,
-                                                "latestPr": 841,
-                                                "catalogCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
+                                                "pr": 845,
+                                                "latestPr": 845,
+                                                "catalogCommit": "c342c43bbb7471a7c9477798c3f12bd0af2e96d9",
                                                 "lookupIds": [
-                                                  "listed:55e8b3b279679f46efbb9d05",
-                                                  "listed:6360979ff31a485a3140337c",
-                                                  "listed:3174070f424efd63040c1b09"
+                                                  "listed:ef970879c55040d5052c6edb",
+                                                  "listed:55deeb13ce6014c6a5ad3443"
                                                 ],
-                                                "status": "official_disclosures_read_domestic_terms_need_review",
+                                                "status": "athe_serum_verified_pr_pending_cleanser_full_declaration_pending",
                                                 "previousIntake": {
-                                                  "pr": 838,
-                                                  "latestPr": 838,
-                                                  "catalogCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
+                                                  "pr": 841,
+                                                  "latestPr": 841,
+                                                  "catalogCommit": "9c35babf451b582cb03e56c796bdd34385af7574",
                                                   "lookupIds": [
-                                                    "listed:e8ead17cd9cc5401ba3ed0e3",
-                                                    "listed:f34ae86d0a28e38bece5a6d3",
-                                                    "listed:8238fd50155244ba8fee56cf",
-                                                    "listed:5c8b8652f782be4e79ca7ba2"
+                                                    "listed:55e8b3b279679f46efbb9d05",
+                                                    "listed:6360979ff31a485a3140337c",
+                                                    "listed:3174070f424efd63040c1b09"
                                                   ],
-                                                  "status": "queued_after_older_priority_rechecks",
+                                                  "status": "official_disclosures_read_domestic_terms_need_review",
                                                   "previousIntake": {
-                                                    "pr": 835,
-                                                    "latestPr": 835,
-                                                    "catalogCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
-                                                    "lookupIds": [
-                                                      "listed:b22b5c20f383378c41fed991"
-                                                    ],
-                                                    "status": "reviewed_pr_837_pending",
-                                                    "previousIntake": {
-                                                      "catalogCommit": "d56a87e8f7b2b337ff6e583a298dcd91060fb0d4",
-                                                      "pr": 828,
-                                                      "latestPr": 828,
-                                                      "lookupIds": [
-                                                        "listed:d58c9e24114dace5a8714ea0",
-                                                        "listed:e2466f5caec94654f89b46ac"
-                                                      ],
-                                                      "status": "verified_and_merged_in_pr_831",
-                                                      "previousIntake": {
-                                                        "catalogCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
-                                                        "pr": 823,
-                                                        "latestPr": 823,
-                                                        "lookupIds": [
-                                                          "listed:59ad305f882c7c2e06d7acdf",
-                                                          "listed:67348133bb9363f6b5811037"
-                                                        ],
-                                                        "status": "first_pass_unconfirmed_formula_sources",
-                                                        "previousIntake": {
-                                                          "catalogCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
-                                                          "pr": 808,
-                                                          "latestPr": 808,
-                                                          "lookupIds": [
-                                                            "listed:d35ea13358253d1471bcd168",
-                                                            "listed:6455e409bb0fe2aad1cb42d2",
-                                                            "listed:55edbb44aef5620aee1876f3",
-                                                            "listed:0d0b92688f4182a5c28d4d42",
-                                                            "listed:ceb945010e18b7330efa2540",
-                                                            "listed:dafd6bdf01f9d9ae7df16de9",
-                                                            "listed:d33821a07b38a820744c94f6",
-                                                            "listed:51eb386dd3ba26da204170bd",
-                                                            "listed:08758904381c756bdd0d4133"
-                                                          ],
-                                                          "status": "queued_for_formula_review",
-                                                          "previousIntake": {
-                                                            "catalogCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
-                                                            "pr": 804,
-                                                            "latestPr": 804,
-                                                            "lookupIds": [
-                                                              "listed:9189b05727a022e0fef622b3",
-                                                              "listed:56327f2799cd73e527367b1f",
-                                                              "listed:6c4537001c2e0ad2917bf8fb",
-                                                              "listed:817cc9c751cdc8ead650f96b",
-                                                              "listed:3821c95b9194e1cd4e8642bc",
-                                                              "listed:9f1c45cbbe49ffcb62284284"
-                                                            ],
-                                                            "status": "queued_for_formula_review",
-                                                            "previousIntake": {
-                                                              "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
-                                                              "pr": 790,
-                                                              "latestPr": 790,
-                                                              "lookupIds": [
-                                                                "listed:2df5c7a507d64811f976bb4",
-                                                                "listed:c3e1a5db48d605d22f78a44",
-                                                                "listed:c3aba2c9cfa37c3378d2d7a",
-                                                                "listed:2f5be49bd00d7ac477a2dfd",
-                                                                "listed:530c9e2ae832512c0d279ec",
-                                                                "listed:90bd389c39ce70c7547b964",
-                                                                "listed:59e0a6a89ff4707b2944f0b"
-                                                              ],
-                                                              "status": "first_pass_reviewed",
-                                                              "previousIntake": {
-                                                                "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
-                                                                "lookupIds": [
-                                                                  "listed:8372030c388d8aefecf0422e",
-                                                                  "listed:def0cbeeec675ad8d5b06b00",
-                                                                  "listed:5420aa9f3486858ba26abe32",
-                                                                  "listed:241df81493bf9b7ee4428d88",
-                                                                  "listed:8a4b55cbeb9694da751c5e80",
-                                                                  "listed:e540f0ccfa44f39aef918f80",
-                                                                  "listed:f2911f03a10ff39c403c2dd8",
-                                                                  "listed:0cb9cde55bff44fc78e1b5c3"
-                                                                ],
-                                                                "pr": 761,
-                                                                "status": "queued_for_formula_review",
-                                                                "latestPr": 761
-                                                              }
-                                                            }
-                                                          }
-                                                        }
-                                                      }
-                                                    }
-                                                  },
-                                                  "latestSourceProbe": {
-                                                    "checkedAt": "2026-12-12T03:50:52Z",
+                                                    "pr": 838,
+                                                    "latestPr": 838,
+                                                    "catalogCommit": "cc77c936ca1aa5aa8da74868e0852512f5f18577",
                                                     "lookupIds": [
                                                       "listed:e8ead17cd9cc5401ba3ed0e3",
                                                       "listed:f34ae86d0a28e38bece5a6d3",
                                                       "listed:8238fd50155244ba8fee56cf",
                                                       "listed:5c8b8652f782be4e79ca7ba2"
                                                     ],
-                                                    "status": "full_domestic_declaration_not_confirmed",
-                                                    "products": [
-                                                      {
-                                                        "id": "listed:e8ead17cd9cc5401ba3ed0e3",
-                                                        "url": "https://scenearth.co.kr/product/%EC%94%A8%EA%B7%B8%EB%84%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/121/category/145/display/1/",
-                                                        "sourceProductId": "121",
-                                                        "volume": "200ml",
-                                                        "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
-                                                        "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
-                                                      },
-                                                      {
-                                                        "id": "listed:f34ae86d0a28e38bece5a6d3",
-                                                        "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EA%B3%B5-%EC%95%B0%ED%94%8C-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EC%95%B0%ED%94%8C-%ED%83%84%EB%A0%A5%EC%A7%84%EC%A0%95/156/category/49/display/1/",
-                                                        "sourceProductId": "156",
-                                                        "volume": "30ml",
-                                                        "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
-                                                        "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
-                                                      },
-                                                      {
-                                                        "id": "listed:8238fd50155244ba8fee56cf",
-                                                        "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%8C%A9-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C%EC%98%AC%EB%A6%AC%EB%B8%8C-%EB%A9%80%ED%8B%B0%ED%8C%A8%EB%93%9C-%EC%A6%89%EA%B0%81%EC%A7%84%EC%A0%95/157/category/49/display/1/",
-                                                        "sourceProductId": "157",
-                                                        "volume": "60매",
-                                                        "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
-                                                        "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
-                                                      },
-                                                      {
-                                                        "id": "listed:5c8b8652f782be4e79ca7ba2",
-                                                        "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC/155/category/49/display/1/",
-                                                        "sourceProductId": "155",
-                                                        "volume": "50ml",
-                                                        "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
-                                                        "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+                                                    "status": "queued_after_older_priority_rechecks",
+                                                    "previousIntake": {
+                                                      "pr": 835,
+                                                      "latestPr": 835,
+                                                      "catalogCommit": "4aa3c2b83feb264dc810c0d452e8a42ad63971bb",
+                                                      "lookupIds": [
+                                                        "listed:b22b5c20f383378c41fed991"
+                                                      ],
+                                                      "status": "reviewed_pr_837_pending",
+                                                      "previousIntake": {
+                                                        "catalogCommit": "d56a87e8f7b2b337ff6e583a298dcd91060fb0d4",
+                                                        "pr": 828,
+                                                        "latestPr": 828,
+                                                        "lookupIds": [
+                                                          "listed:d58c9e24114dace5a8714ea0",
+                                                          "listed:e2466f5caec94654f89b46ac"
+                                                        ],
+                                                        "status": "verified_and_merged_in_pr_831",
+                                                        "previousIntake": {
+                                                          "catalogCommit": "4cd4e8538623722f668289d8ccc9ab05914f44a2",
+                                                          "pr": 823,
+                                                          "latestPr": 823,
+                                                          "lookupIds": [
+                                                            "listed:59ad305f882c7c2e06d7acdf",
+                                                            "listed:67348133bb9363f6b5811037"
+                                                          ],
+                                                          "status": "first_pass_unconfirmed_formula_sources",
+                                                          "previousIntake": {
+                                                            "catalogCommit": "5d754c952639ad5885c8c9350777421d9dfb8d76",
+                                                            "pr": 808,
+                                                            "latestPr": 808,
+                                                            "lookupIds": [
+                                                              "listed:d35ea13358253d1471bcd168",
+                                                              "listed:6455e409bb0fe2aad1cb42d2",
+                                                              "listed:55edbb44aef5620aee1876f3",
+                                                              "listed:0d0b92688f4182a5c28d4d42",
+                                                              "listed:ceb945010e18b7330efa2540",
+                                                              "listed:dafd6bdf01f9d9ae7df16de9",
+                                                              "listed:d33821a07b38a820744c94f6",
+                                                              "listed:51eb386dd3ba26da204170bd",
+                                                              "listed:08758904381c756bdd0d4133"
+                                                            ],
+                                                            "status": "queued_for_formula_review",
+                                                            "previousIntake": {
+                                                              "catalogCommit": "37134abba2bb56ffb1a172313b519519bd99d6a8",
+                                                              "pr": 804,
+                                                              "latestPr": 804,
+                                                              "lookupIds": [
+                                                                "listed:9189b05727a022e0fef622b3",
+                                                                "listed:56327f2799cd73e527367b1f",
+                                                                "listed:6c4537001c2e0ad2917bf8fb",
+                                                                "listed:817cc9c751cdc8ead650f96b",
+                                                                "listed:3821c95b9194e1cd4e8642bc",
+                                                                "listed:9f1c45cbbe49ffcb62284284"
+                                                              ],
+                                                              "status": "queued_for_formula_review",
+                                                              "previousIntake": {
+                                                                "catalogCommit": "7486ced7abfa13aea3618356c49d28f8f001ed94",
+                                                                "pr": 790,
+                                                                "latestPr": 790,
+                                                                "lookupIds": [
+                                                                  "listed:2df5c7a507d64811f976bb4",
+                                                                  "listed:c3e1a5db48d605d22f78a44",
+                                                                  "listed:c3aba2c9cfa37c3378d2d7a",
+                                                                  "listed:2f5be49bd00d7ac477a2dfd",
+                                                                  "listed:530c9e2ae832512c0d279ec",
+                                                                  "listed:90bd389c39ce70c7547b964",
+                                                                  "listed:59e0a6a89ff4707b2944f0b"
+                                                                ],
+                                                                "status": "first_pass_reviewed",
+                                                                "previousIntake": {
+                                                                  "catalogCommit": "53935eb82cfbe65e3e2bd0b4747eef4b0eb40034",
+                                                                  "lookupIds": [
+                                                                    "listed:8372030c388d8aefecf0422e",
+                                                                    "listed:def0cbeeec675ad8d5b06b00",
+                                                                    "listed:5420aa9f3486858ba26abe32",
+                                                                    "listed:241df81493bf9b7ee4428d88",
+                                                                    "listed:8a4b55cbeb9694da751c5e80",
+                                                                    "listed:e540f0ccfa44f39aef918f80",
+                                                                    "listed:f2911f03a10ff39c403c2dd8",
+                                                                    "listed:0cb9cde55bff44fc78e1b5c3"
+                                                                  ],
+                                                                  "pr": 761,
+                                                                  "status": "queued_for_formula_review",
+                                                                  "latestPr": 761
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
                                                       }
-                                                    ]
-                                                  }
-                                                },
-                                                "latestSourceProbe": [
-                                                  {
-                                                    "id": "listed:55e8b3b279679f46efbb9d05",
-                                                    "name": "아누아 자작나무 70 수분 부스팅 세럼",
-                                                    "category": "serum",
-                                                    "sourceUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
-                                                    "listingUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
-                                                    "sourceProductId": "117",
-                                                    "volume": "30ml",
-                                                    "checkedAt": "2026-12-12T05:22:56Z",
-                                                    "market": "KR",
-                                                    "status": "unverified_official_declaration_terms_unresolved",
-                                                    "publication": "not_submitted",
-                                                    "manufacturer": "(주)엔코스",
-                                                    "responsibleDistributor": "(주)더파운더즈",
-                                                    "evidenceUrls": [
-                                                      "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
-                                                      "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456"
-                                                    ],
-                                                    "reason": "공식 30ml 고시의 성분명 표기가 불완전하고 SSG 고시의 일부 식물 원료명도 다름. 현행 국내 처방 일치 미확인.",
-                                                    "ambiguousTerms": [
-                                                      "1,2-산다이올",
-                                                      "당느립나무뿌리추출물"
-                                                    ],
-                                                    "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+                                                    },
+                                                    "latestSourceProbe": {
+                                                      "checkedAt": "2026-12-12T03:50:52Z",
+                                                      "lookupIds": [
+                                                        "listed:e8ead17cd9cc5401ba3ed0e3",
+                                                        "listed:f34ae86d0a28e38bece5a6d3",
+                                                        "listed:8238fd50155244ba8fee56cf",
+                                                        "listed:5c8b8652f782be4e79ca7ba2"
+                                                      ],
+                                                      "status": "full_domestic_declaration_not_confirmed",
+                                                      "products": [
+                                                        {
+                                                          "id": "listed:e8ead17cd9cc5401ba3ed0e3",
+                                                          "url": "https://scenearth.co.kr/product/%EC%94%A8%EA%B7%B8%EB%84%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/121/category/145/display/1/",
+                                                          "sourceProductId": "121",
+                                                          "volume": "200ml",
+                                                          "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
+                                                          "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+                                                        },
+                                                        {
+                                                          "id": "listed:f34ae86d0a28e38bece5a6d3",
+                                                          "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EA%B3%B5-%EC%95%B0%ED%94%8C-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EC%95%B0%ED%94%8C-%ED%83%84%EB%A0%A5%EC%A7%84%EC%A0%95/156/category/49/display/1/",
+                                                          "sourceProductId": "156",
+                                                          "volume": "30ml",
+                                                          "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
+                                                          "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+                                                        },
+                                                        {
+                                                          "id": "listed:8238fd50155244ba8fee56cf",
+                                                          "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%ED%8C%A9-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C%EC%98%AC%EB%A6%AC%EB%B8%8C-%EB%A9%80%ED%8B%B0%ED%8C%A8%EB%93%9C-%EC%A6%89%EA%B0%81%EC%A7%84%EC%A0%95/157/category/49/display/1/",
+                                                          "sourceProductId": "157",
+                                                          "volume": "60매",
+                                                          "observation": "공식 본품 상세가 열렸으나 공개 텍스트에서 전체 전성분을 찾지 못함.",
+                                                          "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+                                                        },
+                                                        {
+                                                          "id": "listed:5c8b8652f782be4e79ca7ba2",
+                                                          "url": "https://www.scenearth.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B2%84%ED%8B%B0%EC%95%84-%EC%B9%B4%EB%B0%8D-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC/155/category/49/display/1/",
+                                                          "sourceProductId": "155",
+                                                          "volume": "50ml",
+                                                          "observation": "기존 공식 URL 조회 경로에서 전체 전성분 확인 불가.",
+                                                          "nextAction": "공식 상세 이미지 또는 국내 판매처의 상품정보고시 확인."
+                                                        }
+                                                      ]
+                                                    }
                                                   },
-                                                  {
-                                                    "id": "listed:6360979ff31a485a3140337c",
-                                                    "name": "아누아 복숭아 77 나이아신 컨디셔닝 밀크",
-                                                    "category": "moisturizer",
-                                                    "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-                                                    "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-                                                    "sourceProductId": "295",
-                                                    "volume": "150ml",
-                                                    "checkedAt": "2026-12-12T05:22:56Z",
-                                                    "market": "KR",
-                                                    "status": "unverified_official_declaration_terms_unresolved",
-                                                    "publication": "not_submitted",
-                                                    "manufacturer": "한국콜마(주)",
-                                                    "responsibleDistributor": "(주)더파운더즈",
-                                                    "evidenceUrls": [
-                                                      "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
-                                                      "https://www.shilladfs.com/estore/kr/ko/p/5627600"
-                                                    ],
-                                                    "reason": "공식 150ml 고시의 성분명 표기가 불완전하고 동일 이름·용량 면세 고시의 복숭아 원료 표기와 일부 성분 순서가 다름. 면세 고시를 국내 처방에 적용하지 않음.",
-                                                    "ambiguousTerms": [
-                                                      "1,2-산다이올"
-                                                    ],
-                                                    "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
-                                                  },
-                                                  {
-                                                    "id": "listed:3174070f424efd63040c1b09",
-                                                    "name": "아누아 레티놀 3 펩타이드 나이트 리페어 크림",
-                                                    "category": "moisturizer",
-                                                    "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-                                                    "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-                                                    "sourceProductId": "377",
-                                                    "volume": "50g",
-                                                    "checkedAt": "2026-12-12T05:22:56Z",
-                                                    "market": "KR",
-                                                    "status": "unverified_official_declaration_terms_unresolved",
-                                                    "publication": "not_submitted",
-                                                    "manufacturer": "(주)코스메카코리아",
-                                                    "responsibleDistributor": "(주)더파운더즈",
-                                                    "evidenceUrls": [
-                                                      "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
-                                                      "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377"
-                                                    ],
-                                                    "reason": "공식 국내 50g 고시에서 성분명이 불완전하게 기재되어 동일 책임판매업자의 정정 원문 또는 현행 라벨 필요.",
-                                                    "ambiguousTerms": [
-                                                      "1,2-산 다이올",
-                                                      "에틸엑실글리세린"
-                                                    ],
-                                                    "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
-                                                  }
-                                                ]
+                                                  "latestSourceProbe": [
+                                                    {
+                                                      "id": "listed:55e8b3b279679f46efbb9d05",
+                                                      "name": "아누아 자작나무 70 수분 부스팅 세럼",
+                                                      "category": "serum",
+                                                      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
+                                                      "listingUrl": "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
+                                                      "sourceProductId": "117",
+                                                      "volume": "30ml",
+                                                      "checkedAt": "2026-12-12T05:22:56Z",
+                                                      "market": "KR",
+                                                      "status": "unverified_official_declaration_terms_unresolved",
+                                                      "publication": "not_submitted",
+                                                      "manufacturer": "(주)엔코스",
+                                                      "responsibleDistributor": "(주)더파운더즈",
+                                                      "evidenceUrls": [
+                                                        "https://anua.kr/product/detail.html?cate_no=89&display_group=1&product_no=117",
+                                                        "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456"
+                                                      ],
+                                                      "reason": "공식 30ml 고시의 성분명 표기가 불완전하고 SSG 고시의 일부 식물 원료명도 다름. 현행 국내 처방 일치 미확인.",
+                                                      "ambiguousTerms": [
+                                                        "1,2-산다이올",
+                                                        "당느립나무뿌리추출물"
+                                                      ],
+                                                      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+                                                    },
+                                                    {
+                                                      "id": "listed:6360979ff31a485a3140337c",
+                                                      "name": "아누아 복숭아 77 나이아신 컨디셔닝 밀크",
+                                                      "category": "moisturizer",
+                                                      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+                                                      "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+                                                      "sourceProductId": "295",
+                                                      "volume": "150ml",
+                                                      "checkedAt": "2026-12-12T05:22:56Z",
+                                                      "market": "KR",
+                                                      "status": "unverified_official_declaration_terms_unresolved",
+                                                      "publication": "not_submitted",
+                                                      "manufacturer": "한국콜마(주)",
+                                                      "responsibleDistributor": "(주)더파운더즈",
+                                                      "evidenceUrls": [
+                                                        "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+                                                        "https://www.shilladfs.com/estore/kr/ko/p/5627600"
+                                                      ],
+                                                      "reason": "공식 150ml 고시의 성분명 표기가 불완전하고 동일 이름·용량 면세 고시의 복숭아 원료 표기와 일부 성분 순서가 다름. 면세 고시를 국내 처방에 적용하지 않음.",
+                                                      "ambiguousTerms": [
+                                                        "1,2-산다이올"
+                                                      ],
+                                                      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+                                                    },
+                                                    {
+                                                      "id": "listed:3174070f424efd63040c1b09",
+                                                      "name": "아누아 레티놀 3 펩타이드 나이트 리페어 크림",
+                                                      "category": "moisturizer",
+                                                      "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+                                                      "listingUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+                                                      "sourceProductId": "377",
+                                                      "volume": "50g",
+                                                      "checkedAt": "2026-12-12T05:22:56Z",
+                                                      "market": "KR",
+                                                      "status": "unverified_official_declaration_terms_unresolved",
+                                                      "publication": "not_submitted",
+                                                      "manufacturer": "(주)코스메카코리아",
+                                                      "responsibleDistributor": "(주)더파운더즈",
+                                                      "evidenceUrls": [
+                                                        "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377",
+                                                        "https://m.anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=377"
+                                                      ],
+                                                      "reason": "공식 국내 50g 고시에서 성분명이 불완전하게 기재되어 동일 책임판매업자의 정정 원문 또는 현행 라벨 필요.",
+                                                      "ambiguousTerms": [
+                                                        "1,2-산 다이올",
+                                                        "에틸엑실글리세린"
+                                                      ],
+                                                      "nextAction": "동일 국내 본품 용량과 제조사가 확인되는 포장 뒷면 또는 더파운더즈의 정정 고시를 확보해 전체 순서와 원료명 대조."
+                                                    }
+                                                  ]
+                                                }
                                               }
                                             }
+                                          },
+                                          "review": {
+                                            "checkedAt": "2026-12-12T22:46:40.609Z",
+                                            "catalogCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
+                                            "newlyVerifiedSourceIds": [
+                                              "listed:b4afdc5e19a85fa944e655a7",
+                                              "listed:dcdec319dc587b050b461a81"
+                                            ],
+                                            "heldLookupIds": [
+                                              "listed:db7081701ab22d6eca8db8c5"
+                                            ],
+                                            "mergedFormulaIds": []
                                           }
-                                        },
-                                        "review": {
-                                          "checkedAt": "2026-12-12T22:46:40.609Z",
-                                          "catalogCommit": "19b0c4fb6fa014042d4bb775e9a2ce892c04e616",
-                                          "newlyVerifiedSourceIds": [
-                                            "listed:b4afdc5e19a85fa944e655a7",
-                                            "listed:dcdec319dc587b050b461a81"
-                                          ],
-                                          "heldLookupIds": [
-                                            "listed:db7081701ab22d6eca8db8c5"
-                                          ],
-                                          "mergedFormulaIds": []
                                         }
                                       }
                                     }
@@ -59222,28 +59460,28 @@
                               }
                             }
                           }
-                        }
-                      },
-                      "notInRetailInputAndNotReviewed": [
-                        "listed:5a731032566de6b26f90d351",
-                        "listed:1f16856447f494d24e777dee",
-                        "listed:94d855edfd57188d34ff0220",
-                        "listed:4eb1ba966f8753b5b7c151a3",
-                        "listed:ddaca28a1fa0d54a474b4255",
-                        "listed:471a0742c25b71aa08a8f1e7"
-                      ]
+                        },
+                        "notInRetailInputAndNotReviewed": [
+                          "listed:5a731032566de6b26f90d351",
+                          "listed:1f16856447f494d24e777dee",
+                          "listed:94d855edfd57188d34ff0220",
+                          "listed:4eb1ba966f8753b5b7c151a3",
+                          "listed:ddaca28a1fa0d54a474b4255",
+                          "listed:471a0742c25b71aa08a8f1e7"
+                        ]
+                      }
                     }
                   }
                 }
               }
             }
           }
-        }
-      },
-      "newlyMergedSearchLookupIds": [
-        "listed:2b74172f45bac1e023875d31",
-        "listed:4ff3d86885951aea7849cd0d"
-      ]
+        },
+        "newlyMergedSearchLookupIds": [
+          "listed:2b74172f45bac1e023875d31",
+          "listed:4ff3d86885951aea7849cd0d"
+        ]
+      }
     }
   },
   "userRecordsModified": false,
@@ -59252,69 +59490,48 @@
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
   "openFormulaPublications": [
     {
-      "checkedAt": "2026-12-21T08:55:00.000Z",
-      "pr": 1167,
-      "url": "https://github.com/woo36511-cpu/derma-match/pull/1167",
-      "head": "498462d36caab66bc226bb8be937ddc8debd9c8d",
-      "lookupIds": [
-        "listed:b5ab2a5b5deeee21a5850751"
-      ],
-      "status": "resynced_to_main_5d2942f_reopened_fresh_ci_in_progress",
-      "workflowRunIds": [
-        50764142283,
-        50764142406,
-        50764142432,
-        50764142372,
-        50764142327,
-        50764142370,
-        50764142411,
-        50764142265
-      ],
-      "productionDeploymentRequested": false
-    },
-    {
-      "checkedAt": "2026-12-21T08:55:00.000Z",
+      "checkedAt": "2026-12-21T09:50:21Z",
       "pr": 1172,
       "url": "https://github.com/woo36511-cpu/derma-match/pull/1172",
-      "head": "5e5ddf1d8254ea90c90f9dd96474556714b4f354",
+      "head": "19e9e395cd612d894552eb60d86f356487697e63",
       "lookupIds": [
-        "listed:64db7e39f7c7dc29d580c148"
+        "listed:64db7e39f7c7dc29d580c148",
+        "listed:59a7a1adccda59f1647041c5",
+        "listed:12ebeec38b07631ccda8debf"
       ],
       "status": "fresh_head_ci_in_progress",
       "workflowRunIds": [
-        50764008847,
-        50764008815,
-        50764008841,
-        50764008814,
-        50764008886,
-        50764008820,
-        50764008875,
-        50764008915
+        50772983824,
+        50772983828,
+        50772983750,
+        50772983720,
+        50772983731,
+        50772983714,
+        50772983734,
+        50772983744
       ],
       "productionDeploymentRequested": false
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:59a7a1adccda59f1647041c5",
-      "listed:12ebeec38b07631ccda8debf",
-      "listed:8b53a9afe99832d483f4ee81",
-      "listed:e8a797f2a269db78c770e1e3"
+      "listed:afd2cc542ab824428d2beaed",
+      "listed:a7eccbdfa01f03e20e999939",
+      "listed:bb8d9400c79206fea832f594"
     ],
-    "priorityRecheckLookupIds": [],
-    "status": "continue_oldest_unreviewed_after_editb_batch_and_check_pr_1167_1172_fresh_ci"
+    "status": "continue_oldest_unreviewed_and_recheck_pr_1172_fresh_ci"
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "5d2942fe7322ee91f2c6b21928099a2e46c63474",
-    "total": 4592,
-    "unique": 4592,
+    "catalogCommit": "c9b388c1068f283856682c5c4dd8bbd7a930f041",
+    "total": 4599,
+    "unique": 4599,
     "idLengthCounts": {
       "20": 2,
       "21": 48,
       "22": 15,
       "23": 17,
-      "24": 4510
+      "24": 4517
     },
-    "directVerified": 248
+    "directVerified": 249
   }
 }
