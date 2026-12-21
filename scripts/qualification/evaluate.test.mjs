@@ -1382,7 +1382,33 @@ test('Eight reviewed December 17 rows: strict serial reconciliation and current 
  for(const id of ids){
   assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
   assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
-  assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id)&&!registry.records.some(p=>p.lookupId===id||p.id===id));
+  assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+  // Historical evidence integration does not create strict approvals.
+  // Five records in the separately authorized Dec 21 cohort may now be basic only.
+  const basicMatches=registry.records.filter(p=>p.lookupId===id||p.id===id);
+  if(basicMatches.length){
+   const expectedScopes={
+    'listed:6f51763e793703577259a336':'general_adult_dry_basic_moisturizing_only',
+    'listed:3e939419099ca5435bc38420':'general_adult_daily_formula_moisturizing',
+    'listed:77ea9bfb9f41f9efec8b17a0':'general_adult_daily_formula_rinse_off',
+    'listed:ca5b02576eb692158cf96d56':'general_adult_daily_formula_toner',
+    'listed:d21eb8d8b6b46cc9deaffa0c':'general_adult_daily_formula_serum'
+   };
+   assert.ok(Object.hasOwn(expectedScopes,id));
+   assert.equal(basicMatches.length,1);
+   const record=basicMatches[0],formula=formulas[id];
+   assert.equal(record.lookupId,id);
+   assert.equal(record.formulaHash,fingerprint(formula));
+   assert.equal(record.name,formula.name);
+   assert.equal(record.volume,formula.volume);
+   assert.equal(record.sourceUrl,formula.sourceUrl);
+   assert.equal(record.status,'reviewed_basic');
+   assert.equal(record.scope,expectedScopes[id]);
+   assert.equal(record.hydrationLevel,null);
+   assert.equal(record.texture,null);
+   assert.equal(record.tolerability,'unconfirmed');
+   assert.equal(record.sensitivitySafe,false);
+  }
   delete previous[id];
  }
  const otherNames=(await readdir(new URL('./evidence-batches/',import.meta.url))).filter(n=>n.endsWith('.json')&&!names.includes(n));
