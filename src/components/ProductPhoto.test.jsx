@@ -35,3 +35,29 @@ test("a catalog image mirrored on the site keeps the original address as a fallb
   fireEvent.error(photo());
   expect(photo()).toHaveAttribute("src", source);
 });
+
+test("missing product photo shows the registered brand logo, distinctly labeled", () => {
+  render(<ProductPhoto product={{ name: "테스트 크림", brand: "이니스프리" }} />);
+  const logo = screen.getByRole("img", { name: "이니스프리 브랜드 로고" });
+  expect(logo).toHaveAttribute("src", "https://upload.wikimedia.org/wikipedia/commons/5/55/Innisfree_logo.png");
+  expect(screen.queryByRole("img", { name: "테스트 크림" })).not.toBeInTheDocument();
+  expect(screen.getByText("사진 없음")).toBeVisible();
+  fireEvent.error(logo);
+  expect(screen.getByText("이니스프리")).toBeVisible();
+  expect(screen.queryByRole("img")).not.toBeInTheDocument();
+});
+
+test("product photo takes precedence and failed photos use the brand identifier", () => {
+  render(<ProductPhoto product={{ name: "테스트 크림", brand: "클라랑스", image: "https://example.test/product.jpg" }} />);
+  expect(screen.queryByRole("img", { name: "클라랑스 브랜드 로고" })).not.toBeInTheDocument();
+  fireEvent.error(screen.getByRole("img", { name: "테스트 크림" }));
+  expect(screen.getByRole("img", { name: "클라랑스 브랜드 로고" })).toBeVisible();
+});
+
+test("unregistered brand uses ordinary brand text and resets when the product changes", () => {
+  const { rerender } = render(<ProductPhoto product={{ name: "A", brand: "라운드랩" }} />);
+  expect(screen.getByText("라운드랩")).toBeVisible();
+  expect(screen.queryByRole("img")).not.toBeInTheDocument();
+  rerender(<ProductPhoto product={{ name: "B", brand: "이니스프리" }} />);
+  expect(screen.getByRole("img", { name: "이니스프리 브랜드 로고" })).toBeVisible();
+});
