@@ -82099,7 +82099,8 @@
         "올리브영 브랜드관 상품 행과 실제 마지막 페이지 미확인",
         "기존 애프터셰이브 검색 레코드의 일반 토너 여부 별도 대조"
       ],
-      "candidates": []
+      "candidates": [],
+      "scopeFollowUpId": "listed:712fd3285cc831717ef3ac05"
     }
   },
   "publication": {
@@ -84055,6 +84056,16 @@
           50803876798,
           50803876966,
           50803876769
+        ]
+      },
+      {
+        "pr": 1181,
+        "head": "cc896e4f9a168a84220a401c18bcbaaa0e86d1bf",
+        "status": "scope_correction_ci_pending",
+        "workflowRunIds": [
+          50804506136,
+          50804506064,
+          50804506116
         ]
       }
     ],
@@ -86683,6 +86694,26 @@
         ],
         "status": "existing_corrections_retained_two_known_evidence_conflicts"
       }
+    },
+    "clubmanDragonNoirFragrance": {
+      "status": "confirmed_in_production_correction_pr_ci_pending",
+      "observedAt": "2026-12-21T12:50:00Z",
+      "productionCommit": "eab444d05ed6965aebcf19974035143e2b23f271",
+      "productionDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+      "id": "listed:712fd3285cc831717ef3ac05",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000167843",
+      "officialSourceUrl": "https://www.clubmanpinaud.co.kr/product/detail.html?cate_no=25&display_group=1&product_no=31",
+      "officialProductId": "31",
+      "observed": "운영 검색 카드에서 오데토일렛 414ml가 토너·패드·미스트로 표시됨.",
+      "correction": "확인된 1건만 검색 범위에서 제외하고 기존 ID·직접 조회·저장 루틴 보존 회귀 검증.",
+      "remaining": "다른 애프터셰이브 8건은 일반 기초토너 여부 미확정.",
+      "pr": 1181,
+      "head": "cc896e4f9a168a84220a401c18bcbaaa0e86d1bf",
+      "workflowRunIds": [
+        50804506136,
+        50804506064,
+        50804506116
+      ]
     }
   },
   "followUpBrandKeys": [
