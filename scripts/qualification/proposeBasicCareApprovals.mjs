@@ -4,6 +4,9 @@ import {fingerprint} from './evaluate.mjs';
 import factContract from '../../src/utils/basicCareEvidenceFacts.js';
 import reviewEvidence from '../../src/utils/basicCareReviewEvidence.js';
 import practical from '../../src/utils/practicalBasicCareReview.js';
+import qualificationEvidenceBlocker from '../../src/utils/qualificationEvidenceBlocker.js';
+import daily from '../../src/utils/dailyBasicCareReview.js';
+import {classifyReviewCandidate} from './reviewCandidateIdentity.mjs';
 
 const scopes={cleanser:'general_adult_dry_basic_rinse_off_cleansing_only',toner:'general_adult_dry_basic_toner_hydration_only',serum:'general_adult_dry_basic_serum_hydration_only',moisturizer:'general_adult_dry_basic_moisturizing_only'};
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
@@ -26,6 +29,8 @@ async function proposeLegacyBasicCareApprovals({registry,formulas,evidenceById,s
   if(occupiedCheck(id,f)||[...records,...added].some(x=>x.status==='reviewed_basic'&&sameProduct(f,formulas[x.lookupId]))){stop('duplicate_or_existing_product');continue;}
   if(specialName.test(f.name)){stop('special_use_needs_separate_policy');continue;}
   const hash=fingerprint(f),e=evidenceById[id];
+  const hardVeto=qualificationEvidenceBlocker(e);
+  if(hardVeto){stop(hardVeto);continue;}
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
   if(['canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict'].includes(resolvedFacts.reason)){stop(resolvedFacts.reason);continue;}
   const fact=k=>resolvedFacts.facts[k]??null;
@@ -62,18 +67,19 @@ async function proposeLegacyBasicCareApprovals({registry,formulas,evidenceById,s
 
 // Legacy candidates retain their exact records. The second pass only proposes
 // independently validated limited candidates, never changes existing approvals.
-export async function proposeBasicCareApprovals(args){
+async function proposePriorBasicCareApprovals(args){
  const legacy=await proposeLegacyBasicCareApprovals(args);
  if(args.allowPractical!==true)return legacy;
  const {formulas,evidenceById,strictApprovals=[],alternateEvidenceById={},occupiedCheck,select,selectTarget,experienceCheck,now=Date.now()}=args;
- const records=legacy.registry.records,added=[],seen=new Set([...records,...strictApprovals].map(r=>r.lookupId));
+ const records=legacy.registry.records,added=[],practicalResearch=[],seen=new Set([...records,...strictApprovals].map(r=>r.lookupId));
  for(const id of Object.keys(formulas).sort()){
   const f=formulas[id],scope=scopes[f.category];
   if(!scope||seen.has(id)||occupiedCheck(id,f)||[...records,...added].some(r=>r.status==='reviewed_basic'&&sameProduct(f,formulas[r.lookupId])))continue;
   const hash=fingerprint(f),e=evidenceById[id];
   const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
-  const review=practical.derive({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord:functionalRecords[id],now});
-  if(!review)continue;
+  const assessment=practical.assess({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord:functionalRecords[id],now});
+  const review=assessment.review;
+  if(!review){if(assessment.missing.length)practicalResearch.push({lookupId:id,category:f.category,formulaHash:hash,missing:assessment.missing,reason:assessment.reason});continue;}
   const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
   // Do not broaden existing unsupported target contexts. Explicitly submitted
   // invalid/stale target evidence also cannot become the default dry scope.
@@ -94,6 +100,43 @@ export async function proposeBasicCareApprovals(args){
   added.push(candidate);seen.add(id);
  }
  const ids=new Set(added.map(x=>x.lookupId));
- return {...legacy,added:[...legacy.added,...added],blocked:legacy.blocked.filter(x=>!ids.has(x.lookupId)),needsEvidence:legacy.needsEvidence.filter(x=>!ids.has(x.lookupId)),
+ return {...legacy,practicalResearch,added:[...legacy.added,...added],blocked:legacy.blocked.filter(x=>!ids.has(x.lookupId)),needsEvidence:legacy.needsEvidence.filter(x=>!ids.has(x.lookupId)),
   registry:{...legacy.registry,records:[...records,...added]},practicalAudit:{legacyAdded:legacy.added.length,practicalAdded:added.map(r=>({id:r.lookupId,name:r.name,review:r.practicalReview})),approvalEffect:'proposal_only'}};
+}
+
+// Current policy: verified daily category and current formula are sufficient
+// for the limited basic route; extra descriptive facts remain comparison inputs.
+// Keep all historical registry records and proposal checks, and do not join
+// experience data unless the exact existing identity contract also succeeds.
+export async function proposeBasicCareApprovals(args){
+ const prior=await proposePriorBasicCareApprovals(args);
+ if(args.allowDailyMinimum!==true)return prior;
+ const {listings,formulas,evidenceById,strictApprovals=[],alternateEvidenceById={},occupiedProducts=[],occupiedCheck,select,selectTarget,experienceCheck,experienceUnavailableCheck,now=Date.now()}=args;
+ if(!Array.isArray(listings?.products))throw Error('Current verified listing census required for daily review');
+ const seen=new Set([...prior.registry.records,...strictApprovals].map(x=>x.lookupId)),byId=new Map(listings.products.map(x=>[x.id,x])),excluded=new Set((listings.discontinued??[]).map(x=>x.id));
+ const added=[],dailyReviewResults=[];
+ for(const id of Object.keys(formulas).sort()){
+  const f=formulas[id],p=byId.get(id),e=evidenceById[id];
+  if((!scopes[f.category]&&f.category!=='sunscreen')||seen.has(id))continue;
+  const stop=reason=>dailyReviewResults.push({lookupId:id,reason});
+  if(excluded.has(id)||occupiedCheck(id,f)||classifyReviewCandidate({lookupId:id,formula:f,listing:p,occupiedProducts,approvals:strictApprovals,basicRecords:[...prior.registry.records,...added],formulas})){stop('duplicate_or_existing_product');continue;}
+  const hash=fingerprint(f),alternate=alternateEvidenceById[id],resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate,now});
+  const reviewArgs={id,listing:p,formula:f,hash,evidence:e,alternate,resolved,functionalReviewRecord:functionalRecords[id],now};
+  const assessment=daily.assess(reviewArgs),candidate=daily.buildRecord(reviewArgs);
+  if(!candidate){stop(assessment.reason??'verified_target_context_not_available');continue;}
+  const bands=candidate.skinTargetReview?.bands??(Object.values(reviewEvidence.dailyScopeBySlot).includes(candidate.scope)?['dry','balanced','oily']:['dry']);
+  if(bands.some(b=>b!=='dry')&&typeof selectTarget!=='function'){stop('target_context_not_available');continue;}
+  // Validate this record independently against real listing/catalog/context,
+  // then validate the combined actual registry in the proposal contract test.
+  const trial=await Promise.all(bands.map(b=>b==='dry'?select([candidate]):selectTarget([candidate],b)));
+  const chosen=trial.map(rows=>rows.find(x=>x.id===id&&x.formulaHash===hash&&x.hydrationLevel===null&&x.texture===null&&x.tolerability==='unconfirmed'&&x.sensitivitySafe===false&&JSON.stringify(x.dailyReview)===JSON.stringify(candidate.dailyReview)));
+  if(!chosen[0]||chosen.some(x=>!x)){stop('runtime_eligibility_rejected');continue;}
+  const volumeKnown=typeof f.volume==='string'&&/^\d+(?:\.\d+)?(?:ml|g)$/i.test(f.volume);
+  const linked=volumeKnown&&await experienceCheck(chosen[0],f);
+  if(!linked&&(typeof experienceUnavailableCheck!=='function'||!await experienceUnavailableCheck(chosen[0],f))){stop('experience_identity_rejected');continue;}
+  added.push(candidate);seen.add(id);
+ }
+ const addedIds=new Set(added.map(x=>x.lookupId));
+ return {...prior,added:[...prior.added,...added],blocked:prior.blocked.filter(x=>!addedIds.has(x.lookupId)),needsEvidence:prior.needsEvidence.filter(x=>!addedIds.has(x.lookupId)),practicalResearch:(prior.practicalResearch??[]).filter(x=>!addedIds.has(x.lookupId)),dailyReviewResults,
+  registry:{...prior.registry,records:[...prior.registry.records,...added]},dailyAudit:{dailyAdded:added.map(x=>({lookupId:x.lookupId,category:formulas[x.lookupId].category,formulaHash:x.formulaHash})),approvalEffect:'proposal_only'}};
 }

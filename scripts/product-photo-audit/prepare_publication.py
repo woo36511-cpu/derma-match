@@ -2,8 +2,8 @@
 import argparse, re
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urlsplit
-from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config
+from urllib.parse import urlsplit, unquote
+from collect_photos import read, atomic, allowed, host, checkpoint_identity, BAD, retailer_config, namekey, explicit_non_single_offer
 from audit_existing_photos import repair_needed
 
 RESTRICTION_MARKERS=('prior_permission','explicit_unauthorized','restricts_off_service','prohibited','takedown','restricted_commercial_reuse','restricted_source_no_permission')
@@ -12,34 +12,169 @@ def restricted(record):
     return (record.get('takedownRequested') or record.get('reuseProhibited') or record.get('collectionAccessDenied')
             or any(x in str(record.get('rightsStatus') or '').lower() for x in RESTRICTION_MARKERS))
 
-def independently_permitted_source(p,a,policy):
-    """Exact per-ID separately permitted photo, never a general brand exemption."""
-    if restricted(a) or a.get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain'):
+def domain_key(value):
+    return str(value or '').lower().removeprefix('www.').removeprefix('m.')
+
+def host_in_scope(url,domains):
+    try:
+        h=domain_key(host(url or ''))
+        return bool(h) and any(h==d or h.endswith('.'+d) for d in domains if d)
+    except (TypeError, ValueError):
         return False
-    # Explicitly restricted assets still need a permitted alternative; do not require a second provenance document.
-    if not isinstance(a.get('rightsEvidence'),str) or not a['rightsEvidence'].strip():
-        return False
+
+def asset_keys(record):
+    """An exact URL/path alias or matching decoded-file SHA is a known asset,
+    regardless of a changed query, CDN link, product ID or storefront URL."""
+    keys=set()
+    image=record.get('image')
+    if isinstance(image,str):
+        try:
+            u=urlsplit(image)
+            if u.scheme in ('http','https') and u.hostname and u.path:
+                keys.add(('url',domain_key(u.hostname),unquote(u.path)))
+        except ValueError:
+            pass
+    digest=record.get('sha256')
+    if isinstance(digest,str) and re.fullmatch(r'[a-f0-9]{64}',digest):
+        keys.add(('sha256',digest))
+    return keys
+
+def mall_scope(p,cfg,page,image):
+    """Brand-mall terms apply to that mall's content, not every photo of the
+    brand. Shared CDN domains are scoped by the reviewed path when supplied."""
+    domains={domain_key(h) for h in cfg.get('page_hosts',[])}
+    for u in (cfg.get('termsUrl'),cfg.get('officialSource')):
+        if u:
+            try: domains.add(domain_key(host(u)))
+            except (TypeError,ValueError): pass
+    if host_in_scope(page,domains) or host_in_scope(image,domains): return True
+    prefixes=cfg.get('image_path_prefixes',{}) or {}
+    try:
+        h=domain_key(host(image or '')); path=unquote(urlsplit(image or '').path)
+        for scope,paths in prefixes.items():
+            if h==domain_key(scope) and any(path.startswith(prefix) for prefix in paths):
+                return True
+    except (TypeError,ValueError):
+        pass
+    # A bare CDN host may belong to many merchants. Without a path/independent
+    # source record, do not use it to assert either provenance or permission.
+    return False
+
+def ambiguous_image_host(cfg,image):
+    """An unscoped image host is ambiguous, not proof of restricted ownership.
+    A reviewed path mapping on a shared CDN avoids a whole-CDN veto."""
+    try:
+        h=domain_key(host(image or ''))
+        hosts={domain_key(x) for x in cfg.get('image_hosts',[])}
+        scoped={domain_key(x) for x in (cfg.get('image_path_prefixes') or {})}
+        return h in hosts and h not in scoped
+    except (TypeError,ValueError):
+        return True
+
+def scoped_restricted_assets(rows,candidates,approvals,policy,ledger=None):
+    byid={str(p['id']):p for p in rows}
+    keys=set()
+    def remember(key,record):
+        if not isinstance(record,dict): return
+        p=byid.get(str(key),{})
+        cfg=policy.get(p.get('brand') or record.get('brand'),{}) or {}
+        page=record.get('sourcePage') or record.get('page')
+        if restricted(record) or (restricted(cfg) and mall_scope(p,cfg,page,record.get('image'))):
+            keys.update(asset_keys(record))
+    for group in (candidates,approvals,(ledger or {}).get('records',{})):
+        for key,record in group.items(): remember(key,record)
+    for e in (policy.get('__retailer_products__') or {}).values():
+        if isinstance(e,dict) and restricted(e):
+            for image in e.get('image_urls',[]): keys.update(asset_keys({'image':image}))
+    for cfg in policy.values():
+        if not isinstance(cfg,dict): continue
+        for record in cfg.get('sourceRightsReview',[]):
+            if isinstance(record,dict) and restricted(record):
+                keys.update(asset_keys(record))
+    return keys
+
+def independent_source_basis(p,a,policy,known_assets=None):
+    """Use the exact reviewed third-party source record. A new host alone is
+    never independent. Permit a documented independent capture with unknown
+    onward reuse status for *technical* review, or an affirmative asset grant.
+    Preserve known restrictions; never infer rights from a public URL."""
+    if not p or restricted(a) or (asset_keys(a)&(known_assets or set())):
+        return None
     e=retailer_config(p,policy)
     if not e or restricted(e) or a.get('sourcePage')!=e['page'] or a.get('image') not in e['image_urls']:
-        return False
+        return None
     cfg=policy.get(p.get('brand')) or {}
     if cfg.get('takedownRequested') or 'takedown' in str(cfg.get('rightsStatus') or '').lower():
-        return False
-    # Do not treat a new URL on the same origin or CDN as independent.
-    denied=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))|set(cfg.get('image_path_prefixes',{}))
-    try:
-        for u in (cfg.get('officialSource'),cfg.get('termsUrl'),p.get('officialUrl')):
-            if u: denied.add(host(u))
-        denied={h.lower().removeprefix('www.') for h in denied if h}
-        if not denied: return False
-        for h in (host(e['page']),host(a['image'])):
-            h=h.lower().removeprefix('www.')
-            if not h or any(h==d or h.endswith('.'+d) or d.endswith('.'+h) for d in denied): return False
-    except (ValueError,TypeError,AttributeError):
-        return False
-    return True
+        return None
+    if mall_scope(p,cfg,e['page'],a.get('image')) or ambiguous_image_host(cfg,a.get('image')):
+        return None
+    # Exact-source permission is sufficient (do not demand a second document).
+    if a.get('reuseBasis') in ('license','permission','affiliate_asset','public_domain') and isinstance(a.get('rightsEvidence'),str) and a['rightsEvidence'].strip():
+        return 'independent_source_permitted'
+    # Provenance and copyright permission are separate facts. An independently
+    # captured product image is not the restricted mall asset; when reuse has
+    # not been established, keep that uncertainty in publication metadata.
+    if e.get('assetOrigin')=='independent_capture' and isinstance(e.get('assetOriginEvidence'),str) and e['assetOriginEvidence'].strip():
+        if isinstance(a.get('independentImageEvidence'),str) and a['independentImageEvidence'].strip():
+            return 'independent_source_reuse_unconfirmed'
+    return None
 
-def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
+def independently_permitted_source(p,a,policy,known_assets=None):
+    return bool(independent_source_basis(p,a,policy,known_assets))
+
+def source_rights_disposition(p,a,c,policy,known_assets=None):
+    cfg=policy.get((p or {}).get('brand'),{}) or {}
+    page=c.get('page') or a.get('sourcePage')
+    image=c.get('image') or a.get('image')
+    if cfg.get('takedownRequested') or 'takedown' in str(cfg.get('rightsStatus') or '').lower():
+        return 'takedown'
+    if restricted(a) or restricted(c):
+        return 'explicit_asset_restriction'
+    if restricted(cfg) and mall_scope(p or {},cfg,page,image):
+        return 'restricted_mall_source'
+    if (asset_keys(a)|asset_keys(c)) & (known_assets or set()):
+        return 'known_restricted_asset'
+    if restricted(cfg):
+        basis=independent_source_basis(p,a,policy,known_assets)
+        if basis and (not c.get('page') or c['page']==a.get('sourcePage')) and image==a.get('image'):
+            return basis
+        return 'source_origin_unresolved'
+    # Even without a brand-mall restriction, a registered retailer may impose
+    # its own restriction. The restriction belongs to the selected asset/page.
+    e=(policy.get('__retailer_products__') or {}).get(str((p or {}).get('id')))
+    if isinstance(e,dict) and restricted(e) and page==e.get('page') and image in e.get('image_urls',[]):
+        return 'explicit_asset_restriction'
+    return 'no_known_selected_source_restriction'
+
+SOURCE_BLOCKS={'takedown','explicit_asset_restriction','known_restricted_asset','restricted_mall_source','source_origin_unresolved'}
+
+def shared_thumbnail_allowed(key,p,a,c,byid,photos,candidates,approvals,policy,known_assets):
+    """Allow one explicitly verified same-product size-option photo.
+    The source must already be published and independently reviewed. No inferred
+    duplicate mapping, cross-brand/name/category reuse or restricted-source reuse.
+    """
+    shared=a.get('sharedThumbnail')
+    if not p or not isinstance(shared,dict) or a.get('directImageReviewed') is not True: return False
+    source_id=shared.get('sourceId')
+    source=byid.get(source_id)
+    if not source or source_id==key or shared.get('sourceIdentity')!=checkpoint_identity(source): return False
+    if shared.get('sameProductConfirmed') is not True or not isinstance(shared.get('visualEvidence'),str) or not shared['visualEvidence'].strip(): return False
+    if not p.get('brand') or not p.get('category') or p.get('brand')!=source.get('brand') or p['category']!=source.get('category'): return False
+    if not p.get('name') or not namekey(p['name'],p) or namekey(p['name'],p)!=namekey(source.get('name'),source) or explicit_non_single_offer(p['name']) or explicit_non_single_offer(source.get('name')): return False
+    image=c.get('image')
+    if not image or (source.get('image') or photos.get(source_id))!=image or a.get('image')!=image: return False
+    sa=approvals.get(source_id,{})
+    if sa.get('identity')!=checkpoint_identity(source) or sa.get('image')!=image or sa.get('status') not in ('approved','visual_verified'): return False
+    if not all(sa.get(flag) is True for flag in ('variantVerified','singleProductVerified','advertisingTextFreeVerified')) or not sa.get('visualEvidence') or not sa.get('reviewedAt'): return False
+    if source_rights_disposition(p,a,c,policy,known_assets) in SOURCE_BLOCKS: return False
+    if source_rights_disposition(source,sa,candidates.get(source_id,{}),policy,known_assets) in SOURCE_BLOCKS: return False
+    # A third distinct owner means the duplicate is not an exact reviewed pair.
+    owners={k for k,v in byid.items() if v.get('image')==image}|{k for k,v in photos.items() if v==image}
+    digest=c.get('sha256')
+    owners|={k for k,v in candidates.items() if v.get('image')==image or (digest and v.get('sha256')==digest)}
+    return owners<={key,source_id}
+
+def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, known_assets=None):
     policy=policy or {}; bundled=bundled or {}
     if len({str(p['id']) for p in rows}) != len(rows):
         raise ValueError('duplicate effective product IDs')
@@ -50,6 +185,8 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
     candidate_urls=Counter(v.get('image') for v in candidates.values() if v.get('image'))
     reasons={}
     ready=[]
+    source_review={}
+    known_assets=set(known_assets or ()) | scoped_restricted_assets(rows,candidates,approvals,policy)
     # Diagnose every collected candidate, including those with no review record yet.
     review_ids={k for k,v in candidates.items() if v.get('status')=='review_required'}
     for key in sorted(review_ids | set(approvals)):
@@ -76,17 +213,11 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         except (ValueError,TypeError):
             bad.append('invalid_image')
         if image in urls or candidate_urls[image]>1 or hashes[digest]>1:
-            bad.append('duplicate_image')
-        # Explicit restrictions on this image or approval are never overridden.
-        # A separately registered, independently licensed asset may be distinct
-        # from the restricted brand-mall source, not merely a rehosted copy.
-        cfg=policy.get((p or {}).get('brand'),{})
-        brand_restricted=cfg.get('collectionAccessDenied') or restricted(cfg)
-        independent=bool(p and independently_permitted_source(p,a,policy)
-                         and c.get('page')==a.get('sourcePage') and image==a.get('image'))
-        if (restricted(a) or restricted(c) or cfg.get('takedownRequested')
-                or 'takedown' in str(cfg.get('rightsStatus') or '').lower()
-                or (brand_restricted and not independent)):
+            if not shared_thumbnail_allowed(key,p,a,c,byid,photos,candidates,approvals,policy,known_assets):
+                bad.append('duplicate_image')
+        disposition=source_rights_disposition(p,a,c,policy,known_assets)
+        source_review[key]=disposition
+        if disposition in SOURCE_BLOCKS:
             bad.append('source_reuse_restricted')
         # Reuse the exact bytes already decoded and hashed by the collector.
         if not direct and a.get('binaryHashVerified') is not True and not (c.get('decodedFormat') in ('JPEG','PNG','WEBP') and re.fullmatch(r'[a-f0-9]{64}',str(digest or ''))):
@@ -107,8 +238,8 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
             bad.append('browser_unverified')
         for field in ('visualEvidence','reviewedAt'):
             if not isinstance(a.get(field),str) or not a[field].strip(): bad.append(field+'_missing')
-        if not direct and c.get('volumeEvidencePending') and not a.get('volumeEvidence'):
-            bad.append('volume_evidence_missing')
+        # Capacity is not a photo eligibility criterion. The exact catalog
+        # identity remains bound to the review; no product records are changed.
         # Preserve good images; allow exact-source visual defect or broken-source repair.
         if p and (p.get('image') or photos.get(key)) and not repair_needed(p,photos,bundled,c): bad.append('existing_photo_preserved')
         if bad:
@@ -116,7 +247,7 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None):
         else:
             result[key]=image
             ready.append(key)
-    return result, {'ready':ready,'readyCount':len(ready),'candidateCount':sum(v.get('status')=='review_required' for v in candidates.values()),'approvalCount':len(approvals),'holds':reasons,'publicationPerformed':False,'reuseUnconfirmedReady':[k for k in ready if approvals[k].get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not approvals[k].get('rightsEvidence')]}
+    return result, {'ready':ready,'readyCount':len(ready),'candidateCount':sum(v.get('status')=='review_required' for v in candidates.values()),'approvalCount':len(approvals),'holds':reasons,'sourceRightsDisposition':source_review,'sourceRightsCounts':dict(Counter(source_review.values())),'publicationPerformed':False,'reuseUnconfirmedReady':[k for k in ready if approvals[k].get('reuseBasis') not in ('license','permission','affiliate_asset','public_domain','documented_fair_use') or not approvals[k].get('rightsEvidence')]}
 
 if __name__=='__main__':
     a=argparse.ArgumentParser()

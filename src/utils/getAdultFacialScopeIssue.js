@@ -7,6 +7,8 @@ const facialLabel = /얼굴|페이셜|\b(?:face|facial)\b/iu;
 const regulatedProductLabel = /(?:^|[\s[(/])(?:(?:전문|일반)\s*)?의약품(?=$|[\s\])/])|(?:^|[\s[(/])(?:의약외품|의료기기)(?=$|[\s\])/])/u;
 // These verified quasi-drug listings omit the regulatory label from their titles.
 const regulatedListings = new Set([
+  "listed:6e9fc6646c98673cce4f42b2", // ZEROID Intensive Cream MD medical device listing
+  "listed:6bc0f3c4621ed0d9cee1d472", // Dongkook Madeca MD Cream medical device listing
   "listed:86f1f719270bec78aa2be9da", // Dongkook Centecasol
   "listed:7887b8db81ab4dae958bf39d", // Nots Centellasca 15 g
   "listed:1fd48165a37de07e234591dc", // Nots Centellasca two-pack
@@ -27,10 +29,16 @@ const lashListings = new Set([
 module.exports = function getAdultFacialScopeIssue(product) {
   const name = String(product?.name ?? "").normalize("NFKC");
   const scope = product?.usageArea;
+  // The Korean importer lists Clubman SKU 31 as eau de toilette, not a facial toner.
+  if (product?.id === "listed:712fd3285cc831717ef3ac05") return "향수 제외 범위";
   // Exclude only explicit cleansing balms; retain saved IDs and original catalog records.
   // Dr.Ceuracle 1529 is explicitly described as melting balm-to-foam on its domestic product page:
   // https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1529
   // Explicit balm-to-foam labels are also balm formats, e.g. Ariul 523 and Bringgreen A000000252178.
+  // Comfort Zone Korean SKU 31 is labeled gentle cleansing balm on the packaging.
+  if (product?.id === "listed:0387272ad9f4eead526becf4") return "클렌징밤 제외 범위";
+  // The Korean importer identifies Sothys SKU 182 as the 150 ml professional version.
+  if (product?.id === "listed:fb9695bb6e69aadb438c8e86") return "전문가용 전용 제품";
   if (product?.category === "cleansing_balm" || product?.id === "lookup:drceuracle:1529" || /클렌징\s*밤|클렌저\s*밤|밤\s*(?:투|to)\s*폼|\b(?:cleansing|cleanser)[\s-]*balm\b|\bbalm[\s-]*to[\s-]*foam\b/iu.test(name)) return "클렌징밤 제외 범위";
   if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";

@@ -1,8 +1,10 @@
 import sameReviewedProductPage from './sameReviewedProductPage.js';
 import comparison from './internalCompositionComparison.js';
 import getAdultFacialScopeIssue from './getAdultFacialScopeIssue.js';
+import qualificationEvidenceBlocker from './qualificationEvidenceBlocker.js';
+import qualificationAvailabilityBlocked from './qualificationAvailabilityBlocked.js';
 
-export function qualifyCatalogProducts(approvals, listings, formulas) {
+export function qualifyCatalogProducts(approvals, listings, formulas, evidenceById={}) {
   const byId = new Map(listings.products.map(product => [product.id, product]));
   const excluded = new Set((listings.discontinued ?? []).map(product => product.id));
   const internalComparison=comparison.buildInternalComparison({listings,formulas,scopeCheck:getAdultFacialScopeIssue});
@@ -20,8 +22,13 @@ export function qualifyCatalogProducts(approvals, listings, formulas) {
            !/^\+{1,4}$/.test(profile.sunProtection?.pa ?? ""))) ||
         !Number.isFinite(Date.parse(formula.checkedAt)) ||
         JSON.stringify(profile.fullIngredients) !== JSON.stringify(formula.ingredients)) return [];
+    // Hold recommendation only; retain the existing runtime identity for search,
+    // saved routines and historical feedback. Do not rewrite the approval ledger.
+    const qualificationReviewBlock=qualificationEvidenceBlocker(evidenceById[lookupId])??
+      (qualificationAvailabilityBlocked(listing,evidenceById[lookupId])?"out_of_scope_or_discontinued":null);
     return [{
       ...profile,
+      ...(qualificationReviewBlock?{qualificationReviewBlock}:{}),
       legacyLookupIds: [lookupId],
       ...(profile.catalogAudit?.status==='reviewed'&&internalComparison.rows[lookupId]?{internalComposition:{version:internalComparison.version,grade:'C',lookupId,category:formula.category,sourceUrl:formula.sourceUrl,relative:internalComparison.rows[lookupId].relative,referenceFamilies:internalComparison.summary[formula.category].referenceFamilies,approvalEffect:'none'}}:{}),
       image: listing.image,

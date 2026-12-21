@@ -891,7 +891,18 @@ test('functional four-state full-catalog baseline comparison and AVCA identity l
   const b=before[i],z=after[i],id=b.lookupId;assert.equal(z.lookupId,id);
   const record=records[id],f=formulas[id],review=functional.classifyFunctional({id,hash:fingerprint(f),evidence:evidenceById[id],reviewRecord:record});
   const gap=functional.functionalGap(review,{isSun:f.category==='sunscreen'});
-  if(!gap&&!functional.additionalActiveReview(f.ingredients))assert.deepEqual(z,b,id);
+  // The historical baseline required a size even for an otherwise exact identity.
+  // The approved daily policy distinguishes a missing size from a conflicting size,
+  // but the strict/scored evaluator must still hold and emit no draft.
+  const listing=args.listings.products.find(p=>p.id===id);
+  const missingOnly=listing&&(!listing.volume||!f.volume)&&listing.id===id&&listing.name===f.name&&
+    listing.category===f.category&&listing.officialUrl===f.sourceUrl&&
+    /^https:\/\//.test(f.sourceUrl)&&Number.isFinite(Date.parse(f.checkedAt))&&
+    Array.isArray(f.ingredients)&&f.ingredients.length&&f.ingredients.every(x=>typeof x==='string'&&x.trim());
+  if(missingOnly&&b.status==='hold'&&b.gaps.length===1&&b.gaps[0]==='formula_identity_mismatch'&&!gap&&!functional.additionalActiveReview(f.ingredients)){
+    assert.deepEqual(z,{...b,formulaHash:fingerprint(f),gaps:['strict_volume_unverified']},id);
+    assert.equal(z.draft,undefined,id);
+  } else if(!gap&&!functional.additionalActiveReview(f.ingredients))assert.deepEqual(z,b,id);
   if(b.status==='existing_reviewed'||b.status==='excluded')assert.equal(z.status,b.status,id);
   if(gap&&z.status!=='existing_reviewed'&&z.status!=='excluded'&&z.formulaHash)assert.equal(z.status,'hold',id);
   if(b.status!==z.status||JSON.stringify(b.gaps)!==JSON.stringify(z.gaps))changes.push({id,before:b.status,after:z.status,beforeGaps:b.gaps,afterGaps:z.gaps});
@@ -1350,4 +1361,94 @@ test('Seven reviewed December 16 rows: strict serial reconciliation and current 
  const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(b.status,'hold');assert.equal(a.status,'hold');assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);return {id,category:formulas[id].category,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
  assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,rows},snapshot);
  console.log('DEC16_SEVEN_SERIAL '+JSON.stringify({total:after.length,historicalMainBatches:existingNames.length,report,approvalEffect:'none'}));
+});
+
+test('Eight reviewed December 17 rows: strict serial reconciliation and current catalog evaluation',async()=>{
+ const {readFile,readdir}=await import('node:fs/promises');
+ const {createRequire}=await import('node:module');
+ const {qualificationListings}=await import('./qualificationListings.mjs');
+ const {reconcileBatches}=await import('./reconcileBatches.mjs');
+ const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
+ const data=n=>read('../../src/data/'+n+'.json');
+ const names=["yuripibu67-obge904-543-20261217-1150.json","yuripibu85-119-uiq834-20261217-1252.json","wellage1785-1789-20261217-0013.json"];
+ const ids=["listed:3e939419099ca5435bc38420","listed:4f26dfd3b33ba8b64c3a4f07","listed:6f51763e793703577259a336","listed:7665f0a43ad06779f3766393","listed:77ea9bfb9f41f9efec8b17a0","listed:ca5b02576eb692158cf96d56","listed:d21eb8d8b6b46cc9deaffa0c","listed:e03084c1667ab31b2b32d5b6"];
+ const [base,expansion,retail,sources,formulas,approvals,actual,alternateEvidenceById,registry]=await Promise.all(
+  ['routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources','verifiedRoutineFormulas','catalogRecommendationApprovals','catalogQualificationEvidence','basicCareAlternateEvidence','basicCareRecommendationApprovals'].map(data));
+ const batches=await Promise.all(names.map(async name=>({name,rows:await read('./evidence-batches/'+name)})));
+ const rows=Object.assign({},...batches.map(b=>b.rows));
+ assert.deepEqual(Object.keys(rows).sort(),ids);
+ assert.equal(Object.values(rows).reduce((n,r)=>n+Object.keys(r.facts).length,0),22);
+ const previous=structuredClone(actual);
+ for(const id of ids){
+  assert.equal(rows[id].formulaHash,fingerprint(formulas[id]));
+  assert.equal(rows[id].observations.sourceUrl,formulas[id].sourceUrl);
+  assert.ok(actual[id]&&!alternateEvidenceById[id]&&!approvals.some(p=>p.lookupId===id));
+  // Historical evidence integration does not create strict approvals.
+  // Five records in the separately authorized Dec 21 cohort may now be basic only.
+  const basicMatches=registry.records.filter(p=>p.lookupId===id||p.id===id);
+  if(basicMatches.length){
+   const expectedScopes={
+    'listed:6f51763e793703577259a336':'general_adult_dry_basic_moisturizing_only',
+    'listed:3e939419099ca5435bc38420':'general_adult_daily_formula_moisturizing',
+    'listed:77ea9bfb9f41f9efec8b17a0':'general_adult_daily_formula_rinse_off',
+    'listed:ca5b02576eb692158cf96d56':'general_adult_daily_formula_toner',
+    'listed:d21eb8d8b6b46cc9deaffa0c':'general_adult_daily_formula_serum'
+   };
+   assert.ok(Object.hasOwn(expectedScopes,id));
+   assert.equal(basicMatches.length,1);
+   const record=basicMatches[0],formula=formulas[id];
+   assert.equal(record.lookupId,id);
+   assert.equal(record.formulaHash,fingerprint(formula));
+   assert.equal(record.name,formula.name);
+   assert.equal(record.volume,formula.volume);
+   assert.equal(record.sourceUrl,formula.sourceUrl);
+   assert.equal(record.status,'reviewed_basic');
+   assert.equal(record.scope,expectedScopes[id]);
+   assert.equal(record.hydrationLevel,null);
+   assert.equal(record.texture,null);
+   assert.equal(record.tolerability,'unconfirmed');
+   assert.equal(record.sensitivitySafe,false);
+  }
+  delete previous[id];
+ }
+ const otherNames=(await readdir(new URL('./evidence-batches/',import.meta.url))).filter(n=>n.endsWith('.json')&&!names.includes(n));
+ for(const name of otherNames){const prior=await read('./evidence-batches/'+name);for(const id of ids)assert.ok(!Object.hasOwn(prior,id),'Previously recorded ID '+id+' in '+name);}
+ const listings=qualificationListings(base,expansion,retail,sources);
+ const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
+ const args={listings,formulas,approvals,alternateEvidenceById,scopeCheck};
+ const snapshot=structuredClone({formulas,approvals,actual,alternateEvidenceById,registry,rows});
+ const before=evaluateBatch({...args,evidenceById:previous});
+ const merged=reconcileBatches({main:previous,batches,formulas,listings});
+ assert.deepEqual(merged.added,ids);assert.deepEqual(merged.updated,[]);assert.deepEqual(merged.blocked,[]);assert.equal(merged.approvalEffect,'none');
+ assert.deepEqual(merged.evidence,actual);
+ for(const [id,row] of Object.entries(previous))assert.deepEqual(merged.evidence[id],row);
+ const repeat=reconcileBatches({main:merged.evidence,batches,formulas,listings});
+ assert.deepEqual(repeat.evidence,merged.evidence);assert.deepEqual(repeat.added,[]);assert.deepEqual(repeat.updated,[]);assert.deepEqual(repeat.blocked,[]);
+ const after=evaluateBatch({...args,evidenceById:merged.evidence});
+ assert.deepEqual(after.filter(x=>!ids.includes(x.lookupId)),before.filter(x=>!ids.includes(x.lookupId)));
+ const report=ids.map(id=>{const b=before.find(x=>x.lookupId===id),a=after.find(x=>x.lookupId===id);assert.ok(b&&a);assert.equal(b.status,'hold');if(a.status==='hold'){assert.equal(a.draft,undefined);assert.equal(a.estimates.hydrationLevel,null);assert.equal(a.estimates.sensitivitySafe,false);}return {id,name:formulas[id].name,category:formulas[id].category,formulaHash:a.formulaHash,before:b.gaps,after:a.gaps,status:a.status};});
+ assert.deepEqual({formulas,approvals,actual,alternateEvidenceById,registry,rows},snapshot);
+ console.log('DEC17_EIGHT_SERIAL '+JSON.stringify({total:after.length,historicalMainBatches:otherNames.length,report,approvalEffect:'none'}));
+});
+
+test('all new strict qualification routes respect explicit current conflict and safety flags',()=>{
+ const base={...input,evidence};
+ assert.equal(evaluate(base).status,'ready_for_integration');
+ for(const flagged of [
+  {...evidence,unresolvedConflict:true},
+  {...evidence,unresolvedVersionConflict:true},
+  {...evidence,observations:{unresolvedVersionConflict:true}},
+  {...evidence,facts:{...evidence.facts,role:{...facts.role,unresolvedConflict:true}}},
+  {...evidence,confirmedSafetyIssue:true},
+  {...evidence,observations:{confirmedAdverseReaction:true}},
+  {...evidence,observations:{unresolvedSafetySignal:true}},
+  {...evidence,observations:{status:'safety_hold'}}
+ ]){
+  const result=evaluate({...input,evidence:flagged});
+  assert.equal(result.status,'hold');
+  assert.equal(result.draft,undefined);
+  assert.ok(result.gaps.some(x=>['source_conflict_review','explicit_safety_review'].includes(x)));
+ }
+ // Informational warning alone is not a fabricated confirmed adverse event.
+ assert.equal(evaluate({...input,evidence:{...evidence,observations:{cautionSignal:'unmeasured'}}}).status,'ready_for_integration');
 });

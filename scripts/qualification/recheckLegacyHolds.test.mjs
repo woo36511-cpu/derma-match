@@ -39,3 +39,66 @@ test('actual 1391 evidence batch is append-only and replays the native integrato
  assert.deepEqual(merged.evidence,published);
  assert.deepEqual(merged.addedFacts.map(x=>x.field).sort(),Object.keys(batch[id].facts).sort());
 });
+
+test('formula-confirmed ordinary caution and label do not imply adverse effects or need numerical scores',()=>{
+ const f={...formula,hydrationSignal:true,ingredients:[...formula.ingredients,'향료']};
+ const historical={...old,fullIngredients:f.ingredients};
+ const e={...evidence,formulaHash:fingerprint(f),observations:{functionalClaim:'주름개선 및 미백기능성 표시; 효과 수치 미확인',cautionSignal:'기존 검수 기록에 향료 표시; 실제 자극도 미확인'}};
+ const a={...args,formulas:{[id]:f},approvals:[historical],evidenceById:{[id]:e}};
+ const before=JSON.stringify(a),r=recheckLegacyHolds(a);
+ assert.equal(r.results[0].status,'needs_basic_runtime_validation');
+ assert.deepEqual(r.results[0].cautionIngredients,['향료']);
+ assert.equal(r.proposed.length,0);
+ const [proposal]=r.basicRestorationReviews;
+ assert.equal(proposal.record.legacyRestoration.existingId,42);
+ assert.deepEqual(proposal.record.legacyRestoration.previousAudit,historical.catalogAudit);
+ assert.equal(proposal.record.hydrationLevel,null);assert.equal(proposal.record.texture,null);
+ assert.equal(proposal.record.tolerability,'unconfirmed');assert.equal(proposal.record.sensitivitySafe,false);
+ assert.equal(JSON.stringify(a),before);
+ const check=next=>recheckLegacyHolds({...a,evidenceById:{[id]:next}});
+ const {facialUse,...withoutFace}=e.facts;
+ const missing=check({...e,facts:{...withoutFace,useDirections:fact('피부에 펴 바름','피부에 펴 바름')}});
+ assert.equal(missing.results[0].status,'needs_evidence');
+ assert.deepEqual(missing.results[0].gaps,['official_face_use']);
+ for(const obs of [{confirmedAdverseReaction:true},{unresolvedVersionConflict:true}]) {
+  const blocked=check({...e,observations:{...e.observations,...obs}});
+  assert.equal(blocked.results[0].status,'hard_hold');assert.equal(blocked.basicRestorationReviews.length,0);
+ }
+ for(const cautionSignal of ['기존 검수 기록에 향료 표시; 실제 부작용 확인','기존 검수 기록에 에탄올 표시; 실제 자극도 미확인']){
+  const unknown=check({...e,observations:{...e.observations,cautionSignal}});
+  assert.equal(unknown.results[0].status,'needs_policy_review');assert.equal(unknown.basicRestorationReviews.length,0);
+ }
+});
+
+test('reviewed alternative ingredient-only note syntax keeps exact current-formula ordinary warnings and mixed notes separate',async()=>{
+ const {default:caution}=await import('../../src/utils/qualificationCautionReview.js');
+ const {readFile}=await import('node:fs/promises');
+ const actual=JSON.parse(await readFile(new URL('../../src/data/verifiedRoutineFormulas.json',import.meta.url),'utf8'));
+ const cases=[
+  ['lookup:etude:31586','변성알코올 표시; 농도·실제 내약성 미확인',['변성알코올']],
+  ['lookup:etude:31573','변성알코올·에탄올 표시; 농도·실제 내약성 미확인',['변성알코올','에탄올']],
+  ['lookup:etude:31585','향료·락틱애씨드 표시; 세정 후 당김/실측 pH 미확인',null],
+  ['lookup:numbuzin:26','알파-알부틴·메틸다이아이소프로피온아마이드 등 기존 성분 개별 검토 유지; 효능/안전성 미확인',null],
+ ];
+ for(const [lookupId,cautionSignal,expected] of cases){
+  const f=actual[lookupId];assert.ok(f,lookupId);
+  const result=caution.classifyCautionNotes({formula:f,evidence:{observations:{cautionSignal}}});
+  assert.equal(result.status,expected?'ordinary_warning':'unresolved_review',lookupId);
+  assert.deepEqual([...result.ingredients].sort(),[...(expected??[])].sort(),lookupId);
+ }
+ const f={...formula,hydrationSignal:true,ingredients:[...formula.ingredients,'변성알코올','에탄올']};
+ const a={...args,formulas:{[id]:f},approvals:[{...old,fullIngredients:f.ingredients}]};
+ const e={...evidence,formulaHash:fingerprint(f),observations:{cautionSignal:'변성알코올·에탄올 표시; 농도·실제 내약성 미확인'}};
+ const restored=recheckLegacyHolds({...a,evidenceById:{[id]:e}});
+ assert.equal(restored.results[0].status,'needs_basic_runtime_validation');
+ assert.equal(restored.proposed.length,0);
+ assert.equal(restored.basicRestorationReviews[0].record.tolerability,'unconfirmed');
+ assert.equal(restored.basicRestorationReviews[0].record.sensitivitySafe,false);
+ for(const cautionSignal of ['변성알코올·향료 표시; 농도·실제 내약성 미확인','변성알코올 표시; 실제 부작용 확인','변성알코올 표시; 농도·실제 내약성 미확인; 이상 반응 발생','변성알코올·락틱애씨드 표시; 농도·실제 내약성 미확인']){
+  const v={...e,observations:{cautionSignal}};
+  const result=recheckLegacyHolds({...a,evidenceById:{[id]:v}});
+  assert.equal(result.results[0].status,'needs_policy_review');assert.equal(result.basicRestorationReviews.length,0);
+ }
+ const adverse={...e,observations:{...e.observations,confirmedAdverseReaction:true}};
+ assert.equal(recheckLegacyHolds({...a,evidenceById:{[id]:adverse}}).results[0].status,'hard_hold');
+});

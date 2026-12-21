@@ -23,8 +23,8 @@ test('partial catalog preparation failure restores before any photo staging',()=
 test('photo-only full validation failure blocks publication',()=>{
  const f=fixture({checks:[false,false]});assert.throws(()=>selectLane(true,f.io),/full regression failed/);
 });
-test('no publication delta completes as a no-op without consuming a slot',()=>{
- const f=fixture({photo:false});assert.equal(selectLane(true,f.io),'no-op');assert.deepEqual(f.calls,['stage','validate','restore','stage']);assert.deepEqual(f.io.changed(),[]);
+test('no photo delta cannot consume a fallback publication slot',()=>{
+ const f=fixture({photo:false});assert.throws(()=>selectLane(true,f.io),/No photo changes/);assert.deepEqual(f.calls,['stage','validate','restore','stage']);
 });
 test('baseline regression failure is not bypassed',()=>{
  const f=fixture({initial:[]});assert.throws(()=>selectLane(true,f.io),/without a separate catalog change/);assert.deepEqual(f.calls,['stage','validate']);
@@ -34,6 +34,21 @@ test('unexpected changes fail closed even after successful staging',()=>{
 });
 test('isolated staging failure blocks publication',()=>{
  const f=fixture({stages:[true,false]});assert.throws(()=>selectLane(true,f.io),/staging failed/);
+});
+
+test('fully prepared and validated empty publication is an explicit no-op',()=>{
+ const f=fixture({initial:[],photo:false,checks:[true]});assert.equal(selectLane(true,f.io),'no-op');assert.deepEqual(f.calls,['stage','validate']);assert.deepEqual(f.io.changed(),[]);
+});
+test('failed combined validation with empty fallback is not a successful no-op',()=>{
+ const f=fixture({photo:false});assert.throws(()=>selectLane(true,f.io),/Combined catalog regression failed; No photo changes/);assert.deepEqual(f.calls,['stage','validate','restore','stage']);assert.deepEqual(f.io.changed(),[]);
+});
+test('failed catalog preparation with empty fallback remains a failure',()=>{
+ const f=fixture({initial:[],photo:false});assert.throws(()=>selectLane(false,f.io),/Catalog preparation unavailable or failed; No photo changes/);assert.deepEqual(f.calls,['restore','stage']);assert.deepEqual(f.io.changed(),[]);
+});
+test('empty failed staging or validation cannot become a no-op',()=>{
+ for(const config of [{initial:[],photo:false,stages:[false]},{initial:[],photo:false,checks:[false]}]){
+   const f=fixture(config);assert.throws(()=>selectLane(true,f.io),/without a separate catalog change/);
+ }
 });
 
 const {retryPhotoPublication,slotAt,PHOTO_PATHS}=require('./retry-photo-publication.cjs');

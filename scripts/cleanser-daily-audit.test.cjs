@@ -65,3 +65,20 @@ test('daily bridge validates unknown queue partition and excluded balm IDs indep
  const unavailable=readCleanserAudit('.',(_node,args)=>JSON.stringify(args[0].includes('subtypes')?{...two,excludedBalmEntries:[{id:'8'}]}:u));
  assert.equal(unavailable.status,'unavailable');assert.equal(unavailable.searchIds,null);
 });
+
+
+test('reviewed stage coverage is formula-bound, partitioned by subtype and never inferred from form',()=>{
+ const stage={firstCleanse:true,secondCleanse:null,standalone:null};
+ const unknown={firstCleanse:null,secondCleanse:null,standalone:null};
+ const p={...profile,stage},q={...profile,lookupId:'b',stage:unknown};
+ const ledger={...u,profiles:[p,q],verifiedDirectionProfiles:2};
+ const rows=[{...p,productId:4,subCategory:'gel'},{...q,productId:5,subCategory:'gel'}];
+ const snapshot={...s,runtimeComparisonSubtypeVersion:1,runtimeComparisonStageVersion:1,runtimeReviewedComparisons:rows};
+ const r=summarizeCleanserAudit(snapshot,ledger).runtimeComparisons;
+ assert.deepEqual(r.byStage,{firstCleanse:1,secondCleanse:0,standalone:0,unknown:1});
+ assert.deepEqual(r.byRuntimeSubtype.gel.byStage,r.byStage);
+ assert.equal(summarizeCleanserAudit({...s,runtimeReviewedComparisons:[comparison]},usage).runtimeComparisons.byStage,null);
+ assert.deepEqual(summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[]},ledger).runtimeComparisons.byStage,{firstCleanse:0,secondCleanse:0,standalone:0,unknown:0});
+ for(const bad of [undefined,{...stage,secondCleanse:true},{...stage,firstCleanse:false},unknown,{...stage,other:null}])assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[{...rows[0],stage:bad},rows[1]]},ledger),/stage evidence mismatch/);
+ assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeComparisonStageVersion:2},ledger),/stage version/);
+});

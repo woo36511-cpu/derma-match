@@ -1,3 +1,31 @@
+// Deliberately closed vocabulary: a product-specific designation, not the mere
+// occurrence of a stage in a multi-product routine, and never inferred from format.
+const stageKeys=['firstCleanse','secondCleanse','standalone'];
+function readStageLabel(value) {
+  const s=String(value??'').normalize('NFKC').trim().replace(/[.!。]+$/u,'').trim();
+  if (/^(?:1차\s*세안제|1차\s*세안(?:제로|용으로)\s*사용(?:하세요)?|first[- ]cleans(?:e|er))$/iu.test(s)) return 'firstCleanse';
+  if (/^(?:2차\s*세안제|2차\s*세안(?:제로|용으로)\s*사용(?:하세요)?|second[- ]cleans(?:e|er))$/iu.test(s)) return 'secondCleanse';
+  if (/^(?:단독\s*세안제|단독\s*세안\s*가능|단독\s*세안으로\s*사용(?:하세요)?|standalone\s*cleanser)$/iu.test(s)) return 'standalone';
+  return null;
+}
+function readStageEvidence(fact,role,formula,current) {
+  const out=Object.fromEntries(stageKeys.map(k=>[k,null]));
+  const stageMention=/(?:[12]\s*차\s*세안|단독\s*세안|이중\s*세안|(?:first|second)[- ]cleans|standalone|double\s*cleans)/iu;
+  const roleValid=role?.value==='cleansing'&&role.verification==='reviewed'&&role.sourceType==='official_domestic_product_page'&&role.sourceUrl===formula.sourceUrl&&current(role.checkedAt);
+  const roleLabel=roleValid?readStageLabel(role.quote):null;
+  const directionLabel=readStageLabel(fact.quote);
+  const directionValue=readStageLabel(fact.value);
+  const labels=[roleLabel,directionLabel,directionValue].filter(Boolean);
+  // Any unparsed stage-bearing direction is intentionally held rather than
+  // treating a preceding/next step or a prohibition as the product's stage.
+  if ((stageMention.test(fact.quote)&&!directionLabel)||(stageMention.test(fact.value)&&!directionValue)||
+      (roleValid&&stageMention.test(role.quote)&&!roleLabel)||new Set(labels).size!==1) return out;
+  // A direction value alone cannot establish a stage without its reviewed quote.
+  if (!roleLabel&&!directionLabel) return out;
+  out[labels[0]]=true;
+  return out;
+}
+
 // Only use directions attached to the exact current domestic formula. Missing signals are unknown, never false.
 function readUsageProfile({lookupId,formula,evidence,hash,now=Date.now()}) {
   if(formula?.category!=="cleanser"||!hash||evidence?.lookupId!==lookupId||evidence?.formulaHash!==hash)return null;
@@ -21,6 +49,7 @@ function readUsageProfile({lookupId,formula,evidence,hash,now=Date.now()}) {
   const yes=(re,negative)=>negative?.test(s)?null:re.test(s)?true:null;
   return {lookupId,formulaHash:hash,sourceUrl:fact.sourceUrl,checkedAt:fact.checkedAt,basis:"reviewed_official_directions",
     application:{dryFace:yes(/마른 얼굴|건조한 얼굴/u,noDry),wetFace:yes(/얼굴(?:과 몸)?을 (?:물로 )?적시|(?:물로 )?얼굴과 몸을 적시|젖은 얼굴/u,noWet),rinse:yes(/헹[굼구궈]|씻어\s*[냄내]|\brinse\b/iu,noRinse),foam:yes(/거품(?:을| 내| 세안)/u,noFoam),emulsify:yes(/유화/u,noEmulsify),cottonPad:yes(/화장솜/u,noPad),maskMode:yes(/팩 사용|마스크 사용/u,noMask)},
+    stage:readStageEvidence(fact,evidence.facts?.role,formula,current),
     claimedPurpose:{makeup:yes(/메이크업 제거|메이크업 클렌징|화장 제거/u,noMakeup),morningWash:yes(/아침 세안|아침은/u,noMorning)},
     performance:{cleansingPower:null,moistureRetention:null,irritationRisk:null,sebumRemoval:null,sunscreenRemoval:null,waterproofRemoval:null,makeupRemoval:null,residue:null,friction:null,pH:null}};
 }

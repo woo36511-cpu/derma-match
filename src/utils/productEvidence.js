@@ -36,9 +36,11 @@ export function getProductEvidenceStatus(product) {
   if (!profileReviewed) issues.push(recheckHold ? "제품별 추천 재검수 보류" : "제품별 적합도 평가 근거 부족");
   const facialUseIssue = getFacialUseIssue(product);
   if (facialUseIssue) issues.push(facialUseIssue);
+  const currentReviewBlocked = Boolean(product?.qualificationReviewBlock);
+  if (currentReviewBlocked) issues.push("현행 제품 근거 재검수 필요");
   const available = product?.isAvailable !== false && !isDiscontinued(product);
   if (!available) issues.push("현재 추천 대상에서 제외된 제품");
-  return { formulaVerified, profileReviewed, eligible: formulaVerified && profileReviewed && available && !facialUseIssue,
+  return { formulaVerified, profileReviewed, eligible: formulaVerified && profileReviewed && available && !facialUseIssue && !currentReviewBlocked,
     sources, lastVerifiedAt: evidence.lastVerifiedAt ?? null, issues,
     assessmentBasis: "internal_conservative_assessment", clinicalEfficacyValidated: false };
 }

@@ -46,3 +46,21 @@ test('runtime comparison requires cleanser scope and never leaks negated instruc
  }
  }
 });
+
+
+test('stage preference is explicit metadata for eligible exact formula only; no implied double cleansing',()=>{
+ const role={...record.facts.useDirections,value:'cleansing',quote:'1차 세안제'};
+ const rr={...record,facts:{...record.facts,role}};
+ const match=read(p,{eligible:true},{cleanserStagePreference:'firstCleanse'},f,rr);
+ expect(match.stage).toEqual({firstCleanse:true,secondCleanse:null,standalone:null});
+ expect(match.stagePreferenceMatch).toBe(true);
+ expect(read(p,{eligible:true},{cleanserStagePreference:'standalone'},f,rr).stagePreferenceMatch).toBeNull();
+ expect(read(p,{eligible:false},{cleanserStagePreference:'firstCleanse'},f,rr)).toBeNull();
+ expect(read(p,{eligible:true},{cleanserStagePreference:'firstCleanse'},f,record).stagePreferenceMatch).toBeNull();
+ for(const product of products.filter(p=>getProductEvidenceStatus(p).eligible&&p.category==='cleanser')){
+  const base=getRecommendationBreakdown(product,5,{slot:'cleanser'});
+  const explicit=getRecommendationBreakdown(product,5,{slot:'cleanser',cleanserStagePreference:'firstCleanse'});
+  expect(explicit.total).toBe(base.total);
+  expect(explicit.parts).toEqual(base.parts);
+ }
+});

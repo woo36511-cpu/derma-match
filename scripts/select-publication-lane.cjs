@@ -10,16 +10,22 @@ function assertScope(paths, allowed) {
 
 function selectLane(prepared, io) {
   assertScope(io.changed(), ALL);
+  let failure = 'Catalog preparation unavailable or failed';
   if (prepared) {
     const catalogChanged = io.changed().some(p => CATALOG.includes(p));
     const staged = io.stage();
     assertScope(io.changed(), ALL);
     if (staged && io.validate()) {
       assertScope(io.changed(), ALL);
+      if (!io.changed().length) {
+        io.log('No validated catalog or photo delta; publication is a no-op');
+        return 'no-op';
+      }
       return 'combined';
     }
-    if (!catalogChanged) throw new Error('Validation failed without a separate catalog change; publication blocked');
-    io.log('Combined candidate failed; retry on unchanged main with photos only');
+    failure = staged ? 'Combined catalog regression failed' : 'Combined photo staging failed';
+    if (!catalogChanged) throw new Error(failure+' without a separate catalog change; publication blocked');
+    io.log(failure+'; retry on unchanged main with photos only');
   } else {
     io.log('Catalog preparation unavailable or failed; try photos only');
   }
@@ -27,10 +33,7 @@ function selectLane(prepared, io) {
   if (io.changed().length) throw new Error('Baseline restore incomplete; publication blocked');
   if (!io.stage()) throw new Error('Photo-only staging failed');
   assertScope(io.changed(), PHOTOS);
-  if (!io.changed().length) {
-    io.log('No validated catalog or photo delta; publication is a no-op');
-    return 'no-op';
-  }
+  if (!io.changed().length) throw new Error(failure+'; No photo changes available for isolated publication; publication blocked');
   if (!io.validate()) throw new Error('Photo-only full regression failed; publication blocked');
   assertScope(io.changed(), PHOTOS);
   if (!io.changed().length) throw new Error('Validated photo change disappeared');

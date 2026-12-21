@@ -1,6 +1,4 @@
 // Versioned internal composition comparison; no approval or medical claims.
-function buildInternalComparison({listings,formulas,scopeCheck=()=>null,excludedIds=[],now=Date.now()}={}){
- const version='composition-comparison-v1',categories=['cleanser','toner','serum','moisturizer'];
  const axisNames=['humectant','emollient','occlusive','barrierLipid','soothingRelated','toneRelated','exfoliatingRelated','surfactant','oilAbsorbent','cautionSignal'];
  const dictionary={
  humectant:/^(글리세린|글리세롤|glycerin|glycerol|부틸렌글라이콜|butylene glycol|프로판다이올|propanediol|펜틸렌글라이콜|pentylene glycol|베타인|betaine|판테놀|panthenol|소듐하이알루로네이트|sodium hyaluronate|하이알루로닉애씨드|hyaluronic acid|트레할로오스|trehalose|소듐pca|sodium pca|소르비톨|sorbitol|우레아|urea|자일리톨|xylitol|글루코오스|glucose)$/iu,
@@ -14,6 +12,12 @@ function buildInternalComparison({listings,formulas,scopeCheck=()=>null,excluded
  oilAbsorbent:/^(카올린|kaolin|벤토나이트|bentonite|숯가루|charcoal powder|일라이트|illite|몬모릴로나이트|montmorillonite|실리카|silica)$/iu,
  cautionSignal:/^(향료|fragrance|parfum|리모넨|limonene|리날룰|linalool|시트랄|citral|에탄올|ethanol|변성알코올|alcohol denat\.?|레티놀|retinol|레티날|retinal|코직애씨드|kojic acid|바쿠치올|bakuchiol|멘톨|menthol|캄파|camphor|4-터피네올|석시닉애씨드|succinic acid|벤조일퍼옥사이드|benzoyl peroxide|하이드롤라이즈드해면)$/iu};
  const clean=x=>x.normalize('NFKC').trim().toLowerCase().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,'');
+function classifyCompositionIngredients(ingredients){
+ const names=[...new Set(ingredients.map(clean))];
+ return Object.fromEntries(axisNames.map(k=>[k,names.filter(n=>dictionary[k].test(n))]));
+}
+function buildInternalComparison({listings,formulas,scopeCheck=()=>null,excludedIds=[],now=Date.now()}={}){
+ const version='composition-comparison-v1',categories=['cleanser','toner','serum','moisturizer'];
  const date=x=>Date.parse(typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)?x+'T00:00:00+09:00':x);
  const byId=new Map(),excluded=new Set([...(listings?.discontinued??[]).map(p=>p.id),...excludedIds]),rows={},skipped=[],cohorts={};
  for(const p of listings?.products??[]){if(byId.has(p.id))throw Error('Duplicate listing ID');byId.set(p.id,p);}
@@ -21,7 +25,7 @@ function buildInternalComparison({listings,formulas,scopeCheck=()=>null,excluded
   const p=byId.get(id);
   if(!f||!categories.includes(f.category)){skipped.push({id,reason:'outside_core_categories'});continue;}
   if(!p||excluded.has(id)||scopeCheck(p)||(p.sourceMarket&&p.sourceMarket!=='KR')||p.name!==f.name||p.category!==f.category||!f.volume||p.volume!==f.volume||p.officialUrl!==f.sourceUrl||!/^https:\/\//u.test(f.sourceUrl??'')||!Number.isFinite(date(f.checkedAt))||date(f.checkedAt)>now||now-date(f.checkedAt)>90*86400000||!Array.isArray(f.ingredients)||!f.ingredients.length||f.ingredients.some(i=>typeof i!=='string'||!i.trim())){skipped.push({id,reason:'current_identity_or_scope_unverified'});continue;}
-  const names=[...new Set(f.ingredients.map(clean))],signals=Object.fromEntries(axisNames.map(k=>[k,names.filter(n=>dictionary[k].test(n))]));
+  const names=[...new Set(f.ingredients.map(clean))],signals=classifyCompositionIngredients(f.ingredients);
   const recognized=new Set(Object.values(signals).flat());
   const axes={humectantDiversity:signals.humectant.length,emollientDiversity:signals.emollient.length,occlusiveDiversity:signals.occlusive.length,barrierLipidDiversity:signals.barrierLipid.length,soothingRelatedDiversity:signals.soothingRelated.length,toneRelatedDiversity:signals.toneRelated.length,exfoliatingRelatedDiversity:signals.exfoliatingRelated.length,surfactantDiversity:signals.surfactant.length,oilAbsorbentDiversity:signals.oilAbsorbent.length};
   // Counts describe recognized distinct labels, NOT concentration, strength or clinical benefit.
@@ -41,4 +45,4 @@ function buildInternalComparison({listings,formulas,scopeCheck=()=>null,excluded
  }
  return {version,rows,summary,skipped,interpretation:'C-grade declared ingredient composition diversity only; not potency, measured hydration, texture, tolerability, cleansing performance or evidence of safety. Zero matched labels is not absence of function.',approvalEffect:'none'};
 }
-module.exports={buildInternalComparison};
+module.exports={buildInternalComparison,classifyCompositionIngredients,normalizeCompositionIngredient:clean};

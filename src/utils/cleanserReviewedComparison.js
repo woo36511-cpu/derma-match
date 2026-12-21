@@ -16,5 +16,7 @@ export function getCleanserReviewedComparison(product,evidence,context={},source
   if(!profile)return null;
   const preference=permitted.includes(context.cleanserUsagePreference)?context.cleanserUsagePreference:null;
   // Unknown is not incompatible. No numerical efficacy or safety contribution.
-  return {...profile,preference,preferenceMatch:preference&&profile.application[preference]===true?true:null};
+  const stagePreference=['firstCleanse','secondCleanse','standalone'].includes(context.cleanserStagePreference)?context.cleanserStagePreference:null;
+  return {...profile,preference,preferenceMatch:preference&&profile.application[preference]===true?true:null,
+    stagePreference,stagePreferenceMatch:stagePreference&&profile.stage[stagePreference]===true?true:null};
 }
