@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-22",
+  "baseSha": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+  "kind": "proposal_scope_review_only",
+  "approvalEffect": "none",
+  "formulaRecordsChanged": false,
+  "canonicalEvidenceChanged": false,
+  "historicalDedup": "main canonical and alternate evidence, exact-ID PR searches checked; exhaustive independent branch history not checked; no promotion",
+  "records": [
+    {
+      "lookupId": "listed:69452e0d1efa0e8c7ce62cb1",
+      "formulaHash": "9134fea90805dc2ce14af3bce042c929c13820ac9b0924ed9f7e5552da19185a",
+      "name": "쥬베룩 PDLLA 어드밴스드 프로텍팅 크림",
+      "volume": "30ml",
+      "observations": [
+        {
+          "sourceUrl": "https://juvelook-skincare.com/product/juvelook-pdlla-advanced-protecting-cream-30ml/31/",
+          "sourceType": "official_domestic_product_page",
+          "kind": "manufacturer_purpose",
+          "quote": "Juvelook cream for fast post-treatment skin recovery",
+          "note": "30ml title matches stored SKU 31, image alt mentions 50ml; no new volume or formula identity assertion; post-treatment positioning is not measured safety or a claim of exclusive use."
+        },
+        {
+          "sourceUrl": "https://www.juvelook.co.kr/sub/media.php?boardid=news&category=&idx=78&mode=view&offset=&sk=&sw=",
+          "sourceType": "manufacturer_media_reprint",
+          "kind": "manufacturer_positioning",
+          "publishedAt": "2026-04-02",
+          "quote": "전문 피부 관리 후 케어를 겨냥한 약국 전용 크림",
+          "note": "Clinical marketing not adopted; exact 30ml formulation and trial report not established."
+        }
+      ],
+      "review": "manual special-use/scope and source-image identity review before any ordinary basic-care approval; no automatic refusal solely for stock or optional evidence."
+    },
+    {
+      "lookupId": "listed:d525733d04b3493172fc9b22",
+      "formulaHash": "dbb43c12c761fc5ab1bd09806eb81462265b09c6be80c1f5045dba4bcc1c0558",
+      "name": "구달 청귤 비타C 나이아신아마이드 10 흔적 앰플",
+      "volume": "30ml",
+      "observations": [
+        {
+          "sourceUrl": "https://clubclio.co.kr/shop/goodsView/6241",
+          "sourceType": "official_domestic_product_page",
+          "kind": "functional_label",
+          "quote": "주름개선 기능성",
+          "note": "Manufacturer/retailer official brand site, existing source identity; no efficacy inference."
+        },
+        {
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000677307135",
+          "sourceType": "retailer_disclosure",
+          "kind": "functional_label_conflict_lead",
+          "quote": "미백, 주름개선 2중 기능성",
+          "note": "Same name and 30ml, same manufacturer/distributor displayed, but lot/formula identity not independently certified. Official source also lists 2 months PAO, retailer lists 12 months. Treat as unresolved source/identity review, not confirmed conflict for same formula. Existing retinyl palmitate requires contextual caution, not inferred adverse effect."
+        }
+      ],
+      "review": "manual functional declaration/identity and active caution check before approval; no fabricated facts or formula updates."
+    }
+  ]
+}
