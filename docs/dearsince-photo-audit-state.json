@@ -31701,5 +31701,61 @@
       }
     ],
     "notes": "No new publication approval; no main or deployment changes."
+  },
+  "photoPublicationVerification20261222_0620": {
+    "checkedAt": "2026-12-22T06:20:00+09:00",
+    "collectionRun": 50899886841,
+    "artifact": 17479464630,
+    "collectionMain": "04cfe4ad55b4ce271e2dce5d8f2bcb12d02b63ff",
+    "checkpointBlob": "7d087fafb55afe591d0bc346374cc51122eb442e",
+    "collectPersist": "success",
+    "effectiveRows": 8923,
+    "missingImageReference": 4000,
+    "linkedByReference": 4923,
+    "attempted": 3,
+    "newHold": 3,
+    "newCandidates": 0,
+    "candidateCount": 465,
+    "readyCountBeforeLatestPolicyMerge": 0,
+    "lanes": {
+      "permitted_source_alternative": 330,
+      "existing_photo_preserved": 130,
+      "reconcile_identity": 2,
+      "alternate_photo": 1,
+      "catalog_scope_review": 2
+    },
+    "sourceHealthyNotProductionRendering": 552,
+    "publicationRun": 50887472445,
+    "publicationCommit": "399b076d8b0d6c73ad03fa6954f8c4ff0e2e99ac",
+    "officialPhotoMapCount": 595,
+    "publishedId": "listed:ef5e21fd986957ec9bd77006",
+    "reuseBasis": "unverified",
+    "mergedPrs": [
+      {
+        "number": 1191,
+        "sha": "c25cee7a297f97716e4329ca7a0acac2287ec158",
+        "head": "5606200b6554fce6dc76a156017a890220ce56ac"
+      },
+      {
+        "number": 1192,
+        "sha": "d45def3ad06d60831adcb88ba8529774e74719fc",
+        "head": "4e32286a844c8f6e6f79456fd167bbc3347ff042"
+      }
+    ],
+    "reviewedExistingEvidenceIds": [
+      "listed:6ee9ce825d65b656530fa6",
+      "listed:aff11229bf1c9588151b51",
+      "listed:0f9c27636c7182580504ca37"
+    ],
+    "remainingProposalStatus": "Previously subset-ready under two checks; not published, full post-merge evaluation pending",
+    "followupPr": 1199,
+    "followupHead": "bfd97ede76290fc9fe6a9069c177b7c5f88c16e6",
+    "followupReason": "Unknown brand fallback had icon only; product name text now proposed with three regression cases; CI not yet confirmed",
+    "productionLatestReadySha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+    "productionDeployment": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+    "productionFullRenderCount": null,
+    "productionBlankCount": null,
+    "productionVerification": "Public web reader could not open app; Vercel deployment metadata only; no separate deployment",
+    "notes": "No repeated exact image visual review. New public search identified Olive Young product detail for Dermafactory EGF 30ml but source already in catalog; no new approval. Existing 130 preserved records not re-reviewed. All existing deployment and access guards retained."
   }
 }
