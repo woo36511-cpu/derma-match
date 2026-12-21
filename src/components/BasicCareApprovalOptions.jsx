@@ -5,7 +5,17 @@ import { basicCareSlots } from "../utils/basicCareSlotPolicy";
 
 const confirmation={adult:true,sensitive:false,activeSkinProblem:false,irritated:false,
  barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
-const labels={cleanser:"세안",toner:"토너",serum:"세럼",cream:"보습"};
+const tendencyLabels={moisture_sealing_signal:"보습막 관련 성분 중심",mixed_moisture_signal:"수분·유분 보습 성분 혼합",humectant_forward_signal:"수분 성분 중심",lipid_signal:"유분 보습 성분 중심",unconfirmed:"피부 유형별 배합 경향 미확인",rinse_off_unconfirmed:"세안 후 피부 적합성 미확인"};
+const matchLabels={inferred_match:"현재 피부 유형과 방향 일치 추정",different_tendency:"다른 피부 유형 방향의 배합 신호",unconfirmed:"개인 적합성 미확인"};
+function FormulaFitDetails({fit}){
+ if(!fit)return null;
+ return <div className="text-xs space-y-1">
+  <p>전성분 기반 추정: {tendencyLabels[fit.tendency]} · {matchLabels[fit.match]}</p>
+  {fit.supportMatches.map(x=><p key={x.goal}>{x.label} 도움 후보 성분: {x.ingredients.join(", ")}</p>)}
+  {fit.tendency!=="rinse_off_unconfirmed"&&<p>성분 존재와 표시 순서에 따른 추정이며 실제 효능·함량·제형을 확인한 것은 아니에요.</p>}
+ </div>;
+}
+const labels={cleanser:"세안",toner:"토너",serum:"세럼",cream:"보습",sunscreen:"자외선 차단"};
 export function BasicCareApprovalOptions({safety,context,routineReview,retained,slotReviews,onRegister,routine}){
  const [confirmed,setConfirmed]=useState(false);
  const [options,setOptions]=useState([]);
@@ -36,18 +46,22 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
    const comparison=compareBasicCareRecommendations({slot,routine,newOptions:rows,context:{...context,finishPreference,personalProductFeedback:routineReview.personalProductFeedback}});
    return <div key={slot} className="space-y-2 rounded-xl border p-3">
     <h4 className="font-medium text-sm">기존 추천과 기본 {labels[slot]} 후보 비교</h4>
-    <p className="text-sm">{slot==="cleanser"?"일반 물세안 용도의 후보입니다. 세안 후 당김과 세정력은 비교 자료 부족으로 기존 순서를 유지해요.":"같은 제품군에서 확인된 제형 선호만 비교해요. 확인되지 않은 점수는 만들지 않아요."}</p>
+    <p className="text-sm">{slot==="cleanser"?"일반 물세안 용도의 후보입니다. 세안 후 당김과 세정력은 비교 자료 부족으로 기존 순서를 유지해요.":"같은 제품군에서 확인된 제형 선호, 피부 유형별 배합 경향과 고민 관련 성분을 비교해요."}</p>
     <ol className="space-y-2 text-sm">{comparison.map(p=><li key={p.id} className="border-b pb-2 last:border-b-0">
-     {p.name} {p.volume} · {p.kind==="established"?"기존 추천":`추가 기본 ${labels[slot]}`} · {p.finishBasis==="internal_reviewed_profile"?"내부 평가":"공식 설명"} · {p.comparison==="matches"?"선호 일치":p.comparison==="differs"?"선호와 다름":p.comparison==="not_comparable"?"제형 비교 불가":"별도 선호 없음"}
-     <p className="text-xs">종합 적합도: {p.overallFit===null?"비교 자료 부족":`${p.overallFit.toFixed(1)} (내부 평가, 임상 효과 아님)`} · {slot==="cleanser"?"세안 후 당김: 비교 자료 부족":`보습 지원: ${p.hydrationSupport===null?"미확인":p.hydrationSupport+"/10 (내부 평가)"}`}</p>
+     {p.name} {p.volume??"용량 미확인"} · {p.kind==="established"?"기존 추천":`추가 기본 ${labels[slot]}`} · {p.finishBasis==="internal_reviewed_profile"?"내부 평가":p.finishBasis==="manufacturer_description"?"공식 설명":"제형 미확인"} · {p.comparison==="matches"?"선호 일치":p.comparison==="differs"?"선호와 다름":p.comparison==="not_comparable"?"제형 비교 불가":"별도 선호 없음"}
+     <p className="text-xs">종합 적합도: {p.overallFit===null?"비교 자료 부족":`${p.overallFit.toFixed(1)} (내부 평가, 임상 효과 아님)`} · {slot==="cleanser"?"세안 후 당김: 비교 자료 부족":slot==="sunscreen"?(p.sunProtection?`SPF${p.sunProtection.spf} PA${p.sunProtection.pa}`:"SPF·PA 미확인"):`보습 지원: ${p.hydrationSupport===null?"미확인":p.hydrationSupport+"/10 (내부 평가)"}`}</p>
      <p className="text-xs">확인된 관련 성분: {p.ingredientSignals?.length?p.ingredientSignals.join(", "):"비교 자료 부족"} · 사용감 보정: {p.experienceFit===null?"적용 근거 없음":"검증된 집계 반영"}</p>
+     <FormulaFitDetails fit={p.formulaFit}/>
     </li>)}</ol>
     {rows.map(p=><article key={p.id} className="rounded-xl border p-3 space-y-1">
-     <p className="font-medium">{p.name} {p.volume}</p>
-     <p className="text-sm">{p.manufacturerPurpose} · 전성분 및 공식 사용법 확인</p>
+     <p className="font-medium">{p.name} {p.volume??"용량 미확인"}</p>
+     <p className="text-sm">{p.manufacturerPurpose} · {p.dailyReview?"현행 전성분 확인":"전성분 및 공식 사용법 확인"}</p>
+     <FormulaFitDetails fit={p.formulaFit}/>
+     {p.sunProtection&&<p className="text-sm">공식 표시 SPF{p.sunProtection.spf} PA{p.sunProtection.pa}</p>}
      {p.comparison==="description_matches_preference"&&slot!=="cleanser"&&<p className="text-sm font-medium">가벼운 제형 선호와 공식 설명이 일치해요.</p>}
-     <p className="text-sm">{p.directions}</p>
+     {p.directions?<p className="text-sm">{p.directions}</p>:<p className="text-xs">제품별 상세 사용법 미확인 · 제품 표시를 확인하세요.</p>}
      {p.cautionIngredients?.length>0&&<p className="text-sm">개인별 확인이 필요한 성분: {p.cautionIngredients.join(", ")} (실제 자극도는 미확인)</p>}
+     {p.dailyReview?.faceBasis==="verified_daily_category_inference"&&<p className="text-xs">성인 얼굴용 데일리 제품군으로 분류했으며 개별 사용 부위·사용감은 확인된 정보만 표시해요.</p>}
      {p.practicalReview?.roleBasis==="verified_formula_and_usage_inference"&&<p className="text-xs">기본관리 용도는 검수 전성분과 공식 사용법을 바탕으로 추정했어요.</p>}
      <p className="text-sm">{slot==="cleanser"?"세안 후 당김·세정력·자극 정도 미확인.":"실제 수분감·제형·자극 정도 미확인."} 좁은 부위에 소량 사용하고 이상 반응이 생기면 중단하세요.</p>
      <a className="underline text-sm" href={p.sourceUrl} target="_blank" rel="noreferrer">공식 제품 정보</a>

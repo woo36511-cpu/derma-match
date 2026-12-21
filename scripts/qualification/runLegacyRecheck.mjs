@@ -8,4 +8,4 @@ const [base,expansion,retail,sources,formulas,approvals,evidenceById,alternateEv
 const listings=qualificationListings(base,expansion,retail,sources),scopeCheck=createRequire(import.meta.url)(resolve(root,'src/utils/getAdultFacialScopeIssue.js'));
 // Native report identifies candidates but cannot pretend to exercise the React runtime.
 // The approval CI test performs that additional check, with full ID preservation.
-console.log(JSON.stringify(recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck}),null,2));
+console.log(JSON.stringify(recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck,allowDailyMinimum:true}),null,2));

@@ -79,11 +79,14 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
       (listing.sourceMarket && listing.sourceMarket !== 'KR') || !categories.has(listing.category))
     return stop('excluded',['out_of_scope_or_discontinued']);
   if (listing.id !== lookupId || listing.name !== f.name || listing.category !== f.category ||
-      !listing.volume || listing.volume !== f.volume || listing.officialUrl !== f.sourceUrl || !https(f.sourceUrl) ||
+      (Boolean(listing.volume)&&Boolean(f.volume)&&listing.volume !== f.volume) || listing.officialUrl !== f.sourceUrl || !https(f.sourceUrl) ||
       !Number.isFinite(Date.parse(f.checkedAt)) || !Array.isArray(f.ingredients) || !f.ingredients.length ||
       f.ingredients.some(x => typeof x !== 'string' || !x.trim())) return stop('hold',['formula_identity_mismatch']);
   const hash = fingerprint(f);
   base.formulaHash = hash;
+  // Volume is still required for a scored or experience-linked profile. An
+  // exact verified identity without a size may be reviewed by the daily route.
+  if(!listing.volume||!f.volume){const veto=qualificationEvidenceBlocker(e);return stop('hold',veto?[veto]:['strict_volume_unverified']);}
   const signals = Object.fromEntries(Object.entries(ingredientRules).map(([k,re]) => [k,f.ingredients.filter(x => re.test(bare(x)))]));
   const facts = {name:f.name,volume:f.volume,category:f.category,sourceUrl:f.sourceUrl,checkedAt:f.checkedAt,
     ingredientCount:f.ingredients.length,ingredients:f.ingredients,hydrationSignal:f.hydrationSignal ?? null,
