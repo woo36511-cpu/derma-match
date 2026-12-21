@@ -97,9 +97,9 @@ jobs:
           // Every previously active record is either retained byte-for-byte or archived as a verified safety hold.
           // No legacy ambiguity is upgraded into proof of an actual formula change.
           const changedActive=Object.entries(before).filter(([id,s])=>
-            Object.hasOwn(after,id)&&JSON.stringify(after[id])!==JSON.stringify(s)).map(([id,s])=>({id,before:s,after:after[id]}));
+            Object.hasOwn(after,id)&&JSON.stringify(after[id])!==JSON.stringify(s)).map(([id])=>id);
           if(changedActive.length) console.log(JSON.stringify({changedActive}));
-          for(const {id} of changedActive) throw new Error('Prior verified evidence changed: '+id);
+          for(const id of changedActive) throw new Error('Prior verified evidence changed: '+id);
           if(diagnostics.some(d=>!d.discontinued&&(d.changed.length||!d.reviewIdentityMatched||
             !(d.reviewStatus==="full_formula_or_identity_unconfirmed"||d.safetyReason)))) process.exitCode=1;
           for(const d of diagnostics){
