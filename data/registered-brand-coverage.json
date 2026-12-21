@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T23:52:50.593Z",
-  "baseCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+  "updatedAt": "2026-12-21T00:43:29.076Z",
+  "baseCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
   "queue": [
     {
       "key": "비오투름",
@@ -2391,13 +2391,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "코스노리",
+  "nextBrandKey": "코스메쉐프",
   "counts": {
     "queue": 477,
-    "brandsChecked": 372,
+    "brandsChecked": 373,
     "brandsFullyCovered": 33,
-    "newCandidates": 427,
-    "pendingPublication": 284
+    "newCandidates": 429,
+    "pendingPublication": 286
   },
   "brands": {
     "스콧해미쉬": {
@@ -80129,7 +80129,7 @@
         "CAREZONE",
         "케어존 플러스"
       ],
-      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "checkedAt": "2026-12-21T00:43:29.076Z",
       "status": "partial",
       "categories": {
         "cleanser": "LG 브랜드관과 올리브영 대조. 비타 젤과 CK 폼은 기존과 연결하고 330g/330mL 표기 차이를 보류. 필링젤은 세정 분류 근거 대기.",
@@ -80205,13 +80205,15 @@
           "checkedAt": "2026-12-20T23:52:50.593Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "conflicting_retail_snapshots",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_awaiting_production",
           "pr": 1158,
           "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
           "representativeImageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0020/A00000020022901ko.jpg?l=ko",
           "imageSource": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200229",
           "photoReviewStatus": "retailer_detail_image_pending_independent_review",
-          "corroborationUrl": null
+          "corroborationUrl": null,
+          "mainCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+          "mergedConfirmedAt": "2026-12-21T00:43:29.076Z"
         },
         {
           "id": "listed:08f9f129559d4223d1c9a46d",
@@ -80227,13 +80229,15 @@
           "checkedAt": "2026-12-20T23:52:50.593Z",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "out_of_stock_at_gs_shop_detail",
-          "registration": "pr_open_ci_pending",
+          "registration": "merged_awaiting_production",
           "pr": 1158,
           "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
           "representativeImageUrl": null,
           "imageSource": "https://m.gsshop.com/prd/prd.gs?prdid=1075931225",
           "photoReviewStatus": "representative_image_pending_independent_collection",
-          "corroborationUrl": "https://www.lgcaremall.com/product/detail/A50055189"
+          "corroborationUrl": "https://www.lgcaremall.com/product/detail/A50055189",
+          "mainCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+          "mergedConfirmedAt": "2026-12-21T00:43:29.076Z"
         }
       ],
       "newCandidates": 2
@@ -80351,18 +80355,154 @@
         }
       ],
       "newCandidates": 3
+    },
+    "코스노리": {
+      "brand": "코스노리",
+      "aliases": [
+        "COSNORI"
+      ],
+      "checkedAt": "2026-12-21T00:43:29.076Z",
+      "status": "partial",
+      "categories": {
+        "cleanser": "공식 스킨케어 전체 4페이지와 클렌징 1페이지 마지막까지 대조. 마이크로 액티브 클렌징 오일은 기존 listed ID와 일치하고, 클렌징 폼 150mL 1종을 누락으로 확인. 립앤아이·마스카라 리무버와 키트는 제외.",
+        "toner": "공식 페이셜 3페이지 마지막까지 대조. 히알루론 모이스처 토너·판테놀 베리어 토너와 기존 패드 ID가 현재 검색 카탈로그에 연결되어 별도 누락 없음.",
+        "serum": "공식 페이셜 3페이지 마지막까지 대조. 판테놀·비타민C·PDRN·프로폴리스·히알루론·화이트닝·레티날 PDRN 세럼/앰플은 기존 lookup ID와 일치.",
+        "moisturizer": "공식 페이셜 3페이지 마지막까지 대조. 피디알엔 리페어 에센셜 플루이드 120mL 1종을 누락으로 확인. 캡슐·레티날 PDRN·PDRN·판테놀·히알루론·화이트닝 크림 및 판테놀 에멀전은 기존 lookup ID와 일치."
+      },
+      "sources": [
+        {
+          "url": "https://www.cosnori.com/product/list.html?cate_no=89",
+          "scope": "공식 스킨케어 전체",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4,
+          "listed": 51,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosnori.com/category/%ED%8E%98%EC%9D%B4%EC%85%9C/91/",
+          "scope": "공식 페이셜",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listed": 39,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosnori.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/93/",
+          "scope": "공식 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 6,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.cosnori.com/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "lastPage": null,
+          "status": "unconfirmed_tool_access"
+        }
+      ],
+      "matchedExistingIds": [
+        "lookup:cosnori:156",
+        "lookup:cosnori:160",
+        "lookup:cosnori:161",
+        "lookup:cosnori:167",
+        "lookup:cosnori:168",
+        "lookup:cosnori:169",
+        "lookup:cosnori:171",
+        "lookup:cosnori:172",
+        "lookup:cosnori:339",
+        "lookup:cosnori:340",
+        "lookup:cosnori:431",
+        "lookup:cosnori:445",
+        "lookup:cosnori:446",
+        "lookup:cosnori:448",
+        "lookup:cosnori:449",
+        "lookup:cosnori:519",
+        "lookup:cosnori:520",
+        "lookup:cosnori:529",
+        "lookup:cosnori:566",
+        "lookup:cosnori:567",
+        "lookup:cosnori:569",
+        "listed:e1b7a04168e5bf1c686428b9"
+      ],
+      "excluded": [
+        "클렌징 듀오·트래블·판테놀 트리오 키트는 동일 본품 세트로 별도 제품 집계하지 않음.",
+        "마스크·아이패치·아이크림·속눈썹 세럼·립앤아이/마스카라 리무버·메이크업·선케어·국소 샷 제품은 이번 네 제품군 범위 밖."
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 원문은 공개 조회 도구에서 확인되지 않아 해당 범위만 미확인."
+      ],
+      "candidates": [
+        {
+          "id": "listed:bd2ef031a94051945279f3db",
+          "name": "코스노리 피디알엔 리페어 에센셜 플루이드",
+          "brand": "코스노리",
+          "brandAlias": "COSNORI",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "sourceProductId": "518",
+          "listingUrl": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=518",
+          "image": "https://www.cosnori.com/web/product/small/202606/32a5c43133365fda5c0f439d25f9f0ea.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T00:43:29.076Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out",
+          "registration": "pr_open_ci_pending",
+          "pr": 1160,
+          "head": "97433e493edccd464da6561d67abbb82764a7ce7",
+          "representativeImageUrl": "https://www.cosnori.com/web/product/small/202606/32a5c43133365fda5c0f439d25f9f0ea.jpg",
+          "imageSource": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=518",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        },
+        {
+          "id": "listed:a371c9e2b34dc35107af0a61",
+          "name": "코스노리 마이크로 액티브 클렌징 폼",
+          "brand": "코스노리",
+          "brandAlias": "COSNORI",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "152",
+          "listingUrl": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=152",
+          "image": "https://www.cosnori.com/web/product/small/202409/9e945d56ee749ede4538c35e91c029f5.jpg",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-21T00:43:29.076Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "sold_out",
+          "registration": "pr_open_ci_pending",
+          "pr": 1160,
+          "head": "97433e493edccd464da6561d67abbb82764a7ce7",
+          "representativeImageUrl": "https://www.cosnori.com/web/product/small/202409/9e945d56ee749ede4538c35e91c029f5.jpg",
+          "imageSource": "https://www.cosnori.com/product/detail.html?cate_no=89&display_group=1&product_no=152",
+          "photoReviewStatus": "official_detail_representative_image_handed_off_pending_independent_review"
+        }
+      ],
+      "newCandidates": 2
     }
   },
   "publication": {
     "checkedAt": "2026-12-20T12:43:32.802Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-20T23:52:50.593Z",
-      "reason": "kared_merge_after_selected_candidate_main_build_pending_and_current_slot_used",
+      "checkedAt": "2026-12-21T00:43:29.076Z",
+      "reason": "current_slot_used_and_minimum_six_hour_interval_not_reached",
       "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-      "latestMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
-      "mainWorkflowRunId": 50696570414,
-      "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z"
+      "readyState": "READY",
+      "latestMain": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+      "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
+      "requestCreated": false
     },
     "latestBrandCycleDeployment": {
       "request": {
@@ -80545,7 +80685,7 @@
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
     "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-    "aliasCheckedAt": "2026-12-20T23:52:50.593Z",
+    "aliasCheckedAt": "2026-12-21T00:43:29.076Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -80572,7 +80712,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+    "latestUnpublishedMain": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -81872,105 +82012,85 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-20T23:52:50.593Z",
-    "latestObservedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
+    "checkedAt": "2026-12-21T00:43:29.076Z",
+    "latestObservedMain": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
     "checkedBrands": [
-      "케어존",
-      "케이시크릿"
+      "코스노리"
     ],
     "recheckedBrands": [],
-    "newCandidates": 5,
+    "newCandidates": 2,
     "newCandidateProductLines": [
-      "케어존 리큐어 노르데나우 시카 토너",
-      "케어존 플러스 피케어 모공 수분 토너",
-      "서울 1988 레틴알 데일리 젤 클렌저",
-      "서울 1988 소나무 시카 클렌징 폼",
-      "서울 1988 나이아시카 리페어 크림"
+      "코스노리 피디알엔 리페어 에센셜 플루이드",
+      "코스노리 마이크로 액티브 클렌징 폼"
     ],
     "mainSearchRegistered": 2,
     "mainSearchRegisteredIds": [
-      "listed:c9450c3fb8af1d8c698bd220",
-      "listed:d757812f6734bdfd3c1bbf0e"
+      "listed:c9c67c4b51c6fea7777dc2c8",
+      "listed:08f9f129559d4223d1c9a46d"
     ],
-    "productionSearchVerified": 2,
-    "productionSearchVerifiedIds": [
-      "listed:a86557dc3aec24ddc7934def",
-      "listed:cb28c2b70f5b20334be2c564"
-    ],
-    "nextBrandKey": "코스노리",
+    "productionSearchVerified": 0,
+    "productionSearchVerifiedIds": [],
+    "nextBrandKey": "코스메쉐프",
     "blockedSources": [],
     "unconfirmedSources": [
-      "올리브영 카테고리 실제 마지막 페이지와 제조사 사이트맵 범위",
-      "공개 사이트맵 본문",
-      "국내 판매처 브랜드관 전 범위",
-      "공식 목록의 나머지 잠재 후보 상세와 버전"
+      "코스노리 공개 사이트맵 원문"
     ],
     "cumulativeProgress": {
       "queue": 477,
-      "brandsChecked": 372,
+      "brandsChecked": 373,
       "brandsFullyCovered": 33,
-      "newCandidates": 427,
-      "pendingPublication": 284,
+      "newCandidates": 429,
+      "pendingPublication": 286,
       "percent": 78
     },
     "searchPrs": [
       {
-        "pr": 1154,
-        "head": "12afa0f212529204298a042e08b227781ba5fb72",
-        "status": "merged_main_awaiting_production",
-        "mergeCommit": "ba083dcc869810930a07cebbe32cda1e97785fd0",
-        "workflowRunIds": [
-          50690949602,
-          50690949592,
-          50690949667,
-          50690949653
-        ],
-        "lookupIds": [
-          "listed:c9450c3fb8af1d8c698bd220",
-          "listed:d757812f6734bdfd3c1bbf0e"
-        ]
-      },
-      {
         "pr": 1158,
         "head": "0c9ca3a5a71ec5895078f18efa540fd4a38375e3",
-        "status": "open_ci_pending",
+        "status": "merged_main_awaiting_production",
+        "mergeCommit": "a7c9b49f6ac83f0dc6cad414f720372ad36c1d55",
+        "workflowRunIds": [
+          50697045122,
+          50697045056,
+          50697045044,
+          50697045058
+        ],
         "lookupIds": [
           "listed:c9c67c4b51c6fea7777dc2c8",
           "listed:08f9f129559d4223d1c9a46d"
-        ],
+        ]
+      },
+      {
+        "pr": 1160,
+        "head": "97433e493edccd464da6561d67abbb82764a7ce7",
+        "status": "open_ci_pending",
         "workflowRuns": [
-          50697045056,
-          50697045044,
-          50697045058,
-          50697045122
+          50702635078,
+          50702635421,
+          50702635117,
+          50702635079
+        ],
+        "lookupIds": [
+          "listed:bd2ef031a94051945279f3db",
+          "listed:a371c9e2b34dc35107af0a61"
         ]
       }
     ],
     "production": {
-      "checkedAt": "2026-12-20T23:52:50.593Z",
+      "checkedAt": "2026-12-21T00:43:29.076Z",
       "requestedAt": "2026-12-20T23:46:42.084Z",
-      "createdAt": "2026-12-20T23:46:42.084Z",
-      "readyAt": "2026-12-20T23:47:17.689Z",
       "target": "production",
       "sha": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
       "deploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "alias": "dearsince.vercel.app",
       "aliasDeploymentId": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
       "aliasCommit": "bf5d049b6a9e8e7a5071e1432532574d197a877a",
-      "previousAliasDeploymentId": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-      "previousReadySha": "d10052d1c2438e7a421d6f51e1abf10f102f5831",
       "readyState": "READY",
-      "slotStartedAt": "2026-12-20T19:15:00Z",
-      "mainWorkflowRunId": 50690070776,
-      "mainWorkflowConclusion": "success",
-      "latestObservedMain": "ba083dcc869810930a07cebbe32cda1e97785fd0",
-      "latestObservedMainWorkflowRunId": 50696570414,
-      "cutoffMainWorkflowStatus": "in_progress",
       "nextProductionEligibleAt": "2026-12-21T05:46:42.084Z",
-      "requestCreated": true,
-      "deploymentRequestedThisRound": true,
-      "status": "ready_alias_and_representative_ui_verified",
-      "productionSearchVerifiedThisRun": 2,
+      "requestCreated": false,
+      "deploymentRequestedThisRound": false,
+      "status": "ready_alias_previous_slot_minimum_interval_wait",
+      "productionSearchVerifiedThisRun": 0,
       "allProductsVerified": false
     }
   },
