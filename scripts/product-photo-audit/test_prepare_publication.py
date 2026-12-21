@@ -54,12 +54,13 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('browser_unverified',r['holds']['p'])
         self.assertNotIn('identity_changed',r['holds']['p'])
 
-    def test_added_advertising_text_or_missing_visual_evidence_blocks(self):
-        for a in ({**self.a,'advertisingTextFreeVerified':False},{**self.a,'advertisingTextFreeVerified':None},{**self.a,'advertisingTextEvidence':' ','visualEvidence':None}):
-            m,r=self.check(a=a)
-            self.assertNotIn('p',m)
-            self.assertIn('advertising_text_unverified_or_present',r['holds']['p'])
-        self.assertEqual(self.check()[1]['readyCount'],1)
+    def test_marketing_and_composition_are_not_gates_when_identifiable(self):
+        for a in ({**self.a,'advertisingTextFreeVerified':False},{**self.a,'advertisingTextFreeVerified':None},
+                  {**self.a,'singleProductVerified':False,'productIdentifiable':True}):
+            self.assertEqual(self.check(a=a)[1]['readyCount'],1)
+        for a in ({**self.a,'visualEvidence':None},{**self.a,'productIdentifiable':False},
+                  {**self.a,'singleProductVerified':False}):
+            self.assertEqual(self.check(a=a)[1]['readyCount'],0)
 
     def test_reuse_decoded_bytes_and_preview_browser(self):
         a={**self.a,'binaryHashVerified':False,'productionBrowserVerified':False,'previewBrowserVerified':True,'advertisingTextEvidence':None}
@@ -91,7 +92,7 @@ class PublicationTests(unittest.TestCase):
         c={**self.c,'sha256':None,'volumeEvidencePending':True}
         a={**self.a,'sha256':None,'directImageReviewed':True,'binaryHashVerified':False,'productionBrowserVerified':False,'browserEvidence':None}
         self.assertEqual(self.check(c=c,a=a)[1]['readyCount'],1)
-        for field in ('directImageReviewed','singleProductVerified','variantVerified','advertisingTextFreeVerified','visualEvidence'):
+        for field in ('directImageReviewed','singleProductVerified','variantVerified','visualEvidence'):
             self.assertEqual(self.check(c=c,a={**a,field:False})[1]['readyCount'],0)
         self.assertEqual(self.check(c=c,a={**a,'image':'https://example.com/wrong.jpg'})[1]['readyCount'],0)
         self.assertEqual(self.check(c=self.c,a={**a,'sha256':'b'*64})[1]['readyCount'],0)
@@ -134,3 +135,50 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn('p',check(sa={**original,'reuseProhibited':True})['ready'])
         self.assertNotIn('p',check(policy={'Brand':{'rightsStatus':'prior_permission_needed'}})['ready'])
         self.assertNotIn('p',check(extra=[{**source,'id':'unrelated','name':'Unrelated product'}])['ready'])
+
+    def test_two_user_checks_reported_separately_from_source_blocks(self):
+        _, report=self.check(a={**self.a,'rightsConfirmed':False,'reuseBasis':None,'rightsEvidence':None})
+        self.assertEqual(report['twoCheckPassCount'],1)
+        self.assertEqual(report['readyCount'],1)
+        self.assertTrue(all(report['twoChecks']['p']['checks'].values()))
+        _, report=self.check(a={**self.a,'reuseProhibited':True})
+        self.assertTrue(report['twoChecks']['p']['technicalPass'])
+        self.assertEqual(report['readyCount'],0)
+        self.assertIn('source_reuse_restricted',report['twoChecks']['p']['otherBlocks'])
+        _, report=self.check(a={**self.a,'advertisingTextFreeVerified':False})
+        self.assertTrue(report['twoChecks']['p']['technicalPass'])
+        _, report=self.check(a={**self.a,'productionBrowserVerified':False})
+        self.assertFalse(report['twoChecks']['p']['checks']['identifiable'])
+
+    def test_direct_external_catalog_review_without_permission_or_second_source_record(self):
+        page='https://catalog.example/product/1'
+        image='https://cdn.catalog.example/photo.jpg'
+        c={**self.c,'page':page,'image':image,'sha256':None}
+        a={**self.a,'status':'visual_verified','sourcePage':page,'sourceName':'Catalog',
+           'image':image,'sha256':None,'directImageReviewed':True,'rightsConfirmed':False,
+           'reuseBasis':None,'rightsEvidence':None,'binaryHashVerified':False,
+           'productionBrowserVerified':False,'browserEvidence':None}
+        cfg={'rightsStatus':'prior_permission_needed','page_hosts':['example.com']}
+        def report(a=a,c=c,cfg=cfg,policy=None,known=None):
+            return prepare([self.p],{}, {'p':c},{'p':a},policy or {'Brand':cfg},known_assets=known)[1]
+        r=report()
+        self.assertEqual(r['ready'],['p'])
+        self.assertEqual(r['reuseUnconfirmedReady'],['p'])
+        self.assertEqual(r['sourceRightsDisposition']['p'],'direct_external_source_reuse_unconfirmed')
+        for bad in ({'reuseProhibited':True},{'takedownRequested':True},{'directImageReviewed':False},
+                    {'sourcePage':'https://catalog.example/product/2'},
+                    {'sourceName':None},{'productIdentifiable':False}):
+            self.assertEqual(report(a={**a,**bad})['readyCount'],0)
+        self.assertEqual(report(cfg={**cfg,'image_hosts':['cdn.catalog.example']})['readyCount'],0)
+        self.assertEqual(report(cfg={'rightsStatus':'prior_permission_needed'})['readyCount'],0)
+        self.assertEqual(report(known={('url','cdn.catalog.example','/photo.jpg')})['readyCount'],0)
+        policy={'Brand':cfg,'__retailer_products__':{'p':{'page':page,'image_urls':[image],'reuseProhibited':True}}}
+        self.assertEqual(report(policy=policy)['readyCount'],0)
+
+    def test_prior_aesthetic_only_review_reused_but_not_scope_or_identity_rejection(self):
+        a={**self.a,'status':'visual_rejected','reviewDisposition':'alternate_photo','directImageReviewed':True,
+           'advertisingTextFreeVerified':False}
+        self.assertEqual(self.check(a=a)[1]['readyCount'],1)
+        self.assertEqual(self.check(a={**a,'reviewDisposition':'catalog_scope_review'})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'variantVerified':False})[1]['readyCount'],0)
+        self.assertEqual(self.check(a={**a,'productIdentifiable':False})[1]['readyCount'],0)

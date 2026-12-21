@@ -3,7 +3,7 @@ import argparse
 from collections import Counter
 from pathlib import Path
 from collect_photos import read,atomic,checkpoint_identity,allowed,host,page_key
-from prepare_publication import prepare, independently_permitted_source, restricted, scoped_restricted_assets, source_rights_disposition, SOURCE_BLOCKS
+from prepare_publication import identifiable, review_status_ok, prepare, independently_permitted_source, restricted, scoped_restricted_assets, source_rights_disposition, SOURCE_BLOCKS
 from audit_existing_photos import repair_needed
 
 def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
@@ -26,7 +26,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
     for k,a in approvals.items():
         p=by_id.get(k)
         if not p or a.get('directImageReviewed') is not True or a.get('identity')!=checkpoint_identity(p): continue
-        if a.get('status') not in ('approved','visual_verified') or not a.get('image') or not a.get('sourcePage'): continue
+        if not review_status_ok(a) or not a.get('image') or not a.get('sourcePage'): continue
         old=candidates.get(k,{})
         if old.get('identity') not in (None,a['identity']): continue
         if old.get('status')=='review_required':
@@ -47,8 +47,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             if source_rights_disposition(p,{},old,policy,known_assets) in SOURCE_BLOCKS and not independent: continue
             if restricted(a): continue
             if independent and old.get('sha256') and old.get('sha256')==a.get('sha256'): continue
-            if not (a.get('variantVerified') is True and a.get('singleProductVerified') is True
-                    and a.get('advertisingTextFreeVerified') is True
+            if not (a.get('variantVerified') is True and identifiable(a)
                     and isinstance(a.get('visualEvidence'),str) and a['visualEvidence'].strip()
                     and a.get('reviewedAt')): continue
         elif old.get('sha256') and a.get('sha256') and old['sha256']!=a['sha256']:
@@ -91,8 +90,6 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
             tasks.append('find_permitted_alternative_or_obtain_specific_permission')
         if any(x in reasons for x in ('visual_identity_unverified','variantVerified_missing','singleProductVerified_missing','visualEvidence_missing')):
             tasks.append('visually_check_exact_product_packaging')
-        if 'advertising_text_unverified_or_present' in reasons:
-            tasks.append('visually_check_no_added_advertising_text_or_find_replacement')
         if any(x in reasons for x in ('binaryHashVerified_missing','binary_identity_unverified','duplicate_image','invalid_image')):
             tasks.append('reconcile_verified_binary_and_image_identity')
         if 'browser_unverified' in reasons: tasks.append('verify_actual_browser_loading')
@@ -123,7 +120,7 @@ def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
         # Viewing the exact candidate once supplies the visual, ad-free and
         # browser-render evidence under the existing direct-review contract.
         next_action={
-            'review_image_once':'open_exact_image_once_and_record_identity_no_ads_or_reject',
+            'review_image_once':'open_exact_image_once_and_record_identity_and_identifiability_or_reject',
             'permitted_source_alternative':'find_independently_permitted_exact_product_source',
             'catalog_scope_review':'handoff_verified_packaging_scope_issue',
             'alternate_photo':'find_clean_same_product_representative_image',
