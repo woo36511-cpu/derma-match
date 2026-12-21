@@ -87,7 +87,7 @@ test("actual 1475 remains evidence-missing, synthetic face-use record can restor
 // absence of candidates is not a publication event. This artifact is read-only.
 test("current legacy basic restoration proposals pass runtime and experience identity before review",async()=>{
  const now=Date.now();
- const report=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now});
+ const report=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,allowDailyMinimum:true,now});
  const inputs={safety:{blocked:false},context:safe,routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
  const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
  const validated=[];
@@ -101,6 +101,7 @@ test("current legacy basic restoration proposals pass runtime and experience ide
   if(!active)continue;
   expect(active).toMatchObject({hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
   expect((await selectReviewedBasicCare({...options,confirmation:{...confirmation,sensitive:true}}))).toEqual([]);
+  for(const level of (record.scope.startsWith("general_adult_daily_formula_")?[5,8]:[]))expect((await selectReviewedBasicCare({...options,inputs:{...inputs,context:{...inputs.context,level,mainConcern:level===8?"oiliness":"none"}},confirmation:{...confirmation,dry:false}})).some(x=>x.id===existingId)).toBe(true);
   const reference=getRecheckExperienceProducts([{id:existingId}],[],{[existingId]:{status:"consistent"}}).find(x=>x.id===String(existingId));
   expect(reference?.experienceLookupId).toBe(lookupId);
   expect(fingerprint(reference.catalogFormula)).toBe(record.formulaHash);
