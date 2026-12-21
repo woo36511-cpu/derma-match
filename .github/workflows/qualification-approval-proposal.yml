@@ -141,8 +141,8 @@ jobs:
             echo 'main changed; retry on next run'
             exit 0
           fi
-          gh pr list --base main --state open --limit 1000 --json number,files > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json")"
+          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
+          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" strict "$RUNNER_TEMP/qualification-proposal.json")"
           if [[ -n "$blockers" ]]; then
             echo "Approval registry PR already open: $blockers"
             exit 0
@@ -166,8 +166,8 @@ jobs:
           gh pr create --base main --head "$branch" --title "Evidence-qualified recommendation approval proposal" --body "Append-only approval proposals from the current verified formula and reviewed evidence inputs. Verify all repository checks and evidence before merging; no automatic merge or deployment."
 
   propose-basic:
-    needs: plan
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.added == '0' && needs.plan.outputs.basic_added != '0'
+    needs: [plan, propose]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.basic_added != '0' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -189,8 +189,8 @@ jobs:
             echo 'main changed; retry on next run'
             exit 0
           fi
-          gh pr list --base main --state open --limit 1000 --json number,files > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json")"
+          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
+          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" basic "$RUNNER_TEMP/basic-care-proposal.json")"
           if [[ -n "$blockers" ]]; then
             echo "Approval registry PR already open: $blockers"
             exit 0
