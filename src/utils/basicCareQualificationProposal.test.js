@@ -42,8 +42,11 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  };
  const proposalArgs={registry,formulas,evidenceById:evidence,strictApprovals:approvals,categoryReviews:reviews,alternateEvidenceById:alternateEvidence,occupiedCheck,select,selectTarget,experienceCheck,now};
  const previous=await proposeBasicCareApprovals(proposalArgs);
- const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
- expect(result.added.slice(0,previous.added.length)).toEqual(previous.added);
+ const practicalResult=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true});
+ const experienceUnavailableCheck=async p=>{const used=getRecheckExperienceProducts([{id:p.id}],[],{[p.id]:{status:"consistent"}});return used.length===1&&!used[0].experienceLookupId&&!used[0].catalogFormula;};
+ const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
+ expect(result.added.slice(0,practicalResult.added.length)).toEqual(practicalResult.added);
+ console.log("DAILY_MINIMUM_CENSUS "+JSON.stringify({verified:Object.keys(formulas).length,previous:practicalResult.added.length,current:result.added.length,daily:result.dailyAudit,blocked:result.dailyReviewResults.reduce((a,r)=>{a[r.reason]=(a[r.reason]??0)+1;return a;},{})}));
  console.log("PRACTICAL_BASIC_CARE_BEFORE_AFTER "+JSON.stringify({verified:Object.keys(formulas).length,before:{added:previous.added.length,blocked:previous.blocked.length,needsEvidence:previous.needsEvidence.length},after:{added:result.added.length,blocked:result.blocked.length,needsEvidence:result.needsEvidence.length},practical:result.practicalAudit,approvalEffect:"proposal_only"}));
  expect(result.registry.records.slice(0,registry.records.length)).toEqual(registry.records);
  expect(JSON.stringify({registry,formulas,evidence,approvals,reviews,alternateEvidence})).toBe(before);
@@ -62,8 +65,9 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  const allAfter=[...after,...await selectTarget(result.registry.records,'balanced'),...await selectTarget(result.registry.records,'oily')];
  const bridged=qualificationListings(baseListings,expansion,retail,listedSources).products.filter(p=>p.id.startsWith('listed:')&&formulas[p.id]&&formulas[p.id].sourceUrl===p.officialUrl);
  expect(bridged.length).toBeGreaterThan(0);
- console.log('REALISTIC_BASIC_CARE_AUDIT '+JSON.stringify({listedVerifiedBridge:bridged.length,derivedCategoryReviews:Object.entries(formulas).filter(([id,f])=>reviewEvidence.deriveCategoryReview({id,formula:f,hash:createHash('sha256').update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest('hex'),evidence:evidence[id],now})).length,proposed:result.added.map(p=>({id:p.lookupId,scope:p.scope,bands:p.skinTargetReview?.bands??['dry']})),actualExistingDry:old.map(p=>p.id)}));
+ console.log('REALISTIC_BASIC_CARE_AUDIT '+JSON.stringify({listedVerifiedBridge:bridged.length,derivedCategoryReviews:Object.entries(formulas).filter(([id,f])=>reviewEvidence.deriveCategoryReview({id,formula:f,hash:createHash('sha256').update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest('hex'),evidence:evidence[id],now})).length,proposed:result.added.map(p=>({id:p.lookupId,scope:p.scope,bands:p.skinTargetReview?.bands??(Object.values(reviewEvidence.dailyScopeBySlot).includes(p.scope)?['dry','balanced','oily']:['dry'])})),actualExistingDry:old.map(p=>p.id)}));
  expect(old.every(p=>after.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
+ for(const p of result.added.filter(p=>Object.values(reviewEvidence.dailyScopeBySlot).includes(p.scope)))expect(allAfter.filter(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash).map(q=>q.formulaFit.band).sort()).toEqual(["balanced","dry","oily"]);
  for(const p of result.added){expect(allAfter.some(q=>q.id===p.lookupId&&q.formulaHash===p.formulaHash)).toBe(true);expect(p.sensitivitySafe).toBe(false);expect(p.hydrationLevel).toBeNull();}
  expect(await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:result.registry.records,fingerprint,now})).toEqual([]);
  // Report actual resolver-filtered candidates, not another name-based catalog estimate.
@@ -96,7 +100,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(new Set(comparisons.map(x=>x.id)).size).toBe(comparisons.length);
  expect(comparisons.map(x=>x.id).sort()).toEqual(after.map(x=>x.id).sort());
  for(const p of comparisons){
-  expect(await experienceCheck(p,formulas[p.id])).toBe(true);
+  expect(await experienceCheck(p,formulas[p.id])||Boolean(p.dailyReview&&await experienceUnavailableCheck(p))).toBe(true);
   expect(p.hydrationLevel).toBeNull();expect(p.texture).toBeNull();expect(p.sensitivitySafe).toBe(false);
   expect(p.comparison!=="description_matches_preference"||p.manufacturerFinish==="light").toBe(true);
  }

@@ -891,7 +891,18 @@ test('functional four-state full-catalog baseline comparison and AVCA identity l
   const b=before[i],z=after[i],id=b.lookupId;assert.equal(z.lookupId,id);
   const record=records[id],f=formulas[id],review=functional.classifyFunctional({id,hash:fingerprint(f),evidence:evidenceById[id],reviewRecord:record});
   const gap=functional.functionalGap(review,{isSun:f.category==='sunscreen'});
-  if(!gap&&!functional.additionalActiveReview(f.ingredients))assert.deepEqual(z,b,id);
+  // The historical baseline required a size even for an otherwise exact identity.
+  // The approved daily policy distinguishes a missing size from a conflicting size,
+  // but the strict/scored evaluator must still hold and emit no draft.
+  const listing=args.listings.products.find(p=>p.id===id);
+  const missingOnly=listing&&(!listing.volume||!f.volume)&&listing.id===id&&listing.name===f.name&&
+    listing.category===f.category&&listing.officialUrl===f.sourceUrl&&
+    /^https:\/\//.test(f.sourceUrl)&&Number.isFinite(Date.parse(f.checkedAt))&&
+    Array.isArray(f.ingredients)&&f.ingredients.length&&f.ingredients.every(x=>typeof x==='string'&&x.trim());
+  if(missingOnly&&b.status==='hold'&&b.gaps.length===1&&b.gaps[0]==='formula_identity_mismatch'&&!gap&&!functional.additionalActiveReview(f.ingredients)){
+    assert.deepEqual(z,{...b,formulaHash:fingerprint(f),gaps:['strict_volume_unverified']},id);
+    assert.equal(z.draft,undefined,id);
+  } else if(!gap&&!functional.additionalActiveReview(f.ingredients))assert.deepEqual(z,b,id);
   if(b.status==='existing_reviewed'||b.status==='excluded')assert.equal(z.status,b.status,id);
   if(gap&&z.status!=='existing_reviewed'&&z.status!=='excluded'&&z.formulaHash)assert.equal(z.status,'hold',id);
   if(b.status!==z.status||JSON.stringify(b.gaps)!==JSON.stringify(z.gaps))changes.push({id,before:b.status,after:z.status,beforeGaps:b.gaps,afterGaps:z.gaps});
