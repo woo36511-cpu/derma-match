@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:49:34.000Z",
-  "catalogCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+  "updatedAt": "2026-12-21T17:43:59.000Z",
+  "catalogCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
   "previousVerifiedFormulaRecords": 528,
   "lastCheckedLookupId": "listed:c5fbfbab9ee2b2819a452f7d",
   "nextLookupIds": [
@@ -48384,10 +48384,12 @@
       "market": "KR",
       "ingredientCount": 84,
       "reused": false,
-      "status": "verified_official_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "status": "verified_domestic_formula_published_main",
+      "publicationStatus": "merged",
       "publicationPr": 1183,
-      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "publicationMergeCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
+      "handedOffToRegisteredBrandAutomation": true
     },
     {
       "id": "listed:d048a50eb34a62e0632dab21",
@@ -48453,10 +48455,12 @@
       "market": "KR",
       "ingredientCount": 40,
       "reused": false,
-      "status": "verified_domestic_retailer_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "status": "verified_domestic_formula_published_main",
+      "publicationStatus": "merged",
       "publicationPr": 1183,
-      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "publicationMergeCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
+      "handedOffToRegisteredBrandAutomation": true
     },
     {
       "id": "listed:362e13595101911d2e2eb6e0",
@@ -48562,10 +48566,12 @@
       "market": "KR",
       "ingredientCount": 80,
       "reused": false,
-      "status": "verified_official_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "status": "verified_domestic_formula_published_main",
+      "publicationStatus": "merged",
       "publicationPr": 1183,
-      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "publicationMergeCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
+      "handedOffToRegisteredBrandAutomation": true
     },
     {
       "id": "listed:c5fbfbab9ee2b2819a452f7d",
@@ -48650,10 +48656,12 @@
       "market": "KR",
       "ingredientCount": 58,
       "reused": false,
-      "status": "verified_official_disclosure",
-      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "status": "verified_domestic_formula_published_main",
+      "publicationStatus": "merged",
       "publicationPr": 1183,
-      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "publicationMergeCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "counts": {
@@ -57225,6 +57233,46 @@
       "targetRetained": true,
       "repair": "코스노리 병합분을 유지하며 충돌을 해소하고 읽기 전용 재현의 시간 제한만 40분으로 조정. 검증 항목 유지.",
       "newHead": "7e7c4c201c62b095e5736242fc1265fc92ecd845"
+    },
+    "latestNatureRepublicReplay": {
+      "checkedAt": "2026-12-21T17:43:59.000Z",
+      "pr": 1183,
+      "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "testedMerge": "cfbd6ea4e94ddd575104f5234fb7bcd8be844122",
+      "runId": 50838703111,
+      "sourceRunId": 50826943019,
+      "before": 559,
+      "after": 294,
+      "reviewOnly": 268,
+      "previousRunId": 50814349181,
+      "previousHead": "a564024ecb3d19c547af2ca9cda6fbcb809533b8",
+      "previousSourceRunId": 50810064571,
+      "previousReviewOnly": 267,
+      "newReviewOnly": [
+        {
+          "id": "listed:d525733d04b3493172fc9b22",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-21T14:58:31.347Z",
+          "savedCheckedAt": "2026-12-21T10:56:00Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "declarationState": "absent",
+          "safetyReason": null
+        }
+      ],
+      "retainedTargetIds": [
+        "listed:26dcabf5db4dd8d196f5c1a5",
+        "listed:d048a50eb34a62e0632dab21",
+        "listed:362e13595101911d2e2eb6e0",
+        "listed:c5fbfbab9ee2b2819a452f7d"
+      ],
+      "mainCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
+      "mainPriorFormulaRecordsRetained": 555,
+      "nextAction": "구달 6241 공식 고시의 정확한 국내 원문과 자동 파서의 전문 인식 여부 재대조."
     }
   },
   "pendingPublication": null,
@@ -60505,6 +60553,25 @@
       "result": "merged_after_eight_fresh_successful_workflows_and_clear_publication_guard",
       "productionDeploymentRequested": false,
       "handedOffToRegisteredBrandAutomation": true
+    },
+    {
+      "pr": 1183,
+      "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "baseCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+      "verifiedLookupIds": [
+        "listed:26dcabf5db4dd8d196f5c1a5",
+        "listed:d048a50eb34a62e0632dab21",
+        "listed:362e13595101911d2e2eb6e0",
+        "listed:c5fbfbab9ee2b2819a452f7d"
+      ],
+      "status": "merged",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1183",
+      "productionDeploymentRequested": false,
+      "checkedAt": "2026-12-21T17:43:59.000Z",
+      "mergeCommit": "b854cebac50807500e26c0858bbe6c7e613c69ee",
+      "readOnlyReplayRunId": 50838703111,
+      "regressionRunId": 50838703038,
+      "handedOffToRegisteredBrandAutomation": true
     }
   ],
   "newSearchIntake": {
@@ -61198,22 +61265,7 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
-  "openFormulaPublications": [
-    {
-      "pr": 1183,
-      "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
-      "baseCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
-      "verifiedLookupIds": [
-        "listed:26dcabf5db4dd8d196f5c1a5",
-        "listed:d048a50eb34a62e0632dab21",
-        "listed:362e13595101911d2e2eb6e0",
-        "listed:c5fbfbab9ee2b2819a452f7d"
-      ],
-      "status": "open_waiting_full_ci_and_read_only_replay",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1183",
-      "productionDeploymentRequested": false
-    }
-  ],
+  "openFormulaPublications": [],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:07742a4c60b82a9ba67738f3",
@@ -61261,10 +61313,12 @@
         "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00079158",
         "https://missha.com/kr/m/skincare/product_detail?prdmCd=BO00079158"
       ],
-      "status": "waiting_search_registration_not_in_main",
+      "status": "search_merged_formula_conflict_recheck_pending",
       "searchPr": 1182,
       "checkedAt": "2026-12-21T15:49:34.000Z",
-      "catalogCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37"
+      "catalogCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+      "searchMergeCommit": "c2ae9de10f43c582bb1494c6e9af1625f4dbacd5",
+      "updatedAt": "2026-12-21T17:43:59.000Z"
     }
   }
 }
