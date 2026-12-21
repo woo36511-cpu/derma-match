@@ -48380,7 +48380,9 @@
       "ingredientCount": 84,
       "reused": false,
       "status": "verified_official_disclosure",
-      "publicationStatus": "pending_publication_replay"
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationPr": 1183,
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
     },
     {
       "id": "listed:d048a50eb34a62e0632dab21",
@@ -48447,7 +48449,9 @@
       "ingredientCount": 40,
       "reused": false,
       "status": "verified_domestic_retailer_disclosure",
-      "publicationStatus": "pending_publication_replay"
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationPr": 1183,
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
     },
     {
       "id": "listed:362e13595101911d2e2eb6e0",
@@ -48554,7 +48558,9 @@
       "ingredientCount": 80,
       "reused": false,
       "status": "verified_official_disclosure",
-      "publicationStatus": "pending_publication_replay"
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationPr": 1183,
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
     },
     {
       "id": "listed:c5fbfbab9ee2b2819a452f7d",
@@ -48640,7 +48646,9 @@
       "ingredientCount": 58,
       "reused": false,
       "status": "verified_official_disclosure",
-      "publicationStatus": "pending_publication_replay"
+      "publicationStatus": "open_waiting_full_ci_and_read_only_replay",
+      "publicationPr": 1183,
+      "publicationHead": "e5190d93a3327b2c4fea60b2f18f93be09db8408"
     }
   ],
   "counts": {
@@ -49527,6 +49535,20 @@
           }
         }
       }
+    },
+    "publication": {
+      "pr": 1183,
+      "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "baseCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+      "verifiedLookupIds": [
+        "listed:26dcabf5db4dd8d196f5c1a5",
+        "listed:d048a50eb34a62e0632dab21",
+        "listed:362e13595101911d2e2eb6e0",
+        "listed:c5fbfbab9ee2b2819a452f7d"
+      ],
+      "status": "open_waiting_full_ci_and_read_only_replay",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1183",
+      "productionDeploymentRequested": false
     }
   },
   "mergeCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
@@ -61161,7 +61183,22 @@
   "recommendationEligibilityModified": false,
   "productionDeploymentRequested": false,
   "countByCategoryStatus": "전체 검색 필터·별칭에 따른 최신 제품군별 수치 미재산정.",
-  "openFormulaPublications": [],
+  "openFormulaPublications": [
+    {
+      "pr": 1183,
+      "head": "e5190d93a3327b2c4fea60b2f18f93be09db8408",
+      "baseCommit": "5d17c18d4375017b8284cf8c3c27199ad776bb37",
+      "verifiedLookupIds": [
+        "listed:26dcabf5db4dd8d196f5c1a5",
+        "listed:d048a50eb34a62e0632dab21",
+        "listed:362e13595101911d2e2eb6e0",
+        "listed:c5fbfbab9ee2b2819a452f7d"
+      ],
+      "status": "open_waiting_full_ci_and_read_only_replay",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1183",
+      "productionDeploymentRequested": false
+    }
+  ],
   "nextBatchResearch": {
     "lookupIds": [
       "listed:eee545b9a66351e260ddbebf",
