@@ -32275,5 +32275,91 @@
       "10 actual export IDs investigated including previously known product references with new source or terms evidence. Six distinct direct original images visually inspected across five products. No new publication approval, no binary SHA, no production rendering verified. Do not confuse TIAM ready with new approval this run.",
       "No extra deploy or main write. PR 529 already merged; PR 470 remains evidence branch; PR 465 already merged. 6-hour and deploymentEnabled=false unchanged."
     ]
+  },
+  "photoImageSearchResearch20261222_1523": {
+    "checkedAt": "2026-12-22T15:23:55+09:00",
+    "main": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+    "sourceRun": 50981127681,
+    "checkpointSha": "e6a76a1b9cb1475c07f5055a41e43018e2592c6d",
+    "metrics": {
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "missingWithoutRegisteredSource": 3559,
+      "collectionEligibleRows": 1370,
+      "sourceGapBrands": 422,
+      "sourceDiscoveryPlanRows": 15,
+      "readyCount": 1,
+      "unreviewedCandidates": 318,
+      "pythonTests": 112,
+      "appTests": 30,
+      "mainPhotoMap": 598,
+      "checkpointRecords": 3821,
+      "checkpointReviewRequired": 397
+    },
+    "workflowDiagnosis": {
+      "correctedRun": 50981127681,
+      "collect": "success",
+      "persist": "success",
+      "previousFailureResolved": true,
+      "latestScheduledPhotoRun": 50946163469,
+      "schedule": "20 * * * *",
+      "workflowActive": true,
+      "publicationPerformed": false
+    },
+    "discoveryMethod": "Public image search; provider not confirmed as Google; exact original/gallery links reviewed where available. No direct Google scraping or access bypass.",
+    "records": {
+      "listed:5ce02b410f5d93fb20817ee6": {
+        "name": "리바이포유 히알프렙 수분결패드",
+        "status": "visual_verified_pending_publication_gate",
+        "sourcePage": "https://rebuyforyou.com/product/%ED%9E%88%EC%95%8C%ED%94%84%EB%A0%99%EC%88%98%EB%B6%84%EA%B2%B0%ED%8C%A8%EB%93%9C/1708/",
+        "sourceType": "official",
+        "image": "https://rebuyforyou.com/web/product/small/202609/02877eb408b7625c49e55d702ee0bed9.png",
+        "directImageReviewed": true,
+        "productIdentifiable": true,
+        "singleProductVerified": true,
+        "visualEvidence": "Gallery link 43 opened actual PNG: single blue Rbfy 3X Hyal Prep Gyul Pad jar, 60 pads 140ml, clear label, no model or added promotion; simpler than gallery link 44. Official product 1708 matches checkpoint name and capacity.",
+        "alternateImage": "https://rebuyforyou.com/web/product/extra/small/202608/1542056a2acde43af498b784acc49728.jpg",
+        "rightsStatus": "unverified",
+        "rightsConfirmed": false,
+        "termsUrl": "https://rebuyforyou.com/member/agreement.html",
+        "termsObserved": "Reader could not retrieve terms; footer copyright notice observed. Existing brand policy publicationAllowed false; not overridden.",
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "nextAction": "Reconcile exact current searchable ID and known source restrictions; use direct visual evidence for technical staging only if gate permits. Prefer simple gallery PNG; no duplicate original review."
+      },
+      "listed:26dcabf5db4dd8d196f5c1a5": {
+        "name": "네이처리퍼블릭 루트 베리어 리페어 세럼 50ml",
+        "status": "restricted_alternative",
+        "sourcePage": "https://www.ballagrio.com/products/naturerepublic-root-barrier-repair-serum",
+        "officialReference": "https://www.naturerepublic.com/goods/goods/view?no=15066",
+        "image": "https://www.ballagrio.com/cdn/shop/files/nature-republic-root-barrier-repair-serum-50ml-01.jpg?v=1782371730&width=720",
+        "directImageReviewed": false,
+        "visualEvidence": "Search preview shows matching label and pink dropper, original URL reader failed; product page matches name.",
+        "rightsStatus": "restricted",
+        "termsUrl": "https://www.ballagrio.com/policies/terms-of-service",
+        "termsObserved": "Section 2 prohibits copying or exploitation of any portion of service without express written permission.",
+        "publicationAllowed": false,
+        "nextAction": "Seek a different permitted original source; do not retry restricted retailer."
+      },
+      "listed:362e13595101911d2e2eb6e0": {
+        "name": "네이처리퍼블릭 루트 베리어 컴포트 크림 80g",
+        "status": "source_reference_only",
+        "sourcePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006331",
+        "officialReference": "https://www.naturerepublic.com/goods/goods/view?no=15350",
+        "directImageReviewed": false,
+        "publicationAllowed": false,
+        "reason": "Matched name and volume in public search; no exact independent original image confirmed. Previous official collector 403 retained; no bypass.",
+        "nextAction": "Search permitted independent asset by exact product name."
+      }
+    },
+    "limitations": [
+      "No new actual production rendering check; no new deployment or main changes.",
+      "Latest collection success and checkpoint persistence verified; throughput remains zero; not proof of publication."
+    ]
   }
 }
