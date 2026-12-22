@@ -1,0 +1,76 @@
+{
+  "kind": "supplemental_observations_only",
+  "baseSha": "f808bcbd780872eb2481000df8e3b3901a855629",
+  "checkedAt": "2026-12-22",
+  "sourceIdentity": "KR official domestic brand/importer product IDs and volumes from merged #1224, current formula entries unchanged from f808bcbd; hashes from #1224; no formula recollection",
+  "duplicateAudit": "main evidence and basic approvals plus PR search by exact IDs reviewed; full historical branch audit pending; not evaluator-ready or approved",
+  "records": [
+    {
+      "lookupId": "listed:5b6ec1f79a0bfefcede8c27c",
+      "formulaHash": "294ead8b06103451f6b01c6a6e5353c16fb437b403480652470d4b36dcbe1b5c",
+      "name": "클랍 A 클래식 리바이탈 세럼",
+      "volume": "30ml",
+      "observations": [
+        {
+          "field": "role",
+          "kind": "official_importer_claim",
+          "sourceUrl": "https://m.klappkorea.com/product/detail.html?cate_no=85&display_group=1&product_no=121",
+          "checkedAt": "2026-12-22",
+          "quote": "매끈하고 탄탄한 피부를 위한 비타민A 세럼",
+          "limit": "Claim only; no measured efficacy or dose."
+        },
+        {
+          "field": "targetConcern",
+          "kind": "official_importer_claim",
+          "sourceUrl": "https://m.klappkorea.com/product/detail.html?cate_no=85&display_group=1&product_no=121",
+          "checkedAt": "2026-12-22",
+          "quote": "탄력이 떨어질 때",
+          "limit": "Concern, not skin type."
+        }
+      ],
+      "review": "Existing verified retinyl palmitate; active-review routing must be verified, not a demonstrated adverse effect. Use directions and clinical tolerability unknown."
+    },
+    {
+      "lookupId": "listed:3367a49912f1ef037fc9fbf8",
+      "formulaHash": "1d4108d8e92e539184af083f738cc7eaf32e53d0f2dbe4024d959bead22b8f42",
+      "name": "클랍 A 클래식 크림",
+      "volume": "50ml",
+      "observations": [
+        {
+          "field": "role",
+          "kind": "official_importer_claim",
+          "sourceUrl": "https://m.klappkorea.com/product/detail.html?product_no=122",
+          "checkedAt": "2026-12-22",
+          "quote": "고농축 비타민A 리프팅 탄력크림",
+          "limit": "No concentration or effect verified."
+        },
+        {
+          "field": "targetConcern",
+          "kind": "official_importer_claim",
+          "sourceUrl": "https://www.klappkorea.com/product/new-%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%AC%EB%A6%BC-50ml/122/category/89/display/1/",
+          "checkedAt": "2026-12-22",
+          "quote": "탄력이 떨어질 때",
+          "limit": "Concern, not skin type."
+        }
+      ],
+      "review": "Existing verified retinyl palmitate. Do not use 100ml SKU 81 claims as current 50ml formula evidence. Directions and tolerability unknown."
+    },
+    {
+      "lookupId": "listed:b6f3ff402f3e43da014f3839",
+      "formulaHash": "e9f73fd9330d3d5074b0ee89e16c29bb236e789387633c7f605ecef7e9499bc6",
+      "name": "클라뷰 화이트 펄세이션 리바이탈라이징 펄 트리트먼트 토너",
+      "volume": "140ml",
+      "observations": [
+        {
+          "field": "functionalClaim",
+          "kind": "official_domestic_label",
+          "sourceUrl": "https://www.klavuu.com/product/detail.html?cate_no=438&display_group=1&product_no=889",
+          "checkedAt": "2026-12-22",
+          "quote": "미백, 주름개선",
+          "limit": "Label declaration only, not independent efficacy or safety proof."
+        }
+      ],
+      "review": "Verify functional declaration resolver; no measured hydration or texture data."
+    }
+  ]
+}
