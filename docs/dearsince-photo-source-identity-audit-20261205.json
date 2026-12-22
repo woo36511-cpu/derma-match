@@ -5640,5 +5640,90 @@
     "newDirectImageReviews": 1,
     "newTechnicalApprovals": 0,
     "newPublished": 0
+  },
+  "photoSourceFollowup20261222_1024": {
+    "checkedAt": "2026-12-22T10:24:50+09:00",
+    "mainSha": "4a2156b919471ff4932dc71e97a5975c3a363926",
+    "collection": {
+      "run": 50942113298,
+      "artifact": 17498797522,
+      "checkpointBlob": "4f081f239210a0f130b612a69d02092749bf4f6e",
+      "collect": "success",
+      "persist": "success",
+      "effectiveRows": 8948,
+      "missingImageReference": 4025,
+      "connectedReferenceCount": 4923,
+      "missingWithoutRegisteredSource": 3545,
+      "sourceGapBrands": 422,
+      "collectionEligibleRows": 1370,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "attempted": 0,
+      "candidateCount": 465,
+      "readyCount": 3,
+      "technicalHold": 153,
+      "pythonTestsPassed": 112,
+      "appTestsPassed": 30,
+      "laneCounts": {
+        "permitted_source_alternative": 328,
+        "existing_photo_preserved": 130,
+        "reconcile_identity": 2,
+        "catalog_scope_review": 2
+      }
+    },
+    "production": {
+      "deployment": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
+      "sha": "9ee3f424c0f60d838e2fcc03de3eb355a2abc6ea",
+      "readyAt": "2026-12-22T09:47:30.400+09:00",
+      "alias": "https://dearsince.vercel.app",
+      "readyState": "READY",
+      "photoMapCount": 595,
+      "mainPhotoMapCount": 595,
+      "somebymiMapped": true,
+      "brandAndProductNameFallbackPresentInDeployedCommit": true,
+      "actualRendering": "unverified: browser connector requires originating browser context; web open unavailable"
+    },
+    "records": {
+      "listed:5dda311e67c72749b87a7022": {
+        "name": "라로슈포제 멜라 B3 세럼 30ml",
+        "referencePage": "https://www.larocheposay.co.kr/product/view/4717.do",
+        "referenceRestriction": "https://www.larocheposay.co.kr/noDev/agreement.do 제22조: 공식몰 소유 지식재산의 사전승낙 없는 영리목적 이용 제한",
+        "sourcePage": "https://shoppinginkorea.com/products/la-roche-posay-mela-b3-serum-30ml",
+        "image": "https://shoppinginkorea.com/cdn/shop/files/A00000020392510ko.png?v=1780455121",
+        "visualEvidence": "Image search preview shows purple dropper bottle, MELA B3 label. Original image URL not accessible via web tool; file name contains same Olive Young goods number, possible copied asset; no hash comparison.",
+        "directImageRendered": false,
+        "sourceTerms": "https://shoppinginkorea.com/policies/terms-of-service",
+        "reuseBasis": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find verifiable original, nonrestricted exact asset; do not rehost potentially restricted copy."
+      },
+      "listed:59de7a1bdba489da646247c5": {
+        "name": "라로슈포제 순수비타민 C12 세럼 30ml",
+        "referencePage": "https://www.larocheposay.co.kr/product/view/4715.do",
+        "referenceRestriction": "https://www.larocheposay.co.kr/noDev/agreement.do 제22조; do not assume foreign brand CDN removes restriction",
+        "sourcePage": "https://www.laroche-posay.com.au/blog/what-is-an-active-ingredient-in-skincare.html",
+        "image": "https://www.laroche-posay.com.au/dw/image/v2/BFZM_PRD/on/demandware.static/-/Sites-larocheposay-master-catalog/default/dw514f4be9/product/LRP_0055/LRP_0055_1_new.jpg?q=70&sfrm=jpg&sw=1139",
+        "directImageRendered": true,
+        "visualEvidence": "Direct web image: orange dropper bottle, white cap, clearly reads PURE VITAMIN C12 SERUM and LA ROCHE-POSAY; clean white background. Domestic formulation/edition and source rights scope not independently resolved; no binary hash.",
+        "reuseBasis": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find exact domestic asset with clear applicable source scope, not another brand CDN copy."
+      },
+      "listed:f1f300a84a576156214b8c53": {
+        "name": "닥터지 레드 블레미쉬 클리어 히알 시카 수딩 세럼 50ml",
+        "referencePage": "https://www.dr-g.com/our-products/red-blemish-hyal-cica-soothing-serum",
+        "sourcePage": "https://www.sayweee.com/zht/product/Dr-G-RED-Blemish-Clear-Hyal-Cica-Soothing-Serum/2904871",
+        "image": "https://img08.weeecdn.net/item/image/233/739/E862D85D74E1DD6.jpeg%21c750x0_q80_t1.auto",
+        "directImageRendered": false,
+        "visualEvidence": "Search preview shows green dropper bottle labeled R.E.D BLEMISH HYAL-CICA Clear Hyal Cica Soothing Serum; original image not accessible via web tool. Merchant product page 50ml verified; exact domestic edition, CDN access and retail terms unverified.",
+        "reuseBasis": "unverified",
+        "publicationAllowed": false,
+        "nextAction": "Find accessible exact original image and relevant consumer-site terms; business-site terms not assumed to apply."
+      }
+    },
+    "newCandidatePaths": 3,
+    "newDirectImageReviews": 1,
+    "newTechnicalApprovals": 0,
+    "newPublished": 0
   }
 }
