@@ -32967,5 +32967,83 @@
         "productionBrowserVerified": false
       }
     ]
+  },
+  "photoImageSearchResearch20261222_2116": {
+    "checkedAt": "2026-12-22T21:16:11+09:00",
+    "mainObserved": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+    "collectionRun": 51042019799,
+    "latestScheduledCollectionRun": 51018641457,
+    "checkpointSha": "8f141e34bded301116bcefb124530c2e362e0545",
+    "metrics": {
+      "effectiveRows": 8980,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3574,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "candidateCount": 467,
+      "readyCount": 1,
+      "checkpointRecords": 3822,
+      "checkpointReviewRequired": 397,
+      "mainPhotoMap": 599,
+      "productionPhotoMap": 598,
+      "newResearch": 2,
+      "directImageViewed": 2,
+      "newReady": 0
+    },
+    "production": {
+      "deploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "commit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "state": "READY",
+      "actualRendering": "unverified: public web open failed; deployment metadata only"
+    },
+    "discoveryMethod": "Public image search; Google provider unconfirmed. Original URL visually opened; no binary hash or new automated scraping performed.",
+    "providerResearch": {
+      "google": "https://developers.google.com/custom-search/v1/overview",
+      "finding": "Custom Search JSON API closed to new customers; existing customers must migrate by 2027-01-01. Avoid new dependence on sunset endpoint.",
+      "alternative": "https://api-dashboard.search.brave.com/documentation/services/image-search",
+      "pricing": "https://brave.com/search/api/",
+      "note": "Brave returns source page and properties.url original; requires subscription token and image-enabled plan. No credential or purchase made. Candidate discovery only, not rights/identity approval. Existing no-new-source bottleneck remains; provider adapter not implemented or tested."
+    },
+    "records": [
+      {
+        "id": "listed:15dc143baae4fb531748cf33",
+        "name": "맥스클리닉 세라메딕스 캡슐 세럼",
+        "referencePage": "https://maxclinic.com/product/세라메딕스-캡슐-세럼-30ml/1712/",
+        "page": "https://buybeautykorea.com/products/maxclinic-ceramedix-capsule-serum-30ml",
+        "image": "https://buybeautykorea.com/cdn/shop/files/MAXCLINIC_Ceramedix_Capsule_Serum_30ml.webp?v=1761877547",
+        "directImageReviewed": true,
+        "visual": "원본 URL 직접 표시 확인. 투명 단독 스포이드 용기, CERAMEDIX CAPSULE SERUM, MAXCLINIC, CERAMIDE 2%, 30ml 라벨. 공식 상세 1712 및 판매처 제품명 일치. 인물/별도 광고 없음.",
+        "termsUrl": "https://buybeautykorea.com/pages/terms-of-service",
+        "restriction": "LICENSE AND SITE ACCESS: commercial reuse and automated extraction excluded; express written consent required. Do not collect or publish from this source.",
+        "status": "excluded_source",
+        "rightsConfirmed": false,
+        "reuseBasis": "unverified",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "nextAction": "다른 허용 출처의 동일 제품 단독 사진 조사. 현재 원본 반복 조사 금지."
+      },
+      {
+        "id": "listed:a15c56a618d505f91cf1630d",
+        "name": "맥스클리닉 세라메딕스 베리어 크림",
+        "referencePage": "https://maxclinic.com/product/detail.html?cate_no=200&display_group=1&product_no=1713",
+        "page": "https://m.maxclinic.com/product/%EC%84%B8%EB%9D%BC%EB%A9%94%EB%94%95%EC%8A%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/1713/",
+        "image": "https://ecimg.cafe24img.com/pg977b29344288025/maxclinic2024/web/product/big/20250911/1533fb184fd80ce0551b33efd9ec919f.jpg",
+        "directImageReviewed": true,
+        "visual": "원본 URL 직접 표시 확인. 회색 배경의 흰색 단독 튜브, MAXCLINIC CERAMEDIX BARRIER CREAM CERAMIDE 2%, 50ml 라벨. 동일 상품번호 1713 및 이름 일치. 원장 용량 50g/사진 50ml 차이는 사진 정책상 보류 이유가 아님. 인물/별도 광고 없음.",
+        "termsUrl": "https://www.maxclinic.com/member/mall_agreement.html",
+        "restriction": "제22조 제2항: 몰에 지식재산권 귀속된 정보의 사전 승낙 없는 영리목적 이용 제한. 공식 자산 참조용; 제한 원본 재호스팅 금지.",
+        "status": "excluded_source",
+        "rightsConfirmed": false,
+        "reuseBasis": "unverified",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "nextAction": "다른 허용 출처의 동일 제품 단독 사진 조사. 현재 원본 반복 조사 금지."
+      }
+    ]
   }
 }
