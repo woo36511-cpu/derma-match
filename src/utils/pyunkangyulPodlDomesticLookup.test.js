@@ -56,7 +56,8 @@ test.each(listings)("finds and restores the domestic search product $name", list
   const product = getRoutineLookupProduct(listing.id);
   expect(product).toMatchObject(listing);
   expect(exactRoutineLookupProducts(listing.name, listing.category)).toContain(product);
-  expect(searchRoutineProducts(listing.name, 20, false, [listing.category]).matches).toContain(product);
+  const query = listing.volume ? `${listing.name} ${listing.volume}` : listing.name;
+  expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(readOfficialFormula(null, product)).toEqual(verifiedFormulas[product.id] ?? null);
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
