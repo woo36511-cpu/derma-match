@@ -1289,15 +1289,22 @@
     },
     "klairs": {
       "name": "클레어스",
-      "checkedPages": 11,
-      "usefulPages": 11,
-      "emptyPages": [],
+      "checkedPages": 6,
+      "usefulPages": 0,
+      "emptyPages": [
+        "/",
+        "/product/list.html?cate_no=25",
+        "/product/list.html?cate_no=43",
+        "/product/list.html?cate_no=26",
+        "/product/list.html?cate_no=44",
+        "/product/list.html?cate_no=27"
+      ],
       "blockedPaths": [],
       "unavailablePaths": [],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 19,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "klavuu": {
       "name": "클라뷰",
@@ -2618,7 +2625,7 @@
     },
     "banobagi": {
       "name": "바노바기",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "usefulPages": 10,
       "fetchedListings": 23
     },
@@ -3022,7 +3029,7 @@
     },
     "imfrom": {
       "name": "아임프롬",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "usefulPages": 4,
       "fetchedListings": 29
     },
@@ -3286,7 +3293,7 @@
     },
     "onething": {
       "name": "원씽",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "usefulPages": 13,
       "fetchedListings": 26
     },
@@ -3322,7 +3329,7 @@
     },
     "physiogel": {
       "name": "피지오겔",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "usefulPages": 18,
       "fetchedListings": 34
     },
@@ -3538,7 +3545,7 @@
     },
     "vt": {
       "name": "브이티",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "usefulPages": 41,
       "fetchedListings": 78
     },
@@ -31933,7 +31940,7 @@
       "category": "moisturizer",
       "volume": "100ml",
       "officialUrl": "https://www.onething.kr/product/%EB%B3%91%ED%92%80-%EC%88%98%EB%94%A9-%ED%81%AC%EB%A6%BC-100ml/332/",
-      "image": "https://onething.kr/web/product/medium/202612/fb6a074f059ac0b12893194899128c3a.jpg"
+      "image": "https://www.onething.kr/web/product/medium/202612/fb6a074f059ac0b12893194899128c3a.jpg"
     },
     {
       "id": "lookup:onething:345",
@@ -31973,7 +31980,7 @@
       "category": "serum",
       "volume": "50ml",
       "officialUrl": "https://www.onething.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A0%88%ED%8B%B0%EB%82%A0-%EC%84%B8%EB%9F%BC-50ml/401/",
-      "image": "https://onething.kr/web/product/medium/202604/18c18ea2fcc5b05579e969f3a3634f9f.jpg"
+      "image": "https://www.onething.kr/web/product/medium/202604/18c18ea2fcc5b05579e969f3a3634f9f.jpg"
     },
     {
       "id": "lookup:onething:402",
@@ -31983,7 +31990,7 @@
       "category": "moisturizer",
       "volume": "55ml",
       "officialUrl": "https://www.onething.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A0%88%ED%8B%B0%EB%82%A0-%ED%81%AC%EB%A6%BC-55ml/402/",
-      "image": "https://onething.kr/web/product/medium/202605/da8ca80d857e4fbb511721f40cc8dc7f.png"
+      "image": "https://www.onething.kr/web/product/medium/202605/da8ca80d857e4fbb511721f40cc8dc7f.png"
     },
     {
       "id": "lookup:onething:404",
@@ -45311,7 +45318,7 @@
     "makeprem.com": 1798037555575
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "makeprem",
       "dermafirm",
@@ -45482,7 +45489,14 @@
       "bioderma",
       "realbarrier",
       "paparecipe",
-      "beautyofjoseon"
+      "beautyofjoseon",
+      "klairs",
+      "imfrom",
+      "banobagi",
+      "physiogel",
+      "onething",
+      "sidmool",
+      "vt"
     ]
   }
 }
