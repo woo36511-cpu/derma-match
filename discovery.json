@@ -1121,7 +1121,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 18,
+      "fetchedListings": 20,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -1433,20 +1433,8 @@
     },
     "manyo": {
       "name": "마녀공장",
-      "checkedPages": 0,
-      "usefulPages": 0,
-      "emptyPages": [],
-      "blockedPaths": [
-        "/goods/goods_search.php?page=1&pageNum=60",
-        "/goods/goods_search.php?page=2&pageNum=60",
-        "/goods/goods_search.php?page=3&pageNum=60",
-        "/goods/goods_search.php?page=4&pageNum=60"
-      ],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 0,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "mastina": {
       "name": "매스티나",
@@ -2279,15 +2267,8 @@
     },
     "torriden": {
       "name": "토리든",
-      "checkedPages": 4,
-      "usefulPages": 4,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 39,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "tyf": {
       "name": "땡큐파머",
@@ -2920,7 +2901,7 @@
       "name": "이니스프리",
       "checkedAt": "2026-12-23",
       "usefulPages": 5,
-      "fetchedListings": 18
+      "fetchedListings": 20
     },
     "inyoe": {
       "name": "인요에",
@@ -20807,6 +20788,15 @@
       "category": "serum",
       "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/104592",
       "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/10/45/92/13aba068-c4ee-4478-9203-676cbd51274a.jpg"
+    },
+    {
+      "id": "lookup:innisfree:104688",
+      "name": "이니스프리 그린티 판테놀 수분 젤 크림",
+      "brand": "이니스프리",
+      "brandAlias": "innisfree",
+      "category": "moisturizer",
+      "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/104688",
+      "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/10/46/88/6aa64ff5-6efb-42b1-b6b9-84b6a32e6c89.jpg"
     },
     {
       "id": "lookup:innisfree:104789",
@@ -45343,7 +45333,17 @@
       "drdifferent",
       "skinnlab",
       "kioskin",
-      "tocobo"
+      "tocobo",
+      "dermatory",
+      "manyo",
+      "torriden",
+      "innisfree",
+      "thera",
+      "blancdoux",
+      "etude",
+      "swanicoco",
+      "isntree",
+      "mediheal"
     ]
   }
 }
