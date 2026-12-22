@@ -5725,5 +5725,83 @@
     "newDirectImageReviews": 1,
     "newTechnicalApprovals": 0,
     "newPublished": 0
+  },
+  "photoSourceFollowup20261222_1123": {
+    "checkedAt": "2026-12-22T11:23:04+09:00",
+    "scope": "Search discovery only; previews are not direct original-image review or approval. Latest scheduled successful run; not a fresh live catalog export.",
+    "mainObserved": "0bba34a51038ef772b8d837dc163aba559caba4e",
+    "collectionRun": 50946163469,
+    "artifact": 17498534675,
+    "checkpointBlob": "61663327f669937b2e59fa4efdd637c7009511ab",
+    "collection": {
+      "effectiveRows": 8948,
+      "missingImageReference": 4025,
+      "missingWithoutRegisteredSource": 3545,
+      "attempted": 0,
+      "candidateCount": 465,
+      "readyCount": 3,
+      "sourceGapBrands": 422,
+      "collectionEligibleRows": 1370,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "permittedSourceAlternative": 328,
+      "existingPhotoPreserved": 130,
+      "pythonTestsPassed": 112,
+      "appTestsPassed": 30
+    },
+    "production": {
+      "deployment": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
+      "sha": "9ee3f424c0f60d838e2fcc03de3eb355a2abc6ea",
+      "state": "READY",
+      "actualRendering": "unverified"
+    },
+    "records": {
+      "listed:763a21beaec3787ee0406af3": {
+        "name": "이니스프리 레티놀 그린티 PDRN 앰플 25ml 기획",
+        "referencePage": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=131170000499&onlineProdSn=62227",
+        "sourceCandidates": [
+          {
+            "page": "https://my.innisfree.com/products/retinol-green-tea-pdrn-skinbooster-ampoule-25ml",
+            "image": "https://my.innisfree.com/cdn/shop/files/pdp_mig_3-131175032_retinol_green_tea_pdrn_skinbooster_ampoule_25ml_jpg.jpg?v=1766048343&width=990",
+            "restrictionPage": "https://my.innisfree.com/policies/terms-of-service",
+            "restriction": "Sections 3–4 limit content use to personal use and exclude republication and automated extraction.",
+            "status": "excluded_explicit_restriction"
+          },
+          {
+            "page": "https://myskinspot.co/products/innisfree-retinol-green-tea-pdrn-skin-booster-ampoule-25ml",
+            "image": "https://myskinspot.co/cdn/shop/files/ScreenShot2025-05-14at11.55.32.png?v=1747245398",
+            "terms": "https://myskinspot.co/policies/terms-of-service",
+            "status": "hold_original_loading_and_origin_unverified"
+          }
+        ],
+        "visualEvidence": "Search previews show clearly labeled cobalt-blue 25ml pump bottle, second with green box; original URL opens unsuccessful in web tool. No original decoding or hash verified.",
+        "publicationAllowed": false,
+        "nextAction": "Seek distinct licensed or otherwise usable source; do not reuse restricted source or its copies."
+      },
+      "listed:d8bc28423211263e7f9c25e8": {
+        "name": "닥터자르트 프리쥬비네이션 퍼밍 바쿠치올 세럼 50ml",
+        "referencePage": "https://www.drjart.co.kr/product/28258/127577/moisturisers/-",
+        "referenceRestriction": "https://www.drjart.co.kr/terms Article 23 restricts commercial reuse of mall-owned intellectual property.",
+        "sourceCandidates": [
+          {
+            "page": "https://www.sephora.co.uk/p/dr-jart-prejuvenation-firming-bakuchiol-serum",
+            "image": "https://asset.sephora.co.uk/img/prod/sku/738023/356568_media_swatch_23-08-25-08-45-47.jpg",
+            "status": "hold_origin_and_reuse_unverified"
+          },
+          {
+            "page": "https://www.docmorris.pt/pt/dr-jart-prejuvenation-firming-bakuchiol-serum-50-ml/p-790894",
+            "image": "https://statics.docmorris.pt/static/promofarma/prod/product_images/z/LXKTVW6G_es_ES_0.jpeg",
+            "restrictionPage": "https://www.docmorris.pt/pt/legal/terms",
+            "restriction": "Terms effective 2026-12-01 restrict content copying without prior written authorization.",
+            "status": "excluded_explicit_restriction"
+          }
+        ],
+        "visualEvidence": "Search previews show labeled purple 50ml bottle with white cap; second shows matching box. Source pages opened, original image rendering and hash not verified.",
+        "publicationAllowed": false,
+        "nextAction": "Find a distinct permitted asset; verify original rendering and source, not preview alone."
+      }
+    },
+    "newApprovals": 0
   }
 }
