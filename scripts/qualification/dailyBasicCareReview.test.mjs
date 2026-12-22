@@ -48,3 +48,14 @@ test('sunscreen daily minimum additionally requires exact reviewed SPF/PA, not a
  assert.deepEqual(record.dailyReview.sunProtection,sun.value);assert.equal(record.hydrationLevel,null);
  assert.equal(daily.buildRecord({...a,evidence:{...e,facts:{sunProtection:{...sun,value:{spf:'100',pa:'++++'}}}}}),null);
 });
+
+test('retinoyl hyaluronate exact aliases are referred for separate active review, not inferred adverse reactions',()=>{
+ for(const ingredient of ['소듐레티노일하이알루로네이트','Sodium Retinoyl Hyaluronate','소듐레티노일하이알루로네이트(50ppm)']){
+  const formula={...f,ingredients:['정제수',ingredient]};
+  assert.equal(daily.assess({...args,formula,hash:fingerprint(formula)}).reason,'active_or_ingredient_review');
+ }
+ for(const ingredient of ['소듐하이알루로네이트','Sodium Hyaluronate','다이포타슘글리시리제이트','징크글리시레티네이트']){
+  const formula={...f,ingredients:['정제수',ingredient]};
+  assert.ok(daily.buildRecord({...args,formula,hash:fingerprint(formula)}));
+ }
+});
