@@ -383,6 +383,54 @@ class Tests(unittest.TestCase):
         e={'identity':checkpoint_identity(p),'page':page,'image_urls':[image],'gtin':'8801234567893','sourceType':'retailer','accessAllowed':True,'accessEvidence':'https://shop.example/terms','identityEvidence':'https://brand.example/barcode','checkedAt':'2026-12-05','publicationAllowed':False}
         n={'@type':'Product','url':page,'brand':{'name':p['brand']},'gtin13':e['gtin'],'name':p['name']+' 50ml','image':image}
         return p,e,n
+    def test_reviewed_search_intake_is_exact_review_only_and_decodes(self):
+        p,e,n=self.retailer_fixture()
+        r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],
+           'status':'collection_source_reviewed','directImageReviewed':True,
+           'productIdentityMatched':True,'productIdentifiable':True,
+           'publicationAllowed':False,'reviewedCollectionSource':e}
+        original={}
+        result,ids=reuse_reviewed_search_sources([p],original,{'records':[r]})
+        self.assertEqual(ids,[p['id']])
+        self.assertEqual(original,{})
+        self.assertEqual(collection_source(p,result),e['page'])
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']: return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                if url!=e['image_urls'][0]: raise AssertionError('unexpected image')
+                return buf.getvalue(),'image/png',url
+        v=collect(p,result,Mock(),set(),set())
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed'])
+        self.assertFalse(v['visualProductVerified'])
+        for bad in ({'status':'candidate_source_review'},{'directImageReviewed':False},
+                    {'productIdentityMatched':False},{'publicationAllowed':True},{'binaryHashVerified':True},
+                    {'restriction':'commercial copying prohibited'},
+                    {'reviewedCollectionSource':{**e,'accessAllowed':False}},
+                    {'reviewedCollectionSource':{**e,'identity':{**e['identity'],'id':'listed:other'}}},
+                    {'reviewedCollectionSource':{**e,'image_urls':['https://cdn.example/wrong.png']}}):
+            self.assertEqual(reuse_reviewed_search_sources([p],{}, {'records':[{**r,**bad}]})[1],[])
+        blocked={**r,'id':'listed:other','status':'explicit_source_restriction'}
+        self.assertEqual(reuse_reviewed_search_sources([p],{}, {'records':[blocked,r]})[1],[])
+        different_query={**blocked,'image':r['image']+'?new=1','page':'https://other.example/other'}
+        self.assertEqual(reuse_reviewed_search_sources([p],{}, {'records':[different_query,r]})[1],[])
+        prior={'__retailer_products__':{p['id']:e}}
+        self.assertEqual(reuse_reviewed_search_sources([p],prior,{'records':[r]}),(prior,[]))
+
+    def test_search_preview_history_does_not_grant_access(self):
+        p,e,_=self.retailer_fixture()
+        r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],'status':'candidate_source_review'}
+        policy,ids=reuse_reviewed_search_sources([p],{}, {'records':[r]})
+        self.assertEqual(ids,[])
+        report=source_research_queue([p],{},policy,set(),{},[{}, {'records':[r]}])
+        self.assertEqual(report['total'],1)
+        row=report['rows'][0]
+        self.assertIn(e['page'],row['previousReferenceUrls'])
+        self.assertIn(e['image_urls'][0],row['previousReferenceUrls'])
+        self.assertFalse(row['collectionAuthorized'])
+        self.assertFalse(row['publicationAllowed'])
+
     def test_retailer_scope_and_official_priority(self):
         p,e,n=self.retailer_fixture()
         policy={'__retailer_products__':{p['id']:e}}
