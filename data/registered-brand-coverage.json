@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:46:20Z",
+  "updatedAt": "2026-12-22T12:47:31Z",
   "baseCommit": "a988fefb13a2daeef503e37fb037a559db59bc5c",
   "queue": [
     {
@@ -87024,51 +87024,32 @@
     "productionLedgerRowsMarked": 114,
     "productionDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
     "latestProductionRequest": {
-      "checkedAt": "2026-12-22T06:50:22Z",
-      "latestObservedMain": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f",
-      "eligibleMain": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
-      "mainWorkflowRunId": 50983521269,
+      "checkedAt": "2026-12-22T12:47:31Z",
+      "latestObservedMain": "a988fefb13a2daeef503e37fb037a559db59bc5c",
+      "eligibleMain": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+      "mainWorkflowRunId": 51048445834,
       "mainWorkflowConclusion": "success",
+      "latestMainWorkflowRunId": 51060457478,
+      "latestMainWorkflowStatus": "in_progress",
       "aliasDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
       "aliasCommit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
-      "readyState": "READY",
-      "requestedAt": "2026-12-22T06:47:18.180Z",
-      "readyAt": "2026-12-22T06:47:58.253Z",
-      "slotStartedAt": "2026-12-22T01:15:00Z",
-      "nextProductionEligibleAt": "2026-12-22T12:47:18.180Z",
+      "readyState": "INITIALIZING",
+      "lastRequestAt": "2026-12-22T06:47:18.180Z",
+      "slotStartedAt": "2026-12-22T07:15:00.000Z",
+      "currentSlotExistingRequests": 0,
+      "activeProductionRequests": 0,
+      "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
       "deploymentRequestedThisRound": true,
-      "status": "ready_alias_and_representative_ui_verified",
-      "productionSearchVerifiedIds": [
-        "listed:7731c78578ddfa83e32f0a1e",
-        "listed:4b1a6a657e698be2fa64c98a"
-      ],
-      "formulaDisplaySample": {
-        "lookupId": "listed:b821c9bdac02d74a1d2f7bc6",
-        "result": "35g 조회에서 국내 전성분 확인됨 및 루틴에 담기 표시"
-      },
-      "photoDisplaySamples": [
-        {
-          "id": "listed:0f9c27636c7182580504ca37",
-          "result": "더마팩토리 EGF 앰플 사진 원본 로딩, 자연 폭 1000"
-        },
-        {
-          "id": "listed:6ee9ce825d65b656530fa6",
-          "result": "벨플라워 세럼 사진 로딩, 자연 폭 500"
-        },
-        {
-          "id": "listed:aff11229bf1c9588151b51",
-          "result": "벨플라워 크림 사진 로딩, 자연 폭 500"
-        },
-        {
-          "id": "listed:8ba269da160e035c8b091079",
-          "result": "바닐라코 그린 본품 사진 로딩, 자연 폭 720"
-        },
-        {
-          "id": "listed:ccf042dab47cc72cc3ae0c20",
-          "result": "바닐라코 핑크 본품 사진 로딩, 자연 폭 720"
-        }
-      ],
-      "verificationScope": "신규 검색 2개 대표 표본 및 사진 5개 표본. 최신 main의 CI가 요청 당시 실행 중이라 이전 성공 커밋 선택."
+      "status": "production_request_accepted_verification_pending",
+      "productionSearchVerifiedIds": [],
+      "target": "production",
+      "sha": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+      "deploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
+      "requestedAt": "2026-12-22T12:47:31Z",
+      "createdAt": "2026-12-22T12:47:34.259Z",
+      "previousAliasDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "previousReadySha": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "requestCreated": true
     },
     "previousProductionRequest": {
       "checkedAt": "2026-12-22T00:48:00.000Z",
@@ -87094,7 +87075,7 @@
       },
       "verificationScope": "대표 표본 확인"
     },
-    "nextProductionEligibleAt": "2026-12-22T12:47:18.180Z",
+    "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
     "aliasCommit": "9ee3f424c0f60d838e2fcc03de3eb355a2abc6ea",
@@ -88729,7 +88710,7 @@
       "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
     },
     "latestObservedProductionGate": {
-      "checkedAt": "2026-12-22T12:46:20Z",
+      "checkedAt": "2026-12-22T12:47:31Z",
       "latestObservedMain": "a988fefb13a2daeef503e37fb037a559db59bc5c",
       "eligibleMain": "f0b76bf5a6a166911230b14f5d118d10684eebce",
       "mainWorkflowRunId": 51048445834,
@@ -88738,15 +88719,23 @@
       "latestMainWorkflowStatus": "in_progress",
       "aliasDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
       "aliasCommit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
-      "readyState": "READY",
+      "readyState": "INITIALIZING",
       "lastRequestAt": "2026-12-22T06:47:18.180Z",
       "slotStartedAt": "2026-12-22T07:15:00.000Z",
       "currentSlotExistingRequests": 0,
       "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-22T12:47:18.180Z",
-      "deploymentRequestedThisRound": false,
-      "status": "deferred_minimum_six_hour_interval",
-      "productionSearchVerifiedIds": []
+      "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
+      "deploymentRequestedThisRound": true,
+      "status": "production_request_accepted_verification_pending",
+      "productionSearchVerifiedIds": [],
+      "target": "production",
+      "sha": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+      "deploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
+      "requestedAt": "2026-12-22T12:47:31Z",
+      "createdAt": "2026-12-22T12:47:34.259Z",
+      "previousAliasDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "previousReadySha": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "requestCreated": true
     },
     "brandSearchEvidenceHandoffKeenoniks": {
       "checkedAt": "2026-12-21T14:49:58.518Z",
@@ -89977,7 +89966,7 @@
       }
     ],
     "production": {
-      "checkedAt": "2026-12-22T12:46:20Z",
+      "checkedAt": "2026-12-22T12:47:31Z",
       "latestObservedMain": "a988fefb13a2daeef503e37fb037a559db59bc5c",
       "eligibleMain": "f0b76bf5a6a166911230b14f5d118d10684eebce",
       "mainWorkflowRunId": 51048445834,
@@ -89986,15 +89975,23 @@
       "latestMainWorkflowStatus": "in_progress",
       "aliasDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
       "aliasCommit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
-      "readyState": "READY",
+      "readyState": "INITIALIZING",
       "lastRequestAt": "2026-12-22T06:47:18.180Z",
       "slotStartedAt": "2026-12-22T07:15:00.000Z",
       "currentSlotExistingRequests": 0,
       "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-22T12:47:18.180Z",
-      "deploymentRequestedThisRound": false,
-      "status": "deferred_minimum_six_hour_interval",
-      "productionSearchVerifiedIds": []
+      "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
+      "deploymentRequestedThisRound": true,
+      "status": "production_request_accepted_verification_pending",
+      "productionSearchVerifiedIds": [],
+      "target": "production",
+      "sha": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+      "deploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
+      "requestedAt": "2026-12-22T12:47:31Z",
+      "createdAt": "2026-12-22T12:47:34.259Z",
+      "previousAliasDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "previousReadySha": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "requestCreated": true
     },
     "previousBatch": {
       "checkedAt": "2026-12-22T10:48:43Z",
