@@ -40,6 +40,11 @@ jobs:
           # Pin the evidence branch snapshot; execute main’s tested implementation.
           git checkout --detach origin/main
           git checkout "$(cat "$GITHUB_OUTPUT" | sed -n 's/^base=//p')" -- scripts/product-photo-audit/policy.seed.json scripts/product-photo-audit/approved-thumbnail-evidence.json docs/dearsince-photo-audit-state.json
+          # Reuse the exact pinned research ledger; unreviewed searches remain history only.
+          photo_base="$(sed -n 's/^base=//p' "$GITHUB_OUTPUT")"
+          if git cat-file -e "$photo_base:docs/dearsince-google-image-research-20261222.json" 2>/dev/null; then
+            git checkout "$photo_base" -- docs/dearsince-google-image-research-20261222.json
+          fi
           # Preserve main's published attribution map when present.
           if ! test -f src/data/productPhotoSources.json; then echo '{}' > src/data/productPhotoSources.json; fi
           python - <<'PY'
