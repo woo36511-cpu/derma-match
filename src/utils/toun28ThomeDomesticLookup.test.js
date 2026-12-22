@@ -1,3 +1,4 @@
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
@@ -55,6 +56,6 @@ test.each(listings)("looks up $name by name and category without formula or reco
   expect(exactRoutineLookupProducts(query, listing.category)).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toEqual(verifiedFormulas[product.id] ?? null);
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });
