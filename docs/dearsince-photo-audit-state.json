@@ -31824,5 +31824,82 @@
       }
     },
     "notes": "No new photo approval or independent deployment. Previous healthy IDs excluded. Current 3 proposals are full collection dry-run results, not production publication. Existing merged #1191/#1192 remain unchanged."
+  },
+  "photoSourceGapResearch20261222_1221": {
+    "checkedAt": "2026-12-22T12:21:15+09:00",
+    "main": "404aeb278a885ab5d2fb3852b040624c0b3b67d7",
+    "sourceRun": 50959009377,
+    "checkpointPersistCommit": "844ff7778",
+    "metrics": {
+      "effectiveRows": 8959,
+      "missingImageReference": 4033,
+      "missingWithoutRegisteredSource": 3554,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "sourceDiscoveryPlanRows": 13,
+      "reusedReviewedCatalogSourceCount": 0,
+      "candidateCount": 465,
+      "readyCount": 0,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "pythonTests": 112,
+      "appTests": 30,
+      "mainPhotoMap": 598,
+      "productionPhotoMap": 595
+    },
+    "production": {
+      "deploymentId": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
+      "commit": "9ee3f424c0f60d838e2fcc03de3eb355a2abc6ea",
+      "state": "READY",
+      "mainNewMappingsNotInProduction": [
+        "listed:6ee9ce825d65b656530fa6",
+        "listed:aff11229bf1c9588151b51",
+        "listed:0f9c27636c7182580504ca37"
+      ],
+      "actualBrowserRendering": "unverified"
+    },
+    "records": {
+      "listed:51ef80eee99458ce6d2f59ff": {
+        "id": "listed:51ef80eee99458ce6d2f59ff",
+        "brand": "땡큐파머",
+        "name": "강화 교동쌀 맑음 젤 안에 크림 80ml",
+        "effectiveQueueRun": 50959009377,
+        "officialSku": "47",
+        "officialPage": "https://tyfmall.co.kr/product/%EA%B0%95%ED%99%94-%EA%B5%90%EB%8F%99%EC%8C%80-%EB%A7%91%EC%9D%8C-%EC%A0%A4-%EC%95%88%EC%97%90-%ED%81%AC%EB%A6%BC-80ml/47/",
+        "officialImage": "https://tyfmall.co.kr/web/product/small/202507/15c1d06a1a0ed1730393ec185aefef3a.jpg",
+        "officialVisualEvidence": "Direct image rendered: white jar, RICE PURE GEL AND CREAM, 80 ml, rice emblem and Korean brand label; added circular Hwahae award graphic. Product identifiable; official source is reference only due to terms.",
+        "rightsEvidence": {
+          "url": "https://tyfmall.co.kr/member/agreement.html",
+          "article": "23(1)-(2)",
+          "scope": "Commercial reuse of information owned by the mall requires prior consent."
+        },
+        "paths": [
+          {
+            "sourcePage": "https://skin-seoul.com/product/thank-you-farmer-ganghwa-gyodong-rice-clear-cream-in-gel-10ml/",
+            "image": "https://media.skin-seoul.com/100024039/thu_8413809611_2.webp",
+            "directImageReviewed": true,
+            "visualEvidence": "Direct original image displayed: same white jar, legible 80 ml Rice Pure Gel and Cream, rice emblem, similar lighting/angle to official reference, no added badge. Source page unavailable in public reader; image provenance and possible derived manufacturer asset not established; no approval.",
+            "disposition": "source_unverified",
+            "rightsStatus": "unverified"
+          },
+          {
+            "sourcePage": "https://thekshop.ca/products/thank-you-farmer-rice-pure-gel-and-cream",
+            "termsUrl": "https://thekshop.ca/policies/terms-of-service",
+            "observed": "Product page matches English name and 80 mL; service copying/reproduction/exploitation without express written permission restricted in section 2. Search thumbnail only; original not fetched.",
+            "disposition": "source_reuse_restricted"
+          }
+        ],
+        "technicalReview": "visual_reference_only",
+        "publicationAllowed": false,
+        "nextAction": "Find independently usable product image from another permitted source; do not repeat official restricted asset or inaccessible retailer page; do not treat different CDN as new rights."
+      }
+    },
+    "notes": [
+      "Two actual original images visually examined for one ID; no new hash or production browser receipt asserted.",
+      "Initial pilot evidence preserved; #529 already merged, #470 open. Existing main map includes three previously ready products; production commit does not yet include them. Do not recollect or publish twice.",
+      "No main write, no deployment, no changes to IDs/recommendation/schedule. Existing KAHI/GASH research record from 2026-12-21 reused; do not count it as new."
+    ]
   }
 }
