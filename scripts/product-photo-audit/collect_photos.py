@@ -402,6 +402,9 @@ def reviewed_title_source_product(p,cfg,url):
 def collection_source(p,policy):
     if photo_offer_product(p) is None: return None
     cfg=policy.get(p.get('brand')) or {}
+    if str(p['id']) in (policy.get('__reviewed_search_override__') or []):
+        alternate=independent_retailer_config(p,policy)
+        return alternate['page'] if alternate else None
     if cfg.get('collectionAccessDenied') is True:
         alternate=independent_retailer_config(p,policy)
         return alternate['page'] if alternate else None
@@ -421,7 +424,7 @@ def collection_source(p,policy):
     retailer=retailer_config(p,policy)
     return retailer['page'] if retailer else None
 
-def reuse_reviewed_search_sources(rows,policy,research_doc):
+def reuse_reviewed_search_sources(rows,policy,research_doc,allow_existing=False):
     """Import only explicitly reviewed exact search sources into the existing
     retailer collection gate. Search previews never authorize access or posting.
     Preserve existing policy routes and keep known restricted assets blocked.
@@ -453,15 +456,88 @@ def reuse_reviewed_search_sources(rows,policy,research_doc):
         if not all(r.get(k) is True for k in ('directImageReviewed','productIdentityMatched','productIdentifiable')) or r.get('publicationAllowed') is not False: continue
         p=current.get(str(r.get('id','')))
         e=r.get('reviewedCollectionSource')
-        if p is None or str(p['id']) in existing or collection_source(p,policy) or not isinstance(e,dict) or denied(e) or e.get('restriction'): continue
+        if p is None or not isinstance(e,dict) or denied(e) or e.get('restriction'): continue
+        if not allow_existing and (str(p['id']) in existing or collection_source(p,policy)): continue
         if e.get('page')!=r.get('page') or e.get('image_urls')!=[r.get('image')]: continue
         page,image=asset_key(r.get('page')),asset_key(r.get('image'))
         if not page or not image or page in blocked or image in blocked or str(r.get('sha256','')) in blocked_hashes: continue
         candidate={**policy,'__retailer_products__':{**existing,str(p['id']):e}}
-        if not retailer_config(p,candidate) or collection_source(p,candidate)!=e['page']: continue
+        if allow_existing:
+            candidate['__reviewed_search_override__']=[str(p['id'])]
+        if not independent_retailer_config(p,candidate) or collection_source(p,candidate)!=e['page']: continue
         choices.setdefault(str(p['id']),{})[(e['page'],r['image'])]=e
     accepted={pid:next(iter(options.values())) for pid,options in choices.items() if len(options)==1}
-    return ({**policy,'__retailer_products__':{**existing,**accepted}} if accepted else policy),sorted(accepted)
+    result={**policy,'__retailer_products__':{**existing,**accepted}} if accepted else policy
+    if allow_existing and accepted:
+        result={**result,'__reviewed_search_override__':sorted(accepted)}
+    return result,sorted(accepted)
+
+def alternative_attempt_key(url):
+    # Query variations cannot reset the budget for a previously examined asset.
+    return host(url)+urlsplit(url).path
+
+def reviewed_search_alternative_policy(rows,policy,research_doc,state,approvals):
+    """Build a separate review-only route. Do not replace existing collection
+    policy, a current approval, or the old candidate after a failed fetch."""
+    choices=[]
+    for p in rows:
+        key=str(p['id']); prev=state.get(key,{})
+        if prev.get('status') not in ('review_required','hold','retry') or prev.get('auditOnly'): continue
+        if prev.get('identity')!=checkpoint_identity(p) or prev.get('takedownRequested') or prev.get('reuseProhibited'): continue
+        approval=approvals.get(key,{})
+        # A new search result must not invalidate an already reviewed approval
+        # unless its original source was explicitly recorded as restricted.
+        if approval and approval.get('rightsStatus')!='prior_permission_needed_for_this_source': continue
+        choices.append(p)
+    alternate,ids=reuse_reviewed_search_sources(choices,policy,research_doc,allow_existing=True)
+    selected=[]
+    for p in choices:
+        key=str(p['id'])
+        if key not in ids: continue
+        prev=state[key]; cfg=independent_retailer_config(p,alternate)
+        if not cfg: continue
+        page=cfg['page']; image=cfg['image_urls'][0]
+        old_pages=[prev.get('attemptedSource'),prev.get('page')]
+        old_images=[prev.get('image')]
+        if approvals.get(key):
+            old_pages.append(approvals[key].get('sourcePage'))
+            old_images.append(approvals[key].get('image'))
+        old_pages += [v.get('source') for v in prev.get('attemptHistory',[]) if isinstance(v,dict)]
+        for v in prev.get('previousCandidates',[]):
+            if isinstance(v,dict):
+                old_pages.extend([v.get('page'),v.get('attemptedSource')]); old_images.append(v.get('image'))
+        try:
+            if alternative_attempt_key(page) in {alternative_attempt_key(u) for u in old_pages if u}: continue
+            if alternative_attempt_key(image) in {alternative_attempt_key(u) for u in old_images if u}: continue
+            # If an old origin was denied, don't use another route on that origin.
+            if prev.get('reason') in ('robots_disallowed','http_403','http_401','redirect_not_allowed','redirect_requires_explicit_review') or approvals.get(key,{}).get('rightsStatus')=='prior_permission_needed_for_this_source':
+                denied_hosts={host(u).lower().removeprefix('www.') for u in old_pages+old_images if u}
+                new_hosts={host(u).lower().removeprefix('www.') for u in (page,image)}
+                if any(h==d or h.endswith('.'+d) or d.endswith('.'+h) for h in new_hosts for d in denied_hosts): continue
+            attempt=prev.get('alternativeAttempts',{}).get(alternative_attempt_key(page),{})
+        except (ValueError,TypeError,AttributeError): continue
+        if attempt and (attempt.get('status')!='retry' or attempt.get('attempts',0)>=5 or attempt.get('nextRetry',0)>time.time()): continue
+        selected.append(key)
+    return alternate,sorted(selected)
+
+def record_alternative_attempt(previous,outcome,page):
+    # Preserve the original candidate, health, and approval evidence after failure.
+    # A successful independently collected replacement remains review_required.
+    log=dict(previous.get('alternativeAttempts',{}))
+    k=alternative_attempt_key(page)
+    attempt=outcome.get('attempts',0)
+    log[k]={'source':page,'status':outcome['status'],'reason':outcome.get('reason'),
+            'attempts':attempt,'nextRetry':outcome.get('nextRetry',0),
+            'image':outcome.get('image'),'sha256':outcome.get('sha256')}
+    total=previous.get('totalAttempts',previous.get('attempts',0))+1
+    if outcome['status']!='review_required':
+        return {**previous,'alternativeAttempts':log,'totalAttempts':total}
+    old={k:v for k,v in previous.items() if k not in ('alternativeAttempts','previousCandidates')}
+    result={**outcome,'alternativeAttempts':log,'totalAttempts':total,
+            'previousCandidates':[*previous.get('previousCandidates',[]),old]}
+    for key in ('photoHealth','photoVisualDefect','attemptHistory'):
+        if key in previous: result[key]=previous[key]
+    return result
 
 def reuse_reviewed_catalog_sources(rows,policy,sources):
     """Reuse verified per-product catalog source records for collection only.
@@ -687,7 +763,7 @@ def collect(p,policy,fetch,seen_urls,seen_hashes):
     url=collection_source(p,policy)
     if not url: raise Hold('official_source_needed_or_access_denied')
     retailer=None
-    if cfg.get('collectionAccessDenied') or not allowed(url,set(cfg.get('page_hosts',[]))):
+    if str(p['id']) in (policy.get('__reviewed_search_override__') or []) or cfg.get('collectionAccessDenied') or not allowed(url,set(cfg.get('page_hosts',[]))):
         retailer=independent_retailer_config(p,policy)
         if not retailer or url!=retailer['page']: raise Hold('retailer_source_not_approved')
         cfg=retailer
@@ -933,10 +1009,32 @@ def run_locked(args):
         if attempts>=5: return False
         if prev.get('status')=='hold' and not prev.get('auditOnly') and not reopened and not can_revisit(prev,policy): return False
         return prev.get('nextRetry',0)<=time.time()
-    queue=[p for p in rows if eligible(p)]
+    approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
+    alternate_policy,alternate_ids=reviewed_search_alternative_policy(effective_rows,policy,search_research,state,approvals) if not args.seed else (policy,[])
+    alternate_rows=[p for p in effective_rows if str(p['id']) in alternate_ids and (needs_repair(p) or not (str(p['id']) in cached_ids or photos.get(str(p['id'])) or p.get('image')))]
+    alternate_ids={str(p['id']) for p in alternate_rows}
+    queue=[p for p in rows if str(p['id']) not in alternate_ids and eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
     retries=[p for p in queue if state.get(str(p['id']),{}).get('attempts',0)]
     fetch=Fetcher(); count=0; outcomes=Counter(); source_outcomes=Counter(); first_attempts=0; reattempts=0
+    alternative_count=0
+    # All alternate attempts share the ordinary per-run limit and Fetcher.
+    # Include known restricted hashes even if they have never been selected.
+    blocked_hashes={str(r['sha256']) for r in search_research.get('records',[]) if isinstance(r,dict) and r.get('sha256') and (str(r.get('status','')).startswith('restricted') or r.get('status')=='explicit_source_restriction' or any(r.get(f) is True for f in ('reuseProhibited','collectionAccessDenied','takedownRequested')))} if isinstance(search_research,dict) else set()
+    for p in prioritized_queue(alternate_rows,[],needs_repair):
+        if count>=args.limit: break
+        k=str(p['id']); prev=state[k]; page=collection_source(p,alternate_policy)
+        attempts=prev.get('alternativeAttempts',{}).get(alternative_attempt_key(page),{}).get('attempts',0)+1
+        count+=1; alternative_count+=1; reattempts+=1
+        try:
+            v=collect(p,alternate_policy,fetch,seen_urls,seen_hashes|blocked_hashes)
+            seen_urls.add(v['image']); seen_hashes.add(v['sha256'])
+        except (Retry,Hold) as e: v=failure(attempts,e)
+        except (ValueError,TypeError,KeyError) as e: v={'status':'hold','reason':'invalid_record_or_metadata:'+type(e).__name__}
+        v.update(attempts=attempts,identity=checkpoint_identity(p),matcherRevision=MATCHER_REVISION,attemptedSource=page)
+        outcomes[v['status']]+=1
+        if v['status']=='review_required': source_outcomes[v.get('sourceType','official')]+=1
+        state[k]=record_alternative_attempt(prev,v,page); atomic(out/'state.json',state)
     for p in prioritized_queue(fresh,retries,needs_repair):
         k=str(p['id']); prev=state.get(k,{})
         if not eligible(p): continue
@@ -968,7 +1066,7 @@ def run_locked(args):
     approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
     _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled)
     publication_summary={'readyCount':publication['readyCount'],'candidateCount':publication['candidateCount'],'unreviewedCandidates':publication['unreviewedCandidates'],'reviewQueueCount':len(publication['reviewQueue']),'taskCounts':dict(Counter(task for row in publication['reviewQueue'] for task in row['tasks'])),'triage':publication['reviewTriage'],'sourceRightsCounts':publication['sourceRightsCounts'],'publicationPerformed':False}
-    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceResearchQueue':research_queue,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'reusedReviewedSearchSourceIds':reused_search_ids,'reusedReviewedSearchSourceCount':len(reused_search_ids),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and photo_offer_product(p) is None for p in (read(Path(args.effective)) if args.effective else [])),'catalogOfferReviewRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) and photo_offer_product(p) is not None for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceResearchQueue':research_queue,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'reusedReviewedSearchSourceIds':reused_search_ids,'reusedReviewedSearchSourceCount':len(reused_search_ids),'reviewedAlternativeReadyBeforeRun':len(alternate_rows),'reviewedAlternativeAttempts':alternative_count,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and photo_offer_product(p) is None for p in (read(Path(args.effective)) if args.effective else [])),'catalogOfferReviewRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) and photo_offer_product(p) is not None for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

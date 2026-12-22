@@ -418,6 +418,63 @@ class Tests(unittest.TestCase):
         prior={'__retailer_products__':{p['id']:e}}
         self.assertEqual(reuse_reviewed_search_sources([p],prior,{'records':[r]}),(prior,[]))
 
+
+    def test_reviewed_alternative_can_use_new_exact_route_without_overwriting_old_evidence(self):
+        p,e,n=self.retailer_fixture()
+        p={**p,'officialUrl':U}
+        e={**e,'identity':checkpoint_identity(p)}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],
+           'status':'collection_source_reviewed','directImageReviewed':True,
+           'productIdentityMatched':True,'productIdentifiable':True,
+           'publicationAllowed':False,'reviewedCollectionSource':e}
+        prev={'status':'review_required','page':U,'image':I,'sha256':'a'*64,
+              'identity':checkpoint_identity(p),'attempts':5,'attemptedSource':U}
+        old={p['id']:prev}
+        self.assertEqual(reuse_reviewed_search_sources([p],policy,{'records':[r]})[1],[])
+        alternate,ids=reviewed_search_alternative_policy([p],policy,{'records':[r]},old,{})
+        self.assertEqual(ids,[p['id']])
+        self.assertEqual(collection_source(p,policy),U)
+        self.assertEqual(collection_source(p,alternate),e['page'])
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']: return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                if url!=e['image_urls'][0]: raise AssertionError('unexpected source')
+                return buf.getvalue(),'image/png',url
+        v=collect(p,alternate,Mock(),{I},{'a'*64})
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed'])
+        failed=record_alternative_attempt(prev,{'status':'hold','reason':'http_403','attempts':1},e['page'])
+        self.assertEqual(failed['image'],I)
+        self.assertEqual(failed['sha256'],'a'*64)
+        self.assertEqual(failed['status'],'review_required')
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:failed},{})[1],[])
+        success=record_alternative_attempt(prev,{**v,'attempts':1},e['page'])
+        self.assertEqual(success['previousCandidates'][0]['image'],I)
+        self.assertEqual(success['image'],e['image_urls'][0])
+        self.assertFalse(success['rightsConfirmed'])
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:success},{})[1],[])
+
+    def test_reviewed_alternative_retains_safety_gates(self):
+        p,e,_=self.retailer_fixture()
+        p={**p,'officialUrl':U}
+        e={**e,'identity':checkpoint_identity(p)}
+        r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],
+           'status':'collection_source_reviewed','directImageReviewed':True,
+           'productIdentityMatched':True,'productIdentifiable':True,
+           'publicationAllowed':False,'reviewedCollectionSource':e}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        prev={'status':'review_required','page':U,'image':I,'sha256':'a'*64,
+              'identity':checkpoint_identity(p),'attempts':2,'attemptedSource':U}
+        for changes in ({'takedownRequested':True},{'reuseProhibited':True},{'identity':{**prev['identity'],'name':'different'}}):
+            self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:{**prev,**changes}}, {})[1],[])
+        for bad in ({'status':'candidate_source_review'},{'productIdentityMatched':False},{'restriction':'prohibited'}):
+            self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[{**r,**bad}]},{p['id']:prev},{})[1],[])
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},{p['id']:{'image':I,'status':'visual_verified'}})[1],[])
+        denied={**r,'status':'explicit_source_restriction'}
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r,denied]},{p['id']:prev},{})[1],[])
+
     def test_search_preview_history_does_not_grant_access(self):
         p,e,_=self.retailer_fixture()
         r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],'status':'candidate_source_review'}
