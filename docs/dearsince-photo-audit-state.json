@@ -32045,5 +32045,235 @@
     "notes": [
       "Three products visually matched; one TIAM candidate submitted for existing technical staging, exact KOY/Tocobo assets explicitly restricted. Two multipack catalog scope concerns separated. No new full staging result, binary SHA, production render, main write, extra deployment or automated host authorization."
     ]
+  },
+  "photoImageSearchResearch20261222_1421": {
+    "checkedAt": "2026-12-22T14:21:26+09:00",
+    "main": "d8323b7b888d46864edd35449b941739b69c11a4",
+    "sourceRun": 50978009468,
+    "artifactId": 17512594153,
+    "checkpointCommit": "7cc21c3b50308d45380d173dbfea30f73b2afc1f",
+    "checkpointSha": "63211de63cd34c7b110631f95670f20d89921109",
+    "metrics": {
+      "effectiveRows": 8964,
+      "missingImageReference": 4038,
+      "missingWithoutRegisteredSource": 3559,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "candidateCount": 467,
+      "twoCheckPassCount": 2,
+      "readyCount": 1,
+      "readyIds": [
+        "listed:492c8885daa4c9e26d883129"
+      ],
+      "mainPhotoMap": 598,
+      "productionPhotoMap": 595,
+      "pythonTests": 112,
+      "appTests": 30,
+      "existingPhotoAuditCheckedThisRun": 20,
+      "sourceResearchActions": {
+        "find_exact_product_source": 2267,
+        "find_independent_alternative_source": 292,
+        "clarify_product_offer_before_photo": 588,
+        "review_exact_catalog_reference": 1,
+        "identify_brand_and_product": 411
+      }
+    },
+    "production": {
+      "deploymentId": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
+      "commit": "9ee3f424c0f60d838e2fcc03de3eb355a2abc6ea",
+      "actualBrowserRendering": "unverified: connected browser requires originating context"
+    },
+    "workflowDiagnosis": {
+      "failedRun": 50972406597,
+      "failedJob": 157360758483,
+      "failedStep": "Export actual searchable products",
+      "failedTests": 6,
+      "reason": "Pilot branch workflow uses old prepare checkout that overwrites current main's ProductPhoto.jsx and photo scripts with stale branch implementation. Latest main workflow only overlays policy, approvals, and ledger. Latest main-based dispatch succeeded collect/persist, not proof that pilot push path is fixed.",
+      "mainWorkflowBlob": "9dd43307ccf70d34c5a91afac171d565940abdb1",
+      "pilotWorkflowBlob": "7c4a82217b1f280bbea5c7e19c0ae176e2923c42"
+    },
+    "discoveryMethod": "Available public image search, then original page/image links; actual search provider not confirmed as Google; no automated direct Google scraping.",
+    "records": {
+      "listed:ff0a20456ac872239a87512b": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "구달 청귤 비타C 27 잡티케어 앰플",
+        "volume": "16g",
+        "officialReference": "https://clubclio.co.kr/shop/goodsView/0000005076",
+        "status": "alternative_review",
+        "candidates": [
+          {
+            "page": "https://www.weee.com/en/product/goodal-Green-Tangerine-Vita-C-27-Dark-Spot-Care-Ampoule-16g/2206705",
+            "image": "https://img06.weeecdn.com/item/image/930/629/717677130E8EB683.jpeg",
+            "directImageReviewed": true,
+            "visualEvidence": "Single dark dropper with bright yellow label Green Tangerine VITA-C27 Dark Spot Care AMPOULE, goodal, pure vitamin C 27%; original image rendered.",
+            "rightsStatus": "restricted",
+            "terms": "https://www.weee.com/company/terms",
+            "reason": "Terms updated 2026-09-08 section 10 and user conduct prohibit commercial reuse and scraping absent permission."
+          },
+          {
+            "page": "https://www.glowpick.com/products/180063",
+            "image": "https://dn5hzapyfrpio.cloudfront.net/product/958/958177e0-144e-11f0-ad47-0fc559b27d62.jpeg",
+            "directImageReviewed": true,
+            "visualEvidence": "Single dark amber 16g dropper with gold label VITA-C 27%, GREEN TANGERINE VITA C 27 DARK SPOT CARE AMPOULE and goodal; clear label, no people or added advertising. Different package shape/label from Weee image; current official package/revision not resolved.",
+            "rightsStatus": "unverified",
+            "reason": "Glowpick specific terms unavailable; official source restricts its own assets, underlying source relationship and current packaging unresolved."
+          },
+          {
+            "page": "https://www.seoulcollection.com.au/collections/goodal",
+            "image": "https://www.seoulcollection.com.au/cdn/shop/files/2fca04df-2d59-4a4a-bf22-c01f08de48b4_4480x.jpg?v=1717811666",
+            "directImageReviewed": false,
+            "reason": "Search preview only; original URL reader failed."
+          }
+        ],
+        "nextAction": "Compare current product packaging using a permitted reference; seek unrestricted asset without repeating restricted paths."
+      },
+      "listed:b2edcaa1256d698ed2de1537": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "가쉬 더블 샷 프렙 패드",
+        "status": "restricted_reference",
+        "sourcePage": "https://gearbygash.com/product/%EB%8D%94%EB%B8%94-%EC%83%B7-%ED%94%84%EB%A0%99-%ED%8C%A8%EB%93%9C-10ea/407/category/80/display/1/",
+        "rightsStatus": "prior_permission_needed_for_mall_owned_works",
+        "terms": "https://gearbygash.com/member/join.html",
+        "reason": "New finding: article 22(2) available in member registration terms; previously agreement reader unavailable. Title/10ea matched; no original image obtained.",
+        "nextAction": "Independent permitted source only."
+      },
+      "listed:4dc2713a2e25652cf65732f2": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "가히 캐비 글로우 크림",
+        "status": "alternative_reference_only",
+        "sourcePages": [
+          "https://www.11st.co.kr/products/8289268249",
+          "https://item.gmarket.co.kr/Item?goodsCode=4415573710"
+        ],
+        "reason": "Search result titles match 50g, 11st detail reader unavailable, no standalone original verified. Search image https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/5a82/bce43b2537b06e9a0d16c171ec70ce94b84093a83e76806dc270cf1e567d.jpg shows ReFa device plus cream, not preferred; not opened as original. Existing KAHI official restriction retained.",
+        "nextAction": "Find standalone alternative; avoid repeated official restricted route."
+      },
+      "listed:69f8220d617d1eaaae991261": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "가히 캐비아 피디알엔 래디언스 세럼",
+        "status": "restricted_reference",
+        "sourcePage": "https://kahi.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%9E%98%EB%94%94%EC%96%B8%EC%8A%A4-%EC%84%B8%EB%9F%BC-30ml/416/category/64/display/1/",
+        "reason": "Detail title 30ml/SKU 416 newly resolved; existing official reuse restriction retained. Did not retrieve restricted image.",
+        "nextAction": "Independent permitted source."
+      },
+      "listed:aa714dc991862bd390c864dc": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "가히 율무 클렌징 브라이트너",
+        "status": "alternative_reference_only",
+        "sourcePage": "https://www.glowpick.com/products/193586/details",
+        "reason": "Alternative page names same 70g product. No original image verified; prior restricted KAHI SKU 420 not treated as new approval.",
+        "nextAction": "Review exact alternate image if accessible and restrictions permit."
+      },
+      "listed:855378aa147504d961195ae5": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "글로우 알로에 배리어 서포트 크림",
+        "status": "visual_match_source_restricted",
+        "sourcePage": "https://www.ebay.com/itm/267435629040",
+        "officialReference": "https://glowishere.co.kr/product/detail.html?product_no=88",
+        "image": "https://i.ebayimg.com/images/g/Y8MAAeSwP39o7K8n/s-l400.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Single white translucent cylindrical jar, glow and aloe barrier support moisturizer printed. No added ad or model; direct URL displayed. Official product title matches.",
+        "terms": "https://www.ebay.com/help/selling/selling-rules/selling-rules?id=4371",
+        "rightsStatus": "restricted_collection",
+        "reason": "eBay forbids gathering information for another site; no reuse grant established.",
+        "nextAction": "Find independent permitted photo."
+      },
+      "listed:fc3d28ffa25bbd5a7ef13c12": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "넛세린 민트 초코 클렌징 팩 폼 130g",
+        "status": "visual_match_source_restricted",
+        "sourcePage": "https://www.yesstyle.com/en/nutseline-mint-choco-cleansing-pack-foam-130g/info.html/pid.1137669679",
+        "catalogReference": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231806",
+        "image": "https://d1flfk77wl2xk4.cloudfront.net/Assets/nutseline-mint-choco-cleansing-pack-foam-130g/27/738/XXL_p0224673827.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Single mint blue tube, brown cap and nutseline MINT CHOCO CLEANSING PACK FOAM label. Direct image displayed, title and Korean listing match 130g.",
+        "terms": "https://www.yesstyle.com/en/terms-of-use/help/section.html/hsi.1038",
+        "rightsStatus": "restricted_commercial_reuse",
+        "reason": "Noncommercial access license; publishing or reproducing site content prohibited.",
+        "nextAction": "Seek a different permitted exact-product source."
+      },
+      "listed:ef4d968fe2e79594706c6f62": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "나인위시스 라이스 파우더 폴리쉬",
+        "status": "visual_match_source_restricted",
+        "sourcePage": "https://www.hwahae.com/en/products/db/1784836/reviews?topic_id=e41ab963-1a8a-4870-94c9-338a465c168f",
+        "officialReference": "https://9wishes.co.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%8C%8C%EC%9A%B0%EB%8D%94-%ED%8F%B4%EB%A6%AC%EC%89%AC/93/category/46/display/1/",
+        "image": "https://img.hwahae.co.kr/products/1784836/1784836_20220801000000.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Single white jar with 9wishes Rice Powder Polish 100ml printed; direct URL displayed, official title matches.",
+        "rightsStatus": "restricted_service_reuse",
+        "terms": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+        "reason": "Hwahae published service terms prohibit commercial reproduction or distribution without prior consent; exact independent asset ownership/current package not resolved.",
+        "nextAction": "No bypass or reuse of restricted service photo; find alternative."
+      },
+      "listed:64ac818ccf27123fcc59e56f": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "나노레시피 카밍 부스터 토너",
+        "status": "visual_match_source_restricted",
+        "sourcePage": "https://nanorecipe.com/products/%EC%B9%B4%EB%B0%8D-%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%86%A0%EB%84%88-100ml",
+        "image": "https://d1rwctubwy2xd9.cloudfront.net/images/images/1748564837701-758590907.jpg",
+        "directImageReviewed": true,
+        "visualEvidence": "Single grey translucent pump bottle, NANO RECIPE Calming booster Toner 100ml label, light background. Direct photo rendered and page title matches.",
+        "rightsStatus": "restricted_commercial_reuse",
+        "terms": "https://nanorecipe.com/member/agreement",
+        "reason": "Terms effective 2025-07-01, article 22 requires prior approval for commercial reuse of company works.",
+        "nextAction": "Independent permitted source; no repeat of restricted asset."
+      },
+      "listed:ca37de38fd3c9b1375f7030a": {
+        "publicationAllowed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "name": "나이팅게일 세파시카 크림",
+        "status": "reference_only",
+        "sourcePage": "https://m.nightingale.co.kr/product/detail.html?product_no=492",
+        "reason": "Official page identifies 50ml CEPA CICA Cream, sold out. Search and web page did not establish standalone original photo. No claim discontinued.",
+        "nextAction": "Search other permitted sources; no duplicate unverified reference."
+      }
+    },
+    "notes": [
+      "10 actual export IDs investigated including previously known product references with new source or terms evidence. Six distinct direct original images visually inspected across five products. No new publication approval, no binary SHA, no production rendering verified. Do not confuse TIAM ready with new approval this run.",
+      "No extra deploy or main write. PR 529 already merged; PR 470 remains evidence branch; PR 465 already merged. 6-hour and deploymentEnabled=false unchanged."
+    ]
   }
 }
