@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:45:35.000Z",
-  "baseCommit": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+  "updatedAt": "2026-12-22T20:47:26.000Z",
+  "baseCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,13 +2386,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "플로위",
+  "nextBrandKey": "피몽쉐",
   "counts": {
     "queue": 476,
-    "brandsChecked": 432,
+    "brandsChecked": 434,
     "brandsFullyCovered": 37,
-    "newCandidates": 608,
-    "pendingPublication": 390
+    "newCandidates": 613,
+    "pendingPublication": 391
   },
   "brands": {
     "스콧해미쉬": {
@@ -41623,6 +41623,14 @@
         "sourceUrl": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A016998&t_page=%ED%86%B5",
         "observed": "올리브영 공개 브랜드 페이지에서 30ml 클렌저 별도 국내 정규 판매를 직접 확인하지 못함. 기존 무신사 403 경로 재시도하지 않음.",
         "newCandidates": 0
+      },
+      "lastAlternativeCheck": {
+        "checkedAt": "2026-12-22T20:47:26.000Z",
+        "source": "https://minic.store/product/list.html?cate_no=60",
+        "status": "last_page_checked",
+        "lastPage": 1,
+        "observation": "공식 스킨케어 1페이지에 200ml 클렌저, 150ml 다른 클렌저, 30ml 단품 없음. 독립 공개 화해 검색 단서는 40ml 커버로션 기획 증정 30ml로 나타남; 단품 근거 없음. 기존 403 경로 재요청하지 않음.",
+        "secondarySource": "https://www.hwahae.co.kr/search?q=%EB%AF%B8%EB%8B%89&type=goods"
       }
     },
     "미샤": {
@@ -88763,11 +88771,13 @@
           "officialProductUrl": "https://www.i-beautyleader.com/shop/item.php?it_id=8800249800148",
           "stockStatus": "domestic_listing_purchase_button_observed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "pr": 1244,
           "prHead": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
           "representativeImageCandidateUrl": null,
-          "photoStatus": "pending_independent_photo_review"
+          "photoStatus": "pending_independent_photo_review",
+          "mergeCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
+          "workflowRunId": 51152658771
         }
       ],
       "unconfirmed": [
@@ -88839,11 +88849,13 @@
           "checkedAt": "2026-12-22T19:45:35.000Z",
           "stockStatus": "domestic_listing_purchase_button_observed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "pr": 1244,
           "prHead": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
           "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/4d/c2/40/4dc24017d6.jpg",
-          "photoStatus": "pending_independent_photo_review"
+          "photoStatus": "pending_independent_photo_review",
+          "mergeCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
+          "workflowRunId": 51152658771
         },
         {
           "id": "listed:13c736f9847dcc10fccc49a5",
@@ -88859,11 +88871,13 @@
           "checkedAt": "2026-12-22T19:45:35.000Z",
           "stockStatus": "domestic_listing_purchase_button_observed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "pr": 1244,
           "prHead": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
           "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/4d/c2/40/4dc2401806.jpg",
-          "photoStatus": "pending_independent_photo_review"
+          "photoStatus": "pending_independent_photo_review",
+          "mergeCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
+          "workflowRunId": 51152658771
         },
         {
           "id": "listed:6cb536cbcbfc2c34a2f041f3",
@@ -88879,15 +88893,331 @@
           "checkedAt": "2026-12-22T19:45:35.000Z",
           "stockStatus": "domestic_listing_purchase_button_observed",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "pr": 1244,
           "prHead": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
           "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/4d/c2/40/4dc2401736.jpg",
-          "photoStatus": "pending_independent_photo_review"
+          "photoStatus": "pending_independent_photo_review",
+          "mergeCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
+          "workflowRunId": 51152658771
         }
       ],
       "unconfirmed": [
         "공식몰·공개 사이트맵 및 올리브영 브랜드 상품 페이지 끝 미확인. 옥션 2 페이지 링크는 첫 상품 목록을 재표시해 전체 확인으로 처리하지 않음."
+      ]
+    },
+    "플로위": {
+      "brand": "플로위",
+      "aliases": [
+        "flowy"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-22T20:47:26.000Z",
+      "sources": [
+        {
+          "url": "https://www.flowy.co.kr/category/all/89/",
+          "scope": "공식 ALL",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/%EC%9C%A0%ED%98%95%EB%B3%84/117/",
+          "scope": "공식 유형별",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/%EB%9D%BC%EC%9D%B8%EB%B3%84/118/",
+          "scope": "공식 라인별",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/tonner-pad/125/",
+          "scope": "토너 패드",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/ampoule/91/",
+          "scope": "앰플",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/cream/92/",
+          "scope": "크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/pdrn-cell-%EC%9E%AC%EC%83%9D%ED%83%84%EB%A0%A5/109/",
+          "scope": "PDRN",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://www.flowy.co.kr/category/greenery-%EC%A7%84%EC%A0%95%EB%AF%B8%EB%B0%B1/108/",
+          "scope": "GREENERY",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://flowy.co.kr/sitemap.xml",
+          "scope": "사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_tool_unavailable"
+        },
+        {
+          "url": "https://www.kurly.com/goods/1001667805",
+          "scope": "컬리 그리너리 앰플 30ml 개별 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000252198",
+          "scope": "올리브영 기존 PDRN 30ml 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_checked"
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 전체 및 유형별에 얼굴 세안제 미발견.",
+        "toner": "그리너리 토너 패드 150ml / 80매 신규, 첫 단계 토너용 공식 상세 확인.",
+        "serum": "기존 PDRN 30ml 유지; 그리너리 30ml 및 각각 독립 가격·구매 상세가 있는 10g 미니 2종 신규.",
+        "moisturizer": "기존 PDRN 50ml 유지; 그리너리 50ml 신규. 기획 30ml 크림 듀오 등은 단품 근거 미확인."
+      },
+      "candidates": [
+        {
+          "id": "listed:f0d320197ddfcef586b7cee6",
+          "name": "플로위 그리너리 카밍 토너 패드",
+          "brand": "플로위",
+          "brandAlias": "flowy",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "162",
+          "listingUrl": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/162/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-22T20:47:26.000Z",
+          "officialProductUrl": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/162/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_single_item_price_and_order_controls_observed",
+          "registration": "open_ci_pending",
+          "pr": 1247,
+          "prHead": "42d05ea253aa105aac64fa6661846388e6ad3992",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20260213/3249071660bf3bf66733485dc9209376.jpg",
+          "photoStatus": "pending_independent_photo_review",
+          "sizeNote": "150ml / 80pads"
+        },
+        {
+          "id": "listed:1c018ea0abcc29a014de0233",
+          "name": "플로위 그리너리 카밍 앰플",
+          "brand": "플로위",
+          "brandAlias": "flowy",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "85",
+          "listingUrl": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C/85/category/1/display/3/?icid=MAIN.product_listmain_2",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-22T20:47:26.000Z",
+          "officialProductUrl": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C/85/category/1/display/3/?icid=MAIN.product_listmain_2",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_single_item_price_and_order_controls_observed",
+          "registration": "open_ci_pending",
+          "pr": 1247,
+          "prHead": "42d05ea253aa105aac64fa6661846388e6ad3992",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250626/ff43fa0268e8572f2ebc83d453447f3d.png",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:df805afc6b4097e389cdd187",
+          "name": "플로위 그리너리 워터 카밍 크림",
+          "brand": "플로위",
+          "brandAlias": "flowy",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "90",
+          "listingUrl": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-22T20:47:26.000Z",
+          "officialProductUrl": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_single_item_price_and_order_controls_observed",
+          "registration": "open_ci_pending",
+          "pr": 1247,
+          "prHead": "42d05ea253aa105aac64fa6661846388e6ad3992",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250626/c56026f9a3308b36254e9852fc8c8b80.png",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:ec4ddd939aba015646096488",
+          "name": "플로위 PDRN 트리플 코어 앰플 미니",
+          "brand": "플로위",
+          "brandAlias": "flowy",
+          "category": "serum",
+          "volume": "10g",
+          "sourceProductId": "136",
+          "listingUrl": "https://flowy.co.kr/product/pdrn-%ED%8A%B8%EB%A6%AC%ED%94%8C-%EC%BD%94%EC%96%B4-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/136/category/91/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-22T20:47:26.000Z",
+          "officialProductUrl": "https://flowy.co.kr/product/pdrn-%ED%8A%B8%EB%A6%AC%ED%94%8C-%EC%BD%94%EC%96%B4-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/136/category/91/display/1/",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_single_item_price_and_order_controls_observed",
+          "registration": "open_ci_pending",
+          "pr": 1247,
+          "prHead": "42d05ea253aa105aac64fa6661846388e6ad3992",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250917/51d6529747487ca9007e15da39a14aaf.png",
+          "photoStatus": "pending_independent_photo_review",
+          "sizeNote": "공식 고시 10g, 별도 단독 판매 페이지·가격. 증정품 및 추가구매 전용 SKU와 구분. 동일 국내 처방 여부 미확인."
+        },
+        {
+          "id": "listed:c6d54c9184a6c5e992bc982a",
+          "name": "플로위 그리너리 카밍 앰플 미니",
+          "brand": "플로위",
+          "brandAlias": "flowy",
+          "category": "serum",
+          "volume": "10g",
+          "sourceProductId": "88",
+          "listingUrl": "https://flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/88/category/91/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-22T20:47:26.000Z",
+          "officialProductUrl": "https://flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/88/category/91/display/1/",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_single_item_price_and_order_controls_observed",
+          "registration": "open_ci_pending",
+          "pr": 1247,
+          "prHead": "42d05ea253aa105aac64fa6661846388e6ad3992",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250521/b5bbe2549dce1b7c8bd58c8c9da8b722.jpg",
+          "photoStatus": "pending_independent_photo_review",
+          "sizeNote": "공식 고시 10g, 별도 단독 판매 페이지·가격. 증정품 및 추가구매 전용 SKU와 구분. 동일 국내 처방 여부 미확인."
+        }
+      ],
+      "unconfirmed": [
+        "공식 사이트맵 및 다른 국내 판매처 전수 범위 미확인. 공식몰 전상품 및 관련 유형/라인의 마지막 페이지는 확인.",
+        "화면 텍스트에 구매·품절 버튼이 함께 표시됨; 재고 확정이나 단종으로 해석하지 않음. 10g 원문을 10ml로 환산하지 않음."
+      ]
+    },
+    "플리프": {
+      "brand": "플리프",
+      "aliases": [
+        "fleef"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-22T20:47:26.000Z",
+      "sources": [
+        {
+          "url": "https://fleef.co.kr/product/list.html?cate_no=42",
+          "scope": "공식 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://fleef.co.kr/product/list.html?cate_no=43",
+          "scope": "공식 기초케어",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://fleef.co.kr/product/list.html?cate_no=45",
+          "scope": "공식 스팟케어 (표시상품 없음)",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://fleef.co.kr/category/%EC%8B%9C%EC%B9%B4-%EC%95%8C%EB%A1%9C%EC%97%90/46/",
+          "scope": "시카-알로에",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://fleef.co.kr/category/pdrn-%ED%8F%AC%EC%96%B4%EC%97%91%EC%8A%A4/47/",
+          "scope": "PDRN-포어엑스",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_visible_page_checked"
+        },
+        {
+          "url": "https://fleef.co.kr/sitemap.xml",
+          "scope": "사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "public_tool_unavailable"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003340",
+          "scope": "올리브영 브랜드관 베스트",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial_dynamic_list_not_rendered"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A003340",
+          "scope": "올리브영 모바일 브랜드관",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "partial_dynamic_list_not_rendered"
+        }
+      ],
+      "categories": {
+        "cleanser": "시카 젤폼 200ml, 포어엑스 팩클렌저 150ml 기존 ID.",
+        "toner": "시카 앰플토너 200ml 기존 ID.",
+        "serum": "공식 독립 앰플 없음; 앰플토너는 토너로 유지.",
+        "moisturizer": "시카 올인원 200ml, 수분크림 150ml, 포어엑스 올인원 200ml 기존 ID."
+      },
+      "candidates": [],
+      "unconfirmed": [
+        "올리브영 스팟 키트는 세트(패치+젤) 단서이며 독립 젤의 현행 판매 및 분류 미확인; 공식 스팟케어 현재 표시 0. 판매처 전체 동적 목록과 사이트맵 미확인."
       ]
     }
   },
@@ -89104,7 +89434,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+    "latestUnpublishedMain": "fe761b09eb273b3fecce729a6329f691ded98c06",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -91637,7 +91967,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+    "latestObservedMain": "fe761b09eb273b3fecce729a6329f691ded98c06",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -92302,23 +92632,25 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-22T19:45:35.000Z",
-      "latestObservedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+      "checkedAt": "2026-12-22T20:47:26.000Z",
+      "latestObservedMain": "fe761b09eb273b3fecce729a6329f691ded98c06",
       "aliasDeploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
       "aliasCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
       "readyState": "READY",
       "lastRequestAt": "2026-12-22T18:47:52.850Z",
       "slotStartedAt": "2026-12-22T19:15:00.000Z",
       "nextProductionEligibleAt": "2026-12-23T00:47:52.850Z",
+      "currentSlotExistingRequests": 0,
+      "activeProductionRequests": 0,
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
-      "reason": "직전 운영 요청과 6시간 간격 미충족. 프란츠·프레쥬와 프리메라 검색 변경은 다음 허용 시점에 CI 및 운영 이력 재확인.",
+      "reason": "직전 운영 요청 후 6시간 미경과. 최신 main #1244 검증 진행 중. CI 성공한 직전 main의 운영 선행 관계 및 검색 변경 확인.",
       "compareStatus": "ahead",
-      "mainAheadBy": 2,
-      "latestVerifiedMainCandidate": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
-      "mainWorkflowRunId": 51140007040,
+      "mainAheadBy": 3,
+      "latestVerifiedMainCandidate": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+      "mainWorkflowRunId": 51152223416,
       "mainWorkflowConclusion": "success",
-      "latestMainWorkflowRunId": 51152223416,
+      "latestMainWorkflowRunId": 51164791980,
       "latestMainWorkflowStatus": "in_progress",
       "productionSearchVerifiedIds": []
     },
@@ -92371,7 +92703,7 @@
       "checkedAt": "2026-12-22T19:45:35.000Z",
       "searchPr": 1244,
       "head": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
-      "status": "open_ci_pending",
+      "status": "merged_main_pending_production",
       "products": [
         {
           "id": "listed:05f47c6beac577ce8b091184",
@@ -92425,6 +92757,76 @@
           "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/4d/c2/40/4dc2401736.jpg",
           "photoStatus": "pending_independent_photo_review"
         }
+      ],
+      "mergeCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
+      "workflowRunId": 51152658771
+    },
+    "brandSearchEvidenceHandoffFlowy": {
+      "checkedAt": "2026-12-22T20:47:26.000Z",
+      "searchPr": 1247,
+      "head": "42d05ea253aa105aac64fa6661846388e6ad3992",
+      "status": "open_ci_pending",
+      "products": [
+        {
+          "id": "listed:f0d320197ddfcef586b7cee6",
+          "name": "플로위 그리너리 카밍 토너 패드",
+          "brand": "플로위",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "162",
+          "officialDetailUrl": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/162/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20260213/3249071660bf3bf66733485dc9209376.jpg",
+          "imageSource": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/162/category/1/display/2/?icid=MAIN.product_listmain_1",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:1c018ea0abcc29a014de0233",
+          "name": "플로위 그리너리 카밍 앰플",
+          "brand": "플로위",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "85",
+          "officialDetailUrl": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C/85/category/1/display/3/?icid=MAIN.product_listmain_2",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250626/ff43fa0268e8572f2ebc83d453447f3d.png",
+          "imageSource": "https://www.flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C/85/category/1/display/3/?icid=MAIN.product_listmain_2",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:df805afc6b4097e389cdd187",
+          "name": "플로위 그리너리 워터 카밍 크림",
+          "brand": "플로위",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "90",
+          "officialDetailUrl": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250626/c56026f9a3308b36254e9852fc8c8b80.png",
+          "imageSource": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:ec4ddd939aba015646096488",
+          "name": "플로위 PDRN 트리플 코어 앰플 미니",
+          "brand": "플로위",
+          "category": "serum",
+          "volume": "10g",
+          "sourceProductId": "136",
+          "officialDetailUrl": "https://flowy.co.kr/product/pdrn-%ED%8A%B8%EB%A6%AC%ED%94%8C-%EC%BD%94%EC%96%B4-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/136/category/91/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250917/51d6529747487ca9007e15da39a14aaf.png",
+          "imageSource": "https://flowy.co.kr/product/pdrn-%ED%8A%B8%EB%A6%AC%ED%94%8C-%EC%BD%94%EC%96%B4-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/136/category/91/display/1/",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:c6d54c9184a6c5e992bc982a",
+          "name": "플로위 그리너리 카밍 앰플 미니",
+          "brand": "플로위",
+          "category": "serum",
+          "volume": "10g",
+          "sourceProductId": "88",
+          "officialDetailUrl": "https://flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/88/category/91/display/1/",
+          "representativeImageCandidateUrl": "https://ecimg.cafe24img.com/pg575b70900034079/newwhy123/web/product/big/20250521/b5bbe2549dce1b7c8bd58c8c9da8b722.jpg",
+          "imageSource": "https://flowy.co.kr/product/%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C-%EB%AF%B8%EB%8B%88/88/category/91/display/1/",
+          "photoStatus": "pending_independent_photo_review"
+        }
       ]
     }
   },
@@ -92433,405 +92835,355 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-22T19:45:35.000Z",
-    "latestObservedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+    "checkedAt": "2026-12-22T20:47:26.000Z",
+    "latestObservedMain": "fe761b09eb273b3fecce729a6329f691ded98c06",
     "checkedBrands": [
-      "프리메이",
-      "플로디카"
+      "플로위",
+      "플리프"
     ],
-    "newCandidates": 4,
-    "verifiedDomesticCandidates": 4,
-    "mainSearchRegistered": 3,
+    "limitedBlockedBrandFollowUp": [
+      "미닉"
+    ],
+    "newCandidates": 5,
+    "verifiedDomesticCandidates": 5,
+    "mainSearchRegistered": 4,
     "mainSearchRegisteredIds": [
-      "listed:d6f295ffa5ce24f2e37cee9f",
-      "listed:048ed0992babfe0e057a14ea",
-      "listed:b8d775d74b3d0e24c7d4bc21"
+      "listed:05f47c6beac577ce8b091184",
+      "listed:877a95490e4df51caea5304f",
+      "listed:13c736f9847dcc10fccc49a5",
+      "listed:6cb536cbcbfc2c34a2f041f3"
     ],
     "productionSearchVerified": 0,
     "productionSearchVerifiedIds": [],
-    "nextBrandKey": "플로위",
+    "nextBrandKey": "피몽쉐",
     "cumulativeProgress": {
       "queue": 476,
-      "brandsChecked": 432,
+      "brandsChecked": 434,
       "brandsFullyCovered": 37,
-      "newCandidates": 608,
-      "pendingPublication": 390
+      "newCandidates": 613,
+      "pendingPublication": 391
     },
     "blockedSources": [
-      "프리메이 공식 사이트맵·토너 100ml 현재 상세 및 플로디카 공식몰·판매처 전체 범위 미확인."
+      "플로위·플리프 사이트맵, 플로위 추가 국내 판매처·플리프 올리브영 동적 상품 목록 전체 미확인.",
+      "미닉 30ml 독립 단품 판매 근거 여전히 미확인."
     ],
     "searchPrs": [
       {
-        "pr": 1242,
-        "head": "a859bde4926553c2a8fbb530a26a0477510d7d26",
-        "mergeCommit": "170ed141a40b11b2f4518a31493e304ac1d6932d",
-        "status": "merged_main_pending_production",
-        "workflowRunId": 51140644280
-      },
-      {
         "pr": 1244,
         "head": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
+        "mergeCommit": "fe761b09eb273b3fecce729a6329f691ded98c06",
+        "status": "merged_main_pending_production",
+        "workflowRunId": 51152658771,
+        "publicationGuard": [
+          {
+            "status": "in_progress",
+            "total": 3,
+            "publicationRuns": 0
+          },
+          {
+            "status": "queued",
+            "total": 5,
+            "publicationRuns": 0
+          },
+          {
+            "status": "waiting",
+            "total": 0,
+            "publicationRuns": 0
+          },
+          {
+            "status": "requested",
+            "total": 0,
+            "publicationRuns": 0
+          },
+          {
+            "status": "pending",
+            "total": 0,
+            "publicationRuns": 0
+          }
+        ]
+      },
+      {
+        "pr": 1247,
+        "head": "42d05ea253aa105aac64fa6661846388e6ad3992",
         "status": "open_ci_pending",
-        "workflowRunId": 51152658771
+        "workflowRunId": 51165613950
       }
     ],
     "production": {
-      "checkedAt": "2026-12-22T19:45:35.000Z",
-      "latestObservedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+      "checkedAt": "2026-12-22T20:47:26.000Z",
+      "latestObservedMain": "fe761b09eb273b3fecce729a6329f691ded98c06",
       "aliasDeploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
       "aliasCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
       "readyState": "READY",
       "lastRequestAt": "2026-12-22T18:47:52.850Z",
       "slotStartedAt": "2026-12-22T19:15:00.000Z",
       "nextProductionEligibleAt": "2026-12-23T00:47:52.850Z",
+      "currentSlotExistingRequests": 0,
+      "activeProductionRequests": 0,
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
-      "reason": "직전 운영 요청과 6시간 간격 미충족. 프란츠·프레쥬와 프리메라 검색 변경은 다음 허용 시점에 CI 및 운영 이력 재확인.",
+      "reason": "직전 운영 요청 후 6시간 미경과. 최신 main #1244 검증 진행 중. CI 성공한 직전 main의 운영 선행 관계 및 검색 변경 확인.",
       "compareStatus": "ahead",
-      "mainAheadBy": 2,
-      "latestVerifiedMainCandidate": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
-      "mainWorkflowRunId": 51140007040,
+      "mainAheadBy": 3,
+      "latestVerifiedMainCandidate": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+      "mainWorkflowRunId": 51152223416,
       "mainWorkflowConclusion": "success",
-      "latestMainWorkflowRunId": 51152223416,
+      "latestMainWorkflowRunId": 51164791980,
       "latestMainWorkflowStatus": "in_progress",
       "productionSearchVerifiedIds": []
     },
     "previousBatch": {
-      "checkedAt": "2026-12-22T18:51:11.000Z",
-      "latestObservedMain": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
+      "checkedAt": "2026-12-22T19:45:35.000Z",
+      "latestObservedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
       "checkedBrands": [
-        "프롬리에",
-        "프리메라"
+        "프리메이",
+        "플로디카"
       ],
-      "newCandidates": 3,
-      "verifiedDomesticCandidates": 3,
-      "mainSearchRegistered": 10,
+      "newCandidates": 4,
+      "verifiedDomesticCandidates": 4,
+      "mainSearchRegistered": 3,
       "mainSearchRegisteredIds": [
-        "listed:d74dff0a66d38ce9bbf3a338",
-        "listed:14cfa7f7ccc430692b6f411f",
-        "listed:3191805423f4918f76813c1b",
-        "listed:7eab5bc2346fa0cd75eb38c4",
-        "listed:d93fede3883571efdbac4889",
-        "listed:70624853f0016bd26fd91f34",
-        "listed:723be5cc70b3e33271cf6e1d",
-        "listed:ce642fff3f251d21694e96fa",
-        "listed:eb81216b151410ff5c7af7e7",
-        "listed:4719a03ba347bca33b7964f6"
+        "listed:d6f295ffa5ce24f2e37cee9f",
+        "listed:048ed0992babfe0e057a14ea",
+        "listed:b8d775d74b3d0e24c7d4bc21"
       ],
-      "productionSearchVerified": 2,
-      "productionSearchVerifiedIds": [
-        "listed:9222de996d32911c03b0a111",
-        "listed:ea7cb3d0e83c95f0ffd001a5"
-      ],
-      "nextBrandKey": "프리메이",
+      "productionSearchVerified": 0,
+      "productionSearchVerifiedIds": [],
+      "nextBrandKey": "플로위",
       "cumulativeProgress": {
         "queue": 476,
-        "brandsChecked": 430,
+        "brandsChecked": 432,
         "brandsFullyCovered": 37,
-        "newCandidates": 604,
-        "pendingPublication": 389
+        "newCandidates": 608,
+        "pendingPublication": 390
       },
       "blockedSources": [
-        "프롬리에·프리메라 사이트맵과 국내 판매처 전체 범위 미확인."
+        "프리메이 공식 사이트맵·토너 100ml 현재 상세 및 플로디카 공식몰·판매처 전체 범위 미확인."
       ],
       "searchPrs": [
         {
-          "pr": 1238,
-          "head": "eb8c3cfe4fd1b61a62a5b3437b886f623fac4052",
-          "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
-          "status": "merged_main_pending_production",
-          "workflowRunId": 51128422762
-        },
-        {
           "pr": 1242,
           "head": "a859bde4926553c2a8fbb530a26a0477510d7d26",
-          "status": "open_ci_pending"
+          "mergeCommit": "170ed141a40b11b2f4518a31493e304ac1d6932d",
+          "status": "merged_main_pending_production",
+          "workflowRunId": 51140644280
+        },
+        {
+          "pr": 1244,
+          "head": "3f88b6a1c3ffb1b5d4a4d5a67234f2ed13fb1fbd",
+          "status": "open_ci_pending",
+          "workflowRunId": 51152658771
         }
       ],
       "production": {
-        "checkedAt": "2026-12-22T18:51:11.000Z",
-        "latestObservedMain": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
-        "sha": "900b284a28934e6a37a2a3f5657900f1593eca87",
-        "requestedAt": "2026-12-22T18:47:50.000Z",
-        "createdAt": "2026-12-22T18:47:52.850Z",
-        "readyAt": "2026-12-22T18:49:09.290Z",
-        "deploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
+        "checkedAt": "2026-12-22T19:45:35.000Z",
+        "latestObservedMain": "170ed141a40b11b2f4518a31493e304ac1d6932d",
         "aliasDeploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
         "aliasCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
-        "target": "production",
         "readyState": "READY",
-        "mainWorkflowRunId": 51127330466,
-        "mainWorkflowConclusion": "success",
-        "latestMainWorkflowRunId": 51140007040,
-        "latestMainWorkflowStatusAtRequest": "in_progress",
-        "slotStartedAt": "2026-12-22T13:15:00.000Z",
+        "lastRequestAt": "2026-12-22T18:47:52.850Z",
+        "slotStartedAt": "2026-12-22T19:15:00.000Z",
         "nextProductionEligibleAt": "2026-12-23T00:47:52.850Z",
-        "status": "ready_alias_and_representative_ui_verified",
-        "deploymentRequestedThisRound": true,
+        "deploymentRequestedThisRound": false,
+        "status": "held_minimum_six_hour_interval",
+        "reason": "직전 운영 요청과 6시간 간격 미충족. 프란츠·프레쥬와 프리메라 검색 변경은 다음 허용 시점에 CI 및 운영 이력 재확인.",
+        "compareStatus": "ahead",
+        "mainAheadBy": 2,
+        "latestVerifiedMainCandidate": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
+        "mainWorkflowRunId": 51140007040,
+        "mainWorkflowConclusion": "success",
+        "latestMainWorkflowRunId": 51152223416,
+        "latestMainWorkflowStatus": "in_progress",
+        "productionSearchVerifiedIds": []
+      },
+      "previousBatch": {
+        "checkedAt": "2026-12-22T18:51:11.000Z",
+        "latestObservedMain": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
+        "checkedBrands": [
+          "프롬리에",
+          "프리메라"
+        ],
+        "newCandidates": 3,
+        "verifiedDomesticCandidates": 3,
+        "mainSearchRegistered": 10,
+        "mainSearchRegisteredIds": [
+          "listed:d74dff0a66d38ce9bbf3a338",
+          "listed:14cfa7f7ccc430692b6f411f",
+          "listed:3191805423f4918f76813c1b",
+          "listed:7eab5bc2346fa0cd75eb38c4",
+          "listed:d93fede3883571efdbac4889",
+          "listed:70624853f0016bd26fd91f34",
+          "listed:723be5cc70b3e33271cf6e1d",
+          "listed:ce642fff3f251d21694e96fa",
+          "listed:eb81216b151410ff5c7af7e7",
+          "listed:4719a03ba347bca33b7964f6"
+        ],
+        "productionSearchVerified": 2,
         "productionSearchVerifiedIds": [
           "listed:9222de996d32911c03b0a111",
           "listed:ea7cb3d0e83c95f0ffd001a5"
         ],
-        "allProductsVerified": false,
-        "formulaDisplaySample": {
-          "lookupId": "listed:a8a520b920a6fb8ec55c4eda",
-          "observed": "티엘스 블랙 빈 세라마이드 크림 50ml 국내 전성분 확인됨 및 루틴 버튼"
-        }
-      },
-      "previousBatch": {
-        "checkedAt": "2026-12-22T17:53:20Z",
-        "latestObservedMain": "900b284a28934e6a37a2a3f5657900f1593eca87",
-        "checkedBrands": [
-          "프란츠",
-          "프레쥬"
-        ],
-        "newCandidates": 10,
-        "verifiedDomesticCandidates": 10,
-        "mainSearchRegistered": 16,
-        "mainSearchRegisteredIds": [
-          "listed:460799e547ab29df8bf82506",
-          "listed:10ea31f358450927e1a77236",
-          "listed:93fd8990cb26fb077f8b8a1c",
-          "listed:56a67a757c8dc77c06166274",
-          "listed:6a3b02024d865f8e56d07adf",
-          "listed:2b781f891d77f2da384d7954",
-          "listed:5c5453ceea85219f6c35e8a4",
-          "listed:ea7cb3d0e83c95f0ffd001a5",
-          "listed:d73f74a0e58f998da921806b",
-          "listed:61ad5d38e4595ce177fb0939",
-          "listed:1135545d9e93581887047403",
-          "listed:9222de996d32911c03b0a111",
-          "listed:0a5f9c030bfbdae63a6eb9ff",
-          "listed:519a5631af7d6d1e278de5dc",
-          "listed:b5abe024735dff2a7945c9f8",
-          "listed:903faa2bed9e9bd83c0aede8"
-        ],
-        "productionSearchVerified": 0,
-        "productionSearchVerifiedIds": [],
-        "nextBrandKey": "프롬리에",
-        "blockedSources": [
-          "프란츠 및 프레쥬 공개 사이트맵·다른 국내 판매처 전체 범위 미확인",
-          "미닉 독립 30ml 신규 근거 없음(공개 올리브영 조회에는 150ml 본품 표시)"
-        ],
+        "nextBrandKey": "프리메이",
         "cumulativeProgress": {
           "queue": 476,
-          "brandsChecked": 428,
+          "brandsChecked": 430,
           "brandsFullyCovered": 37,
-          "newCandidates": 601,
-          "pendingPublication": 396
+          "newCandidates": 604,
+          "pendingPublication": 389
         },
+        "blockedSources": [
+          "프롬리에·프리메라 사이트맵과 국내 판매처 전체 범위 미확인."
+        ],
         "searchPrs": [
-          {
-            "pr": 1237,
-            "head": "2544e0a2d960fe5e8eda361171eb709bc2c2ce01",
-            "mergeCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
-            "status": "merged_main_pending_production",
-            "workflowRunId": 51114204008,
-            "publicationGuard": [
-              {
-                "status": "in_progress",
-                "total": 1,
-                "publicationRuns": 0
-              },
-              {
-                "status": "queued",
-                "total": 5,
-                "publicationRuns": 0
-              },
-              {
-                "status": "waiting",
-                "total": 0,
-                "publicationRuns": 0
-              },
-              {
-                "status": "requested",
-                "total": 0,
-                "publicationRuns": 0
-              },
-              {
-                "status": "pending",
-                "total": 0,
-                "publicationRuns": 0
-              }
-            ]
-          },
           {
             "pr": 1238,
             "head": "eb8c3cfe4fd1b61a62a5b3437b886f623fac4052",
-            "status": "open_ci_pending",
-            "workflowRuns": [
-              {
-                "id": 51128422808,
-                "name": "Qualification evidence dry run",
-                "status": "queued",
-                "conclusion": null
-              },
-              {
-                "id": 51128424136,
-                "name": "Basic care approval contract review",
-                "status": "queued",
-                "conclusion": null
-              },
-              {
-                "id": 51128422762,
-                "name": "Product and app regression checks",
-                "status": "queued",
-                "conclusion": null
-              }
-            ]
+            "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
+            "status": "merged_main_pending_production",
+            "workflowRunId": 51128422762
+          },
+          {
+            "pr": 1242,
+            "head": "a859bde4926553c2a8fbb530a26a0477510d7d26",
+            "status": "open_ci_pending"
           }
         ],
         "production": {
-          "checkedAt": "2026-12-22T17:53:20Z",
-          "latestObservedMain": "900b284a28934e6a37a2a3f5657900f1593eca87",
-          "aliasDeploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
-          "aliasCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+          "checkedAt": "2026-12-22T18:51:11.000Z",
+          "latestObservedMain": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
+          "sha": "900b284a28934e6a37a2a3f5657900f1593eca87",
+          "requestedAt": "2026-12-22T18:47:50.000Z",
+          "createdAt": "2026-12-22T18:47:52.850Z",
+          "readyAt": "2026-12-22T18:49:09.290Z",
+          "deploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
+          "aliasDeploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
+          "aliasCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
+          "target": "production",
           "readyState": "READY",
-          "lastRequestAt": "2026-12-22T12:47:34.259Z",
-          "slotStartedAt": "2026-12-22T13:15:00.000Z",
-          "currentSlotExistingRequests": 0,
-          "activeProductionRequests": 0,
-          "recentRequestStates": [
-            {
-              "id": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
-              "state": "READY",
-              "createdAt": "2026-12-22T12:47:34.259Z"
-            },
-            {
-              "id": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
-              "state": "READY",
-              "createdAt": "2026-12-22T06:47:18.180Z"
-            },
-            {
-              "id": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
-              "state": "READY",
-              "createdAt": "2026-12-22T00:46:57.880Z"
-            },
-            {
-              "id": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
-              "state": "READY",
-              "createdAt": "2026-12-21T18:46:44.184Z"
-            },
-            {
-              "id": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-              "state": "READY",
-              "createdAt": "2026-12-21T12:43:39.413Z"
-            },
-            {
-              "id": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-              "state": "READY",
-              "createdAt": "2026-12-21T06:43:09.474Z"
-            },
-            {
-              "id": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
-              "state": "READY",
-              "createdAt": "2026-12-20T23:46:42.084Z"
-            },
-            {
-              "id": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-              "state": "READY",
-              "createdAt": "2026-12-20T17:45:40.092Z"
-            },
-            {
-              "id": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
-              "state": "READY",
-              "createdAt": "2026-12-20T11:44:22.308Z"
-            },
-            {
-              "id": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-              "state": "READY",
-              "createdAt": "2026-12-20T05:40:48.871Z"
-            }
-          ],
-          "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
-          "deploymentRequestedThisRound": false,
-          "status": "held_minimum_six_hour_interval",
-          "reason": "직전 운영 요청 후 6시간 미경과. 최신 main CI 진행중; 이전 조건 충족 SHA의 전체 validate 및 운영 선행 관계 확인. 다음 허용 시점에 재조회.",
-          "compareStatus": "ahead",
-          "mainAheadBy": 14,
-          "latestVerifiedMainCandidate": "68a16650530727cf8a2a2f91d69f9f797162f0f7",
-          "mainWorkflowRunId": 51114379557,
+          "mainWorkflowRunId": 51127330466,
           "mainWorkflowConclusion": "success",
-          "latestVerifiedMainCandidateCIConfirmed": true,
-          "latestMainWorkflowRunId": 51127330466,
-          "latestMainWorkflowStatus": "in_progress",
-          "productionSearchVerifiedIds": []
+          "latestMainWorkflowRunId": 51140007040,
+          "latestMainWorkflowStatusAtRequest": "in_progress",
+          "slotStartedAt": "2026-12-22T13:15:00.000Z",
+          "nextProductionEligibleAt": "2026-12-23T00:47:52.850Z",
+          "status": "ready_alias_and_representative_ui_verified",
+          "deploymentRequestedThisRound": true,
+          "productionSearchVerifiedIds": [
+            "listed:9222de996d32911c03b0a111",
+            "listed:ea7cb3d0e83c95f0ffd001a5"
+          ],
+          "allProductsVerified": false,
+          "formulaDisplaySample": {
+            "lookupId": "listed:a8a520b920a6fb8ec55c4eda",
+            "observed": "티엘스 블랙 빈 세라마이드 크림 50ml 국내 전성분 확인됨 및 루틴 버튼"
+          }
         },
         "previousBatch": {
-          "checkedAt": "2026-12-22T16:46:14Z",
-          "latestObservedMain": "5134f352e3e2dcb2fd38599416a79810edde89b2",
+          "checkedAt": "2026-12-22T17:53:20Z",
+          "latestObservedMain": "900b284a28934e6a37a2a3f5657900f1593eca87",
           "checkedBrands": [
-            "퓨어그램",
-            "프라나롬",
-            "비오투름",
-            "미닉"
+            "프란츠",
+            "프레쥬"
           ],
-          "newCandidates": 16,
-          "verifiedDomesticCandidates": 16,
-          "mainSearchRegistered": 0,
-          "mainSearchRegisteredIds": [],
-          "reconciledPreviouslyMergedSearchIds": [
-            "listed:e89f74a517fe4affff2452ca",
-            "listed:56668ae018842a0b2fd6780c",
-            "listed:1fd4d3b6454e5819deb6a615"
+          "newCandidates": 10,
+          "verifiedDomesticCandidates": 10,
+          "mainSearchRegistered": 16,
+          "mainSearchRegisteredIds": [
+            "listed:460799e547ab29df8bf82506",
+            "listed:10ea31f358450927e1a77236",
+            "listed:93fd8990cb26fb077f8b8a1c",
+            "listed:56a67a757c8dc77c06166274",
+            "listed:6a3b02024d865f8e56d07adf",
+            "listed:2b781f891d77f2da384d7954",
+            "listed:5c5453ceea85219f6c35e8a4",
+            "listed:ea7cb3d0e83c95f0ffd001a5",
+            "listed:d73f74a0e58f998da921806b",
+            "listed:61ad5d38e4595ce177fb0939",
+            "listed:1135545d9e93581887047403",
+            "listed:9222de996d32911c03b0a111",
+            "listed:0a5f9c030bfbdae63a6eb9ff",
+            "listed:519a5631af7d6d1e278de5dc",
+            "listed:b5abe024735dff2a7945c9f8",
+            "listed:903faa2bed9e9bd83c0aede8"
           ],
           "productionSearchVerified": 0,
           "productionSearchVerifiedIds": [],
-          "nextBrandKey": "프란츠",
+          "nextBrandKey": "프롬리에",
           "blockedSources": [
-            "퓨어그램 공개 사이트맵·다른 국내 판매처 전수 범위 미확인",
-            "프라나롬 공식 스킨케어 추가 목록·사이트맵 미확인",
-            "미닉 30ml 국내 정규 단품 근거 미확인"
+            "프란츠 및 프레쥬 공개 사이트맵·다른 국내 판매처 전체 범위 미확인",
+            "미닉 독립 30ml 신규 근거 없음(공개 올리브영 조회에는 150ml 본품 표시)"
           ],
           "cumulativeProgress": {
             "queue": 476,
-            "brandsChecked": 426,
+            "brandsChecked": 428,
             "brandsFullyCovered": 37,
-            "newCandidates": 591,
-            "pendingPublication": 402
+            "newCandidates": 601,
+            "pendingPublication": 396
           },
           "searchPrs": [
             {
-              "pr": 1235,
-              "head": "c724782884cd2db10fe93383c51dc71c804a1c8e",
-              "mergeCommit": "bbf9d326847f4d1ace9ced6f496822015ed6e8ab",
-              "status": "reconciled_merged_main_pending_production"
-            },
-            {
               "pr": 1237,
               "head": "2544e0a2d960fe5e8eda361171eb709bc2c2ce01",
+              "mergeCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
+              "status": "merged_main_pending_production",
+              "workflowRunId": 51114204008,
+              "publicationGuard": [
+                {
+                  "status": "in_progress",
+                  "total": 1,
+                  "publicationRuns": 0
+                },
+                {
+                  "status": "queued",
+                  "total": 5,
+                  "publicationRuns": 0
+                },
+                {
+                  "status": "waiting",
+                  "total": 0,
+                  "publicationRuns": 0
+                },
+                {
+                  "status": "requested",
+                  "total": 0,
+                  "publicationRuns": 0
+                },
+                {
+                  "status": "pending",
+                  "total": 0,
+                  "publicationRuns": 0
+                }
+              ]
+            },
+            {
+              "pr": 1238,
+              "head": "eb8c3cfe4fd1b61a62a5b3437b886f623fac4052",
               "status": "open_ci_pending",
               "workflowRuns": [
                 {
-                  "id": 51114204063,
-                  "name": "Qualification approval proposal",
-                  "status": "in_progress",
-                  "conclusion": null
-                },
-                {
-                  "id": 51114204008,
-                  "name": "Product and app regression checks",
-                  "status": "in_progress",
-                  "conclusion": null
-                },
-                {
-                  "id": 51114203939,
-                  "name": "Basic care approval contract review",
-                  "status": "completed",
-                  "conclusion": "success"
-                },
-                {
-                  "id": 51114203981,
+                  "id": 51128422808,
                   "name": "Qualification evidence dry run",
-                  "status": "completed",
-                  "conclusion": "success"
+                  "status": "queued",
+                  "conclusion": null
+                },
+                {
+                  "id": 51128424136,
+                  "name": "Basic care approval contract review",
+                  "status": "queued",
+                  "conclusion": null
+                },
+                {
+                  "id": 51128422762,
+                  "name": "Product and app regression checks",
+                  "status": "queued",
+                  "conclusion": null
                 }
               ]
             }
           ],
           "production": {
-            "checkedAt": "2026-12-22T16:41:20.305Z",
-            "latestObservedMain": "5134f352e3e2dcb2fd38599416a79810edde89b2",
+            "checkedAt": "2026-12-22T17:53:20Z",
+            "latestObservedMain": "900b284a28934e6a37a2a3f5657900f1593eca87",
             "aliasDeploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
             "aliasCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
             "readyState": "READY",
@@ -92894,81 +93246,83 @@
             "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
             "deploymentRequestedThisRound": false,
             "status": "held_minimum_six_hour_interval",
-            "reason": "직전 운영 요청 후 6시간 미경과.",
+            "reason": "직전 운영 요청 후 6시간 미경과. 최신 main CI 진행중; 이전 조건 충족 SHA의 전체 validate 및 운영 선행 관계 확인. 다음 허용 시점에 재조회.",
             "compareStatus": "ahead",
-            "mainAheadBy": 11,
-            "latestVerifiedMainCandidate": "5134f352e3e2dcb2fd38599416a79810edde89b2",
-            "mainWorkflowRunId": 51099722469,
+            "mainAheadBy": 14,
+            "latestVerifiedMainCandidate": "68a16650530727cf8a2a2f91d69f9f797162f0f7",
+            "mainWorkflowRunId": 51114379557,
             "mainWorkflowConclusion": "success",
             "latestVerifiedMainCandidateCIConfirmed": true,
+            "latestMainWorkflowRunId": 51127330466,
+            "latestMainWorkflowStatus": "in_progress",
             "productionSearchVerifiedIds": []
           },
           "previousBatch": {
-            "checkedAt": "2026-12-22T14:50:55Z",
-            "latestObservedMain": "5a317beb274cbefeea85abef172da5f7a698d75c",
+            "checkedAt": "2026-12-22T16:46:14Z",
+            "latestObservedMain": "5134f352e3e2dcb2fd38599416a79810edde89b2",
             "checkedBrands": [
-              "풀리",
-              "퓨리토서울"
+              "퓨어그램",
+              "프라나롬",
+              "비오투름",
+              "미닉"
             ],
-            "newCandidates": 3,
-            "verifiedDomesticCandidates": 3,
-            "mainSearchRegistered": 6,
-            "mainSearchRegisteredIds": [
-              "listed:4244de0094b20c869688d79d",
-              "listed:3167458af190e7ba231b9fe3",
-              "listed:99b6110c99227ab6a69bb3e0",
-              "listed:2cde3249c472628ad2756b8b",
-              "listed:22a72d90fbf174e292a6d40f",
-              "listed:54fb52845014e09425dc08e4"
+            "newCandidates": 16,
+            "verifiedDomesticCandidates": 16,
+            "mainSearchRegistered": 0,
+            "mainSearchRegisteredIds": [],
+            "reconciledPreviouslyMergedSearchIds": [
+              "listed:e89f74a517fe4affff2452ca",
+              "listed:56668ae018842a0b2fd6780c",
+              "listed:1fd4d3b6454e5819deb6a615"
             ],
             "productionSearchVerified": 0,
             "productionSearchVerifiedIds": [],
-            "nextBrandKey": "퓨어그램",
+            "nextBrandKey": "프란츠",
             "blockedSources": [
-              "풀리 사이트맵·추가 페이지 응답 미확인",
-              "퓨리토 서울 사이트맵 및 일부 시코르 직접 상세 미확인"
+              "퓨어그램 공개 사이트맵·다른 국내 판매처 전수 범위 미확인",
+              "프라나롬 공식 스킨케어 추가 목록·사이트맵 미확인",
+              "미닉 30ml 국내 정규 단품 근거 미확인"
             ],
             "cumulativeProgress": {
               "queue": 476,
-              "brandsChecked": 424,
+              "brandsChecked": 426,
               "brandsFullyCovered": 37,
-              "newCandidates": 575,
-              "pendingPublication": 389
+              "newCandidates": 591,
+              "pendingPublication": 402
             },
             "searchPrs": [
               {
-                "pr": 1232,
-                "head": "967c1fb5305f8e983fe2b718e1a28905e592073e",
-                "mergeCommit": "5a317beb274cbefeea85abef172da5f7a698d75c",
-                "status": "merged_main_pending_production",
-                "workflowRunId": 51074323234
-              },
-              {
                 "pr": 1235,
                 "head": "c724782884cd2db10fe93383c51dc71c804a1c8e",
+                "mergeCommit": "bbf9d326847f4d1ace9ced6f496822015ed6e8ab",
+                "status": "reconciled_merged_main_pending_production"
+              },
+              {
+                "pr": 1237,
+                "head": "2544e0a2d960fe5e8eda361171eb709bc2c2ce01",
                 "status": "open_ci_pending",
                 "workflowRuns": [
                   {
-                    "id": 51087175818,
-                    "name": "Basic care approval contract review",
-                    "status": "completed",
-                    "conclusion": "success"
+                    "id": 51114204063,
+                    "name": "Qualification approval proposal",
+                    "status": "in_progress",
+                    "conclusion": null
                   },
                   {
-                    "id": 51087175829,
+                    "id": 51114204008,
                     "name": "Product and app regression checks",
                     "status": "in_progress",
                     "conclusion": null
                   },
                   {
-                    "id": 51087176290,
-                    "name": "Qualification evidence dry run",
+                    "id": 51114203939,
+                    "name": "Basic care approval contract review",
                     "status": "completed",
                     "conclusion": "success"
                   },
                   {
-                    "id": 51087175704,
-                    "name": "Qualification approval proposal",
+                    "id": 51114203981,
+                    "name": "Qualification evidence dry run",
                     "status": "completed",
                     "conclusion": "success"
                   }
@@ -92976,65 +93330,144 @@
               }
             ],
             "production": {
-              "checkedAt": "2026-12-22T14:50:55Z",
-              "latestObservedMain": "5a317beb274cbefeea85abef172da5f7a698d75c",
+              "checkedAt": "2026-12-22T16:41:20.305Z",
+              "latestObservedMain": "5134f352e3e2dcb2fd38599416a79810edde89b2",
               "aliasDeploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
               "aliasCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
               "readyState": "READY",
               "lastRequestAt": "2026-12-22T12:47:34.259Z",
               "slotStartedAt": "2026-12-22T13:15:00.000Z",
-              "activeProductionRequests": 0,
               "currentSlotExistingRequests": 0,
+              "activeProductionRequests": 0,
+              "recentRequestStates": [
+                {
+                  "id": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
+                  "state": "READY",
+                  "createdAt": "2026-12-22T12:47:34.259Z"
+                },
+                {
+                  "id": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+                  "state": "READY",
+                  "createdAt": "2026-12-22T06:47:18.180Z"
+                },
+                {
+                  "id": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
+                  "state": "READY",
+                  "createdAt": "2026-12-22T00:46:57.880Z"
+                },
+                {
+                  "id": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
+                  "state": "READY",
+                  "createdAt": "2026-12-21T18:46:44.184Z"
+                },
+                {
+                  "id": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
+                  "state": "READY",
+                  "createdAt": "2026-12-21T12:43:39.413Z"
+                },
+                {
+                  "id": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
+                  "state": "READY",
+                  "createdAt": "2026-12-21T06:43:09.474Z"
+                },
+                {
+                  "id": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
+                  "state": "READY",
+                  "createdAt": "2026-12-20T23:46:42.084Z"
+                },
+                {
+                  "id": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
+                  "state": "READY",
+                  "createdAt": "2026-12-20T17:45:40.092Z"
+                },
+                {
+                  "id": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
+                  "state": "READY",
+                  "createdAt": "2026-12-20T11:44:22.308Z"
+                },
+                {
+                  "id": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
+                  "state": "READY",
+                  "createdAt": "2026-12-20T05:40:48.871Z"
+                }
+              ],
               "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
-              "latestMainWorkflowRunId": 51086465171,
-              "latestMainWorkflowStatus": "in_progress",
-              "latestVerifiedMainCandidate": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
-              "mainWorkflowRunId": 51073475900,
-              "mainWorkflowConclusion": "success",
-              "compareStatus": "ahead",
-              "mainAheadBy": 7,
               "deploymentRequestedThisRound": false,
               "status": "held_minimum_six_hour_interval",
-              "reason": "직전 운영 요청 후 6시간 미경과. 검색·전성분 변경은 다음 허용 시점에 최신 main·CI 재대조.",
-              "productionSearchVerifiedIds": [],
-              "latestVerifiedMainCandidateCIConfirmed": true
+              "reason": "직전 운영 요청 후 6시간 미경과.",
+              "compareStatus": "ahead",
+              "mainAheadBy": 11,
+              "latestVerifiedMainCandidate": "5134f352e3e2dcb2fd38599416a79810edde89b2",
+              "mainWorkflowRunId": 51099722469,
+              "mainWorkflowConclusion": "success",
+              "latestVerifiedMainCandidateCIConfirmed": true,
+              "productionSearchVerifiedIds": []
             },
             "previousBatch": {
-              "checkedAt": "2026-12-22T13:52:18Z",
-              "nextBrandKey": "풀리",
+              "checkedAt": "2026-12-22T14:50:55Z",
+              "latestObservedMain": "5a317beb274cbefeea85abef172da5f7a698d75c",
+              "checkedBrands": [
+                "풀리",
+                "퓨리토서울"
+              ],
+              "newCandidates": 3,
+              "verifiedDomesticCandidates": 3,
+              "mainSearchRegistered": 6,
+              "mainSearchRegisteredIds": [
+                "listed:4244de0094b20c869688d79d",
+                "listed:3167458af190e7ba231b9fe3",
+                "listed:99b6110c99227ab6a69bb3e0",
+                "listed:2cde3249c472628ad2756b8b",
+                "listed:22a72d90fbf174e292a6d40f",
+                "listed:54fb52845014e09425dc08e4"
+              ],
+              "productionSearchVerified": 0,
+              "productionSearchVerifiedIds": [],
+              "nextBrandKey": "퓨어그램",
+              "blockedSources": [
+                "풀리 사이트맵·추가 페이지 응답 미확인",
+                "퓨리토 서울 사이트맵 및 일부 시코르 직접 상세 미확인"
+              ],
+              "cumulativeProgress": {
+                "queue": 476,
+                "brandsChecked": 424,
+                "brandsFullyCovered": 37,
+                "newCandidates": 575,
+                "pendingPublication": 389
+              },
               "searchPrs": [
-                {
-                  "pr": 1230,
-                  "head": "217230fea6cb9002b0e00dac762d08a595b3c3ac",
-                  "mergeCommit": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
-                  "status": "merged_main_pending_production",
-                  "workflowRunId": 51060758055
-                },
                 {
                   "pr": 1232,
                   "head": "967c1fb5305f8e983fe2b718e1a28905e592073e",
+                  "mergeCommit": "5a317beb274cbefeea85abef172da5f7a698d75c",
+                  "status": "merged_main_pending_production",
+                  "workflowRunId": 51074323234
+                },
+                {
+                  "pr": 1235,
+                  "head": "c724782884cd2db10fe93383c51dc71c804a1c8e",
                   "status": "open_ci_pending",
                   "workflowRuns": [
                     {
-                      "id": 51074323234,
-                      "name": "Product and app regression checks",
-                      "status": "in_progress",
-                      "conclusion": null
-                    },
-                    {
-                      "id": 51074323228,
+                      "id": 51087175818,
                       "name": "Basic care approval contract review",
                       "status": "completed",
                       "conclusion": "success"
                     },
                     {
-                      "id": 51074323281,
+                      "id": 51087175829,
+                      "name": "Product and app regression checks",
+                      "status": "in_progress",
+                      "conclusion": null
+                    },
+                    {
+                      "id": 51087176290,
                       "name": "Qualification evidence dry run",
                       "status": "completed",
                       "conclusion": "success"
                     },
                     {
-                      "id": 51074323490,
+                      "id": 51087175704,
                       "name": "Qualification approval proposal",
                       "status": "completed",
                       "conclusion": "success"
@@ -93043,24 +93476,92 @@
                 }
               ],
               "production": {
-                "checkedAt": "2026-12-22T13:52:18Z",
-                "latestObservedMain": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
+                "checkedAt": "2026-12-22T14:50:55Z",
+                "latestObservedMain": "5a317beb274cbefeea85abef172da5f7a698d75c",
                 "aliasDeploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
                 "aliasCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
                 "readyState": "READY",
                 "lastRequestAt": "2026-12-22T12:47:34.259Z",
                 "slotStartedAt": "2026-12-22T13:15:00.000Z",
-                "currentSlotExistingRequests": 0,
                 "activeProductionRequests": 0,
+                "currentSlotExistingRequests": 0,
                 "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
+                "latestMainWorkflowRunId": 51086465171,
+                "latestMainWorkflowStatus": "in_progress",
+                "latestVerifiedMainCandidate": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
+                "mainWorkflowRunId": 51073475900,
+                "mainWorkflowConclusion": "success",
+                "compareStatus": "ahead",
+                "mainAheadBy": 7,
                 "deploymentRequestedThisRound": false,
                 "status": "held_minimum_six_hour_interval",
-                "reason": "직전 READY 운영 요청 후 6시간 미경과; 최신 main 병합은 운영 대기, 이전 회차 실제 확인 4건 반복 집계하지 않음",
+                "reason": "직전 운영 요청 후 6시간 미경과. 검색·전성분 변경은 다음 허용 시점에 최신 main·CI 재대조.",
                 "productionSearchVerifiedIds": [],
-                "latestMainWorkflowRunId": 51073475900,
-                "latestMainWorkflowStatus": "in_progress",
-                "compareStatus": "ahead",
-                "mainAheadBy": 5
+                "latestVerifiedMainCandidateCIConfirmed": true
+              },
+              "previousBatch": {
+                "checkedAt": "2026-12-22T13:52:18Z",
+                "nextBrandKey": "풀리",
+                "searchPrs": [
+                  {
+                    "pr": 1230,
+                    "head": "217230fea6cb9002b0e00dac762d08a595b3c3ac",
+                    "mergeCommit": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
+                    "status": "merged_main_pending_production",
+                    "workflowRunId": 51060758055
+                  },
+                  {
+                    "pr": 1232,
+                    "head": "967c1fb5305f8e983fe2b718e1a28905e592073e",
+                    "status": "open_ci_pending",
+                    "workflowRuns": [
+                      {
+                        "id": 51074323234,
+                        "name": "Product and app regression checks",
+                        "status": "in_progress",
+                        "conclusion": null
+                      },
+                      {
+                        "id": 51074323228,
+                        "name": "Basic care approval contract review",
+                        "status": "completed",
+                        "conclusion": "success"
+                      },
+                      {
+                        "id": 51074323281,
+                        "name": "Qualification evidence dry run",
+                        "status": "completed",
+                        "conclusion": "success"
+                      },
+                      {
+                        "id": 51074323490,
+                        "name": "Qualification approval proposal",
+                        "status": "completed",
+                        "conclusion": "success"
+                      }
+                    ]
+                  }
+                ],
+                "production": {
+                  "checkedAt": "2026-12-22T13:52:18Z",
+                  "latestObservedMain": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
+                  "aliasDeploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
+                  "aliasCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+                  "readyState": "READY",
+                  "lastRequestAt": "2026-12-22T12:47:34.259Z",
+                  "slotStartedAt": "2026-12-22T13:15:00.000Z",
+                  "currentSlotExistingRequests": 0,
+                  "activeProductionRequests": 0,
+                  "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
+                  "deploymentRequestedThisRound": false,
+                  "status": "held_minimum_six_hour_interval",
+                  "reason": "직전 READY 운영 요청 후 6시간 미경과; 최신 main 병합은 운영 대기, 이전 회차 실제 확인 4건 반복 집계하지 않음",
+                  "productionSearchVerifiedIds": [],
+                  "latestMainWorkflowRunId": 51073475900,
+                  "latestMainWorkflowStatus": "in_progress",
+                  "compareStatus": "ahead",
+                  "mainAheadBy": 5
+                }
               }
             }
           }
