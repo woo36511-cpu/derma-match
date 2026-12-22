@@ -172,6 +172,30 @@ const listings = [
     "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EB%B9%84%ED%83%80%EC%94%A8-%EC%8A%A4%ED%8C%9F%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC-30ml/80/category/47/display/1/",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:b5abe024735dff2a7945c9f8",
+    "name": "퓨어그램 수분촉촉 하이드라 히알루론산 딥 클렌징폼",
+    "brand": "퓨어그램",
+    "brandAlias": "PUREGRAM",
+    "category": "cleanser",
+    "volume": "120ml",
+    "sourceProductId": "77",
+    "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%88%98%EB%B6%84%EC%B4%89%EC%B4%89-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/77/category/47/display/1/",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:903faa2bed9e9bd83c0aede8",
+    "name": "퓨어그램 촉촉탱탱 비건 콜라겐 퍼밍 딥 클렌징폼",
+    "brand": "퓨어그램",
+    "brandAlias": "PUREGRAM",
+    "category": "cleanser",
+    "volume": "120ml",
+    "sourceProductId": "75",
+    "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%B4%89%EC%B4%89%ED%83%B1%ED%83%B1-%EB%B9%84%EA%B1%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%8D%BC%EB%B0%8D-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-120ml/75/category/47/display/1/",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 
