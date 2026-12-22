@@ -430,7 +430,8 @@ test.each([
   render(<App />);
   answerGuidedCheck(answers);
   click("내 피부 관리 보기");
-  expect(screen.getByText(name)).toBeVisible();
+  // Assert the recommendation label, not the duplicate text in a missing-photo fallback.
+  expect(screen.getByText(name, { selector: "p.font-semibold" })).toBeVisible();
 });
 
 test("an irritated beginner does not get a four-product starter routine", () => {
