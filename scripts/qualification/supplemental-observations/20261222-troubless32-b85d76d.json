@@ -1,0 +1,72 @@
+{
+  "schema": "supplemental-observation-v1",
+  "baseSha": "b85d76dfe0576d03b7c8f4b6e8a7c4b0b0a696a1",
+  "checkedAt": "2026-12-22",
+  "status": "research_only",
+  "historicalDuplicateAudit": "main shared registry, research filenames, brand/ID PR search and relevant branch names checked; full historical branch content audit incomplete; no promotion or approval",
+  "records": [
+    {
+      "sku": "32",
+      "lookupId": "listed:b51be60b5e4adce3143e95f0",
+      "name": "트러블레스 마일드 젤 클렌저",
+      "volume": "120ml",
+      "formulaHash": "bdbda0b1bd723e22f6ad41913ac27f26716e08997e448928e8fef86330b3a080",
+      "checkedAt": "2026-12-22",
+      "sourceClass": "official_domestic_product_page",
+      "url": "https://www.troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/32/category/42/display/1/",
+      "identityBasis": "#1211 병합 후 현행 원장에 등록된 국내 단품 SKU 32 및 120ml 출처와 현재 페이지를 일치 확인. 전성분 재수집 없음. 기존 evaluator fingerprint 알고리즘을 CNP 1513 저장 해시와 대조.",
+      "status": "supplemental_only_history_dedup_pending",
+      "observations": [
+        {
+          "field": "phClaim",
+          "kind": "manufacturer_claim",
+          "quote": "pH 4.5~6.5 약산성 / 120ml",
+          "note": "공식 상품 설명 범위. 독립 측정치나 안전성 보장 아님."
+        }
+      ],
+      "unverifiedSourceLeads": [
+        {
+          "url": "https://troublessshop.cafe24.com/product/detail.html?cate_no=56&display_group=1&product_no=124",
+          "sourceClass": "older_brand_store_product_page",
+          "checkedAt": "2026-12-22",
+          "identityStatus": "동일 제품명 및 120ml이나 과거 상품번호 124와 현행 국내 32의 동일 처방 및 시험 버전 미확인",
+          "observations": [
+            {
+              "field": "skinTarget",
+              "kind": "manufacturer_claim",
+              "summary": "수분 부족형 지성 또는 민감성 대상 안내."
+            },
+            {
+              "field": "usage",
+              "kind": "manufacturer_claim",
+              "summary": "아침 세안 권장, 물과 함께 거품을 내 마사지 후 헹굼."
+            },
+            {
+              "field": "texture",
+              "kind": "manufacturer_claim",
+              "summary": "젤 타입과 조밀한 거품 설명."
+            },
+            {
+              "field": "tolerabilityStudyLead",
+              "kind": "manufacturer_reported_trial_summary",
+              "study": {
+                "type": "피부 첩포 안정성 평가 인체적용시험",
+                "institution": "세명대학교 화장품임상연구지원센터",
+                "start": "2022-01-18",
+                "end": "2022-01-21",
+                "n": 30,
+                "reportedIndex": "0.00",
+                "scale": null,
+                "report": null
+              },
+              "note": "공식 홍보에 표시된 과거 시험. 대상자 피부 조건·방법/척도·원보고서·현행 처방 동일성 미확인."
+            }
+          ],
+          "promotionAllowed": false
+        }
+      ],
+      "limitations": "현행 검수 기록의 살리실릭애씨드, 글라이콜릭애씨드, 티트리잎오일, 4-터피네올 관련 주의 신호 유지. 과거 상품의 피부 타입·사용감·시험 결과를 현행 처방 사실로 승격하지 않음. 현재 공식몰에서 텍스트 사용방법 및 현행 시험 조건은 미확인. 기능성 및 특수 트러블 케어 용도는 기존 평가/검토에 따름. 미측정 저자극·효능·점수 생성 금지.",
+      "nextAction": "동일 현행 SKU의 공식 상세 이미지/가이드 및 제조사 시험 당시 처방 연결 확인. 시험 원보고서 및 자극 반응 조건이 없는 경우 미확인 유지."
+    }
+  ]
+}
