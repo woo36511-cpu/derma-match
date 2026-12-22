@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T16:48:22.443Z",
+  "updatedAt": "2026-12-22T16:49:12.966Z",
   "baseCommit": "5134f352e3e2dcb2fd38599416a79810edde89b2",
   "queue": [
     {
@@ -89478,6 +89478,15 @@
           }
         ],
         "allProductsVisuallyChecked": false
+      },
+      "currentAliasPhotoMapCheck": {
+        "checkedAt": "2026-12-22T16:49:12.966Z",
+        "deploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
+        "commit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+        "matchedIds": 16,
+        "expectedIds": 16,
+        "sourcePath": "src/data/officialProductPhotos.json",
+        "status": "alias_commit_photo_map_verified"
       }
     },
     "brandSearchEvidenceHandoff": {
@@ -91346,7 +91355,32 @@
         "pr": 1237,
         "head": "2544e0a2d960fe5e8eda361171eb709bc2c2ce01",
         "status": "open_ci_pending",
-        "workflowRuns": []
+        "workflowRuns": [
+          {
+            "id": 51114204063,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 51114204008,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 51114203939,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51114203981,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       }
     ],
     "production": {
