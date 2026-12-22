@@ -32849,5 +32849,123 @@
       }
     ],
     "notes": "Latest scheduled collect/persist success: 112 Python and 30 app tests, Chromium smoke, 0 new collection attempts, 20 existing photo audit checks, checkpoint persisted. Previous 18:20 ledger reported later dry run ready 1; not a fresh full catalog ready count. No main change, no duplicate workflow, no deployment. Schedule recovery job reported request only; actual subsequent run not verified. Source queue needs new evidence, no automated approval."
+  },
+  "photoImageSearchResearch20261222_2023": {
+    "checkedAt": "2026-12-22T20:23:45+09:00",
+    "mainObserved": "f808bcbd780872eb2481000df8e3b3901a855629",
+    "collectionRun": 51042019799,
+    "checkpointPersistCommit": "404ee0ffa",
+    "metrics": {
+      "effectiveRows": 8980,
+      "missingImageReference": 4053,
+      "missingWithoutRegisteredSource": 3574,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "candidateCount": 467,
+      "readyCount": 1,
+      "readyIds": [
+        "listed:2d86b91c5ed2f760613de7d5"
+      ],
+      "pythonTests": 112,
+      "appTests": 30,
+      "checkpointRecords": 3822,
+      "checkpointReviewRequired": 397,
+      "mainPhotoMap": 599,
+      "productionPhotoMap": 598,
+      "newResearch": 4,
+      "directImageViewed": 2,
+      "newReady": 0,
+      "sourceResearchActionCounts": {
+        "find_exact_product_source": 2256,
+        "find_independent_alternative_source": 316,
+        "clarify_product_offer_before_photo": 588,
+        "review_exact_catalog_reference": 3,
+        "identify_brand_and_product": 411
+      }
+    },
+    "production": {
+      "deploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "commit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "actualRendering": "unverified: public web open failed"
+    },
+    "discoveryMethod": "Public image search; Google provider unconfirmed.",
+    "diagnosis": "source_research_queue only generates offline queries; collector requires registered source and has no eligible fresh/retry work. No auto authorization of new hosts; no main write or publication.",
+    "records": [
+      {
+        "id": "listed:b55e3f913259ba40c7a071f7",
+        "name": "눅스 슈퍼 세럼 10",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000181633",
+        "page": "https://it.nuxe.com/products/super-s-rum-10-concentrato-universale-anti-et",
+        "image": "https://it.nuxe.com/cdn/shop/files/3264680023323-vn055902-VIEW_2-super_serum_30ml_2000x2000_6e1713ff-b88e-48e9-941e-8916043ad2fe.jpg?v=1718109037&width=2000",
+        "directImageReviewed": true,
+        "visual": "원본 표시: 금색 캡과 오일 비드 투명 단독 용기, NUXE Super Serum [10] 라벨 선명. 국내 30ml 상품명 일치, 국내 이미지 접근 실패 및 해외 리뉴얼 제품 존재로 국내 버전 미확정.",
+        "status": "reference_only",
+        "termsUrl": "https://uk.nuxe.com/pages/general-termes-of-sale",
+        "restriction": "NUXE 영국 약관 및 캐나다 고지에서 상업적 복제 제한 확인; 이탈리아 선택 자산 적용 조건 미확인.",
+        "nextAction": "국내 리뉴얼 구분 및 이용 가능한 대체 자산 확인",
+        "rightsConfirmed": false,
+        "reuseBasis": "unverified",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false
+      },
+      {
+        "id": "listed:73cd1e4b3ba05d1a01613ec8",
+        "name": "눅스 레브드미엘 울트라 컴포팅 베리어 크림 50ml",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000159901",
+        "page": "https://de.nuxe.com/products/ultra-konsolidierender-gesichtsbalsam",
+        "image": "https://de.nuxe.com/cdn/shop/files/baume-visage-ultra-reconfortant-122890.jpg?crop=center&height=1200&v=1748854292&width=1200",
+        "directImageReviewed": false,
+        "visual": "미리보기 베이지 단독 용기와 갈색 캡, Ultra Comforting Face Balm 라벨. 원본 접근 실패, 국내 동일 리뉴얼 미확인.",
+        "status": "research_only",
+        "nextAction": "국내 제형/리뉴얼과 별도 이용 가능한 원본 확인",
+        "rightsConfirmed": false,
+        "reuseBasis": "unverified",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false
+      },
+      {
+        "id": "listed:002bb7a517b31a10c3d4fdd5",
+        "name": "눅스 맨 모이스처 크림 50ml",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000256156",
+        "page": "https://uk.nuxe.com/products/instant-fatigue-fighter-moisturizer",
+        "image": "https://uk.nuxe.com/cdn/shop/files/gel-hydratant-defatigant-eclair-4184502.jpg?v=1759998826&width=2048",
+        "directImageReviewed": false,
+        "visual": "미리보기 갈색 MEN BOOST 튜브 50ml. 구형 펌프형 멀티 젤과 구분 필요, 원본 접근 실패.",
+        "termsUrl": "https://uk.nuxe.com/pages/general-termes-of-sale",
+        "restriction": "영국 공식 약관 상업적 복제 및 인라인 링크 제한",
+        "status": "excluded_source",
+        "nextAction": "국내 버전 확인 및 제한 없는 대체 사진",
+        "rightsConfirmed": false,
+        "reuseBasis": "unverified",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false
+      },
+      {
+        "id": "listed:c9b649e2ffa4d48eac91c9bd",
+        "name": "눅스 베리로즈 클렌징 오일 150ml",
+        "referencePage": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254329",
+        "page": "https://www.sweetcare.com/gb/nuxe-very-rose-cleansing-oil-p-013168nz?country=gb&fcurr=GBP&flang=EN&st=01",
+        "image": "https://static.sweetcare.com/img/prd/max/v-638737620360743430/nuxe-013168nz_01.jpg",
+        "directImageReviewed": true,
+        "visual": "원본 직접 표시: 단독 분홍 펌프 용기, NUXE Very rose Delicate Cleansing Oil 및 150ml 라벨, 광고/모델 없음. 국내 상품명 용량 일치, 국내 리뉴얼 사진 접근 실패.",
+        "termsUrl": "https://www.sweetcare.com/us/help/terms-use-i-6",
+        "restriction": "사이트 자료 명시 허용 범위에서만 사용 가능",
+        "status": "excluded_source",
+        "nextAction": "허용된 별도 자산 조사, 제한 원본 재호스팅 금지",
+        "rightsConfirmed": false,
+        "reuseBasis": "unverified",
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false
+      }
+    ]
   }
 }
