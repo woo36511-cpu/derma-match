@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T22:51:00Z",
+  "updatedAt": "2026-12-22T22:57:30Z",
   "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "previousVerifiedFormulaRecords": 603,
   "lastCheckedLookupId": "listed:460799e547ab29df8bf82506",
@@ -55271,9 +55271,19 @@
       "formulaHash": "c908ca3555da9103c7b07888fc588c8400897a8ffc81e3e7f9a178f38fceb6a9",
       "publication": "review_pr_open_full_ci_and_replay_pending",
       "reason": "공식 상세 법정 전성분 고시 전체 직접 판독, 제품명·매수·내용물 용량 일치. 수치 내부 쉼표와 1,2-헥산다이올 유지, 원문 순서 보존.",
-      "nextAction": "PR #1255 현재 head 전체 CI 및 읽기 전용 게시 재현 확인, 매수 ID와 기존 공식·listed 데이터 보존 확인 후 병합. 특히 SKU191 무공백 쉼표 경계 자동파서와 직접 판독 배열 대조.",
+      "nextAction": "PR #1255 전체 CI 및 게시 재현에 더해 #1256 무공백 숫자 locant 경계 파서 교정의 전체 CI·재현과 실제 원문 해시 재확인. 두 변경의 안전한 통합 상태 확인 후 병합.",
       "publicationPr": 1255,
-      "publicationHead": "f5765cc87069e59e800ee4b563e38d020b468d82"
+      "publicationHead": "f5765cc87069e59e800ee4b563e38d020b468d82",
+      "sourceRecheck": {
+        "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+        "observedStateBefore": "unparseable",
+        "directOrderedCount": 31,
+        "applicationReadCount": 31,
+        "correctedLocalState": "single",
+        "correctedLocalHash": "c908ca3555da9103c7b07888fc588c8400897a8ffc81e3e7f9a178f38fceb6a9",
+        "parserPr": 1256,
+        "parserHead": "55e196bee22c7a6eb255d7806e31f91ab5beffeb"
+      }
     },
     {
       "id": "listed:56668ae018842a0b2fd6780c",
@@ -55421,7 +55431,7 @@
     "actualMainLoss": [],
     "newlyQueuedBrandHandoffs": 13,
     "productionDeploymentRequested": false,
-    "notes": "#1252 최신 head CI 51179947877 및 읽기 전용 재현 51179947723 job 158071529667 성공, 이전 602개 보존 및 1개 순증 실제 main 확인. 퐁당 2개 공식 상세 이미지 직접 판독(33/47), 원본 이미지 byte SHA 및 일반 경로 지원 전까진 원장 보존. 풀리 2개 공식 전체 고시(31/33) #1255 CI/재현 대기. 퓨리토/퓨어그램 2개 보류. 제로이드 325 기존 기록 이미 완료 유지. 추천·사용자·운영 변경 없음."
+    "notes": "#1252 최신 head CI 51179947877 및 읽기 전용 재현 51179947723 job 158071529667 성공, 이전 602개 보존 및 1개 순증 실제 main 확인. 퐁당 2개 공식 상세 이미지 직접 판독(33/47), 원본 이미지 byte SHA 및 일반 경로 지원 전까진 원장 보존. 풀리 2개 공식 전체 고시(31/33) #1255 CI/재현 대기. 퓨리토/퓨어그램 2개 보류. 제로이드 325 기존 기록 이미 완료 유지. 추천·사용자·운영 변경 없음. 풀리 SKU191의 무공백 전성분 경계에서 기존 티르티르와 동일 파서 오류 실제 재현, 수정 #1256 별도 PR 및 4개 테스트 성공, 해시 일치. 적용 조건 충족 전 #1255 병합 보류."
   },
   "mergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -63927,7 +63937,20 @@
               ]
             ],
             "reason": "공식 19개 순서 일치. 공백 없는 구분자 뒤 1,2-헥산다이올에 구분 쉼표를 누락하는 파서 문제 확인; 원본 HTML로 별도 회귀 검증 필요.",
-            "normalizedOrderedMatch": true
+            "normalizedOrderedMatch": true,
+            "parserFollowup": {
+              "checkAt": "2026-12-22T22:57:30Z",
+              "base": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+              "pr": 1256,
+              "head": "55e196bee22c7a6eb255d7806e31f91ab5beffeb",
+              "relatedNewProduct": "listed:e89f74a517fe4affff2452ca",
+              "reason": "동일 무공백 숫자 접두어 성분 경계 파서 문제, 별개 사고로 집계하지 않음.",
+              "newProductObservedBefore": "unparseable",
+              "directOrderedCount": 31,
+              "afterLocalHash": "c908ca3555da9103c7b07888fc588c8400897a8ffc81e3e7f9a178f38fceb6a9",
+              "localTests": "4/4",
+              "status": "full_ci_and_replay_pending"
+            }
           },
           "retainedInMain": true
         },
@@ -69846,6 +69869,20 @@
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1255",
       "ciRunId": 51190778860,
       "replayRunId": 51190779015
+    },
+    {
+      "pr": 1256,
+      "head": "55e196bee22c7a6eb255d7806e31f91ab5beffeb",
+      "base": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+      "lookupIds": [
+        "listed:e89f74a517fe4affff2452ca",
+        "listed:302aedba03a115ed2b23d617"
+      ],
+      "formulaIds": [],
+      "status": "parser_correction_ci_replay_pending",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1256",
+      "ciRunId": 51192052225,
+      "replayRunId": 51192051816
     }
   ],
   "nextBatchResearch": {
