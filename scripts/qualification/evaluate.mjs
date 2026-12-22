@@ -1,3 +1,4 @@
+import { manualApprovalReviewReason } from './manualApprovalReview.mjs';
 import { readUsageProfile } from './cleanserUsageProfile.mjs';
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
@@ -108,6 +109,8 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
     if(locked&&hardVeto)return stop('hold',[hardVeto],{...details,existingReviewRequired:true});
     return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],functional.status==='source_conflict'||functional.pendingIdentityReview?{...details,functionalRecheck:functionalBlock}:details);
   }
+  const manualReview=manualApprovalReviewReason(lookupId,hash);
+  if(manualReview)return stop('hold',[manualReview],details);
   if(hardVeto)return stop('hold',[hardVeto],details);
   const {get,conflict}=qualificationFactResolver({lookupId,formula:f,hash,evidence:e,alternate,now});
   if(conflict)return stop('hold',['alternate_source_conflict_review'],details);

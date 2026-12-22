@@ -48,3 +48,31 @@ test('sunscreen daily minimum additionally requires exact reviewed SPF/PA, not a
  assert.deepEqual(record.dailyReview.sunProtection,sun.value);assert.equal(record.hydrationLevel,null);
  assert.equal(daily.buildRecord({...a,evidence:{...e,facts:{sunProtection:{...sun,value:{spf:'100',pa:'++++'}}}}}),null);
 });
+
+import { readFileSync } from 'node:fs';
+import { manualApprovalReviews,manualApprovalReviewReason } from './manualApprovalReview.mjs';
+import { proposeBasicCareApprovals } from './proposeBasicCareApprovals.mjs';
+test('manual approval review preserves exact prior exclusions and does not block other candidates',async()=>{
+ const all=JSON.parse(readFileSync(new URL('../../src/data/verifiedRoutineFormulas.json',import.meta.url),'utf8'));
+ const strict=JSON.parse(readFileSync(new URL('../../src/data/catalogRecommendationApprovals.json',import.meta.url),'utf8'));
+ const basic=JSON.parse(readFileSync(new URL('../../src/data/basicCareRecommendationApprovals.json',import.meta.url),'utf8'));
+ const held=Object.keys(manualApprovalReviews);
+ assert.equal(held.length,7);
+ const formulas={[id]:f}; const products=[p];
+ for(const key of held){
+  const formula=all[key]; assert.ok(formula,key); const hash=fingerprint(formula);
+  assert.equal(hash,manualApprovalReviews[key].formulaHash,key);
+  assert.equal(manualApprovalReviewReason(key,hash),'manual_approval_review_pending');
+  assert.equal(manualApprovalReviewReason(key,'changed'),'manual_approval_identity_review');
+  assert.ok(!strict.some(x=>x.lookupId===key)); assert.ok(!basic.records.some(x=>x.lookupId===key));
+  const listing={id:key,name:formula.name,brand:'review fixture',category:formula.category,volume:formula.volume,officialUrl:formula.sourceUrl,sourceMarket:'KR'};
+  assert.deepEqual(evaluate({lookupId:key,listing,formula,now:Date.parse('2026-12-23T09:00:00+09:00')}).gaps,['manual_approval_review_pending']);
+  formulas[key]=formula;products.push(listing);
+ }
+ assert.equal(manualApprovalReviewReason(id,fingerprint(f)),null);
+ const select=async records=>records.map(x=>({...x,id:x.lookupId}));
+ const result=await proposeBasicCareApprovals({registry:{records:[]},formulas,listings:{products,discontinued:[]},evidenceById:{},occupiedCheck:()=>false,select,selectTarget:select,experienceCheck:async()=>true,experienceUnavailableCheck:async()=>true,allowPractical:true,allowDailyMinimum:true,now:Date.parse('2026-12-23T09:00:00+09:00')});
+ assert.deepEqual(result.added.map(x=>x.lookupId),[id]);
+ assert.ok(held.every(key=>result.dailyReviewResults.some(x=>x.lookupId===key&&x.reason==='manual_approval_review_pending')));
+ assert.ok(held.every(key=>!result.registry.records.some(x=>x.lookupId===key)));
+});
