@@ -32540,5 +32540,74 @@
       "Production alias and photo map verified, actual screen count remains unverified.",
       "Original image visual review not equivalent to binary hash or usage license."
     ]
+  },
+  "photoImageSearchResearch20261222_1720": {
+    "checkedAt": "2026-12-22T17:20:11+09:00",
+    "main": "2b5c85bd8658b22a4b3ef32e74c19874f14c3f2c",
+    "sourceRun": 50995598622,
+    "publicationRun": 51001176612,
+    "checkpointSha": "83d0d416b57fc4ba471b98c14119d9079194e080",
+    "metrics": {
+      "mainPhotoMap": 599,
+      "productionPhotoMap": 598,
+      "priorRunEffectiveRows": 8964,
+      "priorRunMissingImageReference": 4038,
+      "priorRunMissingWithoutRegisteredSource": 3559,
+      "priorRunAttempted": 0,
+      "priorRunReady": 1,
+      "checkpointRecords": 3821,
+      "checkpointReviewRequired": 397,
+      "newResearch": 4,
+      "directImageViewed": 2,
+      "newPublicationApproved": 0
+    },
+    "production": {
+      "deploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "commit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "actualRendering": "unverified: public site open failed"
+    },
+    "discoveryMethod": "image search provider unconfirmed; direct source image opened only where reported; no binary hash or browser receipt fabricated",
+    "records": [
+      {
+        "id": "listed:305fda63f896d516c7320ae7",
+        "name": "김정문알로에 라센스 큐어 리알로에 워터 젤리 토너",
+        "page": "https://www.ssg.com/item/itemView.ssg?itemId=1000538195068",
+        "image": "https://sitem.ssgcdn.com/68/50/19/item/1000538195068_i1_750.jpg",
+        "reference": "https://m.gsshop.com/prd/prd.gs?prdid=68563213",
+        "visual": "원본 URL 실제 표시, REAL:OE WATER JELLY TONER HYDRO-GREEN 라벨 및 500ml 확인, 단독 용기와 별도 브랜드 로고. 제품 식별 가능.",
+        "reuseBasis": "unverified",
+        "status": "research_only",
+        "nextAction": "동일 제품의 별도 로고 없는 출처 및 이용 조건 확인"
+      },
+      {
+        "id": "listed:efe04c72e7866ab3210a737e",
+        "name": "나노레시피 바쿠치올 세럼 10000ppm 원액",
+        "page": "https://www.coupang.com/vp/products/7670664308?itemId=25223205129&vendorItemId=88134889738",
+        "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/ad42/f7ea1f9a2039d1c3c932aa20a9e461f7b1092c646d24cf7bd2cbe32cfdd0.png",
+        "visual": "원본 URL 실제 표시, NANO RECIPE Bakuchiol Liquid 10,000 ppm 30ml 라벨 일치, 단독 드로퍼 용기, 별도 광고와 인물 없음.",
+        "reuseBasis": "unverified",
+        "status": "research_only",
+        "nextAction": "쿠팡 API 없이 허용 출처 또는 이용 조건 확인; 기존 승인 원장과 대조"
+      },
+      {
+        "id": "listed:d9f13c7eef4427969bf09bf4",
+        "name": "네오젠 리얼 프레쉬 클렌징폼 그린티",
+        "page": "https://luxiface.com/en-ca/products/neogen-dermalogy-real-fresh-foam-cleanser-green-tea-160g",
+        "image": "https://luxiface.com/cdn/shop/files/neogen-dermalogy-real-fresh-foam-cleanser-green-tea-160g-6_720x.png?v=1697872230",
+        "visual": "검색 미리보기 단독 제품, 원본 직접 열람 실패; 실제 국내 동일 제품 및 원본 미검증.",
+        "restriction": "https://luxiface.com/ko-ca/policies/terms-of-service",
+        "status": "excluded_source",
+        "nextAction": "명시적 비상업 이용 및 사전 서면 동의 조건 때문에 다른 허용 출처 조사"
+      },
+      {
+        "id": "listed:018888baf9ed11937cbe505e",
+        "name": "넘버즈인 3번 보들보들 결 화잘먹 로션",
+        "page": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001833",
+        "status": "catalog_scope_review",
+        "visual": "판매 페이지 150ml 기획 +100ml 확인. 이미지 검색의 해외 No.3 Bifida Bakuchiol Zero Pore Milky Moisturizer는 동일 리뉴얼 미확인. 원본 사진 기술 승인 안 함.",
+        "nextAction": "등록 담당에게 기획상품 범위 검토 및 정확한 개별 본품 사진 확인"
+      }
+    ],
+    "notes": "Existing collection and publication runs checked for active status; no active matches at lookup. No main change or deployment. Photo-only publication committed 2b5c85bd8 at 17:07 KST; production alias still points to prior deployment. Source queue research records are not approval."
   }
 }
