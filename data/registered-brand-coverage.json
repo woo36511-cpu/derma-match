@@ -87924,15 +87924,9 @@
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": "e8271579d70b3aadb54c2cee35926028fada29c2",
     "currentMainWorkflow": {
-      "commit": "f4ed9ff7f9c2fe1cf9905a2e9220d31a30f048dc",
-      "workflowRuns": [
-        {
-          "id": 48525710667,
-          "name": "Product and app regression checks",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ]
+      "id": 51073475900,
+      "headSha": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
+      "status": "in_progress"
     },
     "rejectedAttemptHistory": [
       {
@@ -88009,7 +88003,11 @@
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
       "reason": "직전 READY 운영 요청 후 6시간 미경과; 최신 main 병합은 운영 대기, 이전 회차 실제 확인 4건 반복 집계하지 않음",
-      "productionSearchVerifiedIds": []
+      "productionSearchVerifiedIds": [],
+      "latestMainWorkflowRunId": 51073475900,
+      "latestMainWorkflowStatus": "in_progress",
+      "compareStatus": "ahead",
+      "mainAheadBy": 5
     },
     "latestProductionCheck": {
       "checkedAt": "2026-12-21T19:48:00.000Z",
@@ -89127,7 +89125,11 @@
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
       "reason": "직전 READY 운영 요청 후 6시간 미경과; 최신 main 병합은 운영 대기, 이전 회차 실제 확인 4건 반복 집계하지 않음",
-      "productionSearchVerifiedIds": []
+      "productionSearchVerifiedIds": [],
+      "latestMainWorkflowRunId": 51073475900,
+      "latestMainWorkflowStatus": "in_progress",
+      "compareStatus": "ahead",
+      "mainAheadBy": 5
     },
     "brandSearchEvidenceHandoffKeenoniks": {
       "checkedAt": "2026-12-21T14:49:58.518Z",
@@ -90346,7 +90348,33 @@
       {
         "pr": 1232,
         "head": "967c1fb5305f8e983fe2b718e1a28905e592073e",
-        "status": "open_ci_pending"
+        "status": "open_ci_pending",
+        "workflowRuns": [
+          {
+            "id": 51074323234,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 51074323228,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51074323281,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51074323490,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       }
     ],
     "production": {
@@ -90363,7 +90391,11 @@
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
       "reason": "직전 READY 운영 요청 후 6시간 미경과; 최신 main 병합은 운영 대기, 이전 회차 실제 확인 4건 반복 집계하지 않음",
-      "productionSearchVerifiedIds": []
+      "productionSearchVerifiedIds": [],
+      "latestMainWorkflowRunId": 51073475900,
+      "latestMainWorkflowStatus": "in_progress",
+      "compareStatus": "ahead",
+      "mainAheadBy": 5
     },
     "previousBatch": {
       "checkedAt": "2026-12-22T12:46:20Z",
