@@ -32361,5 +32361,184 @@
       "No new actual production rendering check; no new deployment or main changes.",
       "Latest collection success and checkpoint persistence verified; throughput remains zero; not proof of publication."
     ]
+  },
+  "photoImageSearchResearch20261222_1624": {
+    "checkedAt": "2026-12-22T16:24:04+09:00",
+    "main": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f",
+    "sourceRun": 50995598622,
+    "checkpointCommit": "c3d2c380229ab4f688ca03d307bccc4de67e268d",
+    "checkpointSha": "83d0d416b57fc4ba471b98c14119d9079194e080",
+    "metrics": {
+      "effectiveRows": 8964,
+      "missingImageReference": 4038,
+      "missingWithoutRegisteredSource": 3559,
+      "attempted": 0,
+      "firstAttempts": 0,
+      "reattempts": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "collectionEligibleRows": 1370,
+      "candidateCount": 466,
+      "readyCount": 1,
+      "twoCheckPassCount": 1,
+      "mainPhotoMap": 598,
+      "productionPhotoMap": 598,
+      "sourceResearchActions": {
+        "find_exact_product_source": 2257,
+        "find_independent_alternative_source": 302,
+        "clarify_product_offer_before_photo": 588,
+        "review_exact_catalog_reference": 1,
+        "identify_brand_and_product": 411
+      }
+    },
+    "production": {
+      "deploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "commit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "createdAt": "2026-12-22T15:47:18.180+09:00",
+      "alias": "dearsince.vercel.app",
+      "status": "READY",
+      "actualBrowserRendering": "unverified: originating browser context unavailable"
+    },
+    "discoveryMethod": "Public image search; provider not confirmed as Google; exact original inspected only when available; no access bypass.",
+    "records": {
+      "listed:508e26b29db70b42406780b7": {
+        "name": "가히 캐비아 PDRN EGF 앰플",
+        "status": "reference_only",
+        "referencePages": [
+          "https://kahicosmetics.co.kr/product/detail.html?product_no=396",
+          "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-pdrn-egf-%EC%95%B0%ED%94%8C-20ml/390/",
+          "https://m.gsshop.com/prd/prd.gs?mseq=448328-2&prdid=1128307937"
+        ],
+        "reason": "2ml detail reader unavailable; public 20ml name matches, but no exact original photo checked. Photo volume difference alone is not disqualifying; underlying same product/edition visual match remains unverified.",
+        "nextAction": "Find exact single product image from independent accessible source.",
+        "directImageReviewed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "priorResearchKeys": [
+          "photoReferenceResearch20261221_01_kahi_gash"
+        ]
+      },
+      "listed:e662b9d3505c9f8feaf26c8f": {
+        "name": "가히 캐비아 PDRN EGF 앰플",
+        "status": "reference_only",
+        "sourcePage": "https://m.gsshop.com/prd/prd.gs?mseq=448328-2&prdid=1128307937",
+        "officialReference": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EC%BA%90%EB%B9%84%EC%95%84-pdrn-egf-%EC%95%B0%ED%94%8C-20ml/390/",
+        "reason": "20ml name matches both official page and single product retailer disclosure; original image not visually checked.",
+        "nextAction": "Find exact original asset and terms; consider same product reuse only after visual match.",
+        "directImageReviewed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "priorResearchKeys": [
+          "photoReferenceResearch20261221_01_kahi_gash"
+        ]
+      },
+      "listed:c8fdda9a9cfab34d6be7c953": {
+        "name": "가히 캐비 글로우 세럼",
+        "status": "reference_only",
+        "referencePages": [
+          "https://www.happykahi.com/",
+          "https://item.gmarket.co.kr/Item?goodsCode=4415573677",
+          "https://www.ebay.com/itm/227281946741",
+          "https://www.qoo10.jp/gmkt.inc/Goods/Goods.aspx?goodscode=1211768091"
+        ],
+        "reason": "Exact 50ml name matched multiple public sources. Official SKU 406 reader failed, retailer gallery text not actual visual inspection. No original image verified.",
+        "nextAction": "Find actual clean standalone original from a permitted source.",
+        "directImageReviewed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "priorResearchKeys": [
+          "photoReferenceResearch20261221_01_kahi_gash"
+        ]
+      },
+      "listed:d301540819347c5d5c01b115": {
+        "name": "가히 링클바운스 콜라겐 미스트앰플",
+        "status": "restricted_alternative",
+        "sourcePage": "https://www.walmart.com/ip/5375611535",
+        "image": "https://i5.walmartimages.com/asr/c32fc397-fc84-4a5f-b6e4-df2abe637e28.e0f4a85951fc941039fc17beec6f72d5.jpeg",
+        "visualEvidence": "Image search preview pink KAHI bottle and matching box labelled Wrinkle Bounce Collagen Mist Ampoule 120ml; actual original URL reader failed.",
+        "officialReference": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EB%A7%81%ED%81%B4%EB%B0%94%EC%9A%B4%EC%8A%A4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%AF%B8%EC%8A%A4%ED%8A%B8%EC%95%B0%ED%94%8C-120ml/177/",
+        "rightsStatus": "restricted",
+        "terms": "https://www.walmart.com/help/article/walmart-com-terms-of-use/3b75080af40340d6bbd596f116fae5a0",
+        "reason": "Section 11 expressly restricts commercial display/republication and data extraction. Do not reuse or retry this source.",
+        "nextAction": "Independent permitted asset.",
+        "directImageReviewed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false,
+        "priorResearchKeys": [
+          "photoReferenceResearch20261221_01_kahi_gash"
+        ]
+      },
+      "listed:59e0655fe97aa029b2c14ac0": {
+        "name": "나이팅게일 데일리 더마 클렌징패드 마일드 애씨드",
+        "status": "restricted_alternative",
+        "sourcePage": "https://www.hwahae.com/en/products/Nightingale-DAILY-DERMA-CLEANSING-PADS-MILD-ACID/1866368",
+        "image": "https://img.hwahae.co.kr/products/1866368/1866368_20221018143041.jpg",
+        "directImageReviewed": true,
+        "productIdentifiable": true,
+        "singleProductVerified": true,
+        "visualEvidence": "Public image search returned original CDN URL; opened before source page restriction check. Actual 720x720 rendered single clear jar with white lid and blue label Nightingale DAILY DERMA CLEANSING PADS mild acid pH 5.5; no model or extra advertising. Official SKU 456 identifies 70 pads and corresponding product name.",
+        "officialReference": "https://nightingale.co.kr/product/detail.html?cate_no=96&display_group=1&product_no=456",
+        "rightsStatus": "restricted_source_access",
+        "terms": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+        "reason": "Global source page requests robot verification; no bypass attempted after restriction observed. Korean service terms prohibit unauthorized commercial reuse; applicability to global specific asset not established. Do not publish this asset or retry restricted source.",
+        "nextAction": "Find permitted alternate single jar photo.",
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false
+      },
+      "listed:7b24d948aeda1299955b3120": {
+        "name": "나노레시피 카밍 부스터 로션",
+        "status": "reference_only",
+        "sourcePage": "https://nanorecipe.com/products/2227801966",
+        "reason": "Public exact product page identifies 100ml lotion; no original image directly verified.",
+        "nextAction": "Search independent exact image or authorized gallery.",
+        "directImageReviewed": false,
+        "rightsConfirmed": false,
+        "binaryHashVerified": false,
+        "productionBrowserVerified": false,
+        "collectionAuthorized": false,
+        "publicationAllowed": false
+      }
+    },
+    "scopeReview": {
+      "reason": "Current sourceResearchQueue includes explicit multipacks in find_exact_product_source; do not alter catalog in photo task. Registration owner should reconcile whether these are correctly scoped single-product IDs.",
+      "examples": [
+        {
+          "id": "listed:34c02b8700ed394b0d17c66a",
+          "name": "구달 라이스 밀크 보습 크림, 70ml, 15개"
+        },
+        {
+          "id": "listed:fbd31a080c9c3179424996c6",
+          "name": "그라펜 카밍 그린 세럼, 50ml, 2개"
+        },
+        {
+          "id": "listed:38ce58bcf09f5f7388ff48d6",
+          "name": "김정문알로에 큐어 하이드라 수딩 토너, 130ml, 2개"
+        },
+        {
+          "id": "listed:fd9ba92e3846126301b4d842",
+          "name": "김정문알로에 하이드라 365 수딩 크림, 80ml, 2개"
+        }
+      ]
+    },
+    "limitations": [
+      "Collection and persistence successful, no actual newly attempted automatic candidates; no new approval or main/deploy writes.",
+      "Production alias and photo map verified, actual screen count remains unverified.",
+      "Original image visual review not equivalent to binary hash or usage license."
+    ]
   }
 }
