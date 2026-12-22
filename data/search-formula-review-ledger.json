@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T09:43:49Z",
-  "catalogCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
-  "previousVerifiedFormulaRecords": 587,
-  "lastCheckedLookupId": "listed:54deccbe9153c60318be74d8",
+  "updatedAt": "2026-12-22T10:43:43Z",
+  "catalogCommit": "abd655429e34465b5d45c5b579be2de72a0ab958",
+  "previousVerifiedFormulaRecords": 591,
+  "lastCheckedLookupId": "listed:bddf9350b32fdfaf7dddf6e9",
   "nextLookupIds": [
-    "listed:1f342664fc6d81b2cac81d67",
-    "listed:a130c649d83bccec49f4475f",
-    "listed:160019cd8da02d0e319b5f8a",
-    "listed:a26b7e2dc29b6dd836519163",
-    "listed:d4bb929a27ba62e8dbb351b2",
-    "listed:bddf9350b32fdfaf7dddf6e9"
+    "listed:2f9cf3d9079afbbe05a5eb11",
+    "listed:f6dbe9b87b011eebcbd72f2e",
+    "listed:9e58c8190830b60a91bf7b4c",
+    "listed:76436e1ec8fa0de081c3b34c",
+    "listed:7c321cffb307d440b561610a",
+    "listed:db1768a7188ef0f38e9b3f95"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -2311,7 +2311,13 @@
       "checkedAt": "2026-12-22T05:55:50Z"
     },
     "listed:2d950f60d6c76dbd37556b12",
-    "listed:54deccbe9153c60318be74d8"
+    "listed:54deccbe9153c60318be74d8",
+    "listed:1f342664fc6d81b2cac81d67",
+    "listed:a130c649d83bccec49f4475f",
+    "listed:160019cd8da02d0e319b5f8a",
+    "listed:a26b7e2dc29b6dd836519163",
+    "listed:d4bb929a27ba62e8dbb351b2",
+    "listed:bddf9350b32fdfaf7dddf6e9"
   ],
   "records": [
     {
@@ -47042,7 +47048,33 @@
       "reused": false,
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
-      "mergeCommit": "f125df98a81613a5414f008417af04632415d0c7"
+      "mergeCommit": "f125df98a81613a5414f008417af04632415d0c7",
+      "latestPipelineRecheck": {
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "replayRunId": 51025490048,
+        "jobId": 157535934209,
+        "sourceSnapshotRunId": 51016581341,
+        "replayHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+        "diagnostic": {
+          "id": "listed:bd2ef031a94051945279f3db",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T09:12:31.556Z",
+          "savedCheckedAt": "2026-12-21T03:43:20Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "single",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
+          "ingredientCount": 41,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        "reason": "국내 공식 전체 순서 일치. 수집기의 고시 필드 충돌을 원본 HTML로 재현하기 전까지 수집기 보류 유지."
+      }
     },
     {
       "id": "listed:a371c9e2b34dc35107af0a61",
@@ -51895,7 +51927,33 @@
       "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1216,
       "publicationHead": "3eae56fe762233b6618f927f4f8d2bcf042e3eb6",
-      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f"
+      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f",
+      "latestPipelineRecheck": {
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "replayRunId": 51025490048,
+        "jobId": 157535934209,
+        "sourceSnapshotRunId": 51016581341,
+        "replayHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+        "diagnostic": {
+          "id": "listed:f43f0f24c13dc2fd3def5313",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/236/category/152/display/1/",
+          "ingredientCount": 60,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        "reason": "국내 공식 전체 순서 일치. 수집기의 고시 필드 충돌을 원본 HTML로 재현하기 전까지 수집기 보류 유지."
+      }
     },
     {
       "name": "코페르 글로우케어 B3 토너",
@@ -51961,7 +52019,33 @@
       "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1216,
       "publicationHead": "3eae56fe762233b6618f927f4f8d2bcf042e3eb6",
-      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f"
+      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f",
+      "latestPipelineRecheck": {
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "replayRunId": 51025490048,
+        "jobId": 157535934209,
+        "sourceSnapshotRunId": 51016581341,
+        "replayHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+        "diagnostic": {
+          "id": "listed:448902b325999e9466252262",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%EA%B8%80%EB%A1%9C%EC%9A%B0%EC%BC%80%EC%96%B4-b3-%ED%86%A0%EB%84%88-200ml/203/category/152/display/1/",
+          "ingredientCount": 40,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        "reason": "국내 공식 전체 순서 일치. 수집기의 고시 필드 충돌을 원본 HTML로 재현하기 전까지 수집기 보류 유지."
+      }
     },
     {
       "name": "코페르 루미너스 듀이 세럼",
@@ -52045,7 +52129,33 @@
       "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1216,
       "publicationHead": "3eae56fe762233b6618f927f4f8d2bcf042e3eb6",
-      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f"
+      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f",
+      "latestPipelineRecheck": {
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "replayRunId": 51025490048,
+        "jobId": 157535934209,
+        "sourceSnapshotRunId": 51016581341,
+        "replayHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+        "diagnostic": {
+          "id": "listed:a6d543b36c3f02cd26ae2f41",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%EB%A3%A8%EB%AF%B8%EB%84%88%EC%8A%A4-%EB%93%80%EC%9D%B4-%EC%84%B8%EB%9F%BC-29g/247/category/152/display/1/",
+          "ingredientCount": 58,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        "reason": "국내 공식 전체 순서 일치. 수집기의 고시 필드 충돌을 원본 HTML로 재현하기 전까지 수집기 보류 유지."
+      }
     },
     {
       "name": "코페르 큐리페어 밸런스 에멀젼",
@@ -52157,7 +52267,33 @@
       "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1216,
       "publicationHead": "3eae56fe762233b6618f927f4f8d2bcf042e3eb6",
-      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f"
+      "publishedMainCommit": "cbb1c6fd7ce232fc20f7eea34a1b8d3668fd7d8f",
+      "latestPipelineRecheck": {
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "replayRunId": 51025490048,
+        "jobId": 157535934209,
+        "sourceSnapshotRunId": 51016581341,
+        "replayHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+        "diagnostic": {
+          "id": "listed:af79771b62531b11cf43fa2f",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%97%90%EB%A9%80%EC%A0%BC-200ml/139/category/152/display/1/",
+          "ingredientCount": 85,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        "reason": "국내 공식 전체 순서 일치. 수집기의 고시 필드 충돌을 원본 HTML로 재현하기 전까지 수집기 보류 유지."
+      }
     },
     {
       "id": "listed:e3c7c6b042415eee311c54bf",
@@ -52400,9 +52536,10 @@
       "ingredientCount": 33,
       "ingredientHash": "2fe40e83494974607e2dd260333fb42ec5446b72802ae7be3fc133b1e8aa19bd",
       "formulaHash": "e9f73fd9330d3d5074b0ee89e16c29bb236e789387633c7f605ecef7e9499bc6",
-      "publication": "verified_source_pr_open_pending_ci",
+      "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1224,
-      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6"
+      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+      "publishedMainCommit": "abd655429e34465b5d45c5b579be2de72a0ab958"
     },
     {
       "name": "클랍 클린&액티브 클렌징 로션",
@@ -52442,9 +52579,10 @@
       "ingredientCount": 18,
       "ingredientHash": "409a33e3e4bab9b2244ee4dbfb1044e3d7574d2b9c69a7f89a79afcbf88e9d56",
       "formulaHash": "299600e02beff67f130a6a697a0930f006a709b472709faec5d1debd6d7713a5",
-      "publication": "verified_source_pr_open_pending_ci",
+      "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1224,
-      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6"
+      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+      "publishedMainCommit": "abd655429e34465b5d45c5b579be2de72a0ab958"
     },
     {
       "name": "클랍 A 클래식 리바이탈 세럼",
@@ -52497,9 +52635,10 @@
       "ingredientCount": 31,
       "ingredientHash": "152b5fc533c656f995f7ca63db43916a0cf937f523f387134197751f992bfc5f",
       "formulaHash": "294ead8b06103451f6b01c6a6e5353c16fb437b403480652470d4b36dcbe1b5c",
-      "publication": "verified_source_pr_open_pending_ci",
+      "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1224,
-      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6"
+      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+      "publishedMainCommit": "abd655429e34465b5d45c5b579be2de72a0ab958"
     },
     {
       "name": "클랍 A 클래식 크림",
@@ -52576,9 +52715,10 @@
       "ingredientCount": 55,
       "ingredientHash": "9410da12fa9c0ca9663fb52ed50867055e233c658a8d38cce40c6c13e645fdca",
       "formulaHash": "1d4108d8e92e539184af083f738cc7eaf32e53d0f2dbe4024d959bead22b8f42",
-      "publication": "verified_source_pr_open_pending_ci",
+      "publication": "merged_main_pending_production_handoff",
       "publicationPr": 1224,
-      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6"
+      "publicationHead": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+      "publishedMainCommit": "abd655429e34465b5d45c5b579be2de72a0ab958"
     },
     {
       "id": "listed:2d950f60d6c76dbd37556b12",
@@ -52611,6 +52751,103 @@
       "status": "unverified_domestic_identity_or_full_disclosure",
       "reason": "공식 국내 상품번호 603, 150ml 제품명 및 일부 주요 성분은 확인했으나 전체 전성분 고시를 읽을 수 없음.",
       "nextAction": "공식 국내 제품정보 이미지·본품 포장 뒷면 또는 동일 국내 판매 버전의 공식 판매처 전체 고시 대조."
+    },
+    {
+      "id": "listed:1f342664fc6d81b2cac81d67",
+      "name": "키노닉스 히비스커스 오일 클렌징패드",
+      "brand": "키노닉스",
+      "category": "cleanser",
+      "volume": "70매",
+      "sourceProductId": "313",
+      "listingUrl": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+      "sourceUrl": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+      "evidenceUrl": "https://keenoniks.com/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "market": "KR",
+      "status": "unverified_domestic_identity_or_full_disclosure",
+      "reason": "일부 주요 성분만 공개. 공식 이미지 파일명에 파우치 및 패드 시리즈 변경 표기 확인. 포장 변경에 따른 처방 적용 범위 미확인.",
+      "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조.",
+      "versionSignalImage": "https://keenoniks.com/web/upload/NNEditor/20261217/261119_Oil20Pad20Pouch_w860_Changed20PadSeries_01.jpg"
+    },
+    {
+      "id": "listed:a130c649d83bccec49f4475f",
+      "name": "키노닉스 모링가 원스텝 클렌징 패드",
+      "brand": "키노닉스",
+      "category": "cleanser",
+      "volume": "70매",
+      "sourceProductId": "160",
+      "listingUrl": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+      "sourceUrl": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+      "evidenceUrl": "https://keenoniks.com/product/detail.html?product_no=160",
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "market": "KR",
+      "status": "unverified_domestic_identity_or_full_disclosure",
+      "reason": "70매 워터 클렌징 본품과 주요 성분 확인. 전체 국내 고시 미확인.",
+      "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+    },
+    {
+      "id": "listed:160019cd8da02d0e319b5f8a",
+      "name": "키노닉스 양배추 각질 진정 패드",
+      "brand": "키노닉스",
+      "category": "toner",
+      "volume": "70매",
+      "sourceProductId": "11",
+      "listingUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+      "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+      "evidenceUrl": "https://keenoniks.com/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/92/display/1/",
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "market": "KR",
+      "status": "unverified_domestic_identity_or_full_disclosure",
+      "reason": "70매 토너 필링 본품 확인. 동일 이름·용량 SKU 317 및 리필 191과 처방 동일성 미확인.",
+      "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+    },
+    {
+      "id": "listed:a26b7e2dc29b6dd836519163",
+      "name": "키노닉스 아줄렌 수분 밀착 패드",
+      "brand": "키노닉스",
+      "category": "toner",
+      "volume": "80매",
+      "sourceProductId": "131",
+      "listingUrl": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+      "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+      "evidenceUrl": "https://keenoniks.com/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/92/display/1/",
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "market": "KR",
+      "status": "unverified_domestic_identity_or_full_disclosure",
+      "reason": "80매 본품 확인. 리필 241과 별개이며 전체 국내 고시 미확인.",
+      "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+    },
+    {
+      "id": "listed:d4bb929a27ba62e8dbb351b2",
+      "name": "키노닉스 세라마이드 오로라 듀이 토너",
+      "brand": "키노닉스",
+      "category": "toner",
+      "volume": "300ml",
+      "sourceProductId": "275",
+      "listingUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+      "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+      "evidenceUrl": "https://keenoniks.com/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "market": "KR",
+      "status": "unverified_domestic_identity_or_full_disclosure",
+      "reason": "300ml 공식 본품 확인. 전체 국내 전성분 미확인.",
+      "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+    },
+    {
+      "id": "listed:bddf9350b32fdfaf7dddf6e9",
+      "name": "키노닉스 비타 씨 브라이트닝 세럼",
+      "brand": "키노닉스",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "272",
+      "listingUrl": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+      "sourceUrl": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+      "evidenceUrl": "https://keenoniks.com/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "market": "KR",
+      "status": "unverified_domestic_identity_or_full_disclosure",
+      "reason": "30ml 공식 본품 확인. 해외 판매 자료 및 유사명 시트런 세럼은 동일 국내 현행 SKU 근거 부족.",
+      "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
     }
   ],
   "counts": {
@@ -52622,94 +52859,145 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-22T09:43:49Z",
-    "catalogCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
+    "checkedAt": "2026-12-22T10:43:43Z",
+    "catalogCommit": "abd655429e34465b5d45c5b579be2de72a0ab958",
     "lookupIds": [
-      "listed:b6f3ff402f3e43da014f3839",
-      "listed:2d9e6ae558a2838baac9a014",
-      "listed:5b6ec1f79a0bfefcede8c27c",
-      "listed:3367a49912f1ef037fc9fbf8",
-      "listed:2d950f60d6c76dbd37556b12",
-      "listed:54deccbe9153c60318be74d8"
+      "listed:1f342664fc6d81b2cac81d67",
+      "listed:a130c649d83bccec49f4475f",
+      "listed:160019cd8da02d0e319b5f8a",
+      "listed:a26b7e2dc29b6dd836519163",
+      "listed:d4bb929a27ba62e8dbb351b2",
+      "listed:bddf9350b32fdfaf7dddf6e9"
     ],
-    "newlyVerifiedSourceIds": [
+    "newlyVerifiedSourceIds": [],
+    "newHolds": [
+      {
+        "id": "listed:1f342664fc6d81b2cac81d67",
+        "name": "키노닉스 히비스커스 오일 클렌징패드",
+        "brand": "키노닉스",
+        "category": "cleanser",
+        "volume": "70매",
+        "sourceProductId": "313",
+        "listingUrl": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+        "sourceUrl": "https://www.keenoniks.co.kr/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+        "evidenceUrl": "https://keenoniks.com/product/%ED%9E%88%EB%B9%84%EC%8A%A4%EC%BB%A4%EC%8A%A4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8C%A8%EB%93%9C-70%EB%A7%A4/313/category/54/display/1/",
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "market": "KR",
+        "status": "unverified_domestic_identity_or_full_disclosure",
+        "reason": "일부 주요 성분만 공개. 공식 이미지 파일명에 파우치 및 패드 시리즈 변경 표기 확인. 포장 변경에 따른 처방 적용 범위 미확인.",
+        "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조.",
+        "versionSignalImage": "https://keenoniks.com/web/upload/NNEditor/20261217/261119_Oil20Pad20Pouch_w860_Changed20PadSeries_01.jpg"
+      },
+      {
+        "id": "listed:a130c649d83bccec49f4475f",
+        "name": "키노닉스 모링가 원스텝 클렌징 패드",
+        "brand": "키노닉스",
+        "category": "cleanser",
+        "volume": "70매",
+        "sourceProductId": "160",
+        "listingUrl": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+        "sourceUrl": "https://www.keenoniks.co.kr/product/%EB%AA%A8%EB%A7%81%EA%B0%80-%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C70%EB%A7%A4/160/category/54/display/1/",
+        "evidenceUrl": "https://keenoniks.com/product/detail.html?product_no=160",
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "market": "KR",
+        "status": "unverified_domestic_identity_or_full_disclosure",
+        "reason": "70매 워터 클렌징 본품과 주요 성분 확인. 전체 국내 고시 미확인.",
+        "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+      },
+      {
+        "id": "listed:160019cd8da02d0e319b5f8a",
+        "name": "키노닉스 양배추 각질 진정 패드",
+        "brand": "키노닉스",
+        "category": "toner",
+        "volume": "70매",
+        "sourceProductId": "11",
+        "listingUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+        "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/93/display/1/",
+        "evidenceUrl": "https://keenoniks.com/product/%EC%96%91%EB%B0%B0%EC%B6%94-%EA%B0%81%EC%A7%88-%EC%A7%84%EC%A0%95-%ED%8C%A8%EB%93%9C-70%EB%A7%A4/11/category/92/display/1/",
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "market": "KR",
+        "status": "unverified_domestic_identity_or_full_disclosure",
+        "reason": "70매 토너 필링 본품 확인. 동일 이름·용량 SKU 317 및 리필 191과 처방 동일성 미확인.",
+        "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+      },
+      {
+        "id": "listed:a26b7e2dc29b6dd836519163",
+        "name": "키노닉스 아줄렌 수분 밀착 패드",
+        "brand": "키노닉스",
+        "category": "toner",
+        "volume": "80매",
+        "sourceProductId": "131",
+        "listingUrl": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+        "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/93/display/1/",
+        "evidenceUrl": "https://keenoniks.com/product/%EC%95%84%EC%A4%84%EB%A0%8C-%EC%88%98%EB%B6%84-%EB%B0%80%EC%B0%A9-%ED%8C%A8%EB%93%9C-80%EB%A7%A4/131/category/92/display/1/",
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "market": "KR",
+        "status": "unverified_domestic_identity_or_full_disclosure",
+        "reason": "80매 본품 확인. 리필 241과 별개이며 전체 국내 고시 미확인.",
+        "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+      },
+      {
+        "id": "listed:d4bb929a27ba62e8dbb351b2",
+        "name": "키노닉스 세라마이드 오로라 듀이 토너",
+        "brand": "키노닉스",
+        "category": "toner",
+        "volume": "300ml",
+        "sourceProductId": "275",
+        "listingUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+        "sourceUrl": "https://www.keenoniks.co.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+        "evidenceUrl": "https://keenoniks.com/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%98%A4%EB%A1%9C%EB%9D%BC-%EB%93%80%EC%9D%B4-%ED%86%A0%EB%84%88-300ml/275/category/101/display/1/",
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "market": "KR",
+        "status": "unverified_domestic_identity_or_full_disclosure",
+        "reason": "300ml 공식 본품 확인. 전체 국내 전성분 미확인.",
+        "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+      },
+      {
+        "id": "listed:bddf9350b32fdfaf7dddf6e9",
+        "name": "키노닉스 비타 씨 브라이트닝 세럼",
+        "brand": "키노닉스",
+        "category": "serum",
+        "volume": "30ml",
+        "sourceProductId": "272",
+        "listingUrl": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+        "sourceUrl": "https://www.keenoniks.co.kr/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+        "evidenceUrl": "https://keenoniks.com/product/%EB%B9%84%ED%83%80-%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/272/category/65/display/1/",
+        "checkedAt": "2026-12-22T10:43:43Z",
+        "market": "KR",
+        "status": "unverified_domestic_identity_or_full_disclosure",
+        "reason": "30ml 공식 본품 확인. 해외 판매 자료 및 유사명 시트런 세럼은 동일 국내 현행 SKU 근거 부족.",
+        "nextAction": "국내 동일 본품 포장 뒷면 또는 공식 판매처의 전체 고시와 처방 적용 시점 대조."
+      }
+    ],
+    "reusedExactPriorSourceIds": [
+      "listed:bd2ef031a94051945279f3db",
+      "listed:f43f0f24c13dc2fd3def5313",
+      "listed:448902b325999e9466252262",
+      "listed:a6d543b36c3f02cd26ae2f41",
+      "listed:af79771b62531b11cf43fa2f",
+      "listed:bcbf63e25ab14e1d458fa21a"
+    ],
+    "newlyMergedFormulaIds": [
       "listed:b6f3ff402f3e43da014f3839",
       "listed:2d9e6ae558a2838baac9a014",
       "listed:5b6ec1f79a0bfefcede8c27c",
       "listed:3367a49912f1ef037fc9fbf8"
     ],
-    "newHolds": [
-      {
-        "id": "listed:2d950f60d6c76dbd37556b12",
-        "name": "클리어디어 히아줄렌 카밍 토너",
-        "brand": "클리어디어",
-        "category": "toner",
-        "volume": "200ml",
-        "sourceProductId": "570",
-        "listingUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-200ml/570/category/165/display/1/",
-        "sourceUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-200ml/570/category/165/display/1/",
-        "evidenceUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88-200ml/570/category/165/display/1/",
-        "checkedAt": "2026-12-22T09:43:49Z",
-        "market": "KR",
-        "status": "unverified_domestic_identity_or_full_disclosure",
-        "reason": "공식 국내 상품번호 570, 200ml 제품명 및 일부 주요 성분은 확인했으나 전체 전성분 고시를 읽을 수 없음.",
-        "nextAction": "공식 국내 제품정보 이미지·본품 포장 뒷면 또는 동일 국내 판매 버전의 공식 판매처 전체 고시 대조."
-      },
-      {
-        "id": "listed:54deccbe9153c60318be74d8",
-        "name": "클리어디어 히아줄렌 블레미쉬 로션",
-        "brand": "클리어디어",
-        "category": "moisturizer",
-        "volume": "150ml",
-        "sourceProductId": "603",
-        "listingUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
-        "sourceUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
-        "evidenceUrl": "https://cleardea.com/product/%ED%9E%88%EC%95%84%EC%A4%84%EB%A0%8C-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A1%9C%EC%85%98-150ml/603/category/165/display/1/",
-        "checkedAt": "2026-12-22T09:43:49Z",
-        "market": "KR",
-        "status": "unverified_domestic_identity_or_full_disclosure",
-        "reason": "공식 국내 상품번호 603, 150ml 제품명 및 일부 주요 성분은 확인했으나 전체 전성분 고시를 읽을 수 없음.",
-        "nextAction": "공식 국내 제품정보 이미지·본품 포장 뒷면 또는 동일 국내 판매 버전의 공식 판매처 전체 고시 대조."
-      }
-    ],
-    "reusedExactPriorSourceIds": [
-      "listed:d6a21a885bf1a5395139b818",
-      "listed:ab7ff63cd86264a7901deee7",
-      "lookup:nomadia:11",
-      "listed:98d83bcf0b767ec7de39a2ab",
-      "listed:e972964b67202a31dd74ff30",
-      "listed:302aedba03a115ed2b23d617",
-      "listed:ed135ebf4001a0c2321dc758",
-      "listed:23950c7ee5affa8c72eb1875",
-      "listed:ef724275c097013ff9dd05af",
-      "listed:87509a2bbe515c1afc5ec6f1"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:f43f0f24c13dc2fd3def5313",
-      "listed:448902b325999e9466252262",
-      "listed:a6d543b36c3f02cd26ae2f41",
-      "listed:af79771b62531b11cf43fa2f"
-    ],
-    "mainVerifiedRecordCount": 587,
+    "newlyQueuedBrandHandoffs": 0,
+    "mainVerifiedRecordCount": 591,
     "priorRecordsPreserved": true,
-    "remainingDirectListedPending": 4400,
+    "remainingDirectListedPending": 4396,
     "openPublications": [
       {
         "pr": 1217,
         "head": "376bbdd2c90709ab2d4931963fb494df9313bc53",
         "status": "full_ci_and_replay_green_actual_new_collector_recheck_pending"
-      },
-      {
-        "pr": 1224,
-        "head": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
-        "status": "open_waiting_full_ci_and_read_only_replay"
       }
     ],
-    "newlyQueuedBrandHandoffs": 9,
     "zeroid325Status": "prior_completed_preserved_no_repeat",
     "productionDeploymentRequested": false,
     "actualMainLoss": 0,
-    "notes": "기존 코페르 4건 main 병합 확인, 클라뷰·클랍 4건 신규 공식 고시 연결 PR, 클리어디어 2건 보류. 재현 추가 보류 12건 중 10개 공식 전체 순서 동일(2개 단순 토큰화/공백 차이); 가쉬 2개 현행 명칭·전체 처방 버전 미확인."
+    "notes": "브랜드 조사 원장 오브베이스 266 보류와 제나벨 108 기존 공식 기록 대조. 새 재현 보류 5건 공식 원문 순서 일치, main 저장 자료 보존. 톤28 수정 수집기의 실제 원본 재현 대기."
   },
   "mergeCommit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -61324,6 +61612,122 @@
       "nextAction": "공식 실제 새 수집 및 명칭 변경·처방 동일성 확인. 현행 ID/처방/보류 유지, 추천/운영 배포 변경 없음.",
       "testedMergeCommit": "252ff6de9ee8fa3fe0143a2979831edbf1080adb",
       "latestMainCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a"
+    },
+    "latestKlavuuKlappReplay": {
+      "checkedAt": "2026-12-22T10:43:43Z",
+      "pr": 1224,
+      "head": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+      "targetBase": "83036f920875e5dc5e43e78f4da1469befde7c5a",
+      "testedMergeCommit": "caabd5d7788c6391e4db5613597a36175022a7d3",
+      "runId": 51025490048,
+      "jobId": 157535934209,
+      "sourceSnapshotRunId": 51016581341,
+      "sourceSnapshotHead": "617e18d67f595140555b145ca35e7c6814c053b3",
+      "before": 591,
+      "after": 301,
+      "reviewOnly": 294,
+      "prior": {
+        "head": "376bbdd2c90709ab2d4931963fb494df9313bc53",
+        "runId": 50992798436,
+        "jobId": 157427085346,
+        "reviewOnly": 289
+      },
+      "alreadyRecordedCount": 289,
+      "newlyReviewOnly": [
+        {
+          "id": "listed:bd2ef031a94051945279f3db",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T09:12:31.556Z",
+          "savedCheckedAt": "2026-12-21T03:43:20Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "single",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
+          "ingredientCount": 41,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        {
+          "id": "listed:f43f0f24c13dc2fd3def5313",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/236/category/152/display/1/",
+          "ingredientCount": 60,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        {
+          "id": "listed:448902b325999e9466252262",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%EA%B8%80%EB%A1%9C%EC%9A%B0%EC%BC%80%EC%96%B4-b3-%ED%86%A0%EB%84%88-200ml/203/category/152/display/1/",
+          "ingredientCount": 40,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        {
+          "id": "listed:a6d543b36c3f02cd26ae2f41",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%EB%A3%A8%EB%AF%B8%EB%84%88%EC%8A%A4-%EB%93%80%EC%9D%B4-%EC%84%B8%EB%9F%BC-29g/247/category/152/display/1/",
+          "ingredientCount": 58,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        },
+        {
+          "id": "listed:af79771b62531b11cf43fa2f",
+          "changed": [],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "full_formula_or_identity_unconfirmed",
+          "reviewAttemptedAt": "2026-12-22T07:30:49.589Z",
+          "savedCheckedAt": "2026-12-22T04:49:00.000Z",
+          "reviewIdentityMatched": true,
+          "formulaChanged": false,
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "safetyReason": "identity_fields_conflicting",
+          "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%97%90%EB%A9%80%EC%A0%BC-200ml/139/category/152/display/1/",
+          "ingredientCount": 85,
+          "officialOrderedMatch": true,
+          "retainedInMain": true
+        }
+      ],
+      "removedReviewOnlyIds": [],
+      "changedReasons": [],
+      "actualMainLoss": 0
     }
   },
   "pendingPublication": {
@@ -61376,7 +61780,12 @@
     "listed:ed135ebf4001a0c2321dc758",
     "listed:23950c7ee5affa8c72eb1875",
     "listed:ef724275c097013ff9dd05af",
-    "listed:87509a2bbe515c1afc5ec6f1"
+    "listed:87509a2bbe515c1afc5ec6f1",
+    "listed:bd2ef031a94051945279f3db",
+    "listed:f43f0f24c13dc2fd3def5313",
+    "listed:448902b325999e9466252262",
+    "listed:a6d543b36c3f02cd26ae2f41",
+    "listed:af79771b62531b11cf43fa2f"
   ],
   "lastRecheckedLookupId": "listed:2b2df789210f0bd5c2bc3c6c",
   "countByCategory": {
@@ -64926,6 +65335,47 @@
       "verifiedRecordsBefore": 583,
       "verifiedRecordsAfter": 587,
       "priorRecordsPreserved": true
+    },
+    {
+      "pr": 1224,
+      "head": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+      "baseCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
+      "verifiedLookupIds": [
+        "listed:b6f3ff402f3e43da014f3839",
+        "listed:2d9e6ae558a2838baac9a014",
+        "listed:5b6ec1f79a0bfefcede8c27c",
+        "listed:3367a49912f1ef037fc9fbf8"
+      ],
+      "status": "merged_main_pending_production_handoff",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1224",
+      "mergeCommit": "abd655429e34465b5d45c5b579be2de72a0ab958",
+      "formulaIds": [
+        "listed:b6f3ff402f3e43da014f3839",
+        "listed:2d9e6ae558a2838baac9a014",
+        "listed:5b6ec1f79a0bfefcede8c27c",
+        "listed:3367a49912f1ef037fc9fbf8"
+      ],
+      "ciRunId": 51025489900,
+      "replayRunId": 51025490048,
+      "replayJobId": 157535934209,
+      "verifiedRecordsBefore": 587,
+      "verifiedRecordsAfter": 591,
+      "priorRecordsPreserved": true,
+      "mergeGuard": {
+        "statuses": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "verified": true,
+        "active": [],
+        "main": "83036f920875e5dc5e43e78f4da1469befde7c5a",
+        "head": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
+        "mergeable": true,
+        "mergeableState": "clean"
+      }
     }
   ],
   "newSearchIntake": {
@@ -65699,29 +66149,16 @@
       "reason": "읽기 전용 재현이 이전 원본 스냅샷의 톤28 4개 보류를 유지. 현재 공식 원문 대조는 이전 기록을 재사용; 수정된 수집기로 실제 HTML 새 수집/결과 검증 전 미병합.",
       "testedMergeCommit": "252ff6de9ee8fa3fe0143a2979831edbf1080adb",
       "latestMainCompatibleCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a"
-    },
-    {
-      "pr": 1224,
-      "head": "e62d6f74ae772f55d680e78dca5b09c9155717b6",
-      "baseCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
-      "verifiedLookupIds": [
-        "listed:b6f3ff402f3e43da014f3839",
-        "listed:2d9e6ae558a2838baac9a014",
-        "listed:5b6ec1f79a0bfefcede8c27c",
-        "listed:3367a49912f1ef037fc9fbf8"
-      ],
-      "status": "open_waiting_full_ci_and_read_only_replay",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1224"
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:1f342664fc6d81b2cac81d67",
-      "listed:a130c649d83bccec49f4475f",
-      "listed:160019cd8da02d0e319b5f8a",
-      "listed:a26b7e2dc29b6dd836519163",
-      "listed:d4bb929a27ba62e8dbb351b2",
-      "listed:bddf9350b32fdfaf7dddf6e9"
+      "listed:2f9cf3d9079afbbe05a5eb11",
+      "listed:f6dbe9b87b011eebcbd72f2e",
+      "listed:9e58c8190830b60a91bf7b4c",
+      "listed:76436e1ec8fa0de081c3b34c",
+      "listed:7c321cffb307d440b561610a",
+      "listed:db1768a7188ef0f38e9b3f95"
     ],
     "recheckLookupIds": [
       "listed:d535a0e52a853fdd4622c8fe",
@@ -65739,12 +66176,17 @@
       "listed:ed135ebf4001a0c2321dc758",
       "listed:23950c7ee5affa8c72eb1875",
       "listed:ef724275c097013ff9dd05af",
-      "listed:87509a2bbe515c1afc5ec6f1"
+      "listed:87509a2bbe515c1afc5ec6f1",
+      "listed:bd2ef031a94051945279f3db",
+      "listed:f43f0f24c13dc2fd3def5313",
+      "listed:448902b325999e9466252262",
+      "listed:a6d543b36c3f02cd26ae2f41",
+      "listed:af79771b62531b11cf43fa2f"
     ],
-    "reason": "오래된 미검수 검색 대기 및 공식 현행 명칭 변경 신호 우선; #1217 실제 새 수집 확인, #1224 CI와 게시 재현 확인."
+    "reason": "오래된 검색 대기 및 수집기 국내 고시 필드 충돌 재검수."
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
+    "catalogCommit": "abd655429e34465b5d45c5b579be2de72a0ab958",
     "total": 4687,
     "unique": 4687,
     "idLengthCounts": {
@@ -65754,8 +66196,8 @@
       "23": 17,
       "24": 4605
     },
-    "directVerified": 287,
-    "directPending": 4400
+    "directVerified": 291,
+    "directPending": 4396
   },
   "pendingBrandFormulaHandoffs": {
     "listed:db1768a7188ef0f38e9b3f95": {
