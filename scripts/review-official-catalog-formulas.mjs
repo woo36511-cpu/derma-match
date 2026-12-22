@@ -489,6 +489,27 @@ function toun28ReviewedFields(html, product, standardFields) {
   return { fields };
 }
 
+// The Papa Recipe sales title adds pack size and may omit the brand prefix.
+const papaRecipeReviewedSizes = new Map([["1117", "30ml"], ["1916", "50g"]]);
+
+function papaRecipeReviewedFields(product, identity, fields) {
+  const sku = /^lookup:paparecipe:(\d+)$/u.exec(product.id)?.[1];
+  if (!papaRecipeReviewedSizes.has(sku) || product.volume !== papaRecipeReviewedSizes.get(sku)) return fields;
+  const url = URL.canParse(product.officialUrl) ? new URL(product.officialUrl) : null;
+  if (!url || url.protocol !== "https:" || url.username || url.password || url.port ||
+      !["paparecipe.com", "www.paparecipe.com"].includes(url.hostname) ||
+      !/^\/product\/[^/]+\/\d+\/$/u.test(url.pathname) || !url.pathname.endsWith(`/${sku}/`)) return fields;
+  const [name, extraName] = fields.get("제품명") ?? [];
+  const [title, extraTitle] = fields.get("상품명") ?? [];
+  const titleVolumes = [...(title ?? "").matchAll(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu)];
+  if (!name || extraName || !title || extraTitle || titleVolumes.length !== 1 ||
+      normalizeOfficialOfferVolume(titleVolumes[0][0]) !== product.volume ||
+      identity(name) !== identity(product.name) || identity(title) !== identity(product.name)) return fields;
+  const reconciled = new Map(fields);
+  reconciled.delete("상품명");
+  return reconciled;
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -505,6 +526,7 @@ export function analyzeOfficialFormula(html, product) {
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = toun28?.fields ?? standardFields;
+  if (product.brand === "파파레서피") fields = papaRecipeReviewedFields(product, identity, fields);
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
   if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
   // The current Korean Numbuzin 49 disclosure inserts layout whitespace inside ingredient names.
