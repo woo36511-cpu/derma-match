@@ -66,7 +66,8 @@ test('manual approval review preserves exact prior exclusions and does not block
   assert.equal(manualApprovalReviewReason(key,'changed'),'manual_approval_identity_review');
   assert.ok(!strict.some(x=>x.lookupId===key)); assert.ok(!basic.records.some(x=>x.lookupId===key));
   const listing={id:key,name:formula.name,brand:'review fixture',category:formula.category,volume:formula.volume,officialUrl:formula.sourceUrl,sourceMarket:'KR'};
-  assert.deepEqual(evaluate({lookupId:key,listing,formula,now:Date.parse('2026-12-23T09:00:00+09:00')}).gaps,['manual_approval_review_pending']);
+  const evaluated=evaluate({lookupId:key,listing,formula,now:Date.parse('2026-12-23T09:00:00+09:00')});
+  assert.equal(evaluated.status,'hold');assert.ok(evaluated.gaps.includes('manual_approval_review_pending'));assert.equal(evaluated.draft,undefined);
   formulas[key]=formula;products.push(listing);
  }
  assert.equal(manualApprovalReviewReason(id,fingerprint(f)),null);
