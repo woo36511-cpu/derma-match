@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:57:20.486Z",
+  "updatedAt": "2026-12-22T19:59:56.518Z",
   "catalogCommit": "170ed141a40b11b2f4518a31493e304ac1d6932d",
   "previousVerifiedFormulaRecords": 591,
   "lastCheckedLookupId": "listed:ef878ad81fdc467cf499b260",
@@ -62191,13 +62191,12 @@
       "nextAction": "루트 베리어 리페어 세럼·컴포트 크림·하이드로 토너의 공식 자료와 자동 파서 결과 재대조. 공식 처방 변경·단종을 검증하고 게시 후 실제 활성 ID 손실 여부 확인."
     },
     "latestScheduledValidationBlock": {
-      "observedAt": "2026-12-21T19:49:27Z",
-      "publicationRunId": 50749686080,
-      "jobId": 156603502018,
-      "runHead": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+      "observedAt": "2026-12-22T19:59:56.518Z",
+      "publicationRunId": 51154777468,
+      "jobId": 157984357407,
+      "runHead": "170ed141a40b11b2f4518a31493e304ac1d6932d",
       "combinedRegressionsFailed": [
         "Sidmool 77426 connects the domestic 250ml formula without recommendation approval",
-        "reviewed Cicago domestic formulas keep exact listed IDs without recommendation approval",
         "reviewed SKINFOOD domestic cleanser formulas keep exact listed IDs without recommendation approval",
         "reviewed SKINFOOD emulsion keeps its exact listed ID without recommendation approval",
         "reviewed VT listed formulas enter qualification under stable listed IDs without recommendation approval",
@@ -62205,20 +62204,48 @@
         "reviewed MISSHA formulas keep exact domestic IDs without recommendation approval",
         "reviewed rdrd listed formulas enter qualification under stable IDs without recommendation approval"
       ],
-      "failedTestCount": 8,
+      "failedTestCount": 7,
       "relatedReplay": {
-        "runId": 50872293613,
-        "sourceRunId": 50862605298,
-        "reviewOnly": 271,
-        "addedReviewOnlyIds": [
-          "listed:26dcabf5db4dd8d196f5c1a5",
-          "listed:362e13595101911d2e2eb6e0",
-          "listed:c5fbfbab9ee2b2819a452f7d"
-        ]
+        "runId": 51139655221,
+        "sourceRunId": 51134910543,
+        "reviewOnly": 294,
+        "matchedExistingReviewOnlyIds": [
+          "listed:d84db7c04be7db1a8e42a267",
+          "listed:f1d7dc2f05c6e31fb83f0080",
+          "listed:fb6b5441dc58f8d59e7654be",
+          "listed:9b218edd9dd18b87c656084e",
+          "listed:cae67a67a71e6af10da626bb",
+          "listed:7143a12f381cf986c0e907ea",
+          "listed:67aafabc9abeddc87aef6f8b",
+          "listed:925f894938a86966e3bf79c8",
+          "listed:5d6efdd8d595de57d0d116ed",
+          "listed:c7c2dd1c51eecdca29653f23",
+          "listed:3a01fb4d194fe341814b911a",
+          "listed:3ec22e8b5c561a158900d497",
+          "listed:ce3d2b51b270840093a00a73",
+          "listed:7c529294f229101dc2c763bc",
+          "listed:4997ad79e8290b790d5a5968",
+          "listed:2779877fadfe95df22580931",
+          "listed:c9d362e014700a38e8060556",
+          "listed:b00adf5ae2a30682015702e6",
+          "listed:1ab798e8eac04f618ec91e17",
+          "listed:9189b05727a022e0fef622b3",
+          "listed:6c4537001c2e0ad2917bf8fb",
+          "listed:9f1c45cbbe49ffcb62284284"
+        ],
+        "matchingActualScheduledSnapshotArtifactAvailable": false
       },
       "currentMainRemovalsAmongNewReplayIds": 0,
-      "photoOnlyFallback": "no photo delta, workflow stopped before publication",
-      "nextAction": "기존 #664·#541과 중복 없이 공식 고시·정확한 원본 식별을 재검증할 세 건을 이어서 조사하고 게시 전후 활성 ID를 대조. 실제 충돌·단종·변경은 기존 차단 유지."
+      "photoOnlyFallback": "게시 검증 실패 이후 사진 단독 변경도 없어 정기 게시 중단. 최신 main에 영향 확인 ID 22개 유지.",
+      "nextAction": "기존 #664·#541과 겹치는 경로에서 정확한 국내 본품 라벨과 판매처 고시로 재검수. 실제 식별 충돌과 확인 불가를 유지하고 원본 근거를 확보한 품목만 개별 수정.",
+      "priorValidationBlock": {
+        "publicationRunId": 50749686080,
+        "runHead": "dfa17dfdc493c15ca3561aaf8166a93a0aca31f2",
+        "failedTestCount": 8
+      },
+      "previousFailureNotRepeated": [
+        "reviewed Cicago domestic formulas keep exact listed IDs without recommendation approval"
+      ]
     },
     "latestNomadiaTonymolyReplay": {
       "checkedAt": "2026-12-21T20:51:00.000Z",
