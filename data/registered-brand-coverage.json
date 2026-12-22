@@ -88285,7 +88285,8 @@
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
       "reason": "직전 운영 요청 후 6시간 미경과. 검색·전성분 변경은 다음 허용 시점에 최신 main·CI 재대조.",
-      "productionSearchVerifiedIds": []
+      "productionSearchVerifiedIds": [],
+      "latestVerifiedMainCandidateCIConfirmed": true
     },
     "latestProductionCheck": {
       "checkedAt": "2026-12-21T19:48:00.000Z",
@@ -89410,7 +89411,8 @@
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
       "reason": "직전 운영 요청 후 6시간 미경과. 검색·전성분 변경은 다음 허용 시점에 최신 main·CI 재대조.",
-      "productionSearchVerifiedIds": []
+      "productionSearchVerifiedIds": [],
+      "latestVerifiedMainCandidateCIConfirmed": true
     },
     "brandSearchEvidenceHandoffKeenoniks": {
       "checkedAt": "2026-12-21T14:49:58.518Z",
@@ -90621,7 +90623,33 @@
       {
         "pr": 1235,
         "head": "c724782884cd2db10fe93383c51dc71c804a1c8e",
-        "status": "open_ci_pending"
+        "status": "open_ci_pending",
+        "workflowRuns": [
+          {
+            "id": 51087175818,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51087175829,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 51087176290,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51087175704,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       }
     ],
     "production": {
@@ -90645,7 +90673,8 @@
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
       "reason": "직전 운영 요청 후 6시간 미경과. 검색·전성분 변경은 다음 허용 시점에 최신 main·CI 재대조.",
-      "productionSearchVerifiedIds": []
+      "productionSearchVerifiedIds": [],
+      "latestVerifiedMainCandidateCIConfirmed": true
     },
     "previousBatch": {
       "checkedAt": "2026-12-22T13:52:18Z",
