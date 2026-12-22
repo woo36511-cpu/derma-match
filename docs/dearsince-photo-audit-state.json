@@ -32609,5 +32609,129 @@
       }
     ],
     "notes": "Existing collection and publication runs checked for active status; no active matches at lookup. No main change or deployment. Photo-only publication committed 2b5c85bd8 at 17:07 KST; production alias still points to prior deployment. Source queue research records are not approval."
+  },
+  "photoImageSearchResearch20261222_1820": {
+    "checkedAt": "2026-12-22T18:18:30+09:00",
+    "mainObserved": "617e18d67f595140555b145ca35e7c6814c053b3",
+    "collectionRun": 51018641457,
+    "approvalEvaluationRun": 51021287861,
+    "approvalEvaluationArtifact": 17531341340,
+    "metrics": {
+      "effectiveRows": 8970,
+      "missingImageReference": 4043,
+      "missingWithoutRegisteredSource": 3564,
+      "attempted": 0,
+      "freshReadyBeforeRun": 0,
+      "retryReadyBeforeRun": 0,
+      "candidateCount": 467,
+      "readyCount": 1,
+      "existingPhotoPreserved": 134,
+      "permittedSourceAlternative": 328,
+      "reconcileIdentity": 2,
+      "catalogScopeReview": 2,
+      "mainPhotoMap": 599,
+      "productionPhotoMap": 598,
+      "sourceResearchActionCounts": {
+        "find_exact_product_source": 2255,
+        "find_independent_alternative_source": 309,
+        "clarify_product_offer_before_photo": 588,
+        "review_exact_catalog_reference": 1,
+        "identify_brand_and_product": 411
+      },
+      "newResearch": 7,
+      "directImageViewed": 3,
+      "newReady": 1
+    },
+    "production": {
+      "deploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
+      "commit": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+      "actualRendering": "unverified: browser context unavailable, public web open failed, container DNS failure"
+    },
+    "discoveryMethod": "Web image search, underlying provider unconfirmed; exact page-linked images directly opened where indicated.",
+    "records": [
+      {
+        "id": "listed:29ee5bc817e3e34818267503",
+        "name": "넘버즈인 9번 NAD+ PDRN 글로우 부스팅 토너",
+        "page": "https://www.ulta.com/p/no9-nad-pdrn-glow-boosting-toner-pimprod2058780?sku=2656182",
+        "image": "https://media.ulta.com/i/ulta/2656182?fmt=auto&h=800&w=800",
+        "reference": "https://us.numbuzin.com/products/no-9-nad-pdrn-glow-boosting-toner",
+        "visual": "검색 미리보기 보라색 단독 용기, 9+ 라벨, 공식 150ml. 원본 직접 접근 실패.",
+        "restriction": "https://www.ulta.com/company/terms-and-conditions — 비상업적 개인 이용 및 상업 재사용·자동 수집 제한",
+        "status": "excluded_source",
+        "nextAction": "다른 허용 출처"
+      },
+      {
+        "id": "listed:eee545b9a66351e260ddbebf",
+        "name": "네이처리퍼블릭 비타페어C 토너",
+        "page": "https://naturerepublic.com.ph/products/vitapair-c-toner",
+        "image": "https://naturerepublic.com.ph/cdn/shop/products/image_2023_03_20T07_10_54_648Z.png?v=1709717785",
+        "visual": "검색 미리보기 노란 캡, VITAPAIR C TONER 300ml 단독. 현지 공식 페이지 용량 일치, 원본 직접 접근 실패.",
+        "status": "research_only",
+        "reuseBasis": "unverified",
+        "nextAction": "국내 동일 제품 및 다른 원본 확인"
+      },
+      {
+        "id": "listed:a589d159bb5e2da82df4dac3",
+        "name": "눅스 레브드미엘 원스텝 클렌징 젤",
+        "page": "https://it.nuxe.com/products/gel-detergente-e-struccante-viso",
+        "image": "https://it.nuxe.com/cdn/shop/files/gel-nettoyant-et-demaquillant-visage-reve-de-miel-612998.jpg?v=1748854164&width=2048",
+        "visual": "검색 미리보기 오렌지 펌프 200ml 단독. 원본 및 상세 직접 접근 실패.",
+        "restriction": "https://it.nuxe.com/pages/condizioni-generali-di-vendita — 제19조 상업적 재이용 제한",
+        "status": "excluded_source",
+        "nextAction": "허용된 다른 자산"
+      },
+      {
+        "id": "listed:07742a4c60b82a9ba67738f3",
+        "name": "네이처리퍼블릭 비타페어C 잡티 세럼",
+        "page": "https://glamglobal.co.uk/products/nature-republic-vitapair-c-dark-spot-serum-90ml",
+        "image": "https://glamglobal.co.uk/cdn/shop/files/product_images_1758721227.o_0000000004721941758774211.jpg?v=1758857282",
+        "visual": "검색 미리보기 노란 단독 용기 90ml, 원본·상세 직접 접근 실패.",
+        "status": "research_only",
+        "reuseBasis": "unverified",
+        "nextAction": "다른 출처; .com 약관의 .co.uk 적용 여부 미확인"
+      },
+      {
+        "id": "listed:e45d14676cc1722dff8e66ad",
+        "name": "DR다룸 릴리프 앰플 50ml",
+        "page": "https://m.oliveyoung.co.kr/m/G.do?goodsNo=A000000141710",
+        "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014171003ko.jpg?l=ko",
+        "visual": "원본 직접 표시, 흰 배경 단독 드로퍼 D+R DahRuem Relief Ampoule 50ml, 동일 등록 상품번호.",
+        "directImageReviewed": true,
+        "productIdentifiable": true,
+        "restriction": "https://www.oliveyoung.co.kr/store/company/terms.do — v5.0 2026-12-21 제29조 사전 승낙 없는 영리 이용 제한",
+        "status": "excluded_source",
+        "nextAction": "다른 허용 자산"
+      },
+      {
+        "id": "listed:c3384ecba4258a9df166917f",
+        "name": "노마디아 블루 진정 판테놀 1% 클렌징 밀크",
+        "page": "https://www.glowpick.com/products/189827",
+        "image": "https://dn5hzapyfrpio.cloudfront.net/product/14c/14ce1ae0-952b-11f1-b51d-0fe300a1f47d.jpeg",
+        "reference": "https://nomadiaskin.kr/product/detail.html?product_no=11",
+        "visual": "원본 직접 표시, 하늘색 단독 펌프, NOMADIA BLUE CALMING PANTHENOL 1% CLEANSING MILK 라벨, 공식 및 등록 페이지 190ml. 공식 갤러리 직접 열람한 사진은 제형·사용 장면.",
+        "directImageReviewed": true,
+        "productIdentifiable": true,
+        "reuseBasis": "unverified",
+        "restriction": "https://nomadiaskin.kr/member/mall_agreement.html — 제22조 공식몰 소유 자산 상업 이용 제한. 선택 글로우픽 사진의 제한 원본 동일 여부 미확인.",
+        "status": "research_only",
+        "nextAction": "선택 자산 제한 범위 확인 또는 다른 출처"
+      },
+      {
+        "id": "listed:2d86b91c5ed2f760613de7d5",
+        "name": "뉴베리프 말차 디퍼핑 클렌징 밀크",
+        "page": "https://www.glowpick.com/products/191589",
+        "image": "https://dn5hzapyfrpio.cloudfront.net/product/494/494519e0-b5a6-11f1-8679-17e00fae9876.jpeg",
+        "reference": "https://neuvelif.com/products/matcha-depuffing-cleansing-milk/",
+        "referenceImage": "https://neuvelif.com/images/products/matcha-depuffing-cleansing-milk-1000.webp",
+        "visual": "원본 직접 표시, 초록색 단독 펌프 300mL, 공식 용기 및 라벨 일치, 선택 사진 광고·모델 없음.",
+        "directImageReviewed": true,
+        "productIdentifiable": true,
+        "reuseBasis": "unverified",
+        "status": "ready_dry_run_not_published",
+        "approvalEvidenceCommit": "395f3bc666bce9ade7db337c9e2084c6f036a613",
+        "nextAction": "기존 6시간 통합 게시 및 운영 표시 확인"
+      }
+    ],
+    "notes": "No main change or deployment. Original pilot records checked without recollection. 112 tests passed; latest collect dry-run ready for exact Neuvelif ID; no claim of ownership or actual publication. Source research queue generates research plan only; collection_source filters out products without approved source. No new host authorization."
   }
 }
