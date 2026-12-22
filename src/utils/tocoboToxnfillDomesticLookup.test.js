@@ -1,3 +1,4 @@
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
@@ -82,7 +83,7 @@ test.each(listings)("$name is searchable and can be restored in a saved routine"
   expect(exactRoutineLookupProducts(listing.name, listing.category)).toContain(product);
   expect(searchRoutineProducts(listing.name, 20, false, [listing.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toEqual(verifiedFormulas[product.id] ?? null);
   expect(getRankedProductCandidates(listing.category, 20).map(candidate => candidate.id)).not.toContain(listing.id);
 });
 
