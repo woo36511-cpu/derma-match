@@ -105,19 +105,8 @@
     },
     "banila": {
       "name": "바닐라코",
-      "checkedPages": 6,
-      "usefulPages": 3,
-      "emptyPages": [
-        "/product/list.html?cate_no=214&page=1",
-        "/product/list.html?cate_no=214&page=2",
-        "/product/list.html?cate_no=220"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 7,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "banobagi": {
       "name": "바노바기",
@@ -1018,15 +1007,8 @@
     },
     "kaine": {
       "name": "카이네",
-      "checkedPages": 2,
-      "usefulPages": 2,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 15,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "kiehls": {
       "name": "키엘",
@@ -1735,15 +1717,8 @@
     },
     "somebymi": {
       "name": "썸바이미",
-      "checkedPages": 3,
-      "usefulPages": 3,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 36,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "sonatural": {
       "name": "쏘내추럴",
@@ -1821,8 +1796,10 @@
     "thepurelotus": {
       "name": "더퓨어로터스",
       "checkedPages": 6,
-      "usefulPages": 6,
-      "emptyPages": [],
+      "usefulPages": 5,
+      "emptyPages": [
+        "/goods/goods_list.php?cateCd=002012"
+      ],
       "blockedPaths": [],
       "unavailablePaths": [],
       "unsupportedPaths": [
@@ -1962,17 +1939,8 @@
     },
     "urang": {
       "name": "유랑",
-      "checkedPages": 4,
-      "usefulPages": 3,
-      "emptyPages": [
-        "/category/%EC%A0%84%EC%A0%9C%ED%92%88/127/?page=4"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 14,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "varihope": {
       "name": "베리홉",
@@ -2994,7 +2962,7 @@
     "thepurelotus": {
       "name": "더퓨어로터스",
       "checkedAt": "2026-12-24",
-      "usefulPages": 6,
+      "usefulPages": 5,
       "fetchedListings": 7
     },
     "thera": {
@@ -45027,7 +44995,17 @@
       "heimish",
       "glowpool",
       "fleef",
-      "huxley"
+      "huxley",
+      "labcle",
+      "somebymi",
+      "kaine",
+      "urang",
+      "thepurelotus",
+      "curest",
+      "tyf",
+      "nacific",
+      "zeroid",
+      "banila"
     ]
   }
 }
