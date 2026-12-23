@@ -1,0 +1,144 @@
+{
+  "baseSha": "6cae16261ee0240d113495d8d93c53b746e55269",
+  "checkedAt": "2026-12-22",
+  "status": "research_only_not_evaluator_evidence",
+  "scope": "Existing formula fingerprint only; no ingredient recollection; no approval or shared evidence writes",
+  "historyAudit": "Current evidence and both approval registers checked, targeted PR searches for 10554/13556/13545 returned no prior research result; complete historical branch audit pending. Do not integrate or count as verified new evidence.",
+  "limitations": [
+    "동일 리뷰 블록의 150ml 옵션은 세 제품 용량과 일치하지 않아 후기와 집계 수치 모두 제외. 현행 처방 재수집하지 않았고 공개 상세 시험 당시 처방 동일성은 검증하지 못함.",
+    "공식 상세 자료는 출처 URL과 짧은 문구만 기록; 원문 이미지 복제 없음."
+  ],
+  "records": [
+    {
+      "lookupId": "listed:0f1a9e7a250d849ada080372",
+      "sku": "10554",
+      "name": "네이처리퍼블릭 쉐어버터 프레시 스팀 크림 지복합성용, 100ml, 1개",
+      "volume": "100ml",
+      "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10554",
+      "formulaHash": "2dd0e44e3e30a2273141e70685c3e17930d035e791eeef1373533a8c16b41a43",
+      "checkedAt": "2026-12-22",
+      "observations": [
+        {
+          "field": "manufacturerTarget",
+          "quote": "프레시 [지·복합성 피부]",
+          "type": "official_variant_label",
+          "source": "https://www.naturerepublic.com/goods/goods/view?no=10554"
+        },
+        {
+          "field": "descriptiveTexture",
+          "quote": "풍부한 수분 젤 제형",
+          "type": "official_variant_description",
+          "source": "https://cfimg.naturerepublic.com/data/nature_data/images/detail/NF0496_05.jpg"
+        },
+        {
+          "field": "functionalLabel",
+          "quote": "해당없음",
+          "type": "shared_official_disclosure",
+          "source": "https://www.naturerepublic.com/goods/goods/view?no=10554"
+        }
+      ],
+      "limitations": [
+        "공식 페이지는 모이스트·울트라·프레시 공통 옵션/고시를 사용한다. 프레시 옵션의 현행 검수 처방과 독립 고시 연결은 재확인 필요.",
+        "공통 피부타입 고시 모든피부와 옵션의 대상 표기는 분리; 일반 사용 적합 확정 아님."
+      ],
+      "status": "supplemental_only_pending_history_and_formula_link_review"
+    },
+    {
+      "lookupId": "listed:2d1f8c45a44a9aea119fbd23",
+      "sku": "13556",
+      "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 컴비네이션 복합성용 수분크림, 120ml, 1개",
+      "volume": "120ml",
+      "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13556",
+      "formulaHash": "cca20ba6e6218aad7f90d05a85508354651bdf7431f4b25d2ffd131054cb20d1",
+      "checkedAt": "2026-12-22",
+      "observations": [
+        {
+          "field": "manufacturerTarget",
+          "quote": "복합성용",
+          "type": "official_product_target",
+          "source": "https://www.naturerepublic.com/goods/goods/view?no=13556"
+        },
+        {
+          "field": "functionalLabel",
+          "quote": "해당없음",
+          "type": "official_disclosure",
+          "source": "https://www.naturerepublic.com/goods/goods/view?no=13556"
+        },
+        {
+          "field": "hydrationStudyClaim",
+          "quote": "200시간 보습 지속 크림",
+          "type": "manufacturer_trial_summary_claim",
+          "source": "https://cfimg.naturerepublic.com/data/nature_data/images/detail/ND0450_top.jpg",
+          "study": {
+            "title": "200시간 보습 지속력 인체적용시험",
+            "institution": "피엔케이피부임상연구센타(주)",
+            "period": "2023-08-08 ~ 2023-08-18",
+            "sample": "만 20~59세 성인 여성 22명",
+            "metric": "200시간 보습 지속력",
+            "measurementMethod": null,
+            "rawReport": null,
+            "formulaVersionMatch": null
+          }
+        },
+        {
+          "field": "routineStep",
+          "quote": "Step 4 크림",
+          "type": "official_line_usage_guide",
+          "source": "https://cfimg.naturerepublic.com/data/nature_data/images/detail/superaquamax_line.jpg"
+        }
+      ],
+      "limitations": [
+        "고시 모든피부는 일반 표시, 제품명 복합성용은 제조사 목표 피부로 별도 저장. 2023 시험 처방·용량과 현행 검수 120ml 처방의 동일성 미확인. 시험법/원보고서 미공개; 점수 및 효능 사실 미생성."
+      ],
+      "status": "supplemental_only_pending_history_and_formula_link_review"
+    },
+    {
+      "lookupId": "listed:669e0a165326ad49e99ff7e1",
+      "sku": "13545",
+      "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 프레시 지성용 수분크림, 80ml, 1개",
+      "volume": "80ml",
+      "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13545",
+      "formulaHash": "4ac4d451bc8f643cf3a3642762951843dda19df703c073fc92a1c372aa7bd2ed",
+      "checkedAt": "2026-12-22",
+      "observations": [
+        {
+          "field": "manufacturerTarget",
+          "quote": "지성용",
+          "type": "official_product_target",
+          "source": "https://www.naturerepublic.com/goods/goods/view?no=13545"
+        },
+        {
+          "field": "functionalLabel",
+          "quote": "해당없음",
+          "type": "official_disclosure",
+          "source": "https://www.naturerepublic.com/goods/goods/view?no=13545"
+        },
+        {
+          "field": "hydrationStudyClaim",
+          "quote": "즉각적 수분 개선 199.8%",
+          "type": "manufacturer_trial_summary_claim",
+          "source": "https://cfimg.naturerepublic.com/data/nature_data/images/detail/ND0387_01.jpg",
+          "study": {
+            "metric": "즉각적 수분 개선",
+            "reportedPercentage": 199.8,
+            "measurementMethod": null,
+            "rawReport": null,
+            "formulaVersionMatch": null,
+            "footnote": "현재 이미지 해상도로 시험 세부조건 확정하지 않음"
+          }
+        },
+        {
+          "field": "useDirections",
+          "quote": "얼굴 중앙부터 바깥쪽으로",
+          "type": "official_product_usage_image",
+          "source": "https://cfimg.naturerepublic.com/data/nature_data/images/detail/ND0387_07.jpg",
+          "summary": "스킨케어 마지막 단계에 얼굴에 바르는 안내"
+        }
+      ],
+      "limitations": [
+        "제조사 목표 지성과 일반 고시 모든피부 분리. 시험 처방·측정법·표본 상세 미확인, 비교 점수·저자극 보장 없음."
+      ],
+      "status": "supplemental_only_pending_history_and_formula_link_review"
+    }
+  ]
+}
