@@ -1,0 +1,35 @@
+/** @jest-environment node */
+import {fingerprint,evaluateBatch} from "../../scripts/qualification/evaluate.mjs";
+import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
+import batch from "../../scripts/qualification/evidence-batches/infodplus50-20261217-2054.json";
+import evidence from "../data/catalogQualificationEvidence.json";
+import formulas from "../data/verifiedRoutineFormulas.json";
+import approvals from "../data/catalogRecommendationApprovals.json";
+import alternate from "../data/basicCareAlternateEvidence.json";
+import base from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
+import qualificationListings from "./qualificationListings";
+import scopeCheck from "./getAdultFacialScopeIssue";
+const cloneDescriptor=Object.getOwnPropertyDescriptor(global,"structuredClone");
+beforeAll(()=>{if(typeof global.structuredClone!=="function")Object.defineProperty(global,"structuredClone",{configurable:true,writable:true,value:v=>JSON.parse(JSON.stringify(v))});});
+afterAll(()=>{if(cloneDescriptor)Object.defineProperty(global,"structuredClone",cloneDescriptor);else delete global.structuredClone;});
+test("INFOD+ domestic descriptive evidence remains separate from functional approval",()=>{
+ const id="listed:ec8b7dcd48c6f522263a33f1", listings=qualificationListings(base,expansion,retail,listedSources), args={formulas,listings,fingerprint}, original=JSON.stringify({evidence,formulas,approvals});
+ expect(fingerprint(formulas[id])).toBe(batch[id].formulaHash);
+ const merged=mergeEvidence({...args,main:evidence,batches:[batch]});
+ expect(merged.added).toEqual([id]);
+ expect(merged.approvalEffect).toBe("none");
+ expect(mergeEvidence({...args,main:merged.evidence,batches:[batch]}).duplicates).toEqual([id]);
+ for(const key of Object.keys(evidence))expect(merged.evidence[key]).toEqual(evidence[key]);
+ const input={listings,formulas,approvals,alternateEvidenceById:alternate,scopeCheck};
+ const before=evaluateBatch({...input,evidenceById:evidence}), after=evaluateBatch({...input,evidenceById:merged.evidence});
+ expect(after.filter(x=>x.lookupId!==id)).toEqual(before.filter(x=>x.lookupId!==id));
+ const row=after.find(x=>x.lookupId===id);
+ expect(row.status).toBe("hold");
+ expect(batch[id].facts.tolerabilityReview).toBeUndefined();
+ expect(batch[id].facts.fitBand).toBeUndefined();
+ expect(JSON.stringify({evidence,formulas,approvals})).toBe(original);
+ console.log("INFODPLUS50_BATCH "+JSON.stringify({id,status:row.status,gaps:row.gaps,formulaHash:batch[id].formulaHash,approvalEffect:"none"}));
+});
