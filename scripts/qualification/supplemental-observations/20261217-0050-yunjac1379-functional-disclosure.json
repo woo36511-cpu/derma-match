@@ -1,0 +1,48 @@
+{
+  "status": "partial_evidence_hold",
+  "checkedAt": "2026-12-17",
+  "baseCommit": "aa783b47a15b953cf8b234eff9930bc82d186e3f",
+  "records": [
+    {
+      "lookupId": "listed:bb9b215e8ad066b6e6cdfbf3",
+      "formulaHash": "fde21c2cf976d5c8942fb06648a8622192bdd43c51af1d5987accde4871ea9e0",
+      "name": "연작 리커버링 앰플 30ml",
+      "volume": "30ml",
+      "category": "serum",
+      "canonicalUrl": "https://www.yunjac.com/ko/product/view/100001379",
+      "sourceUrl": "https://m.shinsegaetvshopping.com/display/detail/56457927",
+      "checkedAt": "2026-12-17",
+      "sourceClass": "retailer statutory disclosure; supplemental only",
+      "directAccessVerified": true,
+      "identity": "신세계백화점 본점 상품, 30ml, 인터코스코리아/신세계인터내셔날; 기존 검수 24개 표시 순서와 육안 대조 일치(1,2-헥산다이올 공백 차이). 농도·로트·공급권한 미확인. 기존 성분 원장 재수집/변경 없음.",
+      "newObservation": {
+        "field": "functional_disclosure_ambiguity",
+        "quote": "화장품법에 따른 기능성 화장품 심사(또는 보고)를 필함",
+        "context": "상품정보고시 항목의 실제 값으로 동일한 일반 문구 표시. 기능성 종류, 심사/보고번호 없음; 템플릿 기본값인지 실제 기능성인지 미확인. 긍정 기능성으로 단정하지 않음.",
+        "priorNegative": {
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000561923091",
+          "sourceRecord": "qualification/supplement-yunjac-retailer-20261216-1350/scripts/qualification/supplemental-observations/20261216-1350-yunjac-retailer-followup.json",
+          "value": "기능성 해당 없음",
+          "checkedAt": "2026-12-16"
+        },
+        "additionalDiscovery": {
+          "sourceUrl": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2310923013",
+          "directAccessVerified": false,
+          "note": "브랜드 공식 페이지의 직접 구매 링크이나 직접 접근 실패. 기존 조사에 이미 기록됨; 검색 결과의 해당 없음 및 제조사 정보는 신규 근거로 집계하지 않음."
+        }
+      },
+      "remaining": [
+        "책임판매업자 현행 제품의 기능성 해당 여부 및 실제 심사/보고 정보 확인",
+        "대체 출처 권한 및 현행 국내 SKU 동일성, 실제 일반 사용 안전성 검토",
+        "기존 얼굴용도·사용법·보습 역할은 #1013 및 12/16 보조 기록에서 재사용; 신규 사실로 중복 집계하지 않음"
+      ],
+      "contact": "신세계인터내셔날 1644-4490",
+      "inquirySent": false,
+      "factsPromoted": 0,
+      "approvalEffect": "none",
+      "internalEstimate": null
+    }
+  ],
+  "dedupScope": "main 143개 근거/487개 전성분 원장, #1013/#1019/#1023, 연작 관련 브랜치 및 12/16 보조 기록 실제 확인; 전체 과거 미통합 브랜치 전수 검증 미완료.",
+  "scope": "new ambiguity observation only; no alternate record promotion, shared evidence, safety resolution, approval, formula, DB or deployment changes."
+}
