@@ -1,0 +1,107 @@
+{
+  "schema": "qualification-supplemental-observation-v1",
+  "checkedAt": "2026-12-17",
+  "baseSha": "95c68beb6cb7d2508b0589ce26cc5824a564130d",
+  "records": [
+    {
+      "lookupId": "listed:6e2c436dd0f866431ac3ad33",
+      "name": "아임프롬 비타민 트리 워터젤 어드밴스드",
+      "category": "moisturizer",
+      "volume": "75g",
+      "formulaHash": "6cc4e99c90c251928557c23f79628c00e40f74c62d362bb4b35dc53e41943efc",
+      "canonicalSourceUrl": "https://www.imfrom.co.kr/product/detail.html?product_no=235",
+      "sourceUrl": "https://m.imfrom.co.kr/product/detail.html?cate_no=166&display_group=1&product_no=235",
+      "sourceType": "official_domestic_mobile_product_page",
+      "identity": {
+        "sku": "235",
+        "manufacturer": "(주)나투젠",
+        "responsibleSeller": "랩앤컴퍼니㈜",
+        "country": "대한민국",
+        "existingIngredientSequenceMatch": true,
+        "existingIngredientCount": 30,
+        "formulaReusedFrom": "#895",
+        "lotIdentity": "unverified"
+      },
+      "observations": [
+        {
+          "field": "hydrationRole",
+          "type": "manufacturer_claim",
+          "quote": "풍부한 수분감을 경험",
+          "note": "보습 목적 설명; 실측 적합도 아님"
+        },
+        {
+          "field": "finish",
+          "type": "manufacturer_claim",
+          "quote": "가볍게 마무리 됩니다",
+          "note": "가벼운 마무리 주장; 실측 사용감 아님"
+        },
+        {
+          "field": "directions",
+          "type": "official_label",
+          "quote": "피부 결을 따라 마사지하듯 부드럽게 펴 발라 줍니다.",
+          "note": "피부 사용법; 얼굴 명시는 확인되지 않음"
+        },
+        {
+          "field": "functionalDeclaration",
+          "type": "manufacturer_label",
+          "value": "미백 및 주름개선 2중 기능성",
+          "note": "표시 확인만; 별도 기능성 보고·심사 및 성능 검증 아님"
+        },
+        {
+          "field": "skinTarget",
+          "type": "manufacturer_label",
+          "value": "모든 피부용",
+          "note": "특정 피부 적합 또는 민감성 보장 아님"
+        },
+        {
+          "field": "precautions",
+          "type": "official_label",
+          "summary": "붉은 반점·부어오름·가려움 발생 시 전문가 상담, 상처 부위 사용 자제, 어린이 접근 및 직사광선 피함"
+        },
+        {
+          "field": "testSummary",
+          "type": "manufacturer_reported_trial_summary",
+          "institute": "한국피부과학연구원",
+          "startDate": "2023-12-29",
+          "endDate": "2024-02-05",
+          "participants": 21,
+          "population": "23~65세 성인 여성",
+          "reportedResults": {
+            "immediateSkinTemperatureDeltaC": -6.35,
+            "immediateHydrationImprovementPct": 258,
+            "twoWeekHydrationImprovementPct": 82.2,
+            "sebumImprovementPct": 46.44,
+            "soothingImprovementPct": 10.81,
+            "brightnessImprovementPct": 1.05,
+            "primaryIrritationTest": "완료 표시; 수치 미확인"
+          },
+          "limitations": "측정 방법·비교군·평가 척도·원자료 및 시험 처방의 현행 일치 미확인; 수치 검증이나 안전성·효능 보장으로 사용하지 않음"
+        }
+      ],
+      "access": {
+        "canonical": "직접 열기 실패; 기존 검수에 사용된 공식 모바일 URL에서 확인",
+        "availability": "품절 표시; 단종 미확인"
+      },
+      "remaining": [
+        "명시적 얼굴 사용 용도",
+        "공식 모바일 출처의 현행 evaluator 계약 적합 여부",
+        "시험 로트 동일성 및 원자료",
+        "기능성 독립 검증",
+        "개인별 내약성"
+      ],
+      "manufacturerInquiry": {
+        "officialContact": "1644-7178",
+        "requested": [
+          "현행 SKU 235 처방과 시험 처방의 일치",
+          "시험 결과·방법·척도·기간 및 요약 보고서",
+          "얼굴용 사용법"
+        ],
+        "sent": false
+      },
+      "status": "supplemental_only",
+      "approvalEffect": "none",
+      "internalFitEstimate": null
+    }
+  ],
+  "limitations": "기존 main 및 관련 PR 검색에서 중복 미발견. 모든 과거 미통합 브랜치의 전수 중복 감사 미완료. 공유 원장 반영 금지; 통합 시 재검증."
+}
