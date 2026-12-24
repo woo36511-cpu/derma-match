@@ -526,8 +526,15 @@
     },
     "drceuracle": {
       "name": "닥터슈라클",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 5,
+      "usefulPages": 5,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 44,
+      "listedPathsExhausted": true
     },
     "drdifferent": {
       "name": "닥터디퍼런트",
@@ -1210,8 +1217,20 @@
     },
     "manyo": {
       "name": "마녀공장",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 0,
+      "usefulPages": 0,
+      "emptyPages": [],
+      "blockedPaths": [
+        "/goods/goods_search.php?page=1&pageNum=60",
+        "/goods/goods_search.php?page=2&pageNum=60",
+        "/goods/goods_search.php?page=3&pageNum=60",
+        "/goods/goods_search.php?page=4&pageNum=60"
+      ],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "mastina": {
       "name": "매스티나",
@@ -45190,7 +45209,17 @@
       "biodance",
       "mixsoon",
       "mediheal",
-      "roundlab"
+      "roundlab",
+      "logicallyskin",
+      "anua",
+      "jumiso",
+      "drceuracle",
+      "manyo",
+      "dewytree",
+      "primera",
+      "celimax",
+      "jmsolution",
+      "rovectin"
     ]
   }
 }
