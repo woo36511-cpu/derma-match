@@ -1945,15 +1945,19 @@
     "lookup:bioderma:1475": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2026-12-24T20:30:47.455Z",
+      "unresolvedSince": "2026-12-24T13:14:37.581Z",
       "name": "바이오더마 하이드라비오 히알루+ 세럼",
       "volume": "30ml",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1475",
-      "attemptedAt": "2026-12-24T13:14:37.581Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "026b9b7d98dd1dba430baa0cab7a4b4570ff2ec29e0c9099af2a6e0293680e60",
-      "formulaChanged": false
+      "lastFormulaHash": "026b9b7d98dd1dba430baa0cab7a4b4570ff2ec29e0c9099af2a6e0293680e60"
     },
     "lookup:bioderma:1485": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -16347,102 +16351,13 @@
       "formulaChanged": false
     },
     "lookup:mediheal:1520": {
-      "status": "formula_analysis_ready_for_review",
-      "ingredients": [
-        "정제수",
-        "글리세린",
-        "하이드로제네이티드팜애씨드",
-        "포타슘하이드록사이드",
-        "포타슘코코일글리시네이트",
-        "소듐하이알루로네이트",
-        "글리세릴스테아레이트",
-        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
-        "폴리쿼터늄-7",
-        "소듐파이테이트",
-        "카프릴릭/카프릭트라이글리세라이드",
-        "스쿠알란",
-        "하이드로제네이티드레시틴",
-        "부틸렌글라이콜",
-        "세라마이드엔피",
-        "폴리글리세릴-10올리에이트",
-        "1,2-헥산다이올",
-        "판테놀",
-        "소듐스테아로일글루타메이트",
-        "파파인",
-        "소듐벤조에이트",
-        "향료"
-      ],
-      "hash": "60661ab00eb0f52814571d6a6b69fc365a8e75ae45cb7cc96f36c1c481054699",
-      "declarationState": "single",
-      "observedIngredientHash": "60661ab00eb0f52814571d6a6b69fc365a8e75ae45cb7cc96f36c1c481054699",
-      "ingredientSignals": [
-        {
-          "ingredient": "소듐하이알루로네이트",
-          "concerns": [
-            "건조",
-            "수분 부족"
-          ],
-          "possibleFit": "속당김이 있거나 가볍게 수분부터 채우고 싶은 편",
-          "caution": "단독으로는 보습이 오래가지 않을 수 있어 크림과 함께 쓰는 편이 좋음"
-        },
-        {
-          "ingredient": "세라마이드엔피",
-          "concerns": [
-            "건조",
-            "민감",
-            "장벽"
-          ],
-          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
-          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
-        },
-        {
-          "ingredient": "판테놀",
-          "concerns": [
-            "민감",
-            "건조",
-            "진정"
-          ],
-          "possibleFit": "피부가 쉽게 붉어지거나 예민하고 건조함도 함께 느끼는 편",
-          "caution": "강한 트러블 개선 성분은 아니라서 주된 목적이 피지 관리면 다른 성분과 함께 보는 게 좋음"
-        }
-      ],
-      "productFitReview": {
-        "texture": {
-          "status": "unconfirmed",
-          "description": null
-        },
-        "hydration": {
-          "humectants": [
-            "글리세린",
-            "소듐하이알루로네이트",
-            "부틸렌글라이콜",
-            "판테놀"
-          ],
-          "emollients": [
-            "스쿠알란"
-          ],
-          "perceivedLevel": "unconfirmed"
-        },
-        "irritation": {
-          "markers": [
-            {
-              "group": "fragrance",
-              "ingredients": [
-                "향료"
-              ]
-            }
-          ],
-          "sensitiveSkinFit": "unconfirmed"
-        },
-        "activeIngredients": {
-          "concentrations": [],
-          "concentrationStatus": "unconfirmed"
-        }
-      },
+      "status": "official_source_unavailable",
+      "failureReason": "robots_unavailable_or_invalid",
+      "retryAction": "retry_official_source",
       "name": "메디힐 밀도 보습 히알루론산 클렌저",
       "volume": "120ml",
       "officialUrl": "https://www.medihealshop.com/product/%EB%B0%80%EB%8F%84-%EB%B3%B4%EC%8A%B5-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/1520/",
-      "attemptedAt": "2026-12-24T13:14:37.581Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "60661ab00eb0f52814571d6a6b69fc365a8e75ae45cb7cc96f36c1c481054699",
       "formulaChanged": false
@@ -18729,12 +18644,12 @@
       "name": "메디필 히알루론산 레이어 물톡스 크림",
       "volume": "50g",
       "officialUrl": "https://www.medipeel.co.kr/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%AC%BC%ED%86%A1%EC%8A%A4-%ED%81%AC%EB%A6%BC-50g/2824/",
-      "attemptedAt": "2026-12-23T02:31:08.540Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-23T02:31:08.540Z"
+      "lastAttemptAt": "2026-12-24T20:30:47.455Z"
     },
     "lookup:medipeel:2855": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -36037,15 +35952,19 @@
     "lookup:rdrd:34": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2026-12-24T20:30:47.455Z",
+      "unresolvedSince": "2026-12-24T13:14:37.581Z",
       "name": "알디알디 핑크 애플 락토 장벽 팝핑 토너",
       "volume": "95g",
       "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=34",
-      "attemptedAt": "2026-12-24T13:14:37.581Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "11eba99b7f973ce5933bea5b789ad53825316e9e18833bcc75c81ebf46000b72",
-      "formulaChanged": false
+      "lastFormulaHash": "11eba99b7f973ce5933bea5b789ad53825316e9e18833bcc75c81ebf46000b72"
     },
     "lookup:rdrd:35": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -44062,154 +43981,13 @@
       "formulaChanged": false
     },
     "lookup:fation:891": {
-      "status": "formula_analysis_ready_for_review",
-      "ingredients": [
-        "정제수",
-        "부틸렌글라이콜",
-        "나이아신아마이드",
-        "글리세린",
-        "세틸에틸헥사노에이트",
-        "메틸트라이메티콘",
-        "다이카프릴릴에터",
-        "1,2-헥산다이올",
-        "폴리글리세릴-3메틸글루코오스다이스테아레이트",
-        "세테아릴알코올",
-        "클로렐라 불가리스추출물",
-        "카나우바왁스",
-        "올리브오일",
-        "소듐하이알루로네이트",
-        "스페인감초뿌리추출물",
-        "하이드롤라이즈드하이알루로닉애씨드",
-        "하이알루로닉애씨드",
-        "펜타에리스리틸스테아레이트/카프레이트/카프릴레이트/아디페이트",
-        "펜틸렌글라이콜",
-        "다이카프릴릴카보네이트",
-        "폴리글리세릴-3다이스테아레이트",
-        "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
-        "판테놀",
-        "트라넥사믹애씨드",
-        "알부틴",
-        "C12-20알킬글루코사이드",
-        "글루코오스",
-        "세틸팔미테이트",
-        "트로메타민",
-        "프룩토올리고사카라이드",
-        "프룩토오스",
-        "에틸헥실글리세린",
-        "다이포타슘글리시리제이트",
-        "글리세릴스테아레이트시트레이트",
-        "아데노신",
-        "폴리글리세릴-10라우레이트",
-        "셀룰로오스",
-        "솔비탄아이소스테아레이트",
-        "베타인",
-        "폴리아크릴레이트-13",
-        "폴리글루타믹애씨드",
-        "포스파티딜콜린",
-        "세라마이드엔피",
-        "콜레스테롤",
-        "하이드로제네이티드폴리아이소부텐",
-        "비사보롤",
-        "세라마이드에이피",
-        "글루타티온",
-        "헥실레조시놀",
-        "토코페롤",
-        "아스코빌팔미테이트",
-        "에틸헥실팔미테이트",
-        "카프릴릭/카프릭트라이글리세라이드",
-        "프로판다이올",
-        "하이드로제네이티드레시틴",
-        "벤질글라이콜",
-        "하이드롤라이즈드글라이코사미노글리칸",
-        "소듐하이알루로네이트크로스폴리머",
-        "하이드록시프로필트라이모늄하이알루로네이트",
-        "소듐스테아로일글루타메이트",
-        "소듐아세틸레이티드하이알루로네이트",
-        "C14-22알코올",
-        "카보머"
-      ],
-      "hash": "60a57eadd1934f4008c55bda5915e3992ea76a40add865ef3c75fbd09fcd9144",
-      "declarationState": "single",
-      "observedIngredientHash": "60a57eadd1934f4008c55bda5915e3992ea76a40add865ef3c75fbd09fcd9144",
-      "ingredientSignals": [
-        {
-          "ingredient": "나이아신아마이드",
-          "concerns": [
-            "피지",
-            "모공",
-            "칙칙함"
-          ],
-          "possibleFit": "번들거림이 신경 쓰이거나 피부톤과 결을 함께 정리하고 싶은 편",
-          "caution": "민감 피부는 고함량 제품에서 자극을 느낄 수 있어 처음엔 순한 제품부터 보는 게 좋음"
-        },
-        {
-          "ingredient": "소듐하이알루로네이트",
-          "concerns": [
-            "건조",
-            "수분 부족"
-          ],
-          "possibleFit": "속당김이 있거나 가볍게 수분부터 채우고 싶은 편",
-          "caution": "단독으로는 보습이 오래가지 않을 수 있어 크림과 함께 쓰는 편이 좋음"
-        },
-        {
-          "ingredient": "판테놀",
-          "concerns": [
-            "민감",
-            "건조",
-            "진정"
-          ],
-          "possibleFit": "피부가 쉽게 붉어지거나 예민하고 건조함도 함께 느끼는 편",
-          "caution": "강한 트러블 개선 성분은 아니라서 주된 목적이 피지 관리면 다른 성분과 함께 보는 게 좋음"
-        },
-        {
-          "ingredient": "세라마이드엔피",
-          "concerns": [
-            "건조",
-            "민감",
-            "장벽"
-          ],
-          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
-          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
-        },
-        {
-          "ingredient": "세라마이드에이피",
-          "concerns": [
-            "건조",
-            "민감",
-            "장벽"
-          ],
-          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
-          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
-        }
-      ],
-      "productFitReview": {
-        "texture": {
-          "status": "unconfirmed",
-          "description": null
-        },
-        "hydration": {
-          "humectants": [
-            "부틸렌글라이콜",
-            "글리세린",
-            "소듐하이알루로네이트",
-            "판테놀"
-          ],
-          "emollients": [],
-          "perceivedLevel": "unconfirmed"
-        },
-        "irritation": {
-          "markers": [],
-          "sensitiveSkinFit": "unconfirmed"
-        },
-        "activeIngredients": {
-          "concentrations": [],
-          "concentrationStatus": "unconfirmed"
-        }
-      },
+      "status": "official_source_unavailable",
+      "failureReason": "robots_unavailable_or_invalid",
+      "retryAction": "retry_official_source",
       "name": "파티온 try 멜라제로 기미잡티 토닝 크림",
       "volume": "10ml",
       "officialUrl": "https://www.fation.co.kr/product/try-%EB%A9%9C%EB%9D%BC%EC%A0%9C%EB%A1%9C-%EA%B8%B0%EB%AF%B8%EC%9E%A1%ED%8B%B0-%ED%86%A0%EB%8B%9D-%ED%81%AC%EB%A6%BC-10ml/891/",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "60a57eadd1934f4008c55bda5915e3992ea76a40add865ef3c75fbd09fcd9144",
       "formulaChanged": false
@@ -52321,7 +52099,7 @@
       "name": "라곰 블러링 퍼플 톤업 선",
       "volume": "50ml",
       "officialUrl": "https://lagom.kr/product/detail.html?product_no=685",
-      "attemptedAt": "2026-12-24T18:57:12.283Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -52333,7 +52111,7 @@
       "name": "네시픽 프레쉬 허브 오리진 세럼",
       "volume": "20ml",
       "officialUrl": "https://nacific.com/product/%ED%94%84%EB%A0%88%EC%89%AC-%ED%97%88%EB%B8%8C-%EC%98%A4%EB%A6%AC%EC%A7%84-%EC%84%B8%EB%9F%BC-20ml/997/",
-      "attemptedAt": "2026-12-24T18:57:12.283Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -52347,15 +52125,19 @@
     "listed:f5aa351f826ab8c820a61002": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2026-12-24T20:30:47.455Z",
+      "unresolvedSince": "2026-12-24T13:14:37.581Z",
       "name": "가쉬 타겟티드 하이드로 리빌드 블래미쉬 겔토너",
       "volume": "30ml",
       "officialUrl": "https://gearbygash.com/product/%ED%83%80%EA%B2%9F%ED%8B%B0%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%A6%AC%EB%B9%8C%EB%93%9C-%EB%B8%94%EB%9E%98%EB%AF%B8%EC%89%AC-%EA%B2%94%ED%86%A0%EB%84%88-30ml/420/",
-      "attemptedAt": "2026-12-24T13:14:37.581Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "b01404bef13384d0596890efc26b0c41b939eba6d4d7e40981b3c64ee12d4375",
-      "formulaChanged": false
+      "lastFormulaHash": "b01404bef13384d0596890efc26b0c41b939eba6d4d7e40981b3c64ee12d4375"
     },
     "listed:2d7143b1ba0071665b7be058": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -83614,9 +83396,12 @@
       "name": "지피덤 id당1개egf 하이드로 앰플 스포이드",
       "volume": "30ml",
       "officialUrl": "https://zipiderm.co.kr/product/id%EB%8B%B91%EA%B0%9Cegf-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%95%B0%ED%94%8C-30ml%EC%8A%A4%ED%8F%AC%EC%9D%B4%EB%93%9C/54/",
-      "attemptedAt": "2026-12-24T18:57:12.283Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "formulaChanged": false,
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "official_page_request_or_processing_failed",
+      "lastAttemptAt": "2026-12-24T20:30:47.455Z"
     },
     "listed:ac6731631c4e044fe86cb2ec": {
       "name": "숨37 스킨세이버 에센셜 클렌징 폼",
@@ -91624,7 +91409,7 @@
       "name": "마일드랩 딥멜라 pro 앰플",
       "volume": "50ml",
       "officialUrl": "https://mildlab.co.kr/product/%EB%94%A5%EB%A9%9C%EB%9D%BC-pro-%EC%95%B0%ED%94%8C-50ml/1917/",
-      "attemptedAt": "2026-12-24T18:57:12.283Z",
+      "attemptedAt": "2026-12-24T20:30:47.455Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -91737,7 +91522,13 @@
     "somebymi.co.kr": 1798230686738,
     "cureofficial.com": 1798230687102,
     "urangnatural.com": 1798230687922,
-    "ariul.co.kr": 1798230688651
+    "ariul.co.kr": 1798230688651,
+    "zipiderm.co.kr": 1798230688899,
+    "naosmall.kr": 1798230689487,
+    "fation.co.kr": 1798230689882,
+    "medihealshop.com": 1798230690143,
+    "rdrd.co.kr": 1798230690312,
+    "gearbygash.com": 1798230690544
   },
   "resume": {
     "remaining": [
@@ -91748,9 +91539,6 @@
       "lookup:blancnature:270",
       "lookup:curest:119",
       "lookup:curest:122",
-      "lookup:lagom:685",
-      "lookup:mildlab:1917",
-      "lookup:nacific:997",
       "lookup:onething:332",
       "lookup:physiogel:634",
       "lookup:physiogel:697",
@@ -91760,7 +91548,6 @@
       "lookup:vegreen:30",
       "lookup:wellage:1942",
       "lookup:wellage:1943",
-      "lookup:zipiderm:54",
       "lookup:zipiderm:55",
       "lookup:zipiderm:56",
       "lookup:vt:1958",
@@ -91769,7 +91556,6 @@
       "lookup:vt:1971",
       "lookup:vt:1979",
       "lookup:vt:2018",
-      "lookup:medipeel:2824",
       "lookup:medipeel:2855",
       "lookup:medipeel:2858",
       "lookup:medipeel:2863",
@@ -91913,16 +91699,13 @@
       "lookup:avca:303",
       "lookup:avca:310",
       "lookup:avca:327",
-      "lookup:fation:891",
       "lookup:fation:1021",
-      "lookup:bioderma:1475",
       "lookup:bioderma:1485",
       "lookup:bioderma:1486",
       "lookup:bioderma:1487",
       "lookup:bioderma:1503",
       "lookup:bioderma:52",
       "lookup:bioderma:86",
-      "lookup:mediheal:1520",
       "lookup:mediheal:1586",
       "lookup:mediheal:1647",
       "lookup:mediheal:1726",
@@ -91932,14 +91715,12 @@
       "lookup:mediheal:1765",
       "lookup:mediheal:1854",
       "lookup:mediheal:1855",
-      "lookup:rdrd:34",
       "lookup:rdrd:36",
       "lookup:rdrd:37",
       "lookup:rdrd:38",
       "lookup:rdrd:39",
       "lookup:rdrd:40",
       "lookup:rdrd:41",
-      "listed:f5aa351f826ab8c820a61002",
       "listed:2d7143b1ba0071665b7be058",
       "listed:3c72e396ec81a9fbfafb317c",
       "listed:b7a3ed013b25d09b43197792",
