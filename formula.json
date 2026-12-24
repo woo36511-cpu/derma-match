@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T16:14:17.634Z",
+  "checkedAt": "2026-12-24T17:46:52.273Z",
   "scope": "ingredient_signals_pending_product_fit_review",
   "products": {
     "lookup:aestura:1001": {
@@ -6115,17 +6115,10 @@
       "formulaChanged": false
     },
     "lookup:celimax:65": {
-      "status": "full_formula_or_identity_unconfirmed",
-      "failureReason": "identity_fields_mismatch",
-      "retryAction": "reverify_current_label",
-      "declarationState": "absent",
-      "unresolvedSince": "2026-12-23T14:45:42.768Z",
-      "name": "셀리맥스 트라넥삼산 잡티 선크림",
+      "name": "셀리맥스 트라넥삼산 브라이트닝 선크림",
+      "officialUrl": "https://celimax.co.kr/product/%ED%8A%B8%EB%9D%BC%EB%84%A5%EC%82%BC%EC%82%B0-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/65/",
       "volume": "50ml",
-      "officialUrl": "https://celimax.co.kr/product/%ED%8A%B8%EB%9D%BC%EB%84%A5%EC%82%BC%EC%82%B0-%EC%9E%A1%ED%8B%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/65/",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "status": "queued_for_formula_review"
     },
     "lookup:celimax:69": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -12381,7 +12374,7 @@
       "name": "일리윤 세라마이드 아토 속보습 스킨",
       "volume": "250ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%86%8D%EB%B3%B4%EC%8A%B5-%EC%8A%A4%ED%82%A8-250ml/179/",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -19393,7 +19386,7 @@
       "name": "메디필 히알 콤부차 티톡스 크림",
       "volume": "50ml",
       "officialUrl": "https://www.medipeel.co.kr/product/%ED%9E%88%EC%95%8C-%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%8B%B0%ED%86%A1%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/4300/",
-      "attemptedAt": "2026-12-23T10:21:28.743Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -34688,14 +34681,22 @@
       "status": "exact_volume_needs_review"
     },
     "lookup:vt:1000": {
+      "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "name": "브이티 리들샷 리프팅 세럼",
+      "volume": "30ml",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1000",
-      "status": "exact_volume_needs_review"
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:vt:1013": {
       "name": "브이티 리들샷 리프팅 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1013",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1031": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -34723,37 +34724,42 @@
     "lookup:vt:1181": {
       "name": "브이티 리들샷 시너지 스파클링 토너",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1181",
-      "status": "exact_volume_needs_review"
+      "volume": "150ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1282": {
       "name": "브이티 피디알엔 리들샷 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1282",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1313": {
       "name": "브이티 피디알엔 에센스 글로우 선 팩트",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1313",
-      "status": "exact_volume_needs_review"
+      "volume": "10g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1413": {
       "name": "브이티 티엑스토닝 에센스 1000샷",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%ED%8B%B0%EC%97%91%EC%8A%A4%ED%86%A0%EB%8B%9D-%EC%97%90%EC%84%BC%EC%8A%A4-1000%EC%83%B7/1413/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1413",
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1414": {
       "name": "브이티 티엑스토닝 에센스 2000샷",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%ED%8B%B0%EC%97%91%EC%8A%A4%ED%86%A0%EB%8B%9D-%EC%97%90%EC%84%BC%EC%8A%A4-2000%EC%83%B7/1414/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1414",
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1415": {
       "name": "브이티 티엑스토닝 토너",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%ED%8B%B0%EC%97%91%EC%8A%A4%ED%86%A0%EB%8B%9D-%ED%86%A0%EB%84%88/1415/",
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1415",
       "volume": "200ml",
       "status": "queued_for_formula_review"
     },
     "lookup:vt:1418": {
       "name": "브이티 티엑스토닝 크림",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%ED%8B%B0%EC%97%91%EC%8A%A4%ED%86%A0%EB%8B%9D-%ED%81%AC%EB%A6%BC/1418/",
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1418",
       "volume": "50ml",
       "status": "queued_for_formula_review"
     },
@@ -34771,84 +34777,99 @@
     },
     "lookup:vt:1540": {
       "name": "브이티 시카 크림 플러스",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-%ED%94%8C%EB%9F%AC%EC%8A%A4-30ml/1540/",
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1540",
       "volume": "30ml",
       "status": "queued_for_formula_review"
     },
     "lookup:vt:1630": {
       "name": "브이티 피디알엔 에센스 rx",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EC%97%90%EC%84%BC%EC%8A%A4-rx/1630/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EC%97%90%EC%84%BC%EC%8A%A4-rx-40ml/1630/",
+      "volume": "40ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1631": {
       "name": "브이티 피디알엔 크림 rx",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%81%AC%EB%A6%BC-rx/1631/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%81%AC%EB%A6%BC-rx-60ml/1631/",
+      "volume": "60ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1653": {
       "name": "브이티 글루카뮨 에센스",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1653",
-      "status": "exact_volume_needs_review"
+      "volume": "100ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1655": {
       "name": "브이티 피디알엔 에센스 스틱 밤",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1655",
-      "status": "exact_volume_needs_review"
+      "volume": "9.5g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1656": {
       "name": "브이티 피디알엔 글로우 앰플",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%9A%B0%EC%B0%AC-pick-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%95%B0%ED%94%8C/1656/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%9A%B0%EC%B0%AC-pick-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%95%B0%ED%94%8C-100ml/1656/",
+      "volume": "100ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1668": {
       "name": "브이티 R5 PDRN 퍼밍 앰플",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1668",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1669": {
-      "name": "브이티 s4 스쿠알란 모이스처 앰플",
-      "officialUrl": "https://www.vt-cosmetics.com/product/s4-%EC%8A%A4%EC%BF%A0%EC%95%8C%EB%9E%80-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%95%B0%ED%94%8C/1669/",
-      "status": "exact_volume_needs_review"
+      "name": "브이티 S4 스쿠알란 모이스처 앰플",
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1669",
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1684": {
       "name": "브이티 글루카뮨 토너",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1684",
-      "status": "exact_volume_needs_review"
+      "volume": "200ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1688": {
       "name": "브이티 피디알엔 리들샷 에센스",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1688",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1690": {
       "name": "브이티 피디알엔 리들샷 미스트",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1690",
-      "status": "exact_volume_needs_review"
+      "volume": "100ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1741": {
       "name": "브이티 리들샷 시너지 리페어 크림 EX 플러스",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1741",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1763": {
       "name": "브이티 에어리 선크림",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%97%90%EC%96%B4%EB%A6%AC-%EC%84%A0%ED%81%AC%EB%A6%BC/1763/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%97%90%EC%96%B4%EB%A6%AC-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/1763/",
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1797": {
       "name": "브이티 갈릭 AC 리들샷 스팟 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1797",
-      "status": "exact_volume_needs_review"
+      "volume": "15ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1814": {
       "name": "브이티 갈릭 AC 리들샷 젤 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1814",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1823": {
       "name": "브이티 G2 글루타치온 브라이트닝 앰플",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1823",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1825": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -34866,42 +34887,50 @@
     "lookup:vt:1827": {
       "name": "브이티 피디알엔 리들샷 골드 에센스",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1827",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1828": {
       "name": "브이티 피디알엔 리들샷 골드 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1828",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1831": {
       "name": "브이티 시카 마스크 클렌저",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1831",
-      "status": "exact_volume_needs_review"
+      "volume": "120ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1841": {
       "name": "브이티 H3 히알루론산 하이드로 앰플",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1841",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1958": {
       "name": "브이티 피디알엔 히알루론산 민트 마이크로 버블 세럼",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1958",
-      "status": "exact_volume_needs_review"
+      "volume": "70ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1961": {
       "name": "브이티 레티놀 콜라겐 핑크 마이크로 버블 세럼",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1961",
-      "status": "exact_volume_needs_review"
+      "volume": "70ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1962": {
       "name": "브이티 나이아신아마이드 글루타치온 옐로우 마이크로 버블 세럼",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1962",
-      "status": "exact_volume_needs_review"
+      "volume": "70ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1971": {
       "name": "브이티 리들샷 비타-라이트 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1971",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1993": {
       "name": "브이티 피디알엔 텐션 토너 패드",
@@ -34912,32 +34941,38 @@
     "lookup:vt:2018": {
       "name": "브이티 비타-라이트 리들샷 크림 50eL",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2018",
-      "status": "exact_volume_needs_review"
+      "volume": "50g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2019": {
       "name": "브이티 프로 시카 리들샷 크림 50eL",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2019",
-      "status": "exact_volume_needs_review"
+      "volume": "50g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2020": {
       "name": "브이티 하이드롭 리들샷 크림 50eL",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2020",
-      "status": "exact_volume_needs_review"
+      "volume": "50g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2108": {
       "name": "브이티 바쿠치올 리들샷 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2108",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2274": {
       "name": "브이티 글루타치온 톤온 세럼",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2274",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2277": {
       "name": "브이티 글루타치온 글로우 클렌징 오일",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=2277",
-      "status": "exact_volume_needs_review"
+      "volume": "200ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2289": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -35031,11 +35066,12 @@
     "lookup:vt:27": {
       "name": "브이티 에센스 선 팩트",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=27",
-      "status": "exact_volume_needs_review"
+      "volume": "11g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:42": {
       "name": "브이티 시카 크림",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/42/",
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=42",
       "volume": "50ml",
       "status": "queued_for_formula_review"
     },
@@ -35059,18 +35095,21 @@
     },
     "lookup:vt:650": {
       "name": "브이티 시카 콜라겐 크림",
-      "officialUrl": "https://www.vt-cosmetics.com/product/%EC%8B%9C%EC%B9%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC/650/",
-      "status": "exact_volume_needs_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=650",
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:652": {
       "name": "브이티 시카 콜라겐 에센스",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=652",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:770": {
       "name": "브이티 리들샷 300",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=770",
-      "status": "exact_volume_needs_review"
+      "volume": "50ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:771": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -36680,7 +36719,7 @@
       "name": "믹순 마스터 세럼 - 촉촉함을 채워주는 수분 세럼 이미지",
       "volume": "30ml",
       "officialUrl": "https://mixsoon.co.kr/product/detail.html?product_no=756",
-      "attemptedAt": "2026-12-23T11:45:22.141Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38068,7 +38107,7 @@
       "name": "김정문알로에 모이스트 카밍 에멀전",
       "volume": "130ml",
       "officialUrl": "https://www.cureofficial.com/product/%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-%EC%B9%B4%EB%B0%8D-%EC%97%90%EB%A9%80%EC%A0%84-130ml/207/",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -47591,12 +47630,14 @@
     "lookup:vt:1312": {
       "name": "브이티 피디알엔 모이스트 톤업 선 에센스",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1312",
-      "status": "exact_volume_needs_review"
+      "volume": "50g",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1685": {
       "name": "브이티 글루카뮨 크림",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1685",
-      "status": "exact_volume_needs_review"
+      "volume": "100ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:1936": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -47625,7 +47666,8 @@
     "lookup:vt:1979": {
       "name": "브이티 리들샷 클렌저",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1979",
-      "status": "exact_volume_needs_review"
+      "volume": "100ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:2280": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -47690,27 +47732,32 @@
     "lookup:vt:677": {
       "name": "브이티 시카 레티-에이 에센스 0.1",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=677",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:678": {
       "name": "브이티 시카 레티-에이 크림 0.05",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=678",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:962": {
       "name": "브이티 시카 레티-에이 에센스 0.3",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=962",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:963": {
       "name": "브이티 시카 레티-에이 에센스 0.5",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=963",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:vt:964": {
       "name": "브이티 시카 레티-에이 에센스 0.7",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=964",
-      "status": "exact_volume_needs_review"
+      "volume": "30ml",
+      "status": "queued_for_formula_review"
     },
     "lookup:dominas:109": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -51751,11 +51798,11 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2026-12-23T14:45:42.768Z",
+      "unresolvedSince": "2026-12-24T17:46:52.273Z",
       "name": "그레이멜린 아르간 폼클렌징 고보습 영양 세안 저자극 폼",
       "volume": "300ml",
       "officialUrl": "https://m.graymelin.com/product/11-%EC%95%84%EB%A5%B4%EA%B0%84-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-300ml-%EA%B3%A0%EB%B3%B4%EC%8A%B5/541/",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -52992,17 +53039,11 @@
       "formulaChanged": false
     },
     "listed:f664954fef03fbf7e0ef58ec": {
-      "status": "full_formula_or_identity_unconfirmed",
-      "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "name": "VT 리들샷 클렌저 80ml",
       "volume": "80ml",
-      "officialUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=26&display_group=1&product_no=981",
-      "attemptedAt": "2026-12-23T13:16:05.948Z",
-      "formulaGuardVersion": 1,
-      "lastFormulaHash": "c8e91123a19c504d75b903b6ffe28c8d251b781a5d4104a52e482fb6c1e13baf",
-      "formulaChanged": false
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203872",
+      "status": "identity_overlap_needs_review",
+      "retryAction": "identity_overlap_needs_review"
     },
     "listed:689eb65cb531bb63d20c3bdb": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -75734,8 +75775,8 @@
       "name": "그레이멜린 데이 바이 데이 케어-콜라겐 리페어 크림",
       "volume": "50ml",
       "listingUrl": "https://www.graymelin.com/product/%EB%8D%B0%EC%9D%B4-%EB%B0%94%EC%9D%B4-%EB%8D%B0%EC%9D%B4-%EC%BC%80%EC%96%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-%ED%83%84%EB%A0%A5%EC%98%81%EC%96%91/276/",
-      "status": "official_source_needs_review",
-      "retryAction": "official_source_needs_review"
+      "status": "identity_overlap_needs_review",
+      "retryAction": "identity_overlap_needs_review"
     },
     "listed:08e3b4de07c618df3fc63191": {
       "name": "그레이멜린 데이 바이 데이 케어-시카 솔루션 크림",
@@ -82623,12 +82664,12 @@
       "name": "닥터하우쉬카 로즈 데이 크림 오리지널 , 닥터하우쉬카 크림",
       "volume": "50ml",
       "officialUrl": "https://www.drhauschka.kr/product/detail.html?product_no=669",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-23T14:45:42.768Z"
+      "lastAttemptAt": "2026-12-24T17:46:52.273Z"
     },
     "lookup:innisfree:34501": {
       "name": "이니스프리 블랙티 유스 인핸싱 로션",
@@ -90218,7 +90259,7 @@
       "name": "일소 패밀리세일 글루타치온 씨지 토닝 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.ilso.kr/product/%ED%8C%A8%EB%B0%80%EB%A6%AC%EC%84%B8%EC%9D%BC-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EC%94%A8%EC%A7%80-%ED%86%A0%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/276/",
-      "attemptedAt": "2026-12-23T13:16:05.948Z",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -91334,6 +91375,77 @@
       "attemptedAt": "2026-12-24T16:14:17.634Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
+    },
+    "lookup:celimax:18": {
+      "name": "셀리맥스 수정화장 패드",
+      "officialUrl": "https://celimax.co.kr/product/%EC%88%98%EC%A0%95%ED%99%94%EC%9E%A5-%ED%8C%A8%EB%93%9C-30%EB%A7%A4/18/",
+      "volume": "30매",
+      "status": "exact_volume_needs_review"
+    },
+    "lookup:celimax:21": {
+      "name": "셀리맥스 클렌징 패드",
+      "officialUrl": "https://celimax.co.kr/product/%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8C%A8%EB%93%9C-60%EB%A7%A4/21/",
+      "volume": "60매",
+      "status": "exact_volume_needs_review"
+    },
+    "lookup:celimax:564": {
+      "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "name": "셀리맥스 노니x햄깅 콜라보 노니 글로우 밀키 버블 세럼",
+      "volume": "110ml",
+      "officialUrl": "https://celimax.co.kr/product/%EB%85%B8%EB%8B%88x%ED%96%84%EA%B9%85-%EC%BD%9C%EB%9D%BC%EB%B3%B4-%EB%85%B8%EB%8B%88-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B0%80%ED%82%A4-%EB%B2%84%EB%B8%94-%EC%84%B8%EB%9F%BC-110ml/564/",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
+    },
+    "lookup:celimax:565": {
+      "name": "셀리맥스 노니x햄깅 콜라보 노니 에너지 앰플50ml",
+      "officialUrl": "https://celimax.co.kr/product/%EB%85%B8%EB%8B%88x%ED%96%84%EA%B9%85-%EC%BD%9C%EB%9D%BC%EB%B3%B4-%EB%85%B8%EB%8B%88-%EC%97%90%EB%84%88%EC%A7%80-%EC%95%B0%ED%94%8C50ml100ml/565/",
+      "volume": "100ml",
+      "status": "queued_for_formula_review"
+    },
+    "lookup:celimax:566": {
+      "name": "셀리맥스 노니x햄깅 콜라보 노니 글로우 패드",
+      "officialUrl": "https://celimax.co.kr/product/%EB%85%B8%EB%8B%88x%ED%96%84%EA%B9%85-%EC%BD%9C%EB%9D%BC%EB%B3%B4-%EB%85%B8%EB%8B%88-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%8C%A8%EB%93%9C-50%EB%A7%A4/566/",
+      "volume": "50매",
+      "status": "exact_volume_needs_review"
+    },
+    "lookup:celimax:62": {
+      "name": "셀리맥스 트라넥삼산 브라이트닝 팩패드 40매",
+      "officialUrl": "https://celimax.co.kr/product/%ED%8A%B8%EB%9D%BC%EB%84%A5%EC%82%BC%EC%82%B0-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%ED%8C%A9%ED%8C%A8%EB%93%9C-40%EB%A7%A480%EB%A7%A4/62/",
+      "volume": "80매",
+      "status": "exact_volume_needs_review"
+    },
+    "lookup:graymelin:276": {
+      "name": "그레이멜린 데이 바이 데이 케어 콜라겐 리페어 크림 탄력영양",
+      "officialUrl": "https://m.graymelin.com/product/%EB%8D%B0%EC%9D%B4-%EB%B0%94%EC%9D%B4-%EB%8D%B0%EC%9D%B4-%EC%BC%80%EC%96%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-%ED%83%84%EB%A0%A5%EC%98%81%EC%96%91/276/",
+      "status": "exact_volume_needs_review"
+    },
+    "lookup:vt:981": {
+      "name": "브이티 리들샷 클렌저",
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=981",
+      "volume": "80ml",
+      "status": "queued_for_formula_review"
+    },
+    "lookup:wellage:1942": {
+      "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "complete_ingredient_text_missing",
+      "retryAction": "inspect_official_label_or_authorized_source",
+      "declarationState": "absent",
+      "name": "웰라쥬 리얼 히알루로닉 크림 클렌징 폼",
+      "volume": "150ml",
+      "officialUrl": "https://www.wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/1942/",
+      "attemptedAt": "2026-12-24T17:46:52.273Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
+    },
+    "lookup:wellage:1943": {
+      "name": "웰라쥬 임직원 리얼 히알루로닉 크림 클렌징 폼",
+      "officialUrl": "https://www.wellage.co.kr/product/%EC%9E%84%EC%A7%81%EC%9B%90-%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/1943/",
+      "volume": "150ml",
+      "status": "queued_for_formula_review"
     }
   },
   "cooldowns": {
@@ -91342,15 +91454,386 @@
     "kiehls.co.kr": 1798164507517,
     "laroche-posay.us": 1798164535720,
     "coupang.com": 1798169341049,
-    "oliveyoung.co.kr": 1798215337736
+    "oliveyoung.co.kr": 1798215337736,
+    "aestura.com": 1798220500408,
+    "etude.com": 1798220537266
   },
   "resume": {
     "remaining": [
-      "listed:8aca351193c771355c6a4d89",
-      "listed:2bc1382c8baba5f629f72ca8",
-      "listed:c9c67c4b51c6fea7777dc2c8",
-      "listed:d048a50eb34a62e0632dab21",
-      "listed:d58c9e24114dace5a8714ea0"
+      "lookup:vt:1013",
+      "lookup:vt:1181",
+      "lookup:vt:1282",
+      "lookup:vt:1312",
+      "lookup:vt:1313",
+      "lookup:celimax:565",
+      "lookup:wellage:1943",
+      "lookup:medipeel:2627",
+      "lookup:medipeel:2718",
+      "lookup:medipeel:3238",
+      "lookup:medipeel:3394",
+      "lookup:medipeel:4307",
+      "lookup:mixsoon:466",
+      "lookup:mixsoon:972",
+      "lookup:mixsoon:1049",
+      "lookup:mixsoon:215",
+      "lookup:mixsoon:267",
+      "lookup:ilso:277",
+      "lookup:ilso:278",
+      "lookup:ilso:279",
+      "lookup:phymongshe:1611",
+      "lookup:phymongshe:1612",
+      "lookup:phymongshe:1615",
+      "lookup:phymongshe:1624",
+      "lookup:phymongshe:1631",
+      "lookup:phymongshe:1648",
+      "lookup:belif:1072",
+      "lookup:belif:1129",
+      "lookup:blancnature:204",
+      "lookup:blancnature:244",
+      "lookup:celimax:44",
+      "lookup:curealoe:561",
+      "lookup:curealoe:599",
+      "lookup:curealoe:600",
+      "lookup:numbuzin:144",
+      "lookup:numbuzin:145",
+      "lookup:numbuzin:49",
+      "lookup:zipiderm:33",
+      "lookup:zipiderm:34",
+      "lookup:avca:348",
+      "lookup:avca:349",
+      "lookup:belif:29",
+      "lookup:biodance:828",
+      "lookup:blancnature:269",
+      "lookup:blancnature:270",
+      "lookup:blancnature:277",
+      "lookup:celimax:457",
+      "lookup:drhauschka:678",
+      "lookup:drhauschka:679",
+      "lookup:drhauschka:680",
+      "lookup:easydew:2283",
+      "lookup:easydew:2877",
+      "lookup:easydew:3253",
+      "lookup:graymelin:441",
+      "lookup:ilso:271",
+      "lookup:ilso:273",
+      "lookup:rovectin:963",
+      "lookup:swanicoco:2128",
+      "lookup:zipiderm:54",
+      "lookup:zipiderm:55",
+      "lookup:zipiderm:56",
+      "lookup:belif:1046",
+      "lookup:biodance:568",
+      "lookup:blancnature:13",
+      "lookup:celimax:135",
+      "lookup:curealoe:206",
+      "lookup:drhauschka:29",
+      "lookup:droracle:661",
+      "lookup:easydew:3258",
+      "lookup:graymelin:540",
+      "lookup:illiyoon:104",
+      "lookup:lemieux:122",
+      "lookup:numbuzin:131",
+      "lookup:realbarrier:379",
+      "lookup:rovectin:1138",
+      "lookup:somebymi:597",
+      "lookup:varihope:649",
+      "lookup:yadah:495",
+      "lookup:zipiderm:18",
+      "lookup:aromatica:2477",
+      "lookup:avca:347",
+      "lookup:banila:907",
+      "lookup:lagom:685",
+      "lookup:onething:332",
+      "lookup:pevonia:727",
+      "lookup:physiogel:634",
+      "lookup:physiogel:697",
+      "lookup:swanicoco:2127",
+      "lookup:vegreen:30",
+      "lookup:aperire:176",
+      "lookup:dalba:1000000809",
+      "lookup:dalba:1000000814",
+      "lookup:curest:117",
+      "lookup:curest:119",
+      "lookup:curest:122",
+      "lookup:mildlab:1917",
+      "lookup:nacific:997",
+      "lookup:roundlab:284",
+      "lookup:skinfood:10321612",
+      "lookup:celimax:65",
+      "lookup:vt:1413",
+      "lookup:vt:1414",
+      "lookup:vt:1418",
+      "lookup:vt:1540",
+      "lookup:vt:1630",
+      "lookup:vt:1631",
+      "lookup:medipeel:2717",
+      "lookup:heimish:43",
+      "lookup:heimish:44",
+      "lookup:heimish:46",
+      "lookup:heimish:47",
+      "lookup:heimish:50",
+      "lookup:heimish:70",
+      "lookup:heimish:71",
+      "lookup:heimish:72",
+      "lookup:huxley:250",
+      "lookup:huxley:258",
+      "lookup:huxley:317",
+      "lookup:huxley:318",
+      "lookup:huxley:319",
+      "lookup:huxley:337",
+      "lookup:illiyoon:105",
+      "lookup:illiyoon:106",
+      "lookup:illiyoon:127",
+      "lookup:illiyoon:163",
+      "lookup:illiyoon:165",
+      "lookup:illiyoon:167",
+      "lookup:illiyoon:168",
+      "lookup:illiyoon:169",
+      "lookup:illiyoon:170",
+      "lookup:illiyoon:171",
+      "lookup:ilso:213",
+      "lookup:inyoe:12",
+      "lookup:inyoe:13",
+      "lookup:inyoe:14",
+      "lookup:inyoe:15",
+      "lookup:inyoe:16",
+      "lookup:jmsolution:2746",
+      "lookup:jmsolution:2967",
+      "lookup:jmsolution:2971",
+      "lookup:jmsolution:3000",
+      "lookup:jmsolution:3001",
+      "lookup:jmsolution:3002",
+      "lookup:jmsolution:3003",
+      "lookup:jmsolution:3518",
+      "lookup:jmsolution:3712",
+      "lookup:jmsolution:997",
+      "lookup:jumiso:110",
+      "lookup:jumiso:111",
+      "lookup:jumiso:112",
+      "lookup:jumiso:113",
+      "lookup:jumiso:114",
+      "lookup:jumiso:115",
+      "lookup:jumiso:116",
+      "lookup:jumiso:122",
+      "lookup:jumiso:137",
+      "lookup:jumiso:25",
+      "lookup:jumiso:26",
+      "lookup:kaine:22",
+      "lookup:kaine:24",
+      "lookup:kaine:25",
+      "lookup:ariul:483",
+      "lookup:ariul:518",
+      "lookup:ariul:522",
+      "lookup:ariul:525",
+      "lookup:ariul:579",
+      "lookup:ariul:586",
+      "lookup:bonajour:338",
+      "lookup:bonajour:348",
+      "lookup:bonajour:355",
+      "lookup:bonajour:376",
+      "lookup:bonajour:414",
+      "lookup:bonajour:415",
+      "lookup:bonajour:453",
+      "lookup:bonajour:465",
+      "lookup:bonajour:466",
+      "lookup:bonajour:471",
+      "lookup:bonajour:846",
+      "lookup:cellfusionc:235",
+      "lookup:cellfusionc:411",
+      "lookup:cellfusionc:424",
+      "lookup:cellfusionc:426",
+      "lookup:cellfusionc:440",
+      "lookup:cellfusionc:443",
+      "lookup:cellfusionc:461",
+      "lookup:cellfusionc:462",
+      "lookup:cellfusionc:463",
+      "lookup:cellfusionc:464",
+      "lookup:cellfusionc:471",
+      "lookup:charde:233",
+      "lookup:charde:378",
+      "lookup:charde:389",
+      "lookup:charde:448",
+      "lookup:charde:449",
+      "lookup:charde:451",
+      "lookup:charde:458",
+      "lookup:charde:511",
+      "lookup:charde:519",
+      "lookup:cosrx:329",
+      "lookup:cosrx:330",
+      "lookup:cosrx:419",
+      "lookup:cosrx:459",
+      "lookup:cosrx:555",
+      "lookup:cosrx:674",
+      "lookup:cosrx:690",
+      "lookup:cosrx:716",
+      "lookup:cosrx:744",
+      "lookup:kaine:26",
+      "lookup:kaine:30",
+      "lookup:kaine:36",
+      "lookup:kaine:38",
+      "lookup:kaine:42",
+      "lookup:kaine:44",
+      "lookup:medipeel:2739",
+      "lookup:medipeel:2755",
+      "lookup:medipeel:2760",
+      "lookup:medipeel:2781",
+      "lookup:medipeel:2786",
+      "lookup:phymongshe:1137",
+      "lookup:phymongshe:1159",
+      "lookup:varihope:114",
+      "lookup:vegreen:11",
+      "lookup:vegreen:18",
+      "lookup:vegreen:19",
+      "lookup:vegreen:33",
+      "lookup:vegreen:34",
+      "lookup:avca:292",
+      "lookup:avca:293",
+      "lookup:belif:1070",
+      "lookup:belif:1123",
+      "lookup:belif:1124",
+      "lookup:celimax:26",
+      "lookup:celimax:29",
+      "lookup:celimax:498",
+      "lookup:ilso:79",
+      "lookup:jmsolution:1307",
+      "lookup:jmsolution:2767",
+      "lookup:jumiso:29",
+      "lookup:kaine:15",
+      "lookup:kaine:16",
+      "lookup:kaine:17",
+      "lookup:phymongshe:1334",
+      "lookup:phymongshe:1340",
+      "lookup:phymongshe:1399",
+      "lookup:phymongshe:574",
+      "lookup:aromatica:2202",
+      "lookup:biodance:138",
+      "lookup:biodance:410",
+      "lookup:biodance:453",
+      "lookup:biodance:454",
+      "lookup:biodance:490",
+      "lookup:biodance:570",
+      "lookup:blancnature:11",
+      "lookup:blancnature:175",
+      "lookup:droracle:773",
+      "lookup:droracle:824",
+      "lookup:droracle:889",
+      "lookup:droracle:920",
+      "lookup:droracle:987",
+      "lookup:fation:1052",
+      "lookup:fation:1074",
+      "lookup:fation:1099",
+      "lookup:fation:329",
+      "lookup:fation:332",
+      "lookup:fation:498",
+      "lookup:fation:579",
+      "lookup:fation:662",
+      "lookup:fation:663",
+      "lookup:fation:664",
+      "lookup:fation:777",
+      "lookup:graymelin:234",
+      "lookup:graymelin:268",
+      "lookup:mixsoon:385",
+      "lookup:nomadia:12",
+      "lookup:aromatica:2243",
+      "lookup:aromatica:2420",
+      "lookup:aromatica:2421",
+      "lookup:avca:302",
+      "listed:1ab798e8eac04f618ec91e17",
+      "lookup:avca:298",
+      "lookup:avca:254",
+      "lookup:avca:257",
+      "lookup:avca:258",
+      "lookup:avca:260",
+      "lookup:avca:299",
+      "listed:7ad3b7289b7cdce153f0ae43",
+      "listed:1ce242e4ee81a2622f042768",
+      "listed:736005af96e30589e429516e",
+      "listed:302aedba03a115ed2b23d617",
+      "listed:ed135ebf4001a0c2321dc758",
+      "listed:23950c7ee5affa8c72eb1875",
+      "listed:ef724275c097013ff9dd05af",
+      "listed:87509a2bbe515c1afc5ec6f1",
+      "listed:a8a520b920a6fb8ec55c4eda",
+      "lookup:numbuzin:178",
+      "lookup:numbuzin:183",
+      "listed:59a7a1adccda59f1647041c5",
+      "listed:9cb2446bfe2bd8c746918b6e",
+      "listed:6989ab6b8ef655581ea8709f",
+      "listed:316f83acec575d8b20627c37",
+      "listed:37e1000f89fb8e16f2db12e5",
+      "listed:0ba6c22284a968c2e019835b",
+      "listed:8be9553eae671211f1d98a43",
+      "listed:63be833e17959ba29bbae9f6",
+      "listed:9c2c5f957f76a17b22fefb1e",
+      "listed:e1b95d51454ec369fd9ee363",
+      "listed:43e8fde2b5994800e1aa20db",
+      "listed:cdfaf03b370b882f0d92413b",
+      "listed:a1afdd69a3fa99842f0b9b6c",
+      "listed:3e939419099ca5435bc38420",
+      "listed:3c8b28e9b88792fa4485d5e4",
+      "lookup:aplb:259",
+      "lookup:aplb:261",
+      "lookup:aromatica:1146",
+      "lookup:aromatica:1305",
+      "lookup:aromatica:1954",
+      "lookup:aromatica:2697",
+      "lookup:banila:1321",
+      "lookup:banila:688",
+      "lookup:banila:689",
+      "lookup:blancnature:261",
+      "lookup:fation:1022",
+      "lookup:numbuzin:20",
+      "lookup:numbuzin:24",
+      "lookup:numbuzin:25",
+      "lookup:numbuzin:26",
+      "lookup:numbuzin:53",
+      "lookup:numbuzin:59",
+      "listed:c69f8d66a14df62e62b2188f",
+      "listed:8ccfe24c3c5069277a8280ea",
+      "listed:448902b325999e9466252262",
+      "listed:a6d543b36c3f02cd26ae2f41",
+      "listed:af79771b62531b11cf43fa2f",
+      "listed:68faecef9e8c5039c13fc387",
+      "listed:1a9fb476853f6f9991255a05",
+      "lookup:aromatica:2730",
+      "lookup:banila:679",
+      "lookup:banila:680",
+      "lookup:banila:687",
+      "lookup:pevonia:616",
+      "lookup:pevonia:697",
+      "lookup:aromatica:2830",
+      "listed:bb90ded0ef08ce5e52a6a4e0",
+      "listed:c1e54cca762389abef5fe1e7",
+      "listed:894049aca7f92501fffa9e10",
+      "listed:cd405caeca03cffbd67fe2ce",
+      "listed:ea5daaa1fd348fceae4779f8",
+      "listed:ffff767d128ba05b9b8c45c3",
+      "listed:246a5280ca3f81118420a8b9",
+      "lookup:nomadia:11",
+      "listed:b5ab2a5b5deeee21a5850751",
+      "listed:64db7e39f7c7dc29d580c148",
+      "listed:c3e1a5db48d605d22f78a44",
+      "listed:55deeb13ce6014c6a5ad3443",
+      "listed:4d52e336ab3fe623c98a9d4f",
+      "listed:c0a87efbace0831b3efe5b35",
+      "listed:6e2c436dd0f866431ac3ad33",
+      "listed:9c0206d2226002549ec42933",
+      "listed:996adc623f139631d3afa67c",
+      "listed:ca5b02576eb692158cf96d56",
+      "listed:37b24037b7739d130d2b25f9",
+      "listed:e39769dba2e12c4322b3293f",
+      "listed:f43f0f24c13dc2fd3def5313",
+      "listed:98d83bcf0b767ec7de39a2ab",
+      "listed:b51be60b5e4adce3143e95f0",
+      "listed:e972964b67202a31dd74ff30",
+      "listed:3e3468072936b47ba630ec70",
+      "listed:0f1cfd6ebed9a5b4de9562a8",
+      "listed:ab7ff63cd86264a7901deee7",
+      "listed:9189b05727a022e0fef622b3",
+      "listed:6c4537001c2e0ad2917bf8fb",
+      "listed:9f1c45cbbe49ffcb62284284",
+      "lookup:bioderma:1410",
+      "lookup:bioderma:1422"
     ]
   }
 }
