@@ -221,15 +221,8 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedPages": 7,
-      "usefulPages": 7,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 32,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "biodance": {
       "name": "바이오던스",
@@ -751,8 +744,15 @@
     },
     "easydew": {
       "name": "이지듀",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 5,
+      "usefulPages": 5,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 14,
+      "listedPathsExhausted": true
     },
     "efilow": {
       "name": "에필로우",
@@ -2288,8 +2288,22 @@
     },
     "yadah": {
       "name": "야다",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 4,
+      "usefulPages": 3,
+      "emptyPages": [
+        "/product/list.html?cate_no=100&page=4"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [
+        "/product/list.html?cate_no=100&page=1",
+        "/product/list.html?cate_no=100&page=2",
+        "/product/list.html?cate_no=100&page=3",
+        "/product/list.html?cate_no=100&page=4"
+      ],
+      "deferredPaths": [],
+      "fetchedListings": 14,
+      "listedPathsExhausted": false
     },
     "yonka": {
       "name": "용카",
@@ -2664,7 +2678,7 @@
     },
     "easydew": {
       "name": "이지듀",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "usefulPages": 5,
       "fetchedListings": 14
     },
@@ -3338,7 +3352,7 @@
     },
     "yadah": {
       "name": "야다",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "usefulPages": 3,
       "fetchedListings": 14
     },
@@ -45421,7 +45435,17 @@
       "isntree",
       "swanicoco",
       "mediheal",
-      "etude"
+      "etude",
+      "aprilskin",
+      "bioturm",
+      "pyunkangyul",
+      "beplain",
+      "dermora",
+      "easydew",
+      "anua",
+      "abib",
+      "yadah",
+      "frankly"
     ]
   }
 }
