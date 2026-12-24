@@ -808,15 +808,20 @@
     },
     "etude": {
       "name": "에뛰드",
-      "checkedPages": 4,
-      "usefulPages": 4,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/category/skin-care/",
+        "/product/category/skin-care/page/2/",
+        "/product/category/cleanser/",
+        "/product/category/cleanser/page/2/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 23,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "faceshop": {
       "name": "더페이스샵",
@@ -1100,7 +1105,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 18,
+      "fetchedListings": 19,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -1405,20 +1410,8 @@
     },
     "manyo": {
       "name": "마녀공장",
-      "checkedPages": 0,
-      "usefulPages": 0,
-      "emptyPages": [],
-      "blockedPaths": [
-        "/goods/goods_search.php?page=1&pageNum=60",
-        "/goods/goods_search.php?page=2&pageNum=60",
-        "/goods/goods_search.php?page=3&pageNum=60",
-        "/goods/goods_search.php?page=4&pageNum=60"
-      ],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 0,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "mastina": {
       "name": "매스티나",
@@ -2094,8 +2087,20 @@
     },
     "swanicoco": {
       "name": "스와니코코",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 29,
+      "usefulPages": 25,
+      "emptyPages": [
+        "/product/list.html?cate_no=394",
+        "/sitemap.xml",
+        "/product/list.html?cate_no=362&page=2",
+        "/product/list.html?cate_no=394&page=1"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 18,
+      "listedPathsExhausted": true
     },
     "theharnay": {
       "name": "더하르나이",
@@ -2159,8 +2164,34 @@
     },
     "tocobo": {
       "name": "토코보",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 10,
+      "usefulPages": 1,
+      "emptyPages": [
+        "/",
+        "/product/list.html?cate_no=24",
+        "/product/list.html?cate_no=43",
+        "/product/list.html?cate_no=61",
+        "/product/list.html?cate_no=64",
+        "/product/list.html?cate_no=24&page=1",
+        "/product/list.html?cate_no=43&page=1",
+        "/product/list.html?cate_no=61&page=1",
+        "/product/list.html?cate_no=64&page=1"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [
+        "/product/list.html?cate_no=24",
+        "/product/list.html?cate_no=43",
+        "/product/list.html?cate_no=61",
+        "/product/list.html?cate_no=64",
+        "/product/list.html?cate_no=24&page=1",
+        "/product/list.html?cate_no=43&page=1",
+        "/product/list.html?cate_no=61&page=1",
+        "/product/list.html?cate_no=64&page=1"
+      ],
+      "deferredPaths": [],
+      "fetchedListings": 25,
+      "listedPathsExhausted": false
     },
     "tonymoly": {
       "name": "토니모리",
@@ -2178,15 +2209,8 @@
     },
     "torriden": {
       "name": "토리든",
-      "checkedPages": 4,
-      "usefulPages": 4,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 39,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "tyf": {
       "name": "땡큐파머",
@@ -2794,7 +2818,7 @@
       "name": "이니스프리",
       "checkedAt": "2026-12-25",
       "usefulPages": 5,
-      "fetchedListings": 18
+      "fetchedListings": 19
     },
     "inyoe": {
       "name": "인요에",
@@ -3218,9 +3242,9 @@
     },
     "swanicoco": {
       "name": "스와니코코",
-      "checkedAt": "2026-12-24",
-      "usefulPages": 24,
-      "fetchedListings": 19
+      "checkedAt": "2026-12-25",
+      "usefulPages": 25,
+      "fetchedListings": 18
     },
     "theharnay": {
       "name": "더하르나이",
@@ -3260,7 +3284,7 @@
     },
     "tocobo": {
       "name": "토코보",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "usefulPages": 1,
       "fetchedListings": 25
     },
@@ -40911,7 +40935,7 @@
       "brandAlias": "SWANICOCO",
       "category": "toner",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=1067",
-      "image": "https://swanicoco.co.kr/web/product/medium/202612/2df75ed91f2d790601b6725c681afc05.png"
+      "image": "https://swanicoco.co.kr/web/product/medium/202612/4e5562d50d5e6dfe2f2016dacae85ef8.png"
     },
     {
       "id": "lookup:swanicoco:1083",
@@ -40985,7 +41009,7 @@
       "brandAlias": "SWANICOCO",
       "category": "moisturizer",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=1920",
-      "image": "https://swanicoco.co.kr/web/product/medium/202611/8847e136b62294ae6bffdb2e146cf3a0.png"
+      "image": "https://swanicoco.co.kr/web/product/medium/202612/25847009dd5dc1b801dc6c9e9dd954c4.png"
     },
     {
       "id": "lookup:swanicoco:1947",
@@ -41023,7 +41047,7 @@
       "brandAlias": "SWANICOCO",
       "category": "sunscreen",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=2124",
-      "image": "https://swanicoco.co.kr/web/product/medium/202606/df454a4bc1da29fb28908df62acfa3d1.png"
+      "image": "https://swanicoco.co.kr/web/product/medium/202612/e1272d41bbe4d94c581265b9ee073162.png"
     },
     {
       "id": "lookup:swanicoco:2125",
@@ -41032,7 +41056,7 @@
       "brandAlias": "SWANICOCO",
       "category": "sunscreen",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=2125",
-      "image": "https://swanicoco.co.kr/web/product/medium/202606/a3becb717dfb924e5d09ca1468edacec.png"
+      "image": "https://swanicoco.co.kr/web/product/medium/202612/3e173a0e0fec2f81b77a1ede89b4d4c9.png"
     },
     {
       "id": "lookup:swanicoco:2127",
@@ -41061,7 +41085,7 @@
       "brandAlias": "SWANICOCO",
       "category": "sunscreen",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=2132",
-      "image": "https://swanicoco.co.kr/web/product/medium/202611/810a0a8ff8fb226a05e588f76eede429.png"
+      "image": "https://swanicoco.co.kr/web/product/medium/202612/0cf92bbfec2f95a8dd7184ddfe68d7a2.png"
     },
     {
       "id": "lookup:swanicoco:215",
@@ -45242,7 +45266,8 @@
     "laroche-posay.us": 1798164535720,
     "coupang.com": 1798169341049,
     "oliveyoung.co.kr": 1798215337736,
-    "aestura.com": 1798220500408
+    "aestura.com": 1798220500408,
+    "etude.com": 1798220537266
   },
   "resume": {
     "incomplete": true,
@@ -45386,7 +45411,17 @@
       "drdifferent",
       "skinnlab",
       "kioskin",
-      "dermatory"
+      "dermatory",
+      "tocobo",
+      "manyo",
+      "innisfree",
+      "torriden",
+      "thera",
+      "blancdoux",
+      "isntree",
+      "swanicoco",
+      "mediheal",
+      "etude"
     ]
   }
 }
