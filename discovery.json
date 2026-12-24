@@ -114,8 +114,15 @@
     },
     "banobagi": {
       "name": "바노바기",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 10,
+      "usefulPages": 10,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 22,
+      "listedPathsExhausted": true
     },
     "beautyofjoseon": {
       "name": "조선미녀",
@@ -183,8 +190,25 @@
     },
     "bioderma": {
       "name": "바이오더마",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 9,
+      "usefulPages": 0,
+      "emptyPages": [
+        "/product/list.html?cate_no=122",
+        "/product/list.html?cate_no=104",
+        "/product/list.html?cate_no=121&page=1",
+        "/product/list.html?cate_no=121&page=2",
+        "/product/list.html?cate_no=121&page=3",
+        "/product/list.html?cate_no=121&page=4",
+        "/product/list.html?cate_no=121&page=5",
+        "/product/list.html?cate_no=121&page=6",
+        "/product/list.html?cate_no=121&page=7"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "bioturm": {
       "name": "비오투름",
@@ -996,8 +1020,15 @@
     },
     "klairs": {
       "name": "클레어스",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 11,
+      "usefulPages": 11,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 18,
+      "listedPathsExhausted": true
     },
     "klavuu": {
       "name": "클라뷰",
@@ -2083,7 +2114,7 @@
     },
     "banobagi": {
       "name": "바노바기",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "usefulPages": 10,
       "fetchedListings": 22
     },
@@ -2547,9 +2578,9 @@
     },
     "klairs": {
       "name": "클레어스",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "usefulPages": 11,
-      "fetchedListings": 19
+      "fetchedListings": 18
     },
     "klavuu": {
       "name": "클라뷰",
@@ -44927,7 +44958,7 @@
     "coupang.com": 1798169341049
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "varihope",
       "makeprem",
@@ -45098,7 +45129,14 @@
       "sioris",
       "avene",
       "mamonde",
-      "anua"
+      "anua",
+      "bioderma",
+      "sonatural",
+      "paparecipe",
+      "banobagi",
+      "beautyofjoseon",
+      "klairs",
+      "sidmool"
     ]
   }
 }
