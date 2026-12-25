@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T23:54:00Z",
+  "updatedAt": "2026-12-25T23:55:00Z",
   "catalogCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
   "previousVerifiedFormulaRecords": 603,
   "lastCheckedLookupId": "listed:5c5453ceea85219f6c35e8a4",
@@ -54469,7 +54469,16 @@
       "publicationHead": "0ec0245b18e14b28c3cefd849219edb910d03627",
       "reconfirmedAt": "2026-12-22T21:56:24Z",
       "publicationMergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
-      "mergedAt": "2026-12-22T22:51:00Z"
+      "mergedAt": "2026-12-22T22:51:00Z",
+      "sourceRecheck": {
+        "checkedAt": "2026-12-25T23:55:00Z",
+        "sourceUrl": "https://theforment.com/product/detail.html?product_no=113",
+        "ingredientCount": 57,
+        "orderedIngredientsMatch": true,
+        "readOnlyReplayRunId": 51866892826,
+        "readOnlyReason": "identity_fields_conflicting",
+        "actualMainActive": true
+      }
     },
     {
       "id": "listed:7590726136d44e3bc17aa591",
@@ -55553,13 +55562,16 @@
         "reason": "공식 SKU68 공개 조회 도구 미지원(HTTP 상태 미확인). GS 검색 인덱스에서 15ml 후보·전체 성분 텍스트를 확인했으나 실제 상세 원문 표시 없음; 레틴알/레티날 표기·현재 제조분 확인 대기."
       }
     ],
-    "reusedExactPriorSourceIds": [],
+    "reusedExactPriorSourceIds": [
+      "listed:3abf6bc434665da1d3be5cd5",
+      "listed:f664954fef03fbf7e0ef58ec"
+    ],
     "newlyMergedFormulaIds": [],
     "mainVerifiedRecordCount": 603,
     "remainingDirectListedPending": 4464,
     "actualMainLoss": [],
     "productionDeploymentRequested": false,
-    "notes": "제로이드 325 기존 17개 활성·원장 해시 확인, 재검수/신규성과 아님. #1255와 #1256 최신 main 동기화 및 원인별 수정 완료. 전체 CI·읽기 전용 재현 진행 중이므로 병합 없음. 신규 충분 근거 0, 6 미확인(부분 근거 보존)."
+    "notes": "제로이드 325 기존 17개 활성·원장 해시 확인, 재검수/신규성과 아님. #1255와 #1256 최신 main 동기화 및 원인별 수정 완료. 전체 CI·읽기 전용 재현 진행 중이므로 병합 없음. 신규 충분 근거 0, 6 미확인(부분 근거 보존). 최신 #1256 읽기 전용 재현 추가 실패: 포맨트 기존 활성 57개 새 보류, 브이티 리들샷 클렌저 기존 보류 ID의 새 missing_listing 원인, 양쪽 공식 전체 배열 일치 확인. main 손실 0. 신규 원인 복구 전 병합 금지."
   },
   "mergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -64893,6 +64905,62 @@
       "rootCause": "과거 294개와 ID 완전 일치, 기존 원인 재알림하지 않음. 신규 테스트 실패는 기존 null 기대 두 건. 복구 head CI 대기.",
       "correctedHead": "e97bce097ef3389a8df807dadf818abd23f769ad",
       "correctedRunId": 51866933944
+    },
+    "latestParser1256Replay": {
+      "checkedAt": "2026-12-25T23:55:00Z",
+      "pr": 1256,
+      "head": "cad406192487ef0044692bade11f5d7c798c030f",
+      "testedMergeCommit": "a55b2f332",
+      "runId": 51866892826,
+      "jobId": 160354621684,
+      "sourceSnapshotRunId": 51860176814,
+      "before": 603,
+      "after": 312,
+      "reviewOnly": 294,
+      "priorKnownReviewOnlyCount": 294,
+      "newReviewOnlyIds": [
+        "listed:3abf6bc434665da1d3be5cd5"
+      ],
+      "removedFromReviewOnlyIds": [
+        "lookup:vt:1415"
+      ],
+      "newIdentityOverlapDiagnostic": [
+        {
+          "id": "listed:f664954fef03fbf7e0ef58ec",
+          "changed": [
+            "missing_listing"
+          ],
+          "discontinued": false,
+          "market": "KR",
+          "reviewStatus": "identity_overlap_needs_review",
+          "reviewAttemptedAt": null,
+          "savedCheckedAt": "2026-12-10T14:45:00.000Z",
+          "reviewIdentityMatched": false,
+          "formulaChanged": false,
+          "failureReason": null,
+          "declarationState": null,
+          "safetyReason": null
+        }
+      ],
+      "actualMainLoss": 0,
+      "recheckSources": [
+        {
+          "id": "listed:3abf6bc434665da1d3be5cd5",
+          "sourceUrl": "https://theforment.com/product/detail.html?product_no=113",
+          "ingredientCount": 57,
+          "orderedIngredientsMatch": true,
+          "notes": "공식 150ml 고시 전체 순서 일치. identity_fields_conflicting 원인 조사 필요."
+        },
+        {
+          "id": "listed:f664954fef03fbf7e0ef58ec",
+          "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=26&display_group=1&product_no=981",
+          "ingredientCount": 44,
+          "orderedIngredientsMatch": true,
+          "notes": "공식 80ml 고시 전체 순서 일치. 기존 listed ID와 공식 SKU 별칭 중복 원인 조사 필요."
+        }
+      ],
+      "status": "read_only_replay_failed_no_main_change",
+      "resolution": "공식 원문과 main 일치. 최신 스냅샷에서 검색 별칭 연결 및 포맨트 복수 이름의 안전한 동일성 파싱 조사. 기존 294개 원인 중복 알림하지 않음."
     }
   },
   "pendingPublication": {
@@ -70037,7 +70105,7 @@
         "listed:302aedba03a115ed2b23d617"
       ],
       "formulaIds": [],
-      "status": "corrected_exact_numbuzin_guard_latest_ci_replay_in_progress",
+      "status": "corrected_parser_local_tests_passed_latest_readonly_replay_failed",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1256",
       "ciRunId": 51866892968,
       "replayRunId": 51866892826,
@@ -70052,6 +70120,13 @@
           158113359323
         ],
         "reason": "구분자 수정이 넘버즈인 49 exact ordered guard의 불일치 차단을 우회; 변경 배열은 계속 미확인하도록 조기 반환 보강. 기존 보호 테스트 포함 관련 28개 로컬 통과."
+      },
+      "latestReplay": {
+        "runId": 51866892826,
+        "jobId": 160354621684,
+        "status": "failure",
+        "newIdentityOverlapId": "listed:f664954fef03fbf7e0ef58ec",
+        "newReviewOnlyId": "listed:3abf6bc434665da1d3be5cd5"
       }
     }
   ],
