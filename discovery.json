@@ -95,15 +95,8 @@
     },
     "beplain": {
       "name": "비플레인",
-      "checkedPages": 7,
-      "usefulPages": 7,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 32,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "biodance": {
       "name": "바이오던스",
@@ -241,15 +234,8 @@
     },
     "dalba": {
       "name": "달바",
-      "checkedPages": 8,
-      "usefulPages": 8,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 40,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "dermafirm": {
       "name": "더마펌",
@@ -635,20 +621,8 @@
     },
     "manyo": {
       "name": "마녀공장",
-      "checkedPages": 0,
-      "usefulPages": 0,
-      "emptyPages": [],
-      "blockedPaths": [
-        "/goods/goods_search.php?page=1&pageNum=60",
-        "/goods/goods_search.php?page=2&pageNum=60",
-        "/goods/goods_search.php?page=3&pageNum=60",
-        "/goods/goods_search.php?page=4&pageNum=60"
-      ],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 0,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "mastina": {
       "name": "매스티나",
@@ -870,15 +844,8 @@
     },
     "skinfood": {
       "name": "스킨푸드",
-      "checkedPages": 10,
-      "usefulPages": 10,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 49,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "skinnlab": {
       "name": "스킨앤랩",
@@ -902,18 +869,8 @@
     },
     "sonatural": {
       "name": "쏘내추럴",
-      "checkedPages": 6,
-      "usefulPages": 4,
-      "emptyPages": [
-        "/shop/shopbrand.html?xcode=015&type=N&mcode=002",
-        "/shop/shopbrand.html?xcode=015&type=N&mcode=007"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 11,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "soonding": {
       "name": "순딩",
@@ -995,15 +952,8 @@
     },
     "torriden": {
       "name": "토리든",
-      "checkedPages": 4,
-      "usefulPages": 4,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 39,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "tyf": {
       "name": "땡큐파머",
@@ -44256,7 +44206,7 @@
     "etude.com": 1798314788401
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "varihope",
       "bellflower",
@@ -44427,7 +44377,14 @@
       "dermafirm",
       "sidmool",
       "drceuracle",
-      "thepurelotus"
+      "thepurelotus",
+      "skinfood",
+      "dalba",
+      "manyo",
+      "torriden",
+      "beplain",
+      "avene",
+      "sonatural"
     ]
   }
 }
