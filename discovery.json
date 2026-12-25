@@ -1039,8 +1039,18 @@
     },
     "kiehls": {
       "name": "키엘",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 0,
+      "usefulPages": 0,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [
+        "/kr/view-all-skincare/cream",
+        "/kr/face-collection/face-ultra-facial"
+      ],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "kioskin": {
       "name": "키오스킨",
@@ -1842,10 +1852,8 @@
     "thepurelotus": {
       "name": "더퓨어로터스",
       "checkedPages": 6,
-      "usefulPages": 5,
-      "emptyPages": [
-        "/goods/goods_list.php?cateCd=002012"
-      ],
+      "usefulPages": 6,
+      "emptyPages": [],
       "blockedPaths": [],
       "unavailablePaths": [],
       "unsupportedPaths": [
@@ -2987,7 +2995,7 @@
     "thepurelotus": {
       "name": "더퓨어로터스",
       "checkedAt": "2026-12-25",
-      "usefulPages": 5,
+      "usefulPages": 6,
       "fetchedListings": 7
     },
     "thera": {
@@ -45108,7 +45116,8 @@
     "medipeel.co.kr": 1798230716068,
     "item.gmarket.co.kr": 1798241496833,
     "gsshop.com": 1798242086690,
-    "drjart.co.kr": 1798251817686
+    "drjart.co.kr": 1798251817686,
+    "kiehls.co.kr": 1798251823325
   },
   "resume": {
     "incomplete": true,
@@ -45172,7 +45181,17 @@
       "leaders",
       "embryolisse",
       "christina",
-      "drjart"
+      "drjart",
+      "glowpool",
+      "fleef",
+      "kiehls",
+      "thepurelotus",
+      "isoi",
+      "curest",
+      "sebamed",
+      "centellian24",
+      "lemieux",
+      "labcle"
     ]
   }
 }
