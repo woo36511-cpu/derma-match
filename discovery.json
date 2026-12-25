@@ -253,17 +253,8 @@
     },
     "dermafirm": {
       "name": "더마펌",
-      "checkedPages": 0,
-      "usefulPages": 0,
-      "emptyPages": [],
-      "blockedPaths": [
-        "/goods/goods_list.php?cateCd=025"
-      ],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 0,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "dermatory": {
       "name": "더마토리",
@@ -299,15 +290,8 @@
     },
     "drceuracle": {
       "name": "닥터슈라클",
-      "checkedPages": 5,
-      "usefulPages": 5,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 44,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "drdifferent": {
       "name": "닥터디퍼런트",
@@ -371,15 +355,20 @@
     },
     "etude": {
       "name": "에뛰드",
-      "checkedPages": 4,
-      "usefulPages": 4,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/category/skin-care/",
+        "/product/category/skin-care/page/2/",
+        "/product/category/cleanser/",
+        "/product/category/cleanser/page/2/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 23,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "faceshop": {
       "name": "더페이스샵",
@@ -866,60 +855,8 @@
     },
     "sidmool": {
       "name": "시드물",
-      "checkedPages": 44,
-      "usefulPages": 0,
-      "emptyPages": [
-        "/shop/shopbrand.html?type=N&xcode=017&mcode=005&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=017&mcode=006&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=017&mcode=009&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=017&mcode=010&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=017&mcode=012&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=007&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=008&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=009&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=010&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=011&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=012&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=013&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=017&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=018&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=020&viewtype=gallery",
-        "/shop/shopbrand.html?type=N&xcode=019&mcode=024&viewtype=gallery",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=007&sort=&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=010&sort=&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=011&sort=&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=013&sort=&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=013&sort=&page=3",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=018&sort=&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=017&mcode=005&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=017&mcode=006&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=017&mcode=009&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=017&mcode=010&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=017&mcode=012&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=007&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=007&sort=order&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=008&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=009&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=010&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=010&sort=order&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=011&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=011&sort=order&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=012&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=013&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=013&sort=order&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=013&sort=order&page=3",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=017&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=018&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=018&sort=order&page=2",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=020&sort=order&page=1",
-        "/shop/shopbrand.html?type=Y&xcode=019&mcode=024&sort=order&page=1"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 0,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "sioris": {
       "name": "시오리스",
@@ -1005,24 +942,8 @@
     },
     "thepurelotus": {
       "name": "더퓨어로터스",
-      "checkedPages": 6,
-      "usefulPages": 5,
-      "emptyPages": [
-        "/goods/goods_list.php?cateCd=002012"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
-        "/goods/goods_list.php?cateCd=002001",
-        "/goods/goods_list.php?cateCd=002003",
-        "/goods/goods_list.php?cateCd=002004",
-        "/goods/goods_list.php?cateCd=002006",
-        "/goods/goods_list.php?cateCd=002007",
-        "/goods/goods_list.php?cateCd=002012"
-      ],
-      "deferredPaths": [],
-      "fetchedListings": 7,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "thera": {
       "name": "더라",
@@ -44331,7 +44252,8 @@
     "troubless.kr": 1798287122706,
     "telse.co.kr": 1798287122771,
     "oliveyoung.co.kr": 1798304290363,
-    "aestura.com": 1798314776843
+    "aestura.com": 1798314776843,
+    "etude.com": 1798314788401
   },
   "resume": {
     "incomplete": true,
@@ -44495,7 +44417,17 @@
       "klairs",
       "sioris",
       "tirtir",
-      "hanyul"
+      "hanyul",
+      "imfrom",
+      "goodal",
+      "thera",
+      "etude",
+      "dermatory",
+      "innisfree",
+      "dermafirm",
+      "sidmool",
+      "drceuracle",
+      "thepurelotus"
     ]
   }
 }
