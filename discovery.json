@@ -1046,18 +1046,8 @@
     },
     "kiehls": {
       "name": "키엘",
-      "checkedPages": 0,
-      "usefulPages": 0,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [
-        "/kr/view-all-skincare/cream",
-        "/kr/face-collection/face-ultra-facial"
-      ],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 0,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "kioskin": {
       "name": "키오스킨",
@@ -1937,8 +1927,10 @@
     "thepurelotus": {
       "name": "더퓨어로터스",
       "checkedPages": 6,
-      "usefulPages": 6,
-      "emptyPages": [],
+      "usefulPages": 5,
+      "emptyPages": [
+        "/goods/goods_list.php?cateCd=002012"
+      ],
       "blockedPaths": [],
       "unavailablePaths": [],
       "unsupportedPaths": [
@@ -3080,7 +3072,7 @@
     "thepurelotus": {
       "name": "더퓨어로터스",
       "checkedAt": "2026-12-25",
-      "usefulPages": 6,
+      "usefulPages": 5,
       "fetchedListings": 7
     },
     "thera": {
@@ -45266,7 +45258,17 @@
       "leaders",
       "embryolisse",
       "christina",
-      "drjart"
+      "drjart",
+      "glowpool",
+      "kiehls",
+      "fleef",
+      "isoi",
+      "thepurelotus",
+      "centellian24",
+      "curest",
+      "sebamed",
+      "labcle",
+      "lemieux"
     ]
   }
 }
