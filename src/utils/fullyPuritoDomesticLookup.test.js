@@ -51,7 +51,21 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
+});
+
+
+test.each([ [listings[0], 31], [listings[1], 33] ])("retains reviewed formula for %j", (listing, count) => {
+  const product = getRoutineLookupProduct(listing.id);
+  const formula = formulas[listing.id];
+  expect(formula).toMatchObject({ name: listing.name, category: listing.category, volume: listing.volume, sourceUrl: listing.listingUrl });
+  expect(formula.ingredients).toHaveLength(count);
+  expect(formula.ingredients).toContain("1,2-헥산다이올");
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toEqual(formula);
+});
+
+test("Purito unresolved declaration remains unverified", () => {
+  const product = getRoutineLookupProduct(listings[2].id);
   expect(formulas[product.id]).toBeUndefined();
   expect(readOfficialFormula(null, product)).toBeNull();
-  expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });
