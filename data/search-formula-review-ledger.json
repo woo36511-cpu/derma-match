@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T23:55:00Z",
+  "updatedAt": "2026-12-25T23:56:15Z",
   "catalogCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
   "previousVerifiedFormulaRecords": 603,
   "lastCheckedLookupId": "listed:5c5453ceea85219f6c35e8a4",
@@ -55571,7 +55571,7 @@
     "remainingDirectListedPending": 4464,
     "actualMainLoss": [],
     "productionDeploymentRequested": false,
-    "notes": "제로이드 325 기존 17개 활성·원장 해시 확인, 재검수/신규성과 아님. #1255와 #1256 최신 main 동기화 및 원인별 수정 완료. 전체 CI·읽기 전용 재현 진행 중이므로 병합 없음. 신규 충분 근거 0, 6 미확인(부분 근거 보존). 최신 #1256 읽기 전용 재현 추가 실패: 포맨트 기존 활성 57개 새 보류, 브이티 리들샷 클렌저 기존 보류 ID의 새 missing_listing 원인, 양쪽 공식 전체 배열 일치 확인. main 손실 0. 신규 원인 복구 전 병합 금지."
+    "notes": "제로이드 325 기존 17개 활성·원장 해시 확인, 재검수/신규성과 아님. #1255와 #1256 최신 main 동기화 및 원인별 수정 완료. 전체 CI·읽기 전용 재현 진행 중이므로 병합 없음. 신규 충분 근거 0, 6 미확인(부분 근거 보존). 최신 #1256 읽기 전용 재현 추가 실패: 포맨트 기존 활성 57개 새 보류, 브이티 리들샷 클렌저 기존 보류 ID의 새 missing_listing 원인, 양쪽 공식 전체 배열 일치 확인. main 손실 0. 신규 원인 복구 전 병합 금지. #1255 수정 head도 동일 스냅샷 51860176814에서 같은 새 포맨트·VT 식별 문제 재현. 별개 원인으로 중복 집계하지 않음."
   },
   "mergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -64960,7 +64960,20 @@
         }
       ],
       "status": "read_only_replay_failed_no_main_change",
-      "resolution": "공식 원문과 main 일치. 최신 스냅샷에서 검색 별칭 연결 및 포맨트 복수 이름의 안전한 동일성 파싱 조사. 기존 294개 원인 중복 알림하지 않음."
+      "resolution": "공식 원문과 main 일치. 최신 스냅샷에서 검색 별칭 연결 및 포맨트 복수 이름의 안전한 동일성 파싱 조사. 기존 294개 원인 중복 알림하지 않음.",
+      "affectedPrs": [
+        1255,
+        1256
+      ],
+      "sameSnapshotEvidence": {
+        "pr": 1255,
+        "head": "e97bce097ef3389a8df807dadf818abd23f769ad",
+        "runId": 51866933944,
+        "jobId": 160354749523,
+        "before": 605,
+        "after": 314,
+        "reviewOnly": 294
+      }
     }
   },
   "pendingPublication": {
@@ -70079,7 +70092,7 @@
         "listed:e89f74a517fe4affff2452ca",
         "listed:56668ae018842a0b2fd6780c"
       ],
-      "status": "corrected_stale_test_latest_ci_replay_in_progress",
+      "status": "corrected_stale_test_latest_readonly_replay_failed_shared_identity_block",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1255",
       "ciRunId": 51866933892,
       "replayRunId": 51866933944,
@@ -70094,6 +70107,19 @@
           158108980979
         ],
         "reason": "기존 검색 테스트가 신규 검수 2건에 계속 null 기대; 실제 결과가 31/33개로 변경"
+      },
+      "latestReplay": {
+        "head": "e97bce097ef3389a8df807dadf818abd23f769ad",
+        "testedMergeCommit": "dfd681d77",
+        "runId": 51866933944,
+        "jobId": 160354749523,
+        "sourceSnapshotRunId": 51860176814,
+        "before": 605,
+        "after": 314,
+        "reviewOnly": 294,
+        "sharedIssue": "latestParser1256Replay",
+        "actualMainLoss": 0,
+        "status": "failure"
       }
     },
     {
