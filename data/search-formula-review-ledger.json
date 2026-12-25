@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T22:57:30Z",
-  "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+  "updatedAt": "2026-12-25T23:54:00Z",
+  "catalogCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
   "previousVerifiedFormulaRecords": 603,
-  "lastCheckedLookupId": "listed:460799e547ab29df8bf82506",
+  "lastCheckedLookupId": "listed:5c5453ceea85219f6c35e8a4",
   "nextLookupIds": [
-    "listed:10ea31f358450927e1a77236",
-    "listed:93fd8990cb26fb077f8b8a1c",
-    "listed:56a67a757c8dc77c06166274",
-    "listed:6a3b02024d865f8e56d07adf",
-    "listed:2b781f891d77f2da384d7954",
-    "listed:5c5453ceea85219f6c35e8a4"
+    "listed:ea7cb3d0e83c95f0ffd001a5",
+    "listed:d73f74a0e58f998da921806b",
+    "listed:61ad5d38e4595ce177fb0939",
+    "listed:1135545d9e93581887047403",
+    "listed:9222de996d32911c03b0a111",
+    "listed:0a5f9c030bfbdae63a6eb9ff"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -2346,7 +2346,13 @@
     "listed:129653b5e1d45a5d9aeeebdd",
     "listed:6346519cf37ae31f5be4fe7f",
     "listed:1fd4d3b6454e5819deb6a615",
-    "listed:460799e547ab29df8bf82506"
+    "listed:460799e547ab29df8bf82506",
+    "listed:10ea31f358450927e1a77236",
+    "listed:93fd8990cb26fb077f8b8a1c",
+    "listed:56a67a757c8dc77c06166274",
+    "listed:6a3b02024d865f8e56d07adf",
+    "listed:2b781f891d77f2da384d7954",
+    "listed:5c5453ceea85219f6c35e8a4"
   ],
   "records": [
     {
@@ -55271,9 +55277,9 @@
       "formulaHash": "c908ca3555da9103c7b07888fc588c8400897a8ffc81e3e7f9a178f38fceb6a9",
       "publication": "review_pr_open_full_ci_and_replay_pending",
       "reason": "공식 상세 법정 전성분 고시 전체 직접 판독, 제품명·매수·내용물 용량 일치. 수치 내부 쉼표와 1,2-헥산다이올 유지, 원문 순서 보존.",
-      "nextAction": "PR #1255 전체 CI 및 게시 재현에 더해 #1256 무공백 숫자 locant 경계 파서 교정의 전체 CI·재현과 실제 원문 해시 재확인. 두 변경의 안전한 통합 상태 확인 후 병합.",
+      "nextAction": "최신 테스트 수정 head의 전체 CI와 읽기 전용 재현 확인; 파서 PR #1256 검증·병합 전 병합하지 않음.",
       "publicationPr": 1255,
-      "publicationHead": "f5765cc87069e59e800ee4b563e38d020b468d82",
+      "publicationHead": "e97bce097ef3389a8df807dadf818abd23f769ad",
       "sourceRecheck": {
         "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
         "observedStateBefore": "unparseable",
@@ -55339,9 +55345,9 @@
       "formulaHash": "38abde43addac77367aaed1bfb210ac8bc55dfcbbf599932b17b5de1b8893494",
       "publication": "review_pr_open_full_ci_and_replay_pending",
       "reason": "공식 상세 법정 전성분 고시 전체 직접 판독, 제품명·매수·내용물 용량 일치. 수치 내부 쉼표와 1,2-헥산다이올 유지, 원문 순서 보존.",
-      "nextAction": "PR #1255 현재 head 전체 CI 및 읽기 전용 게시 재현 확인, 매수 ID와 기존 공식·listed 데이터 보존 확인 후 병합. 특히 SKU191 무공백 쉼표 경계 자동파서와 직접 판독 배열 대조.",
+      "nextAction": "최신 테스트 수정 head의 전체 CI와 읽기 전용 재현 확인; 파서 PR #1256 검증·병합 전 병합하지 않음.",
       "publicationPr": 1255,
-      "publicationHead": "f5765cc87069e59e800ee4b563e38d020b468d82"
+      "publicationHead": "e97bce097ef3389a8df807dadf818abd23f769ad"
     },
     {
       "id": "listed:1fd4d3b6454e5819deb6a615",
@@ -55382,6 +55388,123 @@
       "reason": "국내 공식 SKU 20의 50ml 본품과 검색 ID는 일치하나 공개 상세에 전체 법정 전성분 원문 없음. 별도 판매처 30ml 동일명은 용량·처방 동일성 미확인으로 재사용하지 않음.",
       "nextAction": "동일 국내 50ml 공식 제조·책임판매업자 전체 고시 또는 판독 가능한 한국어 라벨 확보. 30ml 근거는 동일 처방 입증 전 별도.",
       "publication": "unverified_not_published"
+    },
+    {
+      "id": "listed:10ea31f358450927e1a77236",
+      "name": "퓨어그램 시카 포어 컨트롤 세럼",
+      "brand": "퓨어그램",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "38",
+      "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%9C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%84%B8%EB%9F%BC-50ml-%EB%AA%A8%EA%B3%B5-%EC%A7%84%EC%A0%95/38/category/47/display/1/",
+      "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%9C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%84%B8%EB%9F%BC-50ml-%EB%AA%A8%EA%B3%B5-%EC%A7%84%EC%A0%95/38/category/47/display/1/",
+      "evidenceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%9C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%84%B8%EB%9F%BC-50ml-%EB%AA%A8%EA%B3%B5-%EC%A7%84%EC%A0%95/38/category/47/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "status": "unverified",
+      "domesticVersion": "국내 공식 SKU 38 50ml 검색 등록 ID 유지; 현행 전성분 버전 미확정",
+      "reason": "공식 SKU38 50ml 상세 실재 확인, 전체 고시 텍스트 없음. 참고 사이트 50ml 전성분 표만 존재, 공식/허용 판매처 법정 고시나 국내 라벨 미확보.",
+      "nextAction": "판독 가능한 현행 국내 법정 고시 또는 라벨을 확보한다. 용량 간 동일 처방은 공식 근거 확인 후 공유.",
+      "publication": "unverified_not_published",
+      "crossCheckUrl": "https://sungyesa.com/beauty/128004"
+    },
+    {
+      "id": "listed:93fd8990cb26fb077f8b8a1c",
+      "name": "퓨어그램 시카 포어 컨트롤 세럼",
+      "brand": "퓨어그램",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "39",
+      "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%9C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5-%EC%A7%84%EC%A0%95/39/category/47/display/1/",
+      "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%9C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5-%EC%A7%84%EC%A0%95/39/category/47/display/1/",
+      "evidenceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%9C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5-%EC%A7%84%EC%A0%95/39/category/47/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "status": "unverified",
+      "domesticVersion": "국내 공식 SKU 39 30ml 검색 등록 ID 유지; 현행 전성분 버전 미확정",
+      "reason": "공식 SKU39 30ml 상세 확인, 전체 고시 텍스트 없음. 50ml 참고 표와 동일 처방임이 확인되지 않아 공유 금지.",
+      "nextAction": "판독 가능한 현행 국내 법정 고시 또는 라벨을 확보한다. 용량 간 동일 처방은 공식 근거 확인 후 공유.",
+      "publication": "unverified_not_published",
+      "crossCheckUrl": "https://sungyesa.com/beauty/128004"
+    },
+    {
+      "id": "listed:56a67a757c8dc77c06166274",
+      "name": "퓨어그램 화이트닝 잡티기미 스팟 세럼",
+      "brand": "퓨어그램",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "40",
+      "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%9E%A1%ED%8B%B0%EA%B8%B0%EB%AF%B8-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC-30ml/40/category/47/display/1/",
+      "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%9E%A1%ED%8B%B0%EA%B8%B0%EB%AF%B8-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC-30ml/40/category/47/display/1/",
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1097326785",
+      "market": "KR",
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "status": "unverified",
+      "domesticVersion": "국내 공식 SKU 40 30ml 검색 등록 ID 유지; 현행 전성분 버전 미확정",
+      "reason": "공식 SKU40 30ml 이름/용량 확인. GS SHOP 검색 인덱스에 30/50ml 공통 법정 고시 및 2025년 8월 이후 제조, (주)중원·(주)세레코 표시 확인. 그러나 현재 실제 상세 페이지의 고시는 렌더링되지 않아 원문 및 현행 국내 처방 직접 확인 불가.",
+      "nextAction": "판독 가능한 현행 국내 법정 고시 또는 라벨을 확보한다. 용량 간 동일 처방은 공식 근거 확인 후 공유.",
+      "publication": "unverified_not_published",
+      "unverifiedIndexedDisclosure": "정제수, 부틸렌글라이콜, 폴리글리세린-3, 글리세린, 나이아신아마이드, 1,2-헥산다이올, 카프릴릭 /카프릭트라이글리세라이드, 다이메티콘, 아크릴레이트/ C10-30알킬아크릴레이트크로스폴리머, C14-22알코올, 트라넥사믹애씨드, 트로메타민, 에틸헥실글리세린, C12-20 알킬글루코사이드, 아데노신, 향료, 황련뿌리추출물, 글리세릴 아크릴레이트/아크릴릭애씨드코폴리머, 다이소듐이디티에이, 잔탄검, 알란토인, 피브이엠/엠에이코폴리머, 소듐하이 알루로네이트, 마데카소사이드, 하이드로제네이티드레시틴, 바오밥나무씨오일, 세라마이드엔피, 아시아티코사이드, 마데카식애씨드, 아시아틱애씨드, 사이아노코발아민, 세라마이드에이에스, 세라마이드엔에스, 세라마이드 에이피, 세라마이드이오피, 소듐하이알루로네이트크로스 폴리머, 포타슘하이알루로네이트, 하이드록시프로필트라이 모늄하이알루로네이트, 하이드롤라이즈드소듐하이알루로 네이트, 하이드롤라이즈드하이알루로닉애씨드, 하이알루로닉 애씨드, 펜틸렌글라이콜, 소듐아세틸레이티드하이알루로 네이트, 비타민나무열매추출물",
+      "crossCheckUrl": "https://sungyesa.com/beauty/128005"
+    },
+    {
+      "id": "listed:6a3b02024d865f8e56d07adf",
+      "name": "퓨어그램 화이트닝 잡티기미 스팟 세럼",
+      "brand": "퓨어그램",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "41",
+      "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%9E%A1%ED%8B%B0%EA%B8%B0%EB%AF%B8-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC-50ml/41/category/47/display/1/",
+      "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%9E%A1%ED%8B%B0%EA%B8%B0%EB%AF%B8-%EC%8A%A4%ED%8C%9F-%EC%84%B8%EB%9F%BC-50ml/41/category/47/display/1/",
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1097326785",
+      "market": "KR",
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "status": "unverified",
+      "domesticVersion": "국내 공식 SKU 41 50ml 검색 등록 ID 유지; 현행 전성분 버전 미확정",
+      "reason": "공식 SKU41 50ml 이름/용량 확인. GS SHOP 검색 인덱스에 30/50ml 공통 고시 있으나 실제 상세 원문 미확인 및 옵션 동일 처방 입증 대기.",
+      "nextAction": "판독 가능한 현행 국내 법정 고시 또는 라벨을 확보한다. 용량 간 동일 처방은 공식 근거 확인 후 공유.",
+      "publication": "unverified_not_published",
+      "unverifiedIndexedDisclosure": "정제수, 부틸렌글라이콜, 폴리글리세린-3, 글리세린, 나이아신아마이드, 1,2-헥산다이올, 카프릴릭 /카프릭트라이글리세라이드, 다이메티콘, 아크릴레이트/ C10-30알킬아크릴레이트크로스폴리머, C14-22알코올, 트라넥사믹애씨드, 트로메타민, 에틸헥실글리세린, C12-20 알킬글루코사이드, 아데노신, 향료, 황련뿌리추출물, 글리세릴 아크릴레이트/아크릴릭애씨드코폴리머, 다이소듐이디티에이, 잔탄검, 알란토인, 피브이엠/엠에이코폴리머, 소듐하이 알루로네이트, 마데카소사이드, 하이드로제네이티드레시틴, 바오밥나무씨오일, 세라마이드엔피, 아시아티코사이드, 마데카식애씨드, 아시아틱애씨드, 사이아노코발아민, 세라마이드에이에스, 세라마이드엔에스, 세라마이드 에이피, 세라마이드이오피, 소듐하이알루로네이트크로스 폴리머, 포타슘하이알루로네이트, 하이드록시프로필트라이 모늄하이알루로네이트, 하이드롤라이즈드소듐하이알루로 네이트, 하이드롤라이즈드하이알루로닉애씨드, 하이알루로닉 애씨드, 펜틸렌글라이콜, 소듐아세틸레이티드하이알루로 네이트, 비타민나무열매추출물",
+      "crossCheckUrl": "https://sungyesa.com/beauty/128005"
+    },
+    {
+      "id": "listed:2b781f891d77f2da384d7954",
+      "name": "퓨어그램 브라이트닝 비타씨 스팟케어 크림",
+      "brand": "퓨어그램",
+      "category": "moisturizer",
+      "volume": "15ml",
+      "sourceProductId": "42",
+      "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EB%B9%84%ED%83%80%EC%94%A8-%EC%8A%A4%ED%8C%9F%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC-15ml/42/category/47/display/1/",
+      "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EB%B9%84%ED%83%80%EC%94%A8-%EC%8A%A4%ED%8C%9F%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC-15ml/42/category/47/display/1/",
+      "evidenceUrl": "https://m.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=2966944659&rccode=mo_r_detail5&t=1747920093379",
+      "market": "KR",
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "status": "unverified",
+      "domesticVersion": "국내 공식 SKU 42 15ml 검색 등록 ID 유지; 현행 전성분 버전 미확정",
+      "reason": "공식 SKU42 경로 공개 조회 도구 미지원(HTTP 상태 미확인). 롯데홈쇼핑 15ml 고시 직접 확인, 2025년 3월 이후 제조분·중원/세레코. 1,2-헥산다이올세테아릴알코올 경계 구분 누락; 화이트닝/브라이트닝 국내 제품 동일 버전 및 정정 고시 확인 필요.",
+      "nextAction": "동일 국내 본품 포장 뒷면 또는 제조사 정정 고시 및 SKU 별칭 대조",
+      "publication": "unverified_not_published",
+      "unverifiedRetailDisclosure": "정제수,다이프로필렌글라이콜,글리세린,부틸렌글라이콜,카프릴릭/카프릭트라이글리세라이드,폴리글리세린-3,나이아신아마이드,1,2-헥산다이올세테아릴알코올,세테아릴올리베이트,C14-22알코올,다이메티콘/비닐다이메티콘크로스폴리머,에틸헥실팔미테이트,글리세릴스테아레이트,다이메티콘,솔비탄올리베이트,베타인,카보머,C12-20알킬글루코사이드,트로메타민,알란토인,트라넥사믹애씨드,글리세릴아크릴레이트/아크릴릭애씨드코폴리머,폴리글리세릴-10미리스테이트,에틸헥실글리세린,마카다미아씨오일,아르간커넬오일,호호바씨오일,아데노신,인도멀구슬나무잎추출물,소듐하이알루로네이트,잔탄검,인도멀구슬나무꽃추출물,울금뿌리추출물,하이드롤라이즈드하이알루로닉애씨드,마데카소사이드,판테놀,하이드로제네이티드레시틴,바오밥나무씨오일,세라마이드엔피,홀리바질잎추출물,아시아티코사이드,마데카식애씨드,아시아틱애씨드,참산호말추출물,알지닌,세라마이드에이에스,세라마이드엔에스,세라마이드에이피,세라마이드이오피,소듐하이알루로네이트크로스폴리머,포타슘하이알루로네이트,하이드록시프로필트라이모늄하이알루로네이트,하이드롤라이즈드소듐하이알루로네이트,하이알루로닉애씨드,펜틸렌글라이콜,소듐아세틸레이티드하이알루로네이트,비타민나무열매추출물,향료"
+    },
+    {
+      "id": "listed:5c5453ceea85219f6c35e8a4",
+      "name": "퓨어그램 리포좀 레티날 A 부스터",
+      "brand": "퓨어그램",
+      "category": "serum",
+      "volume": "15ml",
+      "sourceProductId": "68",
+      "listingUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%A0%88%ED%8B%B0%EB%82%A0-a-%EB%B6%80%EC%8A%A4%ED%84%B0-15ml-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%A3%BC%EB%A6%84-%ED%83%84%EB%A0%A5-%EB%AA%A8%EA%B3%B5%EC%BC%80%EC%96%B4/68/category/46/display/1/",
+      "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EB%A0%88%ED%8B%B0%EB%82%A0-a-%EB%B6%80%EC%8A%A4%ED%84%B0-15ml-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%A3%BC%EB%A6%84-%ED%83%84%EB%A0%A5-%EB%AA%A8%EA%B3%B5%EC%BC%80%EC%96%B4/68/category/46/display/1/",
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1120837879",
+      "market": "KR",
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "status": "unverified",
+      "domesticVersion": "국내 공식 SKU 68 15ml 검색 등록 ID 유지; 현행 전성분 버전 미확정",
+      "reason": "공식 SKU68 공개 조회 도구 미지원(HTTP 상태 미확인). GS 검색 인덱스에서 15ml 후보·전체 성분 텍스트를 확인했으나 실제 상세 원문 표시 없음; 레틴알/레티날 표기·현재 제조분 확인 대기.",
+      "nextAction": "판독 가능한 현행 국내 법정 고시 또는 라벨을 확보한다. 용량 간 동일 처방은 공식 근거 확인 후 공유.",
+      "publication": "unverified_not_published",
+      "unverifiedIndexedDisclosure": "정제수, 글리세린, 나이아신아마이드, 세틸에틸헥사노에이트, 폴리글리세린-3, 다이아이소스테아릴말레이트, 세테아릴알코올, C14-22알코올, 카프릴릭/카프릭트라이 글리세라이드, 1,2-헥산다이올, 부틸렌글라이콜, 하이드록시에틸아크릴레이트/소듐 아크릴로일다이메틸타우레이트코폴리머, 카보머, 하이드록시아세토페논, 트로메타민, C12-20알킬글루코사이드, 카놀라오일, 수크로오스, 포스파티딜콜린, 에틸헥실글리세린, 잔탄검, 향료, 아데노신, 글리세릴아크릴레이트/아크릴릭애씨드코폴리머, 소듐파이테이트, 솔비탄아이소스테아레이트, 수크로오스다이스테아레이트, 알란토인, 엑토인, 피브이엠/엠에이코폴리머, 잇꽃꽃추출물, 하이드록시피나콜론레티노에이트(100ppm), 황련뿌리 추출물, 프로판다이올, 당근씨오일, 포타슘포스페이트, 소듐하이알루로네이트, 하이드롤 라이즈드하이알루로닉애씨드, 레티놀(20ppm), 레티닐팔미테이트(20ppm), 레틴알(20ppm), 말라카이트추출물, 당근추출물, 베타-카로틴, 토코페릴아세테이트, 해바라기씨오일, 흰목이버섯추출물, 소듐아세틸레이티드하이알루로네이트, 소듐하이알루로네이트크로스폴리머, 포타슘하이알루로네이트, 하이드록시프로필트라이모늄하이알루로네이트, 하이드롤라이즈드소듐하이알루로네이트, 하이알루로닉애씨드, 아스코빌글루코사이드, 마그 네슘클로라이드, 판테놀, 팔미토일다이펩타이드-7, 팔미토일테트라펩타이드-7, 팔미토일 트라이펩타이드-1, 팔미토일헥사펩타이드-12, 칼슘글루코네이트, 피리독신에이치씨엘, 효모추출물, 사이아노코발아민",
+      "crossCheckUrl": "https://sungyesa.com/beauty/128011"
     }
   ],
   "counts": {
@@ -55393,45 +55516,50 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-22T22:51:00Z",
-    "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+    "checkedAt": "2026-12-25T23:54:00Z",
+    "catalogCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
     "lookupIds": [
-      "listed:22a72d90fbf174e292a6d40f",
-      "listed:54fb52845014e09425dc08e4",
-      "listed:e89f74a517fe4affff2452ca",
-      "listed:56668ae018842a0b2fd6780c",
-      "listed:1fd4d3b6454e5819deb6a615",
-      "listed:460799e547ab29df8bf82506"
+      "listed:10ea31f358450927e1a77236",
+      "listed:93fd8990cb26fb077f8b8a1c",
+      "listed:56a67a757c8dc77c06166274",
+      "listed:6a3b02024d865f8e56d07adf",
+      "listed:2b781f891d77f2da384d7954",
+      "listed:5c5453ceea85219f6c35e8a4"
     ],
-    "newlyVerifiedSourceIds": [
-      "listed:22a72d90fbf174e292a6d40f",
-      "listed:54fb52845014e09425dc08e4",
-      "listed:e89f74a517fe4affff2452ca",
-      "listed:56668ae018842a0b2fd6780c"
-    ],
+    "newlyVerifiedSourceIds": [],
     "newHolds": [
       {
-        "id": "listed:1fd4d3b6454e5819deb6a615",
-        "reason": "국내 공식 고시의 TXA 부분 쉼표·함량 경계 오기(트라넥사믹애씨드,(6%) 글리세린)와 레틴알 23 ppm, 영문 공식 고시의 레틴알 25 ppm 불일치. 시코르 검색 ID 5100002003608 30ml와 공식 제품명은 대조되나 해당 국내 실물의 정정 전성분/농도·처방 버전 확정 불가. 한국 고시를 해외 고시로 덮어쓰지 않음."
+        "id": "listed:10ea31f358450927e1a77236",
+        "reason": "공식 SKU38 50ml 상세 실재 확인, 전체 고시 텍스트 없음. 참고 사이트 50ml 전성분 표만 존재, 공식/허용 판매처 법정 고시나 국내 라벨 미확보."
       },
       {
-        "id": "listed:460799e547ab29df8bf82506",
-        "reason": "국내 공식 SKU 20의 50ml 본품과 검색 ID는 일치하나 공개 상세에 전체 법정 전성분 원문 없음. 별도 판매처 30ml 동일명은 용량·처방 동일성 미확인으로 재사용하지 않음."
+        "id": "listed:93fd8990cb26fb077f8b8a1c",
+        "reason": "공식 SKU39 30ml 상세 확인, 전체 고시 텍스트 없음. 50ml 참고 표와 동일 처방임이 확인되지 않아 공유 금지."
+      },
+      {
+        "id": "listed:56a67a757c8dc77c06166274",
+        "reason": "공식 SKU40 30ml 이름/용량 확인. GS SHOP 검색 인덱스에 30/50ml 공통 법정 고시 및 2025년 8월 이후 제조, (주)중원·(주)세레코 표시 확인. 그러나 현재 실제 상세 페이지의 고시는 렌더링되지 않아 원문 및 현행 국내 처방 직접 확인 불가."
+      },
+      {
+        "id": "listed:6a3b02024d865f8e56d07adf",
+        "reason": "공식 SKU41 50ml 이름/용량 확인. GS SHOP 검색 인덱스에 30/50ml 공통 고시 있으나 실제 상세 원문 미확인 및 옵션 동일 처방 입증 대기."
+      },
+      {
+        "id": "listed:2b781f891d77f2da384d7954",
+        "reason": "공식 SKU42 경로 공개 조회 도구 미지원(HTTP 상태 미확인). 롯데홈쇼핑 15ml 고시 직접 확인, 2025년 3월 이후 제조분·중원/세레코. 1,2-헥산다이올세테아릴알코올 경계 구분 누락; 화이트닝/브라이트닝 국내 제품 동일 버전 및 정정 고시 확인 필요."
+      },
+      {
+        "id": "listed:5c5453ceea85219f6c35e8a4",
+        "reason": "공식 SKU68 공개 조회 도구 미지원(HTTP 상태 미확인). GS 검색 인덱스에서 15ml 후보·전체 성분 텍스트를 확인했으나 실제 상세 원문 표시 없음; 레틴알/레티날 표기·현재 제조분 확인 대기."
       }
     ],
-    "reusedExactPriorSourceIds": [
-      "listed:3abf6bc434665da1d3be5cd5"
-    ],
-    "newlyMergedFormulaIds": [
-      "listed:3abf6bc434665da1d3be5cd5"
-    ],
+    "reusedExactPriorSourceIds": [],
+    "newlyMergedFormulaIds": [],
     "mainVerifiedRecordCount": 603,
     "remainingDirectListedPending": 4464,
-    "remainingListedWithoutDirectOrCanonicalFormula": 4454,
     "actualMainLoss": [],
-    "newlyQueuedBrandHandoffs": 13,
     "productionDeploymentRequested": false,
-    "notes": "#1252 최신 head CI 51179947877 및 읽기 전용 재현 51179947723 job 158071529667 성공, 이전 602개 보존 및 1개 순증 실제 main 확인. 퐁당 2개 공식 상세 이미지 직접 판독(33/47), 원본 이미지 byte SHA 및 일반 경로 지원 전까진 원장 보존. 풀리 2개 공식 전체 고시(31/33) #1255 CI/재현 대기. 퓨리토/퓨어그램 2개 보류. 제로이드 325 기존 기록 이미 완료 유지. 추천·사용자·운영 변경 없음. 풀리 SKU191의 무공백 전성분 경계에서 기존 티르티르와 동일 파서 오류 실제 재현, 수정 #1256 별도 PR 및 4개 테스트 성공, 해시 일치. 적용 조건 충족 전 #1255 병합 보류."
+    "notes": "제로이드 325 기존 17개 활성·원장 해시 확인, 재검수/신규성과 아님. #1255와 #1256 최신 main 동기화 및 원인별 수정 완료. 전체 CI·읽기 전용 재현 진행 중이므로 병합 없음. 신규 충분 근거 0, 6 미확인(부분 근거 보존)."
   },
   "mergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -64747,6 +64875,24 @@
         "fullCi": "pending",
         "actualMainLoss": 0
       }
+    },
+    "latestFully1255Replay": {
+      "checkedAt": "2026-12-25T23:54:00Z",
+      "pr": 1255,
+      "head": "f5765cc87069e59e800ee4b563e38d020b468d82",
+      "testedMergeCommit": "ee5bb4d12da1f3a1d541169d2d0fd339805f76d0",
+      "base": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+      "runId": 51190779015,
+      "jobId": 158108980979,
+      "before": 605,
+      "after": 315,
+      "reviewOnly": 294,
+      "previousKnownIdCount": 294,
+      "newReviewOnlyIds": [],
+      "actualMainLoss": 0,
+      "rootCause": "과거 294개와 ID 완전 일치, 기존 원인 재알림하지 않음. 신규 테스트 실패는 기존 null 기대 두 건. 복구 head CI 대기.",
+      "correctedHead": "e97bce097ef3389a8df807dadf818abd23f769ad",
+      "correctedRunId": 51866933944
     }
   },
   "pendingPublication": {
@@ -69855,8 +70001,8 @@
   "openFormulaPublications": [
     {
       "pr": 1255,
-      "head": "f5765cc87069e59e800ee4b563e38d020b468d82",
-      "base": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+      "head": "e97bce097ef3389a8df807dadf818abd23f769ad",
+      "base": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
       "lookupIds": [
         "listed:e89f74a517fe4affff2452ca",
         "listed:56668ae018842a0b2fd6780c"
@@ -69865,39 +70011,63 @@
         "listed:e89f74a517fe4affff2452ca",
         "listed:56668ae018842a0b2fd6780c"
       ],
-      "status": "full_ci_and_readonly_replay_in_progress",
+      "status": "corrected_stale_test_latest_ci_replay_in_progress",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1255",
-      "ciRunId": 51190778860,
-      "replayRunId": 51190779015
+      "ciRunId": 51866933892,
+      "replayRunId": 51866933944,
+      "previousFailure": {
+        "head": "f5765cc87069e59e800ee4b563e38d020b468d82",
+        "runIds": [
+          51190778860,
+          51190779015
+        ],
+        "jobIds": [
+          158108980753,
+          158108980979
+        ],
+        "reason": "기존 검색 테스트가 신규 검수 2건에 계속 null 기대; 실제 결과가 31/33개로 변경"
+      }
     },
     {
       "pr": 1256,
-      "head": "55e196bee22c7a6eb255d7806e31f91ab5beffeb",
-      "base": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+      "head": "cad406192487ef0044692bade11f5d7c798c030f",
+      "base": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
       "lookupIds": [
         "listed:e89f74a517fe4affff2452ca",
         "listed:302aedba03a115ed2b23d617"
       ],
       "formulaIds": [],
-      "status": "parser_correction_ci_replay_pending",
+      "status": "corrected_exact_numbuzin_guard_latest_ci_replay_in_progress",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1256",
-      "ciRunId": 51192052225,
-      "replayRunId": 51192051816
+      "ciRunId": 51866892968,
+      "replayRunId": 51866892826,
+      "previousFailure": {
+        "head": "55e196bee22c7a6eb255d7806e31f91ab5beffeb",
+        "runIds": [
+          51192052225,
+          51192051816
+        ],
+        "jobIds": [
+          158131963206,
+          158113359323
+        ],
+        "reason": "구분자 수정이 넘버즈인 49 exact ordered guard의 불일치 차단을 우회; 변경 배열은 계속 미확인하도록 조기 반환 보강. 기존 보호 테스트 포함 관련 28개 로컬 통과."
+      }
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:10ea31f358450927e1a77236",
-      "listed:93fd8990cb26fb077f8b8a1c",
-      "listed:56a67a757c8dc77c06166274",
-      "listed:6a3b02024d865f8e56d07adf",
-      "listed:2b781f891d77f2da384d7954",
-      "listed:5c5453ceea85219f6c35e8a4"
+      "listed:ea7cb3d0e83c95f0ffd001a5",
+      "listed:d73f74a0e58f998da921806b",
+      "listed:61ad5d38e4595ce177fb0939",
+      "listed:1135545d9e93581887047403",
+      "listed:9222de996d32911c03b0a111",
+      "listed:0a5f9c030bfbdae63a6eb9ff"
     ],
-    "reason": "실제 검색 등록 다음 대기 제품, 퓨어그램 동일 SKU/용량을 직접 확인하고 재사용 가능한 근거만 공유. 제품군 동순위."
+    "reason": "최신 검색 카탈로그에서 퓨어그램 다음 미검수 대상; 제품군 동등 우선순위"
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
+    "catalogCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
     "total": 4765,
     "unique": 4765,
     "idLengthCounts": {
