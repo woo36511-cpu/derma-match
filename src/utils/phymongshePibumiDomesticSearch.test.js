@@ -163,7 +163,7 @@ const listings = [
   }
 ];
 
-const reviewed = new Map([["listed:5907dbd77f3cfe7dcc4c0d6f",20]]);
+const reviewed = new Map([["listed:5907dbd77f3cfe7dcc4c0d6f",20],["listed:477cf58d2ccb29bbbe7ccf0e",31],["listed:b27c2cb1153503caf8be7048",46],["listed:3e0917474de60fe72ab46812",46],["listed:e5194f8ade0337eaa5c163dd",27]]);
 const verifiedListings = listings.filter(listing => reviewed.has(listing.id));
 const unverifiedListings = listings.filter(listing => !reviewed.has(listing.id));
 
