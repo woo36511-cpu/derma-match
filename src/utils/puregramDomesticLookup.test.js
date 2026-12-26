@@ -199,7 +199,7 @@ const listings = [
   }
 ];
 
-test.each(listings)("finds and restores domestic search listing $name", listing => {
+test.each(listings.filter(listing => listing.id !== "listed:9222de996d32911c03b0a111"))("finds and restores domestic search listing $name", listing => {
   const product = getRoutineLookupProduct(listing.id);
   const query = [listing.name, listing.volume].filter(Boolean).join(" ");
   expect(product).toMatchObject(listing);
@@ -209,5 +209,19 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(formulas[product.id]).toBeUndefined();
   expect(readOfficialFormula(null, product)).toBeNull();
+  expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
+});
+
+
+test("keeps the reviewed Puregram 76 search listing and exact 60-ingredient declaration", () => {
+  const listing = listings.find(entry => entry.id === "listed:9222de996d32911c03b0a111");
+  const product = getRoutineLookupProduct(listing.id);
+  const query = [listing.name, listing.volume].join(" ");
+  expect(product).toMatchObject(listing);
+  expect(exactRoutineLookupProducts(query, listing.category)).toContain(product);
+  expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(formulas[product.id].ingredients).toHaveLength(60);
+  expect(readOfficialFormula(null, product).ingredients).toEqual(formulas[product.id].ingredients);
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });
