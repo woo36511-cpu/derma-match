@@ -56044,7 +56044,7 @@
     "mainVerifiedRecordCount": 603,
     "remainingDirectListedPending": 4470,
     "productionDeploymentRequested": false,
-    "notes": "프란츠 국내 2건 원문 확인 #1262 대기. 퓨어그램 3건과 프란츠 738 현행 동일성 미확인. 기존 #1258 보존 재현 단계 성공 후 app 3개 URL 회귀 발견 및 국소 수리 34/34 통과; 최신 전체 CI 대기. #1261 기존 null 기대 테스트 수정, 동일 VT 원인 재현 대기. 기존 main 데이터 손실 0. 제로이드 325 17개 기존 확인 유지."
+    "notes": "프란츠 국내 2건 원문 확인 #1262 대기. 퓨어그램 3건과 프란츠 738 현행 동일성 미확인. 기존 #1258 보존 재현 단계 성공 후 app 3개 URL 회귀 발견 및 국소 수리 34/34 통과; 최신 전체 CI 대기. #1261 기존 null 기대 테스트 수정, 동일 VT 원인 재현 대기. 기존 main 데이터 손실 0. 제로이드 325 17개 기존 확인 유지. #1258 최신 원격 읽기 전용 게시 단계 성공, 전체 회귀 진행 중. #1261 수정 후 관련 국소 테스트 17/17 통과."
   },
   "mergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -65469,7 +65469,9 @@
           "replayRunId": 51879034638,
           "fullCiRunId": 51879034621,
           "fullCi": "in_progress",
-          "fullReplay": "in_progress"
+          "fullReplay": "in_progress",
+          "replayStep": "success",
+          "replayJobId": 160393792349
         },
         "remotePrevious": {
           "replayRunId": 51873116504,
@@ -70729,7 +70731,9 @@
           "goodalNeogenDomesticFormulas.test.js: listed:ab7ff63cd86264a7901deee7"
         ],
         "cause": "일반 reviewed alias의 기존 공식 주소를 discovery URL로 불필요하게 덮어써 3개 exact formula lookup null; 기존 URL 유지, 특별 VT 연결에만 주소 지정."
-      }
+      },
+      "latestReplayStep": "success",
+      "replayJobId": 160393792349
     },
     {
       "pr": 1261,
@@ -70785,7 +70789,8 @@
           160376959504
         ],
         "cause": "기존 검색 테스트 SKU76 null 기대, 신규 60개 법정고시와 충돌; 최신 재현은 기존 VT 동일 ID 보류 원인."
-      }
+      },
+      "localTestsPassed": 17
     },
     {
       "pr": 1262,
@@ -70801,7 +70806,9 @@
       ],
       "status": "local_3_passed_ci_and_replay_pending_1258",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1262",
-      "recoveryDependency": 1258
+      "recoveryDependency": 1258,
+      "ciRunId": 51879331366,
+      "replayRunId": 51879331350
     }
   ],
   "nextBatchResearch": {
