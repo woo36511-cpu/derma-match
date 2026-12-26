@@ -887,8 +887,15 @@
     },
     "frankly": {
       "name": "프랭클리",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 2,
+      "usefulPages": 2,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 16,
+      "listedPathsExhausted": true
     },
     "fromrier": {
       "name": "프롬리에",
@@ -1001,8 +1008,15 @@
     },
     "hanyul": {
       "name": "한율",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 2,
+      "usefulPages": 2,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 26,
+      "listedPathsExhausted": true
     },
     "heimish": {
       "name": "헤이미쉬",
@@ -1085,8 +1099,17 @@
     },
     "imfrom": {
       "name": "아임프롬",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 4,
+      "usefulPages": 4,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [
+        "/sitemap.xml"
+      ],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 29,
+      "listedPathsExhausted": false
     },
     "innisfree": {
       "name": "이니스프리",
@@ -1383,8 +1406,21 @@
     },
     "mamonde": {
       "name": "마몽드",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 5,
+      "usefulPages": 5,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [
+        "/product/list.html?cate_no=28",
+        "/product/list.html?cate_no=29",
+        "/product/list.html?cate_no=30",
+        "/product/list.html?cate_no=32",
+        "/product/list.html?cate_no=33"
+      ],
+      "deferredPaths": [],
+      "fetchedListings": 24,
+      "listedPathsExhausted": false
     },
     "manyo": {
       "name": "마녀공장",
@@ -1723,8 +1759,25 @@
     },
     "paparecipe": {
       "name": "파파레서피",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 7,
+      "usefulPages": 6,
+      "emptyPages": [
+        "/product/list.html?cate_no=297"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [
+        "/product/list.html?cate_no=288",
+        "/product/list.html?cate_no=289",
+        "/product/list.html?cate_no=297",
+        "/product/list.html?cate_no=292",
+        "/product/list.html?cate_no=293",
+        "/product/list.html?cate_no=346",
+        "/product/list.html?cate_no=295"
+      ],
+      "deferredPaths": [],
+      "fetchedListings": 36,
+      "listedPathsExhausted": false
     },
     "pcalm": {
       "name": "피캄",
@@ -2227,8 +2280,17 @@
     },
     "tirtir": {
       "name": "티르티르",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 2,
+      "usefulPages": 1,
+      "emptyPages": [
+        "/"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 15,
+      "listedPathsExhausted": true
     },
     "tocobo": {
       "name": "토코보",
@@ -2818,7 +2880,7 @@
     },
     "frankly": {
       "name": "프랭클리",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 2,
       "fetchedListings": 16
     },
@@ -2868,7 +2930,7 @@
     },
     "hanyul": {
       "name": "한율",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 2,
       "fetchedListings": 26
     },
@@ -2910,7 +2972,7 @@
     },
     "imfrom": {
       "name": "아임프롬",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 4,
       "fetchedListings": 29
     },
@@ -3042,7 +3104,7 @@
     },
     "mamonde": {
       "name": "마몽드",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 5,
       "fetchedListings": 24
     },
@@ -3186,7 +3248,7 @@
     },
     "paparecipe": {
       "name": "파파레서피",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 6,
       "fetchedListings": 36
     },
@@ -3378,7 +3440,7 @@
     },
     "tirtir": {
       "name": "티르티르",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 1,
       "fetchedListings": 15
     },
@@ -45596,7 +45658,17 @@
       "anua",
       "avene",
       "yadah",
-      "sioris"
+      "sioris",
+      "frankly",
+      "droracle",
+      "mamonde",
+      "bioderma",
+      "hanyul",
+      "tirtir",
+      "sonatural",
+      "realbarrier",
+      "paparecipe",
+      "imfrom"
     ]
   }
 }
