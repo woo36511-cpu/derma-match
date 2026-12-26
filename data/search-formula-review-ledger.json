@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:03:14.313Z",
-  "catalogCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
+  "updatedAt": "2026-12-26T10:48:42.472Z",
+  "catalogCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
   "previousVerifiedFormulaRecords": 614,
-  "lastCheckedLookupId": "listed:ab0ebef734bd7d19410dff06",
+  "lastCheckedLookupId": "listed:f4ad5298561d7ea53df44106",
   "nextLookupIds": [
-    "listed:0ea94f6c1d6576b96eeb2a74",
-    "listed:52f3efbd5bffa4ce99cda606",
-    "listed:7689c1b024c6291d75faf3db",
-    "listed:eae6b5ffdd29639851f52fd6",
-    "listed:0e2c584a3cbc2d44493d4b27",
-    "listed:f4ad5298561d7ea53df44106"
+    "listed:7ce364b2b15f3f963c44f785",
+    "listed:92c9ea1e4ef99001e3b1fd87",
+    "listed:ca0d2ca80927aa68eb874ee7",
+    "listed:82ac96da7a9bc827d3684f48",
+    "listed:834df212a67bd1e0a4ffd158",
+    "listed:4b36b2ea3d25d6dba6970b8e"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -2372,7 +2372,12 @@
     "listed:90b64a6b40778f8ed98ab423",
     "listed:52ce5a541f63c5876d650cc3",
     "listed:37be17d436348b567a5f4594",
-    "listed:ab0ebef734bd7d19410dff06"
+    "listed:ab0ebef734bd7d19410dff06",
+    "listed:0ea94f6c1d6576b96eeb2a74",
+    "listed:52f3efbd5bffa4ce99cda606",
+    "listed:7689c1b024c6291d75faf3db",
+    "listed:eae6b5ffdd29639851f52fd6",
+    "listed:0e2c584a3cbc2d44493d4b27"
   ],
   "records": [
     {
@@ -56845,8 +56850,8 @@
       "ingredientHash": "87f82465fdf5b2dbacb08104375bda59fe001f81a146a1e6d2688b39f8ecaba4",
       "publication": "latest_main_reconciled_remote_ci_and_replay_pending",
       "publicationPr": 1275,
-      "publicationHead": "be0075e47fc99bc186732e2b9d094ac52a5c53d1",
-      "nextAction": "최신 head 전체 CI 및 읽기 전용 게시 재현 완료 후 정확한 SHA 병합.",
+      "publicationHead": "41fdcf472e0a8e148eedadf7b6af45b3d4146460",
+      "nextAction": "최신 head 전체 CI 및 읽기 전용 재현 완료 후 병합 직전 게시 가드 재확인.",
       "formulaHash": "87f82465fdf5b2dbacb08104375bda59fe001f81a146a1e6d2688b39f8ecaba4"
     },
     {
@@ -56894,8 +56899,8 @@
       "ingredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
       "publication": "latest_main_reconciled_remote_ci_and_replay_pending",
       "publicationPr": 1275,
-      "publicationHead": "be0075e47fc99bc186732e2b9d094ac52a5c53d1",
-      "nextAction": "최신 head 전체 CI 및 읽기 전용 게시 재현 완료 후 정확한 SHA 병합.",
+      "publicationHead": "41fdcf472e0a8e148eedadf7b6af45b3d4146460",
+      "nextAction": "최신 head 전체 CI 및 읽기 전용 재현 완료 후 병합 직전 게시 가드 재확인.",
       "formulaHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7"
     },
     {
@@ -57085,10 +57090,11 @@
       "domesticVersion": "KR 공식 1637 8g 현행 국내 법정 고시",
       "ingredientHash": "3d748883496b30ff5553295cdbca6faef4c8a31e561dd326882c03aae1d0226e",
       "formulaHash": "3d748883496b30ff5553295cdbca6faef4c8a31e561dd326882c03aae1d0226e",
-      "publication": "review_pr_open_full_ci_and_replay_pending",
-      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publication": "merged_main_pending_production_handoff",
+      "nextAction": "운영 배포 담당 인계. 추천 근거 검토 시 ID·처방 해시·출처 재사용.",
       "publicationPr": 1278,
-      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "publicationMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     {
       "id": "listed:b27c2cb1153503caf8be7048",
@@ -57160,10 +57166,11 @@
       "domesticVersion": "KR 공식 1619 30ml 현행 국내 법정 고시",
       "ingredientHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
       "formulaHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
-      "publication": "review_pr_open_full_ci_and_replay_pending",
-      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publication": "merged_main_pending_production_handoff",
+      "nextAction": "운영 배포 담당 인계. 추천 근거 검토 시 ID·처방 해시·출처 재사용.",
       "publicationPr": 1278,
-      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "publicationMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     {
       "id": "listed:3e0917474de60fe72ab46812",
@@ -57235,10 +57242,11 @@
       "domesticVersion": "KR 공식 1638 8ml 현행 국내 법정 고시",
       "ingredientHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
       "formulaHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
-      "publication": "review_pr_open_full_ci_and_replay_pending",
-      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publication": "merged_main_pending_production_handoff",
+      "nextAction": "운영 배포 담당 인계. 추천 근거 검토 시 ID·처방 해시·출처 재사용.",
       "publicationPr": 1278,
-      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "publicationMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     {
       "id": "listed:e5194f8ade0337eaa5c163dd",
@@ -57291,10 +57299,11 @@
       "domesticVersion": "KR 공식 1636 500ml 현행 국내 법정 고시",
       "ingredientHash": "2c1f4dee2a8c26811418f03c1aa9128f8a3ad3613e8bbd2ce535e513291128a4",
       "formulaHash": "2c1f4dee2a8c26811418f03c1aa9128f8a3ad3613e8bbd2ce535e513291128a4",
-      "publication": "review_pr_open_full_ci_and_replay_pending",
-      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publication": "merged_main_pending_production_handoff",
+      "nextAction": "운영 배포 담당 인계. 추천 근거 검토 시 ID·처방 해시·출처 재사용.",
       "publicationPr": 1278,
-      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "publicationMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     {
       "id": "listed:37be17d436348b567a5f4594",
@@ -57344,6 +57353,170 @@
       "reason": "공식 229 300ml 본품 확인. 공개 텍스트 상세 및 무신사/롯데ON에서 판독 가능한 전체 고시 미확인. 보호된 문의 열람 시도 없음.",
       "nextAction": "동일 국내 본품 판독 가능한 뒷면 라벨 또는 공식 판매처 전체 법정 성분 고시 확인.",
       "publication": "not_submitted"
+    },
+    {
+      "id": "listed:0ea94f6c1d6576b96eeb2a74",
+      "name": "피부미 포어클린 모공제로 라하 앰플",
+      "brand": "피부미",
+      "brandAlias": "pibumi",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "123",
+      "listingUrl": "https://pibumi.co.kr/product/%ED%8F%AC%EC%96%B4%ED%81%B4%EB%A6%B0-%EB%AA%A8%EA%B3%B5%EC%A0%9C%EB%A1%9C-%EB%9D%BC%ED%95%98-%EC%95%B0%ED%94%8C-50ml/123/category/82/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-26T10:48:42.472Z",
+      "status": "full_formula_or_identity_unconfirmed",
+      "reason": "공식 123 50ml과 무신사 3076601 동일명 검색. 공식 공개 텍스트·판매처 고시에서 전체 원문 미확인. 제조사 페이지는 주요 성분만.",
+      "evidenceUrls": [
+        "https://pibumi.co.kr/product/%ED%8F%AC%EC%96%B4%ED%81%B4%EB%A6%B0-%EB%AA%A8%EA%B3%B5%EC%A0%9C%EB%A1%9C-%EB%9D%BC%ED%95%98-%EC%95%B0%ED%94%8C-50ml/123/category/82/display/1/",
+        "https://pibumi.co.kr/product/detail.html?product_no=123",
+        "https://www.musinsa.com/products/3076601",
+        "https://www.mncos.co.kr/product/detail.html?product_no=14"
+      ],
+      "nextAction": "동일 국내 본품의 판독 가능한 뒷면 라벨 또는 책임판매업자 전체 고시 확보."
+    },
+    {
+      "id": "listed:52f3efbd5bffa4ce99cda606",
+      "name": "피부미 센텔루션 시카 크림",
+      "brand": "피부미",
+      "brandAlias": "pibumi",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "11",
+      "listingUrl": "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/11/category/82/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-26T10:48:42.472Z",
+      "status": "full_formula_or_identity_unconfirmed",
+      "reason": "공식 11 50ml 본품 확인. 공식 공개 텍스트 전체 미확인. 파우더룸 3X 지성 100ml은 별도 버전, Gloshell은 교차 참고.",
+      "evidenceUrls": [
+        "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/11/category/82/display/1/",
+        "https://gloshell.com/products/p-f0cd8f5ac58c824b63d9f0a6"
+      ],
+      "nextAction": "동일 국내 본품의 판독 가능한 뒷면 라벨 또는 책임판매업자 전체 고시 확보."
+    },
+    {
+      "id": "listed:7689c1b024c6291d75faf3db",
+      "name": "피부미 센텔루션 나노시카 카밍크림",
+      "brand": "피부미",
+      "brandAlias": "pibumi",
+      "category": "moisturizer",
+      "volume": "70ml",
+      "sourceProductId": "186",
+      "listingUrl": "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D%ED%81%AC%EB%A6%BC-70ml/186/category/82/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-26T10:48:42.472Z",
+      "status": "full_formula_or_identity_unconfirmed",
+      "reason": "공식 186 70ml 본품 확인. 코리아데파트는 주요성분만, 무신사 70ml×2 공개 경로의 전체 고시 미확인.",
+      "evidenceUrls": [
+        "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D%ED%81%AC%EB%A6%BC-70ml/186/category/82/display/1/",
+        "https://kr.koreadepart.com/item/1754362911",
+        "https://www.musinsa.com/products/4652586"
+      ],
+      "nextAction": "동일 국내 본품의 판독 가능한 뒷면 라벨 또는 책임판매업자 전체 고시 확보."
+    },
+    {
+      "id": "listed:eae6b5ffdd29639851f52fd6",
+      "name": "피부미 센텔루션 나노시카 모이스처(수분)크림",
+      "brand": "피부미",
+      "brandAlias": "pibumi",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "sourceProductId": "187",
+      "listingUrl": "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-100ml/187/category/82/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-26T10:48:42.472Z",
+      "status": "full_formula_or_identity_unconfirmed",
+      "reason": "공식 187 100ml 수분크림 확인. 공식 공개 텍스트와 확인한 공식 제품 이미지에서 해당 국내 본품 전체 원문 미확인.",
+      "evidenceUrls": [
+        "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-100ml/187/category/82/display/1/"
+      ],
+      "nextAction": "동일 국내 본품의 판독 가능한 뒷면 라벨 또는 책임판매업자 전체 고시 확보."
+    },
+    {
+      "id": "listed:0e2c584a3cbc2d44493d4b27",
+      "name": "피지오겔 시카 포맨 카밍 플루이드",
+      "brand": "피지오겔",
+      "brandAlias": "physiogel",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "sourceProductId": "1843",
+      "listingUrl": "https://www.physiogel.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=1843",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-26T10:48:42.472Z",
+      "status": "full_formula_or_identity_unconfirmed",
+      "reason": "공식 SKU1843 및 LG생활건강 가족몰 S50062849 시카밸런스 100ml 동일명·용량 확인. G마켓 기획 고시와 독립 공식 이미지 전사 간 7번째 폴리데센/폴리디센 표기 차이. 현재 공식 단품 판독 원문 또는 공인 단품 고시 확보 전 보류.",
+      "evidenceUrls": [
+        "https://www.physiogel.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=1843",
+        "https://physiogel.co.kr/product/detail.html?product_no=1843",
+        "https://www.lgcaremall.com/product/detail/S50062849",
+        "https://item.gmarket.co.kr/Item/ItemDetailV2?detailVersionType=2&fasterDeliveryYn=false&fromBottomLayer=true&goodsCode=4822954740&isNew=true"
+      ],
+      "nextAction": "동일 국내 본품의 판독 가능한 뒷면 라벨 또는 책임판매업자 전체 고시 확보."
+    },
+    {
+      "id": "listed:f4ad5298561d7ea53df44106",
+      "name": "피지오겔 DMT 포맨 플루이드",
+      "brand": "피지오겔",
+      "brandAlias": "physiogel",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "sourceProductId": "403",
+      "listingUrl": "https://www.physiogel.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=403",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://www.physiogel.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=403",
+      "checkedAt": "2026-12-26T10:43:48.962Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "부틸렌글라이콜",
+        "카프릴릴메티콘",
+        "트레할로오스",
+        "1,2-헥산다이올",
+        "하이드로제네이티드폴리(C6-14올레핀)",
+        "다이페닐실록시페닐트라이메티콘",
+        "하이드록시에틸우레아",
+        "하이드로제네이티드레시틴",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "다이메티콘/페닐비닐다이메티콘크로스폴리머",
+        "트로메타민",
+        "나이아신아마이드",
+        "판테놀",
+        "글리세릴아크릴레이트/아크릴릭애씨드코폴리머",
+        "트라이소듐이디티에이",
+        "베타-글루칸",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "스쿠알란",
+        "병풀추출물",
+        "하이드롤라이즈드소듐하이알루로네이트",
+        "다이포타슘글리시리제이트",
+        "세라마이드엔피",
+        "카퍼트라이펩타이드-1"
+      ],
+      "hydrationSignal": true,
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1103442177",
+      "status": "verified_official_disclosure",
+      "market": "KR",
+      "domesticVersion": "LG생활건강 국내 DMT 포맨 플루이드 SKU403 100ml",
+      "ingredientCount": 26,
+      "ingredientHash": "dbab9c653ded17df6321a9786efd84f47bc7446994f2c7a3f75feeea16ce7b7e",
+      "formulaHash": "dbab9c653ded17df6321a9786efd84f47bc7446994f2c7a3f75feeea16ce7b7e",
+      "reason": "공식 피지오겔 국내 SKU403 100ml 단품과 SKU941 플루이드·토너 구성의 단품 연결 확인. LG생활건강 본사 직영 GS SHOP 1103442177에서 동일 국내 DMT 포맨 플루이드 100ml 본품 법정 고시 26개, 제조국 대한민국 및 제조·책임판매업자 확인. 토너·시카 라인 및 샘플 제외.",
+      "publication": "review_pr_open_full_ci_and_replay_pending",
+      "publicationPr": 1279,
+      "publicationHead": "ca2190f0c0ffabc20067e00bbd78a5713ff08210",
+      "nextAction": "최신 CI와 읽기 전용 게시 재현이 통과하면 병합. 추천 담당에 ID·처방 해시·법정 고시 인계."
     }
   ],
   "counts": {
@@ -57355,119 +57528,67 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-26T09:55:15Z",
-    "catalogCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
+    "checkedAt": "2026-12-26T10:48:42.472Z",
+    "catalogCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
     "lookupIds": [
-      "listed:477cf58d2ccb29bbbe7ccf0e",
-      "listed:b27c2cb1153503caf8be7048",
-      "listed:3e0917474de60fe72ab46812",
-      "listed:e5194f8ade0337eaa5c163dd",
-      "listed:37be17d436348b567a5f4594",
-      "listed:ab0ebef734bd7d19410dff06"
+      "listed:0ea94f6c1d6576b96eeb2a74",
+      "listed:52f3efbd5bffa4ce99cda606",
+      "listed:7689c1b024c6291d75faf3db",
+      "listed:eae6b5ffdd29639851f52fd6",
+      "listed:0e2c584a3cbc2d44493d4b27",
+      "listed:f4ad5298561d7ea53df44106"
     ],
     "newlyVerifiedSourceIds": [
+      "listed:f4ad5298561d7ea53df44106"
+    ],
+    "newHolds": [
+      {
+        "id": "listed:0ea94f6c1d6576b96eeb2a74",
+        "reason": "공식 123 50ml과 무신사 3076601 동일명 검색. 공식 공개 텍스트·판매처 고시에서 전체 원문 미확인. 제조사 페이지는 주요 성분만."
+      },
+      {
+        "id": "listed:52f3efbd5bffa4ce99cda606",
+        "reason": "공식 11 50ml 본품 확인. 공식 공개 텍스트 전체 미확인. 파우더룸 3X 지성 100ml은 별도 버전, Gloshell은 교차 참고."
+      },
+      {
+        "id": "listed:7689c1b024c6291d75faf3db",
+        "reason": "공식 186 70ml 본품 확인. 코리아데파트는 주요성분만, 무신사 70ml×2 공개 경로의 전체 고시 미확인."
+      },
+      {
+        "id": "listed:eae6b5ffdd29639851f52fd6",
+        "reason": "공식 187 100ml 수분크림 확인. 공식 공개 텍스트와 확인한 공식 제품 이미지에서 해당 국내 본품 전체 원문 미확인."
+      },
+      {
+        "id": "listed:0e2c584a3cbc2d44493d4b27",
+        "reason": "공식 SKU1843 및 LG생활건강 가족몰 S50062849 시카밸런스 100ml 동일명·용량 확인. G마켓 기획 고시와 독립 공식 이미지 전사 간 7번째 폴리데센/폴리디센 표기 차이. 현재 공식 단품 판독 원문 또는 공인 단품 고시 확보 전 보류."
+      }
+    ],
+    "reusedExactPriorSourceIds": [
       "listed:477cf58d2ccb29bbbe7ccf0e",
       "listed:b27c2cb1153503caf8be7048",
       "listed:3e0917474de60fe72ab46812",
       "listed:e5194f8ade0337eaa5c163dd"
     ],
-    "newHolds": [
-      {
-        "id": "listed:37be17d436348b567a5f4594",
-        "reason": "공식 129 300ml 본품 및 품절 표기 확인. 공개 상세 텍스트에 전체 고시 없음; 코리아데파트는 주요성분만, 화해 해외 200mL와 다른 용량. 현행 전체 원문 미확인."
-      },
-      {
-        "id": "listed:ab0ebef734bd7d19410dff06",
-        "reason": "공식 229 300ml 본품 확인. 공개 텍스트 상세 및 무신사/롯데ON에서 판독 가능한 전체 고시 미확인. 보호된 문의 열람 시도 없음."
-      }
-    ],
-    "reusedExactPriorSourceIds": [
-      "listed:f0d320197ddfcef586b7cee6",
-      "listed:1c018ea0abcc29a014de0233"
-    ],
     "newlyMergedFormulaIds": [
-      "listed:f0d320197ddfcef586b7cee6",
-      "listed:1c018ea0abcc29a014de0233"
+      "listed:477cf58d2ccb29bbbe7ccf0e",
+      "listed:b27c2cb1153503caf8be7048",
+      "listed:3e0917474de60fe72ab46812",
+      "listed:e5194f8ade0337eaa5c163dd"
     ],
     "mergedPrs": [
-      1269
+      1278
     ],
     "mergedInThisRun": [
-      1269
+      1278
     ],
-    "mainVerifiedRecordCount": 614,
-    "remainingDirectListedPending": 4510,
-    "newBrandHandoffIds": [
-      "listed:192ba3d0ca9575598403b3a2",
-      "listed:0cce2b5dec61971259bdcac8",
-      "listed:0e2c2b8d8bab2d1e96b12469",
-      "listed:3e073cf65a55f4db02fcfd72",
-      "listed:063e8ccde27d7ead9bf855d7",
-      "listed:3c40121e1fe1e515aefc4a2b",
-      "listed:e450ebfc19c109c6bedd768e",
-      "listed:cf4ce83acd1147b77352217d",
-      "listed:bfdc7d137234f6e054adabb0",
-      "listed:3a3d1f26f61e6992fcd6acf9",
-      "listed:16d26983bae5bdef25365f4e",
-      "listed:c069064fbe3e96d249cc7af4",
-      "listed:a79a87365daa0b00224d2918",
-      "listed:20d12516df78839f8f33169e",
-      "listed:8166c0cc191d7ff279ae7115",
-      "listed:b54abf6f7ecfdfd09b286ec9"
-    ],
-    "reconciledPrs": [
-      {
-        "pr": 1275,
-        "head": "be0075e47fc99bc186732e2b9d094ac52a5c53d1",
-        "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
-        "lookupIds": [
-          "listed:df805afc6b4097e389cdd187",
-          "listed:5907dbd77f3cfe7dcc4c0d6f"
-        ],
-        "formulaIds": [
-          "listed:df805afc6b4097e389cdd187",
-          "listed:5907dbd77f3cfe7dcc4c0d6f"
-        ],
-        "status": "latest_main_reconciled_remote_ci_and_replay_pending",
-        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1275",
-        "ciRunId": 51930489456,
-        "replayRunId": 51930489407,
-        "localIntegratedCandidateTestsPassed": 38,
-        "source": "플로위 SKU90/컬리 1001667808 법정 고시 56개, 피몽쉐 동일 공식 SKU1629 법정 전체 고시 20개",
-        "nextAction": "최신 main 통합·CI·실제 게시 재현 전 병합 금지. #1269와 테스트 공통 파일 존재.",
-        "previousHead": "585df1cb9b86336ab9f7fd79a741ec07a4dd27de",
-        "previousValidatedHead": {
-          "head": "585df1cb9b86336ab9f7fd79a741ec07a4dd27de",
-          "ciRunId": 51924508650,
-          "replayRunId": 51924508625,
-          "ciConclusion": "success",
-          "replayConclusion": "success",
-          "runId": 51924508625,
-          "jobId": 160539284518,
-          "before": 614,
-          "after": 328,
-          "missing": 292,
-          "groups": {
-            "full_formula_or_identity_unconfirmed": 292
-          },
-          "samePriorIdSet": true,
-          "newReviewOnlyIds": [],
-          "removedReviewOnlyIds": [],
-          "newlyVerifiedTargetIdsRetained": [
-            "listed:df805afc6b4097e389cdd187",
-            "listed:5907dbd77f3cfe7dcc4c0d6f"
-          ],
-          "mergeCheckout": "2026-12-26T08:55:00.6445049Z HEAD is now at 4433b1a0e Merge 585df1cb9b86336ab9f7fd79a741ec07a4dd27de into 1005b727ebad9b48605c0594ec798cc9f58a07b8"
-        },
-        "reconciliationReason": "#1269 병합 후 공통 append 및 검색 회귀 테스트 보존 통합. 614 기존과 2 신규, 이전 제품 변경 없음."
-      }
-    ],
-    "newPr": 1278,
+    "mainVerifiedRecordCount": 618,
+    "remainingDirectListedPending": 4506,
+    "newPr": 1279,
+    "newPrHead": "ca2190f0c0ffabc20067e00bbd78a5713ff08210",
     "productionDeploymentRequested": false,
-    "notes": "#1269 전체 CI 및 실제 읽기 전용 재현 성공, 612→614 기존 손실 0; #1275 최신 main 통합 후 새 CI 진행. 피몽쉐 4개 공식 직접 원문(31/46/46/27), 후보 로컬 React 38/38 및 최신 스크립트 35/35 성공. 피부미 2개 전체 원문 미확인. 제로이드325 17개 및 기존 추천/사용자 기록 보존. 별도 운영 배포 없음. #1278 네 건 원문 검수 연결 PR 작성, 전체 CI 및 읽기 전용 재현 대기. #1275와 중복 ID 없음. #1278 독립 4건 후보 로컬 관련 React 38/38 성공, 실제 mergeable=true 확인. 전체 원격 CI/재현 완료 전 병합 안 함.",
-    "newPrHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
+    "notes": "#1278 재현 292개 기존 ID와 동일, 신규 손실 0. #1275 기존 재현의 마지막 검사가 취소되어 최신 main에 보존 통합하고 두 검증을 재시작. 제로이드 325 17개 및 아누아 295 37개는 최신 main에 이미 확인. #1279 관련 로컬 React 29개, 게시·브리지 스크립트 35개 통과. 전체 카탈로그 필터 수는 이번에 재실측하지 않음."
   },
-  "mergeCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
+  "mergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
   "outOfScopeLookupIds": [
     {
@@ -66926,46 +67047,25 @@
       }
     },
     "latestFormulaBatchReplay": {
-      "checkedAt": "2026-12-26T09:55:15Z",
-      "baselinePr": 1261,
-      "baselineHead": "ccbdcb74afccf68a066dad92d507af66ad360745",
-      "baselineRunId": 51892338669,
-      "baselineJobId": 160436443522,
-      "baselineBefore": 606,
-      "baselineAfter": 318,
-      "baselineMissing": 292,
-      "primera": {
-        "pr": 1265,
-        "head": "4fe0f835b97497b32dfe1f96bfeb49ed0005461a",
-        "runId": 51904618939,
-        "jobId": 160475754993,
-        "testedMerge": "4faeb46f2",
-        "before": 609,
-        "after": 322,
-        "missing": 292
+      "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+      "runId": 51931833393,
+      "jobId": 160562375206,
+      "before": 618,
+      "after": 332,
+      "missing": 292,
+      "groups": {
+        "full_formula_or_identity_unconfirmed": 292
       },
-      "franz": {
-        "pr": 1262,
-        "head": "fff42048d0f00bfe738786f589f94841d5e19b5b",
-        "runId": 51917776668,
-        "jobId": 160517619431,
-        "testedMerge": "6ac4dd795",
-        "before": 612,
-        "after": 326,
-        "missing": 292
-      },
-      "flowyPriorValidated": {
-        "pr": 1269,
-        "head": "419ecb7e695e6bab7105319c25b01b2bf0c93038",
-        "runId": 51917775488,
-        "jobId": 160517615789,
-        "testedMerge": "ce6ddc12e",
-        "before": 611,
-        "after": 325,
-        "missing": 292
-      },
+      "samePriorIdSet": true,
       "newReviewOnlyIds": [],
       "removedReviewOnlyIds": [],
+      "newlyVerifiedTargetIdsRetained": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
       "unchangedReviewOnlyIds": [
         "listed:26bbc76190c4d1528ae121e2",
         "listed:b97a2ec28e1a415d28584628",
@@ -67260,92 +67360,95 @@
         "listed:a6d543b36c3f02cd26ae2f41",
         "listed:af79771b62531b11cf43fa2f"
       ],
-      "actualMainLoss": 0,
-      "status": "same_292_review_only_ids_no_new_recurrence",
-      "latestFlowyHeadRevalidationPending": false,
-      "flowy1269": {
-        "head": "6f737621e9d64993091103ccfac7974994e56189",
-        "runId": 51923536231,
-        "jobId": 160536202039,
-        "before": 614,
-        "after": 328,
-        "missing": 292,
-        "groups": {
-          "full_formula_or_identity_unconfirmed": 292
-        },
-        "samePriorIdSet": true,
-        "newReviewOnlyIds": [],
-        "removedReviewOnlyIds": [],
-        "newlyVerifiedTargetIdsRetained": [
-          "listed:f0d320197ddfcef586b7cee6",
-          "listed:1c018ea0abcc29a014de0233"
-        ],
-        "mergeCheckout": "2026-12-26T08:46:08.7939778Z HEAD is now at 81846ce60 Merge 6f737621e9d64993091103ccfac7974994e56189 into 1005b727ebad9b48605c0594ec798cc9f58a07b8"
-      },
-      "flowyPhymongshe1275PreviousHead": {
-        "head": "585df1cb9b86336ab9f7fd79a741ec07a4dd27de",
-        "runId": 51924508625,
-        "jobId": 160539284518,
-        "before": 614,
-        "after": 328,
-        "missing": 292,
-        "groups": {
-          "full_formula_or_identity_unconfirmed": 292
-        },
-        "samePriorIdSet": true,
-        "newReviewOnlyIds": [],
-        "removedReviewOnlyIds": [],
-        "newlyVerifiedTargetIdsRetained": [
-          "listed:df805afc6b4097e389cdd187",
-          "listed:5907dbd77f3cfe7dcc4c0d6f"
-        ],
-        "mergeCheckout": "2026-12-26T08:55:00.6445049Z HEAD is now at 4433b1a0e Merge 585df1cb9b86336ab9f7fd79a741ec07a4dd27de into 1005b727ebad9b48605c0594ec798cc9f58a07b8"
-      },
-      "latestPhymongsheHeadRevalidationPending": "be0075e47fc99bc186732e2b9d094ac52a5c53d1"
+      "status": "same_292_review_only_ids_no_new_recurrence"
     }
   },
   "pendingPublication": {
-    "pr": 1269,
-    "head": "6f737621e9d64993091103ccfac7974994e56189",
-    "base": "1005b727ebad9b48605c0594ec798cc9f58a07b8",
+    "pr": 1278,
+    "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+    "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
     "lookupIds": [
-      "listed:f0d320197ddfcef586b7cee6",
-      "listed:1c018ea0abcc29a014de0233"
+      "listed:477cf58d2ccb29bbbe7ccf0e",
+      "listed:b27c2cb1153503caf8be7048",
+      "listed:3e0917474de60fe72ab46812",
+      "listed:e5194f8ade0337eaa5c163dd"
     ],
     "formulaIds": [
-      "listed:f0d320197ddfcef586b7cee6",
-      "listed:1c018ea0abcc29a014de0233"
+      "listed:477cf58d2ccb29bbbe7ccf0e",
+      "listed:b27c2cb1153503caf8be7048",
+      "listed:3e0917474de60fe72ab46812",
+      "listed:e5194f8ade0337eaa5c163dd"
     ],
     "status": "merged_main_pending_production_handoff",
-    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1269",
-    "ciRunId": 51923536214,
-    "replayRunId": 51923536231,
-    "localTestsPassed": 11,
-    "source": "공식몰 SKU 162·85 및 컬리 공개 국내 법정 전체 전성분 41/61개, (주)텍스처, KR; 추천 기능성 및 용량 옵션 추정 없음.",
-    "previousHead": "73e3757372cc764d8441b332b79809c828ef43b5",
-    "previousValidatedHead": {
-      "head": "419ecb7e695e6bab7105319c25b01b2bf0c93038",
-      "base": "eec2c004b1338ed2ece6810b8fcc73bcab04bce9",
-      "ciRunId": 51917775479,
-      "replayRunId": 51917775488,
-      "replayJobId": 160517615789,
-      "ciConclusion": "success",
-      "replayConclusion": "success",
-      "before": 611,
-      "after": 325,
-      "missing": 292,
-      "samePriorIdSet": true
-    },
-    "reconciliationReason": "#1262 병합 후 공통 파일 3개 append 충돌, 최신 main의 612개와 원 PR 2개만 결합. 최신 head 전체 CI/실제 게시 재현 재확인 대기.",
+    "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1278",
+    "ciRunId": 51931833292,
+    "replayRunId": 51931833393,
+    "source": "피몽쉐 국내 공식 직접 전체 고시 SKU 1637/1619/1638/1636 31/46/46/27개",
+    "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+    "localStandaloneCandidateTestsPassed": 38,
+    "mergeableAtCheck": true,
+    "checksObservedAt": "2026-12-26T10:03:14.312Z",
+    "latestRemoteChecks": [
+      {
+        "id": 51931833254,
+        "name": "Serial Bioderma evidence verification",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 51931833377,
+        "name": "Qualification approval proposal",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 51931833423,
+        "name": "Serial evidence three batches verification",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 51931833292,
+        "name": "Product and app regression checks",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 51931833393,
+        "name": "Formula publication replay (read only)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 51931833305,
+        "name": "Serial Manyo evidence verification",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 51931833364,
+        "name": "Basic care approval contract review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 51931833288,
+        "name": "Qualification evidence dry run",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "mergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
     "ciConclusion": "success",
     "replayConclusion": "success",
-    "replayJobId": 160536202039,
+    "replayJobId": 160562375206,
     "latestReplay": {
-      "head": "6f737621e9d64993091103ccfac7974994e56189",
-      "runId": 51923536231,
-      "jobId": 160536202039,
-      "before": 614,
-      "after": 328,
+      "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+      "runId": 51931833393,
+      "jobId": 160562375206,
+      "before": 618,
+      "after": 332,
       "missing": 292,
       "groups": {
         "full_formula_or_identity_unconfirmed": 292
@@ -67354,188 +67457,24 @@
       "newReviewOnlyIds": [],
       "removedReviewOnlyIds": [],
       "newlyVerifiedTargetIdsRetained": [
-        "listed:f0d320197ddfcef586b7cee6",
-        "listed:1c018ea0abcc29a014de0233"
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
       ],
-      "mergeCheckout": "2026-12-26T08:46:08.7939778Z HEAD is now at 81846ce60 Merge 6f737621e9d64993091103ccfac7974994e56189 into 1005b727ebad9b48605c0594ec798cc9f58a07b8"
+      "status": "same_292_review_only_ids_no_new_recurrence"
     },
-    "mergeCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
-    "checkedAt": "2026-12-26T09:55:15Z",
-    "verifiedRecordsBefore": 612,
-    "verifiedRecordsAfter": 614,
+    "verifiedRecordsBefore": 614,
+    "verifiedRecordsAfter": 618,
     "priorRecordsPreserved": true,
     "actualMainLoss": 0,
     "verifiedLookupIds": [
-      "listed:f0d320197ddfcef586b7cee6",
-      "listed:1c018ea0abcc29a014de0233"
+      "listed:477cf58d2ccb29bbbe7ccf0e",
+      "listed:b27c2cb1153503caf8be7048",
+      "listed:3e0917474de60fe72ab46812",
+      "listed:e5194f8ade0337eaa5c163dd"
     ],
-    "previousPublication": {
-      "pr": 1262,
-      "head": "fff42048d0f00bfe738786f589f94841d5e19b5b",
-      "base": "eec2c004b1338ed2ece6810b8fcc73bcab04bce9",
-      "lookupIds": [
-        "listed:3191805423f4918f76813c1b",
-        "listed:14cfa7f7ccc430692b6f411f",
-        "listed:ce642fff3f251d21694e96fa"
-      ],
-      "formulaIds": [
-        "listed:3191805423f4918f76813c1b",
-        "listed:14cfa7f7ccc430692b6f411f",
-        "listed:ce642fff3f251d21694e96fa"
-      ],
-      "status": "merged_main_pending_production_handoff",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1262",
-      "recoveryDependency": 1258,
-      "ciRunId": 51917776675,
-      "replayRunId": 51917776668,
-      "previousHead": "8b1fcdc67710830750178718d41592042f6049ab",
-      "previousCiRunId": 51892345883,
-      "previousReplayRunId": 51892345921,
-      "localTestsPassed": 21,
-      "recoveryDependencyMerged": 1258,
-      "latestResolvedRegression": {
-        "previousHead": "eec129c5720a5619306d5735341b9089c0ad9140",
-        "runId": 51879331366,
-        "jobId": 160394768316,
-        "ids": [
-          "listed:3191805423f4918f76813c1b",
-          "listed:14cfa7f7ccc430692b6f411f"
-        ],
-        "cause": "검색 회귀가 신규 국내 검수 2건의 전성분이 비어 있을 것으로 기대함.",
-        "status": "local_corrected"
-      },
-      "latestPreviousReplay": {
-        "head": "eec129c5720a5619306d5735341b9089c0ad9140",
-        "runId": 51879331350,
-        "jobId": 160394768118,
-        "before": 605,
-        "after": 315,
-        "overlapId": "listed:f664954fef03fbf7e0ef58ec",
-        "overlapReason": "missing_listing",
-        "alreadyKnown": true
-      },
-      "previousValidatedHead": {
-        "head": "f4c88e8993ab1c7657e64a05af89663f1cb1991d",
-        "ciRunId": 51886309772,
-        "replayRunId": 51886309795,
-        "ciConclusion": "success",
-        "replayConclusion": "success",
-        "replayJobId": 160417199489
-      },
-      "reconciliationReason": "공유 append 충돌(#1261 전성분 1건) 최신 main 보존 해결. 3개 대상만 추가.",
-      "replayJobId": 160517619431,
-      "ciConclusion": "success",
-      "replayConclusion": "success",
-      "latestReplay": {
-        "head": "fff42048d0f00bfe738786f589f94841d5e19b5b",
-        "runId": 51917776668,
-        "jobId": 160517619431,
-        "before": 612,
-        "after": 326,
-        "missing": 292,
-        "groups": {
-          "full_formula_or_identity_unconfirmed": 292
-        },
-        "priorRecordedReviewOnlyIdCount": 292,
-        "newReviewOnlyIds": [],
-        "removedReviewOnlyIds": [],
-        "samePriorIdSet": true,
-        "newlyVerifiedTargetIdsRetained": [
-          "listed:3191805423f4918f76813c1b",
-          "listed:14cfa7f7ccc430692b6f411f",
-          "listed:ce642fff3f251d21694e96fa"
-        ]
-      },
-      "mergeCommit": "1005b727ebad9b48605c0594ec798cc9f58a07b8",
-      "checkedAt": "2026-12-26T08:55:08.992Z",
-      "verifiedRecordsBefore": 609,
-      "verifiedRecordsAfter": 612,
-      "priorRecordsPreserved": true,
-      "actualMainLoss": 0,
-      "verifiedLookupIds": [
-        "listed:3191805423f4918f76813c1b",
-        "listed:14cfa7f7ccc430692b6f411f",
-        "listed:ce642fff3f251d21694e96fa"
-      ],
-      "previousPublication": {
-        "pr": 1265,
-        "head": "4fe0f835b97497b32dfe1f96bfeb49ed0005461a",
-        "base": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
-        "lookupIds": [
-          "listed:d6f295ffa5ce24f2e37cee9f",
-          "listed:048ed0992babfe0e057a14ea",
-          "listed:b8d775d74b3d0e24c7d4bc21"
-        ],
-        "formulaIds": [
-          "listed:d6f295ffa5ce24f2e37cee9f",
-          "listed:048ed0992babfe0e057a14ea",
-          "listed:b8d775d74b3d0e24c7d4bc21"
-        ],
-        "status": "merged_main_pending_production_handoff",
-        "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1265",
-        "ciRunId": 51904618955,
-        "replayRunId": 51904618939,
-        "localTestsPassed": 4,
-        "source": "아모레몰 국내 법정 고시, 세 SKU 독립 확인",
-        "formulaScope": "필링 2건은 세안 후 사용하여 기본관리 세안 추천 별도 검토; 농도·타 용량 처방 동일성 미확정",
-        "previousHead": "4fe0f835b97497b32dfe1f96bfeb49ed0005461a",
-        "previousCiRunId": 51892490685,
-        "previousReplayRunId": 51892490681,
-        "reconciliationReason": "최신 main과 공통 append 충돌 해결 및 기존 검색 테스트 3개 null 기대를 정확한 23/23/28개 순서 기대값으로 정정. 검색/추천/루틴 점검 유지.",
-        "latestResolvedRegression": {
-          "previousHead": "91306706b5e1bd057b4e4e11f052df44b6192288",
-          "runIds": [
-            51892490685,
-            51892490681
-          ],
-          "jobIds": [
-            160436932927,
-            160436932658
-          ],
-          "ids": [
-            "listed:d6f295ffa5ce24f2e37cee9f",
-            "listed:048ed0992babfe0e057a14ea",
-            "listed:b8d775d74b3d0e24c7d4bc21"
-          ],
-          "cause": "기존 primeraDomesticSearch 테스트의 null 기대, 법정 고시 신규 전성분 23/23/28과 충돌",
-          "status": "corrected_latest_head_ci_pending"
-        },
-        "replayJobId": 160475754993,
-        "ciConclusion": "success",
-        "replayConclusion": "success",
-        "latestReplay": {
-          "head": "4fe0f835b97497b32dfe1f96bfeb49ed0005461a",
-          "runId": 51904618939,
-          "jobId": 160475754993,
-          "before": 609,
-          "after": 322,
-          "missing": 292,
-          "groups": {
-            "full_formula_or_identity_unconfirmed": 292
-          },
-          "priorRecordedReviewOnlyIdCount": 292,
-          "newReviewOnlyIds": [],
-          "removedReviewOnlyIds": [],
-          "samePriorIdSet": true,
-          "newlyVerifiedTargetIdsRetained": [
-            "listed:d6f295ffa5ce24f2e37cee9f",
-            "listed:048ed0992babfe0e057a14ea",
-            "listed:b8d775d74b3d0e24c7d4bc21"
-          ]
-        },
-        "mergeCommit": "eec2c004b1338ed2ece6810b8fcc73bcab04bce9",
-        "checkedAt": "2026-12-26T08:55:08.992Z",
-        "verifiedRecordsBefore": 606,
-        "verifiedRecordsAfter": 609,
-        "priorRecordsPreserved": true,
-        "actualMainLoss": 0,
-        "verifiedLookupIds": [
-          "listed:d6f295ffa5ce24f2e37cee9f",
-          "listed:048ed0992babfe0e057a14ea",
-          "listed:b8d775d74b3d0e24c7d4bc21"
-        ]
-      }
-    }
+    "checkedAt": "2026-12-26T10:48:42.472Z"
   },
   "latestObservedProduction": {
     "commit": "9ee3f424c0f60d838e2fcc03de3eb355a2abc6ea",
@@ -72133,6 +72072,119 @@
         "listed:f0d320197ddfcef586b7cee6",
         "listed:1c018ea0abcc29a014de0233"
       ]
+    },
+    {
+      "pr": 1278,
+      "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+      "lookupIds": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
+      "formulaIds": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
+      "status": "merged_main_pending_production_handoff",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1278",
+      "ciRunId": 51931833292,
+      "replayRunId": 51931833393,
+      "source": "피몽쉐 국내 공식 직접 전체 고시 SKU 1637/1619/1638/1636 31/46/46/27개",
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "localStandaloneCandidateTestsPassed": 38,
+      "mergeableAtCheck": true,
+      "checksObservedAt": "2026-12-26T10:03:14.312Z",
+      "latestRemoteChecks": [
+        {
+          "id": 51931833254,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51931833377,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833423,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833292,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833393,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833305,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833364,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51931833288,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "mergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
+      "ciConclusion": "success",
+      "replayConclusion": "success",
+      "replayJobId": 160562375206,
+      "latestReplay": {
+        "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+        "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+        "runId": 51931833393,
+        "jobId": 160562375206,
+        "before": 618,
+        "after": 332,
+        "missing": 292,
+        "groups": {
+          "full_formula_or_identity_unconfirmed": 292
+        },
+        "samePriorIdSet": true,
+        "newReviewOnlyIds": [],
+        "removedReviewOnlyIds": [],
+        "newlyVerifiedTargetIdsRetained": [
+          "listed:477cf58d2ccb29bbbe7ccf0e",
+          "listed:b27c2cb1153503caf8be7048",
+          "listed:3e0917474de60fe72ab46812",
+          "listed:e5194f8ade0337eaa5c163dd"
+        ],
+        "status": "same_292_review_only_ids_no_new_recurrence"
+      },
+      "verifiedRecordsBefore": 614,
+      "verifiedRecordsAfter": 618,
+      "priorRecordsPreserved": true,
+      "actualMainLoss": 0,
+      "verifiedLookupIds": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
+      "checkedAt": "2026-12-26T10:48:42.472Z"
     }
   ],
   "newSearchIntake": {
@@ -73116,8 +73168,8 @@
   "openFormulaPublications": [
     {
       "pr": 1275,
-      "head": "be0075e47fc99bc186732e2b9d094ac52a5c53d1",
-      "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+      "head": "41fdcf472e0a8e148eedadf7b6af45b3d4146460",
+      "base": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
       "lookupIds": [
         "listed:df805afc6b4097e389cdd187",
         "listed:5907dbd77f3cfe7dcc4c0d6f"
@@ -73128,11 +73180,11 @@
       ],
       "status": "latest_main_reconciled_remote_ci_and_replay_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1275",
-      "ciRunId": 51930489456,
-      "replayRunId": 51930489407,
+      "ciRunId": 51936154230,
+      "replayRunId": 51936154166,
       "localIntegratedCandidateTestsPassed": 38,
       "source": "플로위 SKU90/컬리 1001667808 법정 고시 56개, 피몽쉐 동일 공식 SKU1629 법정 전체 고시 20개",
-      "nextAction": "최신 main 통합·CI·실제 게시 재현 전 병합 금지. #1269와 테스트 공통 파일 존재.",
+      "nextAction": "최신 head 전체 CI 및 읽기 전용 재현 완료 후 병합 직전 게시 가드 재확인.",
       "previousHead": "585df1cb9b86336ab9f7fd79a741ec07a4dd27de",
       "previousValidatedHead": {
         "head": "585df1cb9b86336ab9f7fd79a741ec07a4dd27de",
@@ -73157,98 +73209,52 @@
         ],
         "mergeCheckout": "2026-12-26T08:55:00.6445049Z HEAD is now at 4433b1a0e Merge 585df1cb9b86336ab9f7fd79a741ec07a4dd27de into 1005b727ebad9b48605c0594ec798cc9f58a07b8"
       },
-      "reconciliationReason": "#1269 병합 후 공통 append 및 검색 회귀 테스트 보존 통합. 614 기존과 2 신규, 이전 제품 변경 없음."
+      "reconciliationReason": "#1269 병합 후 공통 append 및 검색 회귀 테스트 보존 통합. 614 기존과 2 신규, 이전 제품 변경 없음.",
+      "priorCancelledValidation": {
+        "head": "be0075e47fc99bc186732e2b9d094ac52a5c53d1",
+        "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+        "runId": 51930489407,
+        "jobId": 160558140365,
+        "conclusion": "cancelled",
+        "step": "Formula and catalog regression",
+        "before": 616,
+        "after": 330,
+        "unchangedReviewOnlyIdCount": 292,
+        "newReviewOnlyIds": [],
+        "removedReviewOnlyIds": [],
+        "reason": "로그는 취소만 표시, 이전 취소 원인 단정하지 않음"
+      }
     },
     {
-      "pr": 1278,
-      "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
-      "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+      "pr": 1279,
+      "head": "ca2190f0c0ffabc20067e00bbd78a5713ff08210",
+      "base": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
       "lookupIds": [
-        "listed:477cf58d2ccb29bbbe7ccf0e",
-        "listed:b27c2cb1153503caf8be7048",
-        "listed:3e0917474de60fe72ab46812",
-        "listed:e5194f8ade0337eaa5c163dd"
+        "listed:f4ad5298561d7ea53df44106"
       ],
       "formulaIds": [
-        "listed:477cf58d2ccb29bbbe7ccf0e",
-        "listed:b27c2cb1153503caf8be7048",
-        "listed:3e0917474de60fe72ab46812",
-        "listed:e5194f8ade0337eaa5c163dd"
+        "listed:f4ad5298561d7ea53df44106"
       ],
       "status": "review_pr_open_full_ci_and_replay_pending",
-      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1278",
-      "ciRunId": 51931833292,
-      "replayRunId": 51931833393,
-      "source": "피몽쉐 국내 공식 직접 전체 고시 SKU 1637/1619/1638/1636 31/46/46/27개",
-      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
-      "localStandaloneCandidateTestsPassed": 38,
-      "mergeableAtCheck": true,
-      "checksObservedAt": "2026-12-26T10:03:14.312Z",
-      "latestRemoteChecks": [
-        {
-          "id": 51931833254,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 51931833377,
-          "name": "Qualification approval proposal",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 51931833423,
-          "name": "Serial evidence three batches verification",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 51931833292,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 51931833393,
-          "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 51931833305,
-          "name": "Serial Manyo evidence verification",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 51931833364,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 51931833288,
-          "name": "Qualification evidence dry run",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ]
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1279",
+      "localReactTestsPassed": 29,
+      "localPipelineTestsPassed": 35,
+      "source": "LG생활건강 직영 국내 100ml 전체 법정 고시 26개"
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:0ea94f6c1d6576b96eeb2a74",
-      "listed:52f3efbd5bffa4ce99cda606",
-      "listed:7689c1b024c6291d75faf3db",
-      "listed:eae6b5ffdd29639851f52fd6",
-      "listed:0e2c584a3cbc2d44493d4b27",
-      "listed:f4ad5298561d7ea53df44106"
+      "listed:7ce364b2b15f3f963c44f785",
+      "listed:92c9ea1e4ef99001e3b1fd87",
+      "listed:ca0d2ca80927aa68eb874ee7",
+      "listed:82ac96da7a9bc827d3684f48",
+      "listed:834df212a67bd1e0a4ffd158",
+      "listed:4b36b2ea3d25d6dba6970b8e"
     ],
-    "reason": "피부미 남은 4개와 피지오겔 2개; 동일 국내 본품 원문 대조."
+    "reason": "기존 순서의 다음 미검수 국내 검색 전용 묶음."
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
+    "catalogCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1",
     "total": 4822,
     "unique": 4822,
     "idLengthCounts": {
@@ -73258,10 +73264,10 @@
       "23": 17,
       "24": 4740
     },
-    "directVerified": 312,
-    "directPending": 4510,
+    "directVerified": 316,
+    "directPending": 4506,
     "canonicalAliasVerified": 10,
-    "remainingWithoutDirectOrCanonicalFormula": 4500,
+    "remainingWithoutDirectOrCanonicalFormula": 4496,
     "canonicalAliasCountBasis": "retail 직접 ID·listedFormulaSources의 formulaLookupId와 최신 main 검수 기록 대조. 전체 검색 필터 실측 아님."
   },
   "pendingBrandFormulaHandoffs": {
@@ -78576,13 +78582,14 @@
       "sourceProductId": "1637",
       "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EC%88%9C%EC%88%98-%EB%B9%84%ED%83%80%EB%AF%BC-c-235-%EB%B0%94%EC%9D%B4%ED%83%88-%EC%97%98%EB%A6%AD%EC%84%9C-8g/1637/category/181/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "verified_official_disclosure",
+      "status": "merged_main_pending_production_handoff",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "intakeAt": "2026-12-22T22:51:00Z",
-      "checkedAt": "2026-12-26T09:55:15Z"
+      "checkedAt": "2026-12-26T09:55:15Z",
+      "formulaMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     "listed:b27c2cb1153503caf8be7048": {
       "id": "listed:b27c2cb1153503caf8be7048",
@@ -78593,13 +78600,14 @@
       "sourceProductId": "1619",
       "sourceUrl": "https://www.phymongshe.co.kr/product/%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%EC%84%B8%EC%9D%BC%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%98%EB%A6%AD%EC%84%9C-30ml-1228%EC%9B%94-%EC%98%88%EC%95%BD-%EB%B0%B0%EC%86%A1/1619/category/181/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "verified_official_disclosure",
+      "status": "merged_main_pending_production_handoff",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "intakeAt": "2026-12-22T22:51:00Z",
-      "checkedAt": "2026-12-26T09:55:15Z"
+      "checkedAt": "2026-12-26T09:55:15Z",
+      "formulaMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     "listed:3e0917474de60fe72ab46812": {
       "id": "listed:3e0917474de60fe72ab46812",
@@ -78610,13 +78618,14 @@
       "sourceProductId": "1638",
       "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%98%EB%A6%AD%EC%84%9C-8ml/1638/category/181/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "verified_official_disclosure",
+      "status": "merged_main_pending_production_handoff",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "intakeAt": "2026-12-22T22:51:00Z",
-      "checkedAt": "2026-12-26T09:55:15Z"
+      "checkedAt": "2026-12-26T09:55:15Z",
+      "formulaMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     "listed:e5194f8ade0337eaa5c163dd": {
       "id": "listed:e5194f8ade0337eaa5c163dd",
@@ -78627,13 +78636,14 @@
       "sourceProductId": "1636",
       "sourceUrl": "https://www.phymongshe.co.kr/product/20-new-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%ED%94%BC%EC%97%90%EC%9D%B4%EC%B9%98-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%A0%A4-500ml/1636/category/336/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "verified_official_disclosure",
+      "status": "merged_main_pending_production_handoff",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "intakeAt": "2026-12-22T22:51:00Z",
-      "checkedAt": "2026-12-26T09:55:15Z"
+      "checkedAt": "2026-12-26T09:55:15Z",
+      "formulaMergeCommit": "615bb24bb3e4020d956df19b2f24ec86d73c55d1"
     },
     "listed:37be17d436348b567a5f4594": {
       "id": "listed:37be17d436348b567a5f4594",
@@ -78678,12 +78688,13 @@
       "sourceProductId": "123",
       "sourceUrl": "https://pibumi.co.kr/product/%ED%8F%AC%EC%96%B4%ED%81%B4%EB%A6%B0-%EB%AA%A8%EA%B3%B5%EC%A0%9C%EB%A1%9C-%EB%9D%BC%ED%95%98-%EC%95%B0%ED%94%8C-50ml/123/category/82/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "queued_current_main_formula_review",
+      "status": "full_formula_or_identity_unconfirmed",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
-      "intakeAt": "2026-12-22T22:51:00Z"
+      "intakeAt": "2026-12-22T22:51:00Z",
+      "checkedAt": "2026-12-26T10:48:42.472Z"
     },
     "listed:52f3efbd5bffa4ce99cda606": {
       "id": "listed:52f3efbd5bffa4ce99cda606",
@@ -78694,12 +78705,13 @@
       "sourceProductId": "11",
       "sourceUrl": "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-50ml/11/category/82/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "queued_current_main_formula_review",
+      "status": "full_formula_or_identity_unconfirmed",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
-      "intakeAt": "2026-12-22T22:51:00Z"
+      "intakeAt": "2026-12-22T22:51:00Z",
+      "checkedAt": "2026-12-26T10:48:42.472Z"
     },
     "listed:7689c1b024c6291d75faf3db": {
       "id": "listed:7689c1b024c6291d75faf3db",
@@ -78710,12 +78722,13 @@
       "sourceProductId": "186",
       "sourceUrl": "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D%ED%81%AC%EB%A6%BC-70ml/186/category/82/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "queued_current_main_formula_review",
+      "status": "full_formula_or_identity_unconfirmed",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
-      "intakeAt": "2026-12-22T22:51:00Z"
+      "intakeAt": "2026-12-22T22:51:00Z",
+      "checkedAt": "2026-12-26T10:48:42.472Z"
     },
     "listed:eae6b5ffdd29639851f52fd6": {
       "id": "listed:eae6b5ffdd29639851f52fd6",
@@ -78726,12 +78739,13 @@
       "sourceProductId": "187",
       "sourceUrl": "https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-100ml/187/category/82/display/1/",
       "observedAt": "2026-12-22T22:43:45Z",
-      "status": "queued_current_main_formula_review",
+      "status": "full_formula_or_identity_unconfirmed",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
       "catalogCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
       "searchMergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
-      "intakeAt": "2026-12-22T22:51:00Z"
+      "intakeAt": "2026-12-22T22:51:00Z",
+      "checkedAt": "2026-12-26T10:48:42.472Z"
     },
     "listed:0e2c584a3cbc2d44493d4b27": {
       "id": "listed:0e2c584a3cbc2d44493d4b27",
@@ -78742,9 +78756,10 @@
       "sourceProductId": "1843",
       "sourceUrl": "https://www.physiogel.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=1843",
       "observedAt": "2026-12-26T01:46:03Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "full_formula_or_identity_unconfirmed",
       "sourcePr": 1253,
-      "mainCommit": "89f56b78270665ee688c25e939298a3cdad198b8"
+      "mainCommit": "89f56b78270665ee688c25e939298a3cdad198b8",
+      "checkedAt": "2026-12-26T10:48:42.472Z"
     },
     "listed:f4ad5298561d7ea53df44106": {
       "id": "listed:f4ad5298561d7ea53df44106",
@@ -78755,9 +78770,10 @@
       "sourceProductId": "403",
       "sourceUrl": "https://www.physiogel.co.kr/product/detail.html?cate_no=30&display_group=1&product_no=403",
       "observedAt": "2026-12-26T01:46:03Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "verified_official_disclosure",
       "sourcePr": 1253,
-      "mainCommit": "89f56b78270665ee688c25e939298a3cdad198b8"
+      "mainCommit": "89f56b78270665ee688c25e939298a3cdad198b8",
+      "checkedAt": "2026-12-26T10:43:48.962Z"
     },
     "listed:7ce364b2b15f3f963c44f785": {
       "id": "listed:7ce364b2b15f3f963c44f785",
