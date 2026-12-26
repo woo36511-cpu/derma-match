@@ -93273,31 +93273,34 @@
       ],
       "exampleLookupId": "listed:3192cf5eadf8713ca53e75b0",
       "categories": {
-        "cleanser": "전체 및 클렌저 첫 화면 각 12행. 피치페어·호호벤더 공식 단품과 기존 옵션 집계 ID 대조. 팩/스크럽 별도 확인.",
-        "toner": "공식 전체 첫 화면, 무화버터 팩미스트 상세와 올리브영 150mL 확인. 토너 분류 근거 대기.",
-        "serum": "공식 버블세럼 검색에서 92mL 2종 기존 확인. 26mL 미니 제외.",
-        "moisturizer": "공식 전체 첫 화면에서 신규 얼굴 크림 확인되지 않음. 추가 목록 미확인."
+        "cleanser": "공식 전체 3쪽 및 세안 2쪽 종결. 팩클렌저 묶음·옵션 기존 ID 유지. 머그트리 쿠키 클레이 180mL 공식 265는 기존 listed:6a0d135e41eb9a857deb7e5f와 일치.",
+        "toner": "공식 전체 3쪽 및 별도 스킨케어 메뉴 1쪽. 무화버터 팩미스트는 판매 상세 확인, 독립 토너 품목은 확인되지 않음.",
+        "serum": "공식 스킨케어 1쪽 및 전체에서 92mL 2종 기존 확인. 26mL 미니 제외.",
+        "moisturizer": "공식 전체 3쪽 및 스킨케어 1쪽 끝까지 확인. 신규 얼굴 크림 없음."
       },
       "sources": [
         {
           "url": "https://whipped.co.kr/category/all/48/",
           "scope": "공식 전체",
           "pagesChecked": [
-            1
+            1,
+            2,
+            3
           ],
-          "lastPage": null,
-          "status": "partial",
-          "note": "첫 화면 12행. 실제 더보기 링크가 같은 화면으로 돌아와 종결 미확인."
+          "lastPage": 3,
+          "status": "last_page_checked",
+          "note": "실제 더보기 사용. 12→24→36행 누적 확인 후 버튼 숨김."
         },
         {
           "url": "https://whipped.co.kr/category/cleanser/54",
           "scope": "공식 세안",
           "pagesChecked": [
-            1
+            1,
+            2
           ],
-          "lastPage": null,
-          "status": "partial",
-          "note": "첫 화면 12행. 더보기 결과가 같은 목록, 다음 실제 페이지 미확인."
+          "lastPage": 2,
+          "status": "last_page_checked",
+          "note": "실제 더보기 사용. 12→20행 누적 확인 후 버튼 숨김."
         },
         {
           "url": "https://whipped.co.kr/category/pack-scrub/55/",
@@ -93334,6 +93337,16 @@
           "lastPage": null,
           "status": "partial",
           "note": "공개 브랜드관 확인. 전체 그리드 마지막 페이지 미확인."
+        },
+        {
+          "url": "https://whipped.cafe24.com/product/project.html?cate_no=134",
+          "scope": "공식 스킨케어 메뉴",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "버블세럼 본품 2종과 미니, 팩미스트 확인. 별도 토너·크림 없음."
         }
       ],
       "unconfirmed": [
@@ -93350,6 +93363,14 @@
             "listed:c8fbe89302e1132ab9110194"
           ],
           "note": "공식 130g·80g 개별 제형명은 기존 올리브영의 동일 본품 옵션에 포함돼 중복 등록하지 않음."
+        },
+        {
+          "sourceProductId": "265",
+          "sourceUrl": "https://whipped.co.kr/product/%ED%9C%A9%EB%93%9C-%EB%A8%B8%EA%B7%B8%ED%8A%B8%EB%A6%AC-%EC%BF%A0%ED%82%A4-%ED%81%B4%EB%A0%88%EC%9D%B4-%ED%8C%A9%ED%81%B4%EB%A0%8C%EC%A0%80-180ml/265/category/54/display/1/",
+          "volume": "180ml",
+          "registeredId": "listed:6a0d135e41eb9a857deb7e5f",
+          "status": "existing_search_product_confirmed",
+          "note": "기존 올리브영 단품/기획 선택에 해당."
         }
       ],
       "status": "partial",
@@ -98750,7 +98771,6 @@
       "percentChecked": 96.4
     },
     "blockedSources": [
-      "휩드 공식 전체·세안 더보기에서 같은 화면 반환. 이후 페이지 미확인.",
       "휘게·휴캄·휩드 공개 사이트맵 미확인, 올리브영 브랜드관 종료 범위 미확인."
     ],
     "searchPrs": [
