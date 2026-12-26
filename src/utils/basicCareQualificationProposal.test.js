@@ -68,6 +68,28 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,priorProductReaction:true},records:registry.records,fingerprint,now})).some(p=>authorizedIds.has(p.id))).toBe(false);
  expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:registry.records,fingerprint,now})).some(p=>authorizedIds.has(p.id))).toBe(false);
  console.log("DEC21_AUTHORIZED_222_REPLAY "+JSON.stringify({matched:authorized.length,mainApprovalEffect:"proposal_only",productionEffect:"none",bandCounts:Object.fromEntries(bands.map(band=>[band,byBand[band].filter(p=>authorizedIds.has(p.id)).length]))}));
+
+ // Exact approved 12/22 subset from artifact 17475134081; seven unresolved
+ // candidates deliberately remain outside this append-only proposal.
+ const dec22=registry.records.slice(227,242);
+ expect(dec22).toHaveLength(15);
+ expect(createHash("sha256").update(JSON.stringify(dec22)).digest("hex")).toBe("b6233edeac81ad59edde2b60f43a5d24ca3120da15988fb26ea60146c8649ba7");
+ const dec22Ids=new Set(dec22.map(p=>p.lookupId));
+ expect(dec22Ids.size).toBe(15);
+ const preDec22={...registry,records:registry.records.filter(p=>!dec22Ids.has(p.lookupId))};
+ const replayDec22=await proposeBasicCareApprovals({...proposalArgs,registry:preDec22,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
+ expect(replayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22);
+ for(const record of dec22){
+  expect(record.formulaHash).toBe(await fingerprint(formulas[record.lookupId]));
+  const actual=bands.filter(band=>byBand[band].some(p=>p.id===record.lookupId&&p.formulaHash===record.formulaHash));
+  expect(actual.sort()).toEqual([...bands].sort());
+  const candidate=byBand[actual[0]].find(p=>p.id===record.lookupId);
+  expect(candidate).toMatchObject({formulaHash:record.formulaHash,hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+  expect(await experienceCheck(candidate,formulas[record.lookupId])||Boolean(record.dailyReview&&await experienceUnavailableCheck(candidate))).toBe(true);
+ }
+ expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,priorProductReaction:true},records:registry.records,fingerprint,now})).some(p=>dec22Ids.has(p.id))).toBe(false);
+ expect((await selectReviewedBasicCare({inputs,confirmation:{...confirmation,sensitive:true},records:registry.records,fingerprint,now})).some(p=>dec22Ids.has(p.id))).toBe(false);
+ console.log("DEC22_AUTHORIZED_SUBSET_REPLAY "+JSON.stringify({matched:dec22.length,held:7,mainApprovalEffect:"proposal_only",productionEffect:"none",bandCounts:Object.fromEntries(bands.map(band=>[band,byBand[band].filter(p=>dec22Ids.has(p.id)).length]))}));
  const result=await proposeBasicCareApprovals({...proposalArgs,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
  expect(result.added.slice(0,practicalResult.added.length)).toEqual(practicalResult.added);
  console.log("DAILY_MINIMUM_CENSUS "+JSON.stringify({verified:Object.keys(formulas).length,previous:practicalResult.added.length,current:result.added.length,daily:result.dailyAudit,blocked:result.dailyReviewResults.reduce((a,r)=>{a[r.reason]=(a[r.reason]??0)+1;return a;},{})}));

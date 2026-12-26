@@ -368,6 +368,148 @@ export function retainUnresolvedHold(previous, result, identity, attemptedAt) {
   return result;
 }
 
+
+// The Korean TOUN28 listing title and regulatory name are distinct, and its
+// disclosure's "전체 보기" control is not an ingredient. Only four individually
+// reviewed domestic SKUs are mapped; a disagreement remains a safety hold.
+const toun28ReviewedProducts = new Map([
+  [
+    "listed:d535a0e52a853fdd4622c8fe",
+    {
+      "sku": "1499",
+      "category": "cleanser",
+      "name": "톤28 시카 PDRN 미셀라 클렌징 워터",
+      "volume": "300ml",
+      "declaredName": "톤28 해남404 시카 피디알엔 미셀라 클렌징 워터",
+      "declaredVolume": "10.15 fl.oz / 300ml",
+      "body": true
+    }
+  ],
+  [
+    "listed:f468f4efc2fa24627c330286",
+    {
+      "sku": "1565",
+      "category": "toner",
+      "name": "톤28 히알시카 토너",
+      "volume": "300ml",
+      "declaredName": "톤28 해남404 히알루론 시카 토너",
+      "declaredVolume": "300ml",
+      "body": true
+    }
+  ],
+  [
+    "listed:036844a126de0025d97b2625",
+    {
+      "sku": "1568",
+      "category": "serum",
+      "name": "톤28 나이아신10% 판테놀 모공 세럼",
+      "volume": "30ml",
+      "declaredName": "톤28 나이아신아마이드 10퍼센트 판테놀 5퍼센트 세럼",
+      "declaredVolume": "30ml",
+      "body": true
+    }
+  ],
+  [
+    "listed:2b2df789210f0bd5c2bc3c6c",
+    {
+      "sku": "1271",
+      "category": "moisturizer",
+      "name": "톤28 히알시카 크림",
+      "volume": "50g",
+      "declaredName": "톤28 해남404 히알루론 시카 크림",
+      "declaredVolume": "50g",
+      "body": false
+    }
+  ]
+]);
+
+function toun28ReviewedFields(html, product, standardFields) {
+  const item = toun28ReviewedProducts.get(product.id);
+  if (!item || product.brand !== "톤28" || product.name !== item.name || product.category !== item.category ||
+      product.volume !== item.volume || product.sourceProductId !== item.sku ||
+      product.officialUrl !== `https://www.toun28.com/renew/product/${item.sku}`) return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(a => a.name === key)?.value;
+  const txt = node => [...descendants(node)].filter(n => n.nodeName === "#text").map(n => n.value)
+    .join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const label = value => value.replace(/\s/gu, "");
+  const ingredientLabel = /^(?:전성분|(?:「화장품법」|화장품법)에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u;
+  const nameLabel = /^(?:제품명|상품명)$/u;
+  const sizeLabel = /^(?:내용물의)?(?:용량|중량|용량또는중량|용량및중량)$/u;
+  const title = `${item.name.replace(/^톤28 /u, "")} ${item.volume}`;
+  if (nodes.filter(n => n.nodeName === "h1" && txt(n) === title).length !== 1) return null;
+  const panels = nodes.filter(n => attr(n, "id") === "panel_notice");
+  if (panels.length !== 1) return null;
+  const rows = [...descendants(panels[0])].filter(n => n.nodeName === "tr").flatMap(n => {
+    const cells = n.childNodes?.filter(c => ["th", "td"].includes(c.nodeName)) ?? [];
+    return cells.length === 2 && cells[0].nodeName === "th" && cells[1].nodeName === "td" ?
+      [{ key: label(txt(cells[0])), cell: cells[1] }] : [];
+  });
+  const exactRow = (pattern, expected) => {
+    const matched = rows.filter(r => pattern.test(r.key));
+    return matched.length === 1 && txt(matched[0].cell).replace(/\s/gu, "") === expected.replace(/\s/gu, "");
+  };
+  if (!exactRow(nameLabel, item.declaredName) || !exactRow(sizeLabel, item.declaredVolume) ||
+      !exactRow(/^제조국$/u, "한국") ||
+      !exactRow(/^(?:제조업자및책임판매업자|화장품제조업자\/화장품책임판매업자)$/u, "(주)톤28")) return null;
+  const selected = rows.filter(r => ingredientLabel.test(r.key));
+  if (selected.length !== 1) return null;
+  const elements = selected[0].cell.childNodes.filter(n => n.tagName);
+  const [paragraph, button] = elements;
+  if (elements.length !== 2 || paragraph.nodeName !== "p" || attr(paragraph, "class") !== "clamp" ||
+      button.nodeName !== "button" || attr(button, "class") !== "ingMore" || txt(button) !== "전체 보기") return null;
+  const full = txt(paragraph);
+  if (txt(selected[0].cell) !== `${full}전체 보기` && txt(selected[0].cell) !== `${full} 전체 보기`) return null;
+  const conflict = () => ({ conflict: true });
+  const allowedNames = new Set([item.declaredName, item.name, title]);
+  const allowedSizes = new Set([item.declaredVolume, item.volume]);
+  // Check all recognized disclosures, not just the reviewed panel.
+  for (const [key, values] of standardFields) {
+    if (nameLabel.test(key) && [...values].some(v => !allowedNames.has(v))) return null;
+    if (sizeLabel.test(key) && [...values].some(v => !allowedSizes.has(v))) return null;
+    if (ingredientLabel.test(key) && [...values].some(v => v !== full && v !== `${full} 전체 보기` && v !== `${full}전체 보기`)) return conflict();
+  }
+  const sections = nodes.filter(n => attr(n, "id") === "panel_detail");
+  if (sections.length > 1) return null;
+  const detailRows = sections.flatMap(n => [...descendants(n)].filter(c => c.nodeName === "section"))
+    .flatMap(n => {
+      const h = n.childNodes?.find(c => c.nodeName === "h3"), body = n.childNodes?.filter(c => c.nodeName === "p") ?? [];
+      return h ? [{key: label(txt(h)), values: body.map(txt)}] : [];
+    });
+  const detailDeclarations = detailRows.filter(r => ingredientLabel.test(r.key));
+  const detailSizes = detailRows.filter(r => sizeLabel.test(r.key));
+  if (item.body && (detailDeclarations.length !== 1 || detailSizes.length !== 1)) return null;
+  if (detailDeclarations.some(r => r.values.length !== 1 || r.values[0] !== full)) return conflict();
+  if (detailSizes.some(r => r.values.length !== 1 || !allowedSizes.has(r.values[0]))) return null;
+  const fields = new Map(standardFields);
+  for (const key of fields.keys()) if (nameLabel.test(key) || sizeLabel.test(key) || ingredientLabel.test(key)) fields.delete(key);
+  fields.set("제품명", new Set([product.name]));
+  fields.set("용량", new Set([product.volume]));
+  fields.set("전성분", new Set([full]));
+  return { fields };
+}
+
+// The Papa Recipe sales title adds pack size and may omit the brand prefix.
+const papaRecipeReviewedSizes = new Map([["1117", "30ml"], ["1916", "50g"]]);
+
+function papaRecipeReviewedFields(product, identity, fields) {
+  const sku = /^lookup:paparecipe:(\d+)$/u.exec(product.id)?.[1];
+  if (!papaRecipeReviewedSizes.has(sku) || product.volume !== papaRecipeReviewedSizes.get(sku)) return fields;
+  const url = URL.canParse(product.officialUrl) ? new URL(product.officialUrl) : null;
+  if (!url || url.protocol !== "https:" || url.username || url.password || url.port ||
+      !["paparecipe.com", "www.paparecipe.com"].includes(url.hostname) ||
+      !/^\/product\/[^/]+\/\d+\/$/u.test(url.pathname) || !url.pathname.endsWith(`/${sku}/`)) return fields;
+  const [name, extraName] = fields.get("제품명") ?? [];
+  const [title, extraTitle] = fields.get("상품명") ?? [];
+  const titleVolumes = [...(title ?? "").matchAll(/\d+(?:\.\d+)?\s*(?:ml|g)(?![a-z])/giu)];
+  if (!name || extraName || !title || extraTitle || titleVolumes.length !== 1 ||
+      normalizeOfficialOfferVolume(titleVolumes[0][0]) !== product.volume ||
+      identity(name) !== identity(product.name) || identity(title) !== identity(product.name)) return fields;
+  const reconciled = new Map(fields);
+  reconciled.delete("상품명");
+  return reconciled;
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -378,10 +520,13 @@ export function analyzeOfficialFormula(html, product) {
     return prefix ? name.slice(prefix.length) : name;
   };
   const standardFields = readOfficialProductFields(html);
-  const standardEvidence = declarationEvidence(standardFields);
+  const toun28 = toun28ReviewedFields(html, product, standardFields);
+  if (toun28?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
+  const standardEvidence = declarationEvidence(toun28?.fields ?? standardFields);
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
-  let fields = standardFields;
+  let fields = toun28?.fields ?? standardFields;
+  if (product.brand === "파파레서피") fields = papaRecipeReviewedFields(product, identity, fields);
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
   if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
   // The current Korean Numbuzin 49 disclosure inserts layout whitespace inside ingredient names.

@@ -415,3 +415,241 @@ test("a single retail package count does not break exact formula identity", () =
   assert.equal(analyzeOfficialFormula(html, { ...product, name: "네오젠 다른 세럼, 32g, 1개" }).status,
     "full_formula_or_identity_unconfirmed");
 });
+
+// Reproduction fixtures from the individually reviewed Korean statutory rows and product headings.
+test("TOUN28 exact reviewed identities read the complete ordered disclosure without button text", () => {
+  const cases = [
+  {
+    "id": "listed:d535a0e52a853fdd4622c8fe",
+    "sku": "1499",
+    "category": "cleanser",
+    "name": "톤28 시카 PDRN 미셀라 클렌징 워터",
+    "volume": "300ml",
+    "declaredName": "톤28 해남404 시카 피디알엔 미셀라 클렌징 워터",
+    "declaredVolume": "10.15 fl.oz / 300ml",
+    "body": true,
+    "ingredientLabel": "전성분",
+    "ingredients": [
+      "정제수",
+      "부틸렌글라이콜",
+      "폴리글리세릴-4카프레이트",
+      "펜틸렌글라이콜",
+      "폴리글리세릴-6카프릴레이트",
+      "솔비톨",
+      "1,2-헥산다이올",
+      "병풀잎수",
+      "소듐디엔에이",
+      "병풀추출물",
+      "병풀잎추출물",
+      "병풀뿌리추출물",
+      "병풀잎/줄기추출물",
+      "아시아티코사이드",
+      "마데카소사이드",
+      "마데카식애씨드",
+      "아시아틱애씨드",
+      "병풀잎/줄기가루",
+      "판테놀",
+      "프로판다이올",
+      "나이아신아마이드",
+      "에틸헥실글리세린",
+      "잔탄검",
+      "카프릴릴글라이콜",
+      "피리독신에이치씨엘",
+      "글루코노락톤",
+      "카프릴로일살리실릭애씨드",
+      "하이드록시아세토페논"
+    ]
+  },
+  {
+    "id": "listed:f468f4efc2fa24627c330286",
+    "sku": "1565",
+    "category": "toner",
+    "name": "톤28 히알시카 토너",
+    "volume": "300ml",
+    "declaredName": "톤28 해남404 히알루론 시카 토너",
+    "declaredVolume": "300ml",
+    "body": true,
+    "ingredientLabel": "화장품법에 따라 기재·표시하여야 하는 모든 성분",
+    "ingredients": [
+      "병풀잎수(83%)",
+      "정제수",
+      "글리세린",
+      "펜틸렌글라이콜",
+      "부틸렌글라이콜",
+      "1,2-헥산다이올",
+      "병풀추출물(1,450ppm)",
+      "병풀잎추출물(72ppm)",
+      "병풀뿌리추출물(72ppm)",
+      "병풀잎/줄기추출물(72ppm)",
+      "병풀잎/줄기가루(0.9ppm)",
+      "소듐하이알루로네이트(100ppm)",
+      "하이드롤라이즈드소듐하이알루로네이트(0.03ppm)",
+      "포타슘하이알루로네이트(0.03ppm)",
+      "소듐하이알루로네이트크로스폴리머(0.03ppm)",
+      "하이드록시프로필트라이모늄하이알루로네이트(0.03ppm)",
+      "하이드롤라이즈드하이알루로닉애씨드(0.03ppm)",
+      "하이알루로닉애씨드(0.03ppm)",
+      "소듐아세틸레이티드하이알루로네이트(0.001ppm)",
+      "글리세릴글루코사이드",
+      "아시아티코사이드(22.5ppm)",
+      "마데카소사이드(22.5ppm)",
+      "마데카식애씨드(14.4ppm)",
+      "아시아틱애씨드(4.5ppm)",
+      "소듐디엔에이",
+      "카프릴릴글라이콜",
+      "에틸헥실글리세린",
+      "솔비톨",
+      "베타인",
+      "나이아신아마이드",
+      "판테놀",
+      "프로판다이올",
+      "알란토인",
+      "카보머",
+      "알지닌",
+      "잔탄검",
+      "피리독신에이치씨엘",
+      "하이드록시아세토페논",
+      "트라이소듐에틸렌다이아민다이석시네이트",
+      "말라카이트추출물"
+    ]
+  },
+  {
+    "id": "listed:036844a126de0025d97b2625",
+    "sku": "1568",
+    "category": "serum",
+    "name": "톤28 나이아신10% 판테놀 모공 세럼",
+    "volume": "30ml",
+    "declaredName": "톤28 나이아신아마이드 10퍼센트 판테놀 5퍼센트 세럼",
+    "declaredVolume": "30ml",
+    "body": true,
+    "ingredientLabel": "「화장품법」에 따라 기재·표시하여야 하는 모든 성분",
+    "ingredients": [
+      "정제수",
+      "나이아신아마이드(10%)",
+      "판테놀(5%)",
+      "프로판다이올",
+      "부틸렌글라이콜",
+      "1,2-헥산다이올",
+      "글리세린",
+      "베타인",
+      "하이드록시아세토페논",
+      "카보머",
+      "에틸헥실글리세린"
+    ]
+  },
+  {
+    "id": "listed:2b2df789210f0bd5c2bc3c6c",
+    "sku": "1271",
+    "category": "moisturizer",
+    "name": "톤28 히알시카 크림",
+    "volume": "50g",
+    "declaredName": "톤28 해남404 히알루론 시카 크림",
+    "declaredVolume": "50g",
+    "body": false,
+    "ingredientLabel": "전성분",
+    "ingredients": [
+      "병풀잎수(53.8%)",
+      "다이프로필렌글라이콜",
+      "프로판다이올",
+      "하이드로제네이티드폴리(C6-14올레핀)",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "세틸에틸헥사노에이트",
+      "폴리글리세릴-6다이스테아레이트",
+      "정제수",
+      "베타인",
+      "나이아신아마이드",
+      "글리세릴스테아레이트",
+      "펜틸렌글라이콜",
+      "칸데릴라/호호바/쌀겨폴리글리세릴-3에스터",
+      "비닐다이메티콘",
+      "메틸트라이메티콘",
+      "소듐하이알루로네이트(108 ppm)",
+      "포타슘하이알루로네이트(0.3 ppm)",
+      "소듐하이알루로네이트크로스폴리머(0.3 ppm)",
+      "하이드록시프로필트라이모늄하이알루로네이트(0.3 ppm)",
+      "하이드롤라이즈드하이알루로닉애씨드(0.3 ppm)",
+      "하이알루로닉애씨드(0.3 ppm)",
+      "하이드롤라이즈드소듐하이알루로네이트(0.3 ppm)",
+      "소듐아세틸레이티드하이알루로네이트(0.01ppm)",
+      "병풀추출물(1028ppm)",
+      "병풀잎추출물(47ppm)",
+      "병풀뿌리추출물(47ppm)",
+      "병풀잎/줄기추출물(47ppm)",
+      "아시아티코사이드(14ppm)",
+      "마데카소사이드(14ppm)",
+      "마데카식애씨드(9pm)",
+      "아시아틱애씨드(2ppm)",
+      "병풀잎/줄기가루(0.5ppm)",
+      "소듐디엔에이",
+      "부틸렌글라이콜",
+      "1,2-헥산다이올",
+      "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+      "팔미틱애씨드",
+      "소듐스테아로일글루타메이트",
+      "세테아릴알코올",
+      "스테아릭애씨드",
+      "하이드록시아세토페논",
+      "카프릴릴글라이콜",
+      "알란토인",
+      "에틸헥실글리세린",
+      "아데노신",
+      "솔비탄아이소스테아레이트",
+      "트라이소듐에틸렌다이아민다이석시네이트",
+      "글리세릴글루코사이드",
+      "말라카이트추출물",
+      "알지닌",
+      "글리세린"
+    ]
+  }
+];
+  for (const item of cases) {
+    const product = { ...item, brand: "톤28", sourceProductId: item.sku,
+      officialUrl: `https://www.toun28.com/renew/product/${item.sku}` };
+    const full = item.ingredients.join(", ");
+    const heading = `${item.name.replace(/^톤28 /u, "")} ${item.volume}`;
+    const html = `<h1>${heading}</h1><div id="panel_detail">${item.body ?
+      `<section><h3>용량 또는 중량</h3><p>${item.declaredVolume}</p></section><section><h3>전성분</h3><p>${full}</p></section>` : ""}</div>
+      <div id="panel_notice"><table><tr><th>제품명</th><td>${item.declaredName}</td></tr>
+      <tr><th>용량 또는 중량</th><td>${item.declaredVolume}</td></tr><tr><th>제조국</th><td>한국</td></tr>
+      <tr><th>제조업자 및 책임판매업자</th><td>(주) 톤28</td></tr>
+      <tr><th>${item.ingredientLabel}</th><td><p class="clamp">${full}</p><button type="button" class="ingMore">전체 보기</button></td></tr></table></div>`;
+    const reviewed = analyzeOfficialFormula(html, product);
+    assert.deepEqual(reviewed.ingredients, item.ingredients, item.sku);
+    assert.equal(safetyReason(reviewed, { ingredients: item.ingredients }), null);
+    assert.equal(analyzeOfficialFormula(html, {...product, sourceProductId:"999"}).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace(item.declaredName, "다른 상품"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace("한국", "일본"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replaceAll(item.declaredVolume, "5ml"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace(heading, "다른 제품"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace("전체 보기", "추가 정보"), product).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html + '<table><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 헥산다이올</td></tr></table>', product).failureReason, "ingredient_declarations_conflicting");
+    const altered = html.replaceAll(full, full.replace(item.ingredients[0], "스쿠알란"));
+    assert.equal(safetyReason(analyzeOfficialFormula(altered, product), {ingredients:item.ingredients}), "formula_hash_changed");
+    if(item.body) assert.equal(analyzeOfficialFormula(html.replace(full, full.replace(item.ingredients[0], "스쿠알란")), product).failureReason, "ingredient_declarations_conflicting");
+  }
+});
+
+test("Papa Recipe reconciles an exact official SKU sales title while preserving declaration conflicts", () => {
+  const product = {
+    id: "lookup:paparecipe:1117",
+    name: "파파레서피 노블 랏 리프팅 앰플",
+    brand: "파파레서피",
+    category: "serum",
+    volume: "30ml",
+    officialUrl: "https://www.paparecipe.com/product/lifting-ampoule/1117/",
+  };
+  const row = (label, value) => `<tr><th>${label}</th><td>${value}</td></tr>`;
+  const formula = "정제수, 글리세린, 판테놀, 알란토인, 베타인";
+  const html = `<table>${row("제품명", product.name)}${row("상품명", "노블 랏 리프팅 앰플 30ml")}${row("용량 또는 중량", product.volume)}${row("전성분", formula)}</table>`;
+  assert.equal(analyzeOfficialFormula(html, product).status, "formula_analysis_ready_for_review");
+  for (const changed of [
+    html.replace("앰플 30ml", "앰플 50ml"),
+    html.replace("앰플 30ml", "앰플 리뉴얼 30ml"),
+    html.replace('30ml</td></tr>' + row("전성분", formula), '50ml</td></tr>' + row("전성분", formula)),
+  ]) {
+    assert.equal(analyzeOfficialFormula(changed, product).status, "full_formula_or_identity_unconfirmed");
+  }
+  const conflicting = html.replace("</table>", row("전성분", "정제수, 향료, 판테놀, 알란토인, 베타인") + "</table>");
+  assert.equal(analyzeOfficialFormula(conflicting, product).failureReason, "ingredient_declarations_conflicting");
+  assert.equal(analyzeOfficialFormula(html, { ...product, officialUrl: product.officialUrl.replace("1117", "1916") }).failureReason, "identity_fields_conflicting");
+});
