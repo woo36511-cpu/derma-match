@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readRoundLabFormula, watchRoundLab } from "./watch-roundlab-catalog.mjs";
+import { declarationEvidence, formulaHash } from "./formula-review-safety.mjs";
 
 const list = '<a href="/product/독도-토너-200ml/22/">독도 토너 200ml</a>';
 const formula = ingredients => `<table><tr><th>제품명</th><td>독도 토너</td></tr><tr><th>내용물의 용량 또는 중량</th><td>200 ml</td></tr><tr><th>전성분</th><td>${ingredients}</td></tr></table>`;
@@ -41,4 +42,19 @@ test("official detail image changes are tracked without treating them as verifie
   assert.equal(product.versions.length, 0);
   assert.equal(product.detailImages.length, 1);
   assert.deepEqual(after.events, [{ id: "lookup:roundlab:22", type: "detail_images_changed" }]);
+});
+
+// An unspaced official separator before a locant is not part of the locant.
+test("unspaced ingredient delimiters preserve numeric locants and parenthesized amounts", () => {
+  const product = { name: "라운드랩 독도 토너", volume: "200ml" };
+  const ingredients = ["정제수", "나이아신아마이드", "1,2-헥산다이올", "토마토수(9,400PPM)", "2,3-부탄다이올", "판테놀"];
+  const raw = ingredients.join(",");
+  assert.deepEqual(readRoundLabFormula(formula(raw), product)?.ingredients, ingredients);
+  assert.deepEqual(declarationEvidence(new Map([["전성분", new Set([raw])]])), { declarationState: "single", observedIngredientHash: formulaHash(ingredients) });
+  const altered = raw.replace("판테놀", "알란토인");
+  assert.equal(declarationEvidence(new Map([["전성분", new Set([raw, altered])]])).declarationState, "conflicting");
+  assert.equal(readRoundLabFormula(formula(raw), { ...product, volume: "500ml" }), null);
+  assert.equal(readRoundLabFormula(formula(raw.replace("토마토수(9,400PPM)", "주요성분")), product), null);
+  // A comma between directly adjacent digits remains a numeric comma; ambiguous boundaries are not guessed.
+  assert.equal(readRoundLabFormula(formula(raw.replace("토마토수(9,400PPM)", "폴리쿼터늄-7")), product)?.ingredients?.length === ingredients.length, false);
 });
