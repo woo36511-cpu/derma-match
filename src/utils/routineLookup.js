@@ -118,12 +118,15 @@ const officialEntries = additional.map(product => {
   const page = pageIdentity(product.officialUrl);
   const reviewed = reviewedRetailByOfficialId.get(product.id);
   const retail = reviewed ?? retailByPage.get(page);
+  const preserveReviewedRetailId = reviewed && listedFormulaSources[reviewed.id]?.preserveListedLookupId === true;
+  // Preserve the reviewed retail ID for an explicitly bound domestic SKU.
   if (!retail || urlsInBase.has(page) || (product.sourceMarket && product.sourceMarket !== "KR") ||
-      retail.brand !== product.brand || retail.category !== product.category ||
+      (!preserveReviewedRetailId && retail.brand !== product.brand) || retail.category !== product.category ||
       (product.volume && normalize(retail.volume) !== normalize(product.volume))) return product;
   backCompatLookupIds.set(product.id, retail.id);
   if (reviewed) usedReviewedRetailIds.add(reviewed.id);
-  return { ...product, ...retail, experienceLookupId: product.id, aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
+  return { ...product, ...retail, officialUrl: preserveReviewedRetailId ? reviewed.officialUrl : product.officialUrl,
+    ...(preserveReviewedRetailId ? {} : { experienceLookupId: product.id }), aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
 });
 const retailEntries = activeRetail.filter(product =>
   !usedReviewedRetailIds.has(product.id) && !existingIdentities.has(identity(product)) &&
