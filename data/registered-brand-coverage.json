@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T19:48:01Z",
+  "updatedAt": "2026-12-26T19:50:34Z",
   "baseCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
   "queue": [
     {
@@ -2712,7 +2712,7 @@
           "url": "https://www.bioturm.co.kr/category/face-care/119/",
           "lastPage": 1,
           "listed": 5,
-          "lastRecheckedAt": "2026-12-26T04:48:56.121Z"
+          "lastRecheckedAt": "2026-12-26T19:50:34Z"
         },
         {
           "url": "https://www.bioturm.co.kr/category/best-seller/115/",
@@ -96519,15 +96519,28 @@
         "allProductsVisuallyChecked": false
       },
       "currentAliasPhotoMapCheck": {
-        "checkedAt": "2026-12-26T06:48:19.000Z",
-        "deploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
-        "commit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+        "checkedAt": "2026-12-26T19:50:34Z",
+        "deploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
+        "commit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
         "matchedIds": 16,
         "expectedIds": 16,
         "sourcePath": "src/data/officialProductPhotos.json",
         "sourceBlob": "ca72a45c15158090fee83c4ea7bf2fa73af08cc4",
         "status": "alias_commit_photo_map_verified",
-        "visualRecheckThisRound": false
+        "visualRecheckThisRound": true,
+        "representativeUiSamples": [
+          {
+            "id": "listed:4388ce68ef9ece49240a6041",
+            "name": "더마팩토리 나이아신아마이드 10% 클렌징 폼",
+            "observed": "상품 상세 사진 출처 이미지 요소와 100g 검색 카드 확인"
+          },
+          {
+            "id": "listed:8ba269da160e035c8b091079",
+            "name": "바닐라코 클린 잇 제로 그린 필 토너 패드",
+            "observed": "상품 상세 사진 출처 이미지 요소와 70매 검색 카드 확인"
+          }
+        ],
+        "allProductsVisuallyChecked": false
       }
     },
     "brandSearchEvidenceHandoff": {
@@ -100750,6 +100763,24 @@
         "observed": "200ml 세안제·클렌징, 국내 전성분 확인됨, 내 루틴에 담기 버튼 표시"
       },
       "allProductsVerified": false
+    },
+    "recheckedBrands": [
+      {
+        "key": "비오투름",
+        "scope": "국내 공식 Face Care 1페이지, 기존 5개 변동 없음",
+        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/"
+      }
+    ],
+    "nextBrandPreflight": {
+      "brand": "SNP",
+      "sources": [
+        "https://snpmall.net/category/모든-제품-보기/467/",
+        "https://snpmall.net/category/에센스세럼앰플/565/",
+        "https://snpmall.net/category/선케어클렌징/569/",
+        "https://snpmall.net/category/크림로션/566/"
+      ],
+      "observed": "전체 ‘상품 더보기 1/5’ 확인, 공개 조회에서 이동 후 다음 상품이 확인되지 않음. 세럼/앰플 6, 선케어/클렌징 3, 크림/로션 10 표시. 마지막 페이지와 상품 상세·범위 확인 대기.",
+      "countsTowardCheckedBrands": false
     }
   },
   "formulaReviewHandoffs": [
