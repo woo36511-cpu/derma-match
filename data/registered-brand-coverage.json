@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T08:10:25.000Z",
+  "updatedAt": "2026-12-26T08:12:00.000Z",
   "baseCommit": "eec2c004b1338ed2ece6810b8fcc73bcab04bce9",
   "queue": [
     {
@@ -92309,18 +92309,90 @@
           "lastPage": null,
           "status": "partial",
           "note": "현행 첫 12개 카드와 MORE(1/3) 확인. MORE 링크가 동일 첫 페이지 반환, 2·3 쪽 공개 조회 오류. 마스크 제외, 확인된 세안·토너·세럼·크림은 기존 ID와 일치."
+        },
+        {
+          "url": "https://huxley.co.kr/category/cleansing/55/",
+          "scope": "세안",
+          "listed": 3,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "상품 3개·푸터·다음 페이지 없음 확인, 모두 기존"
+        },
+        {
+          "url": "https://huxley.co.kr/category/toner-mist/56/",
+          "scope": "토너·미스트",
+          "listed": 5,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "현재 5개, 모두 기존. 구형 패드 목록은 현재 없음"
+        },
+        {
+          "url": "https://huxley.co.kr/category/essence/58/",
+          "scope": "세럼·에센스",
+          "listed": 6,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "현재 6개, 오일 라이트 앤 모어 11은 순수 오일 제형으로 범위 보류, 나머지 기존"
+        },
+        {
+          "url": "https://huxley.co.kr/category/cream/76",
+          "scope": "크림",
+          "listed": 7,
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "7개, 모두 기존"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003635",
+          "scope": "독립 국내 판매처 브랜드관",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "브랜드관 동적 상품 목록 및 마지막 페이지 미확인. 향수·바디 상품 제외."
         }
       ],
       "categories": {
-        "cleanser": "클렌징 폼 79, 젤 45 기존",
-        "toner": "프리쉐이프 227 및 미스트 91·92 기존",
-        "serum": "프리쉐이프 257, 오일에센스 12 기존",
-        "moisturizer": "프리쉐이프 258, 안티 그래비티 15, 모어 댄 모이스트 14 기존"
+        "cleanser": "공식 세안 카테고리 3개(337·45·79) 기존",
+        "toner": "공식 토너·미스트 카테고리 5개(227·91·92·317·232) 기존",
+        "serum": "공식 에센스 카테고리 6개 중 5개(257·12·59·318·249) 기존, 순수 페이스 오일 11 범위 대기",
+        "moisturizer": "공식 크림 카테고리 7개(258·15·14·22·60·319·250) 기존"
       },
       "candidates": [],
       "unconfirmed": [
-        "MORE 2·3페이지, 전체상품 및 독립 판매처 전체, 공개 사이트맵. 과거 목록의 컨디셔닝 패드 에브리 모먼트는 현재 첫 페이지에서 빠져 국내 현행 판매/용도 확인 필요."
-      ]
+        "공식 SKINCARE 전체 MORE 2·3쪽 미확인(네 제품군 자체 카테고리는 각각 끝 확인), 올리브영 등 외부 판매처 전체 및 사이트맵 남음."
+      ],
+      "pendingIdentity": [
+        {
+          "name": "컨디셔닝 패드 에브리 모먼트",
+          "sourceProductId": "176",
+          "sourceUrl": "https://www.huxley.co.kr/product/%EC%BB%A8%EB%94%94%EC%85%94%EB%8B%9D-%ED%8C%A8%EB%93%9C-%EC%97%90%EB%B8%8C%EB%A6%AC-%EB%AA%A8%EB%A8%BC%ED%8A%B8/176/category/56/display/1/",
+          "reason": "과거 토너 목록에는 있으나 현행 카테고리에서 빠졌으며 상세 조회 불가. 국내 단종 확정 아님.",
+          "discontinued": "unconfirmed"
+        },
+        {
+          "name": "오일 라이트 앤 모어",
+          "sourceProductId": "11",
+          "sourceUrl": "https://huxley.co.kr/product/%EC%98%A4%EC%9D%BC-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%95%A4-%EB%AA%A8%EC%96%B4/11/category/58/display/1/",
+          "volume": "30ml",
+          "reason": "공식 에센스 분류 및 상세는 확인했으나 제품 자체가 페이스 순수 오일로 네 제품군 직접 해당 여부 대기",
+          "discontinued": "unconfirmed_no_notice"
+        }
+      ],
+      "supplementalCheckAt": "2026-12-26T08:12:00.000Z"
     },
     "헤라": {
       "brand": "헤라",
