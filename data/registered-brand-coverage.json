@@ -86,7 +86,7 @@
     {
       "key": "낫츠",
       "brand": "낫츠",
-      "exampleLookupId": "listed:7887b8db81ab4dae958bf39d"
+      "exampleLookupId": "listed:64ac0219c3bc84b82fbb7eb6"
     },
     {
       "key": "넘버즈인",
@@ -141,7 +141,7 @@
     {
       "key": "니들리",
       "brand": "니들리",
-      "exampleLookupId": "lookup:needly:108"
+      "exampleLookupId": "lookup:needly:127"
     },
     {
       "key": "다룸",
@@ -201,7 +201,7 @@
     {
       "key": "닥터지",
       "brand": "닥터지",
-      "exampleLookupId": "lookup:drg:4009"
+      "exampleLookupId": 8
     },
     {
       "key": "닥터플리너스",
@@ -636,7 +636,7 @@
     {
       "key": "마몽드",
       "brand": "마몽드",
-      "exampleLookupId": "lookup:mamonde:100"
+      "exampleLookupId": "lookup:mamonde:101"
     },
     {
       "key": "마미케어",
@@ -801,7 +801,7 @@
     {
       "key": "바닐라코",
       "brand": "바닐라코",
-      "exampleLookupId": "lookup:banila:1498"
+      "exampleLookupId": "listed:0d6e653712c472052bb24c3c"
     },
     {
       "key": "바르테라",
@@ -836,7 +836,7 @@
     {
       "key": "바이오더마",
       "brand": "바이오더마",
-      "exampleLookupId": "lookup:bioderma:1032"
+      "exampleLookupId": 77
     },
     {
       "key": "바이오던스",
@@ -1281,7 +1281,7 @@
     {
       "key": "시오리스",
       "brand": "시오리스",
-      "exampleLookupId": "lookup:sioris:102"
+      "exampleLookupId": "lookup:sioris:11"
     },
     {
       "key": "시카고",
@@ -1391,7 +1391,7 @@
     {
       "key": "아이오페",
       "brand": "아이오페",
-      "exampleLookupId": "lookup:iope:65"
+      "exampleLookupId": "lookup:iope:16"
     },
     {
       "key": "아임프롬",
@@ -1671,7 +1671,7 @@
     {
       "key": "웰라쥬",
       "brand": "웰라쥬",
-      "exampleLookupId": "lookup:wellage:1010"
+      "exampleLookupId": 47
     },
     {
       "key": "유랑",
@@ -1716,12 +1716,12 @@
     {
       "key": "이즈앤트리",
       "brand": "이즈앤트리",
-      "exampleLookupId": "lookup:isntree:115"
+      "exampleLookupId": 34
     },
     {
       "key": "인요에",
       "brand": "인요에",
-      "exampleLookupId": "lookup:inyoe:11"
+      "exampleLookupId": 91
     },
     {
       "key": "인터미션",
@@ -1906,7 +1906,7 @@
     {
       "key": "큐어코드",
       "brand": "큐어코드",
-      "exampleLookupId": "lookup:curecode:32"
+      "exampleLookupId": 87
     },
     {
       "key": "크리니크",
@@ -2276,7 +2276,7 @@
     {
       "key": "헤이미쉬",
       "brand": "헤이미쉬",
-      "exampleLookupId": "lookup:heimish:14"
+      "exampleLookupId": "lookup:heimish:26"
     },
     {
       "key": "휘게",
@@ -2374,12 +2374,6 @@
       "exampleLookupId": 50
     },
     {
-      "key": "야무",
-      "brand": "야무",
-      "discoveryOnly": true,
-      "sourceUrl": "https://www.yamucosmetics.com/Smartbeautyroutine-KR"
-    },
-    {
       "key": "코어바이유랑",
       "brand": "코어바이유랑",
       "exampleLookupId": "listed:3c8b28e9b88792fa4485d5e4"
@@ -2388,8 +2382,8 @@
   "unnamedSearchRows": 489,
   "nextBrandKey": "허스텔러",
   "counts": {
-    "queue": 476,
-    "brandsChecked": 450,
+    "queue": 475,
+    "brandsChecked": 449,
     "brandsFullyCovered": 37,
     "newCandidates": 682,
     "pendingPublication": 425
@@ -93615,13 +93609,15 @@
         "allProductsVisuallyChecked": false
       },
       "currentAliasPhotoMapCheck": {
-        "checkedAt": "2026-12-22T16:49:12.966Z",
-        "deploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
-        "commit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+        "checkedAt": "2026-12-26T06:48:19.000Z",
+        "deploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+        "commit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
         "matchedIds": 16,
         "expectedIds": 16,
         "sourcePath": "src/data/officialProductPhotos.json",
-        "status": "alias_commit_photo_map_verified"
+        "sourceBlob": "ca72a45c15158090fee83c4ea7bf2fa73af08cc4",
+        "status": "alias_commit_photo_map_verified",
+        "visualRecheckThisRound": false
       }
     },
     "brandSearchEvidenceHandoff": {
@@ -96683,7 +96679,8 @@
   },
   "queueExclusions": {
     "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
-    "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
+    "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
+    "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
     "checkedAt": "2026-12-26T06:48:19.000Z",
@@ -96720,8 +96717,8 @@
     ],
     "nextBrandKey": "허스텔러",
     "cumulativeProgress": {
-      "queue": 476,
-      "brandsChecked": 450,
+      "queue": 475,
+      "brandsChecked": 449,
       "brandsFullyCovered": 37,
       "newCandidates": 682,
       "pendingPublication": 425
@@ -101757,5 +101754,25 @@
     "퓨리토서울",
     "피몽쉐",
     "피부미"
-  ]
+  ],
+  "currentQueueIdentityVerification": {
+    "checkedAt": "2026-12-26T06:48:19.000Z",
+    "catalogCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+    "searchableRows": 9095,
+    "normalizedQueueBrands": 475,
+    "aliasesRetained": {
+      "비오텀": "비오투름",
+      "퓨리토": "퓨리토서울",
+      "클레어스": "디어클레어스",
+      "rdrd": "알디알디",
+      "큐어": "김정문알로에"
+    },
+    "sourceForCureAlias": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002369",
+    "unmatchedNamedBrands": 0,
+    "progressNote": "정규화된 최신 기본·공식 확장·판매처 검색 결과를 기존 대기열 키와 대조. 제품 예시 ID가 현재 조회되지 않는 경우 같은 브랜드의 다른 노출 제품으로 확인.",
+    "excludedDormantBrands": [
+      "야무"
+    ],
+    "exampleIdsRefreshed": 13
+  }
 }
