@@ -14696,7 +14696,7 @@
       "name": "라곰 아쿠알렌 세럼",
       "volume": "50ml",
       "officialUrl": "https://lagom.kr/product/detail.html?product_no=154",
-      "attemptedAt": "2026-12-26T00:11:26.722Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -15961,15 +15961,121 @@
       "status": "exact_volume_needs_review"
     },
     "lookup:mediheal:1014": {
-      "status": "full_formula_or_identity_unconfirmed",
-      "failureReason": "ingredient_text_rejected_by_parser",
-      "retryAction": "inspect_full_ingredient_text",
-      "declarationState": "unparseable",
+      "status": "formula_analysis_ready_for_review",
+      "ingredients": [
+        "정제수",
+        "프로판다이올",
+        "다이프로필렌글라이콜",
+        "나이아신아마이드",
+        "글리세린",
+        "1,2-헥산다이올",
+        "시어버터",
+        "판테놀",
+        "하이드롤라이즈드해면",
+        "다이글리세린",
+        "하이드록시아세토페논",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "글리세릴글루코사이드",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "알지닌",
+        "폴리글리세릴-10라우레이트",
+        "하이드로제네이티드레시틴",
+        "폴리글리세릴-10스테아레이트",
+        "부틸렌글라이콜",
+        "아데노신",
+        "잔탄검",
+        "마데카소사이드(205 ppm)",
+        "트라이소듐에틸렌다이아민다이석시네이트",
+        "서양배추출물",
+        "연필향나무오일",
+        "다마스크장미꽃수",
+        "글루코오스",
+        "오리스뿌리추출물",
+        "호호바씨오일",
+        "멜론추출물",
+        "광곽향오일",
+        "병풀추출물",
+        "서양송악잎/줄기추출물",
+        "무화과추출물",
+        "향부자추출물",
+        "불가리스쑥오일",
+        "로즈마리잎오일",
+        "세라마이드엔피",
+        "감나무잎추출물",
+        "에틸헥실글리세린",
+        "포도추출물",
+        "잇꽃꽃추출물",
+        "커피콩추출물",
+        "호장근뿌리추출물",
+        "녹차추출물",
+        "밤껍질추출물",
+        "초피나무열매추출물",
+        "시트릭애씨드"
+      ],
+      "hash": "3096cc6bdfc2172c1e4c66236b408b2ffb1359802829fd2f7d8eefce97074f0f",
+      "declarationState": "single",
+      "observedIngredientHash": "3096cc6bdfc2172c1e4c66236b408b2ffb1359802829fd2f7d8eefce97074f0f",
+      "ingredientSignals": [
+        {
+          "ingredient": "나이아신아마이드",
+          "concerns": [
+            "피지",
+            "모공",
+            "칙칙함"
+          ],
+          "possibleFit": "번들거림이 신경 쓰이거나 피부톤과 결을 함께 정리하고 싶은 편",
+          "caution": "민감 피부는 고함량 제품에서 자극을 느낄 수 있어 처음엔 순한 제품부터 보는 게 좋음"
+        },
+        {
+          "ingredient": "판테놀",
+          "concerns": [
+            "민감",
+            "건조",
+            "진정"
+          ],
+          "possibleFit": "피부가 쉽게 붉어지거나 예민하고 건조함도 함께 느끼는 편",
+          "caution": "강한 트러블 개선 성분은 아니라서 주된 목적이 피지 관리면 다른 성분과 함께 보는 게 좋음"
+        },
+        {
+          "ingredient": "세라마이드엔피",
+          "concerns": [
+            "건조",
+            "민감",
+            "장벽"
+          ],
+          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
+          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
+        }
+      ],
+      "productFitReview": {
+        "texture": {
+          "status": "unconfirmed",
+          "description": null
+        },
+        "hydration": {
+          "humectants": [
+            "글리세린",
+            "판테놀",
+            "부틸렌글라이콜"
+          ],
+          "emollients": [],
+          "perceivedLevel": "unconfirmed"
+        },
+        "irritation": {
+          "markers": [],
+          "sensitiveSkinFit": "unconfirmed"
+        },
+        "activeIngredients": {
+          "concentrations": [],
+          "concentrationStatus": "unconfirmed"
+        }
+      },
       "name": "메디힐 마데카소사이드 모공 리페어 세럼",
       "volume": "40ml",
       "officialUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%AA%A8%EA%B3%B5-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-40ml/1014/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
+      "lastFormulaHash": "3096cc6bdfc2172c1e4c66236b408b2ffb1359802829fd2f7d8eefce97074f0f",
       "formulaChanged": false
     },
     "lookup:mediheal:1157": {
@@ -18364,12 +18470,12 @@
       "name": "메디필 미백 케어 멜라 플러스 톡스 앰플",
       "volume": "35ml",
       "officialUrl": "https://www.medipeel.co.kr/product/%EB%AF%B8%EB%B0%B1-%EC%BC%80%EC%96%B4-%EB%A9%9C%EB%9D%BC-%ED%94%8C%EB%9F%AC%EC%8A%A4-%ED%86%A1%EC%8A%A4-%EC%95%B0%ED%94%8C-35ml/2374/",
-      "attemptedAt": "2026-12-23T11:45:22.141Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-23T11:45:22.141Z"
+      "lastAttemptAt": "2026-12-26T06:05:12.312Z"
     },
     "lookup:medipeel:2375": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -25762,7 +25868,7 @@
       "name": "피지오겔 대용량 DMT 페이셜 크림 (고보습/수분 장벽강화)",
       "volume": "180ml",
       "officialUrl": "https://www.physiogel.co.kr/product/detail.html?product_no=1649",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -26862,11 +26968,11 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2026-12-25T22:58:29.409Z",
+      "unresolvedSince": "2026-12-26T06:05:12.312Z",
       "name": "리얼베리어 시카 그린 톤업 선크림",
       "volume": "50ml",
       "officialUrl": "https://myrealbarrier.co.kr/product/detail.html?product_no=134",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -27849,7 +27955,7 @@
       "name": "라운드랩 포 맨 소나무 진정 시카 토너",
       "volume": "200ml",
       "officialUrl": "https://roundlab.co.kr/product/%ED%8F%AC-%EB%A7%A8-%EC%86%8C%EB%82%98%EB%AC%B4-%EC%A7%84%EC%A0%95-%EC%8B%9C%EC%B9%B4-%ED%86%A0%EB%84%88-200ml/235/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -39521,7 +39627,7 @@
       "name": "아이레시피 시카 PDRN 흔적 클리어 크림",
       "volume": "50g",
       "officialUrl": "https://www.irecipe.com/product/detail.html?product_no=285",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -43706,7 +43812,7 @@
       "name": "아브카 에이지가드 잡티 앤 기미 케어 크림",
       "volume": "50ml",
       "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EC%97%90%EC%9D%B4%EC%A7%80%EA%B0%80%EB%93%9C-%EC%9E%A1%ED%8B%B0-%EC%95%A4-%EA%B8%B0%EB%AF%B8-%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/240/",
-      "attemptedAt": "2026-12-23T14:45:42.768Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "f460d31e1a366e8af32afb1dea8f4b835ff633a10abfd748feedc3937f44ea85",
       "formulaChanged": false
@@ -47282,7 +47388,7 @@
       "name": "원씽 시카 B5 토너",
       "volume": "210ml",
       "officialUrl": "https://www.onething.kr/product/%EC%8B%9C%EC%B9%B4-b5-%ED%86%A0%EB%84%88-210ml/345/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50594,7 +50700,7 @@
       "name": "빌리프 uv프로텍터 멀티 선스크린 플러스",
       "volume": "50ml",
       "officialUrl": "https://belifmall.com/product/%EB%B9%8C%EB%A6%AC%ED%94%84-uv%ED%94%84%EB%A1%9C%ED%85%8D%ED%84%B0-%EB%A9%80%ED%8B%B0-%EC%84%A0%EC%8A%A4%ED%81%AC%EB%A6%B0-%ED%94%8C%EB%9F%AC%EC%8A%A4-50ml/39/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T06:05:12.312Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -92564,7 +92670,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:medipeel:2374",
       "lookup:medipeel:2375",
       "lookup:medipeel:2391",
       "lookup:mixsoon:944",
@@ -92587,10 +92692,8 @@
       "lookup:vt:1979",
       "lookup:vt:2018",
       "lookup:vt:2019",
-      "lookup:belif:39",
       "lookup:belif:394",
       "lookup:belif:463",
-      "lookup:irecipe:285",
       "lookup:irecipe:287",
       "lookup:irecipe:299",
       "lookup:irecipe:393",
@@ -92598,9 +92701,7 @@
       "lookup:irecipe:84",
       "lookup:irecipe:88",
       "lookup:irecipe:89",
-      "lookup:mediheal:1014",
       "lookup:mediheal:1856",
-      "lookup:onething:345",
       "lookup:onething:438",
       "lookup:onething:486",
       "lookup:onething:494",
@@ -92609,14 +92710,11 @@
       "lookup:onething:533",
       "lookup:onething:543",
       "lookup:pevonia:721",
-      "lookup:physiogel:1649",
       "lookup:physiogel:1961",
       "lookup:physiogel:2007",
       "lookup:physiogel:2361",
       "lookup:physiogel:2362",
       "lookup:physiogel:2711",
-      "lookup:realbarrier:134",
-      "lookup:roundlab:235",
       "lookup:roundlab:236",
       "lookup:roundlab:237",
       "lookup:roundlab:24",
@@ -92671,7 +92769,6 @@
       "lookup:graymelin:443",
       "lookup:graymelin:492",
       "lookup:graymelin:498",
-      "lookup:lagom:154",
       "lookup:lagom:184",
       "lookup:lagom:219",
       "lookup:lagom:33",
@@ -92693,7 +92790,6 @@
       "lookup:realbarrier:215",
       "lookup:realbarrier:233",
       "listed:9222de996d32911c03b0a111",
-      "lookup:avca:240",
       "lookup:avca:243",
       "lookup:avca:244",
       "lookup:avca:245",
