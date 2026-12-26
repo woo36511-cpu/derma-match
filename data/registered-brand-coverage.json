@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T08:07:03.000Z",
+  "updatedAt": "2026-12-26T08:10:25.000Z",
   "baseCommit": "eec2c004b1338ed2ece6810b8fcc73bcab04bce9",
   "queue": [
     {
@@ -97173,9 +97173,9 @@
     "brandSearchEvidenceHandoffHerstellerHera": {
       "checkedAt": "2026-12-26T08:07:03.000Z",
       "searchPr": 1274,
-      "head": "4f9e62847383f1f99b774dc2855e29a3d917bbbf",
+      "head": "7393befb3db868d88e572c470f42ff4df2da7b97",
       "status": "open_ci_pending",
-      "workflowRunId": 51919481861,
+      "workflowRunId": 51919920784,
       "items": [
         {
           "id": "listed:bfdc7d137234f6e054adabb0",
@@ -97354,7 +97354,12 @@
           "photoStatus": "pending_independent_photo_review"
         }
       ],
-      "formulaReviewAfterMainSearchRegistration": true
+      "formulaReviewAfterMainSearchRegistration": true,
+      "supersededHead": "4f9e62847383f1f99b774dc2855e29a3d917bbbf",
+      "categoryCorrections": [
+        "lookup:hera:136",
+        "lookup:hera:197"
+      ]
     }
   },
   "queueExclusions": {
@@ -97408,9 +97413,10 @@
       },
       {
         "pr": 1274,
-        "head": "4f9e62847383f1f99b774dc2855e29a3d917bbbf",
+        "head": "7393befb3db868d88e572c470f42ff4df2da7b97",
         "status": "open_ci_pending",
-        "workflowRunId": 51919481861
+        "workflowRunId": 51919920784,
+        "categoryCorrections": 2
       }
     ],
     "production": {
@@ -102405,7 +102411,7 @@
       "mainValidationRunId": 50813520737
     },
     "heraEmulsionCategory": {
-      "status": "classification_review_pending",
+      "status": "fix_pr_open_ci_pending",
       "observedAt": "2026-12-26T08:07:03.000Z",
       "baseCommit": "eec2c004b1338ed2ece6810b8fcc73bcab04bce9",
       "items": [
@@ -102432,7 +102438,15 @@
           "keepSavedLookup": true
         }
       ],
-      "nextAction": "기존 활성 전성분 및 추천 자격/루틴 복원에 미치는 영향을 확인 후 별도 PR로 카테고리 수정. 지금은 기존 ID 보존."
+      "nextAction": "정확한 최신 head 전체 CI 및 기존 ID 복원 테스트 성공, main 게시 충돌 가드 이후 병합. 운영 화면은 다음 허용 배포 이후 별도 확인.",
+      "pr": 1274,
+      "head": "7393befb3db868d88e572c470f42ff4df2da7b97",
+      "workflowRunId": 51919920784,
+      "correctedIds": [
+        "lookup:hera:136",
+        "lookup:hera:197"
+      ],
+      "approvalAndFormulaRecords": "최신 main의 전성분/추천 원장 5개 파일에서 두 ID 활성 기록 없음 확인"
     }
   },
   "followUpBrandKeys": [
