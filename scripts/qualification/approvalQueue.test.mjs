@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {approvalRegistryBlockers,buildPriorityQueue} from './approvalQueue.mjs';
+import {changedRegistryRows,changedIdentityRows,isolateApprovalCandidates} from './approvalIsolation.mjs';
 test('guard uses actual registry changes, not branch names',()=>{
  assert.deepEqual(approvalRegistryBlockers([
   {number:1,headRefName:'automation/qualification-research',files:[{path:'scripts/qualification/research.json'}]},
@@ -31,4 +32,26 @@ test('known policy blockers are retained in a separate queue and cannot consume 
  const [g]=buildPriorityQueue({needsEvidence:[a,b],blocked:[],added:[]},formulas,1,{[a.lookupId]:'ingredient_caution'});
  assert.equal(g.pending,2);assert.equal(g.actionable,1);assert.equal(g.deferredCount,1);assert.equal(g.reviewOnly,0);
  assert.equal(g.deferred[0].lookupId,a.lookupId);assert.equal(g.next[0].lookupId,b.lookupId);
+});
+
+
+test('independent approval ledgers isolate only overlapping identities while serializing shared files',()=>{
+ const strict='src/data/catalogRecommendationApprovals.json',basic='src/data/basicCareRecommendationApprovals.json';
+ const make=(lookupId,name,ingredients,formulaHash)=>({lookupId,name,ingredients,formulaHash});
+ const a=make('listed:a','Candidate A',['water','glycerin'],'ha'),b=make('listed:b','Candidate B',['water','panthenol'],'hb'),c=make('listed:c','Candidate C',['water','betaine'],'hc'),d=make('listed:d','Candidate D',['water','urea'],'hd');
+ const formulas=Object.fromEntries([a,b,c,d].map(x=>[x.lookupId,x]));
+ const prs=[{number:243,files:[{path:strict}]},{number:999,files:[{path:'research.json'}]}];
+ const unrelated={row:{lookupId:'lookup:nomadia:12',name:'Old cleanser',fullIngredients:['water','soap']}};
+ const args={target:'basic',added:[a,b,c,d],formulas,readOpposite:()=>[unrelated]};
+ assert.deepEqual(isolateApprovalCandidates(prs,args),{blockers:[],eligible:[a,b,c,d],excluded:[]});
+ const overlap=[{row:{lookupId:'listed:a',name:'Alias A'}},{row:{lookupId:'lookup:alias:b',name:'Other B',formulaHash:'hb'}},{row:{lookupId:'lookup:alias:c',name:'Other C',fullIngredients:['water','betaine']}}];
+ assert.deepEqual(isolateApprovalCandidates(prs,{...args,readOpposite:()=>overlap}),{blockers:[],eligible:[d],excluded:[{lookupId:'listed:a',prs:[243]},{lookupId:'listed:b',prs:[243]},{lookupId:'listed:c',prs:[243]}]});
+ assert.deepEqual(isolateApprovalCandidates([...prs,{number:1202,files:[{path:basic}]}],args),{blockers:[1202],eligible:[],excluded:[]});
+ assert.throws(()=>isolateApprovalCandidates([{number:1,files:null}],args));
+ assert.throws(()=>isolateApprovalCandidates(prs,{...args,readOpposite:()=>null}));
+ assert.throws(()=>isolateApprovalCandidates(prs,{...args,readOpposite:()=>[{row:{lookupId:'unknown'}}]}));
+ const old=[{lookupId:'old',name:'Original',fullIngredients:['a']}],next=[{lookupId:'old',name:'Changed',fullIngredients:['b']},{lookupId:'new',name:'New',fullIngredients:['c']}];
+ assert.deepEqual(changedRegistryRows(old,next).map(x=>[x.side,x.row.lookupId]),[['before','old'],['after','old'],['after','new']]);
+ assert.deepEqual(changedIdentityRows({'lookup:x':{ingredients:['a']}},{'lookup:x':{ingredients:['b']}}).map(x=>[x.side,x.row.lookupId]),[['before','lookup:x'],['after','lookup:x']]);
+ assert.throws(()=>changedRegistryRows([{lookupId:'dup'},{lookupId:'dup'}],[]));
 });

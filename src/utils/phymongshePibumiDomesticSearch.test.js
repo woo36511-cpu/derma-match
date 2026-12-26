@@ -163,6 +163,10 @@ const listings = [
   }
 ];
 
+const reviewed = new Map([["listed:477cf58d2ccb29bbbe7ccf0e",31],["listed:b27c2cb1153503caf8be7048",46],["listed:3e0917474de60fe72ab46812",46],["listed:e5194f8ade0337eaa5c163dd",27]]);
+const verifiedListings = listings.filter(listing => reviewed.has(listing.id));
+const unverifiedListings = listings.filter(listing => !reviewed.has(listing.id));
+
 test.each(listings)("finds and restores domestic search listing $name", listing => {
   const product = getRoutineLookupProduct(listing.id);
   const query = [listing.name, listing.volume].filter(Boolean).join(" ");
@@ -171,8 +175,6 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(formulas[product.id]).toBeUndefined();
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });
 
@@ -183,4 +185,17 @@ test("preserves existing domestic variant and retailer identities", () => {
   expect(getRoutineLookupProduct("listed:052b4406dea89493b0222e09")).toBeTruthy();
   expect(getRoutineLookupProduct("listed:93d75bbf7da65843c1fb0cd6")).toBeTruthy();
   expect(getRoutineLookupProduct("listed:226bde36d590c8246d04925b")).toBeTruthy();
+});
+
+test.each(verifiedListings)("keeps exact reviewed domestic formula $name", listing => {
+  const product = getRoutineLookupProduct(listing.id);
+  const formula = formulas[listing.id];
+  expect(formula.ingredients).toHaveLength(reviewed.get(listing.id));
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toEqual(formula);
+  expect(readOfficialFormula(null, {...product, volume:"999ml"}, Date.parse(formula.checkedAt))).toBeNull();
+});
+
+test.each(unverifiedListings)("keeps unreviewed domestic formula unavailable $name", listing => {
+  expect(formulas[listing.id]).toBeUndefined();
+  expect(readOfficialFormula(null, getRoutineLookupProduct(listing.id))).toBeNull();
 });

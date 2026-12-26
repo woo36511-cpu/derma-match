@@ -542,6 +542,9 @@ export function analyzeOfficialFormula(html, product) {
         compact([...declarations[0][1]][0]) === compact(expected.join(","))) {
       fields = new Map(standardFields);
       fields.set(declarations[0][0], new Set([expected.join(", ")]));
+    } else {
+      // A more permissive delimiter parser must not bypass this SKU-specific exact declaration guard.
+      return { ...unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "reverify_current_label"), ...standardEvidence };
     }
   }
   // This Korean Anua SKU uses a div disclosure. Its domestic retailer disclosure confirms the ingredient spelling.
