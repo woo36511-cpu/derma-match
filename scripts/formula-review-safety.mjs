@@ -8,7 +8,7 @@ export function declarationEvidence(fields) {
   if (values.size > 1) return { declarationState: "conflicting" };
   if (!values.size || ![...values][0]) return { declarationState: "absent" };
   const raw = [...values][0];
-  const parts = raw.split(/,(?!\d)(?![^()]*\))/u).map(s => s.normalize("NFKC").replace(/\s+/gu, " ").trim());
+  const parts = raw.split(/(?:(?<!\d),|,(?!\d))(?![^()]*\))/u).map(s => s.normalize("NFKC").replace(/\s+/gu, " ").trim());
   if (/주요성분|일부성분|상세페이지|별도표기|리뉴얼|및기타/u.test(raw.replace(/\s/gu, "")) ||
       parts.length < 5 || parts.length > 135 ||
       !parts.every(s => /^[\p{L}\p{N}()·+/.% -]{2,90}$/u.test(s.replace(/(?<=\d),(?=\d)/gu, ""))))
