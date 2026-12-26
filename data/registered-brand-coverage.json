@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T14:51:40.978Z",
-  "baseCommit": "49662b08cb1edc49b092f63deb48650cc77f0670",
+  "updatedAt": "2026-12-26T15:43:30.000Z",
+  "baseCommit": "59118c0929e71cd96d233e563adcdee425077ab5",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "dhc",
+  "nextBrandKey": "ootd",
   "counts": {
     "queue": 475,
-    "brandsChecked": 464,
+    "brandsChecked": 467,
     "brandsFullyCovered": 37,
-    "newCandidates": 723,
-    "pendingPublication": 430
+    "newCandidates": 731,
+    "pendingPublication": 438
   },
   "brands": {
     "스콧해미쉬": {
@@ -94262,10 +94262,12 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T14:50:41.528Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main_pending_production",
           "searchPr": 1288,
           "photoStatus": "pending_independent_photo_review",
-          "representativeImageSourceUrl": "https://www.ahc.co.kr/shop/product/productView?prdIdx=4926&prdCategory=0039&skinCategory=0082"
+          "representativeImageSourceUrl": "https://www.ahc.co.kr/shop/product/productView?prdIdx=4926&prdCategory=0039&skinCategory=0082",
+          "mergeCommit": "59118c0929e71cd96d233e563adcdee425077ab5",
+          "validateRunId": 51963701486
         },
         {
           "id": "listed:c5ace6f97e8dbebcc5eac3ba",
@@ -94282,10 +94284,12 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T14:50:41.528Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main_pending_production",
           "searchPr": 1288,
           "photoStatus": "pending_independent_photo_review",
-          "representativeImageSourceUrl": "https://www.ahc.co.kr/shop/product/productView?prdIdx=5923&prdCategory=0035&skinCategory=0081"
+          "representativeImageSourceUrl": "https://www.ahc.co.kr/shop/product/productView?prdIdx=5923&prdCategory=0035&skinCategory=0081",
+          "mergeCommit": "59118c0929e71cd96d233e563adcdee425077ab5",
+          "validateRunId": 51963701486
         }
       ]
     },
@@ -94335,11 +94339,13 @@
           "sourceType": "domestic_retailer_brand_shop",
           "checkedAt": "2026-12-26T14:50:41.528Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main_pending_production",
           "searchPr": 1288,
           "photoStatus": "pending_independent_photo_review",
           "representativeImageSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000246717",
-          "representativeImageCandidateUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0024/A00000024671701ko.jpg?l=ko"
+          "representativeImageCandidateUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0024/A00000024671701ko.jpg?l=ko",
+          "mergeCommit": "59118c0929e71cd96d233e563adcdee425077ab5",
+          "validateRunId": 51963701486
         }
       ]
     },
@@ -94374,13 +94380,391 @@
         "독립 국내 공식몰·공개 사이트맵 및 기존 목 전용 검색 ID의 정확한 범위 확인 필요."
       ],
       "candidates": []
+    },
+    "dhc": {
+      "brand": "DHC",
+      "aliases": [
+        "디에이치씨",
+        "DHC"
+      ],
+      "exampleLookupId": "lookup:dhc:deep-cleansing-oil",
+      "status": "partial",
+      "checkedAt": "2026-12-26T15:43:30.000Z",
+      "categories": {
+        "cleanser": "기존 미국 공식 Deep Cleansing Oil / Mild Foaming Face Wash 확인; 국내 동일판 여부 미확인.",
+        "toner": "기존 미국 공식 Mild Lotion 확인; 국내 동일판 여부 미확인.",
+        "serum": "국내 정규 본품 직접 확인 못함.",
+        "moisturizer": "미국 공식 Extra Nighttime Moisture 확인; 국내 동일판 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20210902095400030",
+          "scope": "2021 국내 공식 사업 종료 보도",
+          "pagesChecked": [],
+          "lastPage": null,
+          "listed": null,
+          "status": "historical_context"
+        },
+        {
+          "url": "https://www.japankorea.net/shop/item.php?device=pc&it_id=1688976382",
+          "scope": "독립 구매대행 상세; 일본 구매 상품",
+          "pagesChecked": [],
+          "lastPage": null,
+          "listed": 1,
+          "status": "individual_detail_cross_border_only"
+        }
+      ],
+      "unconfirmed": [
+        "독립 국내 공식 수입/현행 국내 유통 전수 확인 불가. 일본 해외직구 및 미국 공식 페이지는 국내 동일 버전 근거 아님.",
+        "기존 조회 4개 ID 유지; 국내 판형 및 단종은 별도 확인 대기. 사업 종료만으로 모든 품목 단종 판단하지 않음."
+      ],
+      "candidates": []
+    },
+    "lbb": {
+      "brand": "LBB",
+      "aliases": [
+        "엘비비",
+        "LBB Korea"
+      ],
+      "exampleLookupId": "listed:92d134415301268621b38423",
+      "status": "partial",
+      "checkedAt": "2026-12-26T15:43:30.000Z",
+      "categories": {
+        "cleanser": "스킨케어 전체 공식 목록, 폼 100ml 기존 ID 유지.",
+        "toner": "피부장벽 토너 100ml, 미스트 앰플 60ml 기등록.",
+        "serum": "기미 에센스 50/150ml 및 리프팅 세럼 30ml 기존 ID 유지.",
+        "moisturizer": "기미 크림 100ml, 캡슐 50ml, 고보습 50ml 기존; 올인원 로션 50ml SKU 552 신규."
+      },
+      "sources": [
+        {
+          "url": "https://www.lbbkorea.com/category/skin-care/251/",
+          "scope": "공식 Skin Care",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 12,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lbbkorea.com/category/all/226/",
+          "scope": "공식 전체상품 페이지 1~3",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3,
+          "listed": 33,
+          "status": "last_page_checked"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 및 독립 판매처 브랜드관 전수 미확인; 증정/세트/아이크림 제외."
+      ],
+      "candidates": [
+        {
+          "id": "listed:eddcb7a794f12b086034b6e6",
+          "name": "LBB 탄력 진정 100시간 보습 올인원 로션",
+          "brand": "LBB",
+          "brandAlias": "엘비비",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "552",
+          "listingUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "officialDetailUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://cafe24img.poxo.com/societe/web/product/small/202612/541f375bfde8c9e166712279ad084303.jpg",
+          "representativeImageSourceUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "국내 배송 공식 본품 50ml, 품절 표기. 대표 사진 병 라벨 확인; 권리/최종 게시 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ]
+    },
+    "ndp": {
+      "brand": "NDP",
+      "aliases": [
+        "엔디피",
+        "Natural Derma Project"
+      ],
+      "exampleLookupId": "listed:4215ff87d6f0093673d0cebf",
+      "status": "partial",
+      "checkedAt": "2026-12-26T15:43:30.000Z",
+      "categories": {
+        "cleanser": "공식 젤 클렌저 200ml, 스크럽 폼 클렌저 120ml 신규; 클렌징밤 제외.",
+        "toner": "공식 토너 에센스 140ml·얼굴 수분 미스트 100ml 신규.",
+        "serum": "정규 석류 미백 앰플 10ml 신규. 기존 HA 세럼·베베바이옴 세럼 ID 유지.",
+        "moisturizer": "그린 케이퍼 80ml·베베바이옴 유스 크림 50ml 신규. 기존 B9 및 플라센타 50ml 유지."
+      },
+      "sources": [
+        {
+          "url": "https://ndpskin.com/category/%EC%A0%84%EC%A0%9C%ED%92%88/48/",
+          "scope": "공식 전제품",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": null,
+          "status": "partial_more_1_of_4"
+        },
+        {
+          "url": "https://ndpskin.com/category/%ED%86%A0%EB%84%88%EC%97%90%EC%84%BC%EC%8A%A4/410/",
+          "scope": "토너/에센스",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 4,
+          "status": "visible_category_checked"
+        },
+        {
+          "url": "https://ndpskin.com/category/%ED%81%AC%EB%A6%BC/412/",
+          "scope": "크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 7,
+          "status": "visible_category_checked"
+        },
+        {
+          "url": "https://ndpskin.com/category/%EC%95%B0%ED%94%8C%EC%84%B8%EB%9F%BC/413/",
+          "scope": "앰플/세럼",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 7,
+          "status": "visible_category_checked"
+        },
+        {
+          "url": "https://ndpskin.com/category/%ED%81%B4%EB%A0%8C%EC%A0%80/415/",
+          "scope": "클렌저",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "listed": 7,
+          "status": "visible_category_checked"
+        },
+        {
+          "url": "https://m.ndpskin.com/UBI/page/brand.html",
+          "scope": "공식 브랜드 및 제품 루틴",
+          "pagesChecked": [],
+          "lastPage": null,
+          "listed": null,
+          "status": "checked"
+        }
+      ],
+      "unconfirmed": [
+        "전제품 More 1/4 후 2~4 페이지 공개 조회 미확인; 각 4개 카테고리 보이는 목록과 직접 고시 확인, 사이트맵·독립 국내 판매처 전수 미확인.",
+        "SKU 798 베베바이옴 세럼 30ml 기존 20ml listed:4215ff87d6f0093673d0cebf, SKU 790 시카 플라센타 120ml 기존 50ml listed:0bdc31b93c8dd5863ac95fb7. 용량 옵션·동일성 검토 (신규 고유 제품 미집계), SKU 801 국소 스팟 크림 범위 검토."
+      ],
+      "candidates": [
+        {
+          "id": "listed:58f6682e4c60cc0bc9d56448",
+          "name": "NDP 엔디피 그린 케이퍼 토너 에센스",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "toner",
+          "volume": "140ml",
+          "sourceProductId": "786",
+          "listingUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/f38f96dc71502e24e0227d27e1114502.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:b756ca5b08e182a06d538eda",
+          "name": "NDP 엔디피 초저분자 히알루로닉 수분 미스트",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "793",
+          "listingUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/9cdefda8fc23efb2f34ec6403bf86b30.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:1553f4eb0c934e0d872fbc44",
+          "name": "NDP 엔디피 모링가 햄프 약산성 젤 클렌저",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "805",
+          "listingUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/5f97620431b5df1cc9d95eefcd2b9618.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:45437bacc63126d0212f9d0c",
+          "name": "NDP 엔디피 피토뮤신 쌀 스크럽 폼 클렌저",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "809",
+          "listingUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/0f853bbb22a64a05cab09c8881181019.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:4083bd3f7918ee57bc0dd5ee",
+          "name": "NDP 엔디피 그린 케이퍼 딥 하이드레이션 크림",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceProductId": "785",
+          "listingUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/a2ad8daefdadc2d9270d6cefd79754c8.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:f97f8b4987b3af09aa3d5768",
+          "name": "NDP 엔디피 베베바이옴 유스 액티베이팅 크림",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "799",
+          "listingUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/d685c85511b19244f0ed752d3c0d892e.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:4e8bcb6363f1e7805346c63e",
+          "name": "NDP 엔디피 석류 비타민씨 미백 앰플",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "serum",
+          "volume": "10ml",
+          "sourceProductId": "795",
+          "listingUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/2a66ffb53aafbbc84ec4d29ee5e27417.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ],
+      "optionIdentityPending": [
+        {
+          "sourceUrl": "https://ndpskin.com/product/%EC%9E%AC%EA%B5%AC%EB%A7%A4-1%EC%9C%84-%EB%8C%80%EC%9A%A9%EB%9F%89-%EC%8B%9C%EC%B9%B4-%EB%B0%94%EC%9D%B4%EC%98%A4-%ED%94%8C%EB%9D%BC%EC%84%BC%ED%83%80-%ED%81%AC%EB%A6%BC-120ml-%EB%8C%80%EC%9A%A9%EB%9F%89/790/category/412/display/1/",
+          "sourceProductId": "790",
+          "status": "identity_or_scope_pending",
+          "checkedAt": "2026-12-26T15:43:30.000Z"
+        },
+        {
+          "sourceUrl": "https://ndpskin.com/product/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EA%B8%B4%EA%B8%89-%EC%8B%9C%EC%B9%B4-%EC%97%91%EC%86%8C%EC%A2%80-%EC%8A%A4%ED%8C%9F-%ED%81%AC%EB%A6%BC/801/category/412/display/1/",
+          "sourceProductId": "801",
+          "status": "identity_or_scope_pending",
+          "checkedAt": "2026-12-26T15:43:30.000Z"
+        },
+        {
+          "sourceUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%EC%84%B8%EB%9F%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%EC%84%B8%EB%9F%BC-30ml/798/category/413/display/1/",
+          "sourceProductId": "798",
+          "status": "identity_or_scope_pending",
+          "checkedAt": "2026-12-26T15:43:30.000Z"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-26T13:47:41.227Z",
+    "checkedAt": "2026-12-26T15:43:30.000Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-26T13:47:41.227Z",
-      "latestObservedMain": "3c04334c0ab1c02cc8fbd45c2f190130cf2267aa",
+      "checkedAt": "2026-12-26T15:43:30.000Z",
+      "latestObservedMain": "59118c0929e71cd96d233e563adcdee425077ab5",
       "productionCommit": "4d76ff70a974ace51f5766255ad7485d2d569c82",
       "aliasDeploymentId": "dpl_7Tk9GiaZEbbsZthh1DgiGnPDStpq",
       "readyState": "READY",
@@ -94395,16 +94779,23 @@
       "status": "waiting_minimum_six_hour_request_interval",
       "requestCreated": false,
       "mainCandidate": {
-        "sha": "3c04334c0ab1c02cc8fbd45c2f190130cf2267aa",
-        "validateRunId": 51949059263,
+        "sha": "49662b08cb1edc49b092f63deb48650cc77f0670",
+        "validateRunId": 51963370654,
         "conclusion": "success",
         "productionAncestor": true,
-        "comparisonAheadBy": 2
+        "comparisonAheadBy": 10
       },
       "pendingSearchPrs": [
-        1282
+        1282,
+        1286,
+        1288
       ],
-      "reason": "직전 21:43:05 KST 요청 이후 최소 6시간 미충족. 12/27 03:43:05 KST부터 새 이력·구간·최신 CI 확인."
+      "reason": "직전 운영 요청 12/26 21:43:05 KST 후 최소 6시간 미경과. 12/27 03:43:05 KST 이후 alias·최신 main CI 및 구간 재확인.",
+      "latestMainPendingValidation": {
+        "sha": "59118c0929e71cd96d233e563adcdee425077ab5",
+        "runId": 51969369506,
+        "status": "in_progress_at_check"
+      }
     },
     "latestBrandCycleDeployment": {
       "checkedAt": "2026-12-21T18:53:19.000Z",
@@ -95024,7 +95415,7 @@
     },
     "previousConnectorRetryAfter": "2026-12-05T18:45:15.736Z",
     "nextSixHourIntervalEligibleAt": "2026-12-21T18:43:39.413Z",
-    "newProductionRequested": true,
+    "newProductionRequested": false,
     "productionFormula": 0,
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": "e8271579d70b3aadb54c2cee35926028fada29c2",
@@ -95054,7 +95445,7 @@
     ],
     "latestFailedProductionRequest": null,
     "lastProductionRequestCheckAt": "2026-12-22T16:41:20.305Z",
-    "productionSearchVerifiedThisRun": 3,
+    "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
@@ -95292,21 +95683,15 @@
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
       {
-        "pr": 1260,
-        "head": "bdefc9f92ad89a9c3b33d12abe67018ad8ed41e4",
-        "mergeCommit": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+        "pr": 1288,
+        "head": "9a0ed5063cc531c8937429f6732e1c3fb0967690",
+        "mergeCommit": "59118c0929e71cd96d233e563adcdee425077ab5",
         "lookupIds": [
-          "listed:834df212a67bd1e0a4ffd158",
-          "listed:4b36b2ea3d25d6dba6970b8e",
-          "listed:5dae4788b9c9a52c3785fe2e",
-          "listed:ef33987064bfd47b842818c6",
-          "listed:0084c87285a7a380fd72fb5e",
-          "listed:558132190a04c7b032f4fa68",
-          "listed:f231bf4f255b915ae5a7c480",
-          "listed:1255692bbcd24a6ea198beb0",
-          "listed:a71cb2a694f23f73a1bbc5ca"
+          "listed:b9c66304daf49ad03777e7c5",
+          "listed:c5ace6f97e8dbebcc5eac3ba",
+          "listed:dd6ac0c8c6862a0e8cefe979"
         ],
-        "workflowRunId": 51873470899,
+        "workflowRunId": 51963701486,
         "status": "merged_main_pending_production"
       }
     ],
@@ -95333,7 +95718,7 @@
         ]
       }
     ],
-    "mainSearchRegisteredThisRun": 0,
+    "mainSearchRegisteredThisRun": 3,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -97115,7 +97500,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "49662b08cb1edc49b092f63deb48650cc77f0670",
+    "latestObservedMain": "59118c0929e71cd96d233e563adcdee425077ab5",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -99780,6 +100165,206 @@
           "photoObservation": "공식 스킨 카테고리 얼굴 보습 로션, 포장 150ml."
         }
       ]
+    },
+    "brandSearchEvidenceHandoffLbbNdp": {
+      "checkedAt": "2026-12-26T15:43:30.000Z",
+      "searchPr": 1289,
+      "head": "c92ecde8611ba4aeebb1747ceab3e439a7aa6a16",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "id": "listed:eddcb7a794f12b086034b6e6",
+          "name": "LBB 탄력 진정 100시간 보습 올인원 로션",
+          "brand": "LBB",
+          "brandAlias": "엘비비",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "552",
+          "listingUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "officialDetailUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://cafe24img.poxo.com/societe/web/product/small/202612/541f375bfde8c9e166712279ad084303.jpg",
+          "representativeImageSourceUrl": "https://www.lbbkorea.com/product/lbb-%ED%83%84%EB%A0%A5-%EC%A7%84%EC%A0%95-100%EC%8B%9C%EA%B0%84-%EB%B3%B4%EC%8A%B5-%EC%98%AC%EC%9D%B8%EC%9B%90-%EB%A1%9C%EC%85%98-50ml/552/category/251/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "국내 배송 공식 본품 50ml, 품절 표기. 대표 사진 병 라벨 확인; 권리/최종 게시 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:58f6682e4c60cc0bc9d56448",
+          "name": "NDP 엔디피 그린 케이퍼 토너 에센스",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "toner",
+          "volume": "140ml",
+          "sourceProductId": "786",
+          "listingUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/f38f96dc71502e24e0227d27e1114502.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EC%B2%AB%EB%8B%A8%EA%B3%84-%EB%A7%8C%EB%8A%A5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%ED%86%A0%EB%84%88-%EC%97%90%EC%84%BC%EC%8A%A4/786/category/410/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:b756ca5b08e182a06d538eda",
+          "name": "NDP 엔디피 초저분자 히알루로닉 수분 미스트",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "793",
+          "listingUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/9cdefda8fc23efb2f34ec6403bf86b30.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EA%B8%89%EC%86%8D%EC%88%98%EB%B6%84%EC%B6%A9%EC%A0%84-%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%88%98%EB%B6%84-%EB%AF%B8%EC%8A%A4%ED%8A%B8/793/category/410/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:1553f4eb0c934e0d872fbc44",
+          "name": "NDP 엔디피 모링가 햄프 약산성 젤 클렌저",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "805",
+          "listingUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/5f97620431b5df1cc9d95eefcd2b9618.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%A7%84%EC%A0%95-%EB%AA%A8%EB%A7%81%EA%B0%80-%ED%96%84%ED%94%84-%EC%95%BD%EC%82%B0%EC%84%B1-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/805/category/415/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:45437bacc63126d0212f9d0c",
+          "name": "NDP 엔디피 피토뮤신 쌀 스크럽 폼 클렌저",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceProductId": "809",
+          "listingUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/0f853bbb22a64a05cab09c8881181019.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EA%B0%81%EC%A7%88-%ED%94%BC%EB%B6%80%EA%B2%B0-%ED%94%BC%ED%86%A0%EB%AE%A4%EC%8B%A0-%EC%8C%80-%EC%8A%A4%ED%81%AC%EB%9F%BD-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/809/category/415/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:4083bd3f7918ee57bc0dd5ee",
+          "name": "NDP 엔디피 그린 케이퍼 딥 하이드레이션 크림",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceProductId": "785",
+          "listingUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/a2ad8daefdadc2d9270d6cefd79754c8.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:f97f8b4987b3af09aa3d5768",
+          "name": "NDP 엔디피 베베바이옴 유스 액티베이팅 크림",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "799",
+          "listingUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/d685c85511b19244f0ed752d3c0d892e.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%ED%83%84%EB%A0%A5-%ED%81%AC%EB%A6%BC-%EB%B2%A0%EB%B2%A0%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%9C%A0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%ED%81%AC%EB%A6%BC/799/category/412/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        },
+        {
+          "id": "listed:4e8bcb6363f1e7805346c63e",
+          "name": "NDP 엔디피 석류 비타민씨 미백 앰플",
+          "brand": "NDP",
+          "brandAlias": "엔디피",
+          "category": "serum",
+          "volume": "10ml",
+          "sourceProductId": "795",
+          "listingUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "officialDetailUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "sourceType": "domestic_official_product",
+          "checkedAt": "2026-12-26T15:43:30.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1289,
+          "representativeImageCandidateUrl": "https://ndpskin.com/web/product/big/202610/2a66ffb53aafbbc84ec4d29ee5e27417.jpg",
+          "representativeImageSourceUrl": "https://ndpskin.com/product/%EB%A9%9C%EB%9D%BC%EB%8B%8C-%EC%BC%80%EC%96%B4-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%9D%EB%A5%98-%EB%AF%B8%EB%B0%B1-%EC%95%B0%ED%94%8C/795/category/413/display/1/",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 상품정보고시 국내 제조 및 본품 용량 확인; 공식 대표 이미지 URL 조회됨, 사진 적격 여부는 별도 검토.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -99788,51 +100373,53 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T14:51:40.978Z",
-    "latestObservedMain": "49662b08cb1edc49b092f63deb48650cc77f0670",
+    "checkedAt": "2026-12-26T15:43:30.000Z",
+    "latestObservedMain": "59118c0929e71cd96d233e563adcdee425077ab5",
     "checkedBrands": [
-      "AHC",
-      "BOHO",
-      "CKD"
+      "DHC",
+      "LBB",
+      "NDP"
     ],
     "newQueueBrands": [
-      "ahc",
-      "boho",
-      "ckd"
+      "dhc",
+      "lbb",
+      "ndp"
     ],
-    "newCandidates": 3,
-    "verifiedDomesticCandidates": 3,
-    "mainSearchRegistered": 10,
+    "newCandidates": 8,
+    "verifiedDomesticCandidates": 8,
+    "mainSearchRegistered": 3,
     "productionSearchVerified": 0,
     "searchPrs": [
       {
-        "pr": 1286,
-        "head": "c7cec87501d14f3dd8c73f1239f6455456c62385",
-        "status": "merged_main_pending_production",
-        "mergeCommit": "49662b08cb1edc49b092f63deb48650cc77f0670",
-        "validateRunId": 51956480024
-      },
-      {
         "pr": 1288,
         "head": "9a0ed5063cc531c8937429f6732e1c3fb0967690",
-        "status": "open_ci_pending"
+        "status": "merged_main_pending_production",
+        "mergeCommit": "59118c0929e71cd96d233e563adcdee425077ab5",
+        "validateRunId": 51963701486
+      },
+      {
+        "pr": 1289,
+        "head": "c92ecde8611ba4aeebb1747ceab3e439a7aa6a16",
+        "status": "open_ci_pending",
+        "validateRunId": 51969947366
       }
     ],
-    "nextBrandKey": "dhc",
+    "nextBrandKey": "ootd",
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 464,
+      "brandsChecked": 467,
       "brandsFullyCovered": 37,
-      "newCandidates": 723,
-      "pendingPublication": 430,
-      "percentChecked": 97.7
+      "newCandidates": 731,
+      "pendingPublication": 438,
+      "percentChecked": 98.3
     },
     "blockedSources": [
-      "AHC·BOHO 독립 공식/판매처 전수 및 사이트맵 미확인. 이번 확인 범위는 부분으로 유지."
+      "DHC 국내 공식/수입처 확인 불가; 해외직구는 대체하지 않음.",
+      "LBB 독립 판매처/사이트맵, NDP 전제품 More 2~4 및 독립 판매처/사이트맵 미확인."
     ],
     "production": {
-      "checkedAt": "2026-12-26T14:50:41.528Z",
-      "latestObservedMain": "49662b08cb1edc49b092f63deb48650cc77f0670",
+      "checkedAt": "2026-12-26T15:43:30.000Z",
+      "latestObservedMain": "59118c0929e71cd96d233e563adcdee425077ab5",
       "productionCommit": "4d76ff70a974ace51f5766255ad7485d2d569c82",
       "aliasDeploymentId": "dpl_7Tk9GiaZEbbsZthh1DgiGnPDStpq",
       "readyState": "READY",
@@ -99847,20 +100434,21 @@
       "status": "waiting_minimum_six_hour_request_interval",
       "requestCreated": false,
       "mainCandidate": {
-        "sha": "8936f75f1340c8c65130e437a53319d582bc1705",
-        "validateRunId": 51957170774,
+        "sha": "49662b08cb1edc49b092f63deb48650cc77f0670",
+        "validateRunId": 51963370654,
         "conclusion": "success",
         "productionAncestor": true,
-        "comparisonAheadBy": 7
+        "comparisonAheadBy": 10
       },
       "pendingSearchPrs": [
         1282,
-        1286
+        1286,
+        1288
       ],
-      "reason": "직전 운영 요청 21:43:05 KST 후 최소 6시간 미경과. 12/27 03:43:05 KST 이후 최신 main CI와 alias 재확인.",
+      "reason": "직전 운영 요청 12/26 21:43:05 KST 후 최소 6시간 미경과. 12/27 03:43:05 KST 이후 alias·최신 main CI 및 구간 재확인.",
       "latestMainPendingValidation": {
-        "sha": "49662b08cb1edc49b092f63deb48650cc77f0670",
-        "runId": 51963370654,
+        "sha": "59118c0929e71cd96d233e563adcdee425077ab5",
+        "runId": 51969369506,
         "status": "in_progress_at_check"
       }
     }
@@ -105208,7 +105796,10 @@
     "피부미",
     "ahc",
     "boho",
-    "ckd"
+    "ckd",
+    "dhc",
+    "lbb",
+    "ndp"
   ],
   "currentQueueIdentityVerification": {
     "checkedAt": "2026-12-26T11:49:13.000Z",
