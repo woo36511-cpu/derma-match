@@ -1,3 +1,4 @@
+import { manualApprovalReviewReason } from './manualApprovalReview.mjs';
 import { readUsageProfile } from './cleanserUsageProfile.mjs';
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
@@ -108,10 +109,12 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
     if(locked&&hardVeto)return stop('hold',[hardVeto],{...details,existingReviewRequired:true});
     return stop(locked?'existing_reviewed':'hold',locked?[]:['existing_profile_identity_or_formula_changed'],functional.status==='source_conflict'||functional.pendingIdentityReview?{...details,functionalRecheck:functionalBlock}:details);
   }
-  if(hardVeto)return stop('hold',[hardVeto],details);
+  const manualReview=manualApprovalReviewReason(lookupId,hash);
+  if(hardVeto)return stop('hold',[hardVeto,...(manualReview?[manualReview]:[])],details);
   const {get,conflict}=qualificationFactResolver({lookupId,formula:f,hash,evidence:e,alternate,now});
-  if(conflict)return stop('hold',['alternate_source_conflict_review'],details);
+  if(conflict)return stop('hold',['alternate_source_conflict_review',...(manualReview?[manualReview]:[])],details);
   const gaps = required.filter(k=>!get(k));
+  if(manualReview)gaps.push(manualReview);
   if(functionalBlock)gaps.push(functionalBlock);
   if (get('facialUse')?.value !== 'face') gaps.push('adult_face_use_unconfirmed');
   if (!String(get('useDirections')?.value??'').trim()) gaps.push('usage_unconfirmed');
@@ -151,7 +154,7 @@ export function evaluate({lookupId, listing, formula:f, existing, evidence:e, al
   // An independent ordinary-care route needs explicit official target, format and
   // precautions, not a synthetic fitBand/tolerability claim. It cannot rescue a
   // prior hold or a special-use, mismatched or high-caution product.
-  if (gaps.length && !functionalBlock && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
+  if (gaps.length && !manualReview && !functionalBlock && !existing && e?.lookupId===lookupId && e.formulaHash===hash &&
       ['skinTarget','routineFormat','precautions'].every(k=>get(k))) {
     const holistic=holisticReview({lookupId,listing,formula:f,hash,evidence:e,get,existing,now,allowUnknownTexture,functionalReviewRecord:functionalReviewRecord??functionalRecords[lookupId]});
     if(holistic.status==='ready_for_review')return stop('ready_for_integration',[],{...details,estimates:{...estimates,hydrationLevel:holistic.draft.hydrationLevel,texture:holistic.draft.texture,careProfile:holistic.draft.careProfile},draft:holistic.draft});
