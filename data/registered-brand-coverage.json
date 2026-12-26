@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T00:55:42Z",
+  "updatedAt": "2026-12-26T00:56:31Z",
   "baseCommit": "89f56b78270665ee688c25e939298a3cdad198b8",
   "queue": [
     {
@@ -2865,6 +2865,21 @@
         "url": "https://www.10x10.co.kr/street/street_brand_sub06.asp?gaParam=&makerid=bioturm",
         "status": "no_domestic_facial_sku_confirmed",
         "scope": "독립 국내 브랜드관 페이지는 열렸으나 얼굴용 상품 상세와 끝 페이지 미확인. 기존 국내 공식 Face Care 및 해외판 구분 유지."
+      },
+      "faceCareFollowUp": {
+        "checkedAt": "2026-12-26T00:56:31Z",
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
+        "pagesChecked": [
+          1
+        ],
+        "lastPage": 1,
+        "listed": 5,
+        "previouslyMergedConfirmedIds": [
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061"
+        ],
+        "newCandidates": 0,
+        "remaining": "국내 판매처 브랜드관 전수 및 사이트맵 미확인"
       }
     },
     "프랭클리": {
@@ -94751,7 +94766,11 @@
       "reason": "현재 구간 기존 운영 요청 및 6시간 미경과. 검색 6건 병합 후 main 전체 CI 진행. 운영 별칭 검색 대표 확인은 직전 회차 기록으로 유지.",
       "mainWorkflowRunId": 51873246924,
       "productionSearchVerifiedIds": []
-    }
+    },
+    "recheckedBrands": [
+      "비오투름"
+    ],
+    "notes": "비오투름 국내 공식 Face Care 5개 기존 조사와 동일하고 누락 등록 2개 main 유지 확인. 다음 브랜드 큐의 두 신규 조사와 별도 집계."
   },
   "formulaReviewHandoffs": [
     {
