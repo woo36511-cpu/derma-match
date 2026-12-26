@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T14:50:41.528Z",
+  "updatedAt": "2026-12-26T14:51:40.978Z",
   "baseCommit": "49662b08cb1edc49b092f63deb48650cc77f0670",
   "queue": [
     {
@@ -2380,10 +2380,10 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "ckd",
+  "nextBrandKey": "dhc",
   "counts": {
     "queue": 475,
-    "brandsChecked": 463,
+    "brandsChecked": 464,
     "brandsFullyCovered": 37,
     "newCandidates": 723,
     "pendingPublication": 430
@@ -94342,6 +94342,38 @@
           "representativeImageCandidateUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0024/A00000024671701ko.jpg?l=ko"
         }
       ]
+    },
+    "ckd": {
+      "brand": "CKD",
+      "aliases": [
+        "CKD 개런티드",
+        "종근당건강 CKD"
+      ],
+      "exampleLookupId": "listed:03baedb50be01b0f53625cc8",
+      "status": "partial",
+      "checkedAt": "2026-12-26T14:51:40.978Z",
+      "categories": {
+        "cleanser": "올리브영 청매실 팩솝 130g·오일 200ml 기존 ID. 오일밤 50ml는 제외.",
+        "toner": "올리브영 확인 목록에서 정규 토너 없음.",
+        "serum": "괄사 리프팅 40ml·펌핑 앰플 30ml 기존 ID.",
+        "moisturizer": "목주름 크림·리필, 타이트닝 크림 1+1, 물광/비타민 워시오프 팩은 개별 적격 신규상품으로 산정하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003526",
+          "scope": "올리브영 공식 브랜드관 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 22,
+          "status": "last_page_checked"
+        }
+      ],
+      "unconfirmed": [
+        "독립 국내 공식몰·공개 사이트맵 및 기존 목 전용 검색 ID의 정확한 범위 확인 필요."
+      ],
+      "candidates": []
     }
   },
   "publication": {
@@ -99756,15 +99788,17 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T14:50:41.528Z",
+    "checkedAt": "2026-12-26T14:51:40.978Z",
     "latestObservedMain": "49662b08cb1edc49b092f63deb48650cc77f0670",
     "checkedBrands": [
       "AHC",
-      "BOHO"
+      "BOHO",
+      "CKD"
     ],
     "newQueueBrands": [
       "ahc",
-      "boho"
+      "boho",
+      "ckd"
     ],
     "newCandidates": 3,
     "verifiedDomesticCandidates": 3,
@@ -99780,18 +99814,18 @@
       },
       {
         "pr": 1288,
-        "head": "22e23fece90b7b2059bded10ce188e337609820b",
+        "head": "9a0ed5063cc531c8937429f6732e1c3fb0967690",
         "status": "open_ci_pending"
       }
     ],
-    "nextBrandKey": "ckd",
+    "nextBrandKey": "dhc",
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 463,
+      "brandsChecked": 464,
       "brandsFullyCovered": 37,
       "newCandidates": 723,
       "pendingPublication": 430,
-      "percentChecked": 97.5
+      "percentChecked": 97.7
     },
     "blockedSources": [
       "AHC·BOHO 독립 공식/판매처 전수 및 사이트맵 미확인. 이번 확인 범위는 부분으로 유지."
@@ -105173,7 +105207,8 @@
     "피몽쉐",
     "피부미",
     "ahc",
-    "boho"
+    "boho",
+    "ckd"
   ],
   "currentQueueIdentityVerification": {
     "checkedAt": "2026-12-26T11:49:13.000Z",
