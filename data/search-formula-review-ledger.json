@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T09:55:15Z",
+  "updatedAt": "2026-12-26T10:02:17.316Z",
   "catalogCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
   "previousVerifiedFormulaRecords": 614,
   "lastCheckedLookupId": "listed:ab0ebef734bd7d19410dff06",
@@ -57085,8 +57085,10 @@
       "domesticVersion": "KR 공식 1637 8g 현행 국내 법정 고시",
       "ingredientHash": "3d748883496b30ff5553295cdbca6faef4c8a31e561dd326882c03aae1d0226e",
       "formulaHash": "3d748883496b30ff5553295cdbca6faef4c8a31e561dd326882c03aae1d0226e",
-      "publication": "verified_source_pending_review_pr",
-      "nextAction": "선행 #1275 최신 CI/재현 검증 후 다른 공식 근거 4건만 별도 PR. 추천 승인 없음."
+      "publication": "review_pr_open_full_ci_and_replay_pending",
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publicationPr": 1278,
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
     },
     {
       "id": "listed:b27c2cb1153503caf8be7048",
@@ -57158,8 +57160,10 @@
       "domesticVersion": "KR 공식 1619 30ml 현행 국내 법정 고시",
       "ingredientHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
       "formulaHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
-      "publication": "verified_source_pending_review_pr",
-      "nextAction": "선행 #1275 최신 CI/재현 검증 후 다른 공식 근거 4건만 별도 PR. 추천 승인 없음."
+      "publication": "review_pr_open_full_ci_and_replay_pending",
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publicationPr": 1278,
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
     },
     {
       "id": "listed:3e0917474de60fe72ab46812",
@@ -57231,8 +57235,10 @@
       "domesticVersion": "KR 공식 1638 8ml 현행 국내 법정 고시",
       "ingredientHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
       "formulaHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
-      "publication": "verified_source_pending_review_pr",
-      "nextAction": "선행 #1275 최신 CI/재현 검증 후 다른 공식 근거 4건만 별도 PR. 추천 승인 없음."
+      "publication": "review_pr_open_full_ci_and_replay_pending",
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publicationPr": 1278,
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
     },
     {
       "id": "listed:e5194f8ade0337eaa5c163dd",
@@ -57285,8 +57291,10 @@
       "domesticVersion": "KR 공식 1636 500ml 현행 국내 법정 고시",
       "ingredientHash": "2c1f4dee2a8c26811418f03c1aa9128f8a3ad3613e8bbd2ce535e513291128a4",
       "formulaHash": "2c1f4dee2a8c26811418f03c1aa9128f8a3ad3613e8bbd2ce535e513291128a4",
-      "publication": "verified_source_pending_review_pr",
-      "nextAction": "선행 #1275 최신 CI/재현 검증 후 다른 공식 근거 4건만 별도 PR. 추천 승인 없음."
+      "publication": "review_pr_open_full_ci_and_replay_pending",
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "publicationPr": 1278,
+      "publicationHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
     },
     {
       "id": "listed:37be17d436348b567a5f4594",
@@ -57454,9 +57462,10 @@
         "reconciliationReason": "#1269 병합 후 공통 append 및 검색 회귀 테스트 보존 통합. 614 기존과 2 신규, 이전 제품 변경 없음."
       }
     ],
-    "newPr": null,
+    "newPr": 1278,
     "productionDeploymentRequested": false,
-    "notes": "#1269 전체 CI 및 실제 읽기 전용 재현 성공, 612→614 기존 손실 0; #1275 최신 main 통합 후 새 CI 진행. 피몽쉐 4개 공식 직접 원문(31/46/46/27), 후보 로컬 React 38/38 및 최신 스크립트 35/35 성공. 피부미 2개 전체 원문 미확인. 제로이드325 17개 및 기존 추천/사용자 기록 보존. 별도 운영 배포 없음."
+    "notes": "#1269 전체 CI 및 실제 읽기 전용 재현 성공, 612→614 기존 손실 0; #1275 최신 main 통합 후 새 CI 진행. 피몽쉐 4개 공식 직접 원문(31/46/46/27), 후보 로컬 React 38/38 및 최신 스크립트 35/35 성공. 피부미 2개 전체 원문 미확인. 제로이드325 17개 및 기존 추천/사용자 기록 보존. 별도 운영 배포 없음. #1278 네 건 원문 검수 연결 PR 작성, 전체 CI 및 읽기 전용 재현 대기. #1275와 중복 ID 없음.",
+    "newPrHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
   },
   "mergeCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -73149,6 +73158,29 @@
         "mergeCheckout": "2026-12-26T08:55:00.6445049Z HEAD is now at 4433b1a0e Merge 585df1cb9b86336ab9f7fd79a741ec07a4dd27de into 1005b727ebad9b48605c0594ec798cc9f58a07b8"
       },
       "reconciliationReason": "#1269 병합 후 공통 append 및 검색 회귀 테스트 보존 통합. 614 기존과 2 신규, 이전 제품 변경 없음."
+    },
+    {
+      "pr": 1278,
+      "head": "eac6b046b97dd28e6785eb6fd7e00b7d64975110",
+      "base": "07264376cfbd3dd92826faff255891ac63f0c38f",
+      "lookupIds": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
+      "formulaIds": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
+      "status": "review_pr_open_full_ci_and_replay_pending",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1278",
+      "ciRunId": 51931833292,
+      "replayRunId": 51931833393,
+      "source": "피몽쉐 국내 공식 직접 전체 고시 SKU 1637/1619/1638/1636 31/46/46/27개",
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음."
     }
   ],
   "nextBatchResearch": {
