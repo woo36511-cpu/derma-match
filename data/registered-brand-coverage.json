@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T04:48:56.121Z",
-  "baseCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
+  "updatedAt": "2026-12-26T06:48:19.000Z",
+  "baseCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,13 +2386,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "해피바스",
+  "nextBrandKey": "허스텔러",
   "counts": {
     "queue": 476,
-    "brandsChecked": 447,
+    "brandsChecked": 450,
     "brandsFullyCovered": 37,
-    "newCandidates": 674,
-    "pendingPublication": 427
+    "newCandidates": 682,
+    "pendingPublication": 425
   },
   "brands": {
     "스콧해미쉬": {
@@ -2870,7 +2870,7 @@
         "scope": "독립 국내 브랜드관 페이지는 열렸으나 얼굴용 상품 상세와 끝 페이지 미확인. 기존 국내 공식 Face Care 및 해외판 구분 유지."
       },
       "faceCareFollowUp": {
-        "checkedAt": "2026-12-26T00:56:31Z",
+        "checkedAt": "2026-12-26T06:48:19.000Z",
         "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "pagesChecked": [
           1
@@ -2882,7 +2882,8 @@
           "listed:26a417f7e89af509fb469061"
         ],
         "newCandidates": 0,
-        "remaining": "국내 판매처 브랜드관 전수 및 사이트맵 미확인"
+        "remaining": "국내 판매처 브랜드관 전수 및 사이트맵 미확인. 공개 텐바이텐 비오텀 브랜드관 재대조, 관련 제품 목록의 종결 또는 신규 단품 확인 불가.",
+        "alternateUrl": "https://www.10x10.co.kr/street/street_brand_sub06.asp?gaParam=&makerid=bioturm"
       }
     },
     "프랭클리": {
@@ -91732,6 +91733,399 @@
       "unconfirmed": [
         "공개 사이트맵 도구 조회 오류 및 독립 국내 유통처 전체 범위 미확인."
       ]
+    },
+    "해피바스": {
+      "brand": "해피바스",
+      "aliases": [
+        "HAPPY BATH",
+        "happybath"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "exampleLookupId": "listed:58cdf7735ee2e01b2533de2b",
+      "sources": [
+        {
+          "url": "https://brand.amoremall.com/kr/ko/happybath",
+          "scope": "공식 제조사 아모레몰 브랜드관 전체상품 및 신상품",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "공개 초기 신상품과 검색 색인, 공식 단품 상세를 대조. 동적 전체상품의 마지막 항목을 확인하지 못함."
+        }
+      ],
+      "categories": {
+        "cleanser": "공식 SKU 27436·36430 신규. 기존 딥·솝베리·버블·티트리·화이트 클레이 및 히알루론 품목과 대조. 히알루론 63464는 기존 산뜻/촉촉 두 유형과 비교 대기.",
+        "toner": "공개 제조사 브랜드 초기 목록에서 대상 미확인",
+        "serum": "공개 제조사 브랜드 초기 목록에서 대상 미확인",
+        "moisturizer": "공개 목록 바디밀크·바디로션·핸드크림은 얼굴 보습제 범위 제외"
+      },
+      "candidates": [
+        {
+          "id": "listed:e450ebfc19c109c6bedd768e",
+          "name": "해피바스 퍼펙트 딥 씨솔트 클렌징폼",
+          "brand": "해피바스",
+          "category": "cleanser",
+          "volume": "150g",
+          "sourceProductId": "27436",
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "officialDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://images-kr.amoremall.com/products/111290000505/111290000505_01.png?1756877854067=&resize=1100%3A1100&shrink=1100%3A1100",
+          "representativeImageSourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:cf4ce83acd1147b77352217d",
+          "name": "해피바스 마일드 클렌징폼",
+          "brand": "해피바스",
+          "category": "cleanser",
+          "volume": "200g",
+          "sourceProductId": "36430",
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "officialDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://images-kr.amoremall.com/products/111290000684/111290000684_01.png?1730343478639=&resize=1100%3A1100&shrink=1100%3A1100",
+          "representativeImageSourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "photoStatus": "pending_independent_photo_review"
+        }
+      ],
+      "unconfirmed": [
+        "브랜드관 동적 전체상품 마지막, 공식 전용 카테고리/사이트맵 및 국내 판매처 전수 범위 미확인."
+      ],
+      "pendingIdentity": [
+        {
+          "sourceProductId": "63464",
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290001263&onlineProdSn=63464",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "volume": "200g",
+          "category": "cleanser",
+          "discontinued": "unconfirmed",
+          "reason": "산뜻/촉촉 기존 검색 ID 중 어느 버전인지 확인 대기."
+        }
+      ]
+    },
+    "허브노트": {
+      "brand": "허브노트",
+      "aliases": [
+        "herbnote"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "exampleLookupId": "listed:008421a7c2ba831b47ffe4ac",
+      "sources": [
+        {
+          "url": "https://herbnote.co.kr/product/list.html?cate_no=24",
+          "scope": "공식 전체 유형별",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "9개 및 페이지 번호 1만 표시"
+        },
+        {
+          "url": "https://herbnote.co.kr/product/list.html?cate_no=34",
+          "scope": "공식 세안제",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "폼 클렌저 1종"
+        },
+        {
+          "url": "https://herbnote.co.kr/product/list.html?cate_no=35",
+          "scope": "공식 토너·패드",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "토너 2개와 패드 2개"
+        },
+        {
+          "url": "https://herbnote.co.kr/product/list.html?cate_no=29",
+          "scope": "공식 앰플·에센스",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "앰플 2종"
+        },
+        {
+          "url": "https://herbnote.co.kr/product/list.html?cate_no=31",
+          "scope": "공식 로션·크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "크림 2종"
+        },
+        {
+          "url": "https://herbnote.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "web_read_error",
+          "note": "공개 조회 도구 오류. HTTP 401/403 미확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "75 신규",
+        "toner": "기등록 토너 2종. 패드 66·74 사용법/동일 본품 확인 대기.",
+        "serum": "70 신규, 스네일 45ml 기존 ID",
+        "moisturizer": "72·73 신규"
+      },
+      "candidates": [
+        {
+          "id": "listed:192ba3d0ca9575598403b3a2",
+          "name": "허브노트 더마 테카 카밍 리페어 시카 크림",
+          "brand": "허브노트",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "72",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202510/c5a1b0a1ff8d93201f43016f68f53f9f.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:0cce2b5dec61971259bdcac8",
+          "name": "허브노트 어성초 약산성 마일드 딥 폼 클렌저",
+          "brand": "허브노트",
+          "category": "cleanser",
+          "volume": "150g",
+          "sourceProductId": "75",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202304/e414e051c5df9da9159b223944ed66c2.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:0e2c2b8d8bab2d1e96b12469",
+          "name": "허브노트 어성초 진정 앰플",
+          "brand": "허브노트",
+          "category": "serum",
+          "volume": "40ml",
+          "sourceProductId": "70",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202408/faf754d8039d09c50c211b0fb0792d82.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:3e073cf65a55f4db02fcfd72",
+          "name": "허브노트 저분자 히알루론산 모이스처 크림",
+          "brand": "허브노트",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "73",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202211/c56b64eda11936737403f465fa7bea8d.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "photoStatus": "pending_independent_photo_review"
+        }
+      ],
+      "unconfirmed": [
+        "국내 외부 판매처 전수 범위와 공개 사이트맵 미확인.",
+        "패드 66·74는 공식 토너/패드 분류와 70매 확인. 현행 단품 상세의 사용법 및 정확한 제품 분류 재확인 예정."
+      ],
+      "pendingIdentity": [
+        {
+          "sourceProductId": "66",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=35&display_group=1&product_no=66",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "volume": "70매",
+          "category": "toner_candidate",
+          "discontinued": "unconfirmed"
+        },
+        {
+          "sourceProductId": "74",
+          "sourceUrl": "https://m.herbnote.co.kr/product/detail.html?cate_no=35&display_group=1&product_no=74",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "volume": "70매",
+          "category": "toner_candidate",
+          "discontinued": "unconfirmed"
+        }
+      ]
+    },
+    "허블룸": {
+      "brand": "허블룸",
+      "aliases": [
+        "herbloom"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "exampleLookupId": "listed:459e5412eadec0569aaaf24b",
+      "sources": [
+        {
+          "url": "https://www.herbloom.co.kr/shop",
+          "scope": "공식 ALL",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "제품 목록 끝과 푸터를 확인. 다음 목록 페이지 미표시."
+        },
+        {
+          "url": "https://www.herbloom.co.kr/56",
+          "scope": "장벽 보습",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "검색 도구가 과거 스냅샷 반환. 현재 공식 ALL·단품과 우선 대조."
+        },
+        {
+          "url": "https://www.herbloom.co.kr/57",
+          "scope": "모공 탄력",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "공개 카테고리 상품 섹션 확인. 브랜드 외부 판매처와 비교 미완료."
+        },
+        {
+          "url": "https://www.herbloom.co.kr/157",
+          "scope": "맞춤 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "공개 카테고리 상품 섹션 확인. 브랜드 외부 판매처와 비교 미완료."
+        },
+        {
+          "url": "https://www.herbloom.co.kr/162",
+          "scope": "잡티&커버",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "공개 카테고리 상품 섹션 확인. 브랜드 외부 판매처와 비교 미완료."
+        },
+        {
+          "url": "https://www.herbloom.co.kr/sitemap.xml",
+          "scope": "공개 사이트맵",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "web_read_error",
+          "note": "공개 조회 도구 오류. HTTP 401/403 미확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "오일 투 폼 29 및 정규 H.T 폼 96/신규 회원 선택지 144 확인. 각각 정확 용량 또는 동일 본품 대조 대기. 필링젤은 공식 각질 케어 용도로 검색 대기.",
+        "toner": "콤부차 토너 기존 ID",
+        "serum": "157·162 신규. 베지 비타 41은 바쿠치올 신제품과 다른 판매이력이나 국내 용량·현행 버전을 추가 확인.",
+        "moisturizer": "콤부차 비건 콜라겐 기존 ID. BB·톤업 및 눈 전용은 본 보습 크림 배치에서 제외."
+      },
+      "candidates": [
+        {
+          "id": "listed:063e8ccde27d7ead9bf855d7",
+          "name": "허블룸 컴포트 트라넥삼산 브라이트닝 앰플",
+          "brand": "허블룸",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "157",
+          "sourceUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "officialDetailUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "listingUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://cdn-optimized.imweb.me/upload/S202006056c58d22aaa870/6c7931cc24cf3.jpg?w=750",
+          "representativeImageSourceUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:3c40121e1fe1e515aefc4a2b",
+          "name": "허블룸 바쿠치올 비타 포어 핏 앰플",
+          "brand": "허블룸",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "162",
+          "sourceUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "officialDetailUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "listingUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://cdn-optimized.imweb.me/upload/S202006056c58d22aaa870/bb1f8e4adacf4.jpg?w=750",
+          "representativeImageSourceUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "photoStatus": "pending_independent_photo_review"
+        }
+      ],
+      "unconfirmed": [
+        "국내 판매처 브랜드관 범위 및 사이트맵 미확인."
+      ],
+      "pendingIdentity": [
+        {
+          "sourceProductId": "29",
+          "sourceUrl": "https://www.herbloom.co.kr/157/?idx=29",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "category": "cleanser",
+          "reason": "정확 용량 확인 대기",
+          "discontinued": "unconfirmed"
+        },
+        {
+          "sourceProductId": "96",
+          "sourceUrl": "https://www.herbloom.co.kr/shop/?idx=96",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "category": "cleanser",
+          "reason": "회원 SKU 144에서 120g 확인. 정규 96 동일 용량과 본품 포장 확인 대기",
+          "discontinued": "unconfirmed"
+        },
+        {
+          "sourceProductId": "41",
+          "sourceUrl": "https://herbloom.co.kr/shop_view/?idx=41",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "category": "serum",
+          "reason": "국내 용량·현행 판매판 확인 대기",
+          "discontinued": "unconfirmed"
+        }
+      ]
     }
   },
   "publication": {
@@ -91810,8 +92204,8 @@
       "listed:992d7c72c6aaf24e45707031",
       "listed:894de3b3bb32b8e37fda1174"
     ],
-    "latestReadyProductionCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
-    "latestReadyProductionAt": "2026-12-25T23:43:56.268Z",
+    "latestReadyProductionCommit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+    "latestReadyProductionAt": "2026-12-26T06:43:30.107Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -91857,6 +92251,63 @@
     "productionLedgerRowsMarked": 114,
     "productionDeploymentId": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
     "latestProductionRequest": {
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "latestObservedMainAtRequest": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "latestObservedMain": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+      "sha": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "target": "production",
+      "requestedAt": "2026-12-26T06:42:51.008Z",
+      "createdAt": "2026-12-26T06:42:51.008Z",
+      "readyAt": "2026-12-26T06:43:30.107Z",
+      "slotStartedAt": "2026-12-26T01:15:00.000Z",
+      "deploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+      "aliasDeploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+      "aliasCommit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "readyState": "READY",
+      "mainWorkflowRunId": 51907309819,
+      "mainWorkflowConclusion": "success",
+      "mainValidateJobs": [
+        "validate",
+        "react-regression (app)",
+        "react-regression (remaining)",
+        "react-regression (adaptive-survey)",
+        "discovery-review-queue"
+      ],
+      "nextProductionEligibleAt": "2026-12-26T12:42:51.008Z",
+      "status": "ready_alias_and_representative_ui_verified",
+      "deploymentRequestedThisRound": true,
+      "productionSearchVerifiedIds": [
+        "listed:29a62122f3ee9ddcb876f1cd",
+        "listed:39c6f2bc1d5e1605ca3160ec"
+      ],
+      "allProductsVerified": false,
+      "productionCatalogCount": 9082,
+      "formulaDisplaySample": {
+        "lookupId": "listed:9222de996d32911c03b0a111",
+        "observed": "퓨어그램 라이스 모이스처 릴리프 클렌징 밀크 200ml 국내 전성분 확인됨 및 루틴 담기 버튼"
+      },
+      "verificationScope": "신규 검색 대표 제품 2개에서 이름·용량·분류·판매처·루틴 추가 버튼, 전성분 대표 제품 표시 확인. 사용자 기록을 쓰는 버튼은 실행하지 않음.",
+      "pendingProductionAfterRequest": [
+        {
+          "pr": 1267,
+          "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+          "lookupIds": [
+            "listed:2fb1d9a68e6201f907479f5a",
+            "listed:b42de15f3d8452061ed2e7ab",
+            "listed:9a091e646d57d6f6ac2c8f49",
+            "listed:2477e789b6d36aaee237d6eb",
+            "listed:31ef7dbc6e9c9796bbe67fe5",
+            "listed:5dbcc9af941540edf32f90b5",
+            "listed:37cd48a5125cb5466cc1348e",
+            "listed:d92fecc54ada8c36eef4ccd8",
+            "listed:340c9cff6a3875d55b026ad3",
+            "listed:9064917f4f5d3062a4e3c9ee"
+          ],
+          "status": "merged_after_current_slot_request"
+        }
+      ]
+    },
+    "previousProductionRequest": {
       "checkedAt": "2026-12-25T23:49:00Z",
       "latestObservedMain": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
       "sha": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
@@ -91885,40 +92336,10 @@
       "productionCatalogCount": 9051,
       "verificationScope": "피부미 100ml 직접 검색 1개 결과/분류/루틴 담기 버튼 확인; 포맨트 전성분 상태 대표 표시 확인. 등록 전체 조회 아님."
     },
-    "previousProductionRequest": {
-      "checkedAt": "2026-12-22T18:51:11.000Z",
-      "latestObservedMain": "abfedd5237fdbd8276f99ff991d58ac87b97a625",
-      "sha": "900b284a28934e6a37a2a3f5657900f1593eca87",
-      "requestedAt": "2026-12-22T18:47:50.000Z",
-      "createdAt": "2026-12-22T18:47:52.850Z",
-      "readyAt": "2026-12-22T18:49:09.290Z",
-      "deploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
-      "aliasDeploymentId": "dpl_5Vho2hecy5hpixeReQaPRxNXjGXV",
-      "aliasCommit": "900b284a28934e6a37a2a3f5657900f1593eca87",
-      "target": "production",
-      "readyState": "READY",
-      "mainWorkflowRunId": 51127330466,
-      "mainWorkflowConclusion": "success",
-      "latestMainWorkflowRunId": 51140007040,
-      "latestMainWorkflowStatusAtRequest": "in_progress",
-      "slotStartedAt": "2026-12-22T13:15:00.000Z",
-      "nextProductionEligibleAt": "2026-12-23T00:47:52.850Z",
-      "status": "ready_alias_and_representative_ui_verified",
-      "deploymentRequestedThisRound": true,
-      "productionSearchVerifiedIds": [
-        "listed:9222de996d32911c03b0a111",
-        "listed:ea7cb3d0e83c95f0ffd001a5"
-      ],
-      "allProductsVerified": false,
-      "formulaDisplaySample": {
-        "lookupId": "listed:a8a520b920a6fb8ec55c4eda",
-        "observed": "티엘스 블랙 빈 세라마이드 크림 50ml 국내 전성분 확인됨 및 루틴 버튼"
-      }
-    },
-    "nextProductionEligibleAt": "2026-12-26T05:43:19.359Z",
+    "nextProductionEligibleAt": "2026-12-26T12:42:51.008Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_8Sjosc6zkVnnxmnH285Jjy8NrD8G",
-    "aliasCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
+    "aliasDeploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+    "aliasCommit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
     "aliasCheckedAt": "2026-12-25T23:49:00Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
@@ -91946,7 +92367,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+    "latestUnpublishedMain": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -95149,23 +95570,61 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-26T04:48:56.121Z",
-      "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
-      "aliasDeploymentId": "dpl_8Sjosc6zkVnnxmnH285Jjy8NrD8G",
-      "aliasCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "latestObservedMainAtRequest": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "latestObservedMain": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+      "sha": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "target": "production",
+      "requestedAt": "2026-12-26T06:42:51.008Z",
+      "createdAt": "2026-12-26T06:42:51.008Z",
+      "readyAt": "2026-12-26T06:43:30.107Z",
+      "slotStartedAt": "2026-12-26T01:15:00.000Z",
+      "deploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+      "aliasDeploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+      "aliasCommit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-25T23:43:19.359Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-26T05:43:19.359Z",
-      "deploymentRequestedThisRound": false,
-      "status": "held_minimum_six_hour_interval",
-      "reason": "직전 운영 요청 08:43:19 KST. 10:15–16:15 KST 구간에서 14:43:19 KST 이후 최소 간격 충족, 운영 이력과 최신 CI 재확인.",
-      "latestCompletedValidateCandidate": "e1a1bc8b06729f6139e755b2e5b082a2e3bc8afc",
-      "latestCompletedValidateRunId": 51892053677,
-      "mainWorkflowRunId": 51898293204,
-      "mainWorkflowStatus": "in_progress",
-      "productionSearchVerifiedIds": []
+      "mainWorkflowRunId": 51907309819,
+      "mainWorkflowConclusion": "success",
+      "mainValidateJobs": [
+        "validate",
+        "react-regression (app)",
+        "react-regression (remaining)",
+        "react-regression (adaptive-survey)",
+        "discovery-review-queue"
+      ],
+      "nextProductionEligibleAt": "2026-12-26T12:42:51.008Z",
+      "status": "ready_alias_and_representative_ui_verified",
+      "deploymentRequestedThisRound": true,
+      "productionSearchVerifiedIds": [
+        "listed:29a62122f3ee9ddcb876f1cd",
+        "listed:39c6f2bc1d5e1605ca3160ec"
+      ],
+      "allProductsVerified": false,
+      "productionCatalogCount": 9082,
+      "formulaDisplaySample": {
+        "lookupId": "listed:9222de996d32911c03b0a111",
+        "observed": "퓨어그램 라이스 모이스처 릴리프 클렌징 밀크 200ml 국내 전성분 확인됨 및 루틴 담기 버튼"
+      },
+      "verificationScope": "신규 검색 대표 제품 2개에서 이름·용량·분류·판매처·루틴 추가 버튼, 전성분 대표 제품 표시 확인. 사용자 기록을 쓰는 버튼은 실행하지 않음.",
+      "pendingProductionAfterRequest": [
+        {
+          "pr": 1267,
+          "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+          "lookupIds": [
+            "listed:2fb1d9a68e6201f907479f5a",
+            "listed:b42de15f3d8452061ed2e7ab",
+            "listed:9a091e646d57d6f6ac2c8f49",
+            "listed:2477e789b6d36aaee237d6eb",
+            "listed:31ef7dbc6e9c9796bbe67fe5",
+            "listed:5dbcc9af941540edf32f90b5",
+            "listed:37cd48a5125cb5466cc1348e",
+            "listed:d92fecc54ada8c36eef4ccd8",
+            "listed:340c9cff6a3875d55b026ad3",
+            "listed:9064917f4f5d3062a4e3c9ee"
+          ],
+          "status": "merged_after_current_slot_request"
+        }
+      ]
     },
     "brandSearchEvidenceHandoffPrimera": {
       "checkedAt": "2026-12-22T18:51:11.000Z",
@@ -95929,7 +96388,7 @@
       "checkedAt": "2026-12-26T04:48:56.121Z",
       "searchPr": 1267,
       "head": "2561865e20e9462326c64e7e9f09c89314cbe75b",
-      "status": "open_ci_pending",
+      "status": "merged_main_pending_production",
       "formulaReviewAfterMainSearchRegistration": true,
       "items": [
         {
@@ -96062,7 +96521,164 @@
           "representativeImageSourceUrl": null,
           "photoStatus": "pending_independent_photo_review"
         }
-      ]
+      ],
+      "mergeCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+      "workflowRunId": 51898684133
+    },
+    "brandSearchEvidenceHandoffHappybathHerbnoteHerbloom": {
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "searchPr": 1271,
+      "head": "557b916d7427a38cf0626706e6d3d293803fe955",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "id": "listed:192ba3d0ca9575598403b3a2",
+          "name": "허브노트 더마 테카 카밍 리페어 시카 크림",
+          "brand": "허브노트",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "72",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202510/c5a1b0a1ff8d93201f43016f68f53f9f.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=72",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:0cce2b5dec61971259bdcac8",
+          "name": "허브노트 어성초 약산성 마일드 딥 폼 클렌저",
+          "brand": "허브노트",
+          "category": "cleanser",
+          "volume": "150g",
+          "sourceProductId": "75",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202304/e414e051c5df9da9159b223944ed66c2.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=75",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:0e2c2b8d8bab2d1e96b12469",
+          "name": "허브노트 어성초 진정 앰플",
+          "brand": "허브노트",
+          "category": "serum",
+          "volume": "40ml",
+          "sourceProductId": "70",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202408/faf754d8039d09c50c211b0fb0792d82.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=70",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:3e073cf65a55f4db02fcfd72",
+          "name": "허브노트 저분자 히알루론산 모이스처 크림",
+          "brand": "허브노트",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "73",
+          "sourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "officialDetailUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "listingUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://herbnote.co.kr/web/product/big/202211/c56b64eda11936737403f465fa7bea8d.jpg",
+          "representativeImageSourceUrl": "https://herbnote.co.kr/product/detail.html?cate_no=24&display_group=1&product_no=73",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:063e8ccde27d7ead9bf855d7",
+          "name": "허블룸 컴포트 트라넥삼산 브라이트닝 앰플",
+          "brand": "허블룸",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "157",
+          "sourceUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "officialDetailUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "listingUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://cdn-optimized.imweb.me/upload/S202006056c58d22aaa870/6c7931cc24cf3.jpg?w=750",
+          "representativeImageSourceUrl": "https://herbloom.co.kr/shop/?idx=157",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:3c40121e1fe1e515aefc4a2b",
+          "name": "허블룸 바쿠치올 비타 포어 핏 앰플",
+          "brand": "허블룸",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "162",
+          "sourceUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "officialDetailUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "listingUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://cdn-optimized.imweb.me/upload/S202006056c58d22aaa870/bb1f8e4adacf4.jpg?w=750",
+          "representativeImageSourceUrl": "https://www.herbloom.co.kr/113/?idx=162",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:e450ebfc19c109c6bedd768e",
+          "name": "해피바스 퍼펙트 딥 씨솔트 클렌징폼",
+          "brand": "해피바스",
+          "category": "cleanser",
+          "volume": "150g",
+          "sourceProductId": "27436",
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "officialDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://images-kr.amoremall.com/products/111290000505/111290000505_01.png?1756877854067=&resize=1100%3A1100&shrink=1100%3A1100",
+          "representativeImageSourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=27436",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:cf4ce83acd1147b77352217d",
+          "name": "해피바스 마일드 클렌징폼",
+          "brand": "해피바스",
+          "category": "cleanser",
+          "volume": "200g",
+          "sourceProductId": "36430",
+          "sourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "officialDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "listingUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "checkedAt": "2026-12-26T06:48:19.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1271,
+          "representativeImageCandidateUrl": "https://images-kr.amoremall.com/products/111290000684/111290000684_01.png?1730343478639=&resize=1100%3A1100&shrink=1100%3A1100",
+          "representativeImageSourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111290000684&onlineProdSn=36430",
+          "photoStatus": "pending_independent_photo_review"
+        }
+      ],
+      "formulaReviewAfterMainSearchRegistration": true,
+      "workflowRunId": 51911166509,
+      "localRegressionPassed": 18
     }
   },
   "queueExclusions": {
@@ -96070,90 +96686,123 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T04:48:56.121Z",
-    "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
+    "checkedAt": "2026-12-26T06:48:19.000Z",
+    "latestObservedMain": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
     "checkedBrands": [
-      "한스킨",
-      "한율",
-      "해달씨",
-      "비오투름",
-      "미샤"
+      "해피바스",
+      "허브노트",
+      "허블룸",
+      "비오투름"
     ],
     "newQueueBrands": 3,
     "revisitedBrands": [
-      "비오투름",
-      "미샤"
+      "비오투름"
     ],
-    "newCandidates": 10,
-    "verifiedDomesticCandidates": 10,
-    "mainSearchRegistered": 16,
+    "newCandidates": 8,
+    "verifiedDomesticCandidates": 8,
+    "mainSearchRegistered": 10,
     "mainSearchRegisteredIds": [
-      "listed:e5c84ce1da7d991818357a3c",
-      "listed:29a62122f3ee9ddcb876f1cd",
-      "listed:7cbfb019ec06688180e603d7",
-      "listed:fad4e7a370f641ca7ed0afe1",
-      "listed:f4424a63f649ef5855f870ca",
-      "listed:b095b1f7ee53d8e57ef09ed4",
-      "listed:f3f5da3aaea1dc9209621635",
-      "listed:595dc656e6fb257548d8614c",
-      "listed:4f0c51bc978513a2ca497bee",
-      "listed:cd2da2f493cc78b885d0f5db",
-      "listed:dcfcb699c76e820402e22403",
-      "listed:20a1331fcef35a55c22bf2ec",
-      "listed:96c625bf7838fd859d909d5a",
-      "listed:eee28abb84d9fb71cbd76963",
-      "listed:39c6f2bc1d5e1605ca3160ec",
-      "listed:74e549a18120e607972279e4"
+      "listed:2fb1d9a68e6201f907479f5a",
+      "listed:b42de15f3d8452061ed2e7ab",
+      "listed:9a091e646d57d6f6ac2c8f49",
+      "listed:2477e789b6d36aaee237d6eb",
+      "listed:31ef7dbc6e9c9796bbe67fe5",
+      "listed:5dbcc9af941540edf32f90b5",
+      "listed:37cd48a5125cb5466cc1348e",
+      "listed:d92fecc54ada8c36eef4ccd8",
+      "listed:340c9cff6a3875d55b026ad3",
+      "listed:9064917f4f5d3062a4e3c9ee"
     ],
-    "productionSearchVerified": 0,
-    "productionSearchVerifiedIds": [],
-    "nextBrandKey": "해피바스",
+    "productionSearchVerified": 2,
+    "productionSearchVerifiedIds": [
+      "listed:29a62122f3ee9ddcb876f1cd",
+      "listed:39c6f2bc1d5e1605ca3160ec"
+    ],
+    "nextBrandKey": "허스텔러",
     "cumulativeProgress": {
       "queue": 476,
-      "brandsChecked": 447,
+      "brandsChecked": 450,
       "brandsFullyCovered": 37,
-      "newCandidates": 674,
-      "pendingPublication": 427
+      "newCandidates": 682,
+      "pendingPublication": 425
     },
     "blockedSources": [
-      "한스킨 직영 판매처·올리브영 전체의 마지막 페이지 미확인",
-      "한율·해달씨 사이트맵 공개 조회 도구 오류",
-      "미샤 공식 목록 접근 제한 유지"
+      "아모레몰 해피바스 브랜드관 동적 전체의 마지막 미확인",
+      "허브노트·허블룸·비오투름 공개 사이트맵 조회 오류",
+      "비오투름 텐바이텐·타 국내 판매처 전체 목록 종결 미확인"
     ],
     "searchPrs": [
       {
-        "pr": 1263,
-        "head": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
-        "status": "merged_main_pending_production",
-        "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
-        "workflowRunId": 51885517192
-      },
-      {
         "pr": 1267,
         "head": "2561865e20e9462326c64e7e9f09c89314cbe75b",
-        "status": "open_ci_pending",
-        "localRegressionPassed": 26,
+        "status": "merged_main_pending_production",
+        "mergeCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
         "workflowRunId": 51898684133
+      },
+      {
+        "pr": 1271,
+        "head": "557b916d7427a38cf0626706e6d3d293803fe955",
+        "status": "open_ci_pending",
+        "localRegressionPassed": 18,
+        "workflowRunId": 51911166509
       }
     ],
     "production": {
-      "checkedAt": "2026-12-26T04:48:56.121Z",
-      "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
-      "aliasDeploymentId": "dpl_8Sjosc6zkVnnxmnH285Jjy8NrD8G",
-      "aliasCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
+      "checkedAt": "2026-12-26T06:48:19.000Z",
+      "latestObservedMainAtRequest": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "latestObservedMain": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+      "sha": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
+      "target": "production",
+      "requestedAt": "2026-12-26T06:42:51.008Z",
+      "createdAt": "2026-12-26T06:42:51.008Z",
+      "readyAt": "2026-12-26T06:43:30.107Z",
+      "slotStartedAt": "2026-12-26T01:15:00.000Z",
+      "deploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+      "aliasDeploymentId": "dpl_419fpf2JmXA6ZjSpUNCYQy4V7T5q",
+      "aliasCommit": "273044c2fbd4c6b7a4666c5ab76f33ce2aaaa25a",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-25T23:43:19.359Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-26T05:43:19.359Z",
-      "deploymentRequestedThisRound": false,
-      "status": "held_minimum_six_hour_interval",
-      "reason": "직전 운영 요청 08:43:19 KST. 10:15–16:15 KST 구간에서 14:43:19 KST 이후 최소 간격 충족, 운영 이력과 최신 CI 재확인.",
-      "latestCompletedValidateCandidate": "e1a1bc8b06729f6139e755b2e5b082a2e3bc8afc",
-      "latestCompletedValidateRunId": 51892053677,
-      "mainWorkflowRunId": 51898293204,
-      "mainWorkflowStatus": "in_progress",
-      "productionSearchVerifiedIds": []
+      "mainWorkflowRunId": 51907309819,
+      "mainWorkflowConclusion": "success",
+      "mainValidateJobs": [
+        "validate",
+        "react-regression (app)",
+        "react-regression (remaining)",
+        "react-regression (adaptive-survey)",
+        "discovery-review-queue"
+      ],
+      "nextProductionEligibleAt": "2026-12-26T12:42:51.008Z",
+      "status": "ready_alias_and_representative_ui_verified",
+      "deploymentRequestedThisRound": true,
+      "productionSearchVerifiedIds": [
+        "listed:29a62122f3ee9ddcb876f1cd",
+        "listed:39c6f2bc1d5e1605ca3160ec"
+      ],
+      "allProductsVerified": false,
+      "productionCatalogCount": 9082,
+      "formulaDisplaySample": {
+        "lookupId": "listed:9222de996d32911c03b0a111",
+        "observed": "퓨어그램 라이스 모이스처 릴리프 클렌징 밀크 200ml 국내 전성분 확인됨 및 루틴 담기 버튼"
+      },
+      "verificationScope": "신규 검색 대표 제품 2개에서 이름·용량·분류·판매처·루틴 추가 버튼, 전성분 대표 제품 표시 확인. 사용자 기록을 쓰는 버튼은 실행하지 않음.",
+      "pendingProductionAfterRequest": [
+        {
+          "pr": 1267,
+          "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1",
+          "lookupIds": [
+            "listed:2fb1d9a68e6201f907479f5a",
+            "listed:b42de15f3d8452061ed2e7ab",
+            "listed:9a091e646d57d6f6ac2c8f49",
+            "listed:2477e789b6d36aaee237d6eb",
+            "listed:31ef7dbc6e9c9796bbe67fe5",
+            "listed:5dbcc9af941540edf32f90b5",
+            "listed:37cd48a5125cb5466cc1348e",
+            "listed:d92fecc54ada8c36eef4ccd8",
+            "listed:340c9cff6a3875d55b026ad3",
+            "listed:9064917f4f5d3062a4e3c9ee"
+          ],
+          "status": "merged_after_current_slot_request"
+        }
+      ]
     }
   },
   "formulaReviewHandoffs": [
@@ -100384,6 +101033,136 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1263,
       "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:2fb1d9a68e6201f907479f5a",
+      "name": "한스킨 아라홍련 PDRN 젤투폼 프렙 클렌저",
+      "brand": "한스킨",
+      "category": "cleanser",
+      "volume": "110ml",
+      "sourceProductId": "F480591191",
+      "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:b42de15f3d8452061ed2e7ab",
+      "name": "한스킨 아라홍련 PDRN 히알루론 광채 플럼핑 크림",
+      "brand": "한스킨",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "F588839926",
+      "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:9a091e646d57d6f6ac2c8f49",
+      "name": "한스킨 순한 어성초 카밍 토너패드",
+      "brand": "한스킨",
+      "category": "toner",
+      "volume": "160ml",
+      "sourceProductId": "C235551086",
+      "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:2477e789b6d36aaee237d6eb",
+      "name": "한스킨 리얼 컴플렉션 히알루론 스킨에센스",
+      "brand": "한스킨",
+      "category": "toner",
+      "volume": "300ml",
+      "sourceProductId": "C287735587",
+      "sourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:31ef7dbc6e9c9796bbe67fe5",
+      "name": "한스킨 퍼펙트 올인원 로션",
+      "brand": "한스킨",
+      "category": "moisturizer",
+      "volume": "115ml",
+      "sourceProductId": "A000000259098",
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000259098",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:5dbcc9af941540edf32f90b5",
+      "name": "한율 빨간쌀 보습탄력 에멀젼",
+      "brand": "한율",
+      "category": "moisturizer",
+      "volume": "125ml",
+      "sourceProductId": "112",
+      "sourceUrl": "https://www.hanyul.com/product/%EB%B9%A8%EA%B0%84%EC%8C%80-%EB%B3%B4%EC%8A%B5%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/112/category/25/display/1/",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:37cd48a5125cb5466cc1348e",
+      "name": "한율 극진 에멀젼",
+      "brand": "한율",
+      "category": "moisturizer",
+      "volume": "125ml",
+      "sourceProductId": "98",
+      "sourceUrl": "https://www.hanyul.com/product/%EA%B7%B9%EC%A7%84-%EC%97%90%EB%A9%80%EC%A0%BC/98/category/31/display/1/",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:d92fecc54ada8c36eef4ccd8",
+      "name": "한율 어린쑥 수분진정 플루이드",
+      "brand": "한율",
+      "category": "moisturizer",
+      "volume": "125ml",
+      "sourceProductId": "94",
+      "sourceUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/94/category/31/display/1/",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:340c9cff6a3875d55b026ad3",
+      "name": "한율 송담 탄력 에멀젼",
+      "brand": "한율",
+      "category": "moisturizer",
+      "volume": "125ml",
+      "sourceProductId": "73",
+      "sourceUrl": "https://www.hanyul.com/product/%ED%95%9C%EC%9C%A8-%EC%86%A1%EB%8B%B4-%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/73/category/31/display/1/",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
+    },
+    {
+      "id": "listed:9064917f4f5d3062a4e3c9ee",
+      "name": "해달씨 아줄렌 1100 딥블루 카밍 로션",
+      "brand": "해달씨",
+      "category": "moisturizer",
+      "volume": "200ml",
+      "sourceProductId": "50",
+      "sourceUrl": "https://haedals.com/product/detail.html?product_no=50",
+      "observedAt": "2026-12-26T06:48:19.000Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1267,
+      "mainCommit": "4835fd22d74a494753f1fb60fe1edcb5c64e5dc1"
     }
   ],
   "existingCatalogScopeIssues": {
