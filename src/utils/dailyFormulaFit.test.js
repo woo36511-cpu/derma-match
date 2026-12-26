@@ -34,3 +34,30 @@ test("established products only reorder on an exact comparable verified tie, not
  scores.set(2,{...scores.get(2),total:11});
  expect(compareDailyFormulaFitTies([a,b],scores,context)).toEqual([a,b]);
 });
+
+test("reported dryness and oiliness are separate from the legacy level",()=>{
+ const ctx={...context,level:5,mainConcern:"none",experienceSkinProfile:{skinState:{dryness:6,oiliness:8,dehydration:7}}};
+ expect(inferFit(water,"cream",ctx)).toMatchObject({band:"balanced",skinPattern:"oily_with_dryness",match:"inferred_match"});
+ expect(inferFit(rich,"cream",ctx)).toMatchObject({skinPattern:"oily_with_dryness",match:"different_tendency"});
+ expect(inferFit(water,"cream",ctx).supportMatches.map(x=>x.goal)).toEqual(["hydration","oiliness"]);
+ expect(inferFit(water,"cream",{...ctx,observedSkin:{observedOil:"tzone"}})).toMatchObject({skinPattern:"combination",match:"inferred_match"});
+ expect(inferFit(rich,"cream",{...ctx,level:8,experienceSkinProfile:{skinState:{dryness:8,oiliness:0}}})).toMatchObject({skinPattern:"dry",match:"inferred_match"});
+ expect(inferFit(water,"cream",{...ctx,experienceSkinProfile:{skinState:{dryness:null,oiliness:null}}})).toMatchObject({skinPattern:"balanced",skinPatternBasis:"legacy_level"});
+});
+test("ingredient roles, declared amounts and unclassified labels are independent of estimated performance",()=>{
+ const fit=inferFit(["정제수","글리세린 (5%)","세라마이드엔피 (10ppm)","향료","미분류"]);
+ expect(fit.composition).toMatchObject({humectant:["글리세린 (5%)"],barrierLipid:["세라마이드엔피 (10ppm)"],cautionSignal:["향료"]});
+ expect(fit.disclosedAmounts).toEqual(["글리세린 (5%)","세라마이드엔피 (10ppm)"]);
+ expect(fit.unclassifiedLabelCount).toBe(2);
+ expect(fit).toMatchObject({grade:"C",measuredHydration:null,measuredTexture:null,measuredTolerability:null,approvalEffect:"none"});
+ const rinse=inferFit(["정제수","소듐코코일이세티오네이트","글리세린","판테놀"],"cleanser");
+ expect(rinse.composition.surfactant).toEqual(["소듐코코일이세티오네이트"]);
+ expect(rinse).toMatchObject({supportMatches:[],match:"unconfirmed",actualCleansingPower:null});
+});
+
+test("documented hyaluronate derivatives are matched by exact name, not arbitrary substring",()=>{
+ const fit=inferFit(["정제수","하이드롤라이즈드하이알루로닉애씨드","소듐아세틸레이티드하이알루로네이트","소듐하이알루로네이트크로스폴리머","가상하이알루로닉애씨드복합물"],"toner");
+ expect(fit.composition.humectant).toEqual(["하이드롤라이즈드하이알루로닉애씨드","소듐아세틸레이티드하이알루로네이트","소듐하이알루로네이트크로스폴리머"]);
+ expect(fit.supportMatches.map(x=>x.goal)).toEqual(["hydration"]);
+ expect(fit.measuredHydration).toBeNull();
+});
