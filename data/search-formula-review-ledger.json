@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T17:55:25Z",
+  "updatedAt": "2026-12-26T17:56:20Z",
   "catalogCommit": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:67559f070560b8b83962a712",
@@ -51101,11 +51101,55 @@
         "runId": 51977865556,
         "jobId": 160707279743,
         "currentMain": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50",
-        "status": "current_single_product_order_conflict",
-        "nextAction": "공식 단품 SKU32 법정 전체 고시와 기존 세트 SKU84 고시 원문 순서 대조 및 개정 적용일/라벨 확인. 기존 데이터 무단 제거·추천 승인 변경 금지."
+        "status": "current_official_single_and_set_match_each_other_but_not_previous_order",
+        "nextAction": "현재 동일 국내 120ml 본품 단품/세트 고시 순서 일치하므로 기존 처방과 실제 개정 시점 또는 현행 라벨 근거 확인. 동일 집합이라고 동일 처방/농도 단정 금지. 검증된 새 해시 후보와 기존 사용자/추천 기록을 구분해 후속 PR 검증.",
+        "currentSetDisclosure": {
+          "sourceUrl": "https://troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%AA%A8%EA%B3%B5-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4-3%EC%A2%85-%EC%84%B8%ED%8A%B8/84/category/63/display/1/",
+          "checkedAt": "2026-12-26T17:56:20Z",
+          "ingredients": [
+            "정제수",
+            "소듐C14-16올레핀설포네이트",
+            "글리세린",
+            "라우릴하이드록시설테인",
+            "소듐클로라이드",
+            "소듐메틸코코일타우레이트",
+            "카프릴릴글라이콜",
+            "1,2-헥산다이올",
+            "헥사데센",
+            "테트라데센",
+            "살리실릭애씨드",
+            "다이소듐코코암포다이아세테이트",
+            "소듐설페이트",
+            "폴리쿼터늄-10",
+            "귀리커넬추출물",
+            "4-터피네올",
+            "브로콜리추출물",
+            "부틸렌글라이콜",
+            "다이소듐이디티에이",
+            "흰버드나무껍질추출물",
+            "헥실렌글라이콜",
+            "매실추출물",
+            "오레가노잎추출물",
+            "편백잎추출물",
+            "브루셀스프라우트추출물",
+            "글라이콜릭애씨드",
+            "쇠비름추출물",
+            "육계나무껍질추출물",
+            "황금추출물",
+            "락토바실러스/콩발효추출물",
+            "티트리잎오일",
+            "에틸헥실글리세린"
+          ],
+          "ingredientCount": 32,
+          "exactOrderedMatchCurrentSingle": true,
+          "exactOrderedMatchPreviousMain": false,
+          "manufacturer": "㈜나우코스 / ㈜스트롱플러스",
+          "market": "KR",
+          "note": "현재 공식 세트 SKU84의 해당 120ml 본품 별도 법정 고시도 현재 공식 단품 SKU32 순서와 32개 전부 정확 일치. 기존 저장 처방은 성분 집합 동일, 순서 변경 실제 관찰. 적용 개정일·현행 라벨 미확인."
+        }
       },
       "recheckStatus": "hold_current_single_product_order_conflict",
-      "nextAction": "공식 단품 SKU32 법정 전체 고시와 기존 세트 SKU84 고시 원문 순서 대조 및 개정 적용일/라벨 확인. 기존 데이터 무단 제거·추천 승인 변경 금지."
+      "nextAction": "현재 동일 국내 120ml 본품 단품/세트 고시 순서 일치하므로 기존 처방과 실제 개정 시점 또는 현행 라벨 근거 확인. 동일 집합이라고 동일 처방/농도 단정 금지. 검증된 새 해시 후보와 기존 사용자/추천 기록을 구분해 후속 PR 검증."
     },
     {
       "id": "listed:e972964b67202a31dd74ff30",
@@ -70677,7 +70721,51 @@
             "previousSourceUrl": "https://troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%AA%A8%EA%B3%B5-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4-3%EC%A2%85-%EC%84%B8%ED%8A%B8/84/category/63/display/1/",
             "checkedAt": "2026-12-26T17:55:25Z",
             "mainCommit": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50",
-            "observation": "공식 국내 SKU32 120ml 본품 법정 고시 32개 동일 성분 집합, 순서가 기존 세트 SKU84 근거와 차이. 실제 개정 적용일 미확인. 본품 고시 우선 검증 및 처방 해시/추천 연계 영향 점검 필요."
+            "observation": "공식 국내 SKU32 120ml 본품 법정 고시 32개 동일 성분 집합, 순서가 기존 세트 SKU84 근거와 차이. 실제 개정 적용일 미확인. 본품 고시 우선 검증 및 처방 해시/추천 연계 영향 점검 필요.",
+            "currentSetDisclosure": {
+              "sourceUrl": "https://troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%AA%A8%EA%B3%B5-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4-3%EC%A2%85-%EC%84%B8%ED%8A%B8/84/category/63/display/1/",
+              "checkedAt": "2026-12-26T17:56:20Z",
+              "ingredients": [
+                "정제수",
+                "소듐C14-16올레핀설포네이트",
+                "글리세린",
+                "라우릴하이드록시설테인",
+                "소듐클로라이드",
+                "소듐메틸코코일타우레이트",
+                "카프릴릴글라이콜",
+                "1,2-헥산다이올",
+                "헥사데센",
+                "테트라데센",
+                "살리실릭애씨드",
+                "다이소듐코코암포다이아세테이트",
+                "소듐설페이트",
+                "폴리쿼터늄-10",
+                "귀리커넬추출물",
+                "4-터피네올",
+                "브로콜리추출물",
+                "부틸렌글라이콜",
+                "다이소듐이디티에이",
+                "흰버드나무껍질추출물",
+                "헥실렌글라이콜",
+                "매실추출물",
+                "오레가노잎추출물",
+                "편백잎추출물",
+                "브루셀스프라우트추출물",
+                "글라이콜릭애씨드",
+                "쇠비름추출물",
+                "육계나무껍질추출물",
+                "황금추출물",
+                "락토바실러스/콩발효추출물",
+                "티트리잎오일",
+                "에틸헥실글리세린"
+              ],
+              "ingredientCount": 32,
+              "exactOrderedMatchCurrentSingle": true,
+              "exactOrderedMatchPreviousMain": false,
+              "manufacturer": "㈜나우코스 / ㈜스트롱플러스",
+              "market": "KR",
+              "note": "현재 공식 세트 SKU84의 해당 120ml 본품 별도 법정 고시도 현재 공식 단품 SKU32 순서와 32개 전부 정확 일치. 기존 저장 처방은 성분 집합 동일, 순서 변경 실제 관찰. 적용 개정일·현행 라벨 미확인."
+            }
           },
           {
             "id": "listed:3abf6bc434665da1d3be5cd5",
@@ -70753,7 +70841,7 @@
           }
         ],
         "status": "read_only_replay_preservation_delta_301_old_298_new_3",
-        "nextAction": "피몽쉐·포맨트 자동 추출 식별 문제 조사. 트러블레스 본품/세트 순서 불일치 독립 확인·정정 후보. 기존 main 301개 유지, 안전한 검증 전 병합 보류."
+        "nextAction": "피몽쉐·포맨트 자동 식별 추출 오류 원인 정정; 트러블레스 현행 두 공식 고시 일치/기존 순서 차이 적용 시점·본품 라벨 및 처방 해시 영향 별도 검증. 기존 main 301개 유지, 안전한 검증 전 병합 보류."
       },
       "status": "publication_preservation_delta_requires_source_recheck",
       "nextAction": "피몽쉐·포맨트 자동 추출 식별 문제 조사. 트러블레스 본품/세트 순서 불일치 독립 확인·정정 후보. 기존 main 301개 유지, 안전한 검증 전 병합 보류."
@@ -76056,7 +76144,7 @@
         }
       ],
       "source": "국내 올리브영 SKU 3개 공개 법정 고시 전체 38/12/22개 직접 확인, 타판매처 처방 충돌 분리.",
-      "nextAction": "피몽쉐·포맨트 자동 추출 식별 문제 조사. 트러블레스 본품/세트 순서 불일치 독립 확인·정정 후보. 기존 main 301개 유지, 안전한 검증 전 병합 보류.",
+      "nextAction": "피몽쉐·포맨트 자동 식별 추출 오류 원인 정정; 트러블레스 현행 두 공식 고시 일치/기존 순서 차이 적용 시점·본품 라벨 및 처방 해시 영향 별도 검증. 기존 main 301개 유지, 안전한 검증 전 병합 보류.",
       "latestReplay": {
         "pr": 1290,
         "head": "ea094237c2758de48bd99a03b505fe71f102ae80",
@@ -76512,7 +76600,51 @@
             "previousSourceUrl": "https://troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%AA%A8%EA%B3%B5-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4-3%EC%A2%85-%EC%84%B8%ED%8A%B8/84/category/63/display/1/",
             "checkedAt": "2026-12-26T17:55:25Z",
             "mainCommit": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50",
-            "observation": "공식 국내 SKU32 120ml 본품 법정 고시 32개 동일 성분 집합, 순서가 기존 세트 SKU84 근거와 차이. 실제 개정 적용일 미확인. 본품 고시 우선 검증 및 처방 해시/추천 연계 영향 점검 필요."
+            "observation": "공식 국내 SKU32 120ml 본품 법정 고시 32개 동일 성분 집합, 순서가 기존 세트 SKU84 근거와 차이. 실제 개정 적용일 미확인. 본품 고시 우선 검증 및 처방 해시/추천 연계 영향 점검 필요.",
+            "currentSetDisclosure": {
+              "sourceUrl": "https://troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%AA%A8%EA%B3%B5-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4-3%EC%A2%85-%EC%84%B8%ED%8A%B8/84/category/63/display/1/",
+              "checkedAt": "2026-12-26T17:56:20Z",
+              "ingredients": [
+                "정제수",
+                "소듐C14-16올레핀설포네이트",
+                "글리세린",
+                "라우릴하이드록시설테인",
+                "소듐클로라이드",
+                "소듐메틸코코일타우레이트",
+                "카프릴릴글라이콜",
+                "1,2-헥산다이올",
+                "헥사데센",
+                "테트라데센",
+                "살리실릭애씨드",
+                "다이소듐코코암포다이아세테이트",
+                "소듐설페이트",
+                "폴리쿼터늄-10",
+                "귀리커넬추출물",
+                "4-터피네올",
+                "브로콜리추출물",
+                "부틸렌글라이콜",
+                "다이소듐이디티에이",
+                "흰버드나무껍질추출물",
+                "헥실렌글라이콜",
+                "매실추출물",
+                "오레가노잎추출물",
+                "편백잎추출물",
+                "브루셀스프라우트추출물",
+                "글라이콜릭애씨드",
+                "쇠비름추출물",
+                "육계나무껍질추출물",
+                "황금추출물",
+                "락토바실러스/콩발효추출물",
+                "티트리잎오일",
+                "에틸헥실글리세린"
+              ],
+              "ingredientCount": 32,
+              "exactOrderedMatchCurrentSingle": true,
+              "exactOrderedMatchPreviousMain": false,
+              "manufacturer": "㈜나우코스 / ㈜스트롱플러스",
+              "market": "KR",
+              "note": "현재 공식 세트 SKU84의 해당 120ml 본품 별도 법정 고시도 현재 공식 단품 SKU32 순서와 32개 전부 정확 일치. 기존 저장 처방은 성분 집합 동일, 순서 변경 실제 관찰. 적용 개정일·현행 라벨 미확인."
+            }
           },
           {
             "id": "listed:3abf6bc434665da1d3be5cd5",
@@ -76588,7 +76720,7 @@
           }
         ],
         "status": "read_only_replay_preservation_delta_301_old_298_new_3",
-        "nextAction": "피몽쉐·포맨트 자동 추출 식별 문제 조사. 트러블레스 본품/세트 순서 불일치 독립 확인·정정 후보. 기존 main 301개 유지, 안전한 검증 전 병합 보류."
+        "nextAction": "피몽쉐·포맨트 자동 식별 추출 오류 원인 정정; 트러블레스 현행 두 공식 고시 일치/기존 순서 차이 적용 시점·본품 라벨 및 처방 해시 영향 별도 검증. 기존 main 301개 유지, 안전한 검증 전 병합 보류."
       }
     },
     {
@@ -76610,7 +76742,59 @@
       "localReactTestsPassed": 4,
       "localPipelineTestsPassed": 35,
       "source": "국내 올리브영 정확 단품 SKU 3개 전체 고시 15/18/29개",
-      "nextAction": "최신 head 전체 CI 및 실제 게시 재현, 기존 활성 보존, 최신 main 통합 및 6시간 게시 가드 확인 후 병합."
+      "nextAction": "최신 head 전체 CI 및 실제 게시 재현, 기존 활성 보존, 최신 main 통합 및 6시간 게시 가드 확인 후 병합.",
+      "latestRemoteChecks": [
+        {
+          "id": 51985651366,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51985651364,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51985651378,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51985651394,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51985651417,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51985651426,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51985651392,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51985651430,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "ciRunId": 51985651392,
+      "replayRunId": 51985651378
     }
   ],
   "nextBatchResearch": {
