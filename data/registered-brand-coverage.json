@@ -94509,11 +94509,63 @@
           "url": "https://ndpskin.com/category/%EC%A0%84%EC%A0%9C%ED%92%88/48/",
           "scope": "공식 전제품",
           "pagesChecked": [
-            1
+            1,
+            2,
+            3,
+            4
           ],
-          "lastPage": null,
-          "listed": null,
-          "status": "partial_more_1_of_4"
+          "lastPage": 4,
+          "listed": 41,
+          "status": "last_page_checked_browser_more",
+          "pageCounts": [
+            12,
+            12,
+            12,
+            5
+          ],
+          "observedSkuIds": [
+            790,
+            761,
+            785,
+            789,
+            799,
+            803,
+            801,
+            810,
+            793,
+            796,
+            805,
+            811,
+            748,
+            749,
+            795,
+            792,
+            817,
+            774,
+            769,
+            766,
+            764,
+            763,
+            772,
+            775,
+            871,
+            870,
+            869,
+            868,
+            867,
+            813,
+            809,
+            802,
+            798,
+            797,
+            787,
+            786,
+            760,
+            759,
+            753,
+            752,
+            751
+          ]
         },
         {
           "url": "https://ndpskin.com/category/%ED%86%A0%EB%84%88%EC%97%90%EC%84%BC%EC%8A%A4/410/",
@@ -94565,7 +94617,7 @@
         }
       ],
       "unconfirmed": [
-        "전제품 More 1/4 후 2~4 페이지 공개 조회 미확인; 각 4개 카테고리 보이는 목록과 직접 고시 확인, 사이트맵·독립 국내 판매처 전수 미확인.",
+        "브라우저 실제 More 버튼 3회로 4/4, 최종 41 판매 행(세트·마스크·미니·핸드 포함) 대조 완료. 공식 카테고리 및 직접 고시 확인. 독립 판매처 브랜드관/사이트맵 전수는 미확인.",
         "SKU 798 베베바이옴 세럼 30ml 기존 20ml listed:4215ff87d6f0093673d0cebf, SKU 790 시카 플라센타 120ml 기존 50ml listed:0bdc31b93c8dd5863ac95fb7. 용량 옵션·동일성 검토 (신규 고유 제품 미집계), SKU 801 국소 스팟 크림 범위 검토."
       ],
       "candidates": [
@@ -100401,7 +100453,33 @@
         "pr": 1289,
         "head": "c92ecde8611ba4aeebb1747ceab3e439a7aa6a16",
         "status": "open_ci_pending",
-        "validateRunId": 51969947366
+        "validateRunId": 51969947366,
+        "checks": [
+          {
+            "id": 51969947366,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 51969947368,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51969947292,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 51969947294,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
       }
     ],
     "nextBrandKey": "ootd",
@@ -100415,7 +100493,7 @@
     },
     "blockedSources": [
       "DHC 국내 공식/수입처 확인 불가; 해외직구는 대체하지 않음.",
-      "LBB 독립 판매처/사이트맵, NDP 전제품 More 2~4 및 독립 판매처/사이트맵 미확인."
+      "LBB·NDP 독립 판매처/사이트맵 미확인. NDP 공식 전제품 More 마지막 페이지 4/4 확인 복구."
     ],
     "production": {
       "checkedAt": "2026-12-26T15:43:30.000Z",
@@ -100451,7 +100529,19 @@
         "runId": 51969369506,
         "status": "in_progress_at_check"
       }
-    }
+    },
+    "recheckedBlockedBrands": [
+      {
+        "brand": "미닉",
+        "observed": "검색 인덱스 무신사 SKU 5524208 단독 30ml 가격 존재하지만 독립 화해 자료에서 40ml 커버로션 기획 동봉 옵션만 확인. 공식몰 스킨케어 200ml 확인; 30ml 정규 본품 독립 직접 증거 없음. 기존 403 경로 재요청하지 않음.",
+        "sources": [
+          "https://www.hwahae.co.kr/goods/77723?goods_tab=review_ingredients",
+          "https://minic.store/product/list.html?cate_no=60",
+          "https://www.musinsa.com/products/5524208"
+        ],
+        "status": "hold_no_new_candidate"
+      }
+    ]
   },
   "formulaReviewHandoffs": [
     {
