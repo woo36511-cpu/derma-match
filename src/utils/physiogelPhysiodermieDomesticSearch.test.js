@@ -79,7 +79,11 @@ const listings = [
   }
 ];
 
-test.each(listings)("finds and restores domestic search listing $name", listing => {
+const reviewedCounts = new Map([["listed:f4ad5298561d7ea53df44106", 26]]);
+const reviewedListings = listings.filter(listing => reviewedCounts.has(listing.id));
+const unreviewedListings = listings.filter(listing => !reviewedCounts.has(listing.id));
+
+const assertSearchAndHistory = listing => {
   const product = getRoutineLookupProduct(listing.id);
   const query = [listing.name, listing.volume].filter(Boolean).join(" ");
   expect(product).toMatchObject(listing);
@@ -87,9 +91,21 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
+  return product;
+};
+
+test.each(unreviewedListings)("finds and restores unreviewed domestic search listing $name", listing => {
+  const product = assertSearchAndHistory(listing);
   expect(formulas[product.id]).toBeUndefined();
   expect(readOfficialFormula(null, product)).toBeNull();
-  expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
+});
+
+test.each(reviewedListings)("finds and restores reviewed domestic search listing $name", listing => {
+  const product = assertSearchAndHistory(listing);
+  const formula = formulas[product.id];
+  expect(formula.ingredients).toHaveLength(reviewedCounts.get(listing.id));
+  expect(readOfficialFormula(null, product, Date.parse(formula.checkedAt))).toEqual(formula);
 });
 
 test("preserves existing domestic variant and retailer identities", () => {
