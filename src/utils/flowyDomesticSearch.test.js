@@ -67,6 +67,10 @@ const listings = [
   }
 ];
 
+const reviewedCounts = new Map([["listed:df805afc6b4097e389cdd187",56]]);
+const unverifiedListings = listings.filter(listing => !reviewedCounts.has(listing.id));
+const verifiedListings = listings.filter(listing => reviewedCounts.has(listing.id));
+
 test.each(listings)("finds and restores domestic search listing $name", listing => {
   const product = getRoutineLookupProduct(listing.id);
   const query = [listing.name, listing.volume].filter(Boolean).join(" ");
@@ -75,8 +79,6 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(formulas[product.id]).toBeUndefined();
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });
 
@@ -87,4 +89,19 @@ test("keeps existing PDRN offers and full size and mini identities separate", ()
   expect(cream.name).toContain("50ml");
   expect(getRoutineLookupProduct("listed:ec4ddd939aba015646096488").id).not.toBe(full.id);
   expect(getRoutineLookupProduct("listed:c6d54c9184a6c5e992bc982a").id).not.toBe("listed:1c018ea0abcc29a014de0233");
+});
+
+test.each(unverifiedListings)("keeps unverified FlowY product $name without a formula", listing => {
+  expect(formulas[listing.id]).toBeUndefined();
+  expect(readOfficialFormula(null, getRoutineLookupProduct(listing.id))).toBeNull();
+});
+
+test.each(verifiedListings)("verifies exact domestic FlowY legal disclosure for $name", listing => {
+  const product = getRoutineLookupProduct(listing.id);
+  const formula = formulas[listing.id];
+  const now = Date.parse(formula.checkedAt);
+  expect(formula.ingredients).toHaveLength(reviewedCounts.get(listing.id));
+  expect(readOfficialFormula(null, product, now)).toBe(formula);
+  expect(formula.sourceUrl).toBe(listing.listingUrl);
+  expect(readOfficialFormula(null, {...product, volume: "1ml"}, now)).toBeNull();
 });
