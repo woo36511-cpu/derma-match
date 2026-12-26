@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:43:40Z",
-  "baseCommit": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+  "updatedAt": "2026-12-26T04:48:56.121Z",
+  "baseCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
   "queue": [
     {
       "key": "비오투름",
@@ -2386,13 +2386,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "한스킨",
+  "nextBrandKey": "해피바스",
   "counts": {
     "queue": 476,
-    "brandsChecked": 444,
+    "brandsChecked": 447,
     "brandsFullyCovered": 37,
-    "newCandidates": 664,
-    "pendingPublication": 433
+    "newCandidates": 674,
+    "pendingPublication": 427
   },
   "brands": {
     "스콧해미쉬": {
@@ -2703,7 +2703,7 @@
       "checkedAt": "2026-12-03",
       "categories": {
         "cleanser": "국내 공식 세안 목록 끝까지 2건. 국내 판매처 어드밴스드 1건도 기존 ID 확인.",
-        "moisturizer": "Face Care 전체 5건을 마지막 페이지까지 대조해 기존 3건·누락 2건 확인.",
+        "moisturizer": "Face Care 최신 1페이지 5건 재대조. 공식 SKU 950·951·957과 기존 등록 페이스크림·집중보호크림이 현재 검색 카탈로그에 있음.",
         "toner": "확인한 공식 목록에 표시 없음",
         "serum": "확인한 공식 목록에 표시 없음"
       },
@@ -2716,7 +2716,8 @@
         {
           "url": "https://www.bioturm.co.kr/category/face-care/119/",
           "lastPage": 1,
-          "listed": 5
+          "listed": 5,
+          "lastRecheckedAt": "2026-12-26T04:48:56.121Z"
         },
         {
           "url": "https://www.bioturm.co.kr/category/best-seller/115/",
@@ -2850,14 +2851,16 @@
         "observation": "기존 5건 일치. 독립 판매처 전수 범위는 대조 대기."
       },
       "lastFaceCareRecheck": {
-        "checkedAt": "2026-12-22T12:46:20Z",
-        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
-        "pagesChecked": [
-          1
-        ],
+        "checkedAt": "2026-12-26T04:48:56.121Z",
         "lastPage": 1,
-        "listed": 5,
-        "notes": "공식 Face Care 공개 목록과 기존 SKU 대조. 독립 국내 판매처 전체 카탈로그 미확인.",
+        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
+        "confirmedExistingIds": [
+          "lookup:bioturm:950",
+          "lookup:bioturm:951",
+          "lookup:bioturm:957",
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061"
+        ],
         "newCandidates": 0
       },
       "latestAlternateFaceCareReview": {
@@ -41979,6 +41982,12 @@
         "checkedAt": "2026-12-21T18:53:19.000Z",
         "url": "https://www.ssg.com/disp/brandShop.ssg?brandId=2000013723",
         "scope": "공개 조회 도구로 브랜드관 대조. 전체 국내 얼굴용 단품 범위와 상세 미확인. 기존 후보 유지."
+      },
+      "latestPublicSourceRecheck": {
+        "checkedAt": "2026-12-26T04:48:56.121Z",
+        "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00084428&rccode=pc_detail_a003",
+        "existingLookupId": "listed:6f26cce0127e2ee61f9e66cc",
+        "note": "공개 검색 도구의 200ml 단품 고시와 기등록 상품을 대조. 오래된 고시로 재고·현행 버전을 갱신하지 않음. 공식 목록 접근 불가 기록 유지."
       }
     },
     "미프": {
@@ -90673,11 +90682,12 @@
           "officialProductUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%AC%B4%ED%96%A5-%ED%86%A0%EB%84%88300ml/548/category/166/display/1/",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "public_domestic_single_item_detail_observed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "representativeImageCandidateUrl": null,
           "photoStatus": "pending_independent_photo_review",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "brand": "하루하루원더",
@@ -90694,11 +90704,12 @@
           "officialProductUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9E%87-%EB%82%98%EC%9E%87-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%84%B8%EB%9F%BC-20ml/579/category/167/display/1/",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "public_domestic_single_item_detail_observed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "representativeImageCandidateUrl": null,
           "photoStatus": "pending_independent_photo_review",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "brand": "하루하루원더",
@@ -90715,11 +90726,12 @@
           "officialProductUrl": "https://www.haruharu.com/product/%EC%84%BC%ED%85%94%EB%9D%BC-4-txa-%EA%B2%94-%EC%84%B8%EB%9F%BC-30ml/568/category/167/display/1/",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "public_domestic_single_item_detail_observed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "representativeImageCandidateUrl": null,
           "photoStatus": "pending_independent_photo_review",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "brand": "하루하루원더",
@@ -90736,11 +90748,12 @@
           "officialProductUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/226/category/167/display/1/",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "public_domestic_single_item_detail_observed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "representativeImageCandidateUrl": null,
           "photoStatus": "pending_independent_photo_review",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         }
       ],
       "unconfirmed": [
@@ -90843,11 +90856,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:e5c84ce1da7d991818357a3c",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 3X 비타 오로라 세럼",
@@ -90864,11 +90878,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:29a62122f3ee9ddcb876f1cd",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 3X PDRN 보툴 세라믹 세럼",
@@ -90885,11 +90900,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:7cbfb019ec06688180e603d7",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 더블샷 12GF 코어 글로우 미스트 세럼",
@@ -90906,11 +90922,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:fad4e7a370f641ca7ed0afe1",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 퓨어샷 부스터 카밍 미스트 세럼",
@@ -90927,11 +90944,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:f4424a63f649ef5855f870ca",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 3X 비타 오로라 크림",
@@ -90948,11 +90966,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:b095b1f7ee53d8e57ef09ed4",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 3X PDRN 보툴 세라믹 크림",
@@ -90969,11 +90988,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:f3f5da3aaea1dc9209621635",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하멜 세라 수딩 크림",
@@ -90990,11 +91010,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:595dc656e6fb257548d8614c",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         }
       ],
       "unconfirmed": [
@@ -91095,11 +91116,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:4f0c51bc978513a2ca497bee",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하이클 라하 톤앤글로우 소프트닝 세럼",
@@ -91117,11 +91139,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:cd2da2f493cc78b885d0f5db",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하이클 히알판텐틴 모이스처 플럼핑 크림",
@@ -91139,11 +91162,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:dcfcb699c76e820402e22403",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         },
         {
           "name": "하이클 엑토판토 트리플 베리어 크림",
@@ -91161,11 +91185,12 @@
           "listingOnly": true,
           "checkedAt": "2026-12-26T02:41:08.079Z",
           "discontinuedStatus": "unconfirmed",
-          "registration": "open_ci_pending",
+          "registration": "merged_main_pending_production",
           "photoStatus": "pending_independent_photo_review",
           "id": "listed:20a1331fcef35a55c22bf2ec",
           "pr": 1263,
-          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4"
+          "prHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+          "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
         }
       ],
       "unconfirmed": [
@@ -91173,6 +91198,539 @@
       ],
       "existingLookupIds": [
         "listed:507b12e36e2e1fe56ee96211"
+      ]
+    },
+    "한스킨": {
+      "brand": "한스킨",
+      "aliases": [
+        "Hanskin",
+        "HANSKIN"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T04:48:56.121Z",
+      "sources": [
+        {
+          "url": "https://stores.auction.co.kr/celltrionskincure/List",
+          "scope": "셀트리온스킨큐어 직영 미니숍 전체·카테고리 공개 상단",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "최신 정렬 첫 화면과 관련 상품에서 공식 판매처 상세를 확인. 판매자 혼합 브랜드 전체 페이지 끝 미확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000499",
+          "scope": "올리브영 브랜드관 클렌징 및 스킨케어 메뉴·기획 카드",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "전체상품 목록 영역이 비어 있는 공개 응답과 일부 상품 카드 확인. 페이지 끝 미확인."
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "국내 본품, 용량 및 번호 직접 확인."
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "국내 본품, 용량 및 번호 직접 확인."
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "국내 본품, 용량 및 번호 직접 확인."
+        },
+        {
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "국내 본품, 용량 및 번호 직접 확인."
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000259098",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "국내 본품, 용량 및 번호 직접 확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "아라홍련 젤투폼 110ml 신규. 블랙헤드 폼·오일과 바나나밀크는 기존 ID 대조, 클렌징밤 제외.",
+        "toner": "어성초 토너패드 70매/160ml 및 스킨에센스 300ml 신규. 스킨에센스는 공식 판매처 스킨/토너 분류.",
+        "serum": "연꽃 PDRN 핑크볼 30ml 기존 ID. 직영몰의 아라연꽃 30ml 표기는 동일 버전 확인 전 별도 등록 보류.",
+        "moisturizer": "플럼핑 크림 50ml·올인원 로션 115ml 신규. 리얼 컴플렉션 모이스처 크림 50ml 기존 ID."
+      },
+      "candidates": [
+        {
+          "id": "listed:2fb1d9a68e6201f907479f5a",
+          "name": "한스킨 아라홍련 PDRN 젤투폼 프렙 클렌저",
+          "brand": "한스킨",
+          "brandAlias": "Hanskin",
+          "category": "cleanser",
+          "volume": "110ml",
+          "sourceProductId": "F480591191",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": null,
+          "retailerDetailUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/5b/82/9f/5b829f9896.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:b42de15f3d8452061ed2e7ab",
+          "name": "한스킨 아라홍련 PDRN 히알루론 광채 플럼핑 크림",
+          "brand": "한스킨",
+          "brandAlias": "Hanskin",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "F588839926",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": null,
+          "retailerDetailUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/58/11/44/581144d216.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:9a091e646d57d6f6ac2c8f49",
+          "name": "한스킨 순한 어성초 카밍 토너패드",
+          "brand": "한스킨",
+          "brandAlias": "Hanskin",
+          "category": "toner",
+          "volume": "160ml",
+          "sourceProductId": "C235551086",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": null,
+          "retailerDetailUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/58/ba/74/58ba743f43.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:2477e789b6d36aaee237d6eb",
+          "name": "한스킨 리얼 컴플렉션 히알루론 스킨에센스",
+          "brand": "한스킨",
+          "brandAlias": "Hanskin",
+          "category": "toner",
+          "volume": "300ml",
+          "sourceProductId": "C287735587",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": null,
+          "retailerDetailUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/4b/be/22/4bbe2217a6.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:31ef7dbc6e9c9796bbe67fe5",
+          "name": "한스킨 퍼펙트 올인원 로션",
+          "brand": "한스킨",
+          "brandAlias": "Hanskin",
+          "category": "moisturizer",
+          "volume": "115ml",
+          "sourceProductId": "A000000259098",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000259098",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": null,
+          "retailerDetailUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000259098",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        }
+      ],
+      "unconfirmed": [
+        "직영몰 및 올리브영 전체상품 최종 페이지, 독립 공식몰/사이트맵 미확인. 부가 옵션 및 판매처 중복 확인 필요."
+      ],
+      "existingLookupIds": [
+        "listed:fbad81e6ed157e71dfa1e641",
+        "listed:37b47d8db9e53dea5ba49fb3",
+        "listed:f3bcfca52e5737154310a1ac",
+        "listed:5400975df4bb11ed8d5452b4",
+        "listed:f3f345876a1966cfb61ca13e",
+        "listed:67559f070560b8b83962a712",
+        "listed:c95f28c7b26645b241838536",
+        "listed:333b85afbe94d3007e31735b",
+        "listed:82a1e8a221da2211543678a2",
+        "listed:067717d60d959a75655d3a4a",
+        "listed:03a11edbcabc64b70d4c3711",
+        "listed:24a2689dfaa0343921c58da9",
+        "listed:344c1db5d374d5ddfffc9a31"
+      ]
+    },
+    "한율": {
+      "brand": "한율",
+      "aliases": [
+        "Hanyul",
+        "HANYUL"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T04:48:56.121Z",
+      "sources": [
+        {
+          "url": "https://www.hanyul.com/category/%EC%A0%84%EC%B2%B4/25/",
+          "scope": "국내 공식 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "공개 전체 목록 57개 고유 상품코드를 확인했고 하단에 다음 목록 페이지 없음. 별도 URL의 임의 page=2는 도구 오류로 완료 근거에 사용하지 않음."
+        },
+        {
+          "url": "https://www.hanyul.com/product/list.html?cate_no=29",
+          "scope": "공식 유형별 클렌징",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "공개 카테고리 목록 마지막까지 확인. 목록 시점 차이는 최신 공식 전체 목록의 개별 상세로 재확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/list.html?cate_no=30",
+          "scope": "공식 유형별 스킨/토너",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "공개 카테고리 목록 마지막까지 확인. 목록 시점 차이는 최신 공식 전체 목록의 개별 상세로 재확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/list.html?cate_no=31",
+          "scope": "공식 유형별 에멀젼/플루이드",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "공개 카테고리 목록 마지막까지 확인. 목록 시점 차이는 최신 공식 전체 목록의 개별 상세로 재확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/list.html?cate_no=32",
+          "scope": "공식 유형별 에센스/세럼",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "공개 카테고리 목록 마지막까지 확인. 목록 시점 차이는 최신 공식 전체 목록의 개별 상세로 재확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/list.html?cate_no=34",
+          "scope": "공식 유형별 크림",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "공개 카테고리 목록 마지막까지 확인. 목록 시점 차이는 최신 공식 전체 목록의 개별 상세로 재확인."
+        },
+        {
+          "url": "https://brand.amoremall.com/kr/ko/hanyul/all",
+          "scope": "제조사 판매몰 브랜드 전체",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "partial",
+          "note": "클렌징·스킨케어 필터 표시. 전체 목록 끝 미확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/%EB%B9%A8%EA%B0%84%EC%8C%80-%EB%B3%B4%EC%8A%B5%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/112/category/25/display/1/",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "공식 국내 제품 정체성·125ml 확인."
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000785&onlineProdSn=59288",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "아모레몰 개별 본품 판매 상세 확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/%EA%B7%B9%EC%A7%84-%EC%97%90%EB%A9%80%EC%A0%BC/98/category/31/display/1/",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "공식 국내 제품 정체성·125ml 확인."
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000090&onlineProdSn=19048",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "아모레몰 개별 본품 판매 상세 확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/94/category/31/display/1/",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "공식 국내 제품 정체성·125ml 확인."
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000178&onlineProdSn=18694",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "아모레몰 개별 본품 판매 상세 확인."
+        },
+        {
+          "url": "https://www.hanyul.com/product/%ED%95%9C%EC%9C%A8-%EC%86%A1%EB%8B%B4-%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/73/category/31/display/1/",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "공식 국내 제품 정체성·125ml 확인."
+        },
+        {
+          "url": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650001193&onlineProdSn=69991",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "아모레몰 개별 본품 판매 상세 확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "유자 팩폼·어린쑥 클렌징오일·극진 클렌징폼·흡착 팩폼·백화고 마사지크림 기존 검색과 대조. 밤 제외.",
+        "toner": "공식 스킨/토너와 전체의 패드·미스트 확인, 유사 버전은 기존 검색 유지.",
+        "serum": "쑥판텐 버블 세럼 90ml는 기등록 기획 본품에 대응. 나머지 세럼·에센스 기존 ID 대조, 독립 SKU 불명 기획 제외.",
+        "moisturizer": "공식 크림 및 에멀젼/플루이드 목록 대조, 국내 에멀젼·플루이드 4개 신규. 쑥판텐 진정 캡슐 크림 기존 검색 ID 유지."
+      },
+      "candidates": [
+        {
+          "id": "listed:5dbcc9af941540edf32f90b5",
+          "name": "한율 빨간쌀 보습탄력 에멀젼",
+          "brand": "한율",
+          "brandAlias": "Hanyul",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "112",
+          "listingUrl": "https://www.hanyul.com/product/%EB%B9%A8%EA%B0%84%EC%8C%80-%EB%B3%B4%EC%8A%B5%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/112/category/25/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": "https://www.hanyul.com/product/%EB%B9%A8%EA%B0%84%EC%8C%80-%EB%B3%B4%EC%8A%B5%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/112/category/25/display/1/",
+          "retailerDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000785&onlineProdSn=59288",
+          "representativeImageCandidateUrl": "https://images-kr.amoremall.com/products/111650000785/111650000785_01.jpg?1692341252741=&resize=1100%3A1100&shrink=1100%3A1100",
+          "representativeImageSourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000785&onlineProdSn=59288",
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:37cd48a5125cb5466cc1348e",
+          "name": "한율 극진 에멀젼",
+          "brand": "한율",
+          "brandAlias": "Hanyul",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "98",
+          "listingUrl": "https://www.hanyul.com/product/%EA%B7%B9%EC%A7%84-%EC%97%90%EB%A9%80%EC%A0%BC/98/category/31/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": "https://www.hanyul.com/product/%EA%B7%B9%EC%A7%84-%EC%97%90%EB%A9%80%EC%A0%BC/98/category/31/display/1/",
+          "retailerDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000090&onlineProdSn=19048",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:d92fecc54ada8c36eef4ccd8",
+          "name": "한율 어린쑥 수분진정 플루이드",
+          "brand": "한율",
+          "brandAlias": "Hanyul",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "94",
+          "listingUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/94/category/31/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/94/category/31/display/1/",
+          "retailerDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000178&onlineProdSn=18694",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        },
+        {
+          "id": "listed:340c9cff6a3875d55b026ad3",
+          "name": "한율 송담 탄력 에멀젼",
+          "brand": "한율",
+          "brandAlias": "Hanyul",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "73",
+          "listingUrl": "https://www.hanyul.com/product/%ED%95%9C%EC%9C%A8-%EC%86%A1%EB%8B%B4-%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/73/category/31/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": "https://www.hanyul.com/product/%ED%95%9C%EC%9C%A8-%EC%86%A1%EB%8B%B4-%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/73/category/31/display/1/",
+          "retailerDetailUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650001193&onlineProdSn=69991",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 도구 조회 오류. 아모레몰 전체·타 국내 판매처 및 리뉴얼 버전 재대조 필요."
+      ]
+    },
+    "해달씨": {
+      "brand": "해달씨",
+      "aliases": [
+        "Haedals",
+        "HAEDALS"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T04:48:56.121Z",
+      "sources": [
+        {
+          "url": "https://haedals.com/category/%EC%A0%9C%ED%92%88%EA%B5%AC%EB%A7%A4/42/",
+          "scope": "국내 공식 제품구매",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "숫자 1만 표시. 공통 다음·마지막 링크는 목록의 두 번째 페이지로 연결되지 않음."
+        },
+        {
+          "url": "https://haedals.com/",
+          "scope": "공식 홈 전체·진정·보습·세안·선케어 제품 카드",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "status": "last_page_checked",
+          "note": "제품구매 목록에는 안 보이는 아줄렌 로션 200ml 발견."
+        },
+        {
+          "url": "https://haedals.com/product/detail.html?product_no=50",
+          "scope": "국내 단품 상세",
+          "pagesChecked": [],
+          "lastPage": null,
+          "status": "detail_only",
+          "note": "200ml 단독구매 상세 확인."
+        }
+      ],
+      "categories": {
+        "cleanser": "LHA 클렌징폼 기존 SKU 37.",
+        "toner": "확인한 홈·제품구매에 토너 표시 없음.",
+        "serum": "아줄렌 앰플 SKU 48, PDRN 앰플 SKU 39 기존.",
+        "moisturizer": "쿨링크림 36·리커버리크림 44 기존, 공식 홈의 아줄렌 로션 SKU 50 신규."
+      },
+      "candidates": [
+        {
+          "id": "listed:9064917f4f5d3062a4e3c9ee",
+          "name": "해달씨 아줄렌 1100 딥블루 카밍 로션",
+          "brand": "해달씨",
+          "brandAlias": "Haedals",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "sourceProductId": "50",
+          "listingUrl": "https://haedals.com/product/detail.html?product_no=50",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialProductUrl": "https://haedals.com/product/detail.html?product_no=50",
+          "retailerDetailUrl": null,
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "checkedAt": "2026-12-26T04:48:56.121Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "국내 공식 또는 공식 판매처 단품 상세 확인",
+          "photoStatus": "pending_independent_photo_review",
+          "registration": "open_ci_pending",
+          "pr": 1267,
+          "prHead": "2561865e20e9462326c64e7e9f09c89314cbe75b"
+        }
+      ],
+      "unconfirmed": [
+        "공개 사이트맵 도구 조회 오류 및 독립 국내 유통처 전체 범위 미확인."
       ]
     }
   },
@@ -91241,8 +91799,8 @@
     ],
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 1263,
-    "newPrHead": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+    "newPr": 1267,
+    "newPrHead": "2561865e20e9462326c64e7e9f09c89314cbe75b",
     "newPrStatus": "open_ci_pending",
     "newlySubmitted": [
       "listed:bcbf63e25ab14e1d458fa21a",
@@ -92103,17 +92661,7 @@
     "reconciledMergedSearchPrs": [
       1235
     ],
-    "mainSearchRegisteredThisRun": [
-      "listed:834df212a67bd1e0a4ffd158",
-      "listed:4b36b2ea3d25d6dba6970b8e",
-      "listed:5dae4788b9c9a52c3785fe2e",
-      "listed:ef33987064bfd47b842818c6",
-      "listed:0084c87285a7a380fd72fb5e",
-      "listed:558132190a04c7b032f4fa68",
-      "listed:f231bf4f255b915ae5a7c480",
-      "listed:1255692bbcd24a6ea198beb0",
-      "listed:a71cb2a694f23f73a1bbc5ca"
-    ],
+    "mainSearchRegisteredThisRun": 16,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -93936,7 +94484,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+    "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -94601,8 +95149,8 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-26T02:43:40Z",
-      "latestObservedMain": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+      "checkedAt": "2026-12-26T04:48:56.121Z",
+      "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
       "aliasDeploymentId": "dpl_8Sjosc6zkVnnxmnH285Jjy8NrD8G",
       "aliasCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
       "readyState": "READY",
@@ -94612,8 +95160,10 @@
       "nextProductionEligibleAt": "2026-12-26T05:43:19.359Z",
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
-      "reason": "현재 10:15–16:15 KST 구간 운영 요청 없음, 직전 08:43:19 KST 요청으로 최소 6시간 미경과. 14:43:19 KST 이후 구간·최신 CI 재확인. 운영 대표 화면은 이전 회차 결과 유지.",
-      "mainWorkflowRunId": 51885210950,
+      "reason": "직전 운영 요청 08:43:19 KST. 10:15–16:15 KST 구간에서 14:43:19 KST 이후 최소 간격 충족, 운영 이력과 최신 CI 재확인.",
+      "latestCompletedValidateCandidate": "e1a1bc8b06729f6139e755b2e5b082a2e3bc8afc",
+      "latestCompletedValidateRunId": 51892053677,
+      "mainWorkflowRunId": 51898293204,
       "mainWorkflowStatus": "in_progress",
       "productionSearchVerifiedIds": []
     },
@@ -95370,7 +95920,149 @@
           "photoStatus": "pending_independent_photo_review"
         }
       ],
-      "formulaReviewAfterMainSearchRegistration": true
+      "formulaReviewAfterMainSearchRegistration": true,
+      "status": "merged_main_pending_production",
+      "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
+      "workflowRunId": 51885517192
+    },
+    "brandSearchEvidenceHandoffHanskinHanyulHaedals": {
+      "checkedAt": "2026-12-26T04:48:56.121Z",
+      "searchPr": 1267,
+      "head": "2561865e20e9462326c64e7e9f09c89314cbe75b",
+      "status": "open_ci_pending",
+      "formulaReviewAfterMainSearchRegistration": true,
+      "items": [
+        {
+          "id": "listed:2fb1d9a68e6201f907479f5a",
+          "name": "한스킨 아라홍련 PDRN 젤투폼 프렙 클렌저",
+          "brand": "한스킨",
+          "category": "cleanser",
+          "volume": "110ml",
+          "sourceProductId": "F480591191",
+          "officialDetailUrl": null,
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/5b/82/9f/5b829f9896.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F480591191",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:b42de15f3d8452061ed2e7ab",
+          "name": "한스킨 아라홍련 PDRN 히알루론 광채 플럼핑 크림",
+          "brand": "한스킨",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "F588839926",
+          "officialDetailUrl": null,
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/58/11/44/581144d216.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F588839926",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:9a091e646d57d6f6ac2c8f49",
+          "name": "한스킨 순한 어성초 카밍 토너패드",
+          "brand": "한스킨",
+          "category": "toner",
+          "volume": "160ml",
+          "sourceProductId": "C235551086",
+          "officialDetailUrl": null,
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/58/ba/74/58ba743f43.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C235551086",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:2477e789b6d36aaee237d6eb",
+          "name": "한스킨 리얼 컴플렉션 히알루론 스킨에센스",
+          "brand": "한스킨",
+          "category": "toner",
+          "volume": "300ml",
+          "sourceProductId": "C287735587",
+          "officialDetailUrl": null,
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+          "representativeImageCandidateUrl": "https://image.auction.co.kr/itemimage/4b/be/22/4bbe2217a6.jpg",
+          "representativeImageSourceUrl": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=C287735587",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:31ef7dbc6e9c9796bbe67fe5",
+          "name": "한스킨 퍼펙트 올인원 로션",
+          "brand": "한스킨",
+          "category": "moisturizer",
+          "volume": "115ml",
+          "sourceProductId": "A000000259098",
+          "officialDetailUrl": null,
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000259098",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:5dbcc9af941540edf32f90b5",
+          "name": "한율 빨간쌀 보습탄력 에멀젼",
+          "brand": "한율",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "112",
+          "officialDetailUrl": "https://www.hanyul.com/product/%EB%B9%A8%EA%B0%84%EC%8C%80-%EB%B3%B4%EC%8A%B5%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/112/category/25/display/1/",
+          "listingUrl": "https://www.hanyul.com/product/%EB%B9%A8%EA%B0%84%EC%8C%80-%EB%B3%B4%EC%8A%B5%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/112/category/25/display/1/",
+          "representativeImageCandidateUrl": "https://images-kr.amoremall.com/products/111650000785/111650000785_01.jpg?1692341252741=&resize=1100%3A1100&shrink=1100%3A1100",
+          "representativeImageSourceUrl": "https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111650000785&onlineProdSn=59288",
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:37cd48a5125cb5466cc1348e",
+          "name": "한율 극진 에멀젼",
+          "brand": "한율",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "98",
+          "officialDetailUrl": "https://www.hanyul.com/product/%EA%B7%B9%EC%A7%84-%EC%97%90%EB%A9%80%EC%A0%BC/98/category/31/display/1/",
+          "listingUrl": "https://www.hanyul.com/product/%EA%B7%B9%EC%A7%84-%EC%97%90%EB%A9%80%EC%A0%BC/98/category/31/display/1/",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:d92fecc54ada8c36eef4ccd8",
+          "name": "한율 어린쑥 수분진정 플루이드",
+          "brand": "한율",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "94",
+          "officialDetailUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/94/category/31/display/1/",
+          "listingUrl": "https://www.hanyul.com/product/%EC%96%B4%EB%A6%B0%EC%91%A5-%EC%88%98%EB%B6%84%EC%A7%84%EC%A0%95-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C/94/category/31/display/1/",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:340c9cff6a3875d55b026ad3",
+          "name": "한율 송담 탄력 에멀젼",
+          "brand": "한율",
+          "category": "moisturizer",
+          "volume": "125ml",
+          "sourceProductId": "73",
+          "officialDetailUrl": "https://www.hanyul.com/product/%ED%95%9C%EC%9C%A8-%EC%86%A1%EB%8B%B4-%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/73/category/31/display/1/",
+          "listingUrl": "https://www.hanyul.com/product/%ED%95%9C%EC%9C%A8-%EC%86%A1%EB%8B%B4-%ED%83%84%EB%A0%A5-%EC%97%90%EB%A9%80%EC%A0%BC/73/category/31/display/1/",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "photoStatus": "pending_independent_photo_review"
+        },
+        {
+          "id": "listed:9064917f4f5d3062a4e3c9ee",
+          "name": "해달씨 아줄렌 1100 딥블루 카밍 로션",
+          "brand": "해달씨",
+          "category": "moisturizer",
+          "volume": "200ml",
+          "sourceProductId": "50",
+          "officialDetailUrl": "https://haedals.com/product/detail.html?product_no=50",
+          "listingUrl": "https://haedals.com/product/detail.html?product_no=50",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": null,
+          "photoStatus": "pending_independent_photo_review"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -95378,59 +96070,75 @@
     "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음"
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T02:43:40Z",
-    "latestObservedMain": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+    "checkedAt": "2026-12-26T04:48:56.121Z",
+    "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
     "checkedBrands": [
-      "하멜",
-      "하이클"
+      "한스킨",
+      "한율",
+      "해달씨",
+      "비오투름",
+      "미샤"
     ],
-    "newCandidates": 12,
-    "verifiedDomesticCandidates": 12,
-    "mainSearchRegistered": 9,
+    "newQueueBrands": 3,
+    "revisitedBrands": [
+      "비오투름",
+      "미샤"
+    ],
+    "newCandidates": 10,
+    "verifiedDomesticCandidates": 10,
+    "mainSearchRegistered": 16,
     "mainSearchRegisteredIds": [
-      "listed:834df212a67bd1e0a4ffd158",
-      "listed:4b36b2ea3d25d6dba6970b8e",
-      "listed:5dae4788b9c9a52c3785fe2e",
-      "listed:ef33987064bfd47b842818c6",
-      "listed:0084c87285a7a380fd72fb5e",
-      "listed:558132190a04c7b032f4fa68",
-      "listed:f231bf4f255b915ae5a7c480",
-      "listed:1255692bbcd24a6ea198beb0",
-      "listed:a71cb2a694f23f73a1bbc5ca"
+      "listed:e5c84ce1da7d991818357a3c",
+      "listed:29a62122f3ee9ddcb876f1cd",
+      "listed:7cbfb019ec06688180e603d7",
+      "listed:fad4e7a370f641ca7ed0afe1",
+      "listed:f4424a63f649ef5855f870ca",
+      "listed:b095b1f7ee53d8e57ef09ed4",
+      "listed:f3f5da3aaea1dc9209621635",
+      "listed:595dc656e6fb257548d8614c",
+      "listed:4f0c51bc978513a2ca497bee",
+      "listed:cd2da2f493cc78b885d0f5db",
+      "listed:dcfcb699c76e820402e22403",
+      "listed:20a1331fcef35a55c22bf2ec",
+      "listed:96c625bf7838fd859d909d5a",
+      "listed:eee28abb84d9fb71cbd76963",
+      "listed:39c6f2bc1d5e1605ca3160ec",
+      "listed:74e549a18120e607972279e4"
     ],
     "productionSearchVerified": 0,
     "productionSearchVerifiedIds": [],
-    "nextBrandKey": "한스킨",
+    "nextBrandKey": "해피바스",
     "cumulativeProgress": {
       "queue": 476,
-      "brandsChecked": 444,
+      "brandsChecked": 447,
       "brandsFullyCovered": 37,
-      "newCandidates": 664,
-      "pendingPublication": 433
+      "newCandidates": 674,
+      "pendingPublication": 427
     },
     "blockedSources": [
-      "하멜 공개 사이트맵 도구 미지원; 국내 판매처 브랜드관 전체 미확인",
-      "하이클 무신사 브랜드숍 공개 목록 및 마지막 페이지 미확인; 국내 공식몰/사이트맵 미확인"
+      "한스킨 직영 판매처·올리브영 전체의 마지막 페이지 미확인",
+      "한율·해달씨 사이트맵 공개 조회 도구 오류",
+      "미샤 공식 목록 접근 제한 유지"
     ],
     "searchPrs": [
       {
-        "pr": 1260,
-        "status": "merged_main_pending_production",
-        "mergeCommit": "9d5df6ca37266ba5466883b966dffc9406be0b50",
-        "workflowRunId": 51873470899
-      },
-      {
         "pr": 1263,
         "head": "f4e17a9c9567862882e91e2cc626382f6698e7b4",
+        "status": "merged_main_pending_production",
+        "mergeCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
+        "workflowRunId": 51885517192
+      },
+      {
+        "pr": 1267,
+        "head": "2561865e20e9462326c64e7e9f09c89314cbe75b",
         "status": "open_ci_pending",
-        "localRegressionPassed": 16,
-        "newCandidates": 12,
-        "backlogReused": 4
+        "localRegressionPassed": 26,
+        "workflowRunId": 51898684133
       }
     ],
     "production": {
-      "checkedAt": "2026-12-26T02:43:40Z",
-      "latestObservedMain": "9d5df6ca37266ba5466883b966dffc9406be0b50",
+      "checkedAt": "2026-12-26T04:48:56.121Z",
+      "latestObservedMain": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
       "aliasDeploymentId": "dpl_8Sjosc6zkVnnxmnH285Jjy8NrD8G",
       "aliasCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
       "readyState": "READY",
@@ -95440,12 +96148,13 @@
       "nextProductionEligibleAt": "2026-12-26T05:43:19.359Z",
       "deploymentRequestedThisRound": false,
       "status": "held_minimum_six_hour_interval",
-      "reason": "현재 10:15–16:15 KST 구간 운영 요청 없음, 직전 08:43:19 KST 요청으로 최소 6시간 미경과. 14:43:19 KST 이후 구간·최신 CI 재확인. 운영 대표 화면은 이전 회차 결과 유지.",
-      "mainWorkflowRunId": 51885210950,
+      "reason": "직전 운영 요청 08:43:19 KST. 10:15–16:15 KST 구간에서 14:43:19 KST 이후 최소 간격 충족, 운영 이력과 최신 CI 재확인.",
+      "latestCompletedValidateCandidate": "e1a1bc8b06729f6139e755b2e5b082a2e3bc8afc",
+      "latestCompletedValidateRunId": 51892053677,
+      "mainWorkflowRunId": 51898293204,
       "mainWorkflowStatus": "in_progress",
       "productionSearchVerifiedIds": []
-    },
-    "notes": "하멜 공식 전체 2페이지 및 4개 제품군 마지막 페이지 확인. 하이클은 판매처 4개 단품 확인. 신규 후보 12건과 기존 원장 4건 PR 제출. 기존 전성분/추천 사용자 기록 변경 없음."
+    }
   },
   "formulaReviewHandoffs": [
     {
@@ -99451,6 +100160,230 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1249,
       "mainCommit": "01e9acd886ab3eb083935385119b28547e1cebb6"
+    },
+    {
+      "id": "listed:e5c84ce1da7d991818357a3c",
+      "name": "하멜 글로우 12GF 히알 에센스 토너",
+      "brand": "하멜",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "32",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=54&display_group=1&product_no=32",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=54&display_group=1&product_no=32",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:29a62122f3ee9ddcb876f1cd",
+      "name": "하멜 3X 비타 오로라 세럼",
+      "brand": "하멜",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "84",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=84",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=84",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:7cbfb019ec06688180e603d7",
+      "name": "하멜 3X PDRN 보툴 세라믹 세럼",
+      "brand": "하멜",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "82",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=82",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=82",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:fad4e7a370f641ca7ed0afe1",
+      "name": "하멜 더블샷 12GF 코어 글로우 미스트 세럼",
+      "brand": "하멜",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "29",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=29",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=29",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:f4424a63f649ef5855f870ca",
+      "name": "하멜 퓨어샷 부스터 카밍 미스트 세럼",
+      "brand": "하멜",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "28",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=28",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=56&display_group=1&product_no=28",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:b095b1f7ee53d8e57ef09ed4",
+      "name": "하멜 3X 비타 오로라 크림",
+      "brand": "하멜",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "85",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=55&display_group=1&product_no=85",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=55&display_group=1&product_no=85",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:f3f5da3aaea1dc9209621635",
+      "name": "하멜 3X PDRN 보툴 세라믹 크림",
+      "brand": "하멜",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "83",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=55&display_group=1&product_no=83",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=55&display_group=1&product_no=83",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:595dc656e6fb257548d8614c",
+      "name": "하멜 세라 수딩 크림",
+      "brand": "하멜",
+      "category": "moisturizer",
+      "volume": "80ml",
+      "sourceProductId": "38",
+      "sourceUrl": "https://hamelbeauty.com/product/detail.html?cate_no=55&display_group=1&product_no=38",
+      "officialProductUrl": "https://hamelbeauty.com/product/detail.html?cate_no=55&display_group=1&product_no=38",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:4f0c51bc978513a2ca497bee",
+      "name": "하이클 바하 딥 포어 미니마이징 토너",
+      "brand": "하이클",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "5075619",
+      "sourceUrl": "https://www.musinsa.com/products/5075619",
+      "officialProductUrl": null,
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:cd2da2f493cc78b885d0f5db",
+      "name": "하이클 라하 톤앤글로우 소프트닝 세럼",
+      "brand": "하이클",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "5075604",
+      "sourceUrl": "https://www.musinsa.com/products/5075604",
+      "officialProductUrl": null,
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:dcfcb699c76e820402e22403",
+      "name": "하이클 히알판텐틴 모이스처 플럼핑 크림",
+      "brand": "하이클",
+      "category": "moisturizer",
+      "volume": "70ml",
+      "sourceProductId": "5075540",
+      "sourceUrl": "https://www.musinsa.com/products/5075540",
+      "officialProductUrl": null,
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:20a1331fcef35a55c22bf2ec",
+      "name": "하이클 엑토판토 트리플 베리어 크림",
+      "brand": "하이클",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "5712470",
+      "sourceUrl": "https://www.musinsa.com/products/5712470",
+      "officialProductUrl": null,
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:96c625bf7838fd859d909d5a",
+      "name": "하루하루원더 블랙라이스 히알루로닉 무향 토너",
+      "brand": "하루하루원더",
+      "category": "toner",
+      "volume": "300ml",
+      "sourceProductId": "548",
+      "sourceUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%AC%B4%ED%96%A5-%ED%86%A0%EB%84%88300ml/548/category/166/display/1/",
+      "officialProductUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%AC%B4%ED%96%A5-%ED%86%A0%EB%84%88300ml/548/category/166/display/1/",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:eee28abb84d9fb71cbd76963",
+      "name": "하루하루원더 블랙라이스 나잇 나잇 레티놀 세럼",
+      "brand": "하루하루원더",
+      "category": "serum",
+      "volume": "20ml",
+      "sourceProductId": "579",
+      "sourceUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9E%87-%EB%82%98%EC%9E%87-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%84%B8%EB%9F%BC-20ml/579/category/167/display/1/",
+      "officialProductUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%82%98%EC%9E%87-%EB%82%98%EC%9E%87-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%84%B8%EB%9F%BC-20ml/579/category/167/display/1/",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:39c6f2bc1d5e1605ca3160ec",
+      "name": "하루하루원더 센텔라 4% TXA 겔 세럼",
+      "brand": "하루하루원더",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "568",
+      "sourceUrl": "https://www.haruharu.com/product/%EC%84%BC%ED%85%94%EB%9D%BC-4-txa-%EA%B2%94-%EC%84%B8%EB%9F%BC-30ml/568/category/167/display/1/",
+      "officialProductUrl": "https://www.haruharu.com/product/%EC%84%BC%ED%85%94%EB%9D%BC-4-txa-%EA%B2%94-%EC%84%B8%EB%9F%BC-30ml/568/category/167/display/1/",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
+    },
+    {
+      "id": "listed:74e549a18120e607972279e4",
+      "name": "하루하루원더 블랙라이스 히알루로닉 에센스",
+      "brand": "하루하루원더",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "226",
+      "sourceUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/226/category/167/display/1/",
+      "officialProductUrl": "https://www.haruharu.com/product/%EB%B8%94%EB%9E%99%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/226/category/167/display/1/",
+      "observedAt": "2026-12-26T04:48:56.121Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1263,
+      "mainCommit": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad"
     }
   ],
   "existingCatalogScopeIssues": {
