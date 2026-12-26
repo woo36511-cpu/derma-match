@@ -156,7 +156,7 @@
       "name": "아누아 PDRN 히알루론산 수분 캡슐 미스트 - 아누아 Anua",
       "volume": "100ml",
       "officialUrl": "https://anua.kr/product/detail.html?product_no=466",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -2342,7 +2342,7 @@
       "name": "보나쥬르 아크 컨트롤 그린티 로션",
       "volume": "150ml",
       "officialUrl": "https://www.bonajour.com/product/%EC%95%84%ED%81%AC-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EA%B7%B8%EB%A6%B0%ED%8B%B0-%EB%A1%9C%EC%85%98-150ml/114/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -5129,11 +5129,12 @@
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "brand_specific_identity_or_disclosure_unresolved",
       "retryAction": "inspect_brand_parser_and_exact_sku",
-      "declarationState": "unparseable",
+      "declarationState": "single",
+      "observedIngredientHash": "e3921359cbb390a7ab1f4ef17517f088e95abf3d276af9eca99d963967df7446",
       "name": "에이프릴스킨 당근 진정 세럼",
       "volume": "37ml",
       "officialUrl": "https://www.aprilskin.com/product/detail.html?product_no=1034",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "e3921359cbb390a7ab1f4ef17517f088e95abf3d276af9eca99d963967df7446",
       "formulaChanged": false
@@ -6881,15 +6882,122 @@
       "status": "exact_volume_needs_review"
     },
     "lookup:cellinshot:266": {
-      "status": "full_formula_or_identity_unconfirmed",
-      "failureReason": "ingredient_text_rejected_by_parser",
-      "retryAction": "inspect_full_ingredient_text",
-      "declarationState": "unparseable",
+      "status": "formula_analysis_ready_for_review",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "세틸에틸헥사노에이트",
+        "부틸렌글라이콜",
+        "하이드로제네이티드폴리아이소부텐",
+        "세틸알코올",
+        "나이아신아마이드",
+        "글리세릴스테아레이트",
+        "스테아릴알코올",
+        "1,2-헥산다이올",
+        "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+        "미리스틸알코올",
+        "향료",
+        "동백나무씨오일",
+        "아보카도오일",
+        "해바라기씨오일",
+        "라우릴알코올",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "판테놀(1,000ppm)",
+        "알란토인(500ppm)",
+        "아데노신",
+        "프로필렌글라이콜",
+        "잇꽃꽃추출물",
+        "치자추출물",
+        "폴스애플민트잎추출물",
+        "녹차추출물",
+        "타임잎추출물",
+        "덱스트린",
+        "하이드로제네이티드레시틴",
+        "소듐피씨에이",
+        "소듐락테이트",
+        "레시틴",
+        "알지닌",
+        "하이드록시에틸우레아",
+        "아스파틱애씨드",
+        "피씨에이",
+        "글라이신",
+        "알라닌",
+        "세린",
+        "발린",
+        "다이포타슘글리시리제이트",
+        "토코페릴아세테이트",
+        "아이소류신",
+        "트레오닌",
+        "프롤린",
+        "페닐알라닌",
+        "히스티딘",
+        "세라마이드엔피",
+        "에스에이치-올리고펩타이드-32에스피(0.01ppm)",
+        "에스에이치-올리고펩타이드-1(0.001ppm)",
+        "다이소듐이디티에이",
+        "에틸헥실글리세린"
+      ],
+      "hash": "7e653b43bf1cb6b90a84f73b1660c2f964b4e91bad7aa032d09d38c108fb8b68",
+      "declarationState": "single",
+      "observedIngredientHash": "7e653b43bf1cb6b90a84f73b1660c2f964b4e91bad7aa032d09d38c108fb8b68",
+      "ingredientSignals": [
+        {
+          "ingredient": "나이아신아마이드",
+          "concerns": [
+            "피지",
+            "모공",
+            "칙칙함"
+          ],
+          "possibleFit": "번들거림이 신경 쓰이거나 피부톤과 결을 함께 정리하고 싶은 편",
+          "caution": "민감 피부는 고함량 제품에서 자극을 느낄 수 있어 처음엔 순한 제품부터 보는 게 좋음"
+        },
+        {
+          "ingredient": "세라마이드엔피",
+          "concerns": [
+            "건조",
+            "민감",
+            "장벽"
+          ],
+          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
+          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
+        }
+      ],
+      "productFitReview": {
+        "texture": {
+          "status": "unconfirmed",
+          "description": null
+        },
+        "hydration": {
+          "humectants": [
+            "글리세린",
+            "부틸렌글라이콜"
+          ],
+          "emollients": [],
+          "perceivedLevel": "unconfirmed"
+        },
+        "irritation": {
+          "markers": [
+            {
+              "group": "fragrance",
+              "ingredients": [
+                "향료"
+              ]
+            }
+          ],
+          "sensitiveSkinFit": "unconfirmed"
+        },
+        "activeIngredients": {
+          "concentrations": [],
+          "concentrationStatus": "unconfirmed"
+        }
+      },
       "name": "셀인샷 egf 알란테놀 리페어 크림 트래블 에디션",
       "volume": "20ml",
       "officialUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-egf-%EC%95%8C%EB%9E%80%ED%85%8C%EB%86%80-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-20ml-%ED%8A%B8%EB%9E%98%EB%B8%94-%EC%97%90%EB%94%94%EC%85%98/266/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
+      "lastFormulaHash": "7e653b43bf1cb6b90a84f73b1660c2f964b4e91bad7aa032d09d38c108fb8b68",
       "formulaChanged": false
     },
     "lookup:cellinshot:271": {
@@ -32922,7 +33030,7 @@
       "name": "썸바이미 레티놀 인텐스 액티베이팅 세럼",
       "volume": "50ml",
       "officialUrl": "https://www.somebymi.co.kr/product/%EB%A0%88%ED%8B%B0%EB%86%80-%EC%9D%B8%ED%85%90%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B2%A0%EC%9D%B4%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/659/",
-      "attemptedAt": "2026-12-25T21:28:45.612Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35131,7 +35239,7 @@
       "name": "브이티 갈릭 AC 리들샷 젤 크림",
       "volume": "50ml",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1814",
-      "attemptedAt": "2026-12-24T20:30:47.455Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -47654,7 +47762,7 @@
       "name": "더스킨하우스 마린 액티브 세럼",
       "volume": "50ml",
       "officialUrl": "https://www.theskinhouse.co.kr/product/%EC%B4%89%EC%B4%89%ED%95%9C-%EC%88%98%EB%B6%84-%EB%B6%80%EC%8A%A4%ED%8C%85%EC%88%98%EB%B6%84%EA%B0%80%EB%93%9D-%ED%92%88%EC%9D%80-%EC%B4%89%EC%B4%89-%EB%AC%BC%EA%B4%91-%ED%94%BC%EB%B6%80%EB%A7%88%EB%A6%B0-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%84%B8%EB%9F%BC-50ml/342/",
-      "attemptedAt": "2026-12-25T21:28:45.612Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -49451,7 +49559,7 @@
       "name": "아리얼 엑스퍼트 그린 세라 크림 앰플",
       "volume": "30ml",
       "officialUrl": "https://ariul.co.kr/product/%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8-%EA%B7%B8%EB%A6%B0-%EC%84%B8%EB%9D%BC-%ED%81%AC%EB%A6%BC-%EC%95%B0%ED%94%8C-30ml/483/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "1fc360dfc13bf965778508496d0a4137ce5a5f72381dee8d255b009eeac35746",
       "formulaChanged": false
@@ -51850,7 +51958,7 @@
       "name": "엠브리올리스 미셀라 로션",
       "volume": "250ml",
       "officialUrl": "https://embryolissekorea.com/product/%EB%AF%B8%EC%85%80%EB%9D%BC-%EB%A1%9C%EC%85%98-250ml/15/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -52971,7 +53079,7 @@
       "name": "AHC 리뉴에이지 토탈 너리싱 토너, 130ml, 1개",
       "volume": "130ml",
       "officialUrl": "https://www.coupang.com/vp/products/230957534",
-      "attemptedAt": "2026-12-24T03:27:36.486Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "lastFormulaHash": "c3d0d2e1b6382098a06320d0c5da5bca9388623fd8935b15af30cdd44fc75d28",
       "formulaChanged": false
     },
@@ -92341,12 +92449,12 @@
     "item.gmarket.co.kr": 1798330364844,
     "drjart.co.kr": 1798340873044,
     "kiehls.co.kr": 1798340878564,
-    "laroche-posay.us": 1798340891780
+    "laroche-posay.us": 1798340891780,
+    "coupang.com": 1798346711036
   },
   "resume": {
     "remaining": [
       "lookup:mixsoon:209",
-      "lookup:vt:1814",
       "lookup:sidmool:77184",
       "lookup:sidmool:77185",
       "lookup:sidmool:76900",
@@ -92361,8 +92469,6 @@
       "lookup:skinfood:10322666",
       "lookup:skinfood:10322994",
       "lookup:skinfood:10323037",
-      "lookup:somebymi:659",
-      "lookup:theskinhouse:342",
       "lookup:theskinhouse:343",
       "lookup:theskinhouse:352",
       "lookup:theskinhouse:36",
@@ -92372,11 +92478,9 @@
       "lookup:theskinhouse:375",
       "lookup:yadah:590",
       "lookup:zipiderm:37",
-      "lookup:anua:466",
       "lookup:anua:496",
       "lookup:anua:586",
       "lookup:anua:587",
-      "lookup:aprilskin:1034",
       "lookup:aprilskin:1057",
       "lookup:aprilskin:1316",
       "lookup:aprilskin:1371",
@@ -92385,7 +92489,6 @@
       "lookup:aprilskin:1510",
       "lookup:aprilskin:837",
       "lookup:aprilskin:957",
-      "lookup:ariul:483",
       "lookup:ariul:518",
       "lookup:ariul:522",
       "lookup:ariul:525",
@@ -92394,7 +92497,6 @@
       "lookup:avca:293",
       "lookup:avca:302",
       "lookup:belif:1018",
-      "lookup:bonajour:114",
       "lookup:bonajour:115",
       "lookup:bonajour:116",
       "lookup:bonajour:160",
@@ -92407,8 +92509,6 @@
       "lookup:bonajour:91",
       "lookup:bonajour:94",
       "lookup:celimax:55",
-      "lookup:cellinshot:266",
-      "lookup:embryolisse:15",
       "lookup:embryolisse:30",
       "lookup:fation:1052",
       "lookup:fation:1074",
@@ -92422,7 +92522,6 @@
       "lookup:fation:664",
       "lookup:fation:777",
       "lookup:irecipe:173",
-      "listed:692d7235e44272db440544f8",
       "listed:974cfbc4e0164f94d9014cd4",
       "lookup:bioderma:1330",
       "lookup:bioderma:1332",
