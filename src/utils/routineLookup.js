@@ -125,8 +125,8 @@ const officialEntries = additional.map(product => {
       (product.volume && normalize(retail.volume) !== normalize(product.volume))) return product;
   backCompatLookupIds.set(product.id, retail.id);
   if (reviewed) usedReviewedRetailIds.add(reviewed.id);
-  return { ...product, ...retail, officialUrl: preserveReviewedRetailId ? reviewed.officialUrl : product.officialUrl,
-    ...(preserveReviewedRetailId ? {} : { experienceLookupId: product.id }), aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
+  return { ...product, ...retail,
+    ...(preserveReviewedRetailId ? { officialUrl: reviewed.officialUrl } : { experienceLookupId: product.id }), aliases: [...new Set([...(retail.aliases ?? []), product.name])] };
 });
 const retailEntries = activeRetail.filter(product =>
   !usedReviewedRetailIds.has(product.id) && !existingIdentities.has(identity(product)) &&
