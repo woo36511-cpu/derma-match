@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "supplemental_observations_only",
+  "baseSha": "e1cbf35dd804d479d84ea0edc32b3d7b220dfd58",
+  "checkedAt": "2026-12-27",
+  "approvalEffect": "none",
+  "strictEvidencePromotion": false,
+  "duplicateAudit": "Main strict/basic approvals, shared and alternate evidence checked; #1226 original observations and comments inspected; related PR searches; full historical branch/file duplicate audit remains pending. Only additional directions/label and cross-market discrepancy recorded; prior vitamin A product claim not counted again.",
+  "evaluationReference": {
+    "run": 51984911148,
+    "job": 160729648351,
+    "head": "4d7b186e4041b2a168a690b440e32633acdbee97",
+    "note": "Actual candidate log includes same ID/hash; after #1291 merge current main changed only cleanser format and associated test per comparison. Exact current-main evaluator not rerun; no promotion."
+  },
+  "records": [
+    {
+      "lookupId": "listed:5b6ec1f79a0bfefcede8c27c",
+      "formulaHash": "294ead8b06103451f6b01c6a6e5353c16fb437b403480652470d4b36dcbe1b5c",
+      "name": "클랍 A 클래식 리바이탈 세럼",
+      "volume": "30ml",
+      "canonicalSourceUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%A9-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
+      "status": "supplemental_only_individual_active_review",
+      "observations": [
+        {
+          "field": "useDirections",
+          "kind": "domestic_retailer_disclosure",
+          "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000818616301&salestrNo=6005&siteNo=6004",
+          "checkedAt": "2026-12-27",
+          "quote": "아침, 저녁 세안 후 세럼 단계에 사용합니다.",
+          "summary": "판매처 상품필수정보의 30ml 사용 안내, 국내 책임판매업자 (주)우리코스메틱 표시. 공식 제조사 사용법으로 승격하지 않음."
+        },
+        {
+          "field": "functionalLabel",
+          "kind": "domestic_retailer_disclosure",
+          "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000818616301&salestrNo=6005&siteNo=6004",
+          "checkedAt": "2026-12-27",
+          "quote": "해당사항 없음",
+          "summary": "기능성화장품 심사필여부 판매처 표기. 공식 법정 고시/정부 확인 아님."
+        },
+        {
+          "field": "crossMarketTargetAndCaution",
+          "kind": "overseas_manufacturer_reference_only",
+          "sourceUrl": "https://klapp-skincare.com/products/revital-serum",
+          "checkedAt": "2026-12-27",
+          "quote": "Skin type: dry skin mature skin. Contains vitamin A.",
+          "summary": "해외 제조사 1806 제품 페이지의 건성·성숙 피부 대상 및 비타민 A 주의. 국내 판매처의 모든 피부 사용 가능 표시와 차이가 있음. 현행 국내 처방/용량/시험 동일성 미확인, 국내 공식 피부타입·주의사항으로 승격 금지."
+        }
+      ],
+      "unresolved": [
+        "국내 공식 피부 대상 및 비타민 A 주의사항 확인",
+        "기존 #1226 레티닐팔미테이트 관련 개별 검토 및 실제 평가기의 반영 여부",
+        "해외 1806 제품과 국내 SKU 121 동일성 미확인"
+      ],
+      "notes": "기존 검수 전성분 재수집 및 수정 없음. 실제 자극, 효능 또는 임의 점수 생성 없음."
+    }
+  ]
+}
