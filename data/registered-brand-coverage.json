@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T22:44:33Z",
-  "baseCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
+  "updatedAt": "2026-12-26T23:52:23Z",
+  "baseCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,14 +2380,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "svr",
+  "nextBrandKey": "vt",
   "counts": {
     "queue": 475,
-    "brandsChecked": 469,
+    "brandsChecked": 471,
     "brandsFullyCovered": 37,
-    "newCandidates": 757,
-    "pendingPublication": 428,
-    "pendingPublicationCountBasis": "기존 대기 418건 + 이 회차 직접 확인 신규 10건, 운영 배포 없음. main 등록 5건은 배포 전까지 대기 포함."
+    "newCandidates": 759,
+    "pendingPublication": 430,
+    "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함."
   },
   "brands": {
     "스콧해미쉬": {
@@ -2895,6 +2895,23 @@
         "observation": "국내 컬리 오리지널 200mL 제품명을 직접 확인. 기존 listed:730593cdf83b6e67b18ad4a1과 동일 품목, 추가하지 않음. 기존 Face Care 5개 조사 결과 유지.",
         "newCandidates": 0,
         "remaining": "독립 판매처 브랜드관 전수 미확인"
+      },
+      "latestTargetedFaceCareCheck": {
+        "checkedAt": "2026-12-26T23:52:23Z",
+        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
+        "pagesChecked": [
+          1
+        ],
+        "lastPage": 1,
+        "confirmedExistingIds": [
+          "lookup:bioturm:950",
+          "lookup:bioturm:951",
+          "lookup:bioturm:957",
+          "listed:d32e6c6c75899def33124d8c",
+          "listed:26a417f7e89af509fb469061"
+        ],
+        "newCandidates": 0,
+        "remaining": "독립 국내 판매처 전체와 공개 사이트맵은 기존 대기."
       }
     },
     "프랭클리": {
@@ -95075,11 +95092,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 어성초 포어 제로 클렌징 오일",
@@ -95097,11 +95117,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 브라이트닝 키위 비타민씨 클렌징 오일",
@@ -95119,11 +95142,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 다크 스팟 비타민C 클렌징 젤",
@@ -95141,11 +95167,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 펩타이드 스킨 배리어 크림",
@@ -95163,11 +95192,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 스네일 뮤신 리프팅 크림",
@@ -95185,11 +95217,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 세라마이드 글로우 모이스처 크림",
@@ -95207,11 +95242,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 다크 스팟 비타민씨 크림",
@@ -95229,11 +95267,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 다크스팟 비타민씨 토너",
@@ -95251,11 +95292,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 클래리파잉 나이아신아마이드 세럼",
@@ -95273,11 +95317,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "OOTD 카퍼 펩타이드 콜라겐 글래스 스킨 앰플",
@@ -95295,11 +95342,14 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T19:48:01Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "queued_after_main_search_merge",
           "searchPr": 1299,
-          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac"
+          "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         }
       ]
     },
@@ -95386,14 +95436,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%AA%A8%EA%B3%B5-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-%EB%A6%AC%EC%96%BC%EC%83%B7-30ml/3794/category/565/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 히알루로닉 포어 리파인 코렉팅 세럼",
@@ -95411,14 +95464,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/565/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 콜라겐 바운스업 미스트 세럼",
@@ -95436,14 +95492,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%EB%AF%B8%EC%84%B8%EC%95%88%EA%B0%9C%EB%B6%84%EC%82%AC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%97%85-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-100ml/3957/category/565/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 살리로닉 폼 클렌저",
@@ -95461,14 +95520,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-180ml/3460/category/569/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 콜라겐 바운스업 듀얼수분크림",
@@ -95486,14 +95548,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%EC%86%8D%EA%B4%91%EB%93%80%EC%96%BC%ED%81%AC%EB%A6%BC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%97%85-%EB%93%80%EC%96%BC%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-60ml/3956/category/566/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 콜라겐 바운스업 베리어 크림",
@@ -95511,14 +95576,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%EC%9E%A5%EB%B2%BD%ED%83%84%EB%A0%A5%ED%81%AC%EB%A6%BC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%97%85-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/3799/category/566/display/2/?icid=PRODUCT_LIST.product_listrecommend",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 프렙 펩타로닉 모이스처 수분크림",
@@ -95536,14 +95604,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%ED%94%84%EB%A0%99-%ED%8E%A9%ED%83%80%EB%A1%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-55ml/3926/category/566/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 프렙 펩타로닉 모이스처 수분 젤크림",
@@ -95561,14 +95632,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%ED%94%84%EB%A0%99-%ED%8E%A9%ED%83%80%EB%A1%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%88%98%EB%B6%84-%EC%A0%A4%ED%81%AC%EB%A6%BC-55ml/3925/category/566/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 프렙 살리로닉 크림",
@@ -95586,14 +95660,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%81%AC%EB%A6%BC-55ml/3458/category/566/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         },
         {
           "name": "SNP 프렙 살리로닉 토너",
@@ -95611,14 +95688,17 @@
           "sourceType": "domestic_official_product",
           "checkedAt": "2026-12-26T22:44:33Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "search_merged_pending_production",
           "searchPr": 1299,
           "searchPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://snpmall.net/product/snp-%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-220ml/3456/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세에서 제품 이미지 존재 확인, 대표 이미지의 실제 원본 URL·권리·제품 식별 미검증. 검색과 별도로 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "queued_after_main_search_merge",
+          "registration": "merged",
+          "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+          "pr": 1299
         }
       ],
       "pendingIdentity": [
@@ -95653,10 +95733,195 @@
           "status": "scope_pending"
         }
       ]
+    },
+    "svr": {
+      "brand": "SVR",
+      "aliases": [
+        "에스브이알"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T23:52:23Z",
+      "categories": {
+        "cleanser": "올리브영 클렌징 탭 확인. 공식수입 판매 상세에서 토피알리즈 젤라방 400ml 신규 확인.",
+        "toner": "피지오퓨어 토너 200ml 기존 검색 확인.",
+        "serum": "올리브영 A·B3·C 30ml 앰플 3종 기존 검색 확인.",
+        "moisturizer": "토피알리즈 크림 400ml 신규 확인. 센시파인 하이드라 40ml GIFT와 별도 국내 단품 동일성 확인 대기."
+      },
+      "sources": [
+        {
+          "url": "https://linktr.ee/svrkr",
+          "status": "official_korean_store_links_checked"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A015737",
+          "status": "partial",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "scope": "대표 앰플 3종 및 탭. 전체 상품 및 추가 페이지 미확인."
+        },
+        {
+          "url": "https://www.ssg.com/disp/brandShop.ssg?brandId=2011012644",
+          "status": "public_search_index_and_item_details_only",
+          "lastPage": null,
+          "scope": "공개 검색과 단품 상세 2개 대조."
+        },
+        {
+          "url": "https://www.29cm.co.kr/store/brand/85008?brandId=85008&sort=RECOMMENDED",
+          "status": "partial",
+          "lastPage": null,
+          "scope": "브랜드 소개 확인, 상품 목록·마지막 페이지 미확인."
+        }
+      ],
+      "unconfirmed": [
+        "공식 네이버몰 링크 공개 조회 제한",
+        "올리브영·29CM·SSG 전체 브랜드 목록 및 사이트맵 미확인",
+        "센시파인 하이드라 크림 40ml 및 바이오틱 히알루 50ml 단품 대기"
+      ],
+      "candidates": [
+        {
+          "name": "SVR 토피알리즈 크림",
+          "category": "moisturizer",
+          "sourceProductId": "1000769061598",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000769061598&itemSsgCollectYn=N&salestrNo=6005&siteNo=6004",
+          "brand": "SVR",
+          "brandAlias": "에스브이알",
+          "volume": "400ml",
+          "usageArea": "face_and_body",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:8bd9c3d52622346dfcb5fd8e",
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000769061598&itemSsgCollectYn=N&salestrNo=6005&siteNo=6004",
+          "sourceType": "domestic_official_importer_retail_detail",
+          "checkedAt": "2026-12-26T23:52:23Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1303,
+          "searchPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
+          "photoStatus": "pending_independent_photo_review",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000769061598&itemSsgCollectYn=N&salestrNo=6005&siteNo=6004",
+          "photoObservation": "대표 이미지 표시 확인, 직접 URL과 게시 적격은 사진 담당 인계.",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인."
+        },
+        {
+          "name": "SVR 토피알리즈 젤라방",
+          "category": "cleanser",
+          "sourceProductId": "1000869815532",
+          "listingUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000869815532&salestrNo=6005&siteNo=6004",
+          "brand": "SVR",
+          "brandAlias": "에스브이알",
+          "volume": "400ml",
+          "usageArea": "face_and_body",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:976992459a7b0f309401bd09",
+          "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000869815532&salestrNo=6005&siteNo=6004",
+          "sourceType": "domestic_official_importer_retail_detail",
+          "checkedAt": "2026-12-26T23:52:23Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1303,
+          "searchPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
+          "photoStatus": "pending_independent_photo_review",
+          "representativeImageCandidateUrl": null,
+          "representativeImageSourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000869815532&salestrNo=6005&siteNo=6004",
+          "photoObservation": "대표 이미지 표시 확인, 직접 URL과 게시 적격은 사진 담당 인계.",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인."
+        }
+      ],
+      "pendingIdentities": [
+        {
+          "name": "SVR 센시파인 하이드라 크림",
+          "volume": "40ml",
+          "sourceProductId": "1000769062484",
+          "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000769062484&salestrNo=6005&siteNo=6004",
+          "reason": "공식수입 옵션 GIFT, 동일 국내 정규 단품 확인 대기."
+        },
+        {
+          "name": "SVR 바이오틱 히알루",
+          "volume": "50ml",
+          "sourceProductId": "2505703384",
+          "sourceUrl": "https://www.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505703384",
+          "reason": "확인한 국내 출처는 세트, 독립 단품 상세 대기."
+        }
+      ]
+    },
+    "vdl": {
+      "brand": "VDL",
+      "aliases": [
+        "브이디엘"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-26T23:52:23Z",
+      "categories": {
+        "cleanser": "공식 목록 1페이지 끝. 오일 200ml 기존 listed:cc745f54161376ec7e4d8b8a. 마스카라 리무버 제외.",
+        "toner": "공식 스킨케어 목록에서 대상 없음.",
+        "serum": "공식 스킨케어 목록에서 대상 없음. 픽서/미스트 범위 미확인.",
+        "moisturizer": "루미레이어 SKU KR52703282 메이크업 전 톤업용, 핸드크림과 함께 제외."
+      },
+      "sources": [
+        {
+          "url": "https://www.vdlcosmetics.com/product/list.jsp?cid1=C&cid2=A",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 4,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.vdlcosmetics.com/product/list.jsp?cid1=C&cid2=A&cid3=J&type=cate",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.vdlcosmetics.com/product/list.jsp?cid1=C&cid2=A&cid3=A&type=cate",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 2,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://www.lgcaremall.com/product/list/10072",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 33,
+          "status": "last_page_checked"
+        }
+      ],
+      "unconfirmed": [
+        "픽서/미스트 및 사이트맵 공개 조회에서 확인 불가",
+        "독립 국내 판매처 전수 미확인"
+      ],
+      "candidates": [],
+      "excludedDetails": [
+        {
+          "sourceProductId": "KR52703282",
+          "url": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703282",
+          "reason": "메이크업 전 톤업 효과용"
+        },
+        {
+          "sourceProductId": "KR52703305",
+          "url": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703305",
+          "reason": "마스카라 리무버"
+        }
+      ]
     }
   },
   "publication": {
-    "checkedAt": "2026-12-26T22:44:33Z",
+    "checkedAt": "2026-12-26T23:52:23Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-26T19:45:04Z",
       "latestObservedMain": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
@@ -95716,21 +95981,14 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
-    "newlyMerged": [
-      "listed:8a50ea84810f6e51e9cd7fd6",
-      "listed:d8b37adabb7d95115ab2a229",
-      "listed:81e8109368dba62e3bffee71",
-      "listed:445d2b69a9b41054bad6979e",
-      "listed:24f3a3d894c389f9bb8ef241",
-      "listed:662e41ad59157a36e1a5fb93"
-    ],
+    "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+    "newlyMerged": 1299,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
-    "newPr": 1299,
-    "newPrHead": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+    "newPr": 1303,
+    "newPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
     "newPrStatus": "open_ci_pending",
-    "newlySubmitted": 21,
+    "newlySubmitted": 2,
     "latestReadyProductionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
     "latestReadyProductionAt": "2026-12-26T19:42:51.532Z",
     "otherPendingPrs": [],
@@ -96287,9 +96545,10 @@
     "nextFormulaPending": 19,
     "eligibleMainBeforeMerge": "e8271579d70b3aadb54c2cee35926028fada29c2",
     "currentMainWorkflow": {
-      "id": 51073475900,
-      "headSha": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
-      "status": "in_progress"
+      "head": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "id": 52026838903,
+      "status": "in_progress",
+      "conclusion": null
     },
     "rejectedAttemptHistory": [
       {
@@ -96353,78 +96612,20 @@
       "state": "READY"
     },
     "lastProductionGateCheck": {
-      "checkedAt": "2026-12-22T16:41:20.305Z",
-      "latestObservedMain": "5134f352e3e2dcb2fd38599416a79810edde89b2",
-      "aliasDeploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
-      "aliasCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
+      "checkedAt": "2026-12-26T23:52:23Z",
+      "productionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-22T12:47:34.259Z",
-      "slotStartedAt": "2026-12-22T13:15:00.000Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "recentRequestStates": [
-        {
-          "id": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
-          "state": "READY",
-          "createdAt": "2026-12-22T12:47:34.259Z"
-        },
-        {
-          "id": "dpl_CTuhNQG8AkUf6ecYF3ZQf6UeVUB3",
-          "state": "READY",
-          "createdAt": "2026-12-22T06:47:18.180Z"
-        },
-        {
-          "id": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
-          "state": "READY",
-          "createdAt": "2026-12-22T00:46:57.880Z"
-        },
-        {
-          "id": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
-          "state": "READY",
-          "createdAt": "2026-12-21T18:46:44.184Z"
-        },
-        {
-          "id": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-          "state": "READY",
-          "createdAt": "2026-12-21T12:43:39.413Z"
-        },
-        {
-          "id": "dpl_D2XpFAmjZZbK7sfm7z3nAP9L6njk",
-          "state": "READY",
-          "createdAt": "2026-12-21T06:43:09.474Z"
-        },
-        {
-          "id": "dpl_3xHADiBGm4VpmtR17yck8MjQbk2Q",
-          "state": "READY",
-          "createdAt": "2026-12-20T23:46:42.084Z"
-        },
-        {
-          "id": "dpl_78ocnX2ZgoY6VR2rZubPsuGRX2Ki",
-          "state": "READY",
-          "createdAt": "2026-12-20T17:45:40.092Z"
-        },
-        {
-          "id": "dpl_H9hXABF7U6DdCasVAvVHmj5tceVb",
-          "state": "READY",
-          "createdAt": "2026-12-20T11:44:22.308Z"
-        },
-        {
-          "id": "dpl_4XhStwZGd1wdLQGTBqM5NJaQqbun",
-          "state": "READY",
-          "createdAt": "2026-12-20T05:40:48.871Z"
-        }
-      ],
-      "nextProductionEligibleAt": "2026-12-22T18:47:34.259Z",
-      "deploymentRequestedThisRound": false,
-      "status": "held_minimum_six_hour_interval",
-      "reason": "직전 운영 요청 후 6시간 미경과.",
-      "compareStatus": "ahead",
-      "mainAheadBy": 11,
-      "latestVerifiedMainCandidate": "5134f352e3e2dcb2fd38599416a79810edde89b2",
-      "mainWorkflowRunId": 51099722469,
-      "mainWorkflowConclusion": "success",
-      "latestVerifiedMainCandidateCIConfirmed": true,
-      "productionSearchVerifiedIds": []
+      "lastCreatedAt": "2026-12-26T19:42:16.388Z",
+      "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
+      "requestCreated": false,
+      "status": "hold_same_six_hour_slot_and_interval",
+      "latestVerifiedMainCandidate": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
+      "mainValidationRunId": 52019566413,
+      "latestMainCandidate": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "latestMainValidationRunId": 52026838903,
+      "latestMainValidationStatus": "in_progress",
+      "productionSearchVerified": 0
     },
     "latestProductionCheck": {
       "checkedAt": "2026-12-21T19:48:00.000Z",
@@ -96549,19 +96750,7 @@
     "mainWorkflowRunId": 51885210950,
     "mainWorkflowStatus": "in_progress",
     "newlyMergedSearchPrs": [
-      {
-        "pr": 1293,
-        "head": "20cd54291672e91083018a1f7255f292679c3703",
-        "mergeCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
-        "ids": [
-          "listed:fe9c3aca09dc398c63181cac",
-          "listed:03dd9b06908567b0402d8647",
-          "listed:24b5fe8b3d1b2670ae89fe3e",
-          "listed:13ee47fb5a75eedeb56684da",
-          "listed:9d58ef22a48e20f64e3d3930"
-        ],
-        "validationRunId": 51999253828
-      }
+      1299
     ],
     "reconciledMergedSearchPrs": [
       {
@@ -96586,7 +96775,7 @@
         ]
       }
     ],
-    "mainSearchRegisteredThisRun": 5,
+    "mainSearchRegisteredThisRun": 21,
     "latestProductionComparison": {
       "main": "91010cf87beb4f7c4d29f43004afd3dcbcf0f430",
       "production": "4178292a8aac26a2bfce4898178dff757a727e2e",
@@ -98252,7 +98441,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
+    "latestObservedMain": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -101119,6 +101308,15 @@
         "listed:13ee47fb5a75eedeb56684da",
         "listed:9d58ef22a48e20f64e3d3930"
       ]
+    },
+    "brandSearchEvidenceHandoffSvr": {
+      "pr": 1303,
+      "head": "e6c6e9eca0833855a56366ae0923344960c15a28",
+      "lookupIds": [
+        "listed:8bd9c3d52622346dfcb5fd8e",
+        "listed:976992459a7b0f309401bd09"
+      ],
+      "status": "photos_independent_formula_after_merge"
     }
   },
   "queueExclusions": {
@@ -101127,75 +101325,80 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T22:44:33Z",
-    "latestObservedMain": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
+    "checkedAt": "2026-12-26T23:52:23Z",
+    "latestObservedMain": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
     "checkedBrands": [
-      "SNP"
+      "SVR",
+      "VDL",
+      "비오투름"
     ],
     "newQueueBrands": [
-      "snp"
+      "svr",
+      "vdl"
     ],
-    "newCandidates": 10,
-    "verifiedDomesticCandidates": 10,
-    "newlySubmitted": 21,
-    "mainSearchRegistered": 5,
+    "newCandidates": 2,
+    "verifiedDomesticCandidates": 2,
+    "newlySubmitted": 2,
+    "mainSearchRegistered": 21,
     "productionSearchVerified": 0,
     "searchPrs": [
       {
-        "pr": 1293,
-        "head": "20cd54291672e91083018a1f7255f292679c3703",
-        "status": "merged",
-        "mergeCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
-        "validateRunId": 51999253828
-      },
-      {
         "pr": 1299,
         "head": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
+        "status": "merged",
+        "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+        "validateRunId": 52019906900
+      },
+      {
+        "pr": 1303,
+        "head": "e6c6e9eca0833855a56366ae0923344960c15a28",
         "status": "open_ci_pending",
-        "localRegressionTestsPassed": 22,
+        "localRegressionTestsPassed": 3,
         "workflowRuns": [
           {
             "name": "Product and app regression checks",
-            "id": 52019906900,
+            "id": 52027420099,
             "status": "queued",
             "conclusion": null
           },
           {
             "name": "Qualification approval proposal",
-            "id": 52019906912,
-            "status": "pending",
+            "id": 52027420114,
+            "status": "in_progress",
             "conclusion": null
           },
           {
             "name": "Qualification evidence dry run",
-            "id": 52019906910,
-            "status": "pending",
+            "id": 52027420169,
+            "status": "in_progress",
             "conclusion": null
           },
           {
             "name": "Basic care approval contract review",
-            "id": 52019906914,
+            "id": 52027420150,
             "status": "in_progress",
             "conclusion": null
           }
         ]
       }
     ],
-    "nextBrandKey": "svr",
+    "nextBrandKey": "vt",
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 469,
+      "brandsChecked": 471,
       "brandsFullyCovered": 37,
-      "newCandidates": 757,
-      "pendingPublication": 428,
-      "pendingPublicationCountBasis": "기존 대기 418건 + 이 회차 직접 확인 신규 10건, 운영 배포 없음. main 등록 5건은 배포 전까지 대기 포함.",
-      "percentChecked": 98.7
+      "newCandidates": 759,
+      "pendingPublication": 430,
+      "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함.",
+      "percentChecked": 99.2
     },
     "blockedSources": [
-      "SNP 전체목록 2~5페이지 실제 열람 불가, 공개 유형별 목록 확인 후 개별 상세로 대조. 판매처/사이트맵 대기."
+      "SVR 공식 네이버몰 및 올리브영·29CM 전체 상품 끝 페이지 미확인",
+      "VDL 픽서/미스트·사이트맵 미확인",
+      "비오투름 독립 판매처 기존 대기"
     ],
     "production": {
-      "checkedAt": "2026-12-26T22:44:33Z",
+      "checkedAt": "2026-12-26T23:52:23Z",
       "productionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
       "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
       "readyState": "READY",
@@ -101203,9 +101406,12 @@
       "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
       "requestCreated": false,
       "status": "hold_same_six_hour_slot_and_interval",
-      "latestVerifiedMainCandidate": "e1cbf35dd804d479d84ea0edc32b3d7b220dfd58",
-      "mainValidationRunId": 52002033156,
-      "mergeCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c"
+      "latestVerifiedMainCandidate": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
+      "mainValidationRunId": 52019566413,
+      "latestMainCandidate": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "latestMainValidationRunId": 52026838903,
+      "latestMainValidationStatus": "in_progress",
+      "productionSearchVerified": 0
     }
   },
   "formulaReviewHandoffs": [
@@ -105969,6 +106175,279 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1293,
       "mainCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c"
+    },
+    {
+      "id": "listed:0af5685aa0a2c9779def95c5",
+      "name": "OOTD 그린 플럼 약산성 클렌징 오일",
+      "brand": "OOTD",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceProductId": "182",
+      "sourceUrl": "https://ootdbeauty.kr/product/%EA%B7%B8%EB%A6%B0-%ED%94%8C%EB%9F%BC-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/182/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:dcf6c077f6a9230433e71762",
+      "name": "OOTD 어성초 포어 제로 클렌징 오일",
+      "brand": "OOTD",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceProductId": "183",
+      "sourceUrl": "https://ootdbeauty.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%ED%8F%AC%EC%96%B4-%EC%A0%9C%EB%A1%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/183/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:5870ff33bebc52c6b6e3ff85",
+      "name": "OOTD 브라이트닝 키위 비타민씨 클렌징 오일",
+      "brand": "OOTD",
+      "category": "cleanser",
+      "volume": "200ml",
+      "sourceProductId": "256",
+      "sourceUrl": "https://ootdbeauty.kr/product/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%ED%82%A4%EC%9C%84-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/256/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:ed7d8b756386194e62e30582",
+      "name": "OOTD 다크 스팟 비타민C 클렌징 젤",
+      "brand": "OOTD",
+      "category": "cleanser",
+      "volume": "250ml",
+      "sourceProductId": "268",
+      "sourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BCc-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4-250ml/268/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:829a1695817bed0768c5f08e",
+      "name": "OOTD 펩타이드 스킨 배리어 크림",
+      "brand": "OOTD",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "65",
+      "sourceUrl": "https://ootdbeauty.kr/product/%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%8A%A4%ED%82%A8-%EB%B0%B0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/65/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:24d2ca886cc938225b5f7b8c",
+      "name": "OOTD 스네일 뮤신 리프팅 크림",
+      "brand": "OOTD",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "sourceProductId": "66",
+      "sourceUrl": "https://ootdbeauty.kr/product/%EC%8A%A4%EB%84%A4%EC%9D%BC-%EB%AE%A4%EC%8B%A0-%EB%A6%AC%ED%94%84%ED%8C%85-%ED%81%AC%EB%A6%BC-100ml/66/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:de41d7aab0552ac14e09757a",
+      "name": "OOTD 세라마이드 글로우 모이스처 크림",
+      "brand": "OOTD",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "180",
+      "sourceUrl": "https://ootdbeauty.kr/product/%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%81%AC%EB%A6%BC-50ml/180/category/47/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:9aef4f4ba8dace20dfb6d741",
+      "name": "OOTD 다크 스팟 비타민씨 크림",
+      "brand": "OOTD",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "269",
+      "sourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:06dd82234aae4151446a4240",
+      "name": "OOTD 다크스팟 비타민씨 토너",
+      "brand": "OOTD",
+      "category": "toner",
+      "volume": "250ml",
+      "sourceProductId": "108",
+      "sourceUrl": "https://ootdbeauty.kr/product/%EB%8B%A4%ED%81%AC%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%86%A0%EB%84%88-250ml/108/category/53/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:2c8ed5ce958b42db0ad6c191",
+      "name": "OOTD 클래리파잉 나이아신아마이드 세럼",
+      "brand": "OOTD",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "110",
+      "sourceUrl": "https://ootdbeauty.kr/product/%ED%81%B4%EB%9E%98%EB%A6%AC%ED%8C%8C%EC%9E%89-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC-50ml/110/category/55/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:f66ade68a66f346b54869e29",
+      "name": "OOTD 카퍼 펩타이드 콜라겐 글래스 스킨 앰플",
+      "brand": "OOTD",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "306",
+      "sourceUrl": "https://ootdbeauty.kr/product/new-%EC%B9%B4%ED%8D%BC-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EA%B8%80%EB%9E%98%EC%8A%A4-%EC%8A%A4%ED%82%A8-%EC%95%B0%ED%94%8C-50ml/306/category/55/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:e0bec4e6c4ce4e3d64618ec7",
+      "name": "SNP 히알루로닉 모공 타이트닝 코렉팅 세럼 리얼샷",
+      "brand": "SNP",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "3794",
+      "sourceUrl": "https://snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EB%AA%A8%EA%B3%B5-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-%EB%A6%AC%EC%96%BC%EC%83%B7-30ml/3794/category/565/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:f628d1866fdc62d7ce9d758f",
+      "name": "SNP 히알루로닉 포어 리파인 코렉팅 세럼",
+      "brand": "SNP",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "3792",
+      "sourceUrl": "https://snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/565/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:4c845ff6c43b9bebf2cd4c99",
+      "name": "SNP 콜라겐 바운스업 미스트 세럼",
+      "brand": "SNP",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceProductId": "3957",
+      "sourceUrl": "https://snpmall.net/product/%EB%AF%B8%EC%84%B8%EC%95%88%EA%B0%9C%EB%B6%84%EC%82%AC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%97%85-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-100ml/3957/category/565/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:9905ee41d2d0fe9ed0585e30",
+      "name": "SNP 살리로닉 폼 클렌저",
+      "brand": "SNP",
+      "category": "cleanser",
+      "volume": "180ml",
+      "sourceProductId": "3460",
+      "sourceUrl": "https://snpmall.net/product/%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-180ml/3460/category/569/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:290db25137caa0b971d390ab",
+      "name": "SNP 콜라겐 바운스업 듀얼수분크림",
+      "brand": "SNP",
+      "category": "moisturizer",
+      "volume": "60ml",
+      "sourceProductId": "3956",
+      "sourceUrl": "https://snpmall.net/product/%EC%86%8D%EA%B4%91%EB%93%80%EC%96%BC%ED%81%AC%EB%A6%BC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%97%85-%EB%93%80%EC%96%BC%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-60ml/3956/category/566/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:925bccabdb3e65a4d16cbe2c",
+      "name": "SNP 콜라겐 바운스업 베리어 크림",
+      "brand": "SNP",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "3799",
+      "sourceUrl": "https://snpmall.net/product/%EC%9E%A5%EB%B2%BD%ED%83%84%EB%A0%A5%ED%81%AC%EB%A6%BC-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%97%85-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/3799/category/566/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:a21e716f3b30e36edab5a9fb",
+      "name": "SNP 프렙 펩타로닉 모이스처 수분크림",
+      "brand": "SNP",
+      "category": "moisturizer",
+      "volume": "55ml",
+      "sourceProductId": "3926",
+      "sourceUrl": "https://snpmall.net/product/%ED%94%84%EB%A0%99-%ED%8E%A9%ED%83%80%EB%A1%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-55ml/3926/category/566/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:02dc5715f23cc9a23d11e039",
+      "name": "SNP 프렙 펩타로닉 모이스처 수분 젤크림",
+      "brand": "SNP",
+      "category": "moisturizer",
+      "volume": "55ml",
+      "sourceProductId": "3925",
+      "sourceUrl": "https://snpmall.net/product/%ED%94%84%EB%A0%99-%ED%8E%A9%ED%83%80%EB%A1%9C%EB%8B%89-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%88%98%EB%B6%84-%EC%A0%A4%ED%81%AC%EB%A6%BC-55ml/3925/category/566/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:bcb887deb96ed9429630fd29",
+      "name": "SNP 프렙 살리로닉 크림",
+      "brand": "SNP",
+      "category": "moisturizer",
+      "volume": "55ml",
+      "sourceProductId": "3458",
+      "sourceUrl": "https://snpmall.net/product/%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%81%AC%EB%A6%BC-55ml/3458/category/566/display/1/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:1ac9dab10af34061ab9ad184",
+      "name": "SNP 프렙 살리로닉 토너",
+      "brand": "SNP",
+      "category": "toner",
+      "volume": "220ml",
+      "sourceProductId": "3456",
+      "sourceUrl": "https://snpmall.net/product/snp-%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-220ml/3456/",
+      "observedAt": "2026-12-26T23:52:23Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1299,
+      "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
     }
   ],
   "existingCatalogScopeIssues": {
