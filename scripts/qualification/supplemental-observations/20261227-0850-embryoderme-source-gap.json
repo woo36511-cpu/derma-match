@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "supplemental_observations_only",
+  "checkedAt": "2026-12-27",
+  "baseSha": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+  "approvalEffect": "none",
+  "strictEvidencePromotion": false,
+  "duplicateAudit": "Main canonical/alternate evidence and strict registry inspected, existing #1019 exact-ID batch inspected; targeted Embryolisse branch and PR search. Full historical branch audit incomplete. Existing domestic directions, precautions and face-use are not repeated as new evidence.",
+  "evaluationReference": {
+    "run": 52014645953,
+    "job": 160824772855,
+    "head": "d916e3dae94a37c235f477c048972b3ff3b31511",
+    "note": "Actual older PR planner: 620 verified, 36 ready_basic, 6 collect_basic; Embryoderme listed in basic priority queue with official_basic_role missing. Latest main differs from prior PR base in retail lookup and tests, current-main planner not yet reproduced."
+  },
+  "records": [
+    {
+      "lookupId": "listed:be836a474b392cb7c5243294",
+      "formulaHash": "d0b47774678fc12389efae8f389672069e4a29dc887a85f65f809d310a8ca2a3",
+      "name": "엠브리올리스 엠브리오덤 75ml",
+      "volume": "75ml",
+      "category": "moisturizer",
+      "canonicalSourceUrl": "https://embryolissekorea.com/product/%EC%97%A0%EB%B8%8C%EB%A6%AC%EC%98%A4%EB%8D%A4-75ml/14/category/53/display/1/",
+      "status": "supplemental_only_cross_market_identity_review",
+      "observations": [
+        {
+          "field": "role",
+          "kind": "overseas_official_claim_not_domestic_evidence",
+          "sourceUrl": "https://www.embryolisse.co.jp/c/trouble/smoothskin/embryoderme",
+          "quote": "保湿クリーム",
+          "summary": "일본 공식 75mL 제품은 보습 크림으로 분류. 국내 SKU 14의 보습 역할 검증을 위한 탐색 단서일 뿐."
+        },
+        {
+          "field": "skinTarget",
+          "kind": "overseas_official_target",
+          "sourceUrl": "https://embryolisse.co.uk/product/embryoderme-anti-aging-face-cream-for-dry-and-mature-skin/",
+          "quote": "Dry and mature skin",
+          "summary": "영국 공식은 건성·성숙 피부를 표시하나 국내 상품고시는 모든 피부. 국내 제품의 대상 피부로 자동 전용하지 않음."
+        },
+        {
+          "field": "texture",
+          "kind": "overseas_official_claim",
+          "sourceUrl": "https://www.embryolisse.co.jp/c/trouble/smoothskin/embryoderme",
+          "quote": "リッチなテクスチャー",
+          "summary": "제조사 일본 시장의 리치한 제형 표현. 국내 제품 사용감 측정치 아님."
+        },
+        {
+          "field": "sourceIdentity",
+          "kind": "cross_market_disclosure_comparison",
+          "sourceUrl": "https://www.embryolisse.co.jp/c/trouble/smoothskin/embryoderme",
+          "summary": "일본 75mL 공식 표시에서 PG가 TEA 뒤에 위치하고 레티닐팔미테이트가 토코페릴아세테이트 앞에 위치; 국내 SKU 14 기존 35개 표시 순서와 불일치. 단순 표시 규칙 차이인지 처방 변경인지는 미확인. 일본 보습·피부타입·시험 설명을 국내 현행 처방에 전용하지 않음."
+        }
+      ],
+      "unresolved": [
+        "국내 공식 페이지에는 크림 분류가 있으나 보습 역할 명시 미확인. 국내 현행 처방의 보습 역할·제형·내약성 및 기존 주의 성분 개별 평가 필요.",
+        "국내와 해외 처방 동일성 미확인; 제조사 국내 SKU 14 확인 필요."
+      ],
+      "contact": "02-532-2255",
+      "inquiryStatus": "not_sent"
+    }
+  ]
+}
