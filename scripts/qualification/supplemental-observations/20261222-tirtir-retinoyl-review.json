@@ -1,0 +1,68 @@
+{
+  "status": "research_only_pending_policy_review",
+  "baseSha": "61ae4f3d57cb4cbecafd5d6fa3af951f6b9b03a0",
+  "checkedAt": "2026-12-22",
+  "evaluation": {
+    "pr": 1202,
+    "head": "8ec0abcd6cb6c0bf94e49ce291746ac5ecbe8292",
+    "run": 50984353728,
+    "job": 157399713183,
+    "verifiedCount": 583,
+    "additionalReady": 18,
+    "scope": "15 original approved-subset records included in PR checkout; 18 are additional proposals, not main or production approvals"
+  },
+  "records": [
+    {
+      "lookupId": "listed:ed135ebf4001a0c2321dc758",
+      "name": "티르티르 비타 글루타치온 3X 토너",
+      "volume": "150ml",
+      "formulaHash": "b7ee229f5abf526860e6b0f23419aa41ffdf465fb3c31fcadde29c1e17341d76",
+      "sourceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/",
+      "observations": [
+        {
+          "field": "functionalLabel",
+          "quote": "미백/주름 개선 2중 기능성 화장품",
+          "kind": "official_disclosure"
+        },
+        {
+          "field": "ingredientReview",
+          "value": "소듐레티노일하이알루로네이트",
+          "kind": "existing_verified_formula_review"
+        }
+      ]
+    },
+    {
+      "lookupId": "listed:23950c7ee5affa8c72eb1875",
+      "name": "티르티르 비타 글루타치온 3X 크림",
+      "volume": "50ml",
+      "formulaHash": "999049aa739588bd41e8f0da288103efc3b12af0c6a6f406c21f87b5bf92b8e0",
+      "sourceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/",
+      "observations": [
+        {
+          "field": "functionalLabel",
+          "quote": "미백/주름 개선 2중 기능성 화장품",
+          "kind": "official_disclosure"
+        },
+        {
+          "field": "ingredientReview",
+          "value": "소듐레티노일하이알루로네이트",
+          "kind": "existing_verified_formula_review"
+        }
+      ]
+    }
+  ],
+  "ingredientReference": {
+    "sourceUrl": "https://kcia.or.kr/cid/search/ingd_view.php?no=22246",
+    "name": "Sodium Retinoyl Hyaluronate",
+    "definition": "레티노익애씨드와 하이알루로닉애씨드 반응 생성물의 소듐염",
+    "role": "피부컨디셔닝제(기타)",
+    "kind": "ingredient_identity_reference_only"
+  },
+  "limitations": [
+    "기존 검수 원장의 성분을 읽기만 했으며 다시 수집하거나 수정하지 않음.",
+    "두 제품에 해당 성분의 함량, 실제 자극, 임상 효능, 안전성 또는 규제상 위반을 단정하지 않음.",
+    "정확한 성분명만 별도 활성성분 검토로 보내는 정책 수정 제안이며 영구 배제 또는 기존 승인 철회 아님.",
+    "대상 두 ID는 추가 제안에서 발견, 기존 사용자 승인 22개/PR #1202의 15개 범위 외. 공식 출처·현행 검수 동일성 및 실제 CI 재검증 후 별도 승인 필요.",
+    "기존 main/관련 열린 PR 및 ID 검색으로 대조; 전체 과거 배치 중복 감사 미완료. 정식 근거 원장 승격 금지."
+  ]
+}
