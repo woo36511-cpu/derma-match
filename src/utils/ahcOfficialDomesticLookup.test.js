@@ -27,6 +27,18 @@ const listings = [
     "listingUrl": "https://www.ahc.co.kr/shop/product/productView?prdIdx=5923&prdCategory=0035&skinCategory=0081",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:dd6ac0c8c6862a0e8cefe979",
+    "name": "보호 하이퍼 말차 올인원 로션",
+    "brand": "BOHO",
+    "brandAlias": "보호",
+    "category": "moisturizer",
+    "volume": "100ml",
+    "sourceProductId": "A000000246717",
+    "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000246717",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 
