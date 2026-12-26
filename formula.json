@@ -254,7 +254,7 @@
       "name": "아로마티카 글로우 비타 씨 토닝 세럼 오렌지 앤 네롤리",
       "volume": "30ml",
       "officialUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2044",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -9697,7 +9697,7 @@
       "name": "닥터오라클 리에이젠® 리프트업 앰플",
       "volume": "30ml",
       "officialUrl": "https://www.droracle.co.kr/product/%EB%A6%AC%EC%97%90%EC%9D%B4%EC%A0%A0%C2%AE%EB%A6%AC%ED%94%84%ED%8A%B8%EC%97%85-%EC%95%B0%ED%94%8C-30ml/889/",
-      "attemptedAt": "2026-12-25T22:58:29.409Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -19253,7 +19253,7 @@
       "name": "메디필 물톡스 pdrn 피디알엔 히알 드롭 겔 크림",
       "volume": "50g",
       "officialUrl": "https://www.medipeel.co.kr/product/%EB%AC%BC%ED%86%A1%EC%8A%A4-pdrn-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%ED%9E%88%EC%95%8C-%EB%93%9C%EB%A1%AD-%EA%B2%94-%ED%81%AC%EB%A6%BC-50g/4056/",
-      "attemptedAt": "2026-12-26T00:11:26.722Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -23552,15 +23552,108 @@
       "formulaChanged": false
     },
     "lookup:numbuzin:49": {
-      "status": "full_formula_or_identity_unconfirmed",
-      "failureReason": "ingredient_text_rejected_by_parser",
-      "retryAction": "inspect_full_ingredient_text",
-      "declarationState": "unparseable",
+      "status": "formula_analysis_ready_for_review",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "나이아신아마이드",
+        "1,2-헥산다이올",
+        "부틸렌글라이콜",
+        "폴리글리세린-3",
+        "비타민나무수",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "트로메타민",
+        "에리스리톨",
+        "펜틸렌글라이콜",
+        "3-O-에틸아스코빅애씨드",
+        "에틸헥실글리세린",
+        "폴리글리세릴-4카프레이트",
+        "아데노신",
+        "글루타티온",
+        "하이드로제네이티드레시틴",
+        "다이소듐이디티에이",
+        "마데카소사이드",
+        "황련뿌리추출물",
+        "데실글루코사이드",
+        "카프릴릴글라이콜",
+        "세라마이드엔피",
+        "아스코빅애씨드",
+        "비사보롤",
+        "판테놀",
+        "토코페롤",
+        "알부틴",
+        "아세틸헥사펩타이드-8",
+        "헥사펩타이드-9",
+        "노나펩타이드-1",
+        "팔미토일펜타펩타이드-4",
+        "팔미토일트라이펩타이드-1",
+        "팔미토일테트라펩타이드-7"
+      ],
+      "hash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
+      "declarationState": "single",
+      "observedIngredientHash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
+      "ingredientSignals": [
+        {
+          "ingredient": "나이아신아마이드",
+          "concerns": [
+            "피지",
+            "모공",
+            "칙칙함"
+          ],
+          "possibleFit": "번들거림이 신경 쓰이거나 피부톤과 결을 함께 정리하고 싶은 편",
+          "caution": "민감 피부는 고함량 제품에서 자극을 느낄 수 있어 처음엔 순한 제품부터 보는 게 좋음"
+        },
+        {
+          "ingredient": "세라마이드엔피",
+          "concerns": [
+            "건조",
+            "민감",
+            "장벽"
+          ],
+          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
+          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
+        },
+        {
+          "ingredient": "판테놀",
+          "concerns": [
+            "민감",
+            "건조",
+            "진정"
+          ],
+          "possibleFit": "피부가 쉽게 붉어지거나 예민하고 건조함도 함께 느끼는 편",
+          "caution": "강한 트러블 개선 성분은 아니라서 주된 목적이 피지 관리면 다른 성분과 함께 보는 게 좋음"
+        }
+      ],
+      "productFitReview": {
+        "texture": {
+          "status": "unconfirmed",
+          "description": null
+        },
+        "hydration": {
+          "humectants": [
+            "글리세린",
+            "부틸렌글라이콜",
+            "판테놀"
+          ],
+          "emollients": [],
+          "perceivedLevel": "unconfirmed"
+        },
+        "irritation": {
+          "markers": [],
+          "sensitiveSkinFit": "unconfirmed"
+        },
+        "activeIngredients": {
+          "concentrations": [],
+          "concentrationStatus": "unconfirmed"
+        }
+      },
       "name": "넘버즈인 홀리데이 마켓 5번 글루타치온c 비타수액 에센셜 토너",
       "volume": "200ml",
       "officialUrl": "https://numbuzin.com/product/%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%EB%A7%88%EC%BC%93-5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/",
-      "attemptedAt": "2026-12-26T03:13:54.504Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
+      "lastFormulaHash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
       "formulaChanged": false
     },
     "lookup:numbuzin:50": {
@@ -28192,7 +28285,7 @@
       "name": "로벡틴 수분탄력 아쿠아 펩타이드 세럼",
       "volume": "30ml",
       "officialUrl": "https://rovectin.co.kr/product/%EC%88%98%EB%B6%84%ED%83%84%EB%A0%A5-%EC%95%84%EC%BF%A0%EC%95%84-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC-30ml/94/",
-      "attemptedAt": "2026-12-25T21:28:45.612Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35719,11 +35812,11 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "92f3e5e3123f0a0211867adde32a6472e80cf6b746244d40fadab618473a6741",
-      "unresolvedSince": "2026-12-25T21:28:45.612Z",
+      "unresolvedSince": "2026-12-26T04:43:45.089Z",
       "name": "야다 안티 티 토너",
       "volume": "100ml",
       "officialUrl": "https://www.yadah.co.kr/product/%EC%95%88%ED%8B%B0-%ED%8B%B0-%ED%86%A0%EB%84%88-100ml/13/",
-      "attemptedAt": "2026-12-25T21:28:45.612Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -88614,7 +88707,7 @@
       "name": "빌리프 시카 밤 크림",
       "volume": "50ml",
       "officialUrl": "https://belifmall.com/product/%EB%B9%8C%EB%A6%AC%ED%94%84-%EC%8B%9C%EC%B9%B4-%EB%B0%A4-%ED%81%AC%EB%A6%BC-50ml/29/",
-      "attemptedAt": "2026-12-26T03:13:54.504Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -88746,7 +88839,7 @@
       "name": "아브카 글로우 베리어 화잘먹 속광 카밍 로션",
       "volume": "200ml",
       "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%99%94%EC%9E%98%EB%A8%B9-%EC%86%8D%EA%B4%91-%EC%B9%B4%EB%B0%8D-%EB%A1%9C%EC%85%98-200ml/349/",
-      "attemptedAt": "2026-12-26T03:13:54.504Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -90895,7 +90988,7 @@
       "name": "믹순 프리미엄 병풀 세럼",
       "volume": "50ml",
       "officialUrl": "https://mixsoon.co.kr/product/%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EB%B3%91%ED%92%80-%EC%84%B8%EB%9F%BC-50ml/581/",
-      "attemptedAt": "2026-12-26T00:11:26.722Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -91910,7 +92003,7 @@
       "name": "마일드랩 딥멜라 pro 앰플",
       "volume": "50ml",
       "officialUrl": "https://mildlab.co.kr/product/%EB%94%A5%EB%A9%9C%EB%9D%BC-pro-%EC%95%B0%ED%94%8C-50ml/1917/",
-      "attemptedAt": "2026-12-26T03:13:54.504Z",
+      "attemptedAt": "2026-12-26T04:43:45.089Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -92268,22 +92361,16 @@
     "remaining": [
       "lookup:vt:1684",
       "lookup:vt:1685",
-      "lookup:medipeel:4056",
       "lookup:medipeel:4077",
-      "lookup:mixsoon:581",
       "lookup:mixsoon:1049",
       "lookup:mixsoon:185",
       "lookup:ilso:279",
       "lookup:curealoe:600",
-      "lookup:numbuzin:49",
-      "lookup:avca:349",
-      "lookup:belif:29",
       "lookup:blancnature:269",
       "lookup:blancnature:270",
       "lookup:celimax:565",
       "lookup:drhauschka:680",
       "lookup:ilso:271",
-      "lookup:mildlab:1917",
       "lookup:onething:332",
       "lookup:pevonia:727",
       "lookup:physiogel:634",
@@ -92350,7 +92437,6 @@
       "lookup:celimax:50",
       "lookup:celimax:51",
       "lookup:celimax:52",
-      "lookup:rovectin:94",
       "lookup:rovectin:97",
       "lookup:rovectin:98",
       "lookup:somebymi:607",
@@ -92375,7 +92461,6 @@
       "lookup:theskinhouse:375",
       "lookup:urang:56",
       "lookup:urang:66",
-      "lookup:yadah:13",
       "lookup:yadah:14",
       "lookup:yadah:420",
       "lookup:yadah:492",
@@ -92417,7 +92502,6 @@
       "lookup:ariul:525",
       "lookup:ariul:579",
       "lookup:ariul:586",
-      "lookup:aromatica:2044",
       "lookup:aromatica:2202",
       "lookup:aromatica:2243",
       "lookup:aromatica:2420",
@@ -92464,7 +92548,6 @@
       "lookup:drhauschka:616",
       "lookup:drhauschka:617",
       "lookup:drhauschka:618",
-      "lookup:droracle:889",
       "lookup:droracle:920",
       "lookup:droracle:987",
       "lookup:embryolisse:15",
