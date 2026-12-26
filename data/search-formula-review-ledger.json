@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:02:17.316Z",
+  "updatedAt": "2026-12-26T10:03:14.313Z",
   "catalogCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
   "previousVerifiedFormulaRecords": 614,
   "lastCheckedLookupId": "listed:ab0ebef734bd7d19410dff06",
@@ -57464,7 +57464,7 @@
     ],
     "newPr": 1278,
     "productionDeploymentRequested": false,
-    "notes": "#1269 전체 CI 및 실제 읽기 전용 재현 성공, 612→614 기존 손실 0; #1275 최신 main 통합 후 새 CI 진행. 피몽쉐 4개 공식 직접 원문(31/46/46/27), 후보 로컬 React 38/38 및 최신 스크립트 35/35 성공. 피부미 2개 전체 원문 미확인. 제로이드325 17개 및 기존 추천/사용자 기록 보존. 별도 운영 배포 없음. #1278 네 건 원문 검수 연결 PR 작성, 전체 CI 및 읽기 전용 재현 대기. #1275와 중복 ID 없음.",
+    "notes": "#1269 전체 CI 및 실제 읽기 전용 재현 성공, 612→614 기존 손실 0; #1275 최신 main 통합 후 새 CI 진행. 피몽쉐 4개 공식 직접 원문(31/46/46/27), 후보 로컬 React 38/38 및 최신 스크립트 35/35 성공. 피부미 2개 전체 원문 미확인. 제로이드325 17개 및 기존 추천/사용자 기록 보존. 별도 운영 배포 없음. #1278 네 건 원문 검수 연결 PR 작성, 전체 CI 및 읽기 전용 재현 대기. #1275와 중복 ID 없음. #1278 독립 4건 후보 로컬 관련 React 38/38 성공, 실제 mergeable=true 확인. 전체 원격 CI/재현 완료 전 병합 안 함.",
     "newPrHead": "eac6b046b97dd28e6785eb6fd7e00b7d64975110"
   },
   "mergeCommit": "07264376cfbd3dd92826faff255891ac63f0c38f",
@@ -73180,7 +73180,60 @@
       "ciRunId": 51931833292,
       "replayRunId": 51931833393,
       "source": "피몽쉐 국내 공식 직접 전체 고시 SKU 1637/1619/1638/1636 31/46/46/27개",
-      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음."
+      "nextAction": "#1275와 서로 다른 ID이나 4개 공통 append 및 테스트 파일 통합 필요시 최신 main 기준 보존 후 최신 head CI·게시 재현 재확인; 별도 운영 배포 없음.",
+      "localStandaloneCandidateTestsPassed": 38,
+      "mergeableAtCheck": true,
+      "checksObservedAt": "2026-12-26T10:03:14.312Z",
+      "latestRemoteChecks": [
+        {
+          "id": 51931833254,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51931833377,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833423,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833292,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833393,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833305,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 51931833364,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 51931833288,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     }
   ],
   "nextBatchResearch": {
