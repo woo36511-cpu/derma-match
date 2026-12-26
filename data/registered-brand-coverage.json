@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T00:52:31Z",
+  "updatedAt": "2026-12-26T00:55:42Z",
   "baseCommit": "89f56b78270665ee688c25e939298a3cdad198b8",
   "queue": [
     {
@@ -90400,8 +90400,10 @@
             4,
             5
           ],
-          "lastPage": 5,
-          "status": "last_visible_page_checked"
+          "lastPage": null,
+          "status": "visible_pages_checked_last_page_unconfirmed",
+          "lastVisiblePage": 5,
+          "note": "페이지 2는 서로 다른 캐시 시점. 5페이지에 다음 번호 미표시, 최종 페이지 링크 판독 및 6페이지 공개 조회 불가."
         },
         {
           "url": "https://www.haruharu.com/category/%ED%81%B4%EB%A0%8C%EC%A7%95/170/",
@@ -90702,7 +90704,8 @@
       ],
       "unconfirmed": [
         "국내 판매처 브랜드관 전수와 사이트맵 조회 미확인.",
-        "다른 크림 단품과 미스트의 용도 검수 남음."
+        "다른 크림 단품과 미스트의 용도 검수 남음.",
+        "페이지 2는 서로 다른 캐시 시점. 5페이지에 다음 번호 미표시, 최종 페이지 링크 판독 및 6페이지 공개 조회 불가."
       ]
     }
   },
@@ -92996,16 +92999,13 @@
       "mainCommit": "04cfe4ad55b4ce271e2dce5d8f2bcb12d02b63ff"
     },
     "latestCatalogPublicationBlock": {
-      "checkedAt": "2026-12-21T20:52:00.000Z",
-      "publicationRunId": 50887472445,
-      "jobId": 157074789320,
-      "head": "6cae16261ee0240d113495d8d93c53b746e55269",
-      "status": "photo_only_validated_combined_catalog_block_remains",
-      "photoMainCommit": "399b076d8b0d6c73ad03fa6954f8c4ff0e2e99ac",
-      "impact": "통합 변경이 검증에서 중단되어 사진만 검증 후 main에 반영. 운영 alias 유지. 현 회차 Vercel 배포는 6시간 간격 대기.",
-      "relatedFormulaLedger": "https://github.com/woo36511-cpu/derma-match/commit/78a5334c2c43242b6a0e6e998ce5f57e4d18bc1e",
-      "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/50887472445",
-      "previousPublicationRunId": 50749686080
+      "checkedAt": "2026-12-26T00:55:42Z",
+      "publicationRunId": 51835409747,
+      "jobId": 160253629503,
+      "status": "combined_catalog_validation_failed_photo_fallback_empty",
+      "impact": "정기 카탈로그 게시가 제품/전성분 연결 회귀 검증에서 중단됐고 별도 반영할 사진이 없어 새 게시가 이루어지지 않음. 이후 검증된 운영 alias a251be36 배포가 이미 성공. 이번 회차에 새 병합한 6개 검색 상품은 정상 6시간 게이트 및 main CI 대기.",
+      "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/51835409747",
+      "previousPublicationRunId": 50887472445
     },
     "brandSearchEvidenceHandoffTroublessTovegan": {
       "checkedAt": "2026-12-21T21:47:59.000Z",
@@ -94719,7 +94719,8 @@
     },
     "blockedSources": [
       "하루하루 공식 사이트맵 도구 미지원",
-      "하다라보 공식·수입사 전제품 및 판매처 실제 마지막 페이지 미확인"
+      "하다라보 공식·수입사 전제품 및 판매처 실제 마지막 페이지 미확인",
+      "하루하루 전체 1–5 페이지는 조회했으나 2페이지 캐시 불일치와 마지막 링크 미확인"
     ],
     "searchPrs": [
       {
@@ -94731,7 +94732,8 @@
       {
         "pr": 1260,
         "head": "bdefc9f92ad89a9c3b33d12abe67018ad8ed41e4",
-        "status": "open_ci_pending"
+        "status": "open_ci_pending",
+        "localRegressionPassed": 9
       }
     ],
     "production": {
