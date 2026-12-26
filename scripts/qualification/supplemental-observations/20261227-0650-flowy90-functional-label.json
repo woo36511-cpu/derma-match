@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "supplemental_observations_only",
+  "baseSha": "e1cbf35dd804d479d84ea0edc32b3d7b220dfd58",
+  "checkedAt": "2026-12-27",
+  "approvalEffect": "none",
+  "strictEvidencePromotion": false,
+  "duplicateAudit": "Main strict/basic approval and shared/alternate evidence absent for this ID. Exact-ID PR search, Flowy branch names, #1275 and #1283 scope reviewed; full historical branch duplicate audit incomplete, no shared file promotion.",
+  "evaluationReference": {
+    "run": 52007762247,
+    "job": 160802670776,
+    "head": "3e7035815b01e0d8af99f5cb974e50e56a6b132b",
+    "note": "Main comparison ahead 1 / behind 0 with supplemental-only JSON; actual planner returned 36 basic candidates including this exact hash. No new approval."
+  },
+  "records": [
+    {
+      "lookupId": "listed:df805afc6b4097e389cdd187",
+      "formulaHash": "356c1b39b047b50eea00d57f27d607fe5f9bc5920956580e54aa0ac6064fd541",
+      "name": "플로위 그리너리 워터 카밍 크림",
+      "volume": "50ml",
+      "category": "moisturizer",
+      "canonicalSourceUrl": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+      "status": "supplemental_only_functional_disclosure_review",
+      "identity": "국내 SKU90 50ml, 기존 검수 #1275의 공식 페이지 및 컬리 상품고시 URL 재사용. 새 전성분 수집·수정 없음. SSG 50ml는 별도 판매처이며 동일 처방 미확인.",
+      "observations": [
+        {
+          "field": "texture",
+          "kind": "official_claim",
+          "sourceUrl": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+          "checkedAt": "2026-12-27",
+          "quote": "산뜻한 그리너리 워터 카밍 텍스처",
+          "summary": "공식 제조사 표현, 실제 사용감 및 제형 등급 확정 아님."
+        },
+        {
+          "field": "useDirections",
+          "kind": "domestic_retailer_disclosure",
+          "sourceUrl": "https://www.kurly.com/goods/1001667808",
+          "checkedAt": "2026-12-27",
+          "quote": "세안 후, 앰플 사용 뒤 적당량을 덜어 가볍게 롤링하며 흡수시켜 주세요.",
+          "summary": "기존 검수에 사용된 동일 50ml 판매처 고시의 바르는 사용법."
+        },
+        {
+          "field": "skinTarget",
+          "kind": "domestic_retailer_disclosure",
+          "sourceUrl": "https://www.kurly.com/goods/1001667808",
+          "checkedAt": "2026-12-27",
+          "quote": "모든 피부용",
+          "summary": "표시 대상일 뿐 민감성 안전성이나 개인 적합성 확정 아님."
+        },
+        {
+          "field": "precautions",
+          "kind": "domestic_retailer_disclosure",
+          "sourceUrl": "https://www.kurly.com/goods/1001667808",
+          "checkedAt": "2026-12-27",
+          "quote": null,
+          "summary": "이상반응 시 전문의 상담 및 상처 부위 사용 자제라는 일반 주의 문구 확인; 내약성 시험 아님."
+        },
+        {
+          "field": "functionalLabelDiscrepancy",
+          "kind": "cross_source_disclosure_review",
+          "checkedAt": "2026-12-27",
+          "sources": [
+            {
+              "sourceUrl": "https://www.flowy.co.kr/product/detail.html?cate_no=1&product_no=90",
+              "quote": "진정+미백+흔적 개선 기능",
+              "type": "manufacturer_marketing_claim"
+            },
+            {
+              "sourceUrl": "https://www.kurly.com/goods/1001667808",
+              "quote": "해당사항 없음",
+              "type": "retailer_functional_disclosure"
+            },
+            {
+              "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000835405456&salestrNo=6005&siteNo=6004",
+              "quote": "Y(상품상세참고)",
+              "type": "retailer_functional_disclosure_unconfirmed_formula"
+            }
+          ],
+          "summary": "공식 홍보, 기존 검수 판매처 법정 고시, 별도 판매처 기능성 표시 사이 불일치 가능성. 공식 기능성 신고 여부는 미확인. 기능성 효능이나 위해로 단정하지 말고 정확한 현행 SKU 책임판매업자/표시 확인 후 개별 검토."
+        }
+      ],
+      "unresolved": [
+        "기능성 표시 및 현행 국내 처방의 제조사 확인",
+        "공식 용도·사용법 및 실제 제형/내약성 미확인",
+        "전체 역사적 배치 중복 감사 및 현행 평가기 개별 검토 반영 전 정식 승격 금지"
+      ],
+      "inquiryStatus": "not_sent"
+    }
+  ]
+}
