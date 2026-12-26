@@ -10,6 +10,11 @@ const {readOfficialFormula}=require('../src/services/officialCosmetics');
 const {CLEANSER_SUBTYPES,classifyCleanser}=require('../src/utils/cleanserTaxonomy');
 const {getCleanserReviewedComparison}=require('../src/utils/cleanserReviewedComparison');
 const {getRankedCleanserGroups}=require('../src/utils/routineRecommendation');
+const {selectReviewedBasicCare}=require('../src/utils/basicCareApprovedOptions');
+const {slotForBasicCareScope}=require('../src/utils/basicCareSlotPolicy');
+const {getRoutineLookupProduct}=require('../src/utils/routineLookup');
+const basicRegistry=require('../src/data/basicCareRecommendationApprovals.json');
+const {createHash}=require('node:crypto');
 require.extensions['.js']=old;
 const byId=new Map(products.map(p=>[p.id,p]));
 const rows=Object.fromEntries(CLEANSER_SUBTYPES.map(k=>[k,{searchIds:0,publishedFormulaOrReviewedFlags:0,engineEvidenceEligible:0,nameCandidates:0,officialReviewed:0,legacyCategory:0,conflicts:0,unconfirmed:0}]));
@@ -39,4 +44,32 @@ for(let level=1;level<=10;level++){const g=getRankedCleanserGroups(level,{basicO
 const excludedBalmEntries=[...new Map(getExcludedCleanserBalmAuditEntries().map(p=>[p.id,p])).values()];
 const searchIds=Object.values(rows).reduce((n,r)=>n+r.searchIds,0);
 if(unknownQueue.length!==rows.unknown.searchIds||searchIds+excluded!==seen.size)throw Error('search audit count mismatch');
-console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups,runtimeComparisonSubtypeVersion:1,runtimeComparisonStageVersion:1,runtimeReviewedComparisons,runtimeDirectionCandidates,directionApprovalProfiles},null,2));
+// Exercise the real separate basic-care selector, not an approval-ledger proxy.
+async function collectReviewedBasicCare(){
+ const records=basicRegistry.records.filter(r=>slotForBasicCareScope(r.scope)==='cleanser');
+ const approved=new Map(),now=Date.now();
+ const fingerprint=async f=>createHash('sha256').update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest('hex');
+ for(let level=1;level<=10;level++){
+  const inputs={safety:{blocked:false},context:{level,isSensitive:false,troubleScore:0,mainConcern:'none',requestedSlots:['cleanser']},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
+  const confirmation={adult:true,dry:level<=4,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+  const selected=await selectReviewedBasicCare({inputs,confirmation,records,fingerprint,now});
+  for(const p of selected){
+   const lookupId=p.lookupId??p.id, resolved=getRoutineLookupProduct(lookupId), classification=classifyCleanser(resolved);
+   if(p.slot!=='cleanser'||!classification||classification.subCategory==='excluded_balm'||resolved.id!==p.id)throw Error('basic care cleanser scope mismatch');
+   const comparison=p.cleanserUsageProfile??null;
+   if(comparison&&(comparison.lookupId!==lookupId||comparison.formulaHash!==p.formulaHash))throw Error('basic care direction identity mismatch');
+   const row={productId:p.id,lookupId,formulaHash:p.formulaHash,subCategory:classification.subCategory,comparison};
+   const key=String(p.id),prior=approved.get(key);
+   if(prior){
+    const {levels,...identity}=prior;
+    if(JSON.stringify(identity)!==JSON.stringify(row))throw Error('basic care scenario identity drift');
+    levels.push(level);
+   }else approved.set(key,{...row,levels:[level]});
+  }
+ }
+ return [...approved.values()];
+}
+(async()=>{
+ const reviewedBasicCareCandidates=await collectReviewedBasicCare();
+ console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups,runtimeComparisonSubtypeVersion:1,runtimeComparisonStageVersion:1,runtimeReviewedComparisons,runtimeDirectionCandidates,directionApprovalProfiles,reviewedBasicCareCandidates},null,2));
+})().catch(e=>{console.error(e);process.exitCode=1;});
