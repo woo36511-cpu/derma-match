@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "scope": "Review-only supplemental observations; no shared evidence, approval or formula changes. Exact ID/SKU, GS product code and related PR #509/#735 searches; current canonical and alternate evidence inspected. Historical branches not exhaustively checked; dedup and evaluator contract verification required before promotion.",
+  "records": [
+    {
+      "baseSha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "checkedAt": "2026-12-27",
+      "approvalEffect": "none",
+      "strictEvidencePromotion": false,
+      "status": "supplemental_only_pending_latest_evaluator",
+      "lookupId": "lookup:bioderma:1435",
+      "productName": "바이오더마 시카비오 크림+",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "formulaHash": "2de4e6845a616769329a8db999bd7fb72163b075cbebd42bfb7d7199f06ce867",
+      "identity": {
+        "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1435",
+        "sku": "1435",
+        "alternateSourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1101871834",
+        "seller": "나오스코리아 유한회사",
+        "manufacturer": "나오스 (NAOS)",
+        "note": "GS 상품 고시 및 위탁판매자 법인명·사업자번호, 100ml 제품명, 기존 검수 28개 표시 순서 육안 대조 일치. 기존 원장 재사용, 전성분 재수집/수정 없음. 실제 제조 로트/농도/시험 처방 일치 미확인. 40ml 제품 보류와 독립 처리. 기존 공식 상세 접근 실패; 대체 공식 직영 판매처 텍스트로 전환."
+      },
+      "observations": [
+        {
+          "field": "roleDescription",
+          "sourceType": "manufacturer_claim_at_identified_domestic_seller",
+          "quote": "리페어 보습 솔루션",
+          "note": "손상 케어 맥락의 보습 역할 설명. 일반 데일리 보습제 적격성 또는 효능을 확정하지 않음.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1101871834",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "textureDescription",
+          "sourceType": "manufacturer_claim_at_identified_domestic_seller",
+          "quote": "밴드처럼 피부에 밀착",
+          "note": "제조사 밀착·끈적임 설명만 기록. 정량 제형, 유분감 또는 실제 내약성 아님.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1101871834",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "hydrationStudy",
+          "sourceType": "manufacturer_study_summary",
+          "quote": null,
+          "note": "P&K 임상연구센터 23명, 도포 후 각질층 보습력 도달 인체적용시험, 제조사 요약에는 +166% 보습 표시. 정확한 측정 시간·부위·대조군·단위·시험기간/로트·원자료 미확인.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1101871834",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "appearanceStudy",
+          "sourceType": "manufacturer_study_summary",
+          "quote": null,
+          "note": "프랑스 본사자료, 손상 피부 도포 후 흔적·붉은기 평가, 14일 34명. 독립 원보고서·척도·대조군·현행 국내 처방 동일성 미확인. 다른 in vitro 기술 시험과 혼용 금지.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1101871834",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "tolerabilityStudyLimit",
+          "sourceType": "manufacturer_study_summary",
+          "quote": null,
+          "note": "별도 프랑스 본사 안탈지신 기술의 자극 체감 비교는 시험대표 제품이 시카비오 크림으로 표시됨. 크림+의 내약성 시험으로 전용하지 않음.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1101871834",
+          "checkedAt": "2026-12-27"
+        }
+      ],
+      "unresolved": [
+        "명시적 얼굴 사용 여부는 여전히 미확인; 기존 useDirections 반복 기록하지 않음.",
+        "정식 일반 보습 역할 및 특수 손상 케어와 구분하는 evaluator 검토 필요.",
+        "동일 국내 처방 시험 원자료, 시험 조건, 실제 사용감 및 내약성 미확인. 기존 보류 유지.",
+        "제조사 공식 연락처 02-523-7676; 외부 문의 발송 없음."
+      ],
+      "priorReferences": [
+        "https://github.com/woo36511-cpu/derma-match/pull/509",
+        "https://github.com/woo36511-cpu/derma-match/pull/735",
+        "https://github.com/woo36511-cpu/derma-match/actions/runs/51984911148"
+      ]
+    }
+  ]
+}
