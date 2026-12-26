@@ -8,13 +8,24 @@ function readStageLabel(value) {
   if (/^(?:단독\s*세안제|단독\s*세안\s*가능|단독\s*세안으로\s*사용(?:하세요)?|standalone\s*cleanser)$/iu.test(s)) return 'standalone';
   return null;
 }
+// Complete affirmative product-use instructions, never a bare stage mention.
+// This deliberately narrow pattern requires a reviewed quote and consistent value.
+function readExplicitFirstSequence(value) {
+  const s=String(value??'').normalize('NFKC').trim().replace(/[.!。]+$/u,'').trim();
+  return /^적당량을\s*덜어\s*얼굴\s*전체에\s*골고루\s*마사지하듯이\s*문지른\s*후\s*,?\s*미온수\s*또는\s*티슈로\s*닦아내고\s*2차\s*(?:세안합니다|클렌저로\s*세안하여\s*줍니다)$/u.test(s);
+}
 function readStageEvidence(fact,role,formula,current) {
   const out=Object.fromEntries(stageKeys.map(k=>[k,null]));
-  const stageMention=/(?:[12]\s*차\s*세안|단독\s*세안|이중\s*세안|(?:first|second)[- ]cleans|standalone|double\s*cleans)/iu;
+  const stageMention=/(?:[12]\s*차\s*(?:세안|클렌저)|단독\s*세안|이중\s*세안|(?:first|second)[- ]cleans|standalone|double\s*cleans)/iu;
   const roleValid=role?.value==='cleansing'&&role.verification==='reviewed'&&role.sourceType==='official_domestic_product_page'&&role.sourceUrl===formula.sourceUrl&&current(role.checkedAt);
   const roleLabel=roleValid?readStageLabel(role.quote):null;
-  const directionLabel=readStageLabel(fact.quote);
-  const directionValue=readStageLabel(fact.value);
+  const quoteSequence=readExplicitFirstSequence(fact.quote);
+  const valueSequence=readExplicitFirstSequence(fact.value);
+  const directionLabel=quoteSequence?'firstCleanse':readStageLabel(fact.quote);
+  const directionValue=valueSequence?'firstCleanse':readStageLabel(fact.value);
+  // A sequence needs corroboration on both evidence fields; an unrelated value,
+  // conflicting stage or a sequence found only in a normalized value is held.
+  if ((quoteSequence||valueSequence)&&(directionLabel!=='firstCleanse'||directionValue!=='firstCleanse')) return out;
   const labels=[roleLabel,directionLabel,directionValue].filter(Boolean);
   // Any unparsed stage-bearing direction is intentionally held rather than
   // treating a preceding/next step or a prohibition as the product's stage.
