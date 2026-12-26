@@ -43,6 +43,7 @@ jobs:
           set -euo pipefail
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
           test -n "$previous"
+          echo "run=$previous" >> "$GITHUB_OUTPUT"
           updated=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$previous" --jq .updated_at)
           test "$(date -u -d "$updated" +%s)" -ge "$(date -u -d '24 hours ago' +%s)"
           gh run download "$previous" --name official-brand-discovery --dir discovery
@@ -71,6 +72,22 @@ jobs:
           node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
           node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
           node scripts/audit-product-catalog.cjs product-catalog-audit.json discovery/official-brand-discovery.json formula/official-formula-review.json discovery/oliveyoung-discovery.json
+      - name: Record read-only catalog change and recheck diagnostics before isolation
+        if: steps.guard.outputs.skip != 'true' && steps.catalog.outcome == 'success'
+        continue-on-error: true
+        env:
+          DISCOVERY_RUN: ${{ steps.restore_catalog.outputs.run }}
+        run: |
+          node --test scripts/catalog-publication-diagnostics.test.cjs
+          node scripts/catalog-publication-diagnostics.cjs formula/official-formula-review.json "$RUNNER_TEMP/catalog-publication-diagnostics.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        with:
+          name: catalog-publication-diagnostics
+          path: ${{ runner.temp }}/catalog-publication-diagnostics.json
+          if-no-files-found: ignore
+          retention-days: 7
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.skip != 'true'
         with:
