@@ -91,14 +91,15 @@ test("current legacy basic restoration proposals pass runtime and experience ide
  const inputs={safety:{blocked:false},context:safe,routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
  const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
  const validated=[];
+ const unvalidatedDetails=[];
  for(const candidate of report.basicRestorationReviews){
   const {record,existingId,lookupId}=candidate;
   const existingBasic=basicRegistry.records.filter(x=>x.lookupId===lookupId);
-  if(existingBasic.length>1||(existingBasic.length===1&&JSON.stringify(existingBasic[0])!==JSON.stringify(record)))continue;
+  if(existingBasic.length>1||(existingBasic.length===1&&JSON.stringify(existingBasic[0])!==JSON.stringify(record))){unvalidatedDetails.push({lookupId,existingId,formulaHash:record.formulaHash,reason:'existing_basic_record_conflict'});continue;}
   const records=existingBasic.length?basicRegistry.records:[...basicRegistry.records,record];
   const options={inputs,confirmation,records,fingerprint:async f=>fingerprint(f),now};
   const active=(await selectReviewedBasicCare(options)).find(x=>x.id===existingId&&x.lookupId===lookupId);
-  if(!active)continue;
+  if(!active){unvalidatedDetails.push({lookupId,existingId,formulaHash:record.formulaHash,reason:'not_selected_in_safe_runtime_context'});continue;}
   expect(active).toMatchObject({hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
   expect((await selectReviewedBasicCare({...options,confirmation:{...confirmation,sensitive:true}}))).toEqual([]);
   for(const level of (record.scope.startsWith("general_adult_daily_formula_")?[5,8]:[]))expect((await selectReviewedBasicCare({...options,inputs:{...inputs,context:{...inputs.context,level,mainConcern:level===8?"oiliness":"none"}},confirmation:{...confirmation,dry:false}})).some(x=>x.id===existingId)).toBe(true);
@@ -107,5 +108,7 @@ test("current legacy basic restoration proposals pass runtime and experience ide
   expect(fingerprint(reference.catalogFormula)).toBe(record.formulaHash);
   validated.push(candidate);
  }
+ expect(validated.length+unvalidatedDetails.length).toBe(report.basicRestorationReviews.length);
+ console.log('LEGACY_DAILY_RUNTIME_DIAGNOSTICS '+JSON.stringify({counts:report.counts,validated:validated.map(({lookupId,existingId,record})=>({lookupId,existingId,formulaHash:record.formulaHash,scope:record.scope})),unvalidated:unvalidatedDetails,approvalEffect:'proposal_only',productionEffect:'none'}));
  if(process.env.LEGACY_BASIC_RESTORATION_PROPOSAL_PATH)require("fs").writeFileSync(process.env.LEGACY_BASIC_RESTORATION_PROPOSAL_PATH,JSON.stringify({validated,unvalidated:report.basicRestorationReviews.filter(x=>!validated.includes(x)).map(x=>x.lookupId),approvalEffect:"proposal_only",productionEffect:"none"},null,2)+"\n");
 });
