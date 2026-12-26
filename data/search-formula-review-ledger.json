@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T00:45:36Z",
+  "updatedAt": "2026-12-26T00:54:31Z",
   "catalogCommit": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
   "previousVerifiedFormulaRecords": 603,
   "lastCheckedLookupId": "listed:0a5f9c030bfbdae63a6eb9ff",
@@ -55607,8 +55607,8 @@
       "status": "verified_retail_disclosure",
       "domesticVersion": "국내 200ml SKU76 본품, 2026-08 이후 제조분 고시",
       "reason": "GS SHOP 공개 상세의 국내 200ml 법정 고시와 상세 내부 전성분 표의 전체 60개 순서 일치. 공식 SKU76 제품명·용량 대조. 웰메이드생활건강 제조, 중원 책임판매, 2026년 8월 제조분부터 순차 출고.",
-      "nextAction": "복구 PR 및 최신 읽기 전용 게시 검증 이후 근거 등록 PR. 추천 평가 담당이 기존 ID·해시·공개 고시로 참조 가능.",
-      "publication": "verified_ledger_pending_publication_pr",
+      "nextAction": "#1258 복구 및 #1261 최신 전체 CI·실제 읽기 전용 게시 검증 완료 후 병합.",
+      "publication": "review_pr_open_full_ci_and_replay_pending",
       "ingredients": [
         "정제수",
         "해바라기씨오일",
@@ -55673,7 +55673,9 @@
       ],
       "ingredientCount": 60,
       "formulaHash": "897cb5e169ccd81ac5ca9dc1d5bb91dbdc8737647e307fafbc26ce2fda85fcc8",
-      "ingredientHash": "897cb5e169ccd81ac5ca9dc1d5bb91dbdc8737647e307fafbc26ce2fda85fcc8"
+      "ingredientHash": "897cb5e169ccd81ac5ca9dc1d5bb91dbdc8737647e307fafbc26ce2fda85fcc8",
+      "publicationPr": 1261,
+      "publicationHead": "306e91a3eed7c99fe93482d4d4b084bb8c30a4b2"
     },
     {
       "id": "listed:0a5f9c030bfbdae63a6eb9ff",
@@ -55746,7 +55748,7 @@
     "mainVerifiedRecordCount": 603,
     "remainingDirectListedPending": 4464,
     "productionDeploymentRequested": false,
-    "notes": "퓨어그램 여섯 건 중 국내 원문 검수 1, 보류 5. 최신 #1255/#1256 전체 CI 성공, 동일 입력 재현 실패. 원인별 복구 PR 실제 스냅샷 로컬 재현에서 2건 보존 회복, 원격 검증 대기. #676 #843 #846 기존 병합 확인, 제로이드 325 17개 활성 기존 기록 보존."
+    "notes": "퓨어그램 여섯 건 중 국내 원문 검수 1, 보류 5. 최신 #1255/#1256 전체 CI 성공, 동일 입력 재현 실패. 원인별 복구 PR 실제 스냅샷 로컬 재현에서 2건 보존 회복, 원격 검증 대기. #676 #843 #846 기존 병합 확인, 제로이드 325 17개 활성 기존 기록 보존. 퓨어그램 1건은 #1261에 올렸으며 #1258 원격 게시 재현 단계 성공, 후속 앱 회귀 진행 중."
   },
   "mergeCommit": "029d104d21f2e20a1cf961cede4bcd1625520b9b",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -65166,7 +65168,15 @@
         "unexpectedChangedActiveIds": [],
         "localTestsPassed": 21,
         "status": "local_real_snapshot_passed_remote_checks_pending",
-        "explanation": "포맨트 스냅샷은 이전 identity_fields_conflicting hold를 robots_unavailable 결과에서 승계. 당시 hold 이후 공식 57개를 직접 대조해 기존 배열과 일치하여 검수 날짜만 갱신. VT는 새 lookup:vt:981이 기존 listed와 동일한 공식 981 페이지를 점유하며 미연결 중복으로 탈락. 명시적 국내 SKU 연결로 저장 ID와 공식 처방 유지."
+        "explanation": "포맨트 스냅샷은 이전 identity_fields_conflicting hold를 robots_unavailable 결과에서 승계. 당시 hold 이후 공식 57개를 직접 대조해 기존 배열과 일치하여 검수 날짜만 갱신. VT는 새 lookup:vt:981이 기존 listed와 동일한 공식 981 페이지를 점유하며 미연결 중복으로 탈락. 명시적 국내 SKU 연결로 저장 ID와 공식 처방 유지.",
+        "remote": {
+          "replayRunId": 51873116504,
+          "replayJobId": 160374759379,
+          "replayStep": "success",
+          "fullReplay": "in_progress",
+          "fullCiRunId": 51873116592,
+          "fullCi": "in_progress"
+        }
       }
     }
   },
@@ -70362,6 +70372,19 @@
       "formulaIds": [],
       "status": "local_real_snapshot_passed_remote_checks_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1258"
+    },
+    {
+      "pr": 1261,
+      "head": "306e91a3eed7c99fe93482d4d4b084bb8c30a4b2",
+      "base": "89f56b78270665ee688c25e939298a3cdad198b8",
+      "lookupIds": [
+        "listed:9222de996d32911c03b0a111"
+      ],
+      "formulaIds": [
+        "listed:9222de996d32911c03b0a111"
+      ],
+      "status": "pending_ci_and_replay_depends_on_1258",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1261"
     }
   ],
   "nextBatchResearch": {
