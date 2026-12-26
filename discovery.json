@@ -144,13 +144,29 @@
     },
     "banobagi": {
       "name": "바노바기",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 10,
+      "usefulPages": 10,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 22,
+      "listedPathsExhausted": true
     },
     "beautyofjoseon": {
       "name": "조선미녀",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 18,
+      "usefulPages": 18,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [
+        "/sitemap.xml"
+      ],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 21,
+      "listedPathsExhausted": false
     },
     "belif": {
       "name": "빌리프",
@@ -1257,8 +1273,15 @@
     },
     "klairs": {
       "name": "클레어스",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 11,
+      "usefulPages": 11,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 18,
+      "listedPathsExhausted": true
     },
     "klavuu": {
       "name": "클라뷰",
@@ -2568,13 +2591,13 @@
     },
     "banobagi": {
       "name": "바노바기",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 10,
       "fetchedListings": 22
     },
     "beautyofjoseon": {
       "name": "조선미녀",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 18,
       "fetchedListings": 21
     },
@@ -3032,7 +3055,7 @@
     },
     "klairs": {
       "name": "클레어스",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "usefulPages": 11,
       "fetchedListings": 18
     },
@@ -45497,7 +45520,7 @@
     "coupang.com": 1798346711036
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "makeprem",
       "dermafirm",
@@ -45668,7 +45691,14 @@
       "sonatural",
       "realbarrier",
       "paparecipe",
-      "imfrom"
+      "imfrom",
+      "beautyofjoseon",
+      "banobagi",
+      "klairs",
+      "physiogel",
+      "onething",
+      "sidmool",
+      "vt"
     ]
   }
 }
