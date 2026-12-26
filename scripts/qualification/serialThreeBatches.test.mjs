@@ -66,7 +66,7 @@ test('DEC26 pending historical evidence: exact current-main reconciliation and b
  const {join}=await import('node:path');
  const git=(args,options={})=>execFileSync('git',args,{encoding:'utf8',maxBuffer:64*1024*1024,...options}).trim();
  const base=git(['rev-parse','refs/remotes/origin/main']);
- assert.deepEqual(git(['diff','--name-only',base,'HEAD']).split('\n').filter(Boolean),['scripts/qualification/serialThreeBatches.test.mjs']);
+ assert.deepEqual(git(['diff','--name-only',base,'HEAD']).split('\n').filter(Boolean).sort(),['.github/workflows/serial-three-batches.yml','scripts/qualification/serialThreeBatches.test.mjs']);
  const remoteMain=()=>git(['ls-remote','--heads','origin','refs/heads/main']).split('\t')[0];
  assert.equal(remoteMain(),base,'Main moved before audit; repeat against new main');
  const readAt=(ref,path)=>JSON.parse(git(['show',ref+':'+path]));
@@ -126,5 +126,41 @@ test('DEC26 pending historical evidence: exact current-main reconciliation and b
   }finally{rmSync(temp,{recursive:true,force:true});}
  }
  assert.deepEqual({main,formulas,approvals,alternate,basic,batches},snapshot);
+ // Read-only enumeration of ALL open PRs, using two stable snapshots and
+ // local git merge-base diffs instead of one REST /files request per PR.
+ const token=process.env.QUALIFICATION_PR_READ_TOKEN;
+ assert.ok(token,'Read-only PR audit token missing; do not integrate');
+ const repo=process.env.GITHUB_REPOSITORY;
+ assert.equal(repo,'woo36511-cpu/derma-match');
+ const openPRs=async()=>{
+  const rows=[];
+  for(let page=1;page<=100;page++){
+   const url='https://api.github.com/repos/'+repo+'/pulls?state=open&per_page=100&page='+page;
+   const response=await fetch(url,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},signal:AbortSignal.timeout(30000)});
+   assert.ok(response.ok,'Open PR audit HTTP '+response.status+' at page '+page);
+   const data=await response.json();assert.ok(Array.isArray(data));
+   for(const p of data){
+    assert.ok(Number.isInteger(p.number)&&/^[a-f0-9]{40}$/.test(p.head.sha)&&/^[a-f0-9]{40}$/.test(p.base.sha),'Invalid PR snapshot');
+    rows.push({number:p.number,head:p.head.sha,base:p.base.sha});
+   }
+   if(data.length<100){assert.equal(new Set(rows.map(p=>p.number)).size,rows.length,'Open PR pagination changed');return rows.sort((a,b)=>a.number-b.number);}
+  }
+  assert.fail('Open PR pagination limit reached');
+ };
+ const prs=await openPRs(),sharedWriters=[];
+ const shared='src/data/catalogQualificationEvidence.json';
+ for(const p of prs){
+  for(const sha of [p.head,p.base]){
+   try{git(['cat-file','-e',sha+'^{commit}']);}catch{git(['fetch','--no-tags','origin',sha]);}
+   assert.equal(git(['rev-parse',sha+'^{commit}']),sha);
+  }
+  const changed=git(['diff','--no-renames','--name-only',p.base+'...'+p.head,'--',shared]);
+  if(changed.split('\n').includes(shared))sharedWriters.push(p.number);
+ }
+ assert.deepEqual(await openPRs(),prs,'Open PR heads/bases changed during audit; repeat');
+ console.log('DEC26_OPEN_SHARED_WRITERS '+JSON.stringify({base,openPRCount:prs.length,sharedWriters,scope:shared,approvalEffect:'none'}));
+ // A shared writer is a real serial-integration gate, not a reason to
+ // discard independently collected records or rewrite any existing PR.
+ assert.deepEqual(sharedWriters,[],'Open shared-evidence writer exists; keep independent records only');
  assert.equal(remoteMain(),base,'Main moved during audit; repeat before shared integration');
 });
