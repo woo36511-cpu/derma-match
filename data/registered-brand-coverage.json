@@ -93061,11 +93061,26 @@
       ],
       "unconfirmed": [
         {
-          "sourceProductIds": [
-            "42",
-            "20"
-          ],
-          "note": "기존 장기 캐시의 올인원 폼 150mL·원스텝 에센스 110mL. 직접 갱신 URL 공개 조회 실패, 현행 국내 판매 본품 또는 일시 품절임을 확인할 새 상세 대기."
+          "sourceProductId": "42",
+          "name": "휘게 올인원 케어 클렌징 폼",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%BC%80%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/42/",
+          "alternateSourceUrl": "https://www.glowpick.com/products/91117",
+          "observedAt": "2026-12-26T11:55:39.000Z",
+          "discontinued": "unconfirmed_conflicting_public_evidence",
+          "note": "공식 상세의 판매 UI는 구매/품절 템플릿 모두 노출. 글로우픽의 동일 용량에는 단종 표기. 공식 단종 또는 현행 국내 단품 판매 근거 필요."
+        },
+        {
+          "sourceProductId": "20",
+          "name": "휘게 원스텝 페이셜 에센스 밸런스",
+          "category": "serum",
+          "volume": "110ml",
+          "sourceUrl": "https://hyggee.com/product/%EC%9B%90%EC%8A%A4%ED%85%9D-%ED%8E%98%EC%9D%B4%EC%85%9C-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%B0%B8%EB%9F%B0%EC%8A%A4-110ml/20/",
+          "alternateSourceUrl": "https://m.oasis.co.kr/product/detail/49936",
+          "observedAt": "2026-12-26T11:55:39.000Z",
+          "discontinued": "unconfirmed",
+          "note": "국내 공식 상세에서 상품명과 110mL 확인. 오아시스 공개 페이지는 판매종료 버튼도 노출해 실제 판매 상태 미확인. 공식 고시 개정 일자는 미확인. 현행 본품 또는 재입고 확인 대기."
         },
         {
           "sourceProductId": "125",
@@ -98792,7 +98807,16 @@
           "photoObservation": "같은 공식 상품번호 상세에서 대표 이미지 파일을 직접 확인. 사진 표시 승인과 사용 근거는 사진 담당 검수 대기."
         }
       ],
-      "formulaReviewAfterMainSearchRegistration": true
+      "formulaReviewAfterMainSearchRegistration": true,
+      "directPurchaseLinksRechecked": {
+        "checkedAt": "2026-12-26T11:55:39.000Z",
+        "sourceProductIds": [
+          "110",
+          "197",
+          "403"
+        ],
+        "status": "official_product_identity_confirmed_at_catalog_urls"
+      }
     }
   },
   "queueExclusions": {
