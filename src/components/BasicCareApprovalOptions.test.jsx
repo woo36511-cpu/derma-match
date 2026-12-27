@@ -31,3 +31,24 @@ test("expanded slots compare separately and register using their own existing fl
  fireEvent.click(screen.getByRole("button",{name:/사용감 기록 \(세럼\)/}));
  expect(onRegister.mock.calls).toEqual([["cleanser"],["toner"],["serum"]]);
 });
+
+test("formula evidence labels separate a disclosed amount and an unrequested goal from performance",async()=>{
+ const {inferDailyFormulaFit}=require("../utils/dailyFormulaFit");
+ const formulaFit=inferDailyFormulaFit({
+  ingredients:["정제수","글리세린","나이아신아마이드 (2%)"],slot:"cream",
+  context:{level:5,mainConcern:"dehydration",skinState:{dryness:6,oiliness:9}}
+ });
+ selectReviewedBasicCare.mockResolvedValue([{
+  id:"reviewed",slot:"cream",name:"성분 비교용 크림",formulaFit,
+  manufacturerPurpose:"보습",sourceUrl:"https://example.com/cream"
+ }]);
+ render(<BasicCareApprovalOptions {...props}/>);
+ expect(screen.queryByText(/전성분 기반 추정/)).toBeNull();
+ fireEvent.click(screen.getByRole("checkbox"));
+ await screen.findByText("기존 추천과 기본 보습 후보 비교");
+ expect(screen.getAllByText(/전성분 기반 추정 \(C등급\)/).length).toBeGreaterThan(0);
+ expect(screen.getAllByText(/참고용, 순위에 미반영/).length).toBeGreaterThan(0);
+ expect(screen.getAllByText(/제품에 표시된 함량 · 나이아신아마이드 \(2%\)/).length).toBeGreaterThan(0);
+ expect(screen.getAllByText(/효능은 측정하지 않았어요/).length).toBeGreaterThan(0);
+ expect(screen.queryByText(/사용자 응답 집계 반영/)).toBeNull();
+});
