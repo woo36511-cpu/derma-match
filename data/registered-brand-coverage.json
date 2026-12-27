@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T00:47:45Z",
+  "updatedAt": "2026-12-27T01:48:20Z",
   "baseCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
   "queue": [
     {
@@ -95805,7 +95805,9 @@
           "photoObservation": "대표 이미지 표시 확인, 직접 URL과 게시 적격은 사진 담당 인계.",
           "formulaReviewHandoff": "search_merged_pending_formula_review",
           "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인.",
-          "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
+          "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+          "productionStatus": "verified_on_live_search",
+          "productionVerifiedAt": "2026-12-27T01:48:20Z"
         },
         {
           "name": "SVR 토피알리즈 젤라방",
@@ -95832,7 +95834,9 @@
           "photoObservation": "대표 이미지 표시 확인, 직접 URL과 게시 적격은 사진 담당 인계.",
           "formulaReviewHandoff": "search_merged_pending_formula_review",
           "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인.",
-          "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
+          "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+          "productionStatus": "verified_on_live_search",
+          "productionVerifiedAt": "2026-12-27T01:48:20Z"
         }
       ],
       "pendingIdentities": [
@@ -95923,63 +95927,64 @@
     }
   },
   "publication": {
-    "checkedAt": "2026-12-26T23:52:23Z",
+    "checkedAt": "2026-12-27T01:48:20Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-26T19:45:04Z",
-      "latestObservedMain": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
-      "sha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "checkedAt": "2026-12-27T01:48:20Z",
+      "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+      "sha": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "target": "production",
-      "deploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
-      "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
-      "aliasCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "deploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "readyState": "READY",
-      "requestedAt": "2026-12-26T19:42:14Z",
-      "createdAt": "2026-12-26T19:42:16.388Z",
-      "readyAt": "2026-12-26T19:42:51.532Z",
-      "slotStartedAt": "2026-12-26T19:15:00.000Z",
-      "previousReadySha": "4d76ff70a974ace51f5766255ad7485d2d569c82",
-      "mainWorkflowRunId": 51992579566,
+      "requestedAt": "2026-12-27T01:46:10.000Z",
+      "createdAt": "2026-12-27T01:46:12.666Z",
+      "readyAt": "2026-12-27T01:46:42.545Z",
+      "slotStartedAt": "2026-12-27T01:15:00Z",
+      "previousReadySha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "mainWorkflowRunId": 52033596317,
       "mainWorkflowConclusion": "success",
       "status": "ready_alias_and_representative_ui_verified",
-      "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
+      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
       "requestCreated": true,
       "productionSearchVerifiedIds": [
-        "listed:c5ace6f97e8dbebcc5eac3ba",
-        "listed:58f6682e4c60cc0bc9d56448"
+        "listed:8bd9c3d52622346dfcb5fd8e",
+        "listed:976992459a7b0f309401bd09"
       ],
       "productionSearchVerifiedThisRun": 2,
-      "releasedSearchIds": 36,
-      "formulaDisplaySample": {
-        "lookupId": "listed:5907dbd77f3cfe7dcc4c0d6f",
-        "name": "피몽쉐 내추럴 폼 워시",
-        "observed": "200ml 세안제·클렌징, 국내 전성분 확인됨, 내 루틴에 담기 버튼 표시"
-      },
-      "allProductsVerified": false
+      "allProductsVerified": false,
+      "formulaFilesChanged": false,
+      "releasedSearchIds": 28
     },
     "latestBrandCycleDeployment": {
-      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "checkedAt": "2026-12-27T01:48:20Z",
+      "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+      "sha": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "target": "production",
-      "sha": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
-      "deploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
-      "alias": "dearsince.vercel.app",
-      "aliasDeploymentId": "dpl_FCz68WZtRoWnakTQDnxfKjx1iFAf",
-      "aliasCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2",
+      "deploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "readyState": "READY",
-      "createdAt": "2026-12-21T18:46:44.184Z",
-      "requestedAt": "2026-12-21T18:46:44.184Z",
-      "readyAt": "2026-12-21T18:47:29.995Z",
-      "slotStartedAt": "2026-12-21T13:15:00.000Z",
-      "previousAliasDeploymentId": "dpl_6RG6mGdbL5CYA1dcbZQJTvrE45N5",
-      "previousReadySha": "eab444d05ed6965aebcf19974035143e2b23f271",
-      "mainWorkflowRunId": 50861201626,
+      "requestedAt": "2026-12-27T01:46:10.000Z",
+      "createdAt": "2026-12-27T01:46:12.666Z",
+      "readyAt": "2026-12-27T01:46:42.545Z",
+      "slotStartedAt": "2026-12-27T01:15:00Z",
+      "previousReadySha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "mainWorkflowRunId": 52033596317,
       "mainWorkflowConclusion": "success",
-      "nextProductionEligibleAt": "2026-12-22T00:46:44.184Z",
-      "requestCreated": true,
-      "deploymentRequestedThisRound": true,
       "status": "ready_alias_and_representative_ui_verified",
+      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
+      "requestCreated": true,
+      "productionSearchVerifiedIds": [
+        "listed:8bd9c3d52622346dfcb5fd8e",
+        "listed:976992459a7b0f309401bd09"
+      ],
       "productionSearchVerifiedThisRun": 2,
       "allProductsVerified": false,
-      "reason": "배포 판단 시 최신 main의 검사가 진행 중이어서 당시 최신 전체 CI 성공 main SHA를 선택. 토니모리 #1186은 배포 요청 이후 병합."
+      "formulaFilesChanged": false,
+      "releasedSearchIds": 28,
+      "alias": "dearsince.vercel.app",
+      "deploymentRequestedThisRound": true
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
@@ -95991,8 +95996,8 @@
     "newPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
     "newPrStatus": "merged_main_pending_production",
     "newlySubmitted": 2,
-    "latestReadyProductionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
-    "latestReadyProductionAt": "2026-12-26T19:42:51.532Z",
+    "latestReadyProductionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+    "latestReadyProductionAt": "2026-12-27T01:46:42.545Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -96015,16 +96020,15 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
-    "productionVerifiedAt": "2026-12-26T19:45:04Z",
+    "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+    "productionVerifiedAt": "2026-12-27T01:48:20Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 9111,
+    "productionCatalogCount": 9175,
     "productionSearchSample": {
-      "name": "브리올옴므 브라이트닝 클렌징 오일",
-      "volume": "200ml",
-      "sourceProductId": "23",
-      "status": "search_and_add_button_visible",
-      "pr": 653
+      "name": "SVR 토피알리즈 젤라방 및 크림",
+      "volume": "400ml",
+      "status": "두 항목 각각 분류·전성분 검수 전·내 루틴에 담기 버튼 표시",
+      "pr": 1303
     },
     "nextProductionPending": 159,
     "lookupCompatibility": {
@@ -96032,42 +96036,38 @@
       "mergeCommit": "2494143474c4a443043ca4a1a218caf13e844778"
     },
     "productionBatchVerified": [
-      "listed:d58c9e24114dace5a8714ea0",
-      "listed:e2466f5caec94654f89b46ac"
+      "listed:8bd9c3d52622346dfcb5fd8e",
+      "listed:976992459a7b0f309401bd09"
     ],
     "productionLedgerRowsMarked": 114,
-    "productionDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
+    "productionDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
     "latestProductionRequest": {
-      "checkedAt": "2026-12-26T19:45:04Z",
-      "latestObservedMain": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
-      "sha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "checkedAt": "2026-12-27T01:48:20Z",
+      "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+      "sha": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "target": "production",
-      "deploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
-      "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
-      "aliasCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "deploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "readyState": "READY",
-      "requestedAt": "2026-12-26T19:42:14Z",
-      "createdAt": "2026-12-26T19:42:16.388Z",
-      "readyAt": "2026-12-26T19:42:51.532Z",
-      "slotStartedAt": "2026-12-26T19:15:00.000Z",
-      "previousReadySha": "4d76ff70a974ace51f5766255ad7485d2d569c82",
-      "mainWorkflowRunId": 51992579566,
+      "requestedAt": "2026-12-27T01:46:10.000Z",
+      "createdAt": "2026-12-27T01:46:12.666Z",
+      "readyAt": "2026-12-27T01:46:42.545Z",
+      "slotStartedAt": "2026-12-27T01:15:00Z",
+      "previousReadySha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "mainWorkflowRunId": 52033596317,
       "mainWorkflowConclusion": "success",
       "status": "ready_alias_and_representative_ui_verified",
-      "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
+      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
       "requestCreated": true,
       "productionSearchVerifiedIds": [
-        "listed:c5ace6f97e8dbebcc5eac3ba",
-        "listed:58f6682e4c60cc0bc9d56448"
+        "listed:8bd9c3d52622346dfcb5fd8e",
+        "listed:976992459a7b0f309401bd09"
       ],
       "productionSearchVerifiedThisRun": 2,
-      "releasedSearchIds": 36,
-      "formulaDisplaySample": {
-        "lookupId": "listed:5907dbd77f3cfe7dcc4c0d6f",
-        "name": "피몽쉐 내추럴 폼 워시",
-        "observed": "200ml 세안제·클렌징, 국내 전성분 확인됨, 내 루틴에 담기 버튼 표시"
-      },
-      "allProductsVerified": false
+      "allProductsVerified": false,
+      "formulaFilesChanged": false,
+      "releasedSearchIds": 28
     },
     "previousProductionRequest": {
       "sha": "4d76ff70a974ace51f5766255ad7485d2d569c82",
@@ -96085,7 +96085,7 @@
       "productionCatalogCount": 9111,
       "allProductsVerified": false
     },
-    "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
+    "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
     "aliasCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
@@ -96573,7 +96573,7 @@
     ],
     "latestFailedProductionRequest": null,
     "lastProductionRequestCheckAt": "2026-12-22T16:41:20.305Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 2,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
@@ -101319,7 +101319,9 @@
         "listed:976992459a7b0f309401bd09"
       ],
       "status": "search_merged_pending_formula_review",
-      "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
+      "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+      "productionStatus": "verified_on_live_search",
+      "productionDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF"
     }
   },
   "queueExclusions": {
@@ -101328,22 +101330,14 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T00:47:45Z",
+    "checkedAt": "2026-12-27T01:48:20Z",
     "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
     "checkedBrands": [],
-    "newQueueBrands": [],
+    "newQueueBrands": 0,
     "newCandidates": 0,
-    "mainSearchRegistered": 2,
-    "productionSearchVerified": 0,
-    "searchPrs": [
-      {
-        "pr": 1303,
-        "head": "e6c6e9eca0833855a56366ae0923344960c15a28",
-        "status": "merged",
-        "mergeCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-        "validateRunId": 52027420099
-      }
-    ],
+    "mainSearchRegistered": 0,
+    "productionSearchVerified": 2,
+    "searchPrs": [],
     "nextBrandKey": "vt",
     "cumulativeProgress": {
       "queue": 475,
@@ -101354,20 +101348,32 @@
       "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함."
     },
     "production": {
-      "checkedAt": "2026-12-27T00:47:45Z",
-      "productionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
-      "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
+      "checkedAt": "2026-12-27T01:48:20Z",
+      "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+      "sha": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+      "target": "production",
+      "deploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
+      "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "readyState": "READY",
-      "lastCreatedAt": "2026-12-26T19:42:16.388Z",
-      "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
-      "requestCreated": false,
-      "status": "hold_same_six_hour_slot_and_interval",
-      "latestVerifiedMainCandidate": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-      "mainValidationRunId": 52026838903,
-      "latestMainCandidate": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-      "latestMainValidationRunId": 52026838903,
-      "latestMainValidationStatus": "unconfirmed",
-      "productionSearchVerified": 0
+      "requestedAt": "2026-12-27T01:46:10.000Z",
+      "createdAt": "2026-12-27T01:46:12.666Z",
+      "readyAt": "2026-12-27T01:46:42.545Z",
+      "slotStartedAt": "2026-12-27T01:15:00Z",
+      "previousReadySha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
+      "mainWorkflowRunId": 52033596317,
+      "mainWorkflowConclusion": "success",
+      "status": "ready_alias_and_representative_ui_verified",
+      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
+      "requestCreated": true,
+      "productionSearchVerifiedIds": [
+        "listed:8bd9c3d52622346dfcb5fd8e",
+        "listed:976992459a7b0f309401bd09"
+      ],
+      "productionSearchVerifiedThisRun": 2,
+      "allProductsVerified": false,
+      "formulaFilesChanged": false,
+      "releasedSearchIds": 28
     }
   },
   "formulaReviewHandoffs": [
