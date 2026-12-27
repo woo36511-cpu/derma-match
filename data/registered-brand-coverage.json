@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T07:44:57Z",
+  "updatedAt": "2026-12-27T07:46:20.934Z",
   "baseCommit": "8b509e010b243477e07cd89167752635ea577c36",
   "queue": [
     {
@@ -96935,62 +96935,12 @@
     "productionLedgerRowsMarked": 142,
     "productionDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
     "latestProductionRequest": {
-      "checkedAt": "2026-12-27T01:48:20Z",
-      "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-      "sha": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-      "target": "production",
-      "deploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
-      "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
-      "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-      "readyState": "READY",
-      "requestedAt": "2026-12-27T01:46:10.000Z",
-      "createdAt": "2026-12-27T01:46:12.666Z",
-      "readyAt": "2026-12-27T01:46:42.545Z",
-      "slotStartedAt": "2026-12-27T01:15:00Z",
-      "previousReadySha": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
-      "mainWorkflowRunId": 52033596317,
-      "mainWorkflowConclusion": "success",
-      "status": "ready_alias_and_representative_ui_verified",
-      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
-      "requestCreated": true,
-      "productionSearchVerifiedIds": [
-        "listed:8bd9c3d52622346dfcb5fd8e",
-        "listed:976992459a7b0f309401bd09"
-      ],
-      "productionSearchVerifiedThisRun": 2,
-      "allProductsVerified": false,
-      "formulaFilesChanged": false,
-      "releasedSearchIds": 28,
-      "releasedLookupIds": [
-        "listed:fe9c3aca09dc398c63181cac",
-        "listed:03dd9b06908567b0402d8647",
-        "listed:24b5fe8b3d1b2670ae89fe3e",
-        "listed:13ee47fb5a75eedeb56684da",
-        "listed:9d58ef22a48e20f64e3d3930",
-        "listed:0af5685aa0a2c9779def95c5",
-        "listed:dcf6c077f6a9230433e71762",
-        "listed:5870ff33bebc52c6b6e3ff85",
-        "listed:ed7d8b756386194e62e30582",
-        "listed:829a1695817bed0768c5f08e",
-        "listed:24d2ca886cc938225b5f7b8c",
-        "listed:de41d7aab0552ac14e09757a",
-        "listed:9aef4f4ba8dace20dfb6d741",
-        "listed:06dd82234aae4151446a4240",
-        "listed:2c8ed5ce958b42db0ad6c191",
-        "listed:f66ade68a66f346b54869e29",
-        "listed:e0bec4e6c4ce4e3d64618ec7",
-        "listed:f628d1866fdc62d7ce9d758f",
-        "listed:4c845ff6c43b9bebf2cd4c99",
-        "listed:9905ee41d2d0fe9ed0585e30",
-        "listed:290db25137caa0b971d390ab",
-        "listed:925bccabdb3e65a4d16cbe2c",
-        "listed:a21e716f3b30e36edab5a9fb",
-        "listed:02dc5715f23cc9a23d11e039",
-        "listed:bcb887deb96ed9429630fd29",
-        "listed:1ac9dab10af34061ab9ad184",
-        "listed:8bd9c3d52622346dfcb5fd8e",
-        "listed:976992459a7b0f309401bd09"
-      ]
+      "id": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+      "sha": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "requestedAt": "2026-12-27T07:46:20.934Z",
+      "createdAt": "2026-12-27T07:46:20.934Z",
+      "status": "INITIALIZING",
+      "target": "production"
     },
     "previousProductionRequest": {
       "sha": "4d76ff70a974ace51f5766255ad7485d2d569c82",
@@ -97008,7 +96958,7 @@
       "productionCatalogCount": 9111,
       "allProductsVerified": false
     },
-    "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
+    "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
     "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
@@ -97495,7 +97445,7 @@
       }
     ],
     "latestFailedProductionRequest": null,
-    "lastProductionRequestCheckAt": "2026-12-27T05:47:34Z",
+    "lastProductionRequestCheckAt": "2026-12-27T07:46:20.934Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
@@ -97503,8 +97453,8 @@
       "status": "in_progress",
       "conclusion": null
     },
-    "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
-    "requestCreatedThisBatch": false,
+    "latestVerifiedMainCandidate": "5756ad66eabf30f816e68ef293a787223a94d636",
+    "requestCreatedThisBatch": true,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-21T12:48:12Z",
       "previousProduction": "586a8490b6cf805462f07f08d7bfd4a8272bb2e0",
@@ -97604,10 +97554,12 @@
     "newPrValidationRunId": 48635653554,
     "newPrMergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "latestObservedProductionRequest": {
-      "deploymentId": "dpl_5KBoin1z1825E8kcdSrGxiwYeSPu",
-      "commit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
-      "requestedAt": "2026-12-22T12:47:31Z",
-      "state": "READY"
+      "id": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+      "sha": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "requestedAt": "2026-12-27T07:46:20.934Z",
+      "createdAt": "2026-12-27T07:46:20.934Z",
+      "status": "INITIALIZING",
+      "target": "production"
     },
     "latestProductionDisplayRegression": {
       "observedAt": "2026-12-06T16:59:26Z",
@@ -97936,7 +97888,7 @@
       "mergeCommit": "518730286f8c9190b3983545862962e2c3d4e56c"
     },
     "previousOverconservativeNextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-    "latestProductionRequestStatus": "ready_alias_and_representative_ui_verified",
+    "latestProductionRequestStatus": "INITIALIZING",
     "latestProductionSearchSpotCheck": {
       "checkedAt": "2026-12-22T12:49:04Z",
       "ids": [
@@ -100036,7 +99988,7 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-27T07:44:57Z",
+      "checkedAt": "2026-12-27T07:46:20.934Z",
       "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
@@ -100045,22 +99997,26 @@
       "lastRequestAt": "2026-12-27T01:46:10.000Z",
       "lastCreatedAt": "2026-12-27T01:46:12.666Z",
       "slotStartedAt": "2026-12-27T07:15:00Z",
-      "activeProductionRequests": 0,
-      "currentSlotExistingRequests": 0,
-      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
+      "activeProductionRequests": 1,
+      "currentSlotExistingRequests": 1,
+      "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
       "latestVerifiedMainCandidate": "5756ad66eabf30f816e68ef293a787223a94d636",
       "mainWorkflowRunId": 52069426962,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
       "mainAheadBy": 16,
-      "deploymentRequestedThisRound": false,
-      "requestCreated": false,
-      "status": "waiting_six_hour_interval",
-      "reason": "직전 운영 생성 후 6시간 미경과; 07:46:12.666Z 이후 기록·alias·최신 CI 재조회.",
+      "deploymentRequestedThisRound": true,
+      "requestCreated": true,
+      "status": "production_requested_initializing",
+      "reason": "운영 직전 alias와 요청 이력 및 원장 실패·재개 조건 확인. 직전 요청 생성 이후 6시간 이상이며 새 구간 첫 요청. 최신 main CI 진행 중으로 이전 CI 성공 main 5756ad6 선택. 정확 SHA 전체 5개 job 및 빌드 성공, 운영 SHA의 자손, DB 마이그레이션 변경 없음.",
       "productionSearchVerifiedIds": [],
       "latestMainWorkflowRunId": 52076364011,
       "latestMainWorkflowStatus": "in_progress",
-      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
+      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
+      "requestedCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "requestedDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+      "requestedAt": "2026-12-27T07:46:20.934Z",
+      "latestReadyState": "INITIALIZING"
     },
     "brandSearchEvidenceHandoffPrimera": {
       "checkedAt": "2026-12-22T18:51:11.000Z",
@@ -102857,7 +102813,7 @@
       "firstPassCoverage": "전체 브랜드 착수, 일부 범위 후속 조사 중."
     },
     "production": {
-      "checkedAt": "2026-12-27T07:44:57Z",
+      "checkedAt": "2026-12-27T07:46:20.934Z",
       "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
@@ -102866,22 +102822,26 @@
       "lastRequestAt": "2026-12-27T01:46:10.000Z",
       "lastCreatedAt": "2026-12-27T01:46:12.666Z",
       "slotStartedAt": "2026-12-27T07:15:00Z",
-      "activeProductionRequests": 0,
-      "currentSlotExistingRequests": 0,
-      "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
+      "activeProductionRequests": 1,
+      "currentSlotExistingRequests": 1,
+      "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
       "latestVerifiedMainCandidate": "5756ad66eabf30f816e68ef293a787223a94d636",
       "mainWorkflowRunId": 52069426962,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
       "mainAheadBy": 16,
-      "deploymentRequestedThisRound": false,
-      "requestCreated": false,
-      "status": "waiting_six_hour_interval",
-      "reason": "직전 운영 생성 후 6시간 미경과; 07:46:12.666Z 이후 기록·alias·최신 CI 재조회.",
+      "deploymentRequestedThisRound": true,
+      "requestCreated": true,
+      "status": "production_requested_initializing",
+      "reason": "운영 직전 alias와 요청 이력 및 원장 실패·재개 조건 확인. 직전 요청 생성 이후 6시간 이상이며 새 구간 첫 요청. 최신 main CI 진행 중으로 이전 CI 성공 main 5756ad6 선택. 정확 SHA 전체 5개 job 및 빌드 성공, 운영 SHA의 자손, DB 마이그레이션 변경 없음.",
       "productionSearchVerifiedIds": [],
       "latestMainWorkflowRunId": 52076364011,
       "latestMainWorkflowStatus": "in_progress",
-      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
+      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
+      "requestedCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "requestedDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+      "requestedAt": "2026-12-27T07:46:20.934Z",
+      "latestReadyState": "INITIALIZING"
     },
     "blockedSources": [
       "에스테덤 공식몰 웹 인덱스 직접 열기 실패; 실제 브라우저 공식 Face 1~4페이지와 상세 확인 완료. 독립 판매처/사이트맵 미확인."
