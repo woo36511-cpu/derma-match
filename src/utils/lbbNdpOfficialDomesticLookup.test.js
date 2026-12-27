@@ -115,7 +115,12 @@ test.each(listings)("searches, filters, and restores $name", listing => {
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(query, 20, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  const expectedFormulaHash = listing.id === "listed:1553f4eb0c934e0d872fbc44"
+    ? "b351a227e4bccf32fd17e0f9b83debe67b36c68541b04569f18ed544cf2df02d"
+    : null;
+  const formula = readOfficialFormula(null, item);
+  const actualFormulaHash = formula ? createHash("sha256").update(JSON.stringify(formula.ingredients)).digest("hex") : null;
+  expect(actualFormulaHash).toBe(expectedFormulaHash);
   expect(products.some(candidate => candidate.id === item.id)).toBe(false);
   expect(getRankedProductCandidates(category, 30).map(candidate => candidate.id)).not.toContain(item.id);
 });
