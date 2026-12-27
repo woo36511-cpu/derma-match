@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:51:07Z",
+  "updatedAt": "2026-12-27T22:54:33Z",
   "catalogCommit": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:eddcb7a794f12b086034b6e6",
@@ -68297,7 +68297,31 @@
       "listed:6e3647a5991d447b26464c08",
       "listed:b5cbfd9574b1e0fe9b5972ba",
       "listed:4083bd3f7918ee57bc0dd5ee"
-    ]
+    ],
+    "latestReplay": {
+      "checkedAt": "2026-12-27T22:54:33Z",
+      "head": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
+      "runId": 52183971820,
+      "jobId": 161367786615,
+      "artifactId": 18004609114,
+      "sha256": "3f6a60fe807f3ea22a5826a3bd82975477764eb9a5d42142c6ac30420c59f0dd",
+      "before": 621,
+      "after": 325,
+      "reviewOnly": 302,
+      "comparedSameInputLocal301": {
+        "addedIds": [
+          "listed:ff0a20456ac872239a87512b"
+        ],
+        "removedIds": []
+      },
+      "comparedPriorRun": 52177207014,
+      "againstPriorRunAddedIds": [],
+      "againstPriorRunRemovedIds": [],
+      "samePriorIdSet": true,
+      "ootdInReviewOnly": false,
+      "newRiskIds": 0,
+      "mainDataLossObserved": 0
+    }
   },
   "mergeCommit": "8936f75f1340c8c65130e437a53319d582bc1705",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -82491,6 +82515,30 @@
         },
         "mainLossObserved": 0,
         "merged": false
+      },
+      "latest1341ArtifactCrossCheck": {
+        "checkedAt": "2026-12-27T22:54:33Z",
+        "head": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
+        "runId": 52183971820,
+        "jobId": 161367786615,
+        "artifactId": 18004609114,
+        "sha256": "3f6a60fe807f3ea22a5826a3bd82975477764eb9a5d42142c6ac30420c59f0dd",
+        "before": 621,
+        "after": 325,
+        "reviewOnly": 302,
+        "comparedSameInputLocal301": {
+          "addedIds": [
+            "listed:ff0a20456ac872239a87512b"
+          ],
+          "removedIds": []
+        },
+        "comparedPriorRun": 52177207014,
+        "againstPriorRunAddedIds": [],
+        "againstPriorRunRemovedIds": [],
+        "samePriorIdSet": true,
+        "ootdInReviewOnly": false,
+        "newRiskIds": 0,
+        "mainDataLossObserved": 0
       }
     }
   },
@@ -93961,13 +94009,37 @@
       "lookupIds": [
         "listed:fe9c3aca09dc398c63181cac"
       ],
-      "status": "full_ci_pending_known_replay_hold",
+      "status": "replay_failed_same_known_302_hold_no_merge",
       "ciRunId": 52183971740,
       "replayRunId": 52183971820,
       "localTestsPassed": 29,
       "merged": false,
       "formulaHash": "78d5fdfcfae45f93224f6ec3142954a97ee6debaf841fba6694c5ce17bdcd8ef",
-      "evidenceUrl": "https://ootdbeauty.kr/detail/06_Cleansing/OS_CL008_%20Green-Plum-Low-pH-Cleansing-Gel/06.jpg"
+      "evidenceUrl": "https://ootdbeauty.kr/detail/06_Cleansing/OS_CL008_%20Green-Plum-Low-pH-Cleansing-Gel/06.jpg",
+      "latestReplay": {
+        "checkedAt": "2026-12-27T22:54:33Z",
+        "head": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
+        "runId": 52183971820,
+        "jobId": 161367786615,
+        "artifactId": 18004609114,
+        "sha256": "3f6a60fe807f3ea22a5826a3bd82975477764eb9a5d42142c6ac30420c59f0dd",
+        "before": 621,
+        "after": 325,
+        "reviewOnly": 302,
+        "comparedSameInputLocal301": {
+          "addedIds": [
+            "listed:ff0a20456ac872239a87512b"
+          ],
+          "removedIds": []
+        },
+        "comparedPriorRun": 52177207014,
+        "againstPriorRunAddedIds": [],
+        "againstPriorRunRemovedIds": [],
+        "samePriorIdSet": true,
+        "ootdInReviewOnly": false,
+        "newRiskIds": 0,
+        "mainDataLossObserved": 0
+      }
     }
   ],
   "nextBatchResearch": {
