@@ -648,6 +648,23 @@ class SourceDiscoveryPlanTests(unittest.TestCase):
 
 
 class SourceResearchQueueTests(unittest.TestCase):
+    def test_research_includes_blocked_registered_source_without_authorization(self):
+        p={**P,'category':'serum','listingUrl':U}
+        fresh={**p,'id':'listed:fresh','listingUrl':'https://retailer.example/product/42'}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        self.assertIsNotNone(collection_source(p,policy))
+        self.assertEqual(source_research_queue([p],{},policy,set(),{}, {})['total'],0)
+        q=source_research_queue([p,fresh],{},policy,set(),{}, {},limit=2,recovery_ids={p['id']})
+        self.assertEqual(q['recoveryResearchCount'],1)
+        self.assertEqual(len(q['rows']),2)
+        row=q['rows'][0]
+        self.assertEqual(row['id'],p['id'])
+        self.assertEqual(row['action'],'find_independent_alternative_source')
+        self.assertIn(U,row['previousReferenceUrls'])
+        self.assertFalse(row['collectionAuthorized'])
+        self.assertFalse(row['publicationAllowed'])
+        self.assertFalse(q['rows'][1]['recoveryResearch'])
+
     def test_missing_retailer_only_rows_are_actionable_without_permission(self):
         p={**P,'category':'serum','listingUrl':'https://retailer.example/product/42'}
         q=source_research_queue([p],{}, {},set(),{}, {})
