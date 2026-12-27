@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:54:59Z",
-  "catalogCommit": "777740478b849d7b24a9e3324625c275b0214e95",
+  "updatedAt": "2026-12-27T18:58:56Z",
+  "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
   "previousVerifiedFormulaRecords": 620,
-  "lastCheckedLookupId": "listed:b2616322796acd13737d2993",
+  "lastCheckedLookupId": "listed:6ccbe189bc71dbe731dc9053",
   "nextLookupIds": [
-    "listed:3f0790c4840bb29bf021a058",
-    "listed:ec2ef386482ac9fe7595ba7d",
-    "listed:0e788cd7792c2c6408c0b6d3",
-    "listed:6ccbe189bc71dbe731dc9053"
+    "listed:7b213e1f813ef63f2e874c14",
+    "listed:5062d4a00e4528c5b9f0343a",
+    "listed:ad6d5b4715ea5ff5b1a6ef00",
+    "listed:1cd035c63ac5e1e559d47c8e"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -2493,7 +2493,14 @@
     "listed:3822c14d018dea06fb52b891",
     "listed:4d90760f736f5a3d1f7669b3",
     "listed:4df5e795cd3ccdf95b02320d",
-    "listed:b2616322796acd13737d2993"
+    "listed:b2616322796acd13737d2993",
+    "listed:3f0790c4840bb29bf021a058",
+    "listed:ec2ef386482ac9fe7595ba7d",
+    "listed:0e788cd7792c2c6408c0b6d3",
+    "listed:6ccbe189bc71dbe731dc9053",
+    "listed:2779877fadfe95df22580931",
+    "listed:d84db7c04be7db1a8e42a267",
+    "listed:b00adf5ae2a30682015702e6"
   ],
   "records": [
     {
@@ -29618,7 +29625,29 @@
       "version": "국내 15ml 올리브영 SKU와 VT 공식 현행 PDRN 리들샷 100 처방을 연결",
       "status": "verified_merged_main",
       "publication": "pr_816_merged_full_ci_and_read_only_replay_success",
-      "mergeCommit": "1ee1131e7104f21f6be57783cdafdfaa0e743af5"
+      "mergeCommit": "1ee1131e7104f21f6be57783cdafdfaa0e743af5",
+      "latestRecheck": {
+        "id": "listed:2779877fadfe95df22580931",
+        "status": "hold_confirmed_source_volume_mismatch",
+        "reason": "검색 ID의 올리브영 국내 15ml A000000268919 직접 확인, 기존 검수의 공식 SKU1280 현행 상품명·고시 모두 50ml (별도 30ml 하단 표기도 존재). 15ml와 동일 국내 처방이라는 근거 없음. 기존 활성 53성분의 출처 연결 오류 확인; 기존 main 레코드는 보존하고 별도 추천 평가/게시 승인은 하지 않음.",
+        "nextAction": "15ml 본품의 제조사/책임판매업자 현행 전체 고시 또는 판독 가능한 라벨 확보 후 원래 53개 순서·해시와 대조. SKU1280의 50ml 근거를 15ml에 자동 이전하지 않고 제품별 격리. 별도 fail-closed 수정은 실제 보존 검증 후 처리.",
+        "evidenceUrls": [
+          "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268919"
+        ],
+        "previousCount": 53,
+        "previousFormulaHash": "3be9a1842b95495403883435318c2ce3f9f9270c896bfdb2c45b35deaff47d9f",
+        "activeInObservedMain": true,
+        "recommendationApproved": false,
+        "sourceProductId": "1280",
+        "sourceVolume": "50ml",
+        "targetVolume": "15ml",
+        "checkedAt": "2026-12-27T18:58:56Z",
+        "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+        "beforeLookupId": "listed:2779877fadfe95df22580931",
+        "afterLookupId": "listed:2779877fadfe95df22580931",
+        "failedRunId": 52077315995
+      }
     },
     {
       "id": "listed:c9d362e014700a38e8060556",
@@ -29977,8 +30006,8 @@
       "publication": "pr_821_merged_full_ci_and_read_only_replay_success",
       "mergeCommit": "24f070cb582e3463cdeb118c738d5475ea857a87",
       "latestRecheck": {
-        "checkedAt": "2026-12-11T13:59:07Z",
-        "mainCommit": "df712f4a61e8532c0471147805443e5d65bcec95",
+        "checkedAt": "2026-12-27T18:58:56Z",
+        "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
         "status": "conflicting_current_disclosures_pending_domestic_label",
         "beforeLookupId": "listed:b00adf5ae2a30682015702e6",
         "afterLookupId": "listed:b00adf5ae2a30682015702e6",
@@ -30000,7 +30029,21 @@
         ],
         "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
         "alternateDisclosure": "https://m.gsshop.com/prd/prd.gs?prdid=92626455",
-        "nextAction": "국내 SKU BO00112031의 현행 출고 포장 뒷면 또는 책임판매업자 정정 고시로 처방 버전과 순서를 확인. 기존 원본을 보존하고 다른 고시의 성분을 임의 통합하지 않음."
+        "nextAction": "기존 보류 유지; 해당 SKU 현행 국내 포장의 전체 원문/책임판매업자 정정 및 적용일 확인.",
+        "id": "listed:b00adf5ae2a30682015702e6",
+        "reason": "12/11 보류의 동일 원인 재확인: 에이블샵 BO00112031 국내 200ml 전체 50개, 기존 48개와 순서·명칭 차이. 글로우픽에서 구형/리뉴얼 개별 정보 발견, 변경 적용일·현행 출고 라벨 미확인. 실제 차이만 유지하고 기존 공식 기록 자동 대체 금지.",
+        "evidenceUrls": [
+          "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "https://www.glowpick.com/products/121267/details",
+          "https://www.glowpick.com/products/148111/details"
+        ],
+        "previousCount": 48,
+        "currentCount": 50,
+        "previousFormulaHash": "2d21bdd8b8d5fd2ce55fa82f10b72a21618fad5d602ba2bfa9a0b0353274afc4",
+        "currentDisclosureFormulaHash": "e2eeeb70040cd6e1a8ed994ec0a6835f7e87916cf87ff60add6200220643f5e1",
+        "activeInObservedMain": true,
+        "priorIssue": true,
+        "failedRunId": 52077315995
       }
     },
     {
@@ -67067,6 +67110,202 @@
         "artifactId": 17991370243,
         "head": "777740478b849d7b24a9e3324625c275b0214e95"
       }
+    },
+    {
+      "id": "listed:d84db7c04be7db1a8e42a267",
+      "name": "[애니PICK/단독기획] VT 피디알엔 리들샷 아이 리프터 15ml 리필기획",
+      "brand": "VT",
+      "category": "moisturizer",
+      "volume": "15ml",
+      "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515",
+      "sourceProductId": "A000000260515",
+      "market": "KR",
+      "checkedAt": "2026-12-27T18:58:56Z",
+      "status": "hold_recheck_identity_option_unconfirmed",
+      "publication": "prior_main_active_replay_hold",
+      "formulaVerified": false,
+      "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515",
+      "latestRecheck": {
+        "id": "listed:d84db7c04be7db1a8e42a267",
+        "status": "hold_recheck_identity_option_unconfirmed",
+        "reason": "올리브영 A000000260515 15ml 리필 기획(본품 15ml+리필 15ml) 직접 확인. 공식 1914 단품 15ml 전성분 88개 순서와 기존 기록 일치, 공식 2030 리필도 88개 순서 일치. 단품/리필 기획 SKU 대상 연결 근거가 아직 불충분하므로 자동 동일 처방 확정 또는 재생성 금지. 실제 replay identity_fields_mismatch 유지.",
+        "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay.",
+        "evidenceUrls": [
+          "https://www.vt-cosmetics.com/product/detail.html?cate_no=516&display_group=1&product_no=1914",
+          "https://www.vt-cosmetics.com/product/detail.html?cate_no=513&display_group=1&product_no=2030",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515"
+        ],
+        "previousCount": 88,
+        "previousFormulaHash": "facc10491ff44aade847a4aa6d1c0d3cbe2370a021b8aae26fce5a030117c243",
+        "canonicalLookupId": "lookup:vt:1914",
+        "activeInObservedMain": true,
+        "checkedAt": "2026-12-27T18:58:56Z",
+        "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+      },
+      "reason": "올리브영 A000000260515 15ml 리필 기획(본품 15ml+리필 15ml) 직접 확인. 공식 1914 단품 15ml 전성분 88개 순서와 기존 기록 일치, 공식 2030 리필도 88개 순서 일치. 단품/리필 기획 SKU 대상 연결 근거가 아직 불충분하므로 자동 동일 처방 확정 또는 재생성 금지. 실제 replay identity_fields_mismatch 유지.",
+      "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay."
+    },
+    {
+      "id": "listed:3f0790c4840bb29bf021a058",
+      "name": "편강율 진정 약산성 포밍 클렌저",
+      "brand": "편강율",
+      "brandAlias": "Pyunkang Yul",
+      "category": "cleanser",
+      "volume": "280ml",
+      "sourceProductId": "402",
+      "listingUrl": "https://pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-280ml/402/category/231/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-27T18:58:56Z",
+      "sourceUrl": "https://pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-280ml/402/category/231/display/1/",
+      "evidenceUrls": [
+        "https://m.pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-280ml/402/category/197/display/1/",
+        "https://www.hwahae.co.kr/goods/46706",
+        "https://m.shilladfs.com/estore/kr/ko/p/5104077"
+      ],
+      "status": "hold_full_domestic_disclosure_unreadable",
+      "publication": "hold_no_publication",
+      "reason": "공식 402 국내 280ml, 제조사·책임판매업자 확인. 전성분 '제품 상세 참고'로 전체 원문 판독 불가. 화해 공개 검색 인덱스 46706에서 280ml 식별(상세 원문 미확보). 신라면세점 5104077의 150ml 전성분 35개는 동일 국내 처방 근거가 없어 활용하지 않음.",
+      "nextAction": "국내 SKU402 280ml의 공식 고시/현행 본품 라벨 또는 동일 처방을 증명하는 제조사 원문 확보.",
+      "observedDisclosure": {
+        "primaryDisclosureVerified": false,
+        "market": "KR",
+        "primaryVolume": "280ml",
+        "crossCheck": "Hwahae index identity only",
+        "effectiveDate": "미확인"
+      },
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "reviewArtifact": {
+        "runId": 52146202451,
+        "artifactId": 17991370243,
+        "head": "777740478b849d7b24a9e3324625c275b0214e95",
+        "conclusion": "success",
+        "reviewedEntries": 9308,
+        "readyCandidates": 124,
+        "newInScopeUnreviewedReadyCandidates": 0
+      }
+    },
+    {
+      "id": "listed:ec2ef386482ac9fe7595ba7d",
+      "name": "편강율 에센스 토너",
+      "brand": "편강율",
+      "brandAlias": "Pyunkang Yul",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "38",
+      "listingUrl": "https://pyunkangyul.com/product/13-%ED%99%94%EC%9E%A5%EC%86%9C-160%EB%A7%A4-%EC%A6%9D%EC%A0%95-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/38/category/227/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-27T18:58:56Z",
+      "sourceUrl": "https://pyunkangyul.com/product/13-%ED%99%94%EC%9E%A5%EC%86%9C-160%EB%A7%A4-%EC%A6%9D%EC%A0%95-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/38/category/227/display/1/",
+      "evidenceUrls": [
+        "https://m.pyunkangyul.com/product/13-%ED%99%94%EC%9E%A5%EC%86%9C-160%EB%A7%A4-%EC%A6%9D%EC%A0%95-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/38/category/190/display/1/",
+        "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000826024",
+        "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56198250002101",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000019878148",
+        "https://www.glowpick.com/products/71855/details?tab=ingredients"
+      ],
+      "status": "hold_conflicting_current_domestic_disclosures",
+      "publication": "hold_no_publication",
+      "reason": "공식 SKU38 200ml 현행 상품, 전체 고시 미판독. 롯데면세점 20000826024(황기뿌리추출물)와 현대면세점 56198250002101(황기추출물)은 나머지 6개 순서가 일치하나 SSG 1000019878148의 황련추출물과 다름. 글로우픽 현행/리뉴얼 표시 7성분은 교차 확인에만 사용. 고시 적용일·현행 국내 포장 미확인. 화해 인덱스는 옵션 확인만.",
+      "nextAction": "동일 200ml 국내 SKU38 현행 본품 라벨 또는 책임판매업자 정정·적용일 확인; 황련과 황기를 추정 정정하지 않음.",
+      "observedDisclosure": {
+        "primaryDisclosureVerified": false,
+        "market": "KR",
+        "primaryVolume": "200ml",
+        "crossCheck": "Glowpick formula display; Hwahae options only",
+        "effectiveDate": "미확인"
+      },
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "reviewArtifact": {
+        "runId": 52146202451,
+        "artifactId": 17991370243,
+        "head": "777740478b849d7b24a9e3324625c275b0214e95",
+        "conclusion": "success",
+        "reviewedEntries": 9308,
+        "readyCandidates": 124,
+        "newInScopeUnreviewedReadyCandidates": 0
+      }
+    },
+    {
+      "name": "페보니아 C 콤플렉스 위드 옥시좀",
+      "brand": "페보니아",
+      "brandAlias": "Pevonia",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "393",
+      "listingUrl": "https://pevoniahomecare.com/product/c-%EC%BD%A4%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%9C%84%EB%93%9C-%EC%98%A5%EC%8B%9C%EC%A2%80-30ml/393/category/191/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "id": "listed:0e788cd7792c2c6408c0b6d3",
+      "market": "KR",
+      "checkedAt": "2026-12-27T18:58:56Z",
+      "sourceUrl": "https://pevoniahomecare.com/product/c-%EC%BD%A4%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%9C%84%EB%93%9C-%EC%98%A5%EC%8B%9C%EC%A2%80-30ml/393/category/191/display/1/",
+      "evidenceUrls": [
+        "https://pevoniahomecare.com/product/c-%EC%BD%A4%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%9C%84%EB%93%9C-%EC%98%A5%EC%8B%9C%EC%A2%80-30ml/393/category/191/display/1/"
+      ],
+      "status": "hold_full_domestic_disclosure_unreadable",
+      "publication": "hold_no_publication",
+      "reason": "기존 국내 페보니아 30ml SKU393 출처 직접 재확인 시 현재 전체 원문 판독 불가. 공개 검색의 다른 제품 화해 항목 및 해외 판매판은 정확한 현행 국내 SKU 근거가 아님.",
+      "nextAction": "기존 국내 공식 판매처/수입사의 30ml SKU393 현행 전체 고시 또는 한국어 표시 라벨 확보.",
+      "observedDisclosure": {
+        "primaryDisclosureVerified": false,
+        "market": "KR",
+        "primaryVolume": "30ml",
+        "crossCheck": null,
+        "effectiveDate": "미확인"
+      },
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "reviewArtifact": {
+        "runId": 52146202451,
+        "artifactId": 17991370243,
+        "head": "777740478b849d7b24a9e3324625c275b0214e95",
+        "conclusion": "success",
+        "reviewedEntries": 9308,
+        "readyCandidates": 124,
+        "newInScopeUnreviewedReadyCandidates": 0
+      }
+    },
+    {
+      "id": "listed:6ccbe189bc71dbe731dc9053",
+      "name": "포들 밤 NAD 포어 수분 밸런스 로션",
+      "brand": "포들",
+      "brandAlias": "PODL",
+      "category": "moisturizer",
+      "sourceProductId": "239",
+      "listingUrl": "https://www.podl.co.kr/product/%EB%AA%A8%EA%B3%B5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98/239/category/1/display/3/?icid=MAIN.product_listmain_2",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "market": "KR",
+      "checkedAt": "2026-12-27T18:58:56Z",
+      "sourceUrl": "https://www.podl.co.kr/product/%EB%AA%A8%EA%B3%B5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98/239/category/1/display/3/?icid=MAIN.product_listmain_2",
+      "evidenceUrls": [
+        "https://www.podl.co.kr/product/%EB%AA%A8%EA%B3%B5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98/239/category/1/display/3/?icid=MAIN.product_listmain_2",
+        "https://www.hwahae.co.kr/products/2210204"
+      ],
+      "status": "hold_full_domestic_disclosure_unreadable",
+      "publication": "hold_no_publication",
+      "reason": "국내 공식 SKU239 동일 제품명 검색 확인, 현재 전체 고시·용량 판독 부족. 별도 공식 행사 SKU259와 화해 공개 색인 2210204(150ml, 성분 28)만으로 국내 SKU239의 정확 동일성·원문 확인 불가. 화해 표시 재이용 제한을 존중하고 전체 데이터 미수집.",
+      "nextAction": "국내 SKU239 본품 용량·현행 전체 고시/책임판매업자 또는 라벨 확인; SKU259 동일품 여부 별도 대조.",
+      "observedDisclosure": {
+        "primaryDisclosureVerified": false,
+        "market": "KR",
+        "primaryVolume": null,
+        "crossCheck": "Hwahae index identity/volume hint only",
+        "effectiveDate": "미확인"
+      },
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "reviewArtifact": {
+        "runId": 52146202451,
+        "artifactId": 17991370243,
+        "head": "777740478b849d7b24a9e3324625c275b0214e95",
+        "conclusion": "success",
+        "reviewedEntries": 9308,
+        "readyCandidates": 124,
+        "newInScopeUnreviewedReadyCandidates": 0
+      }
     }
   ],
   "counts": {
@@ -67078,52 +67317,107 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-27T17:54:59Z",
-    "catalogCommit": "777740478b849d7b24a9e3324625c275b0214e95",
+    "checkedAt": "2026-12-27T18:58:56Z",
+    "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
     "lookupIds": [
-      "listed:3822c14d018dea06fb52b891",
-      "listed:4d90760f736f5a3d1f7669b3",
-      "listed:4df5e795cd3ccdf95b02320d",
-      "listed:b2616322796acd13737d2993"
+      "listed:3f0790c4840bb29bf021a058",
+      "listed:ec2ef386482ac9fe7595ba7d",
+      "listed:0e788cd7792c2c6408c0b6d3",
+      "listed:6ccbe189bc71dbe731dc9053"
     ],
     "newlyVerifiedSourceIds": [],
     "newHolds": [
       {
-        "id": "listed:4df5e795cd3ccdf95b02320d",
-        "reason": "공식 상품번호 17 국내 30ml의 현재 명칭은 90% 픽셀바이옴 유산균 요철 장벽 세럼이며 구명칭 20억/mL 픽셀바이옴 원액 공식 URL도 현재 동일 상품번호 상세로 연결. 컬리 1000420433의 구명칭 30ml 국내 고시(COSMAX/퍼셀)는 5개 성분과 각각 발효용해물 45%씩을 공개. 현재 공식 페이지에는 전체 고시 판독 불가. 구명칭과 현행 처방이 실제로 동일한지 확인되지 않아 기존 5개 후보를 활성화하지 않음."
+        "id": "listed:3f0790c4840bb29bf021a058",
+        "reason": "공식 402 국내 280ml, 제조사·책임판매업자 확인. 전성분 '제품 상세 참고'로 전체 원문 판독 불가. 화해 공개 검색 인덱스 46706에서 280ml 식별(상세 원문 미확보). 신라면세점 5104077의 150ml 전성분 35개는 동일 국내 처방 근거가 없어 활용하지 않음.",
+        "status": "hold_full_domestic_disclosure_unreadable"
       },
       {
-        "id": "listed:b2616322796acd13737d2993",
-        "reason": "국내 공식 SKU153 현행 벨벳 장벽 크림 상세와 구명칭 오트 세콜지 올데이 벨벳 크림 상품번호 발견. 현재 공식 상세에서 용량 및 전체 고시 판독 불가. 해외 판매처 50g 정보는 국내 현행 상품의 용량 또는 처방 근거로 채택하지 않음."
+        "id": "listed:ec2ef386482ac9fe7595ba7d",
+        "reason": "공식 SKU38 200ml 현행 상품, 전체 고시 미판독. 롯데면세점 20000826024(황기뿌리추출물)와 현대면세점 56198250002101(황기추출물)은 나머지 6개 순서가 일치하나 SSG 1000019878148의 황련추출물과 다름. 글로우픽 현행/리뉴얼 표시 7성분은 교차 확인에만 사용. 고시 적용일·현행 국내 포장 미확인. 화해 인덱스는 옵션 확인만.",
+        "status": "hold_conflicting_current_domestic_disclosures"
+      },
+      {
+        "id": "listed:0e788cd7792c2c6408c0b6d3",
+        "reason": "기존 국내 페보니아 30ml SKU393 출처 직접 재확인 시 현재 전체 원문 판독 불가. 공개 검색의 다른 제품 화해 항목 및 해외 판매판은 정확한 현행 국내 SKU 근거가 아님.",
+        "status": "hold_full_domestic_disclosure_unreadable"
+      },
+      {
+        "id": "listed:6ccbe189bc71dbe731dc9053",
+        "reason": "국내 공식 SKU239 동일 제품명 검색 확인, 현재 전체 고시·용량 판독 부족. 별도 공식 행사 SKU259와 화해 공개 색인 2210204(150ml, 성분 28)만으로 국내 SKU239의 정확 동일성·원문 확인 불가. 화해 표시 재이용 제한을 존중하고 전체 데이터 미수집.",
+        "status": "hold_full_domestic_disclosure_unreadable"
       }
     ],
     "recheckedHolds": [
       {
-        "id": "listed:3822c14d018dea06fb52b891",
-        "reason": "공식 현행 국내 150ml SKU143 법정 전성분 고시에서 판테놀(10,000 ppm)과 티이에이-코코일글루타메이트 사이 구분자 누락을 재확인. 같은 제품의 교차 확인 인덱스에 26/37개 두 표가 있어 순서·버전 확정 불가. 동일 오류가 있는 판매처 색인만으로 정정하지 않음."
+        "id": "listed:2779877fadfe95df22580931",
+        "status": "hold_confirmed_source_volume_mismatch",
+        "reason": "검색 ID의 올리브영 국내 15ml A000000268919 직접 확인, 기존 검수의 공식 SKU1280 현행 상품명·고시 모두 50ml (별도 30ml 하단 표기도 존재). 15ml와 동일 국내 처방이라는 근거 없음. 기존 활성 53성분의 출처 연결 오류 확인; 기존 main 레코드는 보존하고 별도 추천 평가/게시 승인은 하지 않음.",
+        "nextAction": "15ml 본품의 제조사/책임판매업자 현행 전체 고시 또는 판독 가능한 라벨 확보 후 원래 53개 순서·해시와 대조. SKU1280의 50ml 근거를 15ml에 자동 이전하지 않고 제품별 격리. 별도 fail-closed 수정은 실제 보존 검증 후 처리.",
+        "evidenceUrls": [
+          "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268919"
+        ],
+        "previousCount": 53,
+        "previousFormulaHash": "3be9a1842b95495403883435318c2ce3f9f9270c896bfdb2c45b35deaff47d9f",
+        "activeInObservedMain": true,
+        "recommendationApproved": false,
+        "sourceProductId": "1280",
+        "sourceVolume": "50ml",
+        "targetVolume": "15ml"
       },
       {
-        "id": "listed:4d90760f736f5a3d1f7669b3",
-        "reason": "공식 현행 리뉴얼 500ml SKU의 34개 순서가 기존 공식 검토 및 활성 100ml 기록과 일치함을 재대조. 등록 URL의 올리브영 A000000258792는 [리뉴얼] 500ml 기획(+100ml +크림30ml)을 명시하나 동봉 500ml 본품의 전체 법정 고시/판독 가능한 국내 라벨을 직접 확보하지 못함. 공식 Q&A에서 기존 향료 제거 및 일부 변경을 명시, 농도/처방 동일성을 INCI 순서만으로 추정하지 않음."
+        "id": "listed:d84db7c04be7db1a8e42a267",
+        "status": "hold_recheck_identity_option_unconfirmed",
+        "reason": "올리브영 A000000260515 15ml 리필 기획(본품 15ml+리필 15ml) 직접 확인. 공식 1914 단품 15ml 전성분 88개 순서와 기존 기록 일치, 공식 2030 리필도 88개 순서 일치. 단품/리필 기획 SKU 대상 연결 근거가 아직 불충분하므로 자동 동일 처방 확정 또는 재생성 금지. 실제 replay identity_fields_mismatch 유지.",
+        "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay.",
+        "evidenceUrls": [
+          "https://www.vt-cosmetics.com/product/detail.html?cate_no=516&display_group=1&product_no=1914",
+          "https://www.vt-cosmetics.com/product/detail.html?cate_no=513&display_group=1&product_no=2030",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515"
+        ],
+        "previousCount": 88,
+        "previousFormulaHash": "facc10491ff44aade847a4aa6d1c0d3cbe2370a021b8aae26fce5a030117c243",
+        "canonicalLookupId": "lookup:vt:1914",
+        "activeInObservedMain": true
+      },
+      {
+        "id": "listed:b00adf5ae2a30682015702e6",
+        "status": "conflicting_current_disclosures_pending_domestic_label",
+        "reason": "12/11 보류의 동일 원인 재확인: 에이블샵 BO00112031 국내 200ml 전체 50개, 기존 48개와 순서·명칭 차이. 글로우픽에서 구형/리뉴얼 개별 정보 발견, 변경 적용일·현행 출고 라벨 미확인. 실제 차이만 유지하고 기존 공식 기록 자동 대체 금지.",
+        "nextAction": "기존 보류 유지; 해당 SKU 현행 국내 포장의 전체 원문/책임판매업자 정정 및 적용일 확인.",
+        "evidenceUrls": [
+          "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "https://www.glowpick.com/products/121267/details",
+          "https://www.glowpick.com/products/148111/details"
+        ],
+        "previousCount": 48,
+        "currentCount": 50,
+        "previousFormulaHash": "2d21bdd8b8d5fd2ce55fa82f10b72a21618fad5d602ba2bfa9a0b0353274afc4",
+        "currentDisclosureFormulaHash": "e2eeeb70040cd6e1a8ed994ec0a6835f7e87916cf87ff60add6200220643f5e1",
+        "activeInObservedMain": true,
+        "priorIssue": true
       }
     ],
     "reusedExactPriorSourceIds": [
-      "lookup:zeroid:325",
-      "listed:d5f4582fb7a454fd9419efb3",
-      "listed:4d90760f736f5a3d1f7669b3"
+      "listed:d84db7c04be7db1a8e42a267"
     ],
     "reusedArtifactSourceIds": [],
     "connectedInMainIds": [],
     "newlyMergedFormulaIds": [],
     "mergedPrs": [],
-    "remainingWithoutDirectOrCanonicalListedFormula": 4602,
-    "remainingDirectListedPending": 4612,
+    "remainingWithoutDirectOrCanonicalListedFormula": 4609,
+    "remainingDirectListedPending": 4619,
     "mainVerifiedRecordCount": 620,
-    "pendingBrandFormulaHandoffs": 463,
+    "pendingBrandFormulaHandoffs": 470,
     "newBrandFormulaHandoffIds": [
-      "listed:e69fba71585e5f2a0044af51",
-      "listed:c951e15f62ed7d486dfc4c74",
-      "listed:0cc597992a5c66f14df4425c"
+      "listed:ea0488a72cd87da0edb18c12",
+      "listed:1049f2404175f786b488b535",
+      "listed:91e777d03ea7b0d27fe63a8c",
+      "listed:24ba4f62f287b5f40f12efc4",
+      "listed:34beb4e3419bc1a22ad02be6",
+      "listed:f1bd0c1a02201ae74893c1be",
+      "listed:79a7830813668283c12bde51"
     ],
     "artifacts": [
       {
@@ -67534,8 +67828,42 @@
         "nextAction": "기존 620개 실제 main/PR head 처방 보존·신규 4개 head 및 재현 유지 확인. 다만 읽기 전용 실제 게시 재현에서 기존 활성 301개 review-only 전환. #1326과 ID 동일(새 0/해제 0), #1324 기존 보존 보완과 중복 작업 금지. 전부 보존될 때만 병합."
       }
     },
-    "notes": "기존 네 제품군 4개 대조(신규 보류 2, 기존 보류 재검수 2), 신규 활성 검수·연결·병합 0. 공식 500ml 기존 원문 재사용 및 동일 표시 100ml 활성 기록 대조; 처방 단정 금지. 제로이드325 기존 17성분 완료·처방 해시 재사용(재수집 없음), 아누아117/377 기존 보류 유지, 295 완료 반복 금지. #676/#846 완료 이력 보존. #1330 기존 동일 301 ID 게시 재현 보존 문제, #1324 최신 head 성공 검증에도 보존 조건 미충족(620→344, 282 기존 보류)으로 병합하지 않음. 재실행하지 않았고 최신 main의 검수 620개 보존. #1331 신규 등록 3개 검색 ID만 검수 대기 인계, 검색 등록·사진·추천·운영 배포 하지 않음. #1332 검색 PR은 담당 작업에서 제외.",
-    "productionDeploymentRequested": false
+    "exactFailureReplay1333": {
+      "failedRunId": 52077315995,
+      "sourceRunId": 52076049390,
+      "localTestsFailed": 7,
+      "combinedWithExistingProofLocalTestsFailed": 3,
+      "verifiedExistingPreservationReuseLocalOnly": 19,
+      "newActiveFormulaRecords": 0,
+      "merged": false,
+      "diagnosticPointer": "publicationPipelineVerification.latestExactFailureReplay1333"
+    },
+    "platformCrossCheck": {
+      "normalQueueCrossCheckIds": [
+        "listed:3f0790c4840bb29bf021a058",
+        "listed:ec2ef386482ac9fe7595ba7d",
+        "listed:6ccbe189bc71dbe731dc9053"
+      ],
+      "recheckCrossCheckIds": [
+        "listed:2779877fadfe95df22580931",
+        "listed:d84db7c04be7db1a8e42a267",
+        "listed:b00adf5ae2a30682015702e6"
+      ],
+      "newlyConfirmedIdentityMismatchIds": [
+        "listed:2779877fadfe95df22580931"
+      ],
+      "normalQueueConflictIds": [
+        "listed:ec2ef386482ac9fe7595ba7d"
+      ],
+      "normalQueueFullSourceUnconfirmedIds": [
+        "listed:3f0790c4840bb29bf021a058",
+        "listed:0e788cd7792c2c6408c0b6d3",
+        "listed:6ccbe189bc71dbe731dc9053"
+      ],
+      "newlyVerified": 0,
+      "platformDataCopied": false,
+      "notes": "공개 상세/검색 인덱스/공식 원문 구분. 플랫폼 자체 분석/DB 미복제."
+    }
   },
   "mergeCommit": "8936f75f1340c8c65130e437a53319d582bc1705",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -77874,6 +78202,1283 @@
           "conclusion": "success"
         }
       ]
+    },
+    "latestExactFailureReplay1333": {
+      "checkedAt": "2026-12-27T18:58:56Z",
+      "status": "exact_failed_input_reproduced_patch_does_not_resolve_post_bridge_review_holds",
+      "failedRunId": 52077315995,
+      "failedJobId": 161025603165,
+      "failedHead": "8b509e010b243477e07cd89167752635ea577c36",
+      "selectedArtifactSourceRunId": 52076049390,
+      "selectedArtifactSourceHead": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "selectionEvidence": "failed job restore at 2026-12-27T07:51:20Z; latest successful discovery at restoration was 52076049390 completed 07:49:12Z; DIRECTORY_URL blank",
+      "artifacts": [
+        {
+          "kind": "brand-discovery",
+          "id": 17962134844,
+          "sha256": "c6beed9cdbbf5aa173881d95ee5d4e8a6448bfee9682a9455b722f0c5a92c5ea",
+          "sha256Verified": true
+        },
+        {
+          "kind": "official-formula-review",
+          "id": 17962872688,
+          "sha256": "27d5a40598582d5a7728fbf0062c18a7645cc72db41c53a3942727e1e3ab1dd7",
+          "sha256Verified": true
+        }
+      ],
+      "latestMain": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "pr": 1333,
+      "prHead": "b725cac470b8c66d3591e7d9096f024e58923a60",
+      "remoteChecks": [
+        {
+          "id": 52147677554,
+          "conclusion": "success"
+        },
+        {
+          "id": 52147677572,
+          "conclusion": "success"
+        },
+        {
+          "id": 52147677584,
+          "conclusion": "success"
+        },
+        {
+          "id": 52147677558,
+          "conclusion": "success",
+          "artifactId": 17992409151
+        }
+      ],
+      "localRuntime": "Node 24 (GitHub CI Node 22); exact artifact digests checked; unchanged listedFormulaBridge test suite",
+      "restoredExpansionProducts": 4498,
+      "summary": {
+        "exact-before": {
+          "before": 620,
+          "after": 325,
+          "missing": 301,
+          "new": 6,
+          "changed": 0,
+          "archive": 485,
+          "archiveBefore": 196,
+          "legacyAdded": 163,
+          "readyBefore": 329,
+          "readyAfter": 329,
+          "reasonCounts": {
+            "identity_fields_conflicting": 29,
+            "identity_fields_missing_or_unparseable": 212,
+            "complete_ingredient_text_missing": 24,
+            "identity_fields_mismatch": 30,
+            "formula_hash_changed": 3,
+            "brand_specific_identity_or_disclosure_unresolved": 2,
+            "ingredient_text_rejected_by_parser": 1
+          }
+        },
+        "exact-patched": {
+          "before": 620,
+          "after": 325,
+          "missing": 301,
+          "new": 6,
+          "changed": 0,
+          "archive": 485,
+          "archiveBefore": 196,
+          "legacyAdded": 163,
+          "readyBefore": 329,
+          "readyAfter": 329,
+          "reasonCounts": {
+            "identity_fields_conflicting": 29,
+            "identity_fields_missing_or_unparseable": 212,
+            "complete_ingredient_text_missing": 24,
+            "identity_fields_mismatch": 30,
+            "formula_hash_changed": 3,
+            "brand_specific_identity_or_disclosure_unresolved": 2,
+            "ingredient_text_rejected_by_parser": 1
+          }
+        },
+        "latest-before": {
+          "before": 620,
+          "after": 325,
+          "missing": 301,
+          "new": 6,
+          "changed": 0,
+          "archive": 485,
+          "archiveBefore": 196,
+          "legacyAdded": 163,
+          "readyBefore": 329,
+          "readyAfter": 329,
+          "reasonCounts": {
+            "identity_fields_conflicting": 29,
+            "identity_fields_missing_or_unparseable": 212,
+            "complete_ingredient_text_missing": 24,
+            "identity_fields_mismatch": 30,
+            "formula_hash_changed": 3,
+            "brand_specific_identity_or_disclosure_unresolved": 2,
+            "ingredient_text_rejected_by_parser": 1
+          }
+        },
+        "latest-patched": {
+          "before": 620,
+          "after": 325,
+          "missing": 301,
+          "new": 6,
+          "changed": 0,
+          "archive": 485,
+          "archiveBefore": 196,
+          "legacyAdded": 163,
+          "readyBefore": 329,
+          "readyAfter": 329,
+          "reasonCounts": {
+            "identity_fields_conflicting": 29,
+            "identity_fields_missing_or_unparseable": 212,
+            "complete_ingredient_text_missing": 24,
+            "identity_fields_mismatch": 30,
+            "formula_hash_changed": 3,
+            "brand_specific_identity_or_disclosure_unresolved": 2,
+            "ingredient_text_rejected_by_parser": 1
+          }
+        },
+        "latest-patched-plus-proof": {
+          "before": 620,
+          "after": 344,
+          "missing": 282,
+          "new": 6,
+          "changed": 0,
+          "archive": 466,
+          "archiveBefore": 196,
+          "legacyAdded": 163,
+          "readyBefore": 329,
+          "readyAfter": 329,
+          "reasonCounts": {
+            "identity_fields_conflicting": 29,
+            "identity_fields_missing_or_unparseable": 193,
+            "complete_ingredient_text_missing": 24,
+            "identity_fields_mismatch": 30,
+            "formula_hash_changed": 3,
+            "brand_specific_identity_or_disclosure_unresolved": 2,
+            "ingredient_text_rejected_by_parser": 1
+          }
+        }
+      },
+      "regressionTests": {
+        "total": 28,
+        "exactBaselinePass": 21,
+        "exactPatchedPass": 21,
+        "latestBaselinePass": 21,
+        "latestPatchedPass": 21,
+        "combinedExisting1324ProofPass": 25,
+        "testsEdited": false
+      },
+      "sevenFailedTestGroups": [
+        {
+          "name": "Sidmool 77426",
+          "ids": [
+            "listed:1ab798e8eac04f618ec91e17"
+          ]
+        },
+        {
+          "name": "reviewed SKINFOOD domestic cleanser",
+          "ids": [
+            "listed:9189b05727a022e0fef622b3",
+            "listed:6c4537001c2e0ad2917bf8fb"
+          ]
+        },
+        {
+          "name": "reviewed SKINFOOD emulsion",
+          "ids": [
+            "listed:9f1c45cbbe49ffcb62284284"
+          ]
+        },
+        {
+          "name": "reviewed VT listed",
+          "ids": [
+            "listed:d84db7c04be7db1a8e42a267",
+            "listed:f1d7dc2f05c6e31fb83f0080",
+            "listed:fb6b5441dc58f8d59e7654be",
+            "listed:9b218edd9dd18b87c656084e",
+            "listed:cae67a67a71e6af10da626bb"
+          ]
+        },
+        {
+          "name": "current VT and GASH",
+          "ids": [
+            "listed:2779877fadfe95df22580931",
+            "listed:c9d362e014700a38e8060556"
+          ]
+        },
+        {
+          "name": "reviewed MISSHA formulas",
+          "ids": [
+            "listed:b00adf5ae2a30682015702e6",
+            "listed:1d11ff4480bee443637721f3",
+            "listed:110beb90b8263bbb27ab4687"
+          ]
+        },
+        {
+          "name": "reviewed rdrd listed",
+          "ids": [
+            "listed:3a01fb4d194fe341814b911a",
+            "listed:3ec22e8b5c561a158900d497",
+            "listed:ce3d2b51b270840093a00a73",
+            "listed:7c529294f229101dc2c763bc",
+            "listed:4997ad79e8290b790d5a5968",
+            "listed:7143a12f381cf986c0e907ea",
+            "listed:67aafabc9abeddc87aef6f8b",
+            "listed:925f894938a86966e3bf79c8",
+            "listed:5d6efdd8d595de57d0d116ed",
+            "listed:c7c2dd1c51eecdca29653f23"
+          ]
+        }
+      ],
+      "affectedIdsCompared": 24,
+      "readyBeforeAfter": 24,
+      "existingDeactivated": 22,
+      "retained": 2,
+      "allIdComparisons": [
+        {
+          "group": "Sidmool 77426",
+          "brand": "시드물",
+          "name": "시드물 라하 요철 케어 폼 클렌징",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "e40fb5b5141f5bbd58df6877103ec11a025d1b751fc1f4f21b3191e29b552999",
+          "sourceBefore": "https://www.sidmool.com/shop/shopdetail.html?branduid=77426",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77426",
+            "previousEvidenceHash": "4fa044bdb50388d970bc00580444f37f2eebec4ea41f2d5fa972e6e2cf36ca5b",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "4fa044bdb50388d970bc00580444f37f2eebec4ea41f2d5fa972e6e2cf36ca5b"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-26T21:16:01.637Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77426"
+          },
+          "id": "listed:1ab798e8eac04f618ec91e17",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "e40fb5b5141f5bbd58df6877103ec11a025d1b751fc1f4f21b3191e29b552999",
+            "sourceAfter": "https://www.sidmool.com/shop/shopdetail.html?branduid=77426",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed SKINFOOD domestic cleanser",
+          "brand": "스킨푸드",
+          "name": "스킨푸드 레드빈 트라넥사믹애씨드 스크럽 폼",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "25c23dee9b9671502d0addcde62dbe2b3f0f8b517d55ca59e14bc2cd629fe073",
+          "sourceBefore": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323366",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323366",
+            "previousEvidenceHash": "de2c08f1eb06e518f8498fac3ae864ea096470e214acb60832c3eeefe5e90761",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "de2c08f1eb06e518f8498fac3ae864ea096470e214acb60832c3eeefe5e90761"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323366"
+          },
+          "id": "listed:9189b05727a022e0fef622b3",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "25c23dee9b9671502d0addcde62dbe2b3f0f8b517d55ca59e14bc2cd629fe073",
+            "sourceAfter": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323366",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed SKINFOOD domestic cleanser",
+          "brand": "스킨푸드",
+          "name": "스킨푸드 라이스 데일리 브라이트닝 스크럽 폼",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "eed57487c3297b33663705e46f04f02cf76c5ebf8a2cc165e5dd9c987dde7aa4",
+          "sourceBefore": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1463",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1463",
+            "previousEvidenceHash": "26b0775c6fa34b8aeb199863af958436ced60e94cab03c2ece2ee0ae92837623",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "26b0775c6fa34b8aeb199863af958436ced60e94cab03c2ece2ee0ae92837623"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1463"
+          },
+          "id": "listed:6c4537001c2e0ad2917bf8fb",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "eed57487c3297b33663705e46f04f02cf76c5ebf8a2cc165e5dd9c987dde7aa4",
+            "sourceAfter": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1463",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed SKINFOOD emulsion",
+          "brand": "스킨푸드",
+          "name": "스킨푸드 블랙슈가 퍼펙트 에멀전 2X 포맨",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "b11f92b89cb984e6b206dfa761e6df08d3df370af51f4e3dd99d8eaecfedfd0b",
+          "sourceBefore": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531",
+            "previousEvidenceHash": "6b050c0220365ad7dfeb232618cf96e4888c5ee66c2ceb30c1a5b5a43dfbc1f6",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "6b050c0220365ad7dfeb232618cf96e4888c5ee66c2ceb30c1a5b5a43dfbc1f6"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531"
+          },
+          "id": "listed:9f1c45cbbe49ffcb62284284",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "b11f92b89cb984e6b206dfa761e6df08d3df370af51f4e3dd99d8eaecfedfd0b",
+            "sourceAfter": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed VT listed",
+          "brand": "VT",
+          "name": "[애니PICK/단독기획] VT 피디알엔 리들샷 아이 리프터 15ml 리필기획",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "facc10491ff44aade847a4aa6d1c0d3cbe2370a021b8aae26fce5a030117c243",
+          "sourceBefore": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+            "previousEvidenceHash": "5a8ce06b589a2b4655783be44f193ceaadb2b8132b5acccc2ae521bd7b6081ea",
+            "failureReason": "identity_fields_mismatch",
+            "retryAction": "reverify_current_label"
+          },
+          "archivedHashes": [
+            "5a8ce06b589a2b4655783be44f193ceaadb2b8132b5acccc2ae521bd7b6081ea"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_mismatch",
+            "attemptedAt": "2026-12-27T01:00:57.549Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914"
+          },
+          "id": "listed:d84db7c04be7db1a8e42a267",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": false,
+            "hashAfter": null,
+            "sourceAfter": null,
+            "archivedAfter": {
+              "reason": "full_formula_or_identity_unconfirmed",
+              "attemptedAt": "2026-12-27T07:45:53.312Z",
+              "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+              "previousEvidenceHash": "5a8ce06b589a2b4655783be44f193ceaadb2b8132b5acccc2ae521bd7b6081ea",
+              "failureReason": "identity_fields_mismatch",
+              "retryAction": "reverify_current_label"
+            }
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed VT listed",
+          "brand": "VT",
+          "name": "[포켓몬 에디션] VT 피디알엔 캡슐 크림 100 50ml 더블 기획",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "cc4cec0b88200a476197a70fbce23bc1cd7794898e3441dbda5b2d1ef44c904f",
+          "sourceBefore": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+            "previousEvidenceHash": "f7fa91581fcbc9e94f8f614123dbe30073ae77a12c0ddc04fbe4aea14fe5902f",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "f7fa91581fcbc9e94f8f614123dbe30073ae77a12c0ddc04fbe4aea14fe5902f"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843"
+          },
+          "id": "listed:f1d7dc2f05c6e31fb83f0080",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "cc4cec0b88200a476197a70fbce23bc1cd7794898e3441dbda5b2d1ef44c904f",
+            "sourceAfter": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed VT listed",
+          "brand": "VT",
+          "name": "[NEW/기미잡티케어] VT 티엑스토닝 토너 200ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "6b742fa3b6bcdd62681ea3f9c7f8113f3f657bad09d3a224c831f4991b26894e",
+          "sourceBefore": "https://www.vt-cosmetics.com/product/detail.html?product_no=1415",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1415",
+            "previousEvidenceHash": "7c8f64da40397e2b2a9100ed291bc039f8751b405d8c648c8187267e8db43118",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "7c8f64da40397e2b2a9100ed291bc039f8751b405d8c648c8187267e8db43118"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T03:16:08.543Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1415"
+          },
+          "id": "listed:fb6b5441dc58f8d59e7654be",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "6b742fa3b6bcdd62681ea3f9c7f8113f3f657bad09d3a224c831f4991b26894e",
+            "sourceAfter": "https://www.vt-cosmetics.com/product/detail.html?product_no=1415",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed VT listed",
+          "brand": "VT",
+          "name": "[광채부스팅] VT 피디알엔 토너 250ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "687f1e7644549de172fb03354064ad2da01990ef6d758867639917afd22e300a",
+          "sourceBefore": "https://www.vt-cosmetics.com/product/detail.html?product_no=1825",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1825",
+            "previousEvidenceHash": "03575114fbebdacaaf0c85929aadc04f15464ae26ba810413b73b7076b18b40e",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "03575114fbebdacaaf0c85929aadc04f15464ae26ba810413b73b7076b18b40e"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T03:16:08.543Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1825"
+          },
+          "id": "listed:9b218edd9dd18b87c656084e",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "687f1e7644549de172fb03354064ad2da01990ef6d758867639917afd22e300a",
+            "sourceAfter": "https://www.vt-cosmetics.com/product/detail.html?product_no=1825",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed VT listed",
+          "brand": "VT",
+          "name": "VT 피디알엔 캡슐 크림 100",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "cc4cec0b88200a476197a70fbce23bc1cd7794898e3441dbda5b2d1ef44c904f",
+          "sourceBefore": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+            "previousEvidenceHash": "a73c0c842f883d6dea5bf45581f31301719efb56f83c07c0578986b8b64673a8",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "a73c0c842f883d6dea5bf45581f31301719efb56f83c07c0578986b8b64673a8"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843"
+          },
+          "id": "listed:cae67a67a71e6af10da626bb",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "cc4cec0b88200a476197a70fbce23bc1cd7794898e3441dbda5b2d1ef44c904f",
+            "sourceAfter": "https://www.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1843",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "current VT and GASH",
+          "brand": "VT",
+          "name": "[볼륨탄력] VT 피디알엔 리들샷 부스터 샷 100 15ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "3be9a1842b95495403883435318c2ce3f9f9270c896bfdb2c45b35deaff47d9f",
+          "sourceBefore": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+            "previousEvidenceHash": "a8121500205a27baedfac294db3ef953e1b5b1f61c8f8e95a3ac34e24d9d0515",
+            "failureReason": "identity_fields_mismatch",
+            "retryAction": "reverify_current_label"
+          },
+          "archivedHashes": [
+            "a8121500205a27baedfac294db3ef953e1b5b1f61c8f8e95a3ac34e24d9d0515"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_mismatch",
+            "attemptedAt": "2026-12-27T03:16:08.543Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280"
+          },
+          "id": "listed:2779877fadfe95df22580931",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": false,
+            "hashAfter": null,
+            "sourceAfter": null,
+            "archivedAfter": {
+              "reason": "full_formula_or_identity_unconfirmed",
+              "attemptedAt": "2026-12-27T07:45:53.312Z",
+              "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+              "previousEvidenceHash": "a8121500205a27baedfac294db3ef953e1b5b1f61c8f8e95a3ac34e24d9d0515",
+              "failureReason": "identity_fields_mismatch",
+              "retryAction": "reverify_current_label"
+            }
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "current VT and GASH",
+          "brand": "가쉬",
+          "name": "가쉬 뮤신 베라 제로 비건 클렌저 210ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "da91585c2c1f7480a7adfe04c82f134b3cbc88762613b08832c5d63a54d089ee",
+          "sourceBefore": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+            "previousEvidenceHash": "fd01e69ede58657df75cbd8b547c5e51119fb6a1b85a06e5376ce6b4356c17d1",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "fd01e69ede58657df75cbd8b547c5e51119fb6a1b85a06e5376ce6b4356c17d1"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T01:43:49.530Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321"
+          },
+          "id": "listed:c9d362e014700a38e8060556",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "da91585c2c1f7480a7adfe04c82f134b3cbc88762613b08832c5d63a54d089ee",
+            "sourceAfter": "https://m.soonshop.co.kr/goods/goods_view.php?goodsNo=1000005321",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed MISSHA formulas",
+          "brand": "미샤",
+          "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "2d21bdd8b8d5fd2ce55fa82f10b72a21618fad5d602ba2bfa9a0b0353274afc4",
+          "sourceBefore": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+            "previousEvidenceHash": "579cf61ddb52950cf68114847740310f48b9c0c4324eca55ae34a23799b41057",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "579cf61ddb52950cf68114847740310f48b9c0c4324eca55ae34a23799b41057"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "formulaChanged": false,
+            "declarationState": "unparseable",
+            "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031"
+          },
+          "id": "listed:b00adf5ae2a30682015702e6",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": false,
+            "hashAfter": null,
+            "sourceAfter": null,
+            "archivedAfter": {
+              "reason": "full_formula_or_identity_unconfirmed",
+              "attemptedAt": "2026-12-27T07:45:53.312Z",
+              "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+              "previousEvidenceHash": "579cf61ddb52950cf68114847740310f48b9c0c4324eca55ae34a23799b41057",
+              "failureReason": "identity_fields_missing_or_unparseable",
+              "retryAction": "inspect_official_identity"
+            }
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed MISSHA formulas",
+          "brand": "미샤",
+          "name": "미샤 타임 레볼루션 프라임스템100 리프팅 세럼",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": true,
+          "hashBefore": "ff951d8fa293e329bd390a833fa257ae4f537e62641ad71742c3c82c1c7bd942",
+          "hashAfter": "ff951d8fa293e329bd390a833fa257ae4f537e62641ad71742c3c82c1c7bd942",
+          "sourceBefore": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+          "sourceAfter": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+          "archivedHashes": [],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "formulaChanged": false,
+            "declarationState": "single",
+            "observedIngredientHash": "ff951d8fa293e329bd390a833fa257ae4f537e62641ad71742c3c82c1c7bd942",
+            "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473"
+          },
+          "id": "listed:1d11ff4480bee443637721f3",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "ff951d8fa293e329bd390a833fa257ae4f537e62641ad71742c3c82c1c7bd942",
+            "sourceAfter": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
+            "archivedAfter": null
+          }
+        },
+        {
+          "group": "reviewed MISSHA formulas",
+          "brand": "미샤",
+          "name": "미샤 아텔로콜라겐 500 파워풀럼핑 크림",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": true,
+          "hashBefore": "16c3ad051749bb8e50a9a7a4b0c63e562b151aee180e417383b72ad075dbe017",
+          "hashAfter": "16c3ad051749bb8e50a9a7a4b0c63e562b151aee180e417383b72ad075dbe017",
+          "sourceBefore": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054",
+          "sourceAfter": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054",
+          "archivedHashes": [],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "formulaChanged": false,
+            "declarationState": "single",
+            "observedIngredientHash": "16c3ad051749bb8e50a9a7a4b0c63e562b151aee180e417383b72ad075dbe017",
+            "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054"
+          },
+          "id": "listed:110beb90b8263bbb27ab4687",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "16c3ad051749bb8e50a9a7a4b0c63e562b151aee180e417383b72ad075dbe017",
+            "sourceAfter": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00103054",
+            "archivedAfter": null
+          }
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "[NEW/단독기획] rdrd 레드 애플 락토 진정 세럼 30ml 응급진정 KIT 기획",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "4da92ccde03ae8f8d0999da3b7f261dd53797cfab9e3b8680f703bbc5a510df7",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=41",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=41",
+            "previousEvidenceHash": "bc0bfab22f6ac0af205431a09c434dd8923d5c6abceb6cbcc4368c343938004b",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "bc0bfab22f6ac0af205431a09c434dd8923d5c6abceb6cbcc4368c343938004b"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=41"
+          },
+          "id": "listed:3a01fb4d194fe341814b911a",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "4da92ccde03ae8f8d0999da3b7f261dd53797cfab9e3b8680f703bbc5a510df7",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=41",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "[NEW] rdrd 골드 애플 락토 흔적 세럼 30ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "e9da810671e41452c9d4d1690ab3c8f9a10a40d01335764a37954e2b5a640ca6",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=39",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=39",
+            "previousEvidenceHash": "5e93b3e6e5e799c2316bec2d93a1876c72c53baf1a66c6a8135be55549c53a29",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "5e93b3e6e5e799c2316bec2d93a1876c72c53baf1a66c6a8135be55549c53a29"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=39"
+          },
+          "id": "listed:3ec22e8b5c561a158900d497",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "e9da810671e41452c9d4d1690ab3c8f9a10a40d01335764a37954e2b5a640ca6",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=39",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "[NEW] rdrd 그린 애플 락토 리밸런싱 세럼 30ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "282fc6c32317ff9e0d3ced0740e7febbcad494322bebafaa4a0ac633ffce7a0a",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=40",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=40",
+            "previousEvidenceHash": "0f0b89ef5fb2e03da88a5f3be06566ce9c167cd6d375562afe4d423e6b1419e7",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "0f0b89ef5fb2e03da88a5f3be06566ce9c167cd6d375562afe4d423e6b1419e7"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=40"
+          },
+          "id": "listed:ce3d2b51b270840093a00a73",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "282fc6c32317ff9e0d3ced0740e7febbcad494322bebafaa4a0ac633ffce7a0a",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=40",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "[NEW] rdrd 레드 애플 락토 진정 세럼 30ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "4da92ccde03ae8f8d0999da3b7f261dd53797cfab9e3b8680f703bbc5a510df7",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=41",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=41",
+            "previousEvidenceHash": "bc4e107ac923b417f2d2bce938b7f3995e7a16792ac7b0cff6d1e938bf9ff7ea",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "bc4e107ac923b417f2d2bce938b7f3995e7a16792ac7b0cff6d1e938bf9ff7ea"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=41"
+          },
+          "id": "listed:7c529294f229101dc2c763bc",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "4da92ccde03ae8f8d0999da3b7f261dd53797cfab9e3b8680f703bbc5a510df7",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=41",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "[NEW] rdrd 핑크 애플 락토 장벽 세럼 30ml",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "cdec47b97b48efda7895e510ee83ea8accbc122ae70687a0d1c254e2b66a7c6b",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=38",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=38",
+            "previousEvidenceHash": "411a36f68c9f4ce1149c394449a766598d5d16cb31d38200a55e61d23637f146",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "411a36f68c9f4ce1149c394449a766598d5d16cb31d38200a55e61d23637f146"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T06:15:47.535Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=38"
+          },
+          "id": "listed:4997ad79e8290b790d5a5968",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "cdec47b97b48efda7895e510ee83ea8accbc122ae70687a0d1c254e2b66a7c6b",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=38",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "[NEW/단독기획] rdrd 레드 애플 락토 진정 팝핑 토너 95g 응급진정 KIT 기획",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "6ad9b65ab3b60ea5b5e8abf939fdb93a1e762c7832cb3a27c9bcdb2124f04eae",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=36",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=36",
+            "previousEvidenceHash": "3d467d7f0cc63193ee7c2c545ca1722f8ac1574b4b870b140569b78f335d980c",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "3d467d7f0cc63193ee7c2c545ca1722f8ac1574b4b870b140569b78f335d980c"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T01:43:49.530Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=36"
+          },
+          "id": "listed:7143a12f381cf986c0e907ea",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "6ad9b65ab3b60ea5b5e8abf939fdb93a1e762c7832cb3a27c9bcdb2124f04eae",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=36",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "rdrd 골드 애플 락토 흔적 팝핑 토너 95g",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "8fcd75bd8dd3cd24e7898eeb6db9b9f697bb01833d3f2780b1a7d940556a9308",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=37",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=37",
+            "previousEvidenceHash": "7db7b242b26a808a3f980ee54166a457b2c155bad6bc780efca8dca142e12696",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "7db7b242b26a808a3f980ee54166a457b2c155bad6bc780efca8dca142e12696"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T01:43:49.530Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=37"
+          },
+          "id": "listed:67aafabc9abeddc87aef6f8b",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "8fcd75bd8dd3cd24e7898eeb6db9b9f697bb01833d3f2780b1a7d940556a9308",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=37",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "rdrd 그린 애플 락토 리밸런싱 팝핑 토너 95g",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "92d0422053fcd40c8ac6f2db5543050893e7043bb46cf12c5178a73b56ff5728",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=35",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=35",
+            "previousEvidenceHash": "cd27fdb8cecb1e1e64874ddeb18c5e77c753310e24a1bd4c9a78b925a2a777d5",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "cd27fdb8cecb1e1e64874ddeb18c5e77c753310e24a1bd4c9a78b925a2a777d5"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T01:43:49.530Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=35"
+          },
+          "id": "listed:925f894938a86966e3bf79c8",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "92d0422053fcd40c8ac6f2db5543050893e7043bb46cf12c5178a73b56ff5728",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=35",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "rdrd 레드 애플 락토 진정 팝핑 토너 95g",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "6ad9b65ab3b60ea5b5e8abf939fdb93a1e762c7832cb3a27c9bcdb2124f04eae",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=36",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=36",
+            "previousEvidenceHash": "301d36d86a329564cef26ffd2ac2a95f2fd17abad470e13c7a76a30830e5eea5",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "301d36d86a329564cef26ffd2ac2a95f2fd17abad470e13c7a76a30830e5eea5"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T01:43:49.530Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=36"
+          },
+          "id": "listed:5d6efdd8d595de57d0d116ed",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "6ad9b65ab3b60ea5b5e8abf939fdb93a1e762c7832cb3a27c9bcdb2124f04eae",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=36",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        },
+        {
+          "group": "reviewed rdrd listed",
+          "brand": "rdrd",
+          "name": "rdrd 핑크 애플 락토 장벽 팝핑 토너 95g",
+          "bridgeBefore": "ready",
+          "bridgeAfter": "ready",
+          "activeBefore": true,
+          "activeAfter": false,
+          "hashBefore": "11eba99b7f973ce5933bea5b789ad53825316e9e18833bcc75c81ebf46000b72",
+          "sourceBefore": "https://rdrd.co.kr/product/detail.html?product_no=34",
+          "archivedAfter": {
+            "reason": "full_formula_or_identity_unconfirmed",
+            "attemptedAt": "2026-12-27T07:45:53.312Z",
+            "sourceUrl": "https://rdrd.co.kr/product/detail.html?product_no=34",
+            "previousEvidenceHash": "923317ca4c54250080dfa45298b1c3b551fcba1a4da9e7e48a944964b523bc4c",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "retryAction": "inspect_official_identity"
+          },
+          "archivedHashes": [
+            "923317ca4c54250080dfa45298b1c3b551fcba1a4da9e7e48a944964b523bc4c"
+          ],
+          "report": {
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_missing_or_unparseable",
+            "attemptedAt": "2026-12-27T01:43:49.530Z",
+            "formulaChanged": false,
+            "declarationState": "absent",
+            "officialUrl": "https://rdrd.co.kr/product/detail.html?product_no=34"
+          },
+          "id": "listed:c7c2dd1c51eecdca29653f23",
+          "withExisting1324Proof": {
+            "bridgeAfter": "ready",
+            "activeAfter": true,
+            "hashAfter": "11eba99b7f973ce5933bea5b789ad53825316e9e18833bcc75c81ebf46000b72",
+            "sourceAfter": "https://rdrd.co.kr/product/detail.html?product_no=34",
+            "archivedAfter": null
+          },
+          "hashAfter": null,
+          "sourceAfter": null
+        }
+      ],
+      "priorReplay": {
+        "pr": 1330,
+        "runId": 52125459062,
+        "sameMissingIdSet": true,
+        "newMissingIds": [],
+        "removedMissingIds": []
+      },
+      "combinedExistingProof": {
+        "pr": 1324,
+        "head": "0e9d4ffd41a8222670c81f2402ed3ade4ff43044",
+        "mergeable": false,
+        "localOnly": true,
+        "existingExactRecordsRestored": 19,
+        "stillMissing": 282,
+        "remainingThreeTests": [
+          "VT booster 15ml vs 50ml",
+          "VT eye lifter 15ml refill kit",
+          "MISSHA BO00112031 48 vs 50"
+        ]
+      },
+      "diagnosticPr": {
+        "pr": 1273,
+        "head": "71b648f1932580e0374b96257f6b148558c67523",
+        "appRun": 52089844098,
+        "appConclusion": "success",
+        "photoReplayRun": 52089844079,
+        "photoReplayConclusion": "cancelled"
+      },
+      "rootCause": "모든 24 ID의 bridge ready는 전후 동일. actual replay 공식 identity/full disclosure 안전 gate에서 22 기존 active가 비활성화됨(20 판독/파서 계열, 2 identity mismatch). legacy guard만으로 해결되지 않음. 기존 1324 reviewed proof 재사용으로 19개의 기존 처방을 원래 그대로 보존했으나 나머지 3개 테스트 및 전체 보존 검증 여전히 실패. 실제 mismatch는 개별 조사/hold 유지.",
+      "followups": [
+        {
+          "id": "listed:2779877fadfe95df22580931",
+          "status": "hold_confirmed_source_volume_mismatch",
+          "reason": "검색 ID의 올리브영 국내 15ml A000000268919 직접 확인, 기존 검수의 공식 SKU1280 현행 상품명·고시 모두 50ml (별도 30ml 하단 표기도 존재). 15ml와 동일 국내 처방이라는 근거 없음. 기존 활성 53성분의 출처 연결 오류 확인; 기존 main 레코드는 보존하고 별도 추천 평가/게시 승인은 하지 않음.",
+          "nextAction": "15ml 본품의 제조사/책임판매업자 현행 전체 고시 또는 판독 가능한 라벨 확보 후 원래 53개 순서·해시와 대조. SKU1280의 50ml 근거를 15ml에 자동 이전하지 않고 제품별 격리. 별도 fail-closed 수정은 실제 보존 검증 후 처리.",
+          "evidenceUrls": [
+            "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268919"
+          ],
+          "previousCount": 53,
+          "previousFormulaHash": "3be9a1842b95495403883435318c2ce3f9f9270c896bfdb2c45b35deaff47d9f",
+          "activeInObservedMain": true,
+          "recommendationApproved": false,
+          "sourceProductId": "1280",
+          "sourceVolume": "50ml",
+          "targetVolume": "15ml"
+        },
+        {
+          "id": "listed:d84db7c04be7db1a8e42a267",
+          "status": "hold_recheck_identity_option_unconfirmed",
+          "reason": "올리브영 A000000260515 15ml 리필 기획(본품 15ml+리필 15ml) 직접 확인. 공식 1914 단품 15ml 전성분 88개 순서와 기존 기록 일치, 공식 2030 리필도 88개 순서 일치. 단품/리필 기획 SKU 대상 연결 근거가 아직 불충분하므로 자동 동일 처방 확정 또는 재생성 금지. 실제 replay identity_fields_mismatch 유지.",
+          "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay.",
+          "evidenceUrls": [
+            "https://www.vt-cosmetics.com/product/detail.html?cate_no=516&display_group=1&product_no=1914",
+            "https://www.vt-cosmetics.com/product/detail.html?cate_no=513&display_group=1&product_no=2030",
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515"
+          ],
+          "previousCount": 88,
+          "previousFormulaHash": "facc10491ff44aade847a4aa6d1c0d3cbe2370a021b8aae26fce5a030117c243",
+          "canonicalLookupId": "lookup:vt:1914",
+          "activeInObservedMain": true
+        },
+        {
+          "id": "listed:b00adf5ae2a30682015702e6",
+          "status": "conflicting_current_disclosures_pending_domestic_label",
+          "reason": "12/11 보류의 동일 원인 재확인: 에이블샵 BO00112031 국내 200ml 전체 50개, 기존 48개와 순서·명칭 차이. 글로우픽에서 구형/리뉴얼 개별 정보 발견, 변경 적용일·현행 출고 라벨 미확인. 실제 차이만 유지하고 기존 공식 기록 자동 대체 금지.",
+          "nextAction": "기존 보류 유지; 해당 SKU 현행 국내 포장의 전체 원문/책임판매업자 정정 및 적용일 확인.",
+          "evidenceUrls": [
+            "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+            "https://www.glowpick.com/products/121267/details",
+            "https://www.glowpick.com/products/148111/details"
+          ],
+          "previousCount": 48,
+          "currentCount": 50,
+          "previousFormulaHash": "2d21bdd8b8d5fd2ce55fa82f10b72a21618fad5d602ba2bfa9a0b0353274afc4",
+          "currentDisclosureFormulaHash": "e2eeeb70040cd6e1a8ed994ec0a6835f7e87916cf87ff60add6200220643f5e1",
+          "activeInObservedMain": true,
+          "priorIssue": true
+        }
+      ],
+      "merged": false,
+      "productionDeploymentRequested": false,
+      "mainVerifiedCount": 620
     }
   },
   "pendingPublication": {
@@ -78007,7 +79612,7 @@
     "listed:a6d543b36c3f02cd26ae2f41",
     "listed:af79771b62531b11cf43fa2f"
   ],
-  "lastRecheckedLookupId": "listed:a71cb2a694f23f73a1bbc5ca",
+  "lastRecheckedLookupId": "listed:b00adf5ae2a30682015702e6",
   "countByCategory": {
     "toner": {
       "searchEligible": 1496,
@@ -87944,7 +89549,20 @@
         "status": "19_exact_proofs_retained_282_existing_review_only_remaining",
         "nextAction": "71→90 증거 레지스트리, 기존 19개 근거 해시/URL/용량/일자 일치 및 정확한 19개 복구, 신규 보류 0. 남은 282개 전체 보존 조건 미충족; 운영 및 추천 수정 없음."
       },
-      "nextAction": "나머지 보류 원인 조사 후 최신 main에서 읽기 전용 재현 및 보존 조건 확인."
+      "nextAction": "나머지 보류 원인 조사 후 최신 main에서 읽기 전용 재현 및 보존 조건 확인.",
+      "exactFailedInputReplay": {
+        "checkedAt": "2026-12-27T18:58:56Z",
+        "failedRunId": 52077315995,
+        "actualInputRunId": 52076049390,
+        "combinedWithPr": 1333,
+        "localOnly": true,
+        "existingRestored": 19,
+        "missing": 282,
+        "testsPassed": 25,
+        "testsTotal": 28,
+        "mergeable": false,
+        "merged": false
+      }
     },
     {
       "pr": 1326,
@@ -89173,14 +90791,27 @@
         "status": "preservation_hold_same_prior_set",
         "nextAction": "기존 620개 실제 main/PR head 처방 보존·신규 4개 head 및 재현 유지 확인. 다만 읽기 전용 실제 게시 재현에서 기존 활성 301개 review-only 전환. #1326과 ID 동일(새 0/해제 0), #1324 기존 보존 보완과 중복 작업 금지. 전부 보존될 때만 병합."
       }
+    },
+    {
+      "pr": 1333,
+      "head": "b725cac470b8c66d3591e7d9096f024e58923a60",
+      "status": "full_ci_success_exact_failed_input_replay_preservation_hold",
+      "latestMain": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "ciRunId": 52147677554,
+      "replayRunId": 52147677558,
+      "exactFailureRunId": 52077315995,
+      "affectedIdsCompared": 24,
+      "unresolvedTests": 7,
+      "diagnosticPointer": "publicationPipelineVerification.latestExactFailureReplay1333",
+      "merged": false
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:3f0790c4840bb29bf021a058",
-      "listed:ec2ef386482ac9fe7595ba7d",
-      "listed:0e788cd7792c2c6408c0b6d3",
-      "listed:6ccbe189bc71dbe731dc9053"
+      "listed:7b213e1f813ef63f2e874c14",
+      "listed:5062d4a00e4528c5b9f0343a",
+      "listed:ad6d5b4715ea5ff5b1a6ef00",
+      "listed:1cd035c63ac5e1e559d47c8e"
     ],
     "reason": "최신 검색 등록 및 기존 인계의 가장 오래된 미검수/처방 충돌 대상 네 제품군 순환. 최근 성공 아티팩트와 동등 처방부터 대조.",
     "uncompleted": [
@@ -89218,6 +90849,81 @@
         "id": "listed:b2616322796acd13737d2993",
         "reason": "국내 공식 SKU153 현행 벨벳 장벽 크림 상세와 구명칭 오트 세콜지 올데이 벨벳 크림 상품번호 발견. 현재 공식 상세에서 용량 및 전체 고시 판독 불가. 해외 판매처 50g 정보는 국내 현행 상품의 용량 또는 처방 근거로 채택하지 않음.",
         "nextAction": "현행 국내 SKU153 본품 식별 및 판독 가능한 전체 고시, 용량/리뉴얼 여부 확인. 구명칭·해외 50g의 처방은 이전하지 않음."
+      },
+      {
+        "id": "listed:3f0790c4840bb29bf021a058",
+        "reason": "공식 402 국내 280ml, 제조사·책임판매업자 확인. 전성분 '제품 상세 참고'로 전체 원문 판독 불가. 화해 공개 검색 인덱스 46706에서 280ml 식별(상세 원문 미확보). 신라면세점 5104077의 150ml 전성분 35개는 동일 국내 처방 근거가 없어 활용하지 않음.",
+        "nextAction": "국내 SKU402 280ml의 공식 고시/현행 본품 라벨 또는 동일 처방을 증명하는 제조사 원문 확보.",
+        "evidenceUrls": [
+          "https://m.pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-280ml/402/category/197/display/1/",
+          "https://www.hwahae.co.kr/goods/46706",
+          "https://m.shilladfs.com/estore/kr/ko/p/5104077"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
+      },
+      {
+        "id": "listed:ec2ef386482ac9fe7595ba7d",
+        "reason": "공식 SKU38 200ml 현행 상품, 전체 고시 미판독. 롯데면세점 20000826024(황기뿌리추출물)와 현대면세점 56198250002101(황기추출물)은 나머지 6개 순서가 일치하나 SSG 1000019878148의 황련추출물과 다름. 글로우픽 현행/리뉴얼 표시 7성분은 교차 확인에만 사용. 고시 적용일·현행 국내 포장 미확인. 화해 인덱스는 옵션 확인만.",
+        "nextAction": "동일 200ml 국내 SKU38 현행 본품 라벨 또는 책임판매업자 정정·적용일 확인; 황련과 황기를 추정 정정하지 않음.",
+        "evidenceUrls": [
+          "https://m.pyunkangyul.com/product/13-%ED%99%94%EC%9E%A5%EC%86%9C-160%EB%A7%A4-%EC%A6%9D%EC%A0%95-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/38/category/190/display/1/",
+          "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000826024",
+          "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56198250002101",
+          "https://www.ssg.com/item/itemView.ssg?itemId=1000019878148",
+          "https://www.glowpick.com/products/71855/details?tab=ingredients"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
+      },
+      {
+        "id": "listed:0e788cd7792c2c6408c0b6d3",
+        "reason": "기존 국내 페보니아 30ml SKU393 출처 직접 재확인 시 현재 전체 원문 판독 불가. 공개 검색의 다른 제품 화해 항목 및 해외 판매판은 정확한 현행 국내 SKU 근거가 아님.",
+        "nextAction": "기존 국내 공식 판매처/수입사의 30ml SKU393 현행 전체 고시 또는 한국어 표시 라벨 확보.",
+        "evidenceUrls": [
+          "https://pevoniahomecare.com/product/c-%EC%BD%A4%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%9C%84%EB%93%9C-%EC%98%A5%EC%8B%9C%EC%A2%80-30ml/393/category/191/display/1/"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
+      },
+      {
+        "id": "listed:6ccbe189bc71dbe731dc9053",
+        "reason": "국내 공식 SKU239 동일 제품명 검색 확인, 현재 전체 고시·용량 판독 부족. 별도 공식 행사 SKU259와 화해 공개 색인 2210204(150ml, 성분 28)만으로 국내 SKU239의 정확 동일성·원문 확인 불가. 화해 표시 재이용 제한을 존중하고 전체 데이터 미수집.",
+        "nextAction": "국내 SKU239 본품 용량·현행 전체 고시/책임판매업자 또는 라벨 확인; SKU259 동일품 여부 별도 대조.",
+        "evidenceUrls": [
+          "https://www.podl.co.kr/product/%EB%AA%A8%EA%B3%B5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98/239/category/1/display/3/?icid=MAIN.product_listmain_2",
+          "https://www.hwahae.co.kr/products/2210204"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
+      },
+      {
+        "id": "listed:2779877fadfe95df22580931",
+        "reason": "검색 ID의 올리브영 국내 15ml A000000268919 직접 확인, 기존 검수의 공식 SKU1280 현행 상품명·고시 모두 50ml (별도 30ml 하단 표기도 존재). 15ml와 동일 국내 처방이라는 근거 없음. 기존 활성 53성분의 출처 연결 오류 확인; 기존 main 레코드는 보존하고 별도 추천 평가/게시 승인은 하지 않음.",
+        "nextAction": "15ml 본품의 제조사/책임판매업자 현행 전체 고시 또는 판독 가능한 라벨 확보 후 원래 53개 순서·해시와 대조. SKU1280의 50ml 근거를 15ml에 자동 이전하지 않고 제품별 격리. 별도 fail-closed 수정은 실제 보존 검증 후 처리.",
+        "evidenceUrls": [
+          "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268919"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
+      },
+      {
+        "id": "listed:d84db7c04be7db1a8e42a267",
+        "reason": "올리브영 A000000260515 15ml 리필 기획(본품 15ml+리필 15ml) 직접 확인. 공식 1914 단품 15ml 전성분 88개 순서와 기존 기록 일치, 공식 2030 리필도 88개 순서 일치. 단품/리필 기획 SKU 대상 연결 근거가 아직 불충분하므로 자동 동일 처방 확정 또는 재생성 금지. 실제 replay identity_fields_mismatch 유지.",
+        "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay.",
+        "evidenceUrls": [
+          "https://www.vt-cosmetics.com/product/detail.html?cate_no=516&display_group=1&product_no=1914",
+          "https://www.vt-cosmetics.com/product/detail.html?cate_no=513&display_group=1&product_no=2030",
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
+      },
+      {
+        "id": "listed:b00adf5ae2a30682015702e6",
+        "reason": "12/11 보류의 동일 원인 재확인: 에이블샵 BO00112031 국내 200ml 전체 50개, 기존 48개와 순서·명칭 차이. 글로우픽에서 구형/리뉴얼 개별 정보 발견, 변경 적용일·현행 출고 라벨 미확인. 실제 차이만 유지하고 기존 공식 기록 자동 대체 금지.",
+        "nextAction": "기존 보류 유지; 해당 SKU 현행 국내 포장의 전체 원문/책임판매업자 정정 및 적용일 확인.",
+        "evidenceUrls": [
+          "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "https://www.glowpick.com/products/121267/details",
+          "https://www.glowpick.com/products/148111/details"
+        ],
+        "checkedAt": "2026-12-27T18:58:56Z"
       }
     ],
     "pendingVerifiedConnection": [
@@ -89228,22 +90934,23 @@
     ]
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "777740478b849d7b24a9e3324625c275b0214e95",
-    "observedAt": "2026-12-27T17:54:59Z",
-    "total": 4930,
-    "unique": 4930,
+    "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+    "observedAt": "2026-12-27T18:58:56Z",
+    "total": 4937,
+    "unique": 4937,
     "idLengthCounts": {
       "20": 2,
       "21": 48,
       "22": 15,
       "23": 17,
-      "24": 4848
+      "24": 4855
     },
     "directVerified": 318,
-    "directPending": 4612,
+    "directPending": 4619,
     "canonicalAliasVerified": 10,
-    "remainingWithoutDirectOrCanonicalFormula": 4602,
-    "canonicalAliasCountBasis": "retail 직접 ID·listedFormulaSources의 formulaLookupId와 main 검수 기록 대조. 전체 검색 필터 실측 아님."
+    "remainingWithoutDirectOrCanonicalFormula": 4609,
+    "canonicalAliasCountBasis": "retail 직접 ID·listedFormulaSources의 formulaLookupId와 main 검수 기록 대조. 전체 검색 필터 실측 아님.",
+    "mainVerifiedRecordCount": 620
   },
   "pendingBrandFormulaHandoffs": {
     "listed:db1768a7188ef0f38e9b3f95": {
@@ -93384,9 +95091,15 @@
       "searchPr": 1220,
       "mainCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
       "observedAt": "2026-12-22T09:43:49Z",
-      "status": "queued_current_main_formula_review",
+      "status": "hold_full_domestic_disclosure_unreadable",
       "catalogCommit": "83036f920875e5dc5e43e78f4da1469befde7c5a",
-      "intakeAt": "2026-12-22T09:43:49Z"
+      "intakeAt": "2026-12-22T09:43:49Z",
+      "lastCheckedAt": "2026-12-27T18:58:56Z",
+      "reason": "기존 국내 페보니아 30ml SKU393 출처 직접 재확인 시 현재 전체 원문 판독 불가. 공개 검색의 다른 제품 화해 항목 및 해외 판매판은 정확한 현행 국내 SKU 근거가 아님.",
+      "nextAction": "기존 국내 공식 판매처/수입사의 30ml SKU393 현행 전체 고시 또는 한국어 표시 라벨 확보.",
+      "evidenceUrls": [
+        "https://pevoniahomecare.com/product/c-%EC%BD%A4%ED%94%8C%EB%A0%89%EC%8A%A4-%EC%9C%84%EB%93%9C-%EC%98%A5%EC%8B%9C%EC%A2%80-30ml/393/category/191/display/1/"
+      ]
     },
     "listed:93b1d2e0862299868dc42d03": {
       "id": "listed:93b1d2e0862299868dc42d03",
@@ -93427,13 +95140,21 @@
       "sourceProductId": "402",
       "sourceUrl": "https://pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-280ml/402/category/231/display/1/",
       "observedAt": "2026-12-22T10:48:43Z",
-      "status": "queued_current_main_formula_review",
+      "status": "hold_full_domestic_disclosure_unreadable",
       "sourcePr": 1221,
       "observation": "국내 공식 검색 등록용 본품 식별 근거. 전체 전성분 및 현행 처방은 검색 병합 뒤 별도 검수.",
       "searchPr": 1221,
       "mainCommit": "f808bcbd780872eb2481000df8e3b3901a855629",
       "catalogCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
-      "intakeAt": "2026-12-22T11:52:00Z"
+      "intakeAt": "2026-12-22T11:52:00Z",
+      "lastCheckedAt": "2026-12-27T18:58:56Z",
+      "reason": "공식 402 국내 280ml, 제조사·책임판매업자 확인. 전성분 '제품 상세 참고'로 전체 원문 판독 불가. 화해 공개 검색 인덱스 46706에서 280ml 식별(상세 원문 미확보). 신라면세점 5104077의 150ml 전성분 35개는 동일 국내 처방 근거가 없어 활용하지 않음.",
+      "nextAction": "국내 SKU402 280ml의 공식 고시/현행 본품 라벨 또는 동일 처방을 증명하는 제조사 원문 확보.",
+      "evidenceUrls": [
+        "https://m.pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-280ml/402/category/197/display/1/",
+        "https://www.hwahae.co.kr/goods/46706",
+        "https://m.shilladfs.com/estore/kr/ko/p/5104077"
+      ]
     },
     "listed:ec2ef386482ac9fe7595ba7d": {
       "id": "listed:ec2ef386482ac9fe7595ba7d",
@@ -93444,13 +95165,23 @@
       "sourceProductId": "38",
       "sourceUrl": "https://pyunkangyul.com/product/13-%ED%99%94%EC%9E%A5%EC%86%9C-160%EB%A7%A4-%EC%A6%9D%EC%A0%95-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/38/category/227/display/1/",
       "observedAt": "2026-12-22T10:48:43Z",
-      "status": "queued_current_main_formula_review",
+      "status": "hold_conflicting_current_domestic_disclosures",
       "sourcePr": 1221,
       "observation": "국내 공식 검색 등록용 본품 식별 근거. 전체 전성분 및 현행 처방은 검색 병합 뒤 별도 검수.",
       "searchPr": 1221,
       "mainCommit": "f808bcbd780872eb2481000df8e3b3901a855629",
       "catalogCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
-      "intakeAt": "2026-12-22T11:52:00Z"
+      "intakeAt": "2026-12-22T11:52:00Z",
+      "lastCheckedAt": "2026-12-27T18:58:56Z",
+      "reason": "공식 SKU38 200ml 현행 상품, 전체 고시 미판독. 롯데면세점 20000826024(황기뿌리추출물)와 현대면세점 56198250002101(황기추출물)은 나머지 6개 순서가 일치하나 SSG 1000019878148의 황련추출물과 다름. 글로우픽 현행/리뉴얼 표시 7성분은 교차 확인에만 사용. 고시 적용일·현행 국내 포장 미확인. 화해 인덱스는 옵션 확인만.",
+      "nextAction": "동일 200ml 국내 SKU38 현행 본품 라벨 또는 책임판매업자 정정·적용일 확인; 황련과 황기를 추정 정정하지 않음.",
+      "evidenceUrls": [
+        "https://m.pyunkangyul.com/product/13-%ED%99%94%EC%9E%A5%EC%86%9C-160%EB%A7%A4-%EC%A6%9D%EC%A0%95-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/38/category/190/display/1/",
+        "https://kor.lottedfs.com/kr/product/productDetail?prdNo=20000826024",
+        "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56198250002101",
+        "https://www.ssg.com/item/itemView.ssg?itemId=1000019878148",
+        "https://www.glowpick.com/products/71855/details?tab=ingredients"
+      ]
     },
     "listed:b2616322796acd13737d2993": {
       "id": "listed:b2616322796acd13737d2993",
@@ -93541,13 +95272,20 @@
       "sourceProductId": "239",
       "sourceUrl": "https://www.podl.co.kr/product/%EB%AA%A8%EA%B3%B5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98/239/category/1/display/3/?icid=MAIN.product_listmain_2",
       "observedAt": "2026-12-22T10:48:43Z",
-      "status": "queued_current_main_formula_review",
+      "status": "hold_full_domestic_disclosure_unreadable",
       "sourcePr": 1221,
       "observation": "국내 공식 검색 등록용 본품 식별 근거. 전체 전성분 및 현행 처방은 검색 병합 뒤 별도 검수.",
       "searchPr": 1221,
       "mainCommit": "f808bcbd780872eb2481000df8e3b3901a855629",
       "catalogCommit": "f0b76bf5a6a166911230b14f5d118d10684eebce",
-      "intakeAt": "2026-12-22T11:52:00Z"
+      "intakeAt": "2026-12-22T11:52:00Z",
+      "lastCheckedAt": "2026-12-27T18:58:56Z",
+      "reason": "국내 공식 SKU239 동일 제품명 검색 확인, 현재 전체 고시·용량 판독 부족. 별도 공식 행사 SKU259와 화해 공개 색인 2210204(150ml, 성분 28)만으로 국내 SKU239의 정확 동일성·원문 확인 불가. 화해 표시 재이용 제한을 존중하고 전체 데이터 미수집.",
+      "nextAction": "국내 SKU239 본품 용량·현행 전체 고시/책임판매업자 또는 라벨 확인; SKU259 동일품 여부 별도 대조.",
+      "evidenceUrls": [
+        "https://www.podl.co.kr/product/%EB%AA%A8%EA%B3%B5-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%A8%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98/239/category/1/display/3/?icid=MAIN.product_listmain_2",
+        "https://www.hwahae.co.kr/products/2210204"
+      ]
     },
     "listed:9aec064fc72a04451b4cfb78": {
       "id": "listed:9aec064fc72a04451b4cfb78",
@@ -97117,6 +98855,118 @@
       "searchPr": 1331,
       "catalogCommit": "777740478b849d7b24a9e3324625c275b0214e95",
       "intakeAt": "2026-12-27T17:54:59Z"
+    },
+    "listed:ea0488a72cd87da0edb18c12": {
+      "id": "listed:ea0488a72cd87da0edb18c12",
+      "name": "오드로이 스피큘 레티날 샷",
+      "brand": "오드로이",
+      "category": "moisturizer",
+      "sourceProductId": "83",
+      "sourceUrl": "https://www.odeloi.com/product/%ED%95%9C%EC%A0%95%EC%88%98%EB%9F%89-11-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EC%98%A4%EB%93%9C%EB%A1%9C%EC%9D%B4-%EC%8A%A4%ED%94%BC%ED%81%98-%EB%A0%88%ED%8B%B0%EB%82%A0-%EC%83%B7-%ED%8C%90%ED%85%8C%EB%86%80-%EB%B9%84%EC%82%AC%EB%B3%B4%EB%A1%A4-%ED%81%AC%EB%A1%9C%EB%A7%88%EB%86%80-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A0%88%EC%8B%9C%ED%8B%B4-%ED%8E%9C%ED%8B%B8%EB%A0%8C-%EB%A9%94%ED%8B%B8-%ED%94%84%EB%A1%9C-%ED%8C%90%EB%8B%A4%EC%9D%B4%EC%98%AC-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EC%95%84%EB%A7%88/83/category/56/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
+    },
+    "listed:1049f2404175f786b488b535": {
+      "id": "listed:1049f2404175f786b488b535",
+      "name": "오드로이 콜라겐 필샷",
+      "brand": "오드로이",
+      "category": "serum",
+      "sourceProductId": "80",
+      "sourceUrl": "https://www.odeloi.com/product/%EC%98%A4%EB%93%9C%EB%A1%9C%EC%9D%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%95%84%EC%83%B7-%EB%B2%A0%ED%83%80%EC%9D%B8%EC%82%B4%EB%A6%AC%EC%8B%A4%EB%A0%88%EC%9D%B4%ED%8A%B8-pha-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EB%9D%BD%ED%8B%B1%EC%95%A0%EC%94%A8%EB%93%9C/80/category/56/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
+    },
+    "listed:91e777d03ea7b0d27fe63a8c": {
+      "id": "listed:91e777d03ea7b0d27fe63a8c",
+      "name": "오드로이 모공수축 팩클렌저 약산성 니드솝",
+      "brand": "오드로이",
+      "category": "cleanser",
+      "sourceProductId": "62",
+      "sourceUrl": "https://www.odeloi.com/product/%EC%98%A4%EB%93%9C%EB%A1%9C%EC%9D%B4-%EC%82%AC%EC%B2%A0%EC%91%A5-%ED%8C%A9%EC%86%9D-%ED%81%B4%EB%A1%9C%EB%A0%90%EB%9D%BC-%EC%8C%80-%EC%91%A5-%EB%B2%A0%ED%83%80%EC%9D%B8-%ED%94%8C%EB%9D%BC%ED%85%90-%EA%B8%80%EB%9D%BC%EC%9D%B4%EC%BD%9C-%EC%8A%A4%ED%94%BC%EB%A3%B0-%EB%AA%A8%EA%B3%B5-%EC%88%98%EC%B6%95-%ED%8C%A9%EB%B9%84%EB%88%84/62/category/56/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
+    },
+    "listed:24ba4f62f287b5f40f12efc4": {
+      "id": "listed:24ba4f62f287b5f40f12efc4",
+      "name": "오드로이 모공수축 미스트 앰플 시카 83.7 콜라겐 로프디",
+      "brand": "오드로이",
+      "category": "serum",
+      "sourceProductId": "61",
+      "sourceUrl": "https://www.odeloi.com/product/%EB%AA%A8%EA%B3%B5%EC%88%98%EC%B6%95-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EC%95%B0%ED%94%8C-%EC%8B%9C%EC%B9%B4-837-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%A1%9C%ED%94%84%EB%94%94/61/category/56/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
+    },
+    "listed:34beb4e3419bc1a22ad02be6": {
+      "id": "listed:34beb4e3419bc1a22ad02be6",
+      "name": "오드로이 모공수축토너 율미 53.7 라이스 로프디",
+      "brand": "오드로이",
+      "category": "toner",
+      "sourceProductId": "60",
+      "sourceUrl": "https://www.odeloi.com/product/%EB%AA%A8%EA%B3%B5%EC%88%98%EC%B6%95%ED%86%A0%EB%84%88-%EC%9C%A8%EB%AF%B8-537-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%A1%9C%ED%94%84%EB%94%94/60/category/56/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
+    },
+    "listed:f1bd0c1a02201ae74893c1be": {
+      "id": "listed:f1bd0c1a02201ae74893c1be",
+      "name": "오드로이 에난티아 모공수축 토너 패드",
+      "brand": "오드로이",
+      "category": "toner",
+      "sourceProductId": "56",
+      "sourceUrl": "https://www.odeloi.com/product/%EC%98%A4%EB%93%9C%EB%A1%9C%EC%9D%B4-%EC%97%90%EB%82%9C%ED%8B%B0%EC%95%84-%EB%AA%A8%EA%B3%B5%EC%88%98%EC%B6%95-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C-%EC%98%AC%EB%A0%88%EC%95%84%EB%86%80-%EB%B3%91%ED%92%80%EC%9E%8E%EC%88%98-%EC%95%84%EC%9D%B4%EC%86%8C%ED%8E%9C/56/category/56/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
+    },
+    "listed:79a7830813668283c12bde51": {
+      "id": "listed:79a7830813668283c12bde51",
+      "name": "오드로이 라즈베리 살리실산 폼클렌징",
+      "brand": "오드로이",
+      "category": "cleanser",
+      "sourceProductId": "30",
+      "sourceUrl": "https://www.odeloi.com/product/%ED%95%9C%EC%A0%95%EC%88%98%EB%9F%89-11-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC-%EC%82%B4%EB%A6%AC%EC%8B%A4%EC%82%B0-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95/30/category/58/display/1/",
+      "observedAt": "2026-12-27T18:58:56Z",
+      "status": "queued_current_main_formula_review",
+      "sourcePr": 1332,
+      "searchPr": 1332,
+      "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "intakeAt": "2026-12-27T18:58:56Z",
+      "coverageLedgerCommit": "23abbc332443ff34d6d53af7829055c1b9730c44"
     }
   }
 }
