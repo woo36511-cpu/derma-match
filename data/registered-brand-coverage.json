@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T01:48:20Z",
+  "updatedAt": "2026-12-27T01:52:21.000Z",
   "baseCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
   "queue": [
     {
@@ -2383,11 +2383,11 @@
   "nextBrandKey": "vt",
   "counts": {
     "queue": 475,
-    "brandsChecked": 471,
+    "brandsChecked": 475,
     "brandsFullyCovered": 37,
-    "newCandidates": 759,
-    "pendingPublication": 430,
-    "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함."
+    "newCandidates": 760,
+    "pendingPublication": 403,
+    "pendingPublicationCountBasis": "이전 대기에서 운영 배포에 포함된 신규 retail ID 28건 차감, 신규 검색 후보 1건 추가. 대표 2건만 화면 직접 검증."
   },
   "brands": {
     "스콧해미쉬": {
@@ -2897,7 +2897,7 @@
         "remaining": "독립 판매처 브랜드관 전수 미확인"
       },
       "latestTargetedFaceCareCheck": {
-        "checkedAt": "2026-12-26T23:52:23Z",
+        "checkedAt": "2026-12-27T01:52:21.000Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "pagesChecked": [
           1
@@ -95924,6 +95924,237 @@
           "reason": "마스카라 리무버"
         }
       ]
+    },
+    "vt": {
+      "brand": "VT",
+      "aliases": [
+        "브이티",
+        "VT COSMETICS"
+      ],
+      "categories": {
+        "cleanser": "공식 홈 시카 폼 및 유형별 일부",
+        "toner": "공식 홈 스파클링 토너 및 유형별 일부",
+        "serum": "공식 홈·상세 2588 기존",
+        "moisturizer": "공식 홈·상세 2630 기존"
+      },
+      "sources": [
+        {
+          "url": "https://m.vt-cosmetics.com/category/%EC%A0%84%EC%A0%9C%ED%92%88/583/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "pageCountReported": 24
+        },
+        {
+          "url": "https://m.vt-cosmetics.com/category/%EC%9C%A0%ED%98%95%EB%B3%84/24/",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "pageCountReported": 24
+        },
+        {
+          "url": "https://m.vt-cosmetics.com/product/list_thumb.html?cate_no=510",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "pageCountReported": 19
+        }
+      ],
+      "unconfirmed": [
+        "전제품·유형별 및 스킨케어 다음 목록과 사이트맵 및 판매처 전수 대조 남음."
+      ],
+      "nextAction": "공식 스킨케어 페이지 2부터 앞서 확인한 두 SKU 및 기존 카탈로그와 중복 대조.",
+      "status": "partial",
+      "checkedAt": "2026-12-27T01:52:21.000Z"
+    },
+    "코스드바하": {
+      "brand": "코스드바하",
+      "aliases": [
+        "Cos De BAHA",
+        "COSDEBAHA"
+      ],
+      "categories": {
+        "cleanser": "클렌저 분류 CF 150mL 상세까지 확인",
+        "toner": "토너·스킨 목록 확인",
+        "serum": "세럼·에센스 1–2페이지, VC 30mL 상세 확인",
+        "moisturizer": "크림 목록 확인"
+      },
+      "sources": [
+        {
+          "url": "https://cosdebaha.co.kr/product/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3
+        },
+        {
+          "url": "https://cosdebaha.co.kr/product/product-form/",
+          "pagesChecked": [
+            1,
+            2,
+            3
+          ],
+          "lastPage": 3
+        },
+        {
+          "url": "https://cosdebaha.co.kr/product-form/cleanser/",
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://cosdebaha.co.kr/product-form/toner/",
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://cosdebaha.co.kr/product-form/serum/",
+          "pagesChecked": [
+            1,
+            2
+          ],
+          "lastPage": 2
+        },
+        {
+          "url": "https://cosdebaha.co.kr/product-form/cream/",
+          "pagesChecked": [
+            1
+          ]
+        },
+        {
+          "url": "https://stores.auction.co.kr/marcosmetic",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null
+        }
+      ],
+      "unconfirmed": [
+        "클렌저 CF 및 세럼 VC의 공식 상세에 정확한 용량·제품 코드가 있으나 개별 국내 판매 상세 식별 미완료. 국내 판매처 끝 페이지 및 공개 사이트맵 미확인."
+      ],
+      "pendingIdentityChecks": [
+        {
+          "name": "CF 클렌저",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "cf-cleanser-150",
+          "sourceUrl": "https://cosdebaha.co.kr/products/cf-cleanser-150/",
+          "discontinued": "unconfirmed_no_notice"
+        },
+        {
+          "name": "VC 세럼",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "vc-serum-30",
+          "sourceUrl": "https://cosdebaha.co.kr/products/vc-serum-30/",
+          "discontinued": "unconfirmed_no_notice"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-27T01:52:21.000Z"
+    },
+    "바이위시트렌드": {
+      "brand": "바이위시트렌드",
+      "aliases": [
+        "By Wishtrend",
+        "ByWishtrend"
+      ],
+      "categories": {
+        "cleanser": "파우더 워시와 밀키 포밍 워시 확인. 밀키 포밍 워시 140mL 국내 판매 근거로 후보 등록.",
+        "toner": "만델릭 토너는 기존 50번. 카밍 토너 패드 상세 보류.",
+        "serum": "말차 밀키 세럼·콜라겐 젤 세럼 공식 상세 확인. 개별 국내 판매 상세 추가 대조.",
+        "moisturizer": "베리어 크림 50g 공식 상세 확인. 개별 국내 판매 상세 추가 대조."
+      },
+      "sources": [
+        {
+          "url": "https://bywishtrend.com/ko/collections/all-products",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listedLinks": 18
+        },
+        {
+          "url": "https://bywishtrend.com/ko/pages/stockist",
+          "observed": "국내 29CM 확인. 개별 실물 전체 대조 미완료."
+        },
+        {
+          "url": "https://kr.ktown4u.com/iteminfo?goods_no=160746",
+          "observed": "140mL 한 본품·국내 출고·제조사 확인."
+        }
+      ],
+      "unconfirmed": [
+        "브랜드 공식 구매 링크 8461305911 및 일부 네이버 상세는 공개 조회 불가. 위시컴퍼니 Cafe24 경로는 로그인으로 전환되어 중단. 공식몰 국내 판매 근거는 Ktown4u 상세로 교차 확인. 브랜드관 전수 및 나머지 품목 국내 판매 대조 남음."
+      ],
+      "candidates": [
+        {
+          "name": "바이위시트렌드 그린티 앤 엔자임 밀키 포밍 워시",
+          "category": "cleanser",
+          "sourceProductId": "8461305911",
+          "listingUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "brand": "바이위시트렌드",
+          "brandAlias": "By Wishtrend",
+          "volume": "140ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:f2ac6fbbe7c915262fe1ae5e",
+          "sourceUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "officialDetailUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "sourceType": "domestic_official_detail_and_retail",
+          "alternateDomesticUrl": "https://kr.ktown4u.com/iteminfo?goods_no=160746",
+          "alternateDomesticSourceProductId": "160746",
+          "checkedAt": "2026-12-27T01:52:21.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1306,
+          "representativeImageCandidateUrl": "https://bywishtrend.com/cdn/shop/files/720x720-Greentea-Foaming.png?v=1719284487",
+          "representativeImageSourceUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 단독 제품 정면에 영문명 및 140mL 확인. 이용·게시 검수 대기.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-27T01:52:21.000Z"
+    },
+    "코어바이유랑": {
+      "brand": "코어바이유랑",
+      "aliases": [
+        "CORE BY URANG"
+      ],
+      "categories": {
+        "cleanser": "공식 350 기존",
+        "toner": "공식 351 기존, 판매처 품절",
+        "serum": "공식 352 기존",
+        "moisturizer": "공식 353 기존"
+      },
+      "sources": [
+        {
+          "url": "https://urangnatural.com/category/%EC%BD%94%EC%96%B4%EB%B0%94%EC%9D%B4%EC%9C%A0%EB%9E%91/210/?page=1",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 5
+        }
+      ],
+      "unconfirmed": [
+        "국내 독립 판매처 및 공개 사이트맵 전수 미확인."
+      ],
+      "matchedExistingIds": [
+        "listed:3c8b28e9b88792fa4485d5e4",
+        "listed:37b24037b7739d130d2b25f9",
+        "listed:7ad3b7289b7cdce153f0ae43",
+        "listed:1ce242e4ee81a2622f042768"
+      ],
+      "status": "partial",
+      "checkedAt": "2026-12-27T01:52:21.000Z"
     }
   },
   "publication": {
@@ -101322,6 +101553,40 @@
       "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "productionStatus": "verified_on_live_search",
       "productionDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF"
+    },
+    "brandSearchEvidenceHandoffByWishtrend": {
+      "checkedAt": "2026-12-27T01:52:21.000Z",
+      "searchPr": 1306,
+      "head": "a2e13bdbb196a91ca38eb883ae04dd50cdf8452d",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "name": "바이위시트렌드 그린티 앤 엔자임 밀키 포밍 워시",
+          "category": "cleanser",
+          "sourceProductId": "8461305911",
+          "listingUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "brand": "바이위시트렌드",
+          "brandAlias": "By Wishtrend",
+          "volume": "140ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:f2ac6fbbe7c915262fe1ae5e",
+          "sourceUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "officialDetailUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "sourceType": "domestic_official_detail_and_retail",
+          "alternateDomesticUrl": "https://kr.ktown4u.com/iteminfo?goods_no=160746",
+          "alternateDomesticSourceProductId": "160746",
+          "checkedAt": "2026-12-27T01:52:21.000Z",
+          "discontinued": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1306,
+          "representativeImageCandidateUrl": "https://bywishtrend.com/cdn/shop/files/720x720-Greentea-Foaming.png?v=1719284487",
+          "representativeImageSourceUrl": "https://bywishtrend.com/ko/products/green-tea-enzyme-milky-foaming-wash",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 단독 제품 정면에 영문명 및 140mL 확인. 이용·게시 검수 대기.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -101330,22 +101595,58 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T01:48:20Z",
+    "checkedAt": "2026-12-27T01:52:21.000Z",
     "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-    "checkedBrands": [],
-    "newQueueBrands": 0,
-    "newCandidates": 0,
+    "checkedBrands": [
+      "비오투름",
+      "vt",
+      "코스드바하",
+      "바이위시트렌드",
+      "코어바이유랑"
+    ],
+    "newQueueBrands": 4,
+    "newCandidates": 1,
     "mainSearchRegistered": 0,
     "productionSearchVerified": 2,
-    "searchPrs": [],
+    "searchPrs": [
+      {
+        "pr": 1306,
+        "head": "a2e13bdbb196a91ca38eb883ae04dd50cdf8452d",
+        "status": "open_ci_pending",
+        "validationRuns": [
+          {
+            "id": 52040539265,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52040539264,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52040539262,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52040539260,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
     "nextBrandKey": "vt",
     "cumulativeProgress": {
       "queue": 475,
-      "brandsChecked": 471,
+      "brandsChecked": 475,
       "brandsFullyCovered": 37,
-      "newCandidates": 759,
-      "pendingPublication": 430,
-      "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함."
+      "firstPassCoverage": "모든 대기열 브랜드 조사 착수, 일부 확인 범위 후속 우선"
     },
     "production": {
       "checkedAt": "2026-12-27T01:48:20Z",
@@ -101374,7 +101675,11 @@
       "allProductsVerified": false,
       "formulaFilesChanged": false,
       "releasedSearchIds": 28
-    }
+    },
+    "blockedSources": [
+      "바이위시트렌드 네이버 구매 링크 및 위시컴퍼니 회원 접근 경로",
+      "코스드바하 공개 사이트맵 조회 불가"
+    ]
   },
   "formulaReviewHandoffs": [
     {
@@ -107112,5 +107417,6 @@
     "previousMeasuredSearchableRows": 9111,
     "latestInputDelta": 15,
     "expectedSearchableRows": 9126
-  }
+  },
+  "firstPassObservedAt": "2026-12-27T01:52:21.000Z"
 }
