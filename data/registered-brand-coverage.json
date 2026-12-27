@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T04:50:52Z",
-  "baseCommit": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+  "updatedAt": "2026-12-27T05:47:34Z",
+  "baseCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,14 +2380,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "코스드바하",
+  "nextBrandKey": "에스테덤",
   "counts": {
     "queue": 475,
     "brandsChecked": 475,
     "brandsFullyCovered": 37,
-    "newCandidates": 764,
-    "pendingPublication": 407,
-    "pendingPublicationCountBasis": "이전 운영 미반영 후보를 유지하고 신규 브이티 후보 4건 추가. 이번 회차 운영 배포 없음."
+    "newCandidates": 766,
+    "pendingPublication": 409,
+    "pendingPublicationCountBasis": "운영에 미반영된 이전 후보 유지, 이 회차 확인한 신규 후보를 추가."
   },
   "brands": {
     "스콧해미쉬": {
@@ -2897,7 +2897,7 @@
         "remaining": "독립 판매처 브랜드관 전수 미확인"
       },
       "latestTargetedFaceCareCheck": {
-        "checkedAt": "2026-12-27T04:50:52Z",
+        "checkedAt": "2026-12-27T05:47:34Z",
         "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
         "pagesChecked": [
           1
@@ -2911,8 +2911,8 @@
           "listed:26a417f7e89af509fb469061"
         ],
         "newCandidates": 0,
-        "remaining": "독립 국내 판매처 전체와 공개 사이트맵은 기존 대기.",
-        "scope": "국내 공식 Face Care 목록 5개를 기존 등록 ID와 대조, 추가 행 없음."
+        "remaining": "독립 국내 판매처와 공개 사이트맵 미확인.",
+        "scope": "Face Care 국내 공식 1페이지의 5개 기존 품목, 다음 상품 표시는 최근 본 상품 캐러셀. 신규 없음."
       }
     },
     "프랭클리": {
@@ -70797,7 +70797,7 @@
           "checkedAt": "2026-12-27T04:50:52Z",
           "market": "KR",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "id": "listed:94d3e26995bfed56a6c73257",
           "listingUrl": "https://www.axis-y.co.kr/product/%EC%84%A0%EB%8D%B0%EC%9D%B4-%EB%AA%A8%EB%8B%9D-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/56/category/24/display/1/",
           "brand": "엑시스와이",
@@ -70812,8 +70812,11 @@
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%EC%84%A0%EB%8D%B0%EC%9D%B4-%EB%AA%A8%EB%8B%9D-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/56/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "firstConfirmedAt": "2026-12-15T03:51:21Z"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "firstConfirmedAt": "2026-12-15T03:51:21Z",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "sourceProductId": "45",
@@ -70824,7 +70827,7 @@
           "checkedAt": "2026-12-27T04:50:52Z",
           "market": "KR",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "id": "listed:3ece0d2bd67c03c9c2e2818a",
           "listingUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
           "brand": "엑시스와이",
@@ -70839,8 +70842,11 @@
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "firstConfirmedAt": "2026-12-15T03:51:21Z"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "firstConfirmedAt": "2026-12-15T03:51:21Z",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "sourceProductId": "73",
@@ -70851,7 +70857,7 @@
           "checkedAt": "2026-12-27T04:50:52Z",
           "market": "KR",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "id": "listed:33e969d0fda1443c63b911eb",
           "listingUrl": "https://www.axis-y.co.kr/product/%ED%8C%90%ED%85%8C%EB%86%80-10-%EC%8A%A4%ED%82%A8-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%89%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-50ml/73/category/24/display/1/",
           "brand": "엑시스와이",
@@ -70866,8 +70872,11 @@
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%ED%8C%90%ED%85%8C%EB%86%80-10-%EC%8A%A4%ED%82%A8-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%89%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-50ml/73/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "firstConfirmedAt": "2026-12-15T03:51:21Z"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "firstConfirmedAt": "2026-12-15T03:51:21Z",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "sourceProductId": "116",
@@ -70878,7 +70887,7 @@
           "checkedAt": "2026-12-27T04:50:52Z",
           "market": "KR",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "id": "listed:ebfc137f506e49e7e762b239",
           "listingUrl": "https://www.axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-30ml/116/category/24/display/1/",
           "brand": "엑시스와이",
@@ -70893,8 +70902,11 @@
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-30ml/116/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "firstConfirmedAt": "2026-12-15T03:51:21Z"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "firstConfirmedAt": "2026-12-15T03:51:21Z",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         }
       ],
       "unconfirmed": [
@@ -96114,16 +96126,18 @@
           "scope": "국내 공식 PC 스킨케어 목록",
           "pagesChecked": [
             2,
-            3
+            3,
+            4
           ],
           "pageUrls": [
             "https://vt-cosmetics.com/product/list.html?cate_no=510&page=2",
-            "https://vt-cosmetics.com/product/list.html?cate_no=510&page=3"
+            "https://vt-cosmetics.com/product/list.html?cate_no=510&page=3",
+            "https://vt-cosmetics.com/product/list.html?cate_no=510&page=4"
           ],
           "lastPage": null,
-          "nextPage": 4,
+          "nextPage": 5,
           "status": "partial_actual_next_page_exists",
-          "checkedAt": "2026-12-27T04:50:52Z",
+          "checkedAt": "2026-12-27T05:47:34Z",
           "existingSourceProductIds": [
             "420",
             "1517",
@@ -96144,9 +96158,9 @@
       "unconfirmed": [
         "PC 스킨케어 4페이지 이후와 전제품·유형별·사이트맵 종결 및 올리브영 브랜드관 남은 범위 미확인. 모바일 2~3페이지는 이번 조회에서 확인되지 않아 같은 목록의 PC 공개 페이지를 사용."
       ],
-      "nextAction": "PC 스킨케어 실제 4페이지부터 재개, 해당 유형별·전체상품·공개 사이트맵과 올리브영 남은 범위 대조. 확인된 네 건은 PR #1312 확인.",
+      "nextAction": "공식 PC 스킨케어 5페이지부터 재개. 1616 검색 등록과 2301 기존 버전 대조. PR #1312 4개 운영 반영 대기.",
       "status": "partial",
-      "checkedAt": "2026-12-27T04:50:52Z",
+      "checkedAt": "2026-12-27T05:47:34Z",
       "candidates": [
         {
           "id": "listed:3484369c57b20608fe4138ce",
@@ -96164,15 +96178,18 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202612/701ba432d006410450d4454f3f85a59f.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=398",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식 상품 고시 세안 후 얼굴 토너 사용, 본품 510mL."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식 상품 고시 세안 후 얼굴 토너 사용, 본품 510mL.",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:0ad785c9f9b1050d07d6bc10",
@@ -96190,17 +96207,20 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202606/04a15a43b2fb39457713ccff55cca357.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=2164",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
           "scopeEvidence": "공식 쿨링 겔 및 세안·면도 후 얼굴 사용, 올리브영 150mL 단품/기획 옵션 중 공식몰 150mL 본품만 포함.",
           "alternateDomesticUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000236543",
-          "alternateDomesticSourceProductId": "A000000236543"
+          "alternateDomesticSourceProductId": "A000000236543",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:06305b7644a505c8ebd4586c",
@@ -96218,15 +96238,18 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/small/202602/3296bab2019415bb8b799cad66524faa.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=2275",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식 고시 본품 30mL 세럼. 제목의 바쿠치올 크림 증정은 제외하고 대표 사진은 단독 보조 사진을 사용."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식 고시 본품 30mL 세럼. 제목의 바쿠치올 크림 증정은 제외하고 대표 사진은 단독 보조 사진을 사용.",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:a704c932584e923bbb406893",
@@ -96244,17 +96267,58 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202606/0b720bb94e311da973a1e76ca14ebc4a.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1383",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식 수분 에센스 고시, 100hL 50mL. 기존 50eL 크림 lookup:vt:2020과 별개."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식 수분 에센스 고시, 100hL 50mL. 기존 50eL 크림 lookup:vt:2020과 별개.",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
+        },
+        {
+          "brand": "브이티",
+          "brandAlias": "VT Cosmetics",
+          "name": "브이티 레드 부스터 리들샷 300",
+          "sourceProductId": "1616",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "officialDetailUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "market": "KR",
+          "checkedAt": "2026-12-27T05:47:34Z",
+          "discontinuedStatus": "unconfirmed_no_notice",
+          "status": "detail_confirmed_pending_registration",
+          "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202611/334b8ea638edf55ba601b92175a7e1c4.jpg",
+          "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "photoStatus": "pending_independent_photo_review",
+          "scopeEvidence": "공식 고시 제품명, 50mL, 국내 책임판매 및 얼굴용 에센스 확인. 레드 부스터 300과 기존 일반 리들샷 300의 이름·제형 구분."
         }
-      ]
+      ],
+      "latestPage4Review": {
+        "checkedAt": "2026-12-27T05:47:34Z",
+        "existingSkuIds": [
+          "1827",
+          "1841",
+          "1031",
+          "1030",
+          "1653"
+        ],
+        "pendingIdentitySkuIds": [
+          "2301"
+        ],
+        "scopeExcludedSkuIds": [
+          "1680"
+        ],
+        "note": "2301은 이전 원장의 레티날 캡슐 크림 후보. 50mL 본품 공식 고시 확인, 증정 표기 및 기존 동종 버전 대조 대기. 1680 시트를 얼굴에 붙였다 떼는 스킨팩으로 확인.",
+        "newSourceProductIds": [
+          "1616"
+        ]
+      }
     },
     "코스드바하": {
       "brand": "코스드바하",
@@ -96263,10 +96327,10 @@
         "COSDEBAHA"
       ],
       "categories": {
-        "cleanser": "클렌저 분류 CF 150mL 상세까지 확인",
-        "toner": "토너·스킨 목록 확인",
-        "serum": "세럼·에센스 1–2페이지, VC 30mL 상세 확인",
-        "moisturizer": "크림 목록 확인"
+        "cleanser": "공식 클렌저 CF 150mL 상세 확인, 독립 국내 판매 본품 미확인.",
+        "toner": "토너·스킨 1페이지, 공식 GS 200mL와 국내 지마켓 상품번호 2139959657 확인.",
+        "serum": "공식 세럼·에센스 1~2페이지, VC 30mL 국내 단품 판매 미확인.",
+        "moisturizer": "공식 크림 1페이지 확인. 국내 판매처 전체 미확인."
       },
       "sources": [
         {
@@ -96276,7 +96340,8 @@
             2,
             3
           ],
-          "lastPage": 3
+          "lastPage": 3,
+          "checkedAt": "2026-12-27T05:47:34Z"
         },
         {
           "url": "https://cosdebaha.co.kr/product/product-form/",
@@ -96291,13 +96356,15 @@
           "url": "https://cosdebaha.co.kr/product-form/cleanser/",
           "pagesChecked": [
             1
-          ]
+          ],
+          "lastPage": 1
         },
         {
           "url": "https://cosdebaha.co.kr/product-form/toner/",
           "pagesChecked": [
             1
-          ]
+          ],
+          "lastPage": 1
         },
         {
           "url": "https://cosdebaha.co.kr/product-form/serum/",
@@ -96305,13 +96372,15 @@
             1,
             2
           ],
-          "lastPage": 2
+          "lastPage": 2,
+          "checkedAt": "2026-12-27T05:47:34Z"
         },
         {
           "url": "https://cosdebaha.co.kr/product-form/cream/",
           "pagesChecked": [
             1
-          ]
+          ],
+          "lastPage": 1
         },
         {
           "url": "https://stores.auction.co.kr/marcosmetic",
@@ -96322,7 +96391,7 @@
         }
       ],
       "unconfirmed": [
-        "클렌저 CF 및 세럼 VC의 공식 상세에 정확한 용량·제품 코드가 있으나 개별 국내 판매 상세 식별 미완료. 국내 판매처 끝 페이지 및 공개 사이트맵 미확인."
+        "CF 150mL 및 VC 30mL 국내 판매 상세 미확인. 지마켓 국내 판매처 전수 및 공개 사이트맵 미확인."
       ],
       "pendingIdentityChecks": [
         {
@@ -96343,7 +96412,35 @@
         }
       ],
       "status": "partial",
-      "checkedAt": "2026-12-27T01:52:21.000Z"
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "candidates": [
+        {
+          "name": "코스드바하 GS 페이셜 토너",
+          "category": "toner",
+          "sourceProductId": "2139959657",
+          "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
+          "brand": "코스드바하",
+          "brandAlias": "Cos De BAHA",
+          "volume": "200ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:2627b753cbdedb0f0bebd064",
+          "market": "KR",
+          "checkedAt": "2026-12-27T05:47:34Z",
+          "officialDetailUrl": "https://cosdebaha.co.kr/products/gs-toner-200/",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
+          "discontinuedStatus": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1313,
+          "searchHead": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
+          "representativeImageCandidateUrl": "https://gdimg.gmarket.co.kr/2139959657/still/600?ver=1794807992",
+          "representativeImageSourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "GS Facial Toner 200mL 단독 정면. 이용 및 게시 검수 대기.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ],
+      "nextAction": "PR #1313의 CI 확인. CF·VC 독립 국내 판매 상세와 브랜드관 후속 목록 확인."
     },
     "바이위시트렌드": {
       "brand": "바이위시트렌드",
@@ -96444,11 +96541,33 @@
         "listed:1ce242e4ee81a2622f042768"
       ],
       "status": "partial",
-      "checkedAt": "2026-12-27T01:52:21.000Z"
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "latestTargetedCheck": {
+        "checkedAt": "2026-12-27T05:47:34Z",
+        "pagesChecked": [
+          1
+        ],
+        "lastPage": 1,
+        "domesticSkuIds": [
+          "350",
+          "351",
+          "352",
+          "353"
+        ],
+        "existingIds": [
+          "listed:3c8b28e9b88792fa4485d5e4",
+          "listed:37b24037b7739d130d2b25f9",
+          "listed:7ad3b7289b7cdce153f0ae43",
+          "listed:1ce242e4ee81a2622f042768"
+        ],
+        "excluded": "디스커버리 키트 20mL 4개",
+        "stock": "SKU 351 공식 품절 표시, 단종 미확인",
+        "remaining": "독립 판매처·공개 사이트맵 종결 미확인"
+      }
     }
   },
   "publication": {
-    "checkedAt": "2026-12-27T04:50:52Z",
+    "checkedAt": "2026-12-27T05:47:34Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-27T01:48:20Z",
       "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
@@ -97183,7 +97302,7 @@
       }
     ],
     "latestFailedProductionRequest": null,
-    "lastProductionRequestCheckAt": "2026-12-27T04:50:52Z",
+    "lastProductionRequestCheckAt": "2026-12-27T05:47:34Z",
     "productionSearchVerifiedThisRun": 0,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
@@ -97191,7 +97310,7 @@
       "status": "in_progress",
       "conclusion": null
     },
-    "latestVerifiedMainCandidate": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+    "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-21T12:48:12Z",
@@ -97388,23 +97507,18 @@
         ]
       }
     ],
-    "mainSearchRegisteredThisRun": 0,
+    "mainSearchRegisteredThisRun": 8,
     "latestProductionComparison": {
-      "main": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+      "main": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
+      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
       "production": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-      "pendingMainPr": 1055,
-      "dbMigrationApplied": false,
-      "openRecommendationPrs": [
-        962,
-        986
-      ],
       "compareStatus": "ahead",
-      "aheadBy": 9,
+      "aheadBy": 13,
       "behindBy": 0,
       "searchFilesChanged": true,
       "formulaFilesChanged": false,
-      "mainWorkflowRunId": 52052570075,
-      "checkedAt": "2026-12-27T04:50:52Z"
+      "mainWorkflowRunId": 52060927253,
+      "checkedAt": "2026-12-27T05:47:34Z"
     },
     "latestProductionUiVerification": {
       "checkedAt": "2026-12-26T13:47:41.227Z",
@@ -98212,8 +98326,8 @@
       "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
     },
     "latestObservedProductionGate": {
-      "checkedAt": "2026-12-27T04:50:52Z",
-      "latestObservedMain": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
       "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
@@ -98224,16 +98338,19 @@
       "activeProductionRequests": 0,
       "currentSlotExistingRequests": 1,
       "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
-      "latestVerifiedMainCandidate": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
-      "mainWorkflowRunId": 52052570075,
+      "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
+      "mainWorkflowRunId": 52060927253,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
-      "mainAheadBy": 9,
+      "mainAheadBy": 13,
       "deploymentRequestedThisRound": false,
       "requestCreated": false,
       "status": "waiting_six_hour_interval_and_slot",
-      "reason": "현재 운영 구간의 요청이 이미 있고 직전 배포 생성 이후 6시간 미경과. 다음 구간에서 최신 SHA와 이력 재대조.",
-      "productionSearchVerifiedIds": []
+      "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
+      "productionSearchVerifiedIds": [],
+      "latestMainWorkflowRunId": 52064656632,
+      "latestMainWorkflowStatus": "queued",
+      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "brandSearchEvidenceHandoffKeenoniks": {
       "checkedAt": "2026-12-21T14:49:58.518Z",
@@ -99061,7 +99178,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+    "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -99726,8 +99843,8 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-27T04:50:52Z",
-      "latestObservedMain": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
       "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
@@ -99738,16 +99855,19 @@
       "activeProductionRequests": 0,
       "currentSlotExistingRequests": 1,
       "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
-      "latestVerifiedMainCandidate": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
-      "mainWorkflowRunId": 52052570075,
+      "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
+      "mainWorkflowRunId": 52060927253,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
-      "mainAheadBy": 9,
+      "mainAheadBy": 13,
       "deploymentRequestedThisRound": false,
       "requestCreated": false,
       "status": "waiting_six_hour_interval_and_slot",
-      "reason": "현재 운영 구간의 요청이 이미 있고 직전 배포 생성 이후 6시간 미경과. 다음 구간에서 최신 SHA와 이력 재대조.",
-      "productionSearchVerifiedIds": []
+      "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
+      "productionSearchVerifiedIds": [],
+      "latestMainWorkflowRunId": 52064656632,
+      "latestMainWorkflowStatus": "queued",
+      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "brandSearchEvidenceHandoffPrimera": {
       "checkedAt": "2026-12-22T18:51:11.000Z",
@@ -101992,10 +102112,10 @@
       "mergeCommit": "b02db91cd66a9c541e8569d03e18f380cdff8fd1"
     },
     "brandSearchEvidenceHandoffAxisY": {
-      "checkedAt": "2026-12-27T04:50:52Z",
+      "checkedAt": "2026-12-27T05:47:34Z",
       "searchPr": 1310,
       "head": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
-      "status": "open_ci_pending",
+      "status": "merged_main_pending_production",
       "items": [
         {
           "id": "listed:94d3e26995bfed56a6c73257",
@@ -102013,14 +102133,17 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1310,
           "searchHead": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
           "representativeImageCandidateUrl": "https://www.axis-y.co.kr/web/product/big/202607/e7631801c0830f71eed20f0bc13c6176.png",
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%EC%84%A0%EB%8D%B0%EC%9D%B4-%EB%AA%A8%EB%8B%9D-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/56/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:3ece0d2bd67c03c9c2e2818a",
@@ -102038,14 +102161,17 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1310,
           "searchHead": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
           "representativeImageCandidateUrl": "https://www.axis-y.co.kr/web/product/big/202605/6472a8b372346f71f5c6e1e8b0f37059.png",
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:33e969d0fda1443c63b911eb",
@@ -102063,14 +102189,17 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1310,
           "searchHead": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
           "representativeImageCandidateUrl": "https://www.axis-y.co.kr/web/product/big/202605/64bc49184862a52a31053501010f5817.png",
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%ED%8C%90%ED%85%8C%EB%86%80-10-%EC%8A%A4%ED%82%A8-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%89%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-50ml/73/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:ebfc137f506e49e7e762b239",
@@ -102088,22 +102217,26 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1310,
           "searchHead": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
           "representativeImageCandidateUrl": "https://www.axis-y.co.kr/web/product/big/202607/bfd0475cf61c18bd8b6767ef29422c2a.png",
           "representativeImageSourceUrl": "https://www.axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-30ml/116/category/24/display/1/",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         }
-      ]
+      ],
+      "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f"
     },
     "brandSearchEvidenceHandoffVT": {
-      "checkedAt": "2026-12-27T04:50:52Z",
+      "checkedAt": "2026-12-27T05:47:34Z",
       "searchPr": 1312,
       "head": "c2d9ff4d88c24c368371248bfd211593dca83c69",
-      "status": "open_ci_pending",
+      "status": "merged_main_pending_production",
       "items": [
         {
           "id": "listed:3484369c57b20608fe4138ce",
@@ -102121,15 +102254,18 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202612/701ba432d006410450d4454f3f85a59f.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=398",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식 상품 고시 세안 후 얼굴 토너 사용, 본품 510mL."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식 상품 고시 세안 후 얼굴 토너 사용, 본품 510mL.",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:0ad785c9f9b1050d07d6bc10",
@@ -102147,17 +102283,20 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202606/04a15a43b2fb39457713ccff55cca357.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=2164",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
           "scopeEvidence": "공식 쿨링 겔 및 세안·면도 후 얼굴 사용, 올리브영 150mL 단품/기획 옵션 중 공식몰 150mL 본품만 포함.",
           "alternateDomesticUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000236543",
-          "alternateDomesticSourceProductId": "A000000236543"
+          "alternateDomesticSourceProductId": "A000000236543",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:06305b7644a505c8ebd4586c",
@@ -102175,15 +102314,18 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/small/202602/3296bab2019415bb8b799cad66524faa.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=2275",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식 고시 본품 30mL 세럼. 제목의 바쿠치올 크림 증정은 제외하고 대표 사진은 단독 보조 사진을 사용."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식 고시 본품 30mL 세럼. 제목의 바쿠치올 크림 증정은 제외하고 대표 사진은 단독 보조 사진을 사용.",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:a704c932584e923bbb406893",
@@ -102201,17 +102343,21 @@
           "market": "KR",
           "checkedAt": "2026-12-27T04:50:52Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1312,
           "searchHead": "c2d9ff4d88c24c368371248bfd211593dca83c69",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202606/0b720bb94e311da973a1e76ca14ebc4a.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1383",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세의 모델·외부 광고 문구 없는 단독 제품 정면에서 이름·용량 확인. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식 수분 에센스 고시, 100hL 50mL. 기존 50eL 크림 lookup:vt:2020과 별개."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식 수분 에센스 고시, 100hL 50mL. 기존 50eL 크림 lookup:vt:2020과 별개.",
+          "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+          "mergedAt": "2026-12-27T05:47:34Z",
+          "productionStatus": "pending_verified_release"
         }
-      ]
+      ],
+      "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530"
     },
     "previousObservedReadyProductionBatch": {
       "checkedAt": "2026-12-27T01:48:20Z",
@@ -102270,6 +102416,39 @@
         "listed:8bd9c3d52622346dfcb5fd8e",
         "listed:976992459a7b0f309401bd09"
       ]
+    },
+    "brandSearchEvidenceHandoffCosDeBaha": {
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "searchPr": 1313,
+      "head": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "name": "코스드바하 GS 페이셜 토너",
+          "category": "toner",
+          "sourceProductId": "2139959657",
+          "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
+          "brand": "코스드바하",
+          "brandAlias": "Cos De BAHA",
+          "volume": "200ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:2627b753cbdedb0f0bebd064",
+          "market": "KR",
+          "checkedAt": "2026-12-27T05:47:34Z",
+          "officialDetailUrl": "https://cosdebaha.co.kr/products/gs-toner-200/",
+          "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
+          "discontinuedStatus": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "searchPr": 1313,
+          "searchHead": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
+          "representativeImageCandidateUrl": "https://gdimg.gmarket.co.kr/2139959657/still/600?ver=1794807992",
+          "representativeImageSourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "GS Facial Toner 200mL 단독 정면. 이용 및 게시 검수 대기.",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -102278,42 +102457,52 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T04:50:52Z",
-    "latestObservedMain": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+    "checkedAt": "2026-12-27T05:47:34Z",
+    "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
     "checkedBrands": [
       "비오투름",
-      "vt",
-      "엑시스와이"
+      "코스드바하",
+      "코어바이유랑",
+      "vt"
     ],
     "newQueueBrands": 0,
-    "newCandidates": 4,
-    "mainSearchRegistered": 0,
-    "mainSearchRegistrationsReconciled": [
+    "newCandidates": 2,
+    "mainSearchRegistered": 8,
+    "productionSearchVerified": 0,
+    "mainSearchRegistrations": [
       {
-        "pr": 1306,
-        "id": "listed:f2ac6fbbe7c915262fe1ae5e",
-        "mergeCommit": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
-        "mergedAt": "2026-12-27T03:46:35Z"
+        "pr": 1310,
+        "commit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+        "ids": [
+          "listed:94d3e26995bfed56a6c73257",
+          "listed:3ece0d2bd67c03c9c2e2818a",
+          "listed:33e969d0fda1443c63b911eb",
+          "listed:ebfc137f506e49e7e762b239"
+        ]
+      },
+      {
+        "pr": 1312,
+        "commit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+        "ids": [
+          "listed:3484369c57b20608fe4138ce",
+          "listed:0ad785c9f9b1050d07d6bc10",
+          "listed:06305b7644a505c8ebd4586c",
+          "listed:a704c932584e923bbb406893"
+        ]
       }
     ],
-    "productionSearchVerified": 0,
     "searchPrs": [
       {
         "pr": 1310,
         "head": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
-        "status": "open_ci_pending",
+        "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+        "status": "merged_main_pending_production",
         "validationRuns": [
           {
             "id": 52058457799,
             "name": "Basic care approval contract review",
             "status": "completed",
             "conclusion": "success"
-          },
-          {
-            "id": 52058457818,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
           },
           {
             "id": 52058457790,
@@ -102326,28 +102515,27 @@
             "name": "Qualification approval proposal",
             "status": "completed",
             "conclusion": "success"
+          },
+          {
+            "id": 52058457818,
+            "name": "Product and app regression checks",
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "mergeableAtObservedBase": true,
-        "localSearchRegressionPassed": 5
+        "combinedSearchRegressionPassed": 10
       },
       {
         "pr": 1312,
         "head": "c2d9ff4d88c24c368371248bfd211593dca83c69",
-        "status": "open_ci_pending",
-        "localSearchRegressionPassed": 5,
+        "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+        "status": "merged_main_pending_production",
         "validationRuns": [
           {
-            "id": 52058990586,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 52058990605,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
+            "id": 52058990787,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 52058990637,
@@ -102356,25 +102544,63 @@
             "conclusion": "success"
           },
           {
-            "id": 52058990787,
-            "name": "Qualification evidence dry run",
+            "id": 52058990586,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52058990605,
+            "name": "Product and app regression checks",
             "status": "completed",
             "conclusion": "success"
           }
         ],
-        "mergeableAtObservedBase": true
+        "combinedSearchRegressionPassed": 10
+      },
+      {
+        "pr": 1313,
+        "head": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
+        "status": "open_ci_pending",
+        "validationRuns": [
+          {
+            "id": 52064481338,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52064481312,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52064481345,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52064481366,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "localSearchRegressionPassed": 1
       }
     ],
-    "nextBrandKey": "코스드바하",
+    "nextBrandKey": "에스테덤",
     "cumulativeProgress": {
       "queue": 475,
       "brandsChecked": 475,
       "brandsFullyCovered": 37,
-      "firstPassCoverage": "전체 475개 착수, 37개 전 범위 확인. 구간 미확인 브랜드 후속 진행."
+      "firstPassCoverage": "전체 브랜드 착수, 일부 범위 후속 조사 중."
     },
     "production": {
-      "checkedAt": "2026-12-27T04:50:52Z",
-      "latestObservedMain": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
       "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
@@ -102385,19 +102611,23 @@
       "activeProductionRequests": 0,
       "currentSlotExistingRequests": 1,
       "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
-      "latestVerifiedMainCandidate": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
-      "mainWorkflowRunId": 52052570075,
+      "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
+      "mainWorkflowRunId": 52060927253,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
-      "mainAheadBy": 9,
+      "mainAheadBy": 13,
       "deploymentRequestedThisRound": false,
       "requestCreated": false,
       "status": "waiting_six_hour_interval_and_slot",
-      "reason": "현재 운영 구간의 요청이 이미 있고 직전 배포 생성 이후 6시간 미경과. 다음 구간에서 최신 SHA와 이력 재대조.",
-      "productionSearchVerifiedIds": []
+      "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
+      "productionSearchVerifiedIds": [],
+      "latestMainWorkflowRunId": 52064656632,
+      "latestMainWorkflowStatus": "queued",
+      "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "blockedSources": [
-      "브이티 공식 모바일 스킨케어 2~3페이지는 이번 도구에서 직접 확인 불가. 같은 목록의 공개 PC 2~3페이지 확인."
+      "코스드바하 공개 wp-sitemap.xml 조회 불가. 공식 전제품 3페이지 및 유형별 공개 목록 대체 확인.",
+      "코어바이유랑 공개 사이트맵 조회 불가. 공식 브랜드관 1페이지 종결 확인."
     ]
   },
   "formulaReviewHandoffs": [
@@ -107474,6 +107704,110 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1306,
       "mainCommit": "b02db91cd66a9c541e8569d03e18f380cdff8fd1"
+    },
+    {
+      "id": "listed:94d3e26995bfed56a6c73257",
+      "name": "엑시스와이 선데이 모닝 리프레싱 클렌징 폼",
+      "brand": "엑시스와이",
+      "category": "cleanser",
+      "volume": "120ml",
+      "sourceProductId": "56",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%EC%84%A0%EB%8D%B0%EC%9D%B4-%EB%AA%A8%EB%8B%9D-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/56/category/24/display/1/",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1310,
+      "mainCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f"
+    },
+    {
+      "id": "listed:3ece0d2bd67c03c9c2e2818a",
+      "name": "엑시스와이 데일리 퓨리파잉 트리트먼트 토너",
+      "brand": "엑시스와이",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "45",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1310,
+      "mainCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f"
+    },
+    {
+      "id": "listed:33e969d0fda1443c63b911eb",
+      "name": "엑시스와이 판테놀 10 스킨 스무딩 쉴드 크림",
+      "brand": "엑시스와이",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "73",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%ED%8C%90%ED%85%8C%EB%86%80-10-%EC%8A%A4%ED%82%A8-%EC%8A%A4%EB%AC%B4%EB%94%A9-%EC%89%B4%EB%93%9C-%ED%81%AC%EB%A6%BC-50ml/73/category/24/display/1/",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1310,
+      "mainCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f"
+    },
+    {
+      "id": "listed:ebfc137f506e49e7e762b239",
+      "name": "엑시스와이 트리플 PDRN 베리어 부스트 세럼",
+      "brand": "엑시스와이",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "116",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-30ml/116/category/24/display/1/",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1310,
+      "mainCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f"
+    },
+    {
+      "id": "listed:3484369c57b20608fe4138ce",
+      "name": "브이티 시카 스킨 대용량",
+      "brand": "브이티",
+      "category": "toner",
+      "volume": "510ml",
+      "sourceProductId": "398",
+      "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=398",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1312,
+      "mainCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530"
+    },
+    {
+      "id": "listed:0ad785c9f9b1050d07d6bc10",
+      "name": "브이티 리들샷 포 맨 올인원 100M+",
+      "brand": "브이티",
+      "category": "moisturizer",
+      "volume": "150ml",
+      "sourceProductId": "2164",
+      "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=2164",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1312,
+      "mainCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530"
+    },
+    {
+      "id": "listed:06305b7644a505c8ebd4586c",
+      "name": "브이티 비타민 C 아스타잔틴 세럼",
+      "brand": "브이티",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "2275",
+      "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=2275",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1312,
+      "mainCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530"
+    },
+    {
+      "id": "listed:a704c932584e923bbb406893",
+      "name": "브이티 하이드롭 리들샷 100hL",
+      "brand": "브이티",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "1383",
+      "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1383",
+      "observedAt": "2026-12-27T05:47:34Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1312,
+      "mainCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -108154,9 +108488,10 @@
     "previousMeasuredSearchableRows": 9111,
     "latestInputDelta": 15,
     "expectedSearchableRows": 9126,
-    "latestObservedCatalogCommit": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+    "latestObservedCatalogCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
     "latestBrandDelta": 0,
-    "latestBrandDeltaSource": "#1306에 이미 대기열에 있는 바이위시트렌드 추가, 그 외 운영 대비 변경의 검색 브랜드는 기존 대기열에 속함."
+    "latestBrandDeltaSource": "#1310·#1312에서 기존 대기열의 엑시스와이·브이티만 추가."
   },
-  "firstPassObservedAt": "2026-12-27T01:52:21.000Z"
+  "firstPassObservedAt": "2026-12-27T01:52:21.000Z",
+  "formulaReviewSourceObservations": []
 }
