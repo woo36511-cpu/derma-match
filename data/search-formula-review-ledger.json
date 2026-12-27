@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:54:33Z",
-  "catalogCommit": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
+  "updatedAt": "2026-12-27T23:48:58.011Z",
+  "catalogCommit": "2e28be4eb2b595f070ce448ab5e652ecbcc12907",
   "previousVerifiedFormulaRecords": 620,
-  "lastCheckedLookupId": "listed:eddcb7a794f12b086034b6e6",
+  "lastCheckedLookupId": "listed:03dd9b06908567b0402d8647",
   "nextLookupIds": [
-    "listed:03dd9b06908567b0402d8647",
-    "listed:6e3647a5991d447b26464c08",
-    "listed:b5cbfd9574b1e0fe9b5972ba",
-    "listed:4083bd3f7918ee57bc0dd5ee"
+    "listed:6352fb12c976a05c014b01df",
+    "listed:019fd7d8c9b5e81972f5f325",
+    "listed:5f0eb4705dfb07d61bd4679d",
+    "listed:9cac90c077f39920782e1388",
+    "listed:4900b3006de68a7014f0c3f8"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -68252,76 +68253,59 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-27T22:51:07Z",
-    "catalogCommit": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
+    "checkedAt": "2026-12-27T23:48:58.011Z",
+    "catalogCommit": "2e28be4eb2b595f070ce448ab5e652ecbcc12907",
     "lookupIds": [
-      "listed:fe9c3aca09dc398c63181cac",
-      "listed:30c5e05bf6b7d11d3d432ded",
-      "listed:93b1d2e0862299868dc42d03",
-      "listed:eddcb7a794f12b086034b6e6"
+      "listed:4083bd3f7918ee57bc0dd5ee",
+      "listed:03dd9b06908567b0402d8647",
+      "listed:6e3647a5991d447b26464c08",
+      "listed:b5cbfd9574b1e0fe9b5972ba"
     ],
     "newlyVerifiedSourceIds": [
-      "listed:fe9c3aca09dc398c63181cac"
+      "listed:4083bd3f7918ee57bc0dd5ee",
+      "listed:03dd9b06908567b0402d8647"
     ],
-    "newlyVerifiedCount": 1,
+    "newlyVerifiedCount": 2,
     "crossConfirmedCount": 1,
-    "newHolds": 3,
-    "unresolvedOriginalDisclosures": 3,
-    "existingFormulaReused": 1,
-    "reusedIds": [
-      "lookup:zeroid:325"
-    ],
+    "identityOnlyCrossChecks": 3,
+    "newHolds": 2,
+    "unresolvedOriginalDisclosures": 2,
+    "existingFormulaReused": 0,
     "connectionsInMain": 0,
-    "newPr": 1341,
-    "newPrHead": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
+    "newPr": 1343,
+    "newPrHead": "3dc86b89ea2d8b1853a45bf7c31eee90784465b5",
     "sourceArtifact": {
       "runId": 52180516761,
       "artifactId": 18003693258,
-      "sha256": "bed213dc11d2744ff801fcefd42cd5e50296816105a1c2b7132eb0b172644ee9",
-      "checkedAt": "2026-12-27T22:28:06.196Z"
+      "sha256": "bed213dc11d2744ff801fcefd42cd5e50296816105a1c2b7132eb0b172644ee9"
     },
-    "localBridgeTests": 29,
-    "knownPriorityHoldsRechecked": [
-      "listed:55e8b3b279679f46efbb9d05",
-      "listed:3174070f424efd63040c1b09",
-      "listed:b00adf5ae2a30682015702e6"
-    ],
-    "priorityObservations": {
-      "zeroid": "최신 main 기존 17개, 국내 240ml 공식 기록과 운영 확인 원장 재사용.",
-      "anua117": "공식 30ml 고시와 SSG의 식물 추출물 표기 차이 유지. 제조사 정정 미확인.",
-      "anua377": "공식 국내 50g 에틸엑실글리세린 표기 유지, 제조사 정정 미확인.",
-      "missha": "SSG 동일 코스맥스/에이블씨엔씨 200ml 색인은 기존 48개 배열을 지지하나 원출처 직접 열람 및 현행 50개 적용일 미확인."
+    "recentCatalogRecheckArtifact": {
+      "runId": 52184618672,
+      "artifactId": 18005207769,
+      "queuedIdsPresent": 0
+    },
+    "localBridgeTests": 28,
+    "priorOotdPrFix": {
+      "pr": 1341,
+      "head": "bc0fc1a2094cda357658475dde91366fe2c7bb46",
+      "runId": 52190238268,
+      "existingHoldCount": 302
+    },
+    "localReplay": {
+      "retainedNewIds": [
+        "listed:4083bd3f7918ee57bc0dd5ee",
+        "listed:03dd9b06908567b0402d8647"
+      ],
+      "existingUnchangedFailureSet": 302,
+      "newRiskIds": 0
     },
     "nextLookupIds": [
-      "listed:03dd9b06908567b0402d8647",
-      "listed:6e3647a5991d447b26464c08",
-      "listed:b5cbfd9574b1e0fe9b5972ba",
-      "listed:4083bd3f7918ee57bc0dd5ee"
-    ],
-    "latestReplay": {
-      "checkedAt": "2026-12-27T22:54:33Z",
-      "head": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
-      "runId": 52183971820,
-      "jobId": 161367786615,
-      "artifactId": 18004609114,
-      "sha256": "3f6a60fe807f3ea22a5826a3bd82975477764eb9a5d42142c6ac30420c59f0dd",
-      "before": 621,
-      "after": 325,
-      "reviewOnly": 302,
-      "comparedSameInputLocal301": {
-        "addedIds": [
-          "listed:ff0a20456ac872239a87512b"
-        ],
-        "removedIds": []
-      },
-      "comparedPriorRun": 52177207014,
-      "againstPriorRunAddedIds": [],
-      "againstPriorRunRemovedIds": [],
-      "samePriorIdSet": true,
-      "ootdInReviewOnly": false,
-      "newRiskIds": 0,
-      "mainDataLossObserved": 0
-    }
+      "listed:6352fb12c976a05c014b01df",
+      "listed:019fd7d8c9b5e81972f5f325",
+      "listed:5f0eb4705dfb07d61bd4679d",
+      "listed:9cac90c077f39920782e1388",
+      "listed:4900b3006de68a7014f0c3f8"
+    ]
   },
   "mergeCommit": "8936f75f1340c8c65130e437a53319d582bc1705",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -82539,6 +82523,96 @@
         "ootdInReviewOnly": false,
         "newRiskIds": 0,
         "mainDataLossObserved": 0
+      },
+      "latestMainIndependentReplay": {
+        "checkedAt": "2026-12-27T23:48:58.011Z",
+        "latestMain": "2e28be4eb2b595f070ce448ab5e652ecbcc12907",
+        "prHead": "b725cac470b8c66d3591e7d9096f024e58923a60",
+        "archivedInputIds": [
+          17962134844,
+          17962872688
+        ],
+        "latestOfficialInputIds": [
+          18004522727,
+          18003693258
+        ],
+        "scenarios": {
+          "base": {
+            "active": 620,
+            "archive": 196,
+            "dropped": 0,
+            "ready": 329
+          },
+          "exact-baseline": {
+            "active": 325,
+            "archive": 485,
+            "dropped": 301,
+            "ready": 329
+          },
+          "exact-patched": {
+            "active": 325,
+            "archive": 485,
+            "dropped": 301,
+            "ready": 329
+          },
+          "latest-baseline": {
+            "active": 324,
+            "archive": 486,
+            "dropped": 302,
+            "ready": 328
+          },
+          "latest-patched": {
+            "active": 325,
+            "archive": 485,
+            "dropped": 301,
+            "ready": 329
+          }
+        },
+        "same24ExactBeforeAfter": true,
+        "relatedIds": [
+          "listed:1ab798e8eac04f618ec91e17",
+          "listed:9189b05727a022e0fef622b3",
+          "listed:6c4537001c2e0ad2917bf8fb",
+          "listed:9f1c45cbbe49ffcb62284284",
+          "listed:d84db7c04be7db1a8e42a267",
+          "listed:f1d7dc2f05c6e31fb83f0080",
+          "listed:fb6b5441dc58f8d59e7654be",
+          "listed:9b218edd9dd18b87c656084e",
+          "listed:cae67a67a71e6af10da626bb",
+          "listed:2779877fadfe95df22580931",
+          "listed:c9d362e014700a38e8060556",
+          "listed:b00adf5ae2a30682015702e6",
+          "listed:1d11ff4480bee443637721f3",
+          "listed:110beb90b8263bbb27ab4687",
+          "listed:3a01fb4d194fe341814b911a",
+          "listed:3ec22e8b5c561a158900d497",
+          "listed:ce3d2b51b270840093a00a73",
+          "listed:7c529294f229101dc2c763bc",
+          "listed:4997ad79e8290b790d5a5968",
+          "listed:7143a12f381cf986c0e907ea",
+          "listed:67aafabc9abeddc87aef6f8b",
+          "listed:925f894938a86966e3bf79c8",
+          "listed:5d6efdd8d595de57d0d116ed",
+          "listed:c7c2dd1c51eecdca29653f23"
+        ],
+        "sameAffectedHashesAndSources": true,
+        "tests": {
+          "exactBaselinePass": 21,
+          "exactBaselineFail": 7,
+          "exactPatchedPriorFailures": 7,
+          "exactPatchedNewTestFailure": "known Sidmool active fixture intentionally fails after it leaves active record",
+          "latestPatchedPlusProofPass": 26,
+          "latestPatchedPlusProofFail": 3
+        },
+        "existingProofPr": 1324,
+        "proofsRestored": 19,
+        "missingAfterProof": 282,
+        "openProductHoldGroups": [
+          "reviewed VT",
+          "VT/GASH",
+          "reviewed MISSHA"
+        ],
+        "status": "do_not_merge_original_replay_preservation_failed"
       }
     }
   },
@@ -94004,14 +94078,14 @@
     },
     {
       "pr": 1341,
-      "head": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
+      "head": "bc0fc1a2094cda357658475dde91366fe2c7bb46",
       "base": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
       "lookupIds": [
         "listed:fe9c3aca09dc398c63181cac"
       ],
-      "status": "replay_failed_same_known_302_hold_no_merge",
-      "ciRunId": 52183971740,
-      "replayRunId": 52183971820,
+      "status": "exact_search_test_corrected_replay_preservation_hold",
+      "ciRunId": 52190238302,
+      "replayRunId": 52190238268,
       "localTestsPassed": 29,
       "merged": false,
       "formulaHash": "78d5fdfcfae45f93224f6ec3142954a97ee6debaf841fba6694c5ce17bdcd8ef",
@@ -94039,7 +94113,26 @@
         "ootdInReviewOnly": false,
         "newRiskIds": 0,
         "mainDataLossObserved": 0
-      }
+      },
+      "previousHead": "883ca6ec50f1c6ce6b36019131689605d4650e0f",
+      "replayArtifactId": 18008885533,
+      "replayReviewOnly": 302
+    },
+    {
+      "pr": 1343,
+      "head": "3dc86b89ea2d8b1853a45bf7c31eee90784465b5",
+      "base": "2e28be4eb2b595f070ce448ab5e652ecbcc12907",
+      "lookupIds": [
+        "listed:4083bd3f7918ee57bc0dd5ee",
+        "listed:03dd9b06908567b0402d8647"
+      ],
+      "status": "full_ci_pending_local_replay_retains_new_pair_existing_preservation_hold",
+      "ciRunId": 52190560364,
+      "replayRunId": 52190560406,
+      "localTestsPassed": 28,
+      "localReplayExistingMissing": 302,
+      "localReplayNewDropIds": [],
+      "merged": false
     }
   ],
   "nextBatchResearch": {
@@ -101299,9 +101392,12 @@
       "sourceProductId": "785",
       "sourceUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/",
       "observedAt": "2026-12-26T17:55:25Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "source_review_confirmed_pending_publication",
       "sourcePr": 1289,
-      "catalogCommit": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50"
+      "catalogCommit": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50",
+      "formulaPr": 1343,
+      "ingredientHash": "c01338702e82681e6fc2178fe2f80f8f77006a304e13f55907983ff5e3dcfe9b",
+      "reviewEvidenceUrl": "https://ndpskin.com/product/%EA%B0%95%EB%A0%A5-%EB%B3%B4%EC%8A%B5-%EA%B7%B8%EB%A6%B0-%EC%BC%80%EC%9D%B4%ED%8D%BC-%EB%94%A5-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC/785/category/412/display/1/"
     },
     "listed:f97f8b4987b3af09aa3d5768": {
       "id": "listed:f97f8b4987b3af09aa3d5768",
@@ -101352,10 +101448,13 @@
       "sourceProductId": "133",
       "sourceUrl": "https://ootdbeauty.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%ED%8F%AC%EC%96%B4-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml/133/category/47/display/1/",
       "observedAt": "2026-12-26T22:44:33Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "source_review_confirmed_pending_publication",
       "sourcePr": 1293,
       "mainCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
-      "catalogCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c"
+      "catalogCommit": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
+      "formulaPr": 1343,
+      "ingredientHash": "44a68fd3889b82c334d2ef891f82c0eef7ba5fad17f5f98a22794db44fb39794",
+      "reviewEvidenceUrl": "https://ootdbeauty.kr/detail/06_Cleansing/OS_CL009_HeartLeaf-Pore-Zero-Cleanser/05.jpg"
     },
     "listed:24b5fe8b3d1b2670ae89fe3e": {
       "id": "listed:24b5fe8b3d1b2670ae89fe3e",
