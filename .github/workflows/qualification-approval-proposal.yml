@@ -92,7 +92,6 @@ on:
 
 permissions:
   contents: read
-  pull-requests: read
 
 concurrency:
   group: qualification-approval-proposal-${{ github.ref }}
@@ -188,116 +187,7 @@ jobs:
         run: |
           set -euo pipefail
           gh pr view "$PR_NUMBER" --json files --jq '.files[].path' > "$RUNNER_TEMP/changed-paths"
-          if grep -Eq '^(.github/workflows/qualification-approval-proposal.yml|scripts/qualification/(approvalIsolation|checkOpenApprovalPRs|approvalQueue)\.mjs)    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.added != '0'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-      pull-requests: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: qualification-approval-proposal
-          path: ${{ runner.temp }}
-      - name: Open a review PR only, never merge or deploy
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; retry on next run'
-            exit 0
-          fi
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" strict "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-independent-review.json")"
-          if [[ -n "$blockers" ]]; then
-            echo "Approval registry PR already open: $blockers"
-            exit 0
-          fi
-          branch="automation/qualification-${GITHUB_SHA:0:12}"
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            echo 'Proposal branch already exists; inspect before retry'
-            exit 0
-          fi
-          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/catalogRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.approvals)!==JSON.stringify([...current,...p.added]))throw Error("Non-append proposal");fs.writeFileSync(file,JSON.stringify(p.approvals,null,2)+"\n")' "$RUNNER_TEMP/qualification-proposal.json"
-          git switch -c "$branch"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/data/catalogRecommendationApprovals.json
-          git commit -m "Propose evidence-qualified recommendation profiles"
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; no push'
-            exit 0
-          fi
-          git push origin "$branch"
-          gh pr create --base main --head "$branch" --title "Evidence-qualified recommendation approval proposal" --body "Append-only approval proposals from the current verified formula and reviewed evidence inputs. Verify all repository checks and evidence before merging; no automatic merge or deployment."
-
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: strict-independent-review-only
-          path: ${{ runner.temp }}/strict-independent-review.json
-          if-no-files-found: ignore
-          retention-days: 7
-
-  propose-basic:
-    needs: [plan, propose]
-    if: ${{ !cancelled() && needs.plan.result == 'success' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.basic_added != '0' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-      pull-requests: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: basic-care-approval-proposal
-          path: ${{ runner.temp }}
-      - name: Open separate basic-care approval review PR, never merge
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; retry on next run'
-            exit 0
-          fi
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" basic "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-independent-review.json")"
-          if [[ -n "$blockers" ]]; then
-            echo "Approval registry PR already open: $blockers"
-            exit 0
-          fi
-          branch="automation/qualification-basic-${GITHUB_SHA:0:12}"
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            echo 'Proposal branch already exists; inspect before retry'
-            exit 0
-          fi
-          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/basicCareRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.registry)!==JSON.stringify({...current,records:[...current.records,...p.added]}))throw Error("Non-append basic proposal");fs.writeFileSync(file,JSON.stringify(p.registry,null,2)+"\n")' "$RUNNER_TEMP/basic-care-proposal.json"
-          git switch -c "$branch"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/data/basicCareRecommendationApprovals.json
-          git commit -m "Propose reviewed basic-care recommendation records"
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; no push'
-            exit 0
-          fi
-          git push origin "$branch"
-          gh pr create --base main --head "$branch" --title "Reviewed basic-care recommendation approval proposal" --body "Append-only basic-care proposal; actual runtime and experience identity checked. Unknown measurements stay unknown. Verify source evidence, CI and obtain user approval before merging. No automatic merge or deployment."
-
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: basic-independent-review-only
-          path: ${{ runner.temp }}/basic-independent-review.json
-          if-no-files-found: ignore
-          retention-days: 7
- "$RUNNER_TEMP/changed-paths"; then
+          if grep -Fxq '.github/workflows/qualification-approval-proposal.yml' "$RUNNER_TEMP/changed-paths" || grep -E '^scripts/qualification/(approvalIsolation|checkOpenApprovalPRs|approvalQueue)[.]mjs$' "$RUNNER_TEMP/changed-paths"; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/download-artifact@v4
