@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T10:45:00Z",
-  "baseCommit": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
+  "updatedAt": "2026-12-27T12:46:38.125Z",
+  "baseCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
   "queue": [
     {
       "key": "비오투름",
@@ -72142,12 +72142,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T10:45:00Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1325,
           "searchHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": "https://www.yunjac.com/public/2024/04/24/9/30/23/218cd3e0-47b0-42da-8783-869b5dc2264a.png",
-          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001381"
+          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001381",
+          "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "mergedAt": "2026-12-27T12:46:38.125Z",
+          "productionStatus": "pending_verified_release",
+          "formulaReviewHandoff": "search_merged_pending_formula_review"
         },
         {
           "name": "연작 알파낙스 크림 50ml",
@@ -72165,13 +72169,17 @@
           "market": "KR",
           "checkedAt": "2026-12-27T10:45:00Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1325,
           "searchHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": "https://www.yunjac.com/public/2024/04/26/14/46/50/cbf6ce2f-d18f-4232-a2e4-214e6809d743.png",
           "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001382",
-          "domesticRetailEvidence": "https://m.shinsegaev.com/goods/initDetailGoods.siv?conts_dist_no=2408058464&conts_divi_cd=20&conts_form_cd=100&goods_no=2408058464"
+          "domesticRetailEvidence": "https://m.shinsegaev.com/goods/initDetailGoods.siv?conts_dist_no=2408058464&conts_divi_cd=20&conts_form_cd=100&goods_no=2408058464",
+          "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "mergedAt": "2026-12-27T12:46:38.125Z",
+          "productionStatus": "pending_verified_release",
+          "formulaReviewHandoff": "search_merged_pending_formula_review"
         },
         {
           "id": "listed:f3f9b89a623f2a59958a5f63",
@@ -72189,12 +72197,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T10:45:00Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1325,
           "searchHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": "https://www.yunjac.com/public/2025/05/28/13/44/10/7d2b5450-fa68-4810-823f-01ce7734e328.png",
-          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001389"
+          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001389",
+          "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "mergedAt": "2026-12-27T12:46:38.125Z",
+          "productionStatus": "pending_verified_release",
+          "formulaReviewHandoff": "search_merged_pending_formula_review"
         }
       ],
       "held": [
@@ -72460,7 +72472,192 @@
         "기존 더마알엑스 클렌저 120ml와 공식 2.0 상품번호 421의 국내 리뉴얼 동일성 미확인.",
         "세트·마스크·패드·선케어·증정 구성은 신규 검색 등록 범위에서 제외하거나 별도 용도 확인 대기."
       ],
-      "nextAction": "공식 ALL/세럼·앰플/로션·크림 목록의 다음 페이지와 국내 판매처 브랜드관을 끝까지 대조. 더마알엑스 클렌저 2.0과 기존 ID의 리뉴얼 동일성을 확인. 기본 순회는 오늘31로 진행."
+      "nextAction": "확인된 후보 12개 상세 재사용 및 검색 등록 PR, 부스터샷 3개 세부 연결 후 오늘31로 진행",
+      "latestFollowUp": {
+        "checkedAt": "2026-12-27T12:46:38.125Z",
+        "artifact": {
+          "run": 52104344188,
+          "id": 17973962140,
+          "coverage": "소스 미지원: 오가나셀과 오늘31 키 없음. 비오투름 기존 5개 공식 아티팩트 재사용, robots_unavailable_or_unrecognized라 전수 완료 아님."
+        },
+        "officialCategories": [
+          {
+            "category": "ALL",
+            "url": "https://www.oganacell.com/product/list.html?cate_no=94",
+            "pagesChecked": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "lastPage": 5,
+            "listedRows": 53
+          },
+          {
+            "category": "cleanser",
+            "url": "https://www.oganacell.com/category/%ED%81%B4%EB%A0%8C%EC%A0%80/108/",
+            "pagesChecked": [
+              1,
+              2
+            ],
+            "lastPage": 2,
+            "listedRows": 18
+          },
+          {
+            "category": "toner",
+            "url": "https://www.oganacell.com/category/%ED%86%A0%EB%84%88/109/",
+            "pagesChecked": [
+              1
+            ],
+            "lastPage": 1,
+            "listedRows": 4
+          },
+          {
+            "category": "serum",
+            "url": "https://www.oganacell.com/category/%EC%84%B8%EB%9F%BC%EC%95%B0%ED%94%8C/110/",
+            "pagesChecked": [
+              1,
+              2
+            ],
+            "lastPage": 2,
+            "listedRows": 21
+          },
+          {
+            "category": "moisturizer",
+            "url": "https://www.oganacell.com/category/%EB%A1%9C%EC%85%98%ED%81%AC%EB%A6%BC/111/",
+            "pagesChecked": [
+              1,
+              2
+            ],
+            "lastPage": 2,
+            "listedRows": 14
+          }
+        ],
+        "confirmedMissingDetailLeads": [
+          {
+            "sourceProductId": "767",
+            "name": "리바이탈 텐션 스킨부스터 50ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%ED%85%90%EC%85%98-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/767/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "766",
+            "name": "코어 토닝 스킨부스터 50ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EC%BD%94%EC%96%B4-%ED%86%A0%EB%8B%9D-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/766/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "765",
+            "name": "하이드라 볼륨 스킨부스터 50ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%B3%BC%EB%A5%A8-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/765/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "543",
+            "name": "바이오 액티옴 젤 크림 50ml",
+            "category": "moisturizer",
+            "sourceUrl": "https://www.oganacell.com/product/%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%95%A1%ED%8B%B0%EC%98%B4-%EC%A0%A4-%ED%81%AC%EB%A6%BC-50ml/543/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "570",
+            "name": "펩타이드 리커버리 크림 250ml",
+            "category": "moisturizer",
+            "sourceUrl": "https://www.oganacell.com/product/%EC%9E%AC%EC%9E%85%EA%B3%A0-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%ED%81%AC%EB%A6%BC-250ml/570/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "801",
+            "name": "더마알엑스 캄 액티브 클렌저 30ml",
+            "category": "cleanser",
+            "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EC%BA%84-%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-30ml/801/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "744",
+            "name": "브이모드 하이드레이트 업 120ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8A%B8-%EC%97%85-120ml/744/category/94/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "743",
+            "name": "브이모드 카밍 업 120ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%EC%B9%B4%EB%B0%8D-%EC%97%85-120ml/743/category/110/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "815",
+            "name": "브이모드 밸런싱 업 120ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%85-120ml/815/category/110/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "814",
+            "name": "브이모드 토닝 업 120ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%ED%86%A0%EB%8B%9D-%EC%97%85-120ml/814/category/110/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "813",
+            "name": "브이모드 퍼밍 업 120ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%ED%8D%BC%EB%B0%8D-%EC%97%85-120ml/813/category/110/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          },
+          {
+            "sourceProductId": "812",
+            "name": "브이모드 리바이탈 업 120ml",
+            "category": "serum",
+            "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%97%85-120ml/812/category/110/display/1/",
+            "status": "official_detail_found_pending_stable_id_and_search_pr",
+            "market": "KR",
+            "checkedAt": "2026-12-27T12:46:38.125Z",
+            "discontinuedStatus": "not_indicated"
+          }
+        ],
+        "remaining": "다음 회차 정확 SKU 중복/분류 및 안정 ID 확정 후 PR (젤크림 543과 일반크림 343 별도 공식 상세, 용량 옵션 570/801 별도; 300/600/1100 부스터샷 본품 용량과 ID도 추가 확인; 세럼패드 범위 보류). SITE MAP 및 독립 국내 판매처 전체 미확인. 공식 분류별 마지막 페이지는 확인. 판매처 전체까지 완료로 처리하지 않음."
+      }
     },
     "오늘31": {
       "key": "오늘31",
@@ -100430,45 +100627,18 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-27T08:53:27.917Z",
-      "latestObservedMain": "687c40296145596b1d10627b089d48a754397d78",
+      "checkedAt": "2026-12-27T12:46:38.125Z",
+      "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "aliasCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "readyState": "READY",
       "lastRequestAt": "2026-12-27T07:46:20.934Z",
-      "readyAt": "2026-12-27T07:46:58.839Z",
-      "slotStartedAt": "2026-12-27T07:15:00Z",
-      "activeProductionRequests": 0,
       "currentSlotExistingRequests": 1,
+      "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
       "deploymentRequestedThisRound": false,
-      "status": "ready_alias_and_representative_ui_verified_deferred_new_request_current_slot",
-      "reason": "이전 회차 운영 요청 READY 및 alias 일치. 현재 구간 이미 1회 요청, 직전 후 6시간 미경과. 다음 허용 KST 22:46:20.934 이후 최신 CI 및 이력 재확인. 새 배포 없음.",
-      "releasedSearchIds": 9,
-      "releasedLookupIds": [
-        "listed:3484369c57b20608fe4138ce",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:06305b7644a505c8ebd4586c",
-        "listed:a704c932584e923bbb406893",
-        "listed:f2ac6fbbe7c915262fe1ae5e",
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:3ece0d2bd67c03c9c2e2818a",
-        "listed:33e969d0fda1443c63b911eb",
-        "listed:ebfc137f506e49e7e762b239"
-      ],
-      "productionSearchVerifiedIds": [
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:ebfc137f506e49e7e762b239",
-        "listed:3ece0d2bd67c03c9c2e2818a"
-      ],
-      "productionSearchVerifiedThisRun": 4,
-      "allProductsVerified": false,
-      "productionCatalogCount": 9184,
-      "formulaFilesChanged": false,
-      "latestMainWorkflowRunId": 52083592678,
-      "latestMainWorkflowStatus": "in_progress"
+      "productionSearchVerifiedThisRun": 0,
+      "reason": "16:15 KST 구간 이미 요청 및 6시간 미경과. 현재 운영 alias 기존 READY. 새 merge 운영 배포 대기."
     },
     "brandSearchEvidenceHandoffPrimera": {
       "checkedAt": "2026-12-22T18:51:11.000Z",
@@ -103445,7 +103615,7 @@
       "checkedAt": "2026-12-27T10:45:00Z",
       "searchPr": 1325,
       "head": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
-      "status": "open_ci_pending",
+      "status": "merged_main",
       "items": [
         {
           "name": "연작 알파낙스 더블세럼 50ml",
@@ -103463,12 +103633,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T10:45:00Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1325,
           "searchHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": "https://www.yunjac.com/public/2024/04/24/9/30/23/218cd3e0-47b0-42da-8783-869b5dc2264a.png",
-          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001381"
+          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001381",
+          "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "mergedAt": "2026-12-27T12:46:38.125Z",
+          "productionStatus": "pending_verified_release",
+          "formulaReviewHandoff": "search_merged_pending_formula_review"
         },
         {
           "name": "연작 알파낙스 크림 50ml",
@@ -103486,13 +103660,17 @@
           "market": "KR",
           "checkedAt": "2026-12-27T10:45:00Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1325,
           "searchHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": "https://www.yunjac.com/public/2024/04/26/14/46/50/cbf6ce2f-d18f-4232-a2e4-214e6809d743.png",
           "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001382",
-          "domesticRetailEvidence": "https://m.shinsegaev.com/goods/initDetailGoods.siv?conts_dist_no=2408058464&conts_divi_cd=20&conts_form_cd=100&goods_no=2408058464"
+          "domesticRetailEvidence": "https://m.shinsegaev.com/goods/initDetailGoods.siv?conts_dist_no=2408058464&conts_divi_cd=20&conts_form_cd=100&goods_no=2408058464",
+          "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "mergedAt": "2026-12-27T12:46:38.125Z",
+          "productionStatus": "pending_verified_release",
+          "formulaReviewHandoff": "search_merged_pending_formula_review"
         },
         {
           "id": "listed:f3f9b89a623f2a59958a5f63",
@@ -103510,14 +103688,20 @@
           "market": "KR",
           "checkedAt": "2026-12-27T10:45:00Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1325,
           "searchHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": "https://www.yunjac.com/public/2025/05/28/13/44/10/7d2b5450-fa68-4810-823f-01ce7734e328.png",
-          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001389"
+          "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001389",
+          "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "mergedAt": "2026-12-27T12:46:38.125Z",
+          "productionStatus": "pending_verified_release",
+          "formulaReviewHandoff": "search_merged_pending_formula_review"
         }
-      ]
+      ],
+      "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "validationRun": 52096761335
     },
     "latestProductionCatalogCountObservation": 9184
   },
@@ -103527,47 +103711,27 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T10:45:00Z",
-    "latestObservedMain": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
+    "checkedAt": "2026-12-27T12:46:38.125Z",
+    "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
     "checkedBrands": [
-      "엠브리올리스",
-      "연작"
+      "오가나셀"
     ],
     "newQueueBrands": 0,
-    "newCandidates": 3,
-    "mainSearchRegistered": 4,
+    "newCandidates": 0,
+    "detailLeadsPendingId": 12,
+    "mainSearchRegistered": 3,
     "productionSearchVerified": 0,
     "mainSearchRegistrations": [
       {
-        "pr": 1323,
-        "commit": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
-        "head": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
-        "ids": [
-          "listed:b74ebd64ccefbe0e6c2cc286",
-          "listed:473750e9a8825975f5dd624f",
-          "listed:04b76b8d84866a7008da526e",
-          "listed:7f423aed21617946df4d6aee"
-        ],
-        "validationRun": 52090233294
-      }
-    ],
-    "searchPrs": [
-      {
         "pr": 1325,
+        "commit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
         "head": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
-        "status": "open_ci_pending",
-        "localSearchRegressionPassed": 3,
         "ids": [
           "listed:198d4331858ae768bb5f898f",
           "listed:9bf9c7a53e30f7abe9765b87",
           "listed:f3f9b89a623f2a59958a5f63"
         ],
-        "workflowRuns": [
-          52096761353,
-          52096761335,
-          52096761359,
-          52096761388
-        ]
+        "validationRun": 52096761335
       }
     ],
     "nextBrandKey": "오가나셀",
@@ -103577,32 +103741,21 @@
       "brandsFullyCovered": 36
     },
     "production": {
-      "checkedAt": "2026-12-27T10:45:00Z",
-      "latestObservedMain": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
+      "checkedAt": "2026-12-27T12:46:38.125Z",
+      "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "lastRequestAt": "2026-12-27T07:46:20.934Z",
-      "slotStartedAt": "2026-12-27T07:15:00Z",
       "readyState": "READY",
+      "lastRequestAt": "2026-12-27T07:46:20.934Z",
       "currentSlotExistingRequests": 1,
       "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "lastVerifiedMainCandidate": "d672935cdae3cd85e18216e51d631aeccdb500fd",
-      "lastVerifiedMainRunId": 52090016955,
-      "reason": "현재 구간 이미 1회 및 최소 6시간 미경과. 운영 화면 전체 표시 수 9184, 개별 제품 미조회. 배포 신규 요청 없음.",
-      "currentMainWorkflow": {
-        "id": 52096115728,
-        "status": "in_progress",
-        "conclusion": null
-      }
+      "reason": "16:15 KST 구간 이미 요청 및 6시간 미경과. 현재 운영 alias 기존 READY. 새 merge 운영 배포 대기."
     },
-    "blockedSources": [],
-    "unconfirmedSources": [
-      "연작 공식 일반 전체 잔여 19 및 판매처 전체",
-      "엠브리올리스 사이트맵 및 독립 판매처"
-    ]
+    "artifactId": 17973962140,
+    "artifactRun": 52104344188
   },
   "formulaReviewHandoffs": [
     {
@@ -108963,6 +109116,46 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1323,
       "mainCommit": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054"
+    },
+    {
+      "id": "listed:198d4331858ae768bb5f898f",
+      "name": "연작 알파낙스 더블세럼 50ml",
+      "brand": "연작",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "100001381",
+      "sourceUrl": "https://www.yunjac.com/ko/product/view/100001381",
+      "observedAt": "2026-12-27T12:46:38.125Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1325,
+      "mainCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "observation": "공식 상세 1제/2제 분리 처방; 검수 담당에 각각 대조 인계"
+    },
+    {
+      "id": "listed:9bf9c7a53e30f7abe9765b87",
+      "name": "연작 알파낙스 크림 50ml",
+      "brand": "연작",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "100001382",
+      "sourceUrl": "https://www.yunjac.com/ko/product/view/100001382",
+      "observedAt": "2026-12-27T12:46:38.125Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1325,
+      "mainCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af"
+    },
+    {
+      "id": "listed:f3f9b89a623f2a59958a5f63",
+      "name": "연작 알파낙스 에센스 토너 120ml",
+      "brand": "연작",
+      "category": "toner",
+      "volume": "120ml",
+      "sourceProductId": "100001389",
+      "sourceUrl": "https://www.yunjac.com/ko/product/view/100001389",
+      "observedAt": "2026-12-27T12:46:38.125Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1325,
+      "mainCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af"
     }
   ],
   "existingCatalogScopeIssues": {
