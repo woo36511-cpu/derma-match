@@ -371,15 +371,20 @@
     },
     "etude": {
       "name": "에뛰드",
-      "checkedPages": 4,
-      "usefulPages": 4,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/category/skin-care/",
+        "/product/category/skin-care/page/2/",
+        "/product/category/cleanser/",
+        "/product/category/cleanser/page/2/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 23,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "faceshop": {
       "name": "더페이스샵",
@@ -494,17 +499,8 @@
     },
     "imfrom": {
       "name": "아임프롬",
-      "checkedPages": 4,
-      "usefulPages": 4,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [
-        "/sitemap.xml"
-      ],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 29,
-      "listedPathsExhausted": false
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "innisfree": {
       "name": "이니스프리",
@@ -585,15 +581,8 @@
     },
     "klairs": {
       "name": "클레어스",
-      "checkedPages": 11,
-      "usefulPages": 11,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 18,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "klavuu": {
       "name": "클라뷰",
@@ -939,15 +928,8 @@
     },
     "sioris": {
       "name": "시오리스",
-      "checkedPages": 2,
-      "usefulPages": 2,
-      "emptyPages": [],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 13,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "skin1004": {
       "name": "스킨1004",
@@ -1071,17 +1053,8 @@
     },
     "tirtir": {
       "name": "티르티르",
-      "checkedPages": 2,
-      "usefulPages": 1,
-      "emptyPages": [
-        "/"
-      ],
-      "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [],
-      "deferredPaths": [],
-      "fetchedListings": 15,
-      "listedPathsExhausted": true
+      "listedPathsExhausted": false,
+      "reason": "robots_unavailable_or_unrecognized"
     },
     "tocobo": {
       "name": "토코보",
@@ -44323,7 +44296,12 @@
     "onething.kr": 1798458792779,
     "banobagicosmetic.com": 1798458792978,
     "frankly.co.kr": 1798458793276,
-    "hanyul.com": 1798458793752
+    "hanyul.com": 1798458793752,
+    "klairs.co.kr": 1798458793777,
+    "sioris.co.kr": 1798458793889,
+    "tirtir.co.kr": 1798458794011,
+    "imfrom.co.kr": 1798458794757,
+    "etude.com": 1798458795377
   },
   "resume": {
     "incomplete": true,
@@ -44487,7 +44465,17 @@
       "banobagi",
       "ceraveus",
       "frankly",
-      "hanyul"
+      "hanyul",
+      "klairs",
+      "sioris",
+      "tirtir",
+      "thera",
+      "imfrom",
+      "etude",
+      "dermatory",
+      "torriden",
+      "thepurelotus",
+      "drceuracle"
     ]
   }
 }
