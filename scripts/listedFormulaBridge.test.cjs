@@ -524,3 +524,20 @@ test('reviewed rdrd listed formulas enter qualification under stable IDs without
     assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
   }
 });
+
+test('OOTD SKU18 retains the official Korean 200ml formula on its exact search ID', () => {
+  const {createHash}=require('node:crypto');
+  const id='listed:fe9c3aca09dc398c63181cac';
+  const listing=retail.find(product=>product.id===id);
+  const formula=require('../src/data/verifiedRoutineFormulas.json')[id];
+  const bridge=run(retail,[...expansion.products,...base.products],
+    [...(expansion.discontinued??[]),...(base.discontinued??[])]);
+  const exact=bridge.ready.find(product=>product.id===id);
+  assert.equal(exact.listingUrl,listing.listingUrl);
+  assert.equal(exact.officialUrl,formula.sourceUrl);
+  assert.equal(formula.volume,'200ml');
+  assert.equal(formula.ingredients.length,28);
+  assert.equal(createHash('sha256').update(JSON.stringify(formula.ingredients)).digest('hex'),
+    '78d5fdfcfae45f93224f6ec3142954a97ee6debaf841fba6694c5ce17bdcd8ef');
+  assert.equal(require('../src/data/catalogRecommendationApprovals.json').some(record=>record.lookupId===id),false);
+});
