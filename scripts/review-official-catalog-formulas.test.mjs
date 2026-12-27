@@ -628,3 +628,28 @@ test("TOUN28 exact reviewed identities read the complete ordered disclosure with
     if(item.body) assert.equal(analyzeOfficialFormula(html.replace(full, full.replace(item.ingredients[0], "스쿠알란")), product).failureReason, "ingredient_declarations_conflicting");
   }
 });
+
+test("Papa Recipe reconciles an exact official SKU sales title while preserving declaration conflicts", () => {
+  const product = {
+    id: "lookup:paparecipe:1117",
+    name: "파파레서피 노블 랏 리프팅 앰플",
+    brand: "파파레서피",
+    category: "serum",
+    volume: "30ml",
+    officialUrl: "https://www.paparecipe.com/product/lifting-ampoule/1117/",
+  };
+  const row = (label, value) => `<tr><th>${label}</th><td>${value}</td></tr>`;
+  const formula = "정제수, 글리세린, 판테놀, 알란토인, 베타인";
+  const html = `<table>${row("제품명", product.name)}${row("상품명", "노블 랏 리프팅 앰플 30ml")}${row("용량 또는 중량", product.volume)}${row("전성분", formula)}</table>`;
+  assert.equal(analyzeOfficialFormula(html, product).status, "formula_analysis_ready_for_review");
+  for (const changed of [
+    html.replace("앰플 30ml", "앰플 50ml"),
+    html.replace("앰플 30ml", "앰플 리뉴얼 30ml"),
+    html.replace('30ml</td></tr>' + row("전성분", formula), '50ml</td></tr>' + row("전성분", formula)),
+  ]) {
+    assert.equal(analyzeOfficialFormula(changed, product).status, "full_formula_or_identity_unconfirmed");
+  }
+  const conflicting = html.replace("</table>", row("전성분", "정제수, 향료, 판테놀, 알란토인, 베타인") + "</table>");
+  assert.equal(analyzeOfficialFormula(conflicting, product).failureReason, "ingredient_declarations_conflicting");
+  assert.equal(analyzeOfficialFormula(html, { ...product, officialUrl: product.officialUrl.replace("1117", "1916") }).failureReason, "identity_fields_conflicting");
+});

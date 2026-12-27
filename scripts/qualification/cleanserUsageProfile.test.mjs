@@ -70,3 +70,28 @@ test('stage labels require reviewed current product-specific evidence, never a s
  assert.deepEqual(read(role('단독 세안 가능'),'이중 세안 필요').stage,unknown);
  assert.ok(Object.values(read(role('1차 세안제')).performance).every(x=>x===null));
 });
+
+
+test('complete reviewed apply-then-second-cleanse instruction establishes first-stage only',()=>{
+ const unknown={firstCleanse:null,secondCleanse:null,standalone:null};
+ const a='적당량을 덜어 얼굴 전체에 골고루 마사지하듯이 문지른 후 미온수 또는 티슈로 닦아내고 2차 세안합니다.';
+ const b='적당량을 덜어 얼굴전체에 골고루 마사지하듯이 문지른 후, 미온수 또는 티슈로 닦아내고 2차 클렌저로 세안하여 줍니다.';
+ const read=(quote,value=quote,extra={})=>readUsageProfile({...sample,evidence:{...sample.evidence,facts:{useDirections:{...sample.evidence.facts.useDirections,quote,value,...extra}}}});
+ for(const direction of [a,b]){
+  const result=read(direction);
+  assert.deepEqual(result.stage,{...unknown,firstCleanse:true});
+  assert.ok(Object.values(result.performance).every(x=>x===null));
+  assert.deepEqual(read(direction,'1차 세안제').stage,{...unknown,firstCleanse:true});
+  for(const conflict of ['2차 세안제','2차 세안은 필요하지 않습니다','2차 클렌저로 사용하지 마세요','단독 사용 가능','물로 헹굼']){
+   assert.deepEqual(read(direction,conflict).stage,unknown,conflict);
+  }
+  assert.deepEqual(read(direction+' 2차 세안은 하지 마세요').stage,unknown);
+  assert.deepEqual(read('1차 세안 후 사용',direction).stage,unknown);
+  assert.deepEqual(read('물로 헹굼',direction).stage,unknown);
+  assert.equal(read(direction,direction,{verification:'candidate'}),null);
+  assert.equal(read(direction,direction,{sourceUrl:'https://other.example/product'}),null);
+ }
+ for(const direction of ['2차 세안합니다','1차 세안 후 사용','2차 세안 후 사용','적당량을 덜어 얼굴 전체에 골고루 마사지하듯이 문지른 후 미온수 또는 티슈로 닦아내고 2차 세안하지 않습니다.','적당량을 덜어 얼굴 전체에 골고루 마사지하듯이 문지른 후 미온수 또는 티슈로 닦아내고 2차 세안합니다. 단, 2차 세안은 필요하지 않습니다.']){
+  assert.deepEqual(read(direction).stage,unknown,direction);
+ }
+});

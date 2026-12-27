@@ -75,3 +75,19 @@ test.each([
   expect(product.name).toContain(volume);
   expect(readOfficialFormula(null, product, Date.parse("2026-12-11T00:00:00Z"))).toBeNull();
 });
+
+
+test("keeps the existing VT retail ID and 44-ingredient formula when official SKU 981 is discovered", () => {
+  const id = "listed:f664954fef03fbf7e0ef58ec";
+  const product = getRoutineLookupProduct(id);
+  expect(getRoutineLookupProduct("lookup:vt:981")).toBe(product);
+  expect(product.experienceLookupId).toBeUndefined();
+  expect(product).toMatchObject({
+    id, category: "cleanser", volume: "80ml", listingOnly: true,
+    listingUrl: "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203872",
+    officialUrl: "https://vt-cosmetics.com/product/detail.html?cate_no=26&display_group=1&product_no=981",
+  });
+  expect(exactRoutineLookupProducts("브이티 리들샷 클렌저 80ml", "cleanser")).toEqual([product]);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(readOfficialFormula(null, product, Date.parse("2026-12-11T01:00:00Z")).ingredients).toHaveLength(44);
+});

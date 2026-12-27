@@ -51,7 +51,7 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(formulas[product.id]).toBeUndefined();
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(formulas[product.id]?.ingredients).toHaveLength(listing.volume === "300ml" ? 28 : 23);
+  expect(readOfficialFormula(null, product)?.ingredients).toEqual(formulas[product.id].ingredients);
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });

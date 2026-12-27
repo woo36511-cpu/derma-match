@@ -7,6 +7,7 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 const listings = [
   {
     "id": "listed:7731c78578ddfa83e32f0a1e",
+    "formulaId": "lookup:paparecipe:1117",
     "name": "파파레서피 노블 랏 리프팅 앰플",
     "category": "serum",
     "volume": "30ml",
@@ -14,6 +15,7 @@ const listings = [
   },
   {
     "id": "listed:3ef3fb9090c48e210873e669",
+    "formulaId": "lookup:paparecipe:1916",
     "name": "파파레서피 봄비 허니 딥 모이스트 휩 효소 파우더 클렌저",
     "category": "cleanser",
     "volume": "50g",
@@ -44,10 +46,11 @@ const listings = [
 
 test.each(listings)("finds and restores the domestic search product $name", listing => {
   const product = getRoutineLookupProduct(listing.id);
-  expect(product).toMatchObject(listing);
+  const { formulaId, ...expectedListing } = listing;
+  expect(product).toMatchObject(expectedListing);
   expect(exactRoutineLookupProducts(listing.name, listing.category)).toContain(product);
   expect(searchRoutineProducts(listing.name, 20, false, [listing.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toEqual(verifiedFormulas[product.id] ?? null);
+  expect(readOfficialFormula(null, product)).toEqual(verifiedFormulas[formulaId ?? product.id] ?? null);
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
 });

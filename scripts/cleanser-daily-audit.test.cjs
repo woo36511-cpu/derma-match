@@ -82,3 +82,19 @@ test('reviewed stage coverage is formula-bound, partitioned by subtype and never
  for(const bad of [undefined,{...stage,secondCleanse:true},{...stage,firstCleanse:false},unknown,{...stage,other:null}])assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[{...rows[0],stage:bad},rows[1]]},ledger),/stage evidence mismatch/);
  assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeComparisonStageVersion:2},ledger),/stage version/);
 });
+
+test('separate basic care scenarios count selected products and deduplicate exact direction identities across paths',()=>{
+ const stage={firstCleanse:null,secondCleanse:null,standalone:true};
+ const p={...profile,lookupId:'lookup:test:one',stage},q={...profile,lookupId:'lookup:test:two',stage};
+ const ledger={...u,profiles:[p,q],verifiedDirectionProfiles:2};
+ const first={productId:'lookup:test:one',lookupId:p.lookupId,formulaHash:p.formulaHash,subCategory:'gel',comparison:p,levels:[1,2,3]};
+ const other={productId:'lookup:test:two',lookupId:q.lookupId,formulaHash:q.formulaHash,subCategory:'unknown',comparison:null,levels:[5]};
+ const snapshot={...s,runtimeComparisonStageVersion:1,runtimeReviewedComparisons:[{...p,productId:4}],reviewedBasicCareCandidates:[first,other]};
+ const r=summarizeCleanserAudit(snapshot,ledger).reviewedBasicCareComparisons;
+ assert.equal(r.selectedProducts,2);assert.equal(r.distinctSelectedFormulaIdentities,2);assert.equal(r.withReviewedDirections,1);
+ assert.equal(r.combinedDistinctReviewedFormulaIdentities,1);assert.equal(r.reviewed.byStage.standalone,1);
+ assert.deepEqual(r.bySubtype.unknown,{selectedProducts:1,withReviewedDirections:0});
+ assert.equal(summarizeCleanserAudit(s,u).reviewedBasicCareComparisons,null);
+ assert.equal(summarizeCleanserAudit({...s,reviewedBasicCareCandidates:[]},u).reviewedBasicCareComparisons.selectedProducts,0);
+ for(const bad of [[first,first],[{...first,formulaHash:'b'.repeat(64)}],[{...first,comparison:{...p,performance:{...performance,irritationRisk:2}}}],[{...first,subCategory:'excluded_balm'}],[{...first,productId:'b'}],[{...first,levels:[1,1]}]])assert.throws(()=>summarizeCleanserAudit({...snapshot,reviewedBasicCareCandidates:bad},ledger));
+});
