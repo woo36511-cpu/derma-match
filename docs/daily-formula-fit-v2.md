@@ -29,3 +29,27 @@ change records, product photos, clinical labels or historical composition percen
 - No change to aggregation or consent; measured/experience evidence is separate.
   Future calibration should use formula-linked, consented experience with the existing
   minimum sample threshold, and distinguish unknown from measured neutral responses.
+
+## Integration checks
+
+The original questionnaire emits a combined skin type even when both
+normalized axes are below the independent v2 thresholds. Preserve a legacy
+combination or oily-with-dryness result without inferring a T-zone report.
+Keep incomplete adaptive observations unconfirmed, including the level-5
+placeholder. A brief wash-only response alone is insufficient to infer
+ongoing dryness. Independently reported dehydration still counts.
+
+The legacy routine builder does not pass troubleScore on its initial call.
+Keep the strict guard. Do not substitute zero. The additional, confirmed
+basic-care list receives a separate context and can reorder independently.
+The survey label is not an aggregate key. Never change the experience band,
+hash, consent, minimum sample, formula approval or product evidence from it.
+
+## Requested goals and descriptive evidence
+
+Keep niacinamide visible for the combined pattern in informationalMatches.
+Only an explicit oiliness concern can add it as an oil-management goal to
+supportMatches. A descriptive clue alone cannot qualify an established
+product for tie-breaking. The separate cosmetic tone goal is unchanged.
+Never derive product performance from label amounts. All measured values
+on ingredient inference remain null. Survey feedback is self-reported.

@@ -14,17 +14,37 @@ const validAxis=x=>Number.isFinite(x)&&x>=0&&x<=10;
 // Use both reported axes; a single oil-minus-dryness level can mask simultaneous needs.
 // These are routing heuristics, not diagnostic skin types or measured thresholds.
 function skinPattern(context,band){
- const state=context.experienceSkinProfile?.skinState??context.skinState??{};
- const observed=context.observedSkin??{};
+ const profile=context.experienceSkinProfile;
+ const state=profile?.skinState??context.skinState??{};
+ const assessment=profile?.observationAssessment;
+ const observed=context.observedSkin??assessment?.resolvedObservations??{};
  const dry=validAxis(state.dryness)?state.dryness:null;
  const oil=validAxis(state.oiliness)?state.oiliness:null;
  const dehydration=validAxis(state.dehydration)?state.dehydration:null;
- const reportedDry=(dry!==null&&dry>=4)||(dehydration!==null&&dehydration>=4)||
-  ['cheeks','tzone','whole'].includes(observed.drynessArea);
+ const unknown={kind:'unconfirmed',basis:'incomplete_survey',needsWater:false};
+ // An adaptive survey can use level 5 for incomplete inputs. It is not a
+ // reported balanced skin type. Do not resolve missing axes from that level.
+ if(assessment?.canRecommendBasics===false||assessment?.currentIrritation===true||assessment?.typeComplete===false||['partial','guidance_only','insufficient','inconsistent'].includes(assessment?.status))return unknown;
+ if((dry===null)!==(oil===null)||[state.dryness,state.oiliness,state.dehydration].some(x=>x!=null&&!validAxis(x)))return unknown;
+ // The older observed-skin-v2 profile encodes transient tightness as
+ // dryness 3 and does not forward resolvedObservations.
+ const transient=observed.washOnly===true||observed.drynessTiming==='wash'||
+  (profile?.surveyVersion==='observed-skin-v2'&&dry===3);
+ const tZone=observed.observedOil==='tzone'||(!observed.observedOil&&
+  profile?.surveyVersion==='observed-skin-v2'&&profile.skinType==='복합성 성향');
+ const reportedDry=(dehydration!==null&&dehydration>=4)||(!transient&&(
+  (dry!==null&&dry>=4)||['cheeks','tzone','whole'].includes(observed.drynessArea)));
  const needsWater=reportedDry||(Number.isFinite(context.careNeeds?.hydrationNeed)&&context.careNeeds.hydrationNeed>=5);
- if(observed.observedOil==='tzone')return {kind:'combination',basis:'reported_oil_area',needsWater};
+ if(tZone)return {kind:'combination',basis:'reported_oil_area',needsWater};
  if(((oil!==null&&oil>=5)||observed.observedOil==='whole')&&reportedDry)
   return {kind:'oily_with_dryness',basis:'reported_combined_needs',needsWater:true};
+ // The legacy questionnaire does not send observedSkin. Respect its
+ // combined pattern without claiming that a specific area was observed.
+ if(dry!==null&&oil!==null&&!observed.observedOil&&!transient){
+  if(profile?.skinType==='복합성')return {kind:'combination',basis:'legacy_survey_type',needsWater};
+  if(profile?.skinType==='수부지')return {kind:'oily_with_dryness',basis:'legacy_survey_type',needsWater:true};
+ }
+ if(transient&&!reportedDry&&(oil===null||oil<5))return {kind:'unconfirmed',basis:'wash_only',needsWater:false};
  if(oil!==null&&dry!==null){
   if(oil>=5)return {kind:'oily',basis:'reported_axes',needsWater};
   if(reportedDry)return {kind:'dry',basis:'reported_axes',needsWater};
@@ -68,16 +88,20 @@ function inferDailyFormulaFit({ingredients,slot,context={}}={}){
 
  const needs=context.careNeeds??{};
  const wanted=n=>Number.isFinite(needs[n])&&needs[n]>=5;
- const supportMatches=[];
+ const supportMatches=[],informationalMatches=[];
  const add=(goal,label,names)=>{if(names.length)supportMatches.push({goal,label,ingredients:display(names)});};
  // A rinse-off ingredient list cannot establish a meaningful leave-on benefit.
- if(!rinseOff){
+ if(!rinseOff&&!['incomplete_survey','wash_only'].includes(pattern.basis)){
   if(wanted('hydrationNeed')||context.mainConcern==='dehydration'||pattern.needsWater||pattern.kind==='dry')add('hydration','수분·보습 관련',groups.humectant);
   if(wanted('barrierCareNeed'))add('barrier','장벽 보습 관련',groups.barrierLipid);
   if(wanted('soothingNeed'))add('soothing','진정 관련',groups.soothingRelated);
   // PMID 16766489 studied a specific topical niacinamide formulation; presence
   // alone is not evidence that this product has the studied concentration/effect.
-  if(context.mainConcern==='oiliness'||pattern.kind==='oily_with_dryness')add('oiliness','유분 관리 관련',groups.toneRelated.filter(x=>/^(나이아신아마이드|niacinamide)$/iu.test(x)));
+  if(context.mainConcern==='oiliness'||pattern.kind==='oily_with_dryness'){
+   const names=groups.toneRelated.filter(x=>/^(나이아신아마이드|niacinamide)$/iu.test(x));
+   if(context.mainConcern==='oiliness')add('oiliness','유분 관리 관련',names);
+   else if(names.length)informationalMatches.push({goal:'oiliness',label:'유분 관리 관련',ingredients:display(names)});
+  }
   // Only an explicitly requested cosmetic tone goal; never infer a whitening claim.
   if(wanted('toneCareNeed')||context.mainConcern==='uneven_tone')add('tone','피부톤 관리 관련',groups.toneRelated);
  }
@@ -90,11 +114,11 @@ function inferDailyFormulaFit({ingredients,slot,context={}}={}){
  const disclosedAmounts=ingredients.filter(x=>/\(\s*\d+(?:[.,]\d+)*\s*(?:%|ppm|ppb|ppt)\s*\)$/iu.test(x));
  const primaryGoal=context.mainConcern==='dehydration'?'hydration':
   context.mainConcern==='oiliness'?'oiliness':context.mainConcern==='uneven_tone'?'tone':null;
- return {version:VERSION,grade:'C',band,bands,tendency,match,supportMatches,
+ return {version:VERSION,grade:'C',evidenceType:'ingredient_inference',band,bands,tendency,match,supportMatches,informationalMatches,
   skinPattern:pattern.kind,skinPatternBasis:pattern.basis,composition,disclosedAmounts,
   unclassifiedLabelCount:[...originals.keys()].filter(x=>!recognized.has(x)).length,
   primaryGoalMatched:primaryGoal!==null&&supportMatches.some(x=>x.goal===primaryGoal),
-  actualCleansingPower:null,measuredTolerability:null,
+  actualCleansingPower:null,measuredTolerability:null,measuredEfficacy:null,
   basisIngredients:display([...groups.humectant,...groups.emollient,...groups.occlusive,...groups.barrierLipid].filter(x=>front.has(x))),
   measuredHydration:null,measuredTexture:null,clinicalEfficacyValidated:false,approvalEffect:'none'};
 }
