@@ -626,7 +626,7 @@ def source_discovery_plan(rows,photos,policy,cached_ids,expansion,directory):
             for g in buckets.values()]
     return sorted(groups,key=lambda g:(-g['count'],g['brand'],g['host']))
 
-def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,limit=60):
+def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,limit=60,recovery_ids=None):
     """Prepare actionable, bounded research tasks, not collection permissions.
     Includes missing rows without an official URL; reuses exact catalog hints
     and previous per-ID reference records without approving cross-ID images.
@@ -696,18 +696,20 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
                 if key and url and allowed(url,{host(url)}) and explicit_sku(url):
                     refs.setdefault(key,set()).add(url)
             except (ValueError,TypeError): pass
-    work=[]; counts=Counter()
+    work=[]; counts=Counter(); recovery_ids=set(recovery_ids or ())
     for p in rows:
         pid=str(p['id'])
-        if p.get('image') or photos.get(pid) or pid in cached_ids or collection_source(p,policy): continue
-        known=prior.get(pid,set())
+        recovery=pid in recovery_ids
+        if not recovery and (p.get('image') or photos.get(pid) or pid in cached_ids or collection_source(p,policy)): continue
+        known=set(prior.get(pid,set()))
+        if recovery and collection_source(p,policy): known.add(collection_source(p,policy))
         cfg=policy.get(p.get('brand')) or {}
         offer=photo_offer_product(p)
         hints=[]
         if offer is not None:
             hints=sorted(refs.get(exact_key(offer),set())-known)
         if offer is None: action='clarify_product_offer_before_photo'
-        elif cfg.get('collectionAccessDenied') or known: action='find_independent_alternative_source'
+        elif recovery or cfg.get('collectionAccessDenied') or known: action='find_independent_alternative_source'
         elif hints: action='review_exact_catalog_reference'
         elif not p.get('brand'): action='identify_brand_and_product'
         else: action='find_exact_product_source'
@@ -716,13 +718,23 @@ def source_research_queue(rows,photos,policy,cached_ids,expansion,ledger_doc,lim
                      'category':p.get('category'),'listingUrl':p.get('listingUrl'),'officialUrl':p.get('officialUrl'),
                      'referenceCandidates':hints,'previousReferenceUrls':sorted(known),'action':action,
                      'query':' '.join(dict.fromkeys(str(v) for v in (p.get('brand'),VOL.sub('',p.get('name') or '').strip()) if v)),
-                     'collectionAuthorized':False,'publicationAllowed':False})
+                     'collectionAuthorized':False,'publicationAllowed':False,'recoveryResearch':recovery})
     # Four core categories remain equal; alternate references remain in the
     # queue, but fresh exact hints and previously unreviewed products come first.
     work.sort(key=lambda p:(product_priority(p),p['action']=='clarify_product_offer_before_photo',
                            bool(p['previousReferenceUrls']),not bool(p['referenceCandidates']),
                            not bool(p['brand']),p['brand'] or '',p['id']))
-    return {'total':len(work),'actionCounts':dict(counts),'rows':work[:max(0,limit)]}
+    # Reserve a bounded share for alternate routes without starving unregistered products.
+    # Core categories remain ahead of sunscreen even across both research lanes.
+    chosen=[]
+    for category_priority in (0,1):
+        group=[p for p in work if product_priority(p)==category_priority]
+        fresh=[p for p in group if not p['recoveryResearch']]
+        recover=[p for p in group if p['recoveryResearch']]
+        while (fresh or recover) and len(chosen)<max(0,limit):
+            if recover: chosen.append(recover.pop(0))
+            if fresh and len(chosen)<max(0,limit): chosen.append(fresh.pop(0))
+    return {'total':len(work),'actionCounts':dict(counts),'recoveryResearchCount':sum(p['recoveryResearch'] for p in work),'rows':chosen}
 
 def allowed_image(url,cfg):
     hosts=set(cfg.get('page_hosts',[]))|set(cfg.get('image_hosts',[]))
@@ -987,7 +999,6 @@ def run_locked(args):
 
     gaps=source_gap_report(rows,photos,policy,cached_ids)
     discovery_plan=source_discovery_plan(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),read(repo/'data/official-brand-candidates.json',[]))
-    research_queue=source_research_queue(rows,photos,policy,cached_ids,read(repo/'src/data/routineLookupExpansion.json',{}),[ledger_doc,search_research],limit=args.limit)
     effective_rows=rows
     if not args.seed: rows=[p for p in rows if collection_source(p,policy)]
     # Resume only matching product identities; never reuse stale SKU evidence.
@@ -1065,6 +1076,18 @@ def run_locked(args):
     from stage_thumbnail_batch import stage
     approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
     _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled)
+    recovery_ids={r['id'] for r in publication['reviewQueue'] if r['lane'] in ('permitted_source_alternative','alternate_photo')}
+    # For terminal holds, research another exact source rather than reopening a denied route.
+    for p in effective_rows:
+        key=str(p['id']); previous=state.get(key,{})
+        if (previous.get('status')=='hold' and not previous.get('auditOnly') and
+            previous.get('identity')==checkpoint_identity(p) and
+            not previous.get('takedownRequested') and not previous.get('reuseProhibited') and
+            (needs_repair(p) or not (p.get('image') or photos.get(key) or key in cached_ids))):
+            recovery_ids.add(key)
+    research_queue=source_research_queue(effective_rows,photos,policy,cached_ids,
+        read(repo/'src/data/routineLookupExpansion.json',{}),[ledger_doc,search_research,state],
+        limit=args.limit,recovery_ids=recovery_ids)
     publication_summary={'readyCount':publication['readyCount'],'candidateCount':publication['candidateCount'],'unreviewedCandidates':publication['unreviewedCandidates'],'reviewQueueCount':len(publication['reviewQueue']),'taskCounts':dict(Counter(task for row in publication['reviewQueue'] for task in row['tasks'])),'triage':publication['reviewTriage'],'sourceRightsCounts':publication['sourceRightsCounts'],'publicationPerformed':False}
     atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceResearchQueue':research_queue,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'reusedReviewedSearchSourceIds':reused_search_ids,'reusedReviewedSearchSourceCount':len(reused_search_ids),'reviewedAlternativeReadyBeforeRun':len(alternate_rows),'reviewedAlternativeAttempts':alternative_count,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and photo_offer_product(p) is None for p in (read(Path(args.effective)) if args.effective else [])),'catalogOfferReviewRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) and photo_offer_product(p) is not None for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
