@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:42:08Z",
+  "updatedAt": "2026-12-27T22:44:44Z",
   "baseCommit": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
   "queue": [
     {
@@ -2380,14 +2380,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "온그리디언츠",
+  "nextBrandKey": "엑쎄라피",
   "counts": {
     "queue": 475,
     "brandsChecked": 475,
     "brandsFullyCovered": 35,
-    "newCandidates": 810,
-    "pendingPublication": 431,
-    "pendingPublicationCountBasis": "오휘 8개 main 병합·인계, 새 온그리디언츠 5개 후보만 확인. 누적 대기 재계산 미실시."
+    "newCandidates": 815,
+    "pendingPublication": 436,
+    "pendingPublicationCountBasis": "직전 431 + 신규 공식 확인 엑쎄라피 5. PR 미병합 온그리디언츠 5는 기존 포함."
   },
   "brands": {
     "스콧해미쉬": {
@@ -98799,6 +98799,172 @@
         "stock": "SKU 351 공식 품절 표시, 단종 미확인",
         "remaining": "독립 판매처·공개 사이트맵 종결 미확인"
       }
+    },
+    "엑쎄라피": {
+      "key": "엑쎄라피",
+      "brand": "엑쎄라피",
+      "aliases": [
+        "EXERAPY"
+      ],
+      "status": "new_brand_verified_source_pending_registration",
+      "checkedAt": "2026-12-27T22:44:44Z",
+      "existingLookupIds": [],
+      "categories": {
+        "cleanser": {
+          "status": "official_all_list_last_page_checked",
+          "observed": "등록 범위 공식 전체 목록 14개 중 세안제 없음."
+        },
+        "toner": {
+          "status": "official_all_list_last_page_checked",
+          "observed": "공식 목록 토너 없음."
+        },
+        "serum": {
+          "status": "official_all_list_last_page_checked",
+          "observed": "정규 모공 세럼 1개, 회원전용 동일 본품 중복 제외."
+        },
+        "moisturizer": {
+          "status": "official_all_list_last_page_checked",
+          "observed": "공식 정규 크림 4개(리커버리 밤은 공식 설명상 보습크림, 클렌징 밤 아님)."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://exerapy.co.kr/product/list.html?cate_no=60&page=1",
+          "scope": "국내 공식 전제품",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 14,
+          "status": "last_page_checked"
+        },
+        {
+          "url": "https://exerapy.co.kr/product/list.html?cate_no=76",
+          "scope": "공식 스킨케어",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": 1,
+          "listed": 5,
+          "status": "last_page_checked_older_index_than_all",
+          "notes": "스킨케어 색인 시점 오래됨; 최신 전체 목록 TXA 단품 직접 확인."
+        },
+        {
+          "url": "https://www.glowpick.com/products/192797/details",
+          "scope": "제품 식별 단서(공식 SKU81)",
+          "status": "identification_only"
+        },
+        {
+          "url": "https://www.glowpick.com/brands/15617?monthTerm=24&skinType=11",
+          "scope": "브랜드·품목 식별 교차참고",
+          "status": "identification_only"
+        }
+      ],
+      "candidates": [
+        {
+          "id": "listed:d7be129bde290898ec0a5da4",
+          "name": "엑쎄라피 TXA NIACIN 6+3% 이레이저 크림",
+          "brand": "엑쎄라피",
+          "brandAlias": "EXERAPY",
+          "category": "moisturizer",
+          "sourceProductId": "81",
+          "listingUrl": "https://exerapy.co.kr/product/txa-niacin-63-%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80-%ED%81%AC%EB%A6%BC/81/category/1/display/2/",
+          "sourceUrl": "https://exerapy.co.kr/product/txa-niacin-63-%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A0%80-%ED%81%AC%EB%A6%BC/81/category/1/display/2/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T22:44:44Z",
+          "discontinuedStatus": "not_indicated",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "registration": "source_confirmed_pending_brand_search_pr",
+          "photoStatus": "pending_search_main_merge",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "volumeVerification": "official textual size unconfirmed; Glowpick only identity clue, not adopted"
+        },
+        {
+          "id": "listed:3b6de0afe5a6125ac66943cd",
+          "name": "엑쎄라피 바쿠치올 3% 퍼밍 크림",
+          "brand": "엑쎄라피",
+          "brandAlias": "EXERAPY",
+          "category": "moisturizer",
+          "sourceProductId": "35",
+          "listingUrl": "https://exerapy.co.kr/product/%EB%B0%94%EC%BF%A0%EC%B9%98%EC%98%AC-3-%ED%8D%BC%EB%B0%8D-%ED%81%AC%EB%A6%BC/35/category/60/display/1/",
+          "sourceUrl": "https://exerapy.co.kr/product/%EB%B0%94%EC%BF%A0%EC%B9%98%EC%98%AC-3-%ED%8D%BC%EB%B0%8D-%ED%81%AC%EB%A6%BC/35/category/60/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T22:44:44Z",
+          "discontinuedStatus": "not_indicated",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "registration": "source_confirmed_pending_brand_search_pr",
+          "photoStatus": "pending_search_main_merge",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "volumeVerification": "official textual size unconfirmed; Glowpick only identity clue, not adopted"
+        },
+        {
+          "id": "listed:55890400995c716a586b4e79",
+          "name": "엑쎄라피 판테놀 20% 리커버리 밤",
+          "brand": "엑쎄라피",
+          "brandAlias": "EXERAPY",
+          "category": "moisturizer",
+          "sourceProductId": "17",
+          "listingUrl": "https://exerapy.co.kr/product/%ED%8C%90%ED%85%8C%EB%86%80-20-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EB%B0%A4/17/category/60/display/1/",
+          "sourceUrl": "https://exerapy.co.kr/product/%ED%8C%90%ED%85%8C%EB%86%80-20-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EB%B0%A4/17/category/60/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T22:44:44Z",
+          "discontinuedStatus": "not_indicated",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "registration": "source_confirmed_pending_brand_search_pr",
+          "photoStatus": "pending_search_main_merge",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "volumeVerification": "official textual size unconfirmed; Glowpick only identity clue, not adopted"
+        },
+        {
+          "id": "listed:9a90ab8ff46b54d20518092b",
+          "name": "엑쎄라피 PDRN 5.5% 액티브 크림",
+          "brand": "엑쎄라피",
+          "brandAlias": "EXERAPY",
+          "category": "moisturizer",
+          "sourceProductId": "66",
+          "listingUrl": "https://exerapy.co.kr/product/pdrn-55-%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%AC%EB%A6%BC/66/category/60/display/1/",
+          "sourceUrl": "https://exerapy.co.kr/product/pdrn-55-%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%AC%EB%A6%BC/66/category/60/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T22:44:44Z",
+          "discontinuedStatus": "not_indicated",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "registration": "source_confirmed_pending_brand_search_pr",
+          "photoStatus": "pending_search_main_merge",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "volumeVerification": "official textual size unconfirmed; Glowpick only identity clue, not adopted"
+        },
+        {
+          "id": "listed:349ad6bb57a06ebbe460d2e4",
+          "name": "엑쎄라피 24K 금톡스 모공 세럼",
+          "brand": "엑쎄라피",
+          "brandAlias": "EXERAPY",
+          "category": "serum",
+          "sourceProductId": "15",
+          "listingUrl": "https://exerapy.co.kr/product/%EC%97%91%EC%8E%84%EB%9D%BC%ED%94%BC-24k-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%8D%A8%ED%81%98%EB%9F%AC-%EC%84%B8%EB%9F%BC/15/",
+          "sourceUrl": "https://exerapy.co.kr/product/%EC%97%91%EC%8E%84%EB%9D%BC%ED%94%BC-24k-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%8D%A8%ED%81%98%EB%9F%AC-%EC%84%B8%EB%9F%BC/15/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T22:44:44Z",
+          "discontinuedStatus": "not_indicated",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "registration": "source_confirmed_pending_brand_search_pr",
+          "photoStatus": "pending_search_main_merge",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "volumeVerification": "official textual size unconfirmed; Glowpick only identity clue, not adopted"
+        }
+      ],
+      "exclusions": [
+        "기기·카트리지·마스크·세트·회원전용 중복 제외. 공식 목록 14개는 검색 누락 규모 아님."
+      ],
+      "unconfirmed": [
+        "용량은 공식 텍스트 미확인, 공개 교차 플랫폼에서 보인 양을 공식 확정값으로 쓰지 않음.",
+        "SKU15 페이지 구 URL 콜라겐 써큘러 세럼, 현행 공식 본문 및 전체 목록 24K 금톡스 모공 세럼. 단일 동일 SKU로 저장하고 별도 처방/리뉴얼 검수 요청."
+      ],
+      "nextAction": "다음 검색 PR에서 현재 main/열린 PR 대조 후 독립 확인 5건 검색 전용 등록. 검색 승인 후 사진·전성분 ID/URL 인계."
     }
   },
   "publication": {
@@ -105729,9 +105895,10 @@
     "checkedAt": "2026-12-27T22:42:08Z",
     "latestObservedMain": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
     "checkedBrands": [
-      "온그리디언츠"
+      "온그리디언츠",
+      "엑쎄라피"
     ],
-    "newCandidates": 0,
+    "newCandidates": 5,
     "reusedConfirmedCandidates": 5,
     "holdRechecked": 2,
     "mainSearchRegistered": 0,
@@ -105756,7 +105923,24 @@
       "formulaHandoffAdded": 0,
       "pendingMainMerge": 5
     },
-    "nextBrandKey": "온그리디언츠"
+    "nextBrandKey": "엑쎄라피",
+    "newBrandDiscoveries": 1,
+    "discoverySourceCounts": {
+      "Glowpick": {
+        "newBrandCandidates": 1,
+        "officialProductsConfirmed": 5,
+        "existingIdentitiesExcluded": 3
+      },
+      "Hwahae": {
+        "newExerapyIdentityConfirmed": 0
+      },
+      "OliveYoung": {
+        "newExerapyIdentityConfirmed": 0
+      },
+      "official": {
+        "uniqueProductCandidates": 5
+      }
+    }
   },
   "formulaReviewHandoffs": [
     {
