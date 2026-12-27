@@ -2,7 +2,7 @@ import {readFileSync,writeFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {approvalRegistryBlockers} from './approvalQueue.mjs';
 import {registryPaths,changedRegistryRows,changedIdentityRows,isolateApprovalCandidates} from './approvalIsolation.mjs';
-const [listPath,target,proposalPath]=process.argv.slice(2);
+const [listPath,target,proposalPath,stagePath]=process.argv.slice(2);
 const read=path=>JSON.parse(readFileSync(path,'utf8'));
 const prs=read(listPath);
 if(!target){
@@ -37,9 +37,20 @@ if(!target){
   }
   return changed.map(({side,row})=>({row,formula:(side==='before'?beforeFormula:afterFormula)[row.lookupId]}));
  };
- const result=isolateApprovalCandidates(prs,{target,added:proposal.added,formulas,readOpposite});
+ const result=isolateApprovalCandidates(prs,{target,added:proposal.added,formulas,readOpposite,stageWhenBlocked:Boolean(stagePath)});
  if(result.excluded.length)console.error('Isolated overlapping candidate IDs: '+JSON.stringify(result.excluded));
- if(result.blockers.length)console.log(result.blockers.join(','));
+ if(result.blockers.length){
+  if(stagePath&&result.staged?.length){
+   const baseSha=process.env.GITHUB_SHA;
+   if(!/^[0-9a-f]{40}$/u.test(baseSha??''))throw Error('Missing exact review snapshot SHA');
+   // Staged records are proposal-only, never a substitute for individual review,
+   // the current planner, or the single shared-ledger integration gate.
+   if(result.staged.some(row=>!(/^[0-9a-f]{64}$/u.test(row.formulaHash??''))))throw Error('Missing proposal formula fingerprint');
+   writeFileSync(stagePath,JSON.stringify({kind:'independent_approval_review_only',baseSha,target,approvalEffect:'none',blockedBy:result.blockers,excluded:result.excluded,added:result.staged},null,2)+'\n',{flag:'wx'});
+   console.error('Staged non-overlapping review candidates without registry writes: '+result.staged.length);
+  }
+  console.log(result.blockers.join(','));
+ }
  else if(!result.eligible.length)console.log('all-candidates-overlap');
  else if(result.eligible.length!==proposal.added.length){
   writeFileSync(proposalPath,JSON.stringify({...proposal,added:result.eligible,[field]:build(result.eligible)},null,2)+'\n');
