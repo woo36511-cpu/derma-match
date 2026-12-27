@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T10:57:30Z",
+  "updatedAt": "2026-12-27T11:49:53Z",
   "catalogCommit": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
   "previousVerifiedFormulaRecords": 620,
-  "lastCheckedLookupId": "listed:b1ed8b894602d6dee328ad1e",
+  "lastCheckedLookupId": "listed:fc97f82f7e0b1b7d737338d6",
   "nextLookupIds": [
-    "listed:fc97f82f7e0b1b7d737338d6",
     "listed:9257781109ded7f7ddde622f",
     "listed:7d90c0d050d4f0189f483334",
     "listed:4f95c1f1fafd25bb10ea3caa",
-    "listed:b8d83fff6bd56f3d28d6d603"
+    "listed:b8d83fff6bd56f3d28d6d603",
+    "listed:3701bf3fc4043a7c059807a7"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -31730,6 +31730,13 @@
         "sourceUrl": "https://www.anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=117",
         "observation": "공식몰에 당느립나무뿌리추출물 표기가 남아 있음.",
         "nextAction": "책임판매업자 정정 고시 또는 동일 국내 본품의 후면 라벨 확인."
+      },
+      "latestOfficialTermRecheck": {
+        "id": "listed:55e8b3b279679f46efbb9d05",
+        "sourceUrl": "https://www.anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=117",
+        "observation": "30mL 공식몰에서 당느립나무뿌리추출물 표기 유지. 제조사 정정 또는 현행 국내 포장 근거가 없어 기존 보류 유지.",
+        "observedAt": "2026-12-27T11:49:53Z",
+        "status": "same_open_spelling_issue"
       }
     },
     {
@@ -31853,6 +31860,13 @@
         "sourceUrl": "https://anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=377",
         "observation": "공식몰에 에틸엑실글리세린 표기가 남아 있음.",
         "nextAction": "책임판매업자 정정 고시 또는 동일 국내 본품의 후면 라벨 확인."
+      },
+      "latestOfficialTermRecheck": {
+        "id": "listed:3174070f424efd63040c1b09",
+        "sourceUrl": "https://m.anua.kr/product/%EB%A0%88%ED%8B%B0%EB%86%80-3-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%82%98%EC%9D%B4%ED%8A%B8-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC/377/",
+        "observation": "50g 공식몰 에틸엑실글리세린 표기 유지. 제3자 에틸헥실글리세린 표는 공식 정정이나 같은 국내 포장에 해당하지 않아 기존 보류 유지.",
+        "observedAt": "2026-12-27T11:49:53Z",
+        "status": "same_open_spelling_issue"
       }
     },
     {
@@ -65282,8 +65296,8 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1326,
-      "prHead": "45aa18a7de579e2d0b990193237ac319d2c07aab",
-      "nextAction": "최신 전체 CI·읽기 전용 게시 재현 및 전체 기존 활성 처방 보존 확인 후 병합."
+      "prHead": "fe6b7ecac777731af8d4ca637c3a7fc9595a3cd6",
+      "nextAction": "수정 head 전체 CI 및 읽기 전용 게시 재현에서 기존 활성 처방 보존 확인 후 병합."
     },
     {
       "id": "listed:b1ed8b894602d6dee328ad1e",
@@ -65410,52 +65424,231 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1326,
-      "prHead": "45aa18a7de579e2d0b990193237ac319d2c07aab",
-      "nextAction": "최신 전체 CI·읽기 전용 게시 재현 및 전체 기존 활성 처방 보존 확인 후 병합."
+      "prHead": "fe6b7ecac777731af8d4ca637c3a7fc9595a3cd6",
+      "nextAction": "수정 head 전체 CI 및 읽기 전용 게시 재현에서 기존 활성 처방 보존 확인 후 병합."
+    },
+    {
+      "id": "listed:fc97f82f7e0b1b7d737338d6",
+      "name": "휘게 소프트리셋 그린 클렌징 폼",
+      "brand": "휘게",
+      "brandAlias": "HYGGEE",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceProductId": "184",
+      "listingUrl": "https://hyggee.com/product/%EC%86%8C%ED%94%84%ED%8A%B8%EB%A6%AC%EC%85%8B-%EA%B7%B8%EB%A6%B0-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/184/category/115/display/1/",
+      "listingOnly": true,
+      "formulaVerified": true,
+      "checkedAt": "2026-12-27T11:46:57Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "포타슘스테아레이트",
+        "포타슘미리스테이트",
+        "포타슘라우레이트",
+        "미리스틱애씨드",
+        "스테아릭애씨드",
+        "2,3-부탄다이올",
+        "인도멀구슬나무잎추출물",
+        "인도멀구슬나무꽃추출물",
+        "아이비고드열매추출물",
+        "호박가루",
+        "가지열매추출물",
+        "울금뿌리추출물",
+        "홀리바질잎추출물",
+        "참산호말추출물",
+        "드럼스틱씨오일",
+        "사과추출물",
+        "티트리추출물",
+        "매실추출물",
+        "티트리잎수",
+        "파파야열매추출물",
+        "티트리잎추출물",
+        "아스퍼질러스발효물",
+        "밀추출물",
+        "파스향나무잎추출물",
+        "라우릭애씨드",
+        "팔미틱애씨드",
+        "에톡시다이글라이콜",
+        "글리세릴스테아레이트",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "다이프로필렌글라이콜",
+        "글리세레스-26",
+        "프로판다이올",
+        "소듐파이테이트",
+        "아라키딕애씨드",
+        "올레익애씨드",
+        "부틸렌글라이콜",
+        "4-터피네올",
+        "말토덱스트린",
+        "1,2-헥산다이올",
+        "메틸프로판다이올",
+        "펜틸렌글라이콜",
+        "에틸헥실글리세린",
+        "옥탄다이올",
+        "리파아제",
+        "프로테아제"
+      ],
+      "sourceUrl": "https://hyggee.com/product/%EC%86%8C%ED%94%84%ED%8A%B8%EB%A6%AC%EC%85%8B-%EA%B7%B8%EB%A6%B0-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/184/category/115/display/1/",
+      "evidenceUrl": "https://www.hyggee.com/detail/kr_softreset/foam_p00000hc/007.jpg",
+      "ingredientHash": "2e01bfd65654d44f77c7d3b49fa23f26464d0a2ab5a6abfb48581bb8a329230a",
+      "formulaHash": "34cedfa62b593928d777d6ad8e7e9b53a006c4ec993673fecf334d67b71c9ec0",
+      "status": "verified_domestic_formula_ledger_pending_connection",
+      "ingredientCount": 47,
+      "market": "KR",
+      "domesticVersion": "공식몰 국내 SKU 184 소프트리셋 그린 클렌징 폼 150ml 상세에 직접 연결된 필수표기사항. 국내 제조 및 성분 47개 배열 원문 확인. 적용 로트·고시 개정일·정량은 공개되지 않음.",
+      "reason": "공식몰 국내 SKU 184 소프트리셋 그린 클렌징 폼 150ml 상세에 직접 연결된 필수표기사항. 국내 제조 및 성분 47개 배열 원문 확인. 적용 로트·고시 개정일·정량은 공개되지 않음.",
+      "hydrationSignal": false,
+      "publication": "ledger_only_pending_connection",
+      "nextAction": "같은 휘게 검색 회귀 파일을 수정 중인 #1326의 CI/보존 결과 확인 후 기존 연결 절차에 이어 반영. 추천 담당은 향후 활성 상태와 처방 해시를 확인.",
+      "observedDisclosure": {
+        "market": "KR",
+        "sourceUrl": "https://hyggee.com/product/%EC%86%8C%ED%94%84%ED%8A%B8%EB%A6%AC%EC%85%8B-%EA%B7%B8%EB%A6%B0-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/184/category/115/display/1/",
+        "evidenceUrl": "https://www.hyggee.com/detail/kr_softreset/foam_p00000hc/007.jpg",
+        "primaryVolume": "150ml",
+        "configuration": "국내 단품",
+        "ingredients": [
+          "정제수",
+          "글리세린",
+          "포타슘스테아레이트",
+          "포타슘미리스테이트",
+          "포타슘라우레이트",
+          "미리스틱애씨드",
+          "스테아릭애씨드",
+          "2,3-부탄다이올",
+          "인도멀구슬나무잎추출물",
+          "인도멀구슬나무꽃추출물",
+          "아이비고드열매추출물",
+          "호박가루",
+          "가지열매추출물",
+          "울금뿌리추출물",
+          "홀리바질잎추출물",
+          "참산호말추출물",
+          "드럼스틱씨오일",
+          "사과추출물",
+          "티트리추출물",
+          "매실추출물",
+          "티트리잎수",
+          "파파야열매추출물",
+          "티트리잎추출물",
+          "아스퍼질러스발효물",
+          "밀추출물",
+          "파스향나무잎추출물",
+          "라우릭애씨드",
+          "팔미틱애씨드",
+          "에톡시다이글라이콜",
+          "글리세릴스테아레이트",
+          "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+          "다이프로필렌글라이콜",
+          "글리세레스-26",
+          "프로판다이올",
+          "소듐파이테이트",
+          "아라키딕애씨드",
+          "올레익애씨드",
+          "부틸렌글라이콜",
+          "4-터피네올",
+          "말토덱스트린",
+          "1,2-헥산다이올",
+          "메틸프로판다이올",
+          "펜틸렌글라이콜",
+          "에틸헥실글리세린",
+          "옥탄다이올",
+          "리파아제",
+          "프로테아제"
+        ],
+        "rawIngredientDisclosure": "정제수, 글리세린, 포타슘스테아레이트, 포타슘미리스테이트, 포타슘라우레이트, 미리스틱애씨드, 스테아릭애씨드, 2,3-부탄다이올, 인도멀구슬나무잎추출물, 인도멀구슬나무꽃추출물, 아이비고드열매추출물, 호박가루, 가지열매추출물, 울금뿌리추출물, 홀리바질잎추출물, 참산호말추출물, 드럼스틱씨오일, 사과추출물, 티트리추출물, 매실추출물, 티트리잎수, 파파야열매추출물, 티트리잎추출물, 아스퍼질러스발효물, 밀추출물, 파스향나무잎추출물, 라우릭애씨드, 팔미틱애씨드, 에톡시다이글라이콜, 글리세릴스테아레이트, 아크릴레이트/C10-30알킬아크릴레이트크로스폴리머, 다이프로필렌글라이콜, 글리세레스-26, 프로판다이올, 소듐파이테이트, 아라키딕애씨드, 올레익애씨드, 부틸렌글라이콜, 4-터피네올, 말토덱스트린, 1,2-헥산다이올, 메틸프로판다이올, 펜틸렌글라이콜, 에틸헥실글리세린, 옥탄다이올, 리파아제, 프로테아제",
+        "ingredientCount": 47,
+        "ingredientHash": "2e01bfd65654d44f77c7d3b49fa23f26464d0a2ab5a6abfb48581bb8a329230a",
+        "primaryIdentityHash": "34cedfa62b593928d777d6ad8e7e9b53a006c4ec993673fecf334d67b71c9ec0",
+        "effectiveDate": "미확인",
+        "primaryDisclosureVerified": true,
+        "disclosureKind": "official_domestic_legal_disclosure_image",
+        "activeAmountsPublished": false
+      }
     }
   ],
   "counts": {
     "searchEligible": 8790,
     "verifiedInMain": 626,
     "pendingInMain": 8164,
-    "verifiedLedgerOnly": 41,
+    "verifiedLedgerOnly": 42,
     "countBasis": "전체 검색·활성·대기는 catalogCountCommit의 기존 실측 유지; 이번 검증은 listedCatalogSnapshot/lastBatch 기준."
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-27T10:57:30Z",
+    "checkedAt": "2026-12-27T11:49:53Z",
     "catalogCommit": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
     "lookupIds": [
-      "listed:2b8ef98356c466e6ceb17f70",
-      "listed:b1ed8b894602d6dee328ad1e"
+      "listed:fc97f82f7e0b1b7d737338d6",
+      "listed:55e8b3b279679f46efbb9d05",
+      "listed:3174070f424efd63040c1b09"
     ],
     "newlyVerifiedSourceIds": [
-      "listed:2b8ef98356c466e6ceb17f70",
-      "listed:b1ed8b894602d6dee328ad1e"
+      "listed:fc97f82f7e0b1b7d737338d6"
     ],
     "newHolds": [],
-    "reusedExactPriorSourceIds": [],
+    "existingHoldsConfirmed": [
+      "listed:55e8b3b279679f46efbb9d05",
+      "listed:3174070f424efd63040c1b09"
+    ],
+    "connectedInMainIds": [],
     "newlyMergedFormulaIds": [],
     "mergedPrs": [],
-    "mainVerifiedRecordCount": 620,
-    "remainingDirectListedPending": 4594,
+    "reusedExactPriorSourceIds": [
+      "lookup:zeroid:325"
+    ],
     "remainingWithoutDirectOrCanonicalListedFormula": 4584,
-    "newBrandHandoffs": 9,
+    "remainingDirectListedPending": 4594,
+    "mainVerifiedRecordCount": 620,
     "pendingBrandFormulaHandoffs": 445,
-    "sourceProofRecovery": {
-      "pr": 1324,
-      "head": "0e9d4ffd41a8222670c81f2402ed3ade4ff43044",
-      "comparisonPriorRunId": 52078302285,
-      "runId": 52090400137,
-      "ciRunId": 52090400185,
-      "priorReviewOnly": 301,
-      "currentReviewOnly": 282,
-      "exactPriorProofsReused": 19,
-      "actualMainRecordModifications": 0,
-      "mergeStatus": "held_remaining_preservation"
+    "newBrandHandoffs": 0,
+    "artifacts": [
+      {
+        "runId": 52094242376,
+        "head": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+        "ids": [
+          17970566255,
+          17970227348
+        ]
+      },
+      {
+        "runId": 52065958052,
+        "ids": [
+          17958159140
+        ]
+      },
+      {
+        "runId": 52098080329,
+        "head": "45aa18a7de579e2d0b990193237ac319d2c07aab",
+        "ids": [
+          17973880350
+        ]
+      }
+    ],
+    "regressionRepair": {
+      "head": "45aa18a7de579e2d0b990193237ac319d2c07aab",
+      "ciRunId": 52098080370,
+      "ciJobId": 161092333941,
+      "replayRunId": 52098080329,
+      "replayJobId": 161092333154,
+      "artifactId": 17973880350,
+      "reason": "이전 검색 회귀 테스트가 신규 검수된 두 상품의 공식 전성분까지 null로 기대. 검수 대기 상품의 null 검사는 유지했고 두 대상의 정확한 고시 연결은 별도 테스트로 검증.",
+      "before": 622,
+      "after": 327,
+      "count": 301,
+      "samePrior": true,
+      "added": [],
+      "missingMain": [],
+      "missingNewTargets": [],
+      "comparedWithPr": 1320,
+      "comparedWithRunId": 52089504326
     },
-    "productionDeploymentRequested": false,
-    "notes": "휘게 2개 직접 전체 고시 확인, 실제 검색/루틴/추천 미편입 대상 테스트 2/2 성공. 3개 직접 고시 미완료는 다음 커서. 1320/1322 동일 기존 301 보존 보류 확인. 1324 정확한 19개 복구를 별도 처리량으로 기록. 전체 검색 필터 실측은 이전 catalogCountCommit 유지."
+    "assessedPriorPreservationPr": {
+      "number": 1324,
+      "existingMainFormulaChanges": 0,
+      "status": "unchanged_partial_preservation_hold"
+    },
+    "notes": "제로이드 325 최신 main 17성분 및 순서가 기존 원장과 일치. #846/#676 merge SHA가 main 이력에 포함. #1325 미병합 검색 PR로 검수 제외. #1326의 영향 파일 중복으로 184 검수 결과는 원장에 먼저 보존했고 별도 PR 없음.",
+    "productionDeploymentRequested": false
   },
   "mergeCommit": "8936f75f1340c8c65130e437a53319d582bc1705",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -75301,7 +75494,7 @@
     },
     "latestFormulaPendingValidation": {
       "pr": 1326,
-      "head": "45aa18a7de579e2d0b990193237ac319d2c07aab",
+      "head": "fe6b7ecac777731af8d4ca637c3a7fc9595a3cd6",
       "base": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
       "lookupIds": [
         "listed:2b8ef98356c466e6ceb17f70",
@@ -75313,9 +75506,80 @@
       ],
       "status": "ci_pending_read_only_replay_required",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1326",
-      "localReactTestsPassed": 2,
+      "localReactTestsPassed": 31,
       "source": "휘게 공식 SKU 116 및 175의 직접 연결된 200ml 필수표기사항 이미지 전성분 전체",
-      "nextAction": "전체 CI 및 전체 보존 재현 통과 후 병합."
+      "nextAction": "수정 head 전체 CI 및 읽기 전용 게시 재현에서 기존 활성 처방 보존 확인 후 병합.",
+      "latestRemoteChecks": [
+        {
+          "id": 52103499832,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52103499853,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499812,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499848,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499831,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52103499801,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499845,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499819,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "ciRunId": 52103499831,
+      "replayRunId": 52103499832,
+      "mergeable": true,
+      "previousFailedValidation": {
+        "head": "45aa18a7de579e2d0b990193237ac319d2c07aab",
+        "ciRunId": 52098080370,
+        "ciJobId": 161092333941,
+        "replayRunId": 52098080329,
+        "replayJobId": 161092333154,
+        "artifactId": 17973880350,
+        "reason": "이전 검색 회귀 테스트가 신규 검수된 두 상품의 공식 전성분까지 null로 기대. 검수 대기 상품의 null 검사는 유지했고 두 대상의 정확한 고시 연결은 별도 테스트로 검증.",
+        "before": 622,
+        "after": 327,
+        "count": 301,
+        "samePrior": true,
+        "added": [],
+        "missingMain": [],
+        "missingNewTargets": [],
+        "comparedWithPr": 1320,
+        "comparedWithRunId": 52089504326
+      }
     },
     "latestReviewedProofRecovery": {
       "pr": 1324,
@@ -85728,7 +85992,7 @@
     },
     {
       "pr": 1326,
-      "head": "45aa18a7de579e2d0b990193237ac319d2c07aab",
+      "head": "fe6b7ecac777731af8d4ca637c3a7fc9595a3cd6",
       "base": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
       "lookupIds": [
         "listed:2b8ef98356c466e6ceb17f70",
@@ -85740,35 +86004,111 @@
       ],
       "status": "ci_pending_read_only_replay_required",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1326",
-      "localReactTestsPassed": 2,
+      "localReactTestsPassed": 31,
       "source": "휘게 공식 SKU 116 및 175의 직접 연결된 200ml 필수표기사항 이미지 전성분 전체",
-      "nextAction": "전체 CI 및 전체 보존 재현 통과 후 병합."
+      "nextAction": "수정 head 전체 CI 및 읽기 전용 게시 재현에서 기존 활성 처방 보존 확인 후 병합.",
+      "latestRemoteChecks": [
+        {
+          "id": 52103499832,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52103499853,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499812,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499848,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499831,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52103499801,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499845,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52103499819,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "ciRunId": 52103499831,
+      "replayRunId": 52103499832,
+      "mergeable": true,
+      "previousFailedValidation": {
+        "head": "45aa18a7de579e2d0b990193237ac319d2c07aab",
+        "ciRunId": 52098080370,
+        "ciJobId": 161092333941,
+        "replayRunId": 52098080329,
+        "replayJobId": 161092333154,
+        "artifactId": 17973880350,
+        "reason": "이전 검색 회귀 테스트가 신규 검수된 두 상품의 공식 전성분까지 null로 기대. 검수 대기 상품의 null 검사는 유지했고 두 대상의 정확한 고시 연결은 별도 테스트로 검증.",
+        "before": 622,
+        "after": 327,
+        "count": 301,
+        "samePrior": true,
+        "added": [],
+        "missingMain": [],
+        "missingNewTargets": [],
+        "comparedWithPr": 1320,
+        "comparedWithRunId": 52089504326
+      }
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:fc97f82f7e0b1b7d737338d6",
       "listed:9257781109ded7f7ddde622f",
       "listed:7d90c0d050d4f0189f483334",
       "listed:4f95c1f1fafd25bb10ea3caa",
-      "listed:b8d83fff6bd56f3d28d6d603"
+      "listed:b8d83fff6bd56f3d28d6d603",
+      "listed:3701bf3fc4043a7c059807a7"
     ],
-    "reason": "이전 커서 5개 중 116·175 공식 이미지 전체 검수. 나머지 앞 3개는 직접 이미지 판독 미완료로 다음 회차 우선, 이후 271 등 대기 순서.",
+    "reason": "휘게 184 직접 검수 완료 후 기존 순서 유지. 나머지는 전체 고시 또는 라벨 확인이 남아 있음.",
     "uncompleted": [
       {
-        "id": "listed:fc97f82f7e0b1b7d737338d6",
-        "reason": "공식 184 150ml 상세 웹 텍스트 고시 미확보. 이미지 고시 직접 대조 남음.",
-        "nextAction": "공식 상세 필수표기사항 마지막 이미지 확인."
-      },
-      {
         "id": "listed:9257781109ded7f7ddde622f",
-        "reason": "공식 기존 카테고리 포함 상세 경로에서 웹 텍스트 미확보, 색인된 개별 196 URL 확인할 예정.",
-        "nextAction": "공식 단품 250ml 상세의 직접 연결된 법정 고시 이미지 확인."
+        "reason": "공식 SKU 196 250ml 공개 상세 확인. 전체 고시 이미지 직접 판독 대기.",
+        "nextAction": "공식 상품에 연결된 고시 이미지에서 전체 처방 확인."
       },
       {
         "id": "listed:7d90c0d050d4f0189f483334",
-        "reason": "공식 기존 카테고리 포함 상세 경로에서 웹 텍스트 미확보, 색인된 개별 197 URL 확인할 예정.",
-        "nextAction": "공식 단품 50ml 상세의 직접 연결된 법정 고시 이미지 확인."
+        "reason": "공식 SKU 197 50ml 상세에 고삼추출물 45% 표기. 전체 고시 이미지 직접 판독 대기.",
+        "nextAction": "공식 고시 이미지에서 전체 배열과 45% 표기의 대상 대조."
+      },
+      {
+        "id": "listed:4f95c1f1fafd25bb10ea3caa",
+        "reason": "공식 SKU 271 50ml 상세 확인. 전체 고시 이미지 직접 판독 대기.",
+        "nextAction": "상세 필수 표기 원본 확인."
+      },
+      {
+        "id": "listed:b8d83fff6bd56f3d28d6d603",
+        "reason": "공식 검수 아티팩트가 원문 별도 확인 대상으로 분류.",
+        "nextAction": "공식 SKU 403 250ml 단품의 전체 고시 확인."
       }
     ]
   },
