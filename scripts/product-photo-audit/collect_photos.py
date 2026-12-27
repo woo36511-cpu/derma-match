@@ -938,6 +938,25 @@ def collection_attempt_scope(p, previous, policy):
         return 0,True,url
     return attempts,False,url
 
+def collection_skip_reason(p, previous, policy, has_existing=False, needs_repair=False, now=None):
+    """One exclusive reason per effective product, without granting access or approval."""
+    if previous.get('takedownRequested') or previous.get('reuseProhibited'):
+        return 'explicit_restriction'
+    if previous.get('status') == 'review_required':
+        return 'pending_candidate_review'
+    if has_existing and not needs_repair:
+        return 'existing_photo_preserved'
+    attempts, reopened, source = collection_attempt_scope(p, previous, policy)
+    if not source:
+        return 'source_not_registered'
+    if attempts >= 5:
+        return 'retry_budget_exhausted'
+    if previous.get('status') == 'hold' and not previous.get('auditOnly') and not reopened and not can_revisit(previous, policy):
+        return 'terminal_hold:' + str(previous.get('reason') or 'unknown')
+    if previous.get('nextRetry', 0) > (time.time() if now is None else now):
+        return 'retry_backoff'
+    return None
+
 def hold_recovery_plan(state):
     # Offline review queue: never an access bypass or automatic approval.
     groups={}
@@ -1012,18 +1031,31 @@ def run_locked(args):
     rank={id:i for i,id in enumerate(PR465)}
     rows.sort(key=lambda p:(bool(state.get(str(p['id']),{}).get('attempts',0)),rank.get(p['id'],len(rank)),str(p['id'])))
     if args.seed: rows=[p for p in rows if p['id'] in rank]
+    def normal_skip_reason(p):
+        key=str(p['id'])
+        previous=state.get(key,{})
+        has_existing=bool(key in cached_ids or photos.get(key) or p.get('image'))
+        return collection_skip_reason(p,previous,policy,has_existing,needs_repair(p))
     def eligible(p):
-        k=str(p['id']); prev=state.get(k,{})
-        if prev.get('status')=='review_required': return False
-        if not needs_repair(p) and (k in cached_ids or photos.get(k) or p.get('image')): return False
-        attempts,reopened,_=collection_attempt_scope(p,prev,policy)
-        if attempts>=5: return False
-        if prev.get('status')=='hold' and not prev.get('auditOnly') and not reopened and not can_revisit(prev,policy): return False
-        return prev.get('nextRetry',0)<=time.time()
+        return normal_skip_reason(p) is None
     approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
     alternate_policy,alternate_ids=reviewed_search_alternative_policy(effective_rows,policy,search_research,state,approvals) if not args.seed else (policy,[])
     alternate_rows=[p for p in effective_rows if str(p['id']) in alternate_ids and (needs_repair(p) or not (str(p['id']) in cached_ids or photos.get(str(p['id'])) or p.get('image')))]
     alternate_ids={str(p['id']) for p in alternate_rows}
+    # Account for every effective ID once; alternative eligibility is not publication.
+    selected_ids={str(p['id']) for p in rows}
+    queue_reasons=Counter()
+    for p in effective_rows:
+        key=str(p['id'])
+        if key in alternate_ids:
+            reason='eligible_alternative'
+        elif args.seed and key not in selected_ids:
+            reason='outside_seed'
+        else:
+            reason=normal_skip_reason(p) or 'eligible_normal'
+        queue_reasons[reason]+=1
+    if sum(queue_reasons.values())!=len(effective_rows):
+        raise ValueError('collection queue denominator mismatch')
     queue=[p for p in rows if str(p['id']) not in alternate_ids and eligible(p)]
     fresh=[p for p in queue if not state.get(str(p['id']),{}).get('attempts',0)]
     retries=[p for p in queue if state.get(str(p['id']),{}).get('attempts',0)]
@@ -1089,7 +1121,7 @@ def run_locked(args):
         read(repo/'src/data/routineLookupExpansion.json',{}),[ledger_doc,search_research,state],
         limit=args.limit,recovery_ids=recovery_ids)
     publication_summary={'readyCount':publication['readyCount'],'candidateCount':publication['candidateCount'],'unreviewedCandidates':publication['unreviewedCandidates'],'reviewQueueCount':len(publication['reviewQueue']),'taskCounts':dict(Counter(task for row in publication['reviewQueue'] for task in row['tasks'])),'triage':publication['reviewTriage'],'sourceRightsCounts':publication['sourceRightsCounts'],'publicationPerformed':False}
-    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceResearchQueue':research_queue,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'reusedReviewedSearchSourceIds':reused_search_ids,'reusedReviewedSearchSourceCount':len(reused_search_ids),'reviewedAlternativeReadyBeforeRun':len(alternate_rows),'reviewedAlternativeAttempts':alternative_count,'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and photo_offer_product(p) is None for p in (read(Path(args.effective)) if args.effective else [])),'catalogOfferReviewRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) and photo_offer_product(p) is not None for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
+    atomic(out/'report.json',{'publicationReview':publication_summary,'publicationReviewQueue':publication['reviewQueue'],'attempted':count,'firstAttempts':first_attempts,'reattempts':reattempts,'newOutcomes':dict(outcomes),'newCandidateSourceTypes':dict(source_outcomes),'cachedVerifiedIds':len(cached_ids),'collectionEligibleRows':len(rows),'sourceGapBrands':len(gaps),'sourceGapPriority':gaps,'holdRecoveryPlan':hold_recovery_plan(state),'sourceDiscoveryPlan':discovery_plan,'sourceResearchQueue':research_queue,'sourceDiscoveryPlanRows':sum(g['count'] for g in discovery_plan),'reusedReviewedCatalogSourceIds':reused_source_ids,'reusedReviewedCatalogSourceCount':len(reused_source_ids),'reusedReviewedSearchSourceIds':reused_search_ids,'reusedReviewedSearchSourceCount':len(reused_search_ids),'reviewedAlternativeReadyBeforeRun':len(alternate_rows),'reviewedAlternativeAttempts':alternative_count,'collectionQueueDenominator':len(effective_rows),'collectionQueueReasonCounts':dict(queue_reasons),'freshReadyBeforeRun':len(fresh),'retryReadyBeforeRun':len(retries),'excludedNonSingleListingRows':sum(not p.get('image') and not photos.get(str(p['id'])) and photo_offer_product(p) is None for p in (read(Path(args.effective)) if args.effective else [])),'catalogOfferReviewRows':sum(not p.get('image') and not photos.get(str(p['id'])) and explicit_non_single_offer(p.get('name')) and photo_offer_product(p) is not None for p in (read(Path(args.effective)) if args.effective else [])),'missingWithoutRegisteredSource':sum(not p.get('image') and not photos.get(str(p['id'])) and not collection_source(p,policy) for p in (read(Path(args.effective)) if args.effective else [])),'existingPhotoAuditCheckedThisRun':audited,'existingPhotoHealth':dict(Counter(v['photoHealth']['status'] for v in state.values() if v.get('photoHealth'))),'statuses':dict(Counter(v['status'] for v in state.values() if not v.get('auditOnly'))),'candidates':[v for v in state.values() if v['status']=='review_required']})
 
 def run(args):
     repo=Path(args.repo).resolve(); out=Path(args.out).resolve()

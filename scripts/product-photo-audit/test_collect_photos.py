@@ -870,3 +870,22 @@ class ReviewedCatalogSourceReuseTests(unittest.TestCase):
         for bad in ({**p,'name':p['name']+' 리뉴얼'},{**p,'listingUrl':'https://retailer.example/item/2'},{**p,'volume':'100ml'}):
             self.assertIsNone(collection_source(bad,policy))
         self.assertIsNone(collection_source(p,{p['brand']:{**cfg,'collectionAccessDenied':True}}))
+
+
+class CollectionQueueDiagnosticsTests(unittest.TestCase):
+    def test_exclusive_queue_reasons_preserve_existing_and_access_guards(self):
+        p={**P,'listingUrl':U}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        self.assertIsNone(collection_skip_reason(p,{},policy,now=100))
+        self.assertEqual(collection_skip_reason(p,{}, {},now=100),'source_not_registered')
+        self.assertEqual(collection_skip_reason(p,{},policy,True,False,100),'existing_photo_preserved')
+        self.assertIsNone(collection_skip_reason(p,{},policy,True,True,100))
+        self.assertEqual(collection_skip_reason(p,{'status':'review_required'},policy,now=100),'pending_candidate_review')
+        for flag in ('takedownRequested','reuseProhibited'):
+            self.assertEqual(collection_skip_reason(p,{flag:True},policy,now=100),'explicit_restriction')
+        denied={'status':'hold','reason':'http_403','attempts':1,'identity':checkpoint_identity(p),'attemptedSource':U}
+        self.assertEqual(collection_skip_reason(p,denied,policy,now=100),'terminal_hold:http_403')
+        self.assertEqual(collection_skip_reason(p,{**denied,'attempts':5},policy,now=100),'retry_budget_exhausted')
+        self.assertEqual(collection_skip_reason(p,{'status':'retry','attempts':1,'nextRetry':101},policy,now=100),'retry_backoff')
+        self.assertIsNone(collection_skip_reason(p,{'status':'retry','attempts':1,'nextRetry':100},policy,now=100))
+        self.assertIsNone(collection_skip_reason(p,{'status':'hold','auditOnly':True},policy,now=100))
