@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "lookupId": "listed:9222de996d32911c03b0a111",
+      "productName": "퓨어그램 라이스 모이스처 릴리프 클렌징 밀크",
+      "category": "cleanser",
+      "volume": "200ml",
+      "formulaHash": "a9e8a8d5288dbdd261fa8c34a9504f86802b2e37c68daae49aca295b7883d6e5",
+      "baseSha": "58ce0272ae75c334aa3a7766f2fb78527d2fc0ad",
+      "checkedAt": "2026-12-26",
+      "status": "supplemental_only_cleanser_mode_review",
+      "identity": {
+        "sourceUrl": "https://puregram.com/product/%ED%93%A8%EC%96%B4%EA%B7%B8%EB%9E%A8-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EB%A6%B4%EB%A6%AC%ED%94%84-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/76/category/70/display/1/",
+        "responsibleSeller": "(주)중원",
+        "manufacturer": "(주)웰메이드생활건강",
+        "note": "공식 SKU 76/200ml 및 기존 검수 원장의 동일 GS 상품 1134131895, 60개 기존 표시 배열 일치 확인. 기존 검수 레코드는 수정·재수집하지 않음. 공식몰 텍스트에 상세 사용법/시험 없음; 품절을 단종으로 간주하지 않음. 기존 CI 51892338652 plan job 160436443428의 ID/hash와 현행 레코드 완전 동일. 시험 시료 동일성 미확인."
+      },
+      "observations": [
+        {
+          "field": "useDirectionsDetail",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1134131895",
+          "sourceType": "retailer_product_detail",
+          "quote": "미온수로 부드럽게 유화시켜준 후 헹구어 줍니다.",
+          "note": "상세 설명은 펌핑, 약 1분 마사지 후 물로 유화·헹굼. 공식몰 텍스트로 별도 확인되지 않아 보조 관찰.",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "field": "cleansingStepClaim",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?ispre=Y&mseq=444059&prdid=1134131895&rank=6",
+          "sourceType": "retailer_product_detail",
+          "quote": "1차 세안",
+          "note": "동일 판매 상품의 세안 라인 안내에서 밀크를 1차, 폼을 2차로 구분. 단독 세안 가능 또는 이중 세안 필수라고 확정하지 않음. 제형 담당에 검토 인계.",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "field": "labelDirectionsConflict",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?ispre=Y&mseq=444059&prdid=1134131895&rank=4",
+          "sourceType": "retailer_disclosure",
+          "quote": "물과 함께 거품을 낸 후",
+          "note": "고시 문구는 물로 거품을 낸 후 롤링·헹굼으로 기재되어 상세 마사지/유화 방식과 불일치 가능. 현행 제조사 지침 확인 전 특정 세안 모드 승인 금지.",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "field": "patchTestMetadata",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1134131895",
+          "sourceType": "retailer_reported_trial_summary",
+          "note": "판매 페이지 기재: 프로브엠 피부임상연구센터, 2026-07-07~07-09, 만 20~60세 30명, 피부첩포 일차자극 평가. 판정 척도 표와 개별 완제품 시험 결과/시험 시료 처방은 별개. 정확한 시험 결과·시험 당시 처방·원보고서 미확인. 저자극 보장 아님.",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "field": "finishClaim",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1134131895",
+          "sourceType": "retailer_marketing_claim",
+          "note": "밀크 제형 및 세안 뒤 촉촉한 마무리를 홍보. 객관적 보습 측정이나 실제 당김 없음의 증거 아님.",
+          "checkedAt": "2026-12-26"
+        }
+      ],
+      "unresolved": [
+        "공식 제조사 현행 사용법과 고시 문구 정합성",
+        "1차/단독 사용 가능 범위",
+        "기존 베르가모트오일·클레리오일 주의 및 실제 내약성",
+        "시험 원보고서/현행 처방 동일성"
+      ],
+      "deduplication": "main 공유·대체 근거, 정식/기본관리 원장에 해당 ID 없음. exact ID 및 puregram PR/브랜치 검색; 기존 formula/search 브랜치는 전성분·검색 변경만 포함. 전체 역사 독립 배치 전수 감사 미완료. 제형/안전 정책 코드 변경은 담당자와 중복하지 않음.",
+      "approvalEffect": "none",
+      "strictEvidencePromotion": false
+    }
+  ]
+}
