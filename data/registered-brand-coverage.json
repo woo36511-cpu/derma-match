@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:43:39Z",
+  "updatedAt": "2026-12-27T13:46:47.516Z",
   "baseCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
   "queue": [
     {
@@ -72749,7 +72749,7 @@
         "SKU 421와 기존 더마알엑스 클렌저 120ml 리뉴얼 연결 검증 보류.",
         "300/600/1100 부스터샷 단품 및 세럼패드 추가 범위/정체성 확인 대기. 세트·리필은 신규 제외."
       ],
-      "nextAction": "PR #1329 최신 head 전체 CI 확인 후 병합 가드 및 실제 호환성 확인. 나머지 부스터샷 단품·세럼패드 범위/공개 대체 출처 검토 후 오늘31. 이미 확인한 목록·12개 ID 반복 수집 금지.",
+      "nextAction": "PR #1329 최신 head 전체 CI 및 main 호환성/병합 가드 확인. 추가 755/753/751의 고유 ID 신규 검색 등록 대조 후 오늘31. 세럼패드 범위와 사이트맵·대체 판매처 전수 미확인 계속. 기존 수집 반복 금지.",
       "latestFollowUp": {
         "checkedAt": "2026-12-27T12:46:38.125Z",
         "artifact": {
@@ -73000,6 +73000,65 @@
           "duplicateComparison": "기존 main 4915 retail / 오가나셀 7행 및 기존 공식/기본·열린 검색 PR 대조, 12개 고유 SKU/ID 신규. 543은 젤 별도 타입, 570 및 801은 별도 판매 용량; 동일 국내 처방 가정하지 않음.",
           "photo": "대표 이미지 URL 별도 검증 미수행, 검색에 승인되지 않은 이미지 미연결. 동일 ID와 상세 URL 사진 담당에 인계 예정.",
           "formula": "원문 재검수 미수행. main 병합 후 고유 ID와 출처로 검수 담당 인계."
+        },
+        "additionalOfficialEvidence": {
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "dualFormulaHomeCare": {
+            "sourceUrl": "https://www.shinemage-global.com/m05_01/51",
+            "published": "2026-08-13",
+            "productIds": [
+              "765",
+              "766",
+              "767"
+            ],
+            "observation": "소비자 홈케어 화장품 3종, 사용 직전 두 제형 혼합되는 구조. 처방 검수 담당에 구성별 현행 원문 연결 필요. 용량/처방 임의 통합 금지."
+          },
+          "renewal": {
+            "sourceUrl": "https://www.shinemage-global.com/m05_01/57",
+            "published": "2026-10-14",
+            "productIds": [
+              "744",
+              "743"
+            ],
+            "observation": "하이드레이트 업·카밍 업 2종 리뉴얼 및 4종 신제품 소개. 기존/현행 국내 버전 구분 검수 인계."
+          },
+          "boosterShot": {
+            "sourceUrl": "https://www.shinemage-global.com/m05_01/31",
+            "published": "2025-09-04",
+            "observation": "홈케어 300/600/1100 괄사 캡슐 세럼 3종 별도 제품 확인. 상세 페이지에는 용량 확인 불가, 기존 PR과 섞지 않고 다음 검색 등록 묶음으로 인계.",
+            "items": [
+              {
+                "sourceProductId": "755",
+                "name": "오가나셀 더마알엑스 브이모드 300 부스터샷",
+                "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+                "category": "serum",
+                "volume": null,
+                "market": "KR",
+                "status": "official_domestic_single_product_confirmed_pending_next_registration",
+                "checkedAt": "2026-12-27T13:45:38Z"
+              },
+              {
+                "sourceProductId": "753",
+                "name": "오가나셀 더마알엑스 브이모드 600 부스터샷",
+                "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+                "category": "serum",
+                "volume": null,
+                "market": "KR",
+                "status": "official_domestic_single_product_confirmed_pending_next_registration",
+                "checkedAt": "2026-12-27T13:45:38Z"
+              },
+              {
+                "sourceProductId": "751",
+                "name": "오가나셀 더마알엑스 브이모드 1100 부스터샷",
+                "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+                "category": "serum",
+                "volume": null,
+                "market": "KR",
+                "status": "official_domestic_single_product_confirmed_pending_next_registration",
+                "checkedAt": "2026-12-27T13:45:38Z"
+              }
+            ]
+          }
         }
       }
     },
@@ -97919,13 +97978,12 @@
     "productionLedgerRowsMarked": 142,
     "productionDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
     "latestProductionRequest": {
-      "id": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "sha": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "requestedAt": "2026-12-27T07:46:20.934Z",
-      "createdAt": "2026-12-27T07:46:20.934Z",
-      "status": "READY",
-      "target": "production",
-      "readyAt": "2026-12-27T07:46:58.839Z"
+      "id": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "sha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "requestedAt": "2026-12-27T13:46:47.516Z",
+      "createdAt": "2026-12-27T13:46:47.516Z",
+      "status": "INITIALIZING",
+      "target": "production"
     },
     "previousProductionRequest": {
       "sha": "4d76ff70a974ace51f5766255ad7485d2d569c82",
@@ -97943,7 +98001,7 @@
       "productionCatalogCount": 9111,
       "allProductsVerified": false
     },
-    "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
+    "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
     "priorityProductionPending": null,
     "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
     "aliasCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
@@ -98539,10 +98597,10 @@
     "newPrValidationRunId": 48635653554,
     "newPrMergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
     "latestObservedProductionRequest": {
-      "id": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "sha": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "requestedAt": "2026-12-27T07:46:20.934Z",
-      "createdAt": "2026-12-27T07:46:20.934Z",
+      "id": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "sha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "requestedAt": "2026-12-27T13:46:47.516Z",
+      "createdAt": "2026-12-27T13:46:47.516Z",
       "status": "INITIALIZING",
       "target": "production"
     },
@@ -100923,20 +100981,23 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-27T13:43:39Z",
+      "checkedAt": "2026-12-27T13:46:47.516Z",
       "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-27T07:46:20.934Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
-      "deploymentRequestedThisRound": false,
+      "lastRequestAt": "2026-12-27T13:46:47.516Z",
+      "currentSlotExistingRequests": 1,
+      "activeProductionRequests": 1,
+      "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
+      "deploymentRequestedThisRound": true,
       "productionSearchVerifiedThisRun": 0,
       "verifiedMainWorkflowRun": 52110409538,
-      "regularPublicationRecoveryRun": 52115347452,
-      "reason": "22:15 KST 구간. 직전 요청 16:46:20.934 KST 이후 6시간 미경과. 정기 publication 및 recovery 우선, 재조회 전 요청 금지."
+      "regularPublicationRecoveryRun": 52117233590,
+      "reason": "22:15 KST 구간 첫 요청. 6시간 간격 충족, 5개 활성 게시 상태 (0/0/0/0/0 해당 workflow) 확인, 최신 main 정확 SHA 전체 CI 성공, 독립 검색 변경. 정기 recovery 최근 종료·현재 게시 활성 없음, 운영 요청 이력/alias 재조회 후 1회 요청. READY/alias/실제 화면 확인 대기.",
+      "deploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "requestedSha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "requestState": "INITIALIZING"
     },
     "brandSearchEvidenceHandoffPrimera": {
       "checkedAt": "2026-12-22T18:51:11.000Z",
@@ -104285,7 +104346,30 @@
           "formulaReviewHandoff": "pending_search_main_merge",
           "productionStatus": "pending_search_main_merge"
         }
-      ]
+      ],
+      "formulaVersionObservations": [
+        {
+          "sourceUrl": "https://www.shinemage-global.com/m05_01/51",
+          "published": "2026-08-13",
+          "productIds": [
+            "765",
+            "766",
+            "767"
+          ],
+          "observation": "소비자 홈케어 화장품 3종, 사용 직전 두 제형 혼합되는 구조. 처방 검수 담당에 구성별 현행 원문 연결 필요. 용량/처방 임의 통합 금지."
+        },
+        {
+          "sourceUrl": "https://www.shinemage-global.com/m05_01/57",
+          "published": "2026-10-14",
+          "productIds": [
+            "744",
+            "743"
+          ],
+          "observation": "하이드레이트 업·카밍 업 2종 리뉴얼 및 4종 신제품 소개. 기존/현행 국내 버전 구분 검수 인계."
+        }
+      ],
+      "currentWorkflowRunId": 52117369311,
+      "currentWorkflowStatus": "in_progress"
     }
   },
   "queueExclusions": {
@@ -104314,23 +104398,28 @@
       "brandsFullyCovered": 36
     },
     "production": {
-      "checkedAt": "2026-12-27T13:43:39Z",
+      "checkedAt": "2026-12-27T13:46:47.516Z",
       "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-27T07:46:20.934Z",
-      "currentSlotExistingRequests": 0,
-      "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
-      "deploymentRequestedThisRound": false,
+      "lastRequestAt": "2026-12-27T13:46:47.516Z",
+      "currentSlotExistingRequests": 1,
+      "activeProductionRequests": 1,
+      "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
+      "deploymentRequestedThisRound": true,
       "productionSearchVerifiedThisRun": 0,
       "verifiedMainWorkflowRun": 52110409538,
-      "regularPublicationRecoveryRun": 52115347452,
-      "reason": "22:15 KST 구간. 직전 요청 16:46:20.934 KST 이후 6시간 미경과. 정기 publication 및 recovery 우선, 재조회 전 요청 금지."
+      "regularPublicationRecoveryRun": 52117233590,
+      "reason": "22:15 KST 구간 첫 요청. 6시간 간격 충족, 5개 활성 게시 상태 (0/0/0/0/0 해당 workflow) 확인, 최신 main 정확 SHA 전체 CI 성공, 독립 검색 변경. 정기 recovery 최근 종료·현재 게시 활성 없음, 운영 요청 이력/alias 재조회 후 1회 요청. READY/alias/실제 화면 확인 대기.",
+      "deploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "requestedSha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "requestState": "INITIALIZING"
     },
     "artifactId": 17978526100,
-    "artifactRun": 52114878089
+    "artifactRun": 52114878089,
+    "newDetailLeadsPendingRegistration": 3,
+    "prWorkflowRunId": 52117369311
   },
   "formulaReviewHandoffs": [
     {
