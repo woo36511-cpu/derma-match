@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "status": "supplemental_only_no_approval_effect",
+  "baseMain": "a251be36abb4a6b93f39ac36ce80537099d6a33a",
+  "checkedAt": "2026-12-26",
+  "records": {
+    "listed:6d8a525fed0968f759a04ed3": {
+      "lookupId": "listed:6d8a525fed0968f759a04ed3",
+      "formulaHash": "5a87f28eb7d94c277b6cbb0928f9283aad2d2a9014030fc0a52ea431845955d3",
+      "name": "아로마티카 슈퍼 티트리 수딩 젤크림",
+      "volume": "50ml",
+      "checkedAt": "2026-12-26",
+      "canonicalUrl": "https://aromatica.co/product/detail.html?cate_no=1&display_group=24&product_no=2419",
+      "identity": "현재 공식 한국어 상품번호 2419, 50ml, 제조·책임판매업자 아로마티카 및 기존 검수 47개 표시 성분의 순서 육안 대조 일치. 시험 시료/배치·배합 농도 동일성은 미확인. 전성분 재수집/원장 수정 없음.",
+      "previousObservation": {
+        "commit": "19ff9c9b13885afe6fa85cde5843ac1aa183e14f",
+        "path": "scripts/qualification/supplemental-observations/20261213-0050-aromatica2212-2419.json",
+        "excludedDuplicateFields": [
+          "useDirections",
+          "skinTarget",
+          "routineFormat",
+          "role",
+          "precautions",
+          "functionalLabel"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://aromatica.co.kr/product/detail.html?product_no=2419",
+          "type": "official_manufacturer_published_study_summary",
+          "checkedAt": "2026-12-26",
+          "observations": [
+            {
+              "kind": "hydration_24h",
+              "classification": "manufacturer_reported_study_metadata_not_independent_report",
+              "endpoint": "24시간 보습 지속력",
+              "participants": "성인 여성 21명, 35–59세",
+              "institution": "피엔케이피부임상연구센타㈜",
+              "start": "2025-04-08",
+              "end": "2025-04-10",
+              "limitations": "공식 페이지 각주. 원보고서, 평가척도·측정 조건·대조군·개별 원자료 및 현재 처방과 시험시료 동일성 미확인. 안전성·효능 보장 또는 수치 점수 부여 금지."
+            },
+            {
+              "kind": "noncomedogenic",
+              "classification": "manufacturer_reported_study_metadata_not_independent_report",
+              "endpoint": "여드름성 피부 사용 적합성(논코메도제닉)",
+              "participants": "성인 남녀 21명, 19–55세",
+              "institution": "피엔케이피부임상연구센타㈜",
+              "start": "2025-03-20",
+              "end": "2025-04-25",
+              "limitations": "공식 페이지 각주. 원보고서, 평가척도·측정 조건·대조군·개별 원자료 및 현재 처방과 시험시료 동일성 미확인. 안전성·효능 보장 또는 수치 점수 부여 금지."
+            },
+            {
+              "kind": "sensitive_primary_irritation",
+              "classification": "manufacturer_reported_study_metadata_not_independent_report",
+              "endpoint": "민감성 피부 대상 일차자극",
+              "participants": "성인 남녀 30명, 20–55세",
+              "institution": "피엔케이피부임상연구센타㈜",
+              "start": "2025-04-09",
+              "end": "2025-04-11",
+              "limitations": "공식 페이지 각주. 원보고서, 평가척도·측정 조건·대조군·개별 원자료 및 현재 처방과 시험시료 동일성 미확인. 안전성·효능 보장 또는 수치 점수 부여 금지."
+            },
+            {
+              "kind": "primary_irritation",
+              "classification": "manufacturer_reported_study_metadata_not_independent_report",
+              "endpoint": "일반 일차자극",
+              "participants": "성인 남녀 32명, 20–55세",
+              "institution": "피엔케이피부임상연구센타㈜",
+              "start": "2025-03-26",
+              "end": "2025-03-28",
+              "limitations": "공식 페이지 각주. 원보고서, 평가척도·측정 조건·대조군·개별 원자료 및 현재 처방과 시험시료 동일성 미확인. 안전성·효능 보장 또는 수치 점수 부여 금지."
+            },
+            {
+              "kind": "texture_finish_description",
+              "classification": "official_claim_not_measured_fit",
+              "quote": "끈적임 없이 산뜻하게",
+              "limitations": "제조사 설명이며 정량적 발림/흡수 또는 실제 피부타입 적합도 미확인."
+            }
+          ]
+        }
+      ],
+      "remaining": "명시적 얼굴 부위, 시험 시료 동일성, 정량 시험 결과/척도, 방향성 오일 및 기존 처방의 주의 검토. 기능성 고시와 현행 처방의 별도 검토 유지. 보습/자극/민감성 안전 점수 미생성.",
+      "contact": "1600-3689",
+      "inquiryStatus": "미발송",
+      "approvalEffect": "none"
+    }
+  },
+  "diagnostic": {
+    "newStudyMetadataItems": 4,
+    "newManufacturerTextureDescription": 1,
+    "products": 1,
+    "formalFactsAdded": 0,
+    "approvalEffect": "none",
+    "evaluation": "main 동일 SHA 실제 evaluator run 51862478296, basic proposal comparison run 51870507145 (research-only PR #1257, no evaluator changes), 603 formulas, official source review only; supplemental record not fed to evaluator.",
+    "duplicateReview": "현재 main 공유근거, 제품 ID·SKU 검색, 12/13 기존 독립 기록 및 관련 열린 PR 제목 대조. 전체 역사적 비공개/미통합 브랜치 본문 전수 대조는 미완료. 기존 6개 관찰 반복 집계 금지."
+  }
+}
