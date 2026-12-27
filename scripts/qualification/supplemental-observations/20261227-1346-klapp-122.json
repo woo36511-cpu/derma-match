@@ -1,0 +1,72 @@
+{
+  "kind": "supplemental_observations_only",
+  "checkedAt": "2026-12-27",
+  "mainSha": "b02db91cd66a9c541e8569d03e18f380cdff8fd1",
+  "priorEvaluator": {
+    "runId": 52052801448,
+    "jobId": 160947580833,
+    "headSha": "2d3e3af1b051eed4e6f20a092261d1fa1056595d",
+    "note": "Actual planner on independent supplemental-only PR #1308, base b02db91; product appears in moisturizer priority next queue, not in proposed approvals."
+  },
+  "limitations": [
+    "기존 #1224 전성분 원장과 12/22 독립 배치의 role/targetConcern 재사용, 두 항목 재저장 금지. 기존 제품명·용량·55개 표시 성분 순서와 국내 책임판매업자 대조만 실시; 처방 원장 변경 없음.",
+    "GS 상품고시의 위탁판매자와 책임판매업자가 공식 수입사와 일치. 제조 로트 및 함량 동일성, 실제 안전성 및 보습 실측은 미확인.",
+    "공식 원장과 관련 PR 및 브랜드 브랜치 대조 완료; 전체 역사 배치 전수 중복 확인 미완료. 정식 evaluator 사실 승격 금지."
+  ],
+  "rows": [
+    {
+      "lookupId": "listed:3367a49912f1ef037fc9fbf8",
+      "formulaHash": "1d4108d8e92e539184af083f738cc7eaf32e53d0f2dbe4024d959bead22b8f42",
+      "name": "클랍 A 클래식 크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "canonicalSourceUrl": "https://klappkorea.com/product/detail.html?product_no=122",
+      "checkedAt": "2026-12-27",
+      "status": "supplemental_only_pending_duplicate_and_evaluator_review",
+      "observations": [
+        {
+          "field": "useDirections",
+          "kind": "domestic_importer_seller_disclosure",
+          "quote": "적당량을 덜어 얼굴 전체에 고루 펴 바릅니다.",
+          "summary": "얼굴에 바르는 제품임을 직접 판매자 고시로 확인. 현 평가기의 대체출처 검토 전 사실로 승격하지 않음.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1027063461",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "skinTarget",
+          "kind": "domestic_importer_seller_disclosure",
+          "quote": "모든 피부 사용 가능",
+          "summary": "공식 판매자의 일반 대상 표시, 특정 피부 타입 적합 또는 민감 안전성 보장 아님.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1027063461",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "precautions",
+          "kind": "domestic_importer_seller_disclosure",
+          "quote": "피부염, 과일산 반응자 등 알레르기 피부에는 사용을 자제할 것",
+          "summary": "공식몰 일반 주의 외 구체적인 추가 주의. 기존 레티닐팔미테이트·락틱애씨드·향료 포함 기록을 근거로 별도 활성성분 및 개인별 금기 검토 유지.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1027063461",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "field": "functionalDisclosure",
+          "kind": "domestic_importer_seller_disclosure",
+          "quote": "해당없음",
+          "summary": "판매자 기능성 심사·보고 항목 표시. 공식몰 탄력 홍보를 주름개선 기능성 신고 또는 실측 효능으로 해석하지 않음. 규제기관 독립 확인 미완료.",
+          "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1027063461",
+          "checkedAt": "2026-12-27"
+        }
+      ],
+      "remaining": [
+        "일반 보습 역할의 독립적인 공식 표시",
+        "현행 evaluator 출처 계약 검토",
+        "개별 활성성분·주의사항 검토",
+        "실제 제형 및 내약성 미확인"
+      ],
+      "approvalEffect": "none"
+    }
+  ],
+  "approvalEffect": "none",
+  "policyEffect": "none",
+  "deploymentEffect": "none"
+}
