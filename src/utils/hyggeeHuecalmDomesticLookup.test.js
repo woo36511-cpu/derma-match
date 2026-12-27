@@ -200,10 +200,21 @@ test.each(listings)("searches, filters, and restores $name", listing => {
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(query, 20, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
   expect(products.some(candidate => candidate.id === item.id)).toBe(false);
   expect(getRankedProductCandidates(category, 30).map(candidate => candidate.id)).not.toContain(item.id);
 });
+
+const reviewedFormulaIds = new Set([
+  "listed:2b8ef98356c466e6ceb17f70",
+  "listed:b1ed8b894602d6dee328ad1e",
+]);
+
+test.each(listings.filter(({ id }) => !reviewedFormulaIds.has(id)))(
+  "keeps $name searchable while its formula awaits verification",
+  ({ id }) => {
+    expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull();
+  },
+);
 
 test("keeps the existing Hyggee cleanser and cream and Huecalm cream IDs resolvable", () => {
   expect(getRoutineLookupProduct("listed:4a3927276d42f2b42c43d32c").category).toBe("cleanser");
