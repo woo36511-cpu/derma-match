@@ -46,15 +46,18 @@ function identityKeys(row,formula){
  if(Array.isArray(ingredients)&&ingredients.length&&ingredients.every(x=>normalized(x)))keys.add('ingredients:'+JSON.stringify(ingredients.map(normalized)));
  return keys;
 }
-export function isolateApprovalCandidates(prs,{target,added,formulas,readOpposite}){
+export function isolateApprovalCandidates(prs,{target,added,formulas,readOpposite,stageWhenBlocked=false}){
  if(!Object.hasOwn(registryPaths,target)||!Array.isArray(added)||!formulas||typeof readOpposite!=='function')throw Error('Approval isolation inputs incomplete');
  // Reuse the established incomplete-list checks; same-file serialization remains.
  const registryPRs=new Set(approvalRegistryBlockers(prs));
  const same=prs.filter(p=>registryPRs.has(p.number)&&p.files.some(f=>f.path===registryPaths[target])).map(p=>p.number);
- if(same.length)return {blockers:same,eligible:[],excluded:[]};
+ if(same.length&&!stageWhenBlocked)return {blockers:same,eligible:[],excluded:[]};
  const other=target==='basic'?'strict':'basic',opposite=prs.filter(p=>registryPRs.has(p.number)&&p.files.some(f=>f.path===registryPaths[other]));
- const conflicts=opposite.map(pr=>{
-  const changed=readOpposite(pr,other);
+ // Same-ledger writes remain serialized. For a review-only snapshot, also
+ // inspect their actual changed identities rather than discarding all candidates.
+ const sources=[...opposite.map(pr=>({pr,kind:other})),...prs.filter(pr=>same.includes(pr.number)).map(pr=>({pr,kind:target}))];
+ const conflicts=sources.map(({pr,kind})=>{
+  const changed=readOpposite(pr,kind);
   if(!Array.isArray(changed))throw Error('Opposite registry identity snapshot incomplete: '+pr.number);
   const keys=new Set();
   for(const entry of changed){
@@ -73,5 +76,6 @@ export function isolateApprovalCandidates(prs,{target,added,formulas,readOpposit
   if(matching.length)excluded.push({lookupId:row.lookupId,prs:matching});
   else eligible.push(row);
  }
+ if(same.length)return {blockers:same,eligible:[],excluded,staged:eligible};
  return {blockers:[],eligible,excluded};
 }
