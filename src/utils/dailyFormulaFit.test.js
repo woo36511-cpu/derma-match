@@ -175,12 +175,12 @@ test("an inferred oil signal cannot win a dry-concern tie or activate a goal by 
  expect(only.informationalMatches).toHaveLength(1);
 });
 test("v2 observations preserve T-zone and brief wash responses without inventing moisture goals",()=>{
- const fit=(oiliness,skinType)=>inferFit(water,"toner",{...context,level:5,experienceSkinProfile:{
+ const fitForObservation=(oiliness,skinType)=>inferFit(water,"toner",{...context,level:5,experienceSkinProfile:{
   surveyVersion:"observed-skin-v2",skinType,skinState:{dryness:3,oiliness,dehydration:null}
  }});
- expect(fit(0,"건성 성향")).toMatchObject({skinPattern:"unconfirmed",supportMatches:[],informationalMatches:[]});
- expect(fit(5,"복합성 성향").skinPattern).toBe("combination");
- expect(fit(9,"유분·당김 동반").skinPattern).toBe("oily");
+ expect(fitForObservation(0,"건성 성향")).toMatchObject({skinPattern:"unconfirmed",supportMatches:[],informationalMatches:[]});
+ expect(fitForObservation(5,"복합성 성향").skinPattern).toBe("combination");
+ expect(fitForObservation(9,"유분·당김 동반").skinPattern).toBe("oily");
 });
 test("irritation and incomplete adaptive profiles suppress both scoring and display-only signals",()=>{
  for(const observationAssessment of [{typeComplete:false},{currentIrritation:true}]){
