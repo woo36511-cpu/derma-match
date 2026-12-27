@@ -44,6 +44,8 @@ const listings = [
   }
 ];
 
+const verifiedCleanserId = "listed:3f7a25dee6cc78f81237d85c";
+
 test.each(listings)("searches, filters, and restores $name", listing => {
   const item = getRoutineLookupProduct(listing.id);
   const category = listing.category;
@@ -56,9 +58,23 @@ test.each(listings)("searches, filters, and restores $name", listing => {
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(query, 20, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
   expect(products.some(candidate => candidate.id === item.id)).toBe(false);
   expect(getRankedProductCandidates(category, 30).map(candidate => candidate.id)).not.toContain(item.id);
+});
+
+test("exposes only the reviewed Heynature cleanser formula for these listings", () => {
+  const [cleanser, toner, lotion] = listings.map(listing => getRoutineLookupProduct(listing.id));
+  expect(cleanser.id).toBe(verifiedCleanserId);
+  expect(readOfficialFormula(null, cleanser)).toMatchObject({
+    name: cleanser.name,
+    category: "cleanser",
+    volume: "120ml",
+    sourceUrl: cleanser.listingUrl,
+    evidenceUrl: "https://gi.esmplus.com/wokaixin/usungcho/cleansingfoam2.jpg",
+  });
+  expect(readOfficialFormula(null, cleanser).ingredients).toHaveLength(35);
+  expect(readOfficialFormula(null, toner)).toBeNull();
+  expect(readOfficialFormula(null, lotion)).toBeNull();
 });
 
 test("keeps the existing Heynature toner, cream and ampoule identifiers resolvable", () => {
