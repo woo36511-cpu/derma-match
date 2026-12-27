@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:42:10Z",
+  "updatedAt": "2026-12-27T20:46:11Z",
   "baseCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
   "queue": [
     {
@@ -2385,9 +2385,9 @@
     "queue": 475,
     "brandsChecked": 475,
     "brandsFullyCovered": 36,
-    "newCandidates": 797,
+    "newCandidates": 805,
     "pendingPublication": 431,
-    "pendingPublicationCountBasis": "기존 427 + 신규 안정 ID 확정 3; 이전 대기 수 전체 재계산 미실시. 운영 표본 확인 4건은 전수 게시 집계 아님."
+    "pendingPublicationCountBasis": "이번 회차 신규 8개 PR CI 중, 운영 번들 23개 반영 및 13개 UI 표본 확인. 이전 누적 대기 전체 재계산 미실시; 운영 표본 수를 총 완료 수로 간주하지 않음."
   },
   "brands": {
     "스콧해미쉬": {
@@ -72487,8 +72487,12 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:d13432e52936d7517ed57c92",
@@ -72511,8 +72515,11 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:3a5e048f28eda5d3692b4424",
@@ -72536,8 +72543,11 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:50ca56904b4ffb327d7e4e62",
@@ -72560,8 +72570,11 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:774406945c2e6bad006669dc",
@@ -72584,8 +72597,11 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:ddaccb7db0d3f75fb8f722cf",
@@ -72608,8 +72624,11 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:17d914f7d9fb4c9b8daa9b51",
@@ -72632,8 +72651,11 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:2a545f89936c0f75faa02f08",
@@ -72656,8 +72678,12 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:b4fb5bf187f0178701c44637",
@@ -72680,8 +72706,12 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:4aade9ad1e765ffc3198ef39",
@@ -72704,8 +72734,12 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:152bfb3ec70c2c893bdfecb8",
@@ -72728,8 +72762,12 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:9fa74ae5e96fe03ec559a8d6",
@@ -72752,8 +72790,12 @@
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:e69fba71585e5f2a0044af51",
@@ -72776,7 +72818,11 @@
           "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "productionStatus": "production_search_ui_verified",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:c951e15f62ed7d486dfc4c74",
@@ -72799,7 +72845,11 @@
           "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "productionStatus": "production_search_ui_verified",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:0cc597992a5c66f14df4425c",
@@ -72822,7 +72872,11 @@
           "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "productionStatus": "production_search_ui_verified",
+          "registration": "merged_main_production_ready",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         }
       ],
       "held": [
@@ -73538,8 +73592,11 @@
             "productId": "listed:ea0488a72cd87da0edb18c12",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:1049f2404175f786b488b535",
@@ -73569,8 +73626,11 @@
             "productId": "listed:1049f2404175f786b488b535",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:91e777d03ea7b0d27fe63a8c",
@@ -73600,8 +73660,12 @@
             "productId": "listed:91e777d03ea7b0d27fe63a8c",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:24ba4f62f287b5f40f12efc4",
@@ -73631,8 +73695,12 @@
             "productId": "listed:24ba4f62f287b5f40f12efc4",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         },
         {
           "id": "listed:34beb4e3419bc1a22ad02be6",
@@ -73662,8 +73730,11 @@
             "productId": "listed:34beb4e3419bc1a22ad02be6",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:f1bd0c1a02201ae74893c1be",
@@ -73693,8 +73764,11 @@
             "productId": "listed:f1bd0c1a02201ae74893c1be",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W"
         },
         {
           "id": "listed:79a7830813668283c12bde51",
@@ -73724,8 +73798,12 @@
             "productId": "listed:79a7830813668283c12bde51",
             "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
           },
-          "registration": "merged_main_awaiting_production",
-          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
+          "registration": "merged_main_production_ready",
+          "mergeCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         }
       ],
       "exclusions": [
@@ -74884,7 +74962,7 @@
           "market": "KR",
           "checkedAt": "2026-12-27T18:44:33Z",
           "status": "merged_main_awaiting_production",
-          "registration": "merged_main_awaiting_production",
+          "registration": "merged_main_production_ready",
           "sourceEvidenceUrl": "https://m.ooznary.com/goods/goods_view.php?goodsNo=1000000000",
           "discontinuedStatus": "not_indicated",
           "pr": 1335,
@@ -74897,7 +74975,11 @@
             "productId": "listed:3fd81a1b00153c952c2cbcdc",
             "intakeCommit": "8357922a1397fcf49a977095b3ecdcd120d5ee7f"
           },
-          "mergeCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
+          "mergeCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+          "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+          "productionVerifiedAt": "2026-12-27T20:46:11Z"
         }
       ],
       "deferredProducts": [
@@ -74926,7 +75008,7 @@
         "O HUI"
       ],
       "status": "partial",
-      "checkedAt": "2026-12-15T20:46:53.439Z",
+      "checkedAt": "2026-12-27T20:46:11Z",
       "existingLookupIds": [
         "listed:ac2f09ca20160c8f828cb421",
         "listed:824ed2a05270c55cfc7be6a1",
@@ -75119,6 +75201,190 @@
           "pr": 1016,
           "prHead": "642452ed07f1450ab06be846de65b0ec4f09a11c",
           "mergeCommit": "c2bffbdbb6234b4c3c5e41d41473e6f2158ac8b7"
+        },
+        {
+          "name": "오휘 더 퍼스트 제너츄어 스킨 소프너 150ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "462",
+          "listingUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/462/category/59/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:084251f3640daed365ebc5e4",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/462/category/59/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 더 퍼스트 제너츄어 에멀전 150ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "463",
+          "listingUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-150ml/463/category/59/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:e85b30e1a0b67c57a2582f4f",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-150ml/463/category/59/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 더 퍼스트 제너츄어 크림 인텐시브 55ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "55ml",
+          "sourceProductId": "457",
+          "listingUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-55ml/457/category/59/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:928e07e9b82991f2015d4b73",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-55ml/457/category/59/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 에이지 리커버리 스킨 소프너 150ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "388",
+          "listingUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/388/category/64/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:b56202eac3783bebc8594b29",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/388/category/64/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 에이지 리커버리 에센스 50ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "386",
+          "listingUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/386/category/64/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:2ab094d8300c7e6286e56b1c",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/386/category/64/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 미라클 모이스처 핑크베리어 에멀전 130ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "130ml",
+          "sourceProductId": "280",
+          "listingUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-130ml/280/category/62/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:ed4cdd526bfacfdf64342793",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-130ml/280/category/62/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 미라클 모이스처 핑크베리어 에센스 50ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "179",
+          "listingUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/179/category/62/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:4940aef38fe3980b9f87a2ad",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/179/category/62/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 에이지 리커버리 크림 50ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "384",
+          "listingUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%ED%81%AC%EB%A6%BC-50ml/384/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:616f7ae7cd9c390e5505ea0c",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%ED%81%AC%EB%A6%BC-50ml/384/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
         }
       ],
       "exclusions": [
@@ -75128,7 +75394,69 @@
         "공식 스킨케어 전체 5페이지 중 2~5페이지, 공개 사이트맵, 독립 국내 판매처 브랜드관 전체 및 마지막 페이지는 미확인."
       ],
       "blockedSources": [],
-      "nextAction": "공식 스킨케어 전체 2~5페이지와 독립 판매처 브랜드관을 후속 확인하고, main 병합된 5개는 다음 허용 운영 배포 뒤 대표 검색을 확인."
+      "nextAction": "PR #1337 최신 CI/mergeable 및 5상태 게시 가드 통과 시 병합 후 사진/전성분 대기열 인계. 제품 라인별 아직 미확인 목록과 공식 전체 스킨케어 2~5페이지·사이트맵·독립 판매처 확인 범위 계속.",
+      "latestFollowUp": {
+        "checkedAt": "2026-12-27T20:46:11Z",
+        "scope": "제품 라인별 더 퍼스트 제너츄어(59)·에이지 리커버리(64)·미라클 모이스처(62), 공식 상세 9건",
+        "sources": [
+          {
+            "url": "https://ohui.com/category/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4/59",
+            "pagesChecked": [
+              1
+            ],
+            "lastPageVerified": false
+          },
+          {
+            "url": "https://ohui.com/category/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC/64/",
+            "pagesChecked": [
+              1
+            ],
+            "lastPageVerified": false
+          },
+          {
+            "url": "https://ohui.com/category/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98/62?page=1",
+            "pagesChecked": [
+              1
+            ],
+            "lastPageVerified": false
+          }
+        ],
+        "crossDiscovery": [
+          {
+            "platform": "올리브영",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245689",
+            "result": "3종 기획; 신규 단품으로 중복 등록 안 함"
+          },
+          {
+            "platform": "화해",
+            "url": "https://www.hwahae.co.kr/products/2110148",
+            "result": "150ml 스킨소프너 단서, 이전 동일명 별도 등록 1773590은 현행 처방 동일성 추정하지 않음; 공식 SKU462 고시 사용"
+          },
+          {
+            "platform": "글로우픽",
+            "url": "https://www.glowpick.com/products/79685/details",
+            "result": "45ml 구형 명칭 단서, 50ml 공식 핑크베리어 SKU179와 처방 동일성 단정 금지"
+          }
+        ],
+        "officialNewCandidates": 8,
+        "duplicateExisting": 0,
+        "excludedSetListing": 1,
+        "held": 1,
+        "pr": 1337,
+        "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+        "focusedTests": "9/9 passed",
+        "fullCI": "in_progress",
+        "brandCoverageComplete": false
+      },
+      "held": [
+        {
+          "name": "더 퍼스트 제너츄어 심마이크로 에센스 50ml",
+          "sourceProductId": "167",
+          "url": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%8B%AC%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/167/category/59/display/1/",
+          "reason": "공식 사용방법에 세안 거품·헹굼 문구와 leave-on 에센스 문구 혼재: 실제 국내 단품 표시/분류 원문 대조 필요",
+          "checkedAt": "2026-12-27T20:46:11Z"
+        }
+      ]
     },
     "온그리디언츠": {
       "key": "온그리디언츠",
@@ -98254,24 +98582,32 @@
   "publication": {
     "checkedAt": "2026-12-27T08:53:27.917Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-27T19:42:10Z",
+      "checkedAt": "2026-12-27T20:46:11Z",
       "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
-      "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-      "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "previousProductionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "aliasDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-27T13:46:47.516Z",
-      "readyAt": "2026-12-27T13:47:26.872Z",
-      "slotStartedAt": "2026-12-27T13:15:00Z",
+      "lastRequestAt": "2026-12-27T20:40:23.560Z",
+      "readyAt": "2026-12-27T20:41:01.522Z",
+      "slotStartedAt": "2026-12-27T19:15:00Z",
       "currentSlotExistingRequests": 1,
       "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
-      "deploymentRequestedThisRound": false,
-      "productionSearchVerifiedThisRun": 0,
-      "priorVerifiedMainSha": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
-      "priorVerifiedMainRunId": 52153721525,
-      "currentMainWorkflow": null,
-      "reason": "직전 요청 13:46:47.516Z; 19:15Z 새 슬롯이지만 6시간 19:46:47.516Z까지 미경과. 이 회차 요청하지 않음. 실제 정기 게시 최근 실패는 이전 동일 장애. 독립 검색 main 병합 검증 성공.",
-      "status": "six_hour_interval_wait_until_19_46_47_utc"
+      "nextProductionEligibleAt": "2026-12-28T02:40:23.560Z",
+      "mainWorkflowRunId": 52161231465,
+      "mainWorkflowConclusion": "success",
+      "deploymentRequestedThisRound": true,
+      "publicationGuard": {
+        "in_progress": 0,
+        "queued": 0,
+        "waiting": 0,
+        "requested": 0,
+        "pending": 0,
+        "scope": "Six-hour catalog publication only"
+      },
+      "productionSearchVerifiedThisRun": 13,
+      "reason": "정기 게시의 이전 실패 이후 독립 검증된 main의 검색 변경에 한해 이번 슬롯 1회 production 요청. READY 및 alias·정확 SHA 확인. 이전 운영 대비 23개 retail ID 추가 및 세안제 분류 설명 변경, 전성분/사진/추천 승인/DB 변경 없음.",
+      "status": "ready_alias_and_representative_ui_verified"
     },
     "latestBrandCycleDeployment": {
       "checkedAt": "2026-12-27T08:53:27.917Z",
@@ -98333,8 +98669,8 @@
     "newPrHead": "a71ed015d827b1d8f2d8abb7f6f68d4b31b78b37",
     "newPrStatus": "merged_main_awaiting_production",
     "newlySubmitted": 1,
-    "latestReadyProductionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-    "latestReadyProductionAt": "2026-12-27T15:47:49.055Z",
+    "latestReadyProductionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+    "latestReadyProductionAt": "2026-12-27T20:41:01.522Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -98357,10 +98693,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+    "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
     "productionVerifiedAt": "2026-12-27T15:47:49.055Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 9201,
+    "productionCatalogCount": 9224,
     "productionSearchSample": {
       "name": "SVR 토피알리즈 젤라방 및 크림",
       "volume": "400ml",
@@ -98377,8 +98713,16 @@
       "listed:976992459a7b0f309401bd09"
     ],
     "productionLedgerRowsMarked": 142,
-    "productionDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+    "productionDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
     "latestProductionRequest": {
+      "id": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+      "sha": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "requestedAt": "2026-12-27T20:40:23.560Z",
+      "createdAt": "2026-12-27T20:40:23.560Z",
+      "status": "READY",
+      "target": "production"
+    },
+    "previousProductionRequest": {
       "id": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "sha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "requestedAt": "2026-12-27T13:46:47.516Z",
@@ -98386,27 +98730,11 @@
       "status": "INITIALIZING",
       "target": "production"
     },
-    "previousProductionRequest": {
-      "sha": "4d76ff70a974ace51f5766255ad7485d2d569c82",
-      "requestedAt": "2026-12-26T12:43:05.783Z",
-      "createdAt": "2026-12-26T12:43:05.783Z",
-      "deploymentId": "dpl_7Tk9GiaZEbbsZthh1DgiGnPDStpq",
-      "target": "production",
-      "status": "ready_alias_and_representative_ui_verified",
-      "readyState": "READY",
-      "productionSearchVerifiedIds": [
-        "listed:3f7a25dee6cc78f81237d85c",
-        "listed:3edc090914403994b49643bd",
-        "listed:76de0d21be9dd182ba34ac3c"
-      ],
-      "productionCatalogCount": 9111,
-      "allProductsVerified": false
-    },
-    "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
+    "nextProductionEligibleAt": "2026-12-28T02:40:23.560Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
-    "aliasCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-    "aliasCheckedAt": "2026-12-27T08:53:27.917Z",
+    "aliasDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+    "aliasCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+    "aliasCheckedAt": "2026-12-27T20:46:11Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
     "productionFormulaBatchVerified": 51,
@@ -98890,14 +99218,14 @@
     ],
     "latestFailedProductionRequest": null,
     "lastProductionRequestCheckAt": "2026-12-27T07:46:20.934Z",
-    "productionSearchVerifiedThisRun": 0,
+    "productionSearchVerifiedThisRun": 13,
     "searchMergeMainWorkflow": {
       "sha": "11b1e3909f00821fb07ae222679d7b97c2adea8b",
       "runId": 48860549007,
       "status": "in_progress",
       "conclusion": null
     },
-    "latestVerifiedMainCandidate": "5756ad66eabf30f816e68ef293a787223a94d636",
+    "latestVerifiedMainCandidate": "1139df60016dbd72600e6048ea69dadeb010d856",
     "requestCreatedThisBatch": true,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-21T12:48:12Z",
@@ -99077,18 +99405,65 @@
     ],
     "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
-      "main": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
-      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
-      "production": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
-      "compareStatus": "ahead",
-      "aheadBy": 13,
+      "from": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "to": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "aheadBy": 11,
       "behindBy": 0,
-      "searchFilesChanged": true,
-      "formulaFilesChanged": false,
-      "mainWorkflowRunId": 52060927253,
-      "checkedAt": "2026-12-27T05:47:34Z"
+      "newRetailRows": 23,
+      "unchangedVerifiedFormulaFiles": true,
+      "unchangedPhotoFiles": true,
+      "unchangedRecommendationApprovalFiles": true,
+      "unchangedMigrationFiles": true
     },
     "latestProductionUiVerification": {
+      "checkedAt": "2026-12-27T20:46:11Z",
+      "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "deploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
+      "productionCatalogCount": 9224,
+      "searchVerifiedIds": [
+        "listed:59b4e2153bad785b617a45d9",
+        "listed:0cc597992a5c66f14df4425c",
+        "listed:e69fba71585e5f2a0044af51",
+        "listed:c951e15f62ed7d486dfc4c74",
+        "listed:9fa74ae5e96fe03ec559a8d6",
+        "listed:b4fb5bf187f0178701c44637",
+        "listed:2a545f89936c0f75faa02f08",
+        "listed:4aade9ad1e765ffc3198ef39",
+        "listed:152bfb3ec70c2c893bdfecb8",
+        "listed:79a7830813668283c12bde51",
+        "listed:24ba4f62f287b5f40f12efc4",
+        "listed:91e777d03ea7b0d27fe63a8c",
+        "listed:3fd81a1b00153c952c2cbcdc"
+      ],
+      "allProductsVerified": false,
+      "releasedLookupIds": [
+        "listed:59b4e2153bad785b617a45d9",
+        "listed:d13432e52936d7517ed57c92",
+        "listed:3a5e048f28eda5d3692b4424",
+        "listed:50ca56904b4ffb327d7e4e62",
+        "listed:774406945c2e6bad006669dc",
+        "listed:ddaccb7db0d3f75fb8f722cf",
+        "listed:17d914f7d9fb4c9b8daa9b51",
+        "listed:2a545f89936c0f75faa02f08",
+        "listed:b4fb5bf187f0178701c44637",
+        "listed:4aade9ad1e765ffc3198ef39",
+        "listed:152bfb3ec70c2c893bdfecb8",
+        "listed:9fa74ae5e96fe03ec559a8d6",
+        "listed:e69fba71585e5f2a0044af51",
+        "listed:c951e15f62ed7d486dfc4c74",
+        "listed:0cc597992a5c66f14df4425c",
+        "listed:ea0488a72cd87da0edb18c12",
+        "listed:1049f2404175f786b488b535",
+        "listed:91e777d03ea7b0d27fe63a8c",
+        "listed:24ba4f62f287b5f40f12efc4",
+        "listed:34beb4e3419bc1a22ad02be6",
+        "listed:f1bd0c1a02201ae74893c1be",
+        "listed:79a7830813668283c12bde51",
+        "listed:3fd81a1b00153c952c2cbcdc"
+      ],
+      "observation": "실제 운영 검색에서 신상품 13개 카드, 제품 링크와 내 루틴에 담기 버튼 확인. 오우즈너리 젯 블루 300ml·오가나셀 9개·오드로이 3개. 검색 표기 '제트'가 아닌 '젯'으로 실제 브랜드 검색 성공. 신규 사진/전성분/추천 승인은 이번 SHA에 없음; 일부 제품 사진 없음. 사용자 루틴/기록 쓰기 및 설문 실행 없음."
+    },
+    "previousProductionUiVerification": {
       "checkedAt": "2026-12-27T15:47:49.055Z",
       "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "deploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
@@ -99101,20 +99476,6 @@
       ],
       "allProductsVerified": false,
       "observation": "대표 4개 상품 카드·분류·용량·전성분 검수 전·루틴 담기 버튼·공식 판매처 링크 직접 확인. 사용자 기록에 쓰기 없음; 독립 사진 검수 대기."
-    },
-    "previousProductionUiVerification": {
-      "checkedAt": "2026-12-27T08:53:27.917Z",
-      "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "deploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "productionCatalogCount": 9184,
-      "searchVerifiedIds": [
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:ebfc137f506e49e7e762b239",
-        "listed:3ece0d2bd67c03c9c2e2818a"
-      ],
-      "allProductsVerified": false,
-      "observation": "4개 대표 상품 검색 카드·분류·용량·전성분 검수 전 문구·루틴 담기 버튼·판매처 링크 직접 확인, 실제 루틴 기록 저장 안함. 사진 없음은 독립 사진 대기."
     },
     "searchRegistrationPending": {
       "pr": 1329,
@@ -99230,7 +99591,7 @@
       "mergeCommit": "518730286f8c9190b3983545862962e2c3d4e56c"
     },
     "previousOverconservativeNextProductionEligibleAt": "2026-12-14T13:15:00.000Z",
-    "latestProductionRequestStatus": "INITIALIZING",
+    "latestProductionRequestStatus": "READY",
     "latestProductionSearchSpotCheck": {
       "checkedAt": "2026-12-22T12:49:04Z",
       "ids": [
@@ -100665,7 +101026,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+    "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -104420,7 +104781,7 @@
       "checkedAt": "2026-12-27T15:47:49.055Z",
       "searchPr": 1329,
       "head": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-      "status": "search_merged_awaiting_production",
+      "status": "search_merged_production_bundle_ready",
       "items": [
         {
           "id": "listed:59b4e2153bad785b617a45d9",
@@ -104438,13 +104799,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:d13432e52936d7517ed57c92",
@@ -104462,13 +104824,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:3a5e048f28eda5d3692b4424",
@@ -104487,13 +104850,14 @@
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
           "retailerStockStatus": "temporarily_sold_out",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:50ca56904b4ffb327d7e4e62",
@@ -104511,13 +104875,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:774406945c2e6bad006669dc",
@@ -104535,13 +104900,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:ddaccb7db0d3f75fb8f722cf",
@@ -104559,13 +104925,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:17d914f7d9fb4c9b8daa9b51",
@@ -104583,13 +104950,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_bundle_ready_not_individually_sampled",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:2a545f89936c0f75faa02f08",
@@ -104607,13 +104975,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:b4fb5bf187f0178701c44637",
@@ -104631,13 +105000,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:4aade9ad1e765ffc3198ef39",
@@ -104655,13 +105025,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:152bfb3ec70c2c893bdfecb8",
@@ -104679,13 +105050,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:9fa74ae5e96fe03ec559a8d6",
@@ -104703,13 +105075,14 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_merged_awaiting_production",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-          "photoStatus": "pending_independent_photo_review",
+          "photoStatus": "source_intake_verified_pending_independent_review",
           "formulaReviewHandoff": "queued_in_formula_review_ledger",
-          "productionStatus": "pending_verified_release",
-          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+          "productionStatus": "production_search_ui_verified",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         }
       ],
       "formulaVersionObservations": [
@@ -104741,7 +105114,7 @@
       "checkedAt": "2026-12-27T15:47:49.055Z",
       "searchPr": 1331,
       "head": "476fecc9cb043a6df38fa3054e67f761c3506976",
-      "status": "search_pr_open_ci_pending",
+      "status": "search_merged_production_bundle_ready",
       "items": [
         {
           "id": "listed:e69fba71585e5f2a0044af51",
@@ -104759,12 +105132,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:45:38Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1331,
           "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
-          "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "photoStatus": "source_intake_verified_pending_independent_review",
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:c951e15f62ed7d486dfc4c74",
@@ -104782,12 +105156,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:45:38Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1331,
           "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
-          "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "photoStatus": "source_intake_verified_pending_independent_review",
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         },
         {
           "id": "listed:0cc597992a5c66f14df4425c",
@@ -104805,12 +105180,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:45:38Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_production_bundle_ready",
           "pr": 1331,
           "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
-          "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "photoStatus": "source_intake_verified_pending_independent_review",
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "production_search_ui_verified",
+          "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         }
       ],
       "source": "https://www.shinemage-global.com/m05_01/31",
@@ -104819,23 +105195,25 @@
       "currentWorkflowStatus": "in_progress"
     },
     "latestSearchPhotoIntake": {
-      "checkedAt": "2026-12-27T18:44:33Z",
-      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
-      "photoIntakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729",
+      "checkedAt": "2026-12-27T20:46:11Z",
+      "catalogCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "photoIntakeCommit": "28f90c96b61cd755469823f9ab69c1e957b2aab3",
       "photoIntakePath": "docs/dearsince-photo-audit-state.json",
       "photoIntakeBranch": "dearsince/photo-collection-pilot-20261204",
-      "sourceRecords": 418,
-      "added": 415,
-      "existing": 3,
-      "representativeImageReferencesAdded": 147,
+      "sourceRecords": 428,
+      "added": 12,
+      "existing": 11,
+      "representativeImageReferencesAdded": 0,
       "actualApprovalAdded": 0,
-      "retrievedAndVerified": 415,
+      "retrievedAndVerified": 23,
       "formulaHandoffPriorMatched": 411,
       "formulaHandoffNewlyQueued": 7,
-      "reason": "실제 source_research_queue가 읽는 원장에 출처 참조만 추가. 권한/게시 승인 추정 없음."
+      "reason": "운영 신규 23개 중 기존 사진 담당 실제 intake 11개, 누락된 오가나셀 12개 원장 출처 인계 복구. 23/23 정확 URL 재조회, 전성분 원장 23/23 기존 인계, 미확인 사진 URL/권한 추정 없음.",
+      "releasedSearchIds": 23,
+      "formulaHandoffMatched": 23
     },
     "latestRecoveryPrChecks": {
-      "checkedAt": "2026-12-27T18:44:33Z",
+      "checkedAt": "2026-12-27T20:46:11Z",
       "pr1333": {
         "head": "b725cac470b8c66d3591e7d9096f024e58923a60",
         "run": 52147677558,
@@ -104843,16 +105221,208 @@
         "replayPreservation": "same prior hold set, not deployable"
       },
       "pr1240": {
-        "head": "56859d46551dd676100973997f76f6da238d6b0e",
-        "run": 52148072179,
-        "conclusion": "failure",
-        "reason": "photo-only staging ready proposal 0; preservation unchanged"
+        "head": "5436175261880f6fc4d667ed12492544d4106946",
+        "run": 52166412392,
+        "conclusion": "in_progress",
+        "appCiRun": 52166412386
       },
       "pr1273": {
         "head": "71b648f1932580e0374b96257f6b148558c67523",
         "run": 52089844079,
         "conclusion": "cancelled"
       }
+    },
+    "brandSearchEvidenceHandoffOhui": {
+      "checkedAt": "2026-12-27T20:46:11Z",
+      "searchPr": 1337,
+      "head": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+      "status": "search_pr_open_ci_pending",
+      "items": [
+        {
+          "name": "오휘 더 퍼스트 제너츄어 스킨 소프너 150ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "462",
+          "listingUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/462/category/59/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:084251f3640daed365ebc5e4",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/462/category/59/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 더 퍼스트 제너츄어 에멀전 150ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "150ml",
+          "sourceProductId": "463",
+          "listingUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-150ml/463/category/59/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:e85b30e1a0b67c57a2582f4f",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-150ml/463/category/59/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 더 퍼스트 제너츄어 크림 인텐시브 55ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "55ml",
+          "sourceProductId": "457",
+          "listingUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-55ml/457/category/59/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:928e07e9b82991f2015d4b73",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%A0%9C%EB%84%88%EC%B8%84%EC%96%B4-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-55ml/457/category/59/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 에이지 리커버리 스킨 소프너 150ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "388",
+          "listingUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/388/category/64/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:b56202eac3783bebc8594b29",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%8A%A4%ED%82%A8-%EC%86%8C%ED%94%84%EB%84%88-150ml/388/category/64/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 에이지 리커버리 에센스 50ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "386",
+          "listingUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/386/category/64/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:2ab094d8300c7e6286e56b1c",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/386/category/64/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 미라클 모이스처 핑크베리어 에멀전 130ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "130ml",
+          "sourceProductId": "280",
+          "listingUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-130ml/280/category/62/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:ed4cdd526bfacfdf64342793",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-130ml/280/category/62/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 미라클 모이스처 핑크베리어 에센스 50ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "179",
+          "listingUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/179/category/62/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:4940aef38fe3980b9f87a2ad",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%95%91%ED%81%AC%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/179/category/62/display/1/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        },
+        {
+          "name": "오휘 에이지 리커버리 크림 50ml",
+          "brand": "오휘",
+          "brandAlias": "OHUI",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "384",
+          "listingUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%ED%81%AC%EB%A6%BC-50ml/384/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:616f7ae7cd9c390e5505ea0c",
+          "market": "KR",
+          "checkedAt": "2026-12-27T20:46:11Z",
+          "discontinuedStatus": "not_indicated",
+          "sourceUrl": "https://ohui.com/product/%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%ED%81%AC%EB%A6%BC-50ml/384/",
+          "OfficialDetail": true,
+          "registration": "search_pr_open_ci_pending",
+          "pr": 1337,
+          "prHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "photoStatus": "pending_search_main_merge",
+          "officialProductInfoAvailable": true
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -104861,55 +105431,68 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T19:42:10Z",
+    "checkedAt": "2026-12-27T20:46:11Z",
     "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
     "checkedBrands": [
       "오휘"
     ],
-    "newCandidates": 0,
-    "mainSearchRegistered": 1,
-    "mainSearchRegisteredIds": [
-      "listed:3fd81a1b00153c952c2cbcdc"
-    ],
-    "mergedSearchPr": 1335,
-    "fullCiBeforeMerge": [
-      52154229555,
-      52154229582,
-      52154229532,
-      52154229548
-    ],
+    "newCandidates": 8,
+    "mainSearchRegistered": 0,
     "mainSearchCatalogRows": 4938,
-    "productionSearchVerified": 0,
-    "nextBrandKey": "오휘",
-    "scopeNotes": "오휘 최신 아티팩트에는 브랜드 순회 없음. 공식 전체 페이지 2~5는 공개 조회 미지원, 올리브영·화해·글로우픽 공개 단서에서 4개 후보 공식 상품 상세 확인 과정 중, 등록 브랜드 담당 인계. 오우즈너리 이미 병합 및 사진 원장 인계 완료.",
-    "artifactRun": 52157192010,
-    "artifactId": 17994922386,
+    "searchPr": 1337,
+    "searchPrHead": "8b247141a9b6ffdf1ff0e5dc36062b3ad1928595",
+    "searchPrValidationRunId": 52168833637,
+    "searchPrStatus": "in_progress",
+    "productionSearchVerified": 13,
+    "productionReleasedSearchRows": 23,
     "photoIntake": {
-      "added": 1,
-      "photoIntakeCommit": "8357922a1397fcf49a977095b3ecdcd120d5ee7f",
+      "checkedAt": "2026-12-27T20:46:11Z",
+      "catalogCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "photoIntakeCommit": "28f90c96b61cd755469823f9ab69c1e957b2aab3",
+      "photoIntakePath": "docs/dearsince-photo-audit-state.json",
+      "photoIntakeBranch": "dearsince/photo-collection-pilot-20261204",
+      "sourceRecords": 428,
+      "added": 12,
+      "existing": 11,
       "representativeImageReferencesAdded": 0,
-      "actualApprovalAdded": 0
+      "actualApprovalAdded": 0,
+      "retrievedAndVerified": 23,
+      "formulaHandoffPriorMatched": 411,
+      "formulaHandoffNewlyQueued": 7,
+      "reason": "운영 신규 23개 중 기존 사진 담당 실제 intake 11개, 누락된 오가나셀 12개 원장 출처 인계 복구. 23/23 정확 URL 재조회, 전성분 원장 23/23 기존 인계, 미확인 사진 URL/권한 추정 없음.",
+      "releasedSearchIds": 23,
+      "formulaHandoffMatched": 23
     },
     "production": {
-      "checkedAt": "2026-12-27T19:42:10Z",
+      "checkedAt": "2026-12-27T20:46:11Z",
       "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
-      "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-      "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "productionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "previousProductionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "aliasDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
       "readyState": "READY",
-      "lastRequestAt": "2026-12-27T13:46:47.516Z",
-      "readyAt": "2026-12-27T13:47:26.872Z",
-      "slotStartedAt": "2026-12-27T13:15:00Z",
+      "lastRequestAt": "2026-12-27T20:40:23.560Z",
+      "readyAt": "2026-12-27T20:41:01.522Z",
+      "slotStartedAt": "2026-12-27T19:15:00Z",
       "currentSlotExistingRequests": 1,
       "activeProductionRequests": 0,
-      "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
-      "deploymentRequestedThisRound": false,
-      "productionSearchVerifiedThisRun": 0,
-      "priorVerifiedMainSha": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
-      "priorVerifiedMainRunId": 52153721525,
-      "currentMainWorkflow": null,
-      "reason": "직전 요청 13:46:47.516Z; 19:15Z 새 슬롯이지만 6시간 19:46:47.516Z까지 미경과. 이 회차 요청하지 않음. 실제 정기 게시 최근 실패는 이전 동일 장애. 독립 검색 main 병합 검증 성공.",
-      "status": "six_hour_interval_wait_until_19_46_47_utc"
-    }
+      "nextProductionEligibleAt": "2026-12-28T02:40:23.560Z",
+      "mainWorkflowRunId": 52161231465,
+      "mainWorkflowConclusion": "success",
+      "deploymentRequestedThisRound": true,
+      "publicationGuard": {
+        "in_progress": 0,
+        "queued": 0,
+        "waiting": 0,
+        "requested": 0,
+        "pending": 0,
+        "scope": "Six-hour catalog publication only"
+      },
+      "productionSearchVerifiedThisRun": 13,
+      "reason": "정기 게시의 이전 실패 이후 독립 검증된 main의 검색 변경에 한해 이번 슬롯 1회 production 요청. READY 및 alias·정확 SHA 확인. 이전 운영 대비 23개 retail ID 추가 및 세안제 분류 설명 변경, 전성분/사진/추천 승인/DB 변경 없음.",
+      "status": "ready_alias_and_representative_ui_verified"
+    },
+    "nextBrandKey": "오휘",
+    "scopeNotes": "공식 현행 단품 8개 등록 PR, 상세 사용방법 충돌 1개 보류. 최신 brand watch 실행 52167999767 진행 중, 이전 성공 자료 재사용. 현재 475/475 브랜드 방문, 전수완료 36/475 기존 상태 유지. 선크림 신규 등록 없음."
   },
   "formulaReviewHandoffs": [
     {
