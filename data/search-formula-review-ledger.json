@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T08:44:00Z",
-  "catalogCommit": "8b509e010b243477e07cd89167752635ea577c36",
+  "updatedAt": "2026-12-27T09:43:00Z",
+  "catalogCommit": "687c40296145596b1d10627b089d48a754397d78",
   "previousVerifiedFormulaRecords": 620,
-  "lastCheckedLookupId": "listed:3f7a25dee6cc78f81237d85c",
+  "lastCheckedLookupId": "listed:cdb1962e906fbdd90d8a6149",
   "nextLookupIds": [
-    "listed:3edc090914403994b49643bd",
-    "listed:76de0d21be9dd182ba34ac3c",
-    "listed:6ee269b5f39b7ab4ec90c43c",
-    "listed:cd5988c46d166a289c0c06da",
-    "listed:cdb1962e906fbdd90d8a6149"
+    "listed:2b8ef98356c466e6ceb17f70",
+    "listed:b1ed8b894602d6dee328ad1e",
+    "listed:fc97f82f7e0b1b7d737338d6",
+    "listed:9257781109ded7f7ddde622f",
+    "listed:7d90c0d050d4f0189f483334"
   ],
   "deferredLookupIds": [
     "lookup:skin1004:378",
@@ -2434,7 +2434,42 @@
     "listed:3c40121e1fe1e515aefc4a2b",
     "listed:e450ebfc19c109c6bedd768e",
     "listed:3a3d1f26f61e6992fcd6acf9",
-    "listed:cf4ce83acd1147b77352217d"
+    "listed:cf4ce83acd1147b77352217d",
+    {
+      "id": "listed:3edc090914403994b49643bd",
+      "reason": "공식 SKU 3566321과 SSG 상품고시의 200ml 동일 제품 식별. 접근 가능한 성분 고시는 끝부분이 잘리고 제3자 성분표와 중간 항목이 다름.",
+      "evidenceUrl": "https://m.ssg.com/item/itemView.ssg?itemId=1000910798254",
+      "nextAction": "공식 상세의 전체 고시 이미지 또는 SKU 3566321의 국내 용기 라벨 대조.",
+      "checkedAt": "2026-12-27T09:43:00Z"
+    },
+    {
+      "id": "listed:76de0d21be9dd182ba34ac3c",
+      "reason": "공식 SKU 29 상세 확인. 웹 텍스트에서 전체 고시 미확보, 글로우픽은 교차 확인 후보.",
+      "evidenceUrl": "https://www.glowpick.com/products/18820",
+      "nextAction": "공식 상세의 전성분 고시 이미지 또는 국내 100ml 용기 라벨 확인.",
+      "checkedAt": "2026-12-27T09:43:00Z"
+    },
+    {
+      "id": "listed:6ee269b5f39b7ab4ec90c43c",
+      "reason": "국내 공식 SKU 44 80ml 확인. 공개 텍스트의 전체 전성분 미확보.",
+      "evidenceUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%AC%EB%A6%BC-80ml/44",
+      "nextAction": "국내 본품 고시 이미지 또는 국내 판매처 80ml 단품 고시 확인.",
+      "checkedAt": "2026-12-27T09:43:00Z"
+    },
+    {
+      "id": "listed:cd5988c46d166a289c0c06da",
+      "reason": "국내 공식 SKU 45 110ml 확인. 해외 공식 영문 자료는 국내 근거로 사용하지 않음.",
+      "evidenceUrl": "https://www.hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%97%90%EC%84%BC%EC%8A%A4-110ml/45/category/1/display/3/?icid=MAIN.product_listmain_2",
+      "nextAction": "국내 SKU 45 법정 전체 고시 이미지 또는 한국 판매본 포장 라벨 확인.",
+      "checkedAt": "2026-12-27T09:43:00Z"
+    },
+    {
+      "id": "listed:cdb1962e906fbdd90d8a6149",
+      "reason": "공식 SKU 110 120ml 확인. 코스트코 120ml+30ml 세트 고시는 단독 SKU 110 최신 국내 처방으로 연결 부족.",
+      "evidenceUrl": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/Beauty/EssenceSerumAmpoule/Hyggee-Natural-Repair-Serum-120ml-30ml/p/656635",
+      "nextAction": "120ml 단품에 귀속된 완전 고시 또는 세트 내부 120ml의 동일 버전 증거 확인.",
+      "checkedAt": "2026-12-27T09:43:00Z"
+    }
   ],
   "records": [
     {
@@ -64286,7 +64321,7 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1320,
-      "prHead": "5b119d083952553d30695e668107ed68af8cc160",
+      "prHead": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
     },
     {
@@ -64457,7 +64492,7 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1320,
-      "prHead": "5b119d083952553d30695e668107ed68af8cc160",
+      "prHead": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
     },
     {
@@ -64650,7 +64685,7 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1320,
-      "prHead": "5b119d083952553d30695e668107ed68af8cc160",
+      "prHead": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
     },
     {
@@ -64820,7 +64855,7 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1320,
-      "prHead": "5b119d083952553d30695e668107ed68af8cc160",
+      "prHead": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
     },
     {
@@ -64939,8 +64974,190 @@
       "publication": "pending_ci",
       "bridgeStatus": "ready_local_runtime_verified",
       "pr": 1320,
-      "prHead": "5b119d083952553d30695e668107ed68af8cc160",
+      "prHead": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
+    },
+    {
+      "id": "listed:c5599f6697a10da6feb2cba6",
+      "name": "에스테덤 인텐시브 레티놀+ 오일 세럼",
+      "category": "serum",
+      "sourceProductId": "1520",
+      "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+      "brand": "에스테덤",
+      "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+      "volume": "15ml",
+      "listingOnly": true,
+      "formulaVerified": true,
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+      "evidenceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+      "checkedAt": "2026-12-27T09:42:00Z",
+      "ingredients": [
+        "메도우폼씨오일",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "프로필헵틸카프릴레이트",
+        "돌콩오일",
+        "살구씨오일",
+        "기름골뿌리오일",
+        "향료",
+        "레티놀 (0.3%)",
+        "펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트",
+        "매스틱검",
+        "토코페롤",
+        "베타-카로틴",
+        "당근추출물",
+        "퐁감씨오일",
+        "리날릴아세테이트",
+        "터피네올",
+        "테트라메틸아세틸옥타하이드로나프탈렌",
+        "유제놀"
+      ],
+      "hydrationSignal": false,
+      "market": "KR",
+      "domesticVersion": "나오스코리아 공식몰 국내 SKU 1520의 상품정보 제공고시, 프랑스 제조·국내 책임판매 나오스코리아, 15ml 오일 세럼 단품, ES 262 V4 전체 18개 순서. 마지막 괄호의 처방 코드는 성분명이 아님. 구 SKU 1317의 ES 262 V3 고시 색인과 별도 유지. 적용 로트 및 개정일 미공개.",
+      "reason": "나오스코리아 공식몰 국내 SKU 1520의 상품정보 제공고시, 프랑스 제조·국내 책임판매 나오스코리아, 15ml 오일 세럼 단품, ES 262 V4 전체 18개 순서. 마지막 괄호의 처방 코드는 성분명이 아님. 구 SKU 1317의 ES 262 V3 고시 색인과 별도 유지. 적용 로트 및 개정일 미공개.",
+      "ingredientCount": 18,
+      "ingredientHash": "42e8d87f7d166990fde11438ee14c4c007eebbb01be5b3bdc00c07ac81552aa9",
+      "formulaHash": "5c8eaa80d0437c6a91b6918ee1536389701fcb8d9768ff2a7be463972434e897",
+      "observedDisclosure": {
+        "market": "KR",
+        "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+        "primaryVolume": "15ml",
+        "configuration": "국내 수입 본품",
+        "ingredients": [
+          "메도우폼씨오일",
+          "카프릴릭/카프릭트라이글리세라이드",
+          "프로필헵틸카프릴레이트",
+          "돌콩오일",
+          "살구씨오일",
+          "기름골뿌리오일",
+          "향료",
+          "레티놀 (0.3%)",
+          "펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트",
+          "매스틱검",
+          "토코페롤",
+          "베타-카로틴",
+          "당근추출물",
+          "퐁감씨오일",
+          "리날릴아세테이트",
+          "터피네올",
+          "테트라메틸아세틸옥타하이드로나프탈렌",
+          "유제놀"
+        ],
+        "rawIngredientDisclosure": "메도우폼씨오일, 카프릴릭/카프릭트라이글리세라이드, 프로필헵틸카프릴레이트, 돌콩오일, 살구씨오일, 기름골뿌리오일, 향료, 레티놀 (0.3%), 펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트, 매스틱검, 토코페롤, 베타-카로틴, 당근추출물, 퐁감씨오일, 리날릴아세테이트, 터피네올, 테트라메틸아세틸옥타하이드로나프탈렌, 유제놀 (ES 262 V4)",
+        "ingredientCount": 18,
+        "ingredientHash": "42e8d87f7d166990fde11438ee14c4c007eebbb01be5b3bdc00c07ac81552aa9",
+        "primaryIdentityHash": "5c8eaa80d0437c6a91b6918ee1536389701fcb8d9768ff2a7be463972434e897",
+        "formulaVersion": "ES 262 V4",
+        "effectiveDate": "미확인",
+        "primaryDisclosureVerified": true,
+        "disclosureKind": "official_domestic_legal_disclosure"
+      },
+      "status": "verified_domestic_formula_pr_open_ci_pending",
+      "publication": "pending_ci",
+      "bridgeStatus": "ready_local_runtime_verified",
+      "pr": 1322,
+      "prHead": "027d50616fa135f20ffcb2f3ece40a3936db1fc6",
+      "nextAction": "최신 전체 CI 및 읽기 전용 게시 재현과 보존 확인 후 병합"
+    },
+    {
+      "id": "listed:3edc090914403994b49643bd",
+      "name": "헤이네이처 어성초 카밍 토너",
+      "brand": "헤이네이처",
+      "brandAlias": "Heynature",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "3566321",
+      "listingUrl": "https://www.heynature.co.kr/shop/shopdetail.html?GfDT=bWl3VA%3D%3D&branduid=3566321&current_category=014&mcode=001&scode=&search=&sort=manual&type=X&xcode=014",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://www.heynature.co.kr/shop/shopdetail.html?GfDT=bWl3VA%3D%3D&branduid=3566321&current_category=014&mcode=001&scode=&search=&sort=manual&type=X&xcode=014",
+      "market": "KR",
+      "checkedAt": "2026-12-27T09:43:00Z",
+      "status": "unverified_domestic_disclosure",
+      "domesticVersion": "국내 상품 식별 확인, 전체 처방 또는 적용 버전 미확정",
+      "reason": "공식 SKU 3566321과 SSG 상품고시의 200ml 동일 제품 식별. 접근 가능한 성분 고시는 끝부분이 잘리고 제3자 성분표와 중간 항목이 다름.",
+      "evidenceUrl": "https://m.ssg.com/item/itemView.ssg?itemId=1000910798254",
+      "nextAction": "공식 상세의 전체 고시 이미지 또는 SKU 3566321의 국내 용기 라벨 대조."
+    },
+    {
+      "id": "listed:76de0d21be9dd182ba34ac3c",
+      "name": "헤이네이처 어성초 로션",
+      "brand": "헤이네이처",
+      "brandAlias": "Heynature",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "sourceProductId": "29",
+      "listingUrl": "https://www.heynature.co.kr/shop/shopdetail.html?GfDT=aml3Vw%3D%3D&branduid=29&current_category=009001&mcode=001&scode=&search=&sort=manual&type=Y&xcode=009",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://www.heynature.co.kr/shop/shopdetail.html?GfDT=aml3Vw%3D%3D&branduid=29&current_category=009001&mcode=001&scode=&search=&sort=manual&type=Y&xcode=009",
+      "market": "KR",
+      "checkedAt": "2026-12-27T09:43:00Z",
+      "status": "unverified_domestic_disclosure",
+      "domesticVersion": "국내 상품 식별 확인, 전체 처방 또는 적용 버전 미확정",
+      "reason": "공식 SKU 29 상세 확인. 웹 텍스트에서 전체 고시 미확보, 글로우픽은 교차 확인 후보.",
+      "evidenceUrl": "https://www.glowpick.com/products/18820",
+      "nextAction": "공식 상세의 전성분 고시 이미지 또는 국내 100ml 용기 라벨 확인."
+    },
+    {
+      "id": "listed:6ee269b5f39b7ab4ec90c43c",
+      "name": "휘게 올인원 크림",
+      "brand": "휘게",
+      "brandAlias": "HYGGEE",
+      "category": "moisturizer",
+      "volume": "80ml",
+      "sourceProductId": "44",
+      "listingUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%AC%EB%A6%BC-80ml/44/category/112/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%AC%EB%A6%BC-80ml/44/category/112/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-27T09:43:00Z",
+      "status": "unverified_domestic_disclosure",
+      "domesticVersion": "국내 상품 식별 확인, 전체 처방 또는 적용 버전 미확정",
+      "reason": "국내 공식 SKU 44 80ml 확인. 공개 텍스트의 전체 전성분 미확보.",
+      "evidenceUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%ED%81%AC%EB%A6%BC-80ml/44",
+      "nextAction": "국내 본품 고시 이미지 또는 국내 판매처 80ml 단품 고시 확인."
+    },
+    {
+      "id": "listed:cd5988c46d166a289c0c06da",
+      "name": "휘게 올인원 에센스",
+      "brand": "휘게",
+      "brandAlias": "HYGGEE",
+      "category": "serum",
+      "volume": "110ml",
+      "sourceProductId": "45",
+      "listingUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%97%90%EC%84%BC%EC%8A%A4-110ml/45/category/112/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%97%90%EC%84%BC%EC%8A%A4-110ml/45/category/112/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-27T09:43:00Z",
+      "status": "unverified_domestic_disclosure",
+      "domesticVersion": "국내 상품 식별 확인, 전체 처방 또는 적용 버전 미확정",
+      "reason": "국내 공식 SKU 45 110ml 확인. 해외 공식 영문 자료는 국내 근거로 사용하지 않음.",
+      "evidenceUrl": "https://www.hyggee.com/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%97%90%EC%84%BC%EC%8A%A4-110ml/45/category/1/display/3/?icid=MAIN.product_listmain_2",
+      "nextAction": "국내 SKU 45 법정 전체 고시 이미지 또는 한국 판매본 포장 라벨 확인."
+    },
+    {
+      "id": "listed:cdb1962e906fbdd90d8a6149",
+      "name": "휘게 내추럴 리페어 세럼",
+      "brand": "휘게",
+      "brandAlias": "HYGGEE",
+      "category": "serum",
+      "volume": "120ml",
+      "sourceProductId": "110",
+      "listingUrl": "https://hyggee.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-120ml/110/category/117/display/1/",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://hyggee.com/product/%EB%82%B4%EC%B6%94%EB%9F%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-120ml/110/category/117/display/1/",
+      "market": "KR",
+      "checkedAt": "2026-12-27T09:43:00Z",
+      "status": "unverified_domestic_disclosure",
+      "domesticVersion": "국내 상품 식별 확인, 전체 처방 또는 적용 버전 미확정",
+      "reason": "공식 SKU 110 120ml 확인. 코스트코 120ml+30ml 세트 고시는 단독 SKU 110 최신 국내 처방으로 연결 부족.",
+      "evidenceUrl": "https://www.costco.co.kr/BeautyHouseholdPersonal-Care/Beauty/EssenceSerumAmpoule/Hyggee-Natural-Repair-Serum-120ml-30ml/p/656635",
+      "nextAction": "120ml 단품에 귀속된 완전 고시 또는 세트 내부 120ml의 동일 버전 증거 확인."
     }
   ],
   "counts": {
@@ -64952,80 +65169,55 @@
   },
   "catalogCountCommit": "0d4fd285f7f66c4f8278912c8e8cc20dc4b06b91",
   "lastBatch": {
-    "checkedAt": "2026-12-27T08:44:00Z",
-    "catalogCommit": "8b509e010b243477e07cd89167752635ea577c36",
+    "checkedAt": "2026-12-27T09:43:00Z",
+    "catalogCommit": "687c40296145596b1d10627b089d48a754397d78",
     "lookupIds": [
-      "listed:a79a87365daa0b00224d2918",
-      "listed:20d12516df78839f8f33169e",
-      "listed:8166c0cc191d7ff279ae7115",
-      "listed:b54abf6f7ecfdfd09b286ec9",
-      "listed:3f7a25dee6cc78f81237d85c"
+      "listed:3edc090914403994b49643bd",
+      "listed:76de0d21be9dd182ba34ac3c",
+      "listed:6ee269b5f39b7ab4ec90c43c",
+      "listed:cd5988c46d166a289c0c06da",
+      "listed:cdb1962e906fbdd90d8a6149",
+      "listed:c5599f6697a10da6feb2cba6"
     ],
     "newlyVerifiedSourceIds": [
-      "listed:a79a87365daa0b00224d2918",
-      "listed:20d12516df78839f8f33169e",
-      "listed:8166c0cc191d7ff279ae7115",
-      "listed:b54abf6f7ecfdfd09b286ec9",
-      "listed:3f7a25dee6cc78f81237d85c"
+      "listed:c5599f6697a10da6feb2cba6"
     ],
-    "newHolds": [],
-    "newOutOfScope": [],
+    "newHolds": [
+      "listed:3edc090914403994b49643bd",
+      "listed:76de0d21be9dd182ba34ac3c",
+      "listed:6ee269b5f39b7ab4ec90c43c",
+      "listed:cd5988c46d166a289c0c06da",
+      "listed:cdb1962e906fbdd90d8a6149"
+    ],
     "reusedExactPriorSourceIds": [],
     "newlyMergedFormulaIds": [],
     "mergedPrs": [],
     "mainVerifiedRecordCount": 620,
-    "remainingDirectListedPending": 4581,
-    "remainingWithoutDirectOrCanonicalListedFormula": 4571,
-    "newBrandHandoffs": 0,
-    "pendingBrandFormulaHandoffs": 432,
-    "pendingBrandFormulaHandoffsByExplicitStatus": 131,
-    "brandSourceObservationsAwaitingSearchMerge": [
-      {
-        "id": "listed:c5599f6697a10da6feb2cba6",
-        "sourcePr": 1317,
-        "reason": "최신 main 검색 등록 미확인"
+    "remainingDirectListedPending": 4585,
+    "remainingWithoutDirectOrCanonicalListedFormula": 4575,
+    "newBrandHandoffs": 4,
+    "pendingBrandFormulaHandoffs": 436,
+    "ciRepair": {
+      "pr": 1320,
+      "head": "dd1377b9afa6399f1bb41740183c22c4bc140490",
+      "prior": {
+        "head": "5b119d083952553d30695e668107ed68af8cc160",
+        "ciRunId": 52083140115,
+        "ciJobId": 161044352871,
+        "replayRunId": 52083140124,
+        "replayJobId": 161044352535,
+        "reason": "기존 검색 테스트가 3519528의 전성분을 항상 null로 기대",
+        "comparedWithRunId": 52078302285,
+        "before": 625,
+        "after": 330,
+        "replayOnly": 301,
+        "addedReplayOnlyIds": [],
+        "removedReplayOnlyIds": [],
+        "actualExistingMainChangedIds": []
       }
-    ],
-    "historicalPrStatus": [
-      {
-        "pr": 588,
-        "state": "closed",
-        "merged": false,
-        "mergeCommit": null
-      },
-      {
-        "pr": 676,
-        "state": "closed",
-        "merged": true,
-        "mergeCommit": "04c5df51e42e91fb2e47b6c94981bf91b2e26585"
-      },
-      {
-        "pr": 760,
-        "state": "closed",
-        "merged": true,
-        "mergeCommit": "e00b6dfa15e3d99ad6e3f0f3d6087c6f33661211"
-      },
-      {
-        "pr": 843,
-        "state": "closed",
-        "merged": true,
-        "mergeCommit": "734ed2c60f2f7e916923fbfb5b6a0ca4b0de01f2"
-      },
-      {
-        "pr": 846,
-        "state": "closed",
-        "merged": true,
-        "mergeCommit": "9f63638d90d852ca6262207a0145086b904e5926"
-      },
-      {
-        "pr": 378,
-        "state": "closed",
-        "merged": false,
-        "mergeCommit": null
-      }
-    ],
+    },
     "productionDeploymentRequested": false,
-    "notes": "5개 국내 전성분 원문 확인 및 PR #1320 로컬 5/5 통과. 원문 미확인 0, 기존 동일 SKU 근거 재사용 0. #1319 8/8 CI 통과, 읽기 전용 재현 301개는 #1316과 동일한 ID(신규0/제거0), main 기존 620개와 PR head 간 변경0. 보존 보류 유지로 병합 0. 아누아 #843 37개 및 제로이드 325 기존 17개 main 확인. 에스테덤 #1317 미병합으로 검수 대상 미진입. 전체 검색 필터 실측은 이전 catalogCountCommit 유지."
+    "notes": "기존 제로이드 325 17개 및 처방 해시 보존 확인. 에스테덤 V4 원문 신규 1, 구 V3 분리. 전체 검색 필터 실측은 이전 catalogCountCommit 유지."
   },
   "mergeCommit": "8936f75f1340c8c65130e437a53319d582bc1705",
   "countMethod": "전체 검색 필터 기준 수치는 catalogCountCommit의 과거 실측 보존(이번 회차 전체 필터 재실측 없음). 최신 main 설정 기록·retail 직접 ID 매칭은 listedCatalogSnapshot에 별도 집계.",
@@ -74874,7 +75066,7 @@
     },
     "latestFormulaPendingValidation": {
       "pr": 1320,
-      "head": "5b119d083952553d30695e668107ed68af8cc160",
+      "head": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "base": "8b509e010b243477e07cd89167752635ea577c36",
       "lookupIds": [
         "listed:a79a87365daa0b00224d2918",
@@ -74892,61 +75084,76 @@
       ],
       "status": "ci_pending_read_only_replay_required",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1320",
-      "localReactTestsPassed": 5,
-      "ciRunId": 52083140115,
-      "replayRunId": 52083140124,
+      "localReactTestsPassed": 10,
+      "ciRunId": 52089504342,
+      "replayRunId": 52089504326,
       "source": "헤라 공식 상세→아모레몰 국내 본품 4개, 헤이네이처 공식 상세 법정 이미지 1개.",
       "latestRemoteChecks": [
         {
-          "id": 52083140127,
+          "id": 52089504344,
           "name": "Basic care approval contract review",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 52083140115,
-          "name": "Product and app regression checks",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 52083140124,
-          "name": "Formula publication replay (read only)",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 52083140120,
+          "id": 52089504353,
           "name": "Serial Bioderma evidence verification",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 52083140163,
-          "name": "Qualification approval proposal",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 52083140186,
+          "id": 52089504322,
           "name": "Qualification evidence dry run",
-          "status": "queued",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52089504326,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 52083140116,
-          "name": "Serial Manyo evidence verification",
-          "status": "queued",
+          "id": 52089504342,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 52083140146,
+          "id": 52089504320,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52089504380,
           "name": "Serial evidence three batches verification",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52089504341,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
+      "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정.",
+      "previousFailedValidation": {
+        "head": "5b119d083952553d30695e668107ed68af8cc160",
+        "ciRunId": 52083140115,
+        "ciJobId": 161044352871,
+        "replayRunId": 52083140124,
+        "replayJobId": 161044352535,
+        "reason": "기존 검색 테스트가 3519528의 전성분을 항상 null로 기대",
+        "comparedWithRunId": 52078302285,
+        "before": 625,
+        "after": 330,
+        "replayOnly": 301,
+        "addedReplayOnlyIds": [],
+        "removedReplayOnlyIds": [],
+        "actualExistingMainChangedIds": []
+      }
     }
   },
   "pendingPublication": {
@@ -83804,7 +84011,7 @@
     },
     {
       "pr": 1320,
-      "head": "5b119d083952553d30695e668107ed68af8cc160",
+      "head": "dd1377b9afa6399f1bb41740183c22c4bc140490",
       "base": "8b509e010b243477e07cd89167752635ea577c36",
       "lookupIds": [
         "listed:a79a87365daa0b00224d2918",
@@ -83822,89 +84029,118 @@
       ],
       "status": "ci_pending_read_only_replay_required",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1320",
-      "localReactTestsPassed": 5,
-      "ciRunId": 52083140115,
-      "replayRunId": 52083140124,
+      "localReactTestsPassed": 10,
+      "ciRunId": 52089504342,
+      "replayRunId": 52089504326,
       "source": "헤라 공식 상세→아모레몰 국내 본품 4개, 헤이네이처 공식 상세 법정 이미지 1개.",
       "latestRemoteChecks": [
         {
-          "id": 52083140127,
+          "id": 52089504344,
           "name": "Basic care approval contract review",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 52083140115,
-          "name": "Product and app regression checks",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 52083140124,
-          "name": "Formula publication replay (read only)",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 52083140120,
+          "id": 52089504353,
           "name": "Serial Bioderma evidence verification",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 52083140163,
-          "name": "Qualification approval proposal",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 52083140186,
+          "id": 52089504322,
           "name": "Qualification evidence dry run",
-          "status": "queued",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52089504326,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 52083140116,
-          "name": "Serial Manyo evidence verification",
-          "status": "queued",
+          "id": 52089504342,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 52083140146,
+          "id": 52089504320,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52089504380,
           "name": "Serial evidence three batches verification",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52089504341,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정."
+      "nextAction": "최신 head 전체 CI·빌드·게시 읽기 전용 재현, 기존 활성 처방 보존 및 main과의 병합 가드 대조 후 게시 결정.",
+      "previousFailedValidation": {
+        "head": "5b119d083952553d30695e668107ed68af8cc160",
+        "ciRunId": 52083140115,
+        "ciJobId": 161044352871,
+        "replayRunId": 52083140124,
+        "replayJobId": 161044352535,
+        "reason": "기존 검색 테스트가 3519528의 전성분을 항상 null로 기대",
+        "comparedWithRunId": 52078302285,
+        "before": 625,
+        "after": 330,
+        "replayOnly": 301,
+        "addedReplayOnlyIds": [],
+        "removedReplayOnlyIds": [],
+        "actualExistingMainChangedIds": []
+      }
+    },
+    {
+      "pr": 1322,
+      "head": "027d50616fa135f20ffcb2f3ece40a3936db1fc6",
+      "base": "687c40296145596b1d10627b089d48a754397d78",
+      "lookupIds": [
+        "listed:c5599f6697a10da6feb2cba6"
+      ],
+      "formulaIds": [
+        "listed:c5599f6697a10da6feb2cba6"
+      ],
+      "status": "ci_pending_read_only_replay_required",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1322",
+      "localReactTestsPassed": 5
     }
   ],
   "nextBatchResearch": {
     "lookupIds": [
-      "listed:3edc090914403994b49643bd",
-      "listed:76de0d21be9dd182ba34ac3c",
-      "listed:6ee269b5f39b7ab4ec90c43c",
-      "listed:cd5988c46d166a289c0c06da",
-      "listed:cdb1962e906fbdd90d8a6149"
+      "listed:2b8ef98356c466e6ceb17f70",
+      "listed:b1ed8b894602d6dee328ad1e",
+      "listed:fc97f82f7e0b1b7d737338d6",
+      "listed:9257781109ded7f7ddde622f",
+      "listed:7d90c0d050d4f0189f483334"
     ],
-    "reason": "다음 미검수 검색 ID. 네 제품군 우선, 기존 검수·열린 PR 중복 제거."
+    "reason": "이전 미검수 커서에서 이어서. 기존 보류 및 열린 PR 중복 제거."
   },
   "listedCatalogSnapshot": {
-    "catalogCommit": "8b509e010b243477e07cd89167752635ea577c36",
-    "observedAt": "2026-12-27T08:44:00Z",
-    "total": 4899,
-    "unique": 4899,
+    "catalogCommit": "687c40296145596b1d10627b089d48a754397d78",
+    "observedAt": "2026-12-27T09:43:00Z",
+    "total": 4903,
+    "unique": 4903,
     "idLengthCounts": {
       "20": 2,
       "21": 48,
       "22": 15,
       "23": 17,
-      "24": 4817
+      "24": 4821
     },
     "directVerified": 318,
-    "directPending": 4581,
+    "directPending": 4585,
     "canonicalAliasVerified": 10,
-    "remainingWithoutDirectOrCanonicalFormula": 4571,
+    "remainingWithoutDirectOrCanonicalFormula": 4575,
     "canonicalAliasCountBasis": "retail 직접 ID·listedFormulaSources의 formulaLookupId와 main 검수 기록 대조. 전체 검색 필터 실측 아님."
   },
   "pendingBrandFormulaHandoffs": {
@@ -91146,6 +91382,66 @@
       "formulaPr": 1319,
       "formulaHash": "276aa3ce2c19e30ab8018c10fe8706bb8b684fc838c3959ce931341a2fa2e1d4",
       "checkedAt": "2026-12-27T07:52:00Z"
+    },
+    "listed:c5599f6697a10da6feb2cba6": {
+      "id": "listed:c5599f6697a10da6feb2cba6",
+      "name": "에스테덤 인텐시브 레티놀+ 오일 세럼",
+      "brand": "에스테덤",
+      "category": "serum",
+      "volume": "15ml",
+      "sourceProductId": "1520",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+      "observedAt": "2026-12-27T08:53:27.917Z",
+      "status": "formula_source_verified_pr_open_ci_pending",
+      "sourcePr": 1317,
+      "mainCommit": "687c40296145596b1d10627b089d48a754397d78",
+      "catalogCommit": "687c40296145596b1d10627b089d48a754397d78",
+      "formulaPr": 1322,
+      "formulaHash": "5c8eaa80d0437c6a91b6918ee1536389701fcb8d9768ff2a7be463972434e897",
+      "formulaVersion": "ES 262 V4",
+      "checkedAt": "2026-12-27T09:43:00Z"
+    },
+    "listed:72098462c39ce7c0b5f8411e": {
+      "id": "listed:72098462c39ce7c0b5f8411e",
+      "name": "에스테덤 엑셀라쥬NT 밤-크림",
+      "brand": "에스테덤",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceProductId": "1238",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+      "observedAt": "2026-12-27T08:53:27.917Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1317,
+      "mainCommit": "687c40296145596b1d10627b089d48a754397d78",
+      "catalogCommit": "687c40296145596b1d10627b089d48a754397d78"
+    },
+    "listed:72b4e2364c6263b0e5f28154": {
+      "id": "listed:72b4e2364c6263b0e5f28154",
+      "name": "에스테덤 엑셀라쥬NT 세럼",
+      "brand": "에스테덤",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "1211",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+      "observedAt": "2026-12-27T08:53:27.917Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1317,
+      "mainCommit": "687c40296145596b1d10627b089d48a754397d78",
+      "catalogCommit": "687c40296145596b1d10627b089d48a754397d78"
+    },
+    "listed:10d43e4fbfec38a2e0214462": {
+      "id": "listed:10d43e4fbfec38a2e0214462",
+      "name": "브이티 레드 부스터 리들샷 300",
+      "brand": "브이티",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceProductId": "1616",
+      "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+      "observedAt": "2026-12-27T08:53:27.917Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1314,
+      "mainCommit": "5b399ba489cb3bab0aa0d51bb1743ffcaa2f090e",
+      "catalogCommit": "687c40296145596b1d10627b089d48a754397d78"
     }
   }
 }
