@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T08:53:27.917Z",
-  "baseCommit": "687c40296145596b1d10627b089d48a754397d78",
+  "updatedAt": "2026-12-27T09:47:17Z",
+  "baseCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,14 +2380,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "엠도씨",
+  "nextBrandKey": "엠브리올리스",
   "counts": {
     "queue": 475,
     "brandsChecked": 475,
     "brandsFullyCovered": 37,
-    "newCandidates": 774,
-    "pendingPublication": 408,
-    "pendingPublicationCountBasis": "기존 운영 미반영 후보에 신규 5개 추가, 이번 운영 SHA에 새 포함된 9개는 배포 반영 확인(개별 UI 표본 4만 확인)."
+    "newCandidates": 778,
+    "pendingPublication": 412,
+    "pendingPublicationCountBasis": "기존 후보 408개에 신규 검색 누락 확인 4개를 추가. 이번 신규 운영 배포 없음."
   },
   "brands": {
     "스콧해미쉬": {
@@ -2854,17 +2854,12 @@
         "observation": "기존 5건 일치. 독립 판매처 전수 범위는 대조 대기."
       },
       "lastFaceCareRecheck": {
-        "checkedAt": "2026-12-26T04:48:56.121Z",
+        "checkedAt": "2026-12-27T09:47:17Z",
+        "url": "https://www.bioturm.co.kr/category/face-care/119/",
         "lastPage": 1,
-        "sourceUrl": "https://www.bioturm.co.kr/category/face-care/119/",
-        "confirmedExistingIds": [
-          "lookup:bioturm:950",
-          "lookup:bioturm:951",
-          "lookup:bioturm:957",
-          "listed:d32e6c6c75899def33124d8c",
-          "listed:26a417f7e89af509fb469061"
-        ],
-        "newCandidates": 0
+        "listed": 5,
+        "newCandidateCount": 0,
+        "details": "기록된 동일 5종 확인. 마리골드, 징크, 페이스, 집중보호, 실버. 판매처 전수 범위 미확인."
       },
       "latestAlternateFaceCareReview": {
         "checkedAt": "2026-12-22T03:47:29.000Z",
@@ -70842,7 +70837,12 @@
       "checkedAt": "2026-12-27T08:53:27.917Z",
       "existingLookupIds": [
         "listed:fa317d07e0027a01eafa9cea",
-        "listed:b8886270da16347cd8254ad6"
+        "listed:b8886270da16347cd8254ad6",
+        "listed:a50af7d49841db7e1c42f978",
+        "listed:7afb034ea83bcfc631890aba",
+        "listed:8c14b69a68147931d28c5662",
+        "listed:a416442665477e07a1bf9deb",
+        "listed:a9a5df8df485978e0c30409e"
       ],
       "categories": {
         "cleanser": "공식 전체·카테고리별·라인 목록에서 젤, 폼, 오일, 워터, 팩 클렌저를 확인 대상으로 확보. 퀴노아 젤의 본품·사진 확인. 이번 회차 코직 유자 클렌징 워터 250ml(SKU 114) 국내 원품 상세 확인. 팩 클렌저·모링가 오일 상세 대기.",
@@ -71007,13 +71007,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T08:53:27.917Z",
           "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1321,
           "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:7afb034ea83bcfc631890aba",
@@ -71031,13 +71034,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T08:53:27.917Z",
           "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1321,
           "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:8c14b69a68147931d28c5662",
@@ -71055,15 +71061,18 @@
           "market": "KR",
           "checkedAt": "2026-12-27T08:53:27.917Z",
           "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1321,
           "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
-          "formulaReviewHandoff": "after_main_search_registration",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
           "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
           "identityNote": "단품 SKU 110 270ml와 공식 세트 118 상품 고시 내 175ml 표기: 다른 용량/구성 가능, 동일 처방·용량으로 합치지 않음.",
-          "identityComparisonSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%8F%AC%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%84%B8%ED%8A%B8/118/category/49/display/1/"
+          "identityComparisonSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%8F%AC%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%84%B8%ED%8A%B8/118/category/49/display/1/",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:a416442665477e07a1bf9deb",
@@ -71081,13 +71090,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T08:53:27.917Z",
           "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1321,
           "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
         },
         {
           "id": "listed:a9a5df8df485978e0c30409e",
@@ -71105,13 +71117,16 @@
           "market": "KR",
           "checkedAt": "2026-12-27T08:53:27.917Z",
           "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1321,
           "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
         }
       ],
       "confirmedDetailsPendingSearch": [
@@ -71261,7 +71276,7 @@
         "MdoC"
       ],
       "status": "partial",
-      "checkedAt": "2026-12-15T05:43:13.030Z",
+      "checkedAt": "2026-12-27T09:47:17Z",
       "existingLookupIds": [
         "listed:569edcab053692e8e81dd06f",
         "listed:7a6b6a4d16f774a8b6125067",
@@ -71276,17 +71291,19 @@
         "cleanser": "공식 클렌징/스크럽/필링 1페이지 8개를 대조. 기존 블랙헤드 스크럽폼·안티아크네폼을 유지하고 릴리프 폼 150g 및 이지 투 폼 300ml를 등록.",
         "toner": "공식 스킨/토너 1페이지 7개를 대조. 기존 릴리프 토닉·세붐 토너 유지. 패드·세럼 미스트 등 용도 모호 품목은 상세 분류 확인 대기.",
         "serum": "공식 로션/세럼 1페이지 4개를 대조. 세붐 스트라이크 세럼 100ml 등록. 여행용 미니는 제외하고 릴리프 에센스 에멀젼은 얼굴 보습제로 후속 등록 대기.",
-        "moisturizer": "공식 에센스/크림 1페이지 9개를 대조. 멘진 앰플 크림 50g 등록, 기존 화이트닝 톤업 크림의 serum 오분류를 moisturizer로 수정. 추가 크림·겔 4개는 사진·용량 확인 대기."
+        "moisturizer": "공식 에센스/크림 및 로션/세럼 대조. 기존 울트라 수분 크림·톤업 크림 ID 유지. 에멀젼·수딩 겔·화이트닝 겔·샤벳 크림 4개는 #1323 CI 중."
       },
       "sources": [
         {
           "url": "https://www.mdockorea.com/shop/shopbrand.html?type=X&xcode=008",
           "scope": "국내 공식몰 전체상품",
           "pagesChecked": [
-            1
+            1,
+            2
           ],
-          "lastPage": null,
-          "status": "page_1_confirmed_full_last_page_not_independently_verified"
+          "lastPage": 2,
+          "status": "both_official_pages_and_terminal_pagination_checked",
+          "lastRecheckedAt": "2026-12-27T09:47:17Z"
         },
         {
           "url": "https://www.mdockorea.com/shop/shopbrand.html?mcode=001&type=M&xcode=008",
@@ -71294,8 +71311,9 @@
           "pagesChecked": [
             1
           ],
-          "lastPage": null,
-          "status": "page_1_confirmed_page_2_public_reader_inaccessible"
+          "lastPage": 1,
+          "status": "only_one_page_listed_and_checked",
+          "lastRecheckedAt": "2026-12-27T09:47:17Z"
         },
         {
           "url": "https://www.mdockorea.com/shop/shopbrand.html?mcode=002&type=M&xcode=008",
@@ -71303,8 +71321,9 @@
           "pagesChecked": [
             1
           ],
-          "lastPage": null,
-          "status": "page_1_confirmed_page_2_public_reader_inaccessible"
+          "lastPage": 1,
+          "status": "only_one_page_listed_and_checked",
+          "lastRecheckedAt": "2026-12-27T09:47:17Z"
         },
         {
           "url": "https://www.mdockorea.com/shop/shopbrand.html?mcode=004&type=M&xcode=008",
@@ -71312,8 +71331,9 @@
           "pagesChecked": [
             1
           ],
-          "lastPage": null,
-          "status": "page_1_confirmed_page_2_public_reader_inaccessible"
+          "lastPage": 1,
+          "status": "only_one_page_listed_and_checked",
+          "lastRecheckedAt": "2026-12-27T09:47:17Z"
         },
         {
           "url": "https://www.mdockorea.com/shop/shopbrand.html?mcode=005&type=M&xcode=008",
@@ -71321,8 +71341,9 @@
           "pagesChecked": [
             1
           ],
-          "lastPage": null,
-          "status": "page_1_confirmed_page_2_public_reader_inaccessible"
+          "lastPage": 1,
+          "status": "only_one_page_listed_and_checked",
+          "lastRecheckedAt": "2026-12-27T09:47:17Z"
         }
       ],
       "candidates": [
@@ -71405,6 +71426,98 @@
           "pr": 984,
           "prHead": "17c776a8bc1b0b46b09bb910fc24abfc21c7ed02",
           "mergeCommit": "431bafa8c97fea188eac6aefa716a81c7aa3a1a4"
+        },
+        {
+          "id": "listed:b74ebd64ccefbe0e6c2cc286",
+          "name": "엠도씨 릴리프 에센스 에멀젼",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "3",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=bmp7W1pF&branduid=3&current_category=008&mcode=004&scode=&search=&sort=manual&type=X&xcode=008",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=bmp7W1pF&branduid=3&current_category=008&mcode=004&scode=&search=&sort=manual&type=X&xcode=008",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=bmp7W1pF&branduid=3&current_category=008&mcode=004&scode=&search=&sort=manual&type=X&xcode=008",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000011087",
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보."
+        },
+        {
+          "id": "listed:473750e9a8825975f5dd624f",
+          "name": "엠도씨 릴리프 수딩 겔",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "volume": "100g",
+          "sourceProductId": "64",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=Zmx3UlQ%3D&branduid=64&current_category=008&mcode=005&scode=&search=&sort=manual&type=X&xcode=008",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=Zmx3UlQ%3D&branduid=64&current_category=008&mcode=005&scode=&search=&sort=manual&type=X&xcode=008",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=Zmx3UlQ%3D&branduid=64&current_category=008&mcode=005&scode=&search=&sort=manual&type=X&xcode=008",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": "https://www.mdoc.co.kr/global/pdf/MdoC_Brand_book.pdf#page=8",
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보."
+        },
+        {
+          "id": "listed:04b76b8d84866a7008da526e",
+          "name": "엠도씨 나이트 이펙트 화이트닝 겔",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "volume": "100g",
+          "sourceProductId": "65",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=65",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=65",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=65",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=0000009663644",
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보."
+        },
+        {
+          "id": "listed:7f423aed21617946df4d6aee",
+          "name": "엠도씨 수딩 샤벳 크림",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "sourceProductId": "2553277",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2553277",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2553277",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2553277",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": null,
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보.",
+          "volumeStatus": "unconfirmed_official_sku_identity_confirmed"
         }
       ],
       "confirmedDetailsPendingSearch": [
@@ -71416,7 +71529,9 @@
           "checkedAt": "2026-12-15T05:43:13.030Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "status": "detail_confirmed_pending_photo_volume_and_registration"
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1"
         },
         {
           "sourceProductId": "2553277",
@@ -71426,7 +71541,9 @@
           "checkedAt": "2026-12-15T05:43:13.030Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "status": "detail_confirmed_pending_photo_volume_and_registration"
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1"
         },
         {
           "sourceProductId": "65",
@@ -71436,7 +71553,9 @@
           "checkedAt": "2026-12-15T05:43:13.030Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "status": "detail_confirmed_pending_photo_volume_and_registration"
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1"
         },
         {
           "sourceProductId": "64",
@@ -71446,7 +71565,9 @@
           "checkedAt": "2026-12-15T05:43:13.030Z",
           "market": "KR",
           "discontinuedStatus": "not_indicated",
-          "status": "detail_confirmed_pending_photo_volume_and_registration"
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1"
         }
       ],
       "existingCatalogCorrection": {
@@ -71462,11 +71583,11 @@
         "observation": "공식 에센스/크림 분류와 제품 용도에 따라 기존 검색 ID를 유지한 채 카테고리만 수정."
       },
       "unconfirmed": [
-        "전체상품 및 네 대상 카테고리의 1페이지와 표시 건수는 확인했으나 공개 조회 도구에서 page=2 직접 확인이 되지 않아 실제 마지막 페이지는 미확인.",
-        "스킨/토너의 시카 클리어 패드·울트라 오일 세럼 미스트와 기타 항목은 공식 상세 용도·사진·정확 용량 대조 후 등록.",
-        "세트·여행용 미니·올인원·선케어·아이크림은 이번 신규 검색 범위에서 제외."
+        "독립 판매처 브랜드관의 전수 범위와 공개 사이트맵 미확인.",
+        "시카 클리어 패드·울트라 오일 세럼 미스트는 공식 상세 용도 대조 대기.",
+        "수딩 샤벳 크림 공식 SKU 확인, 용량 미확인."
       ],
-      "nextAction": "릴리프 에센스 에멀젼과 추가 크림·겔 4개의 공식 사진·용량을 확인해 다음 소량 등록. 동시에 카테고리 page=2 또는 모바일 목록으로 실제 마지막 페이지를 재확인. 기본 순회는 엠브리올리스로 진행."
+      "nextAction": "PR #1323 전체 CI 후 병합. 사진 담당에 제품 ID·공식 상세 인계. 범위 모호 스킨/토너 및 독립 판매처 후속 확인. 기본 순회 엠브리올리스."
     },
     "엠브리올리스": {
       "brand": "엠브리올리스",
@@ -96932,45 +97053,21 @@
   "publication": {
     "checkedAt": "2026-12-27T08:53:27.917Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-27T08:53:27.917Z",
-      "latestObservedMain": "687c40296145596b1d10627b089d48a754397d78",
+      "checkedAt": "2026-12-27T09:47:17Z",
+      "latestObservedMain": "d672935cdae3cd85e18216e51d631aeccdb500fd",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "aliasCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "readyState": "READY",
       "lastRequestAt": "2026-12-27T07:46:20.934Z",
-      "readyAt": "2026-12-27T07:46:58.839Z",
       "slotStartedAt": "2026-12-27T07:15:00Z",
-      "activeProductionRequests": 0,
+      "readyState": "READY",
       "currentSlotExistingRequests": 1,
+      "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
       "deploymentRequestedThisRound": false,
-      "status": "ready_alias_and_representative_ui_verified_deferred_new_request_current_slot",
-      "reason": "이전 회차 운영 요청 READY 및 alias 일치. 현재 구간 이미 1회 요청, 직전 후 6시간 미경과. 다음 허용 KST 22:46:20.934 이후 최신 CI 및 이력 재확인. 새 배포 없음.",
-      "releasedSearchIds": 9,
-      "releasedLookupIds": [
-        "listed:3484369c57b20608fe4138ce",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:06305b7644a505c8ebd4586c",
-        "listed:a704c932584e923bbb406893",
-        "listed:f2ac6fbbe7c915262fe1ae5e",
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:3ece0d2bd67c03c9c2e2818a",
-        "listed:33e969d0fda1443c63b911eb",
-        "listed:ebfc137f506e49e7e762b239"
-      ],
-      "productionSearchVerifiedIds": [
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:ebfc137f506e49e7e762b239",
-        "listed:3ece0d2bd67c03c9c2e2818a"
-      ],
-      "productionSearchVerifiedThisRun": 4,
-      "allProductsVerified": false,
-      "productionCatalogCount": 9184,
-      "formulaFilesChanged": false,
-      "latestMainWorkflowRunId": 52083592678,
-      "latestMainWorkflowStatus": "in_progress"
+      "productionSearchVerifiedThisRun": 0,
+      "lastVerifiedMainCandidate": "687c40296145596b1d10627b089d48a754397d78",
+      "lastVerifiedMainRunId": 52083592678,
+      "reason": "현재 구간 이미 1회, 6시간 미경과. 운영 alias 동일. 이전 회차 UI 4건 기록 유지. 최신 main CI 재확인 후 다음 운영 구간."
     },
     "latestBrandCycleDeployment": {
       "checkedAt": "2026-12-27T08:53:27.917Z",
@@ -97133,7 +97230,7 @@
       "volume": "100ml",
       "operating": "국내 전성분 확인됨"
     },
-    "latestUnpublishedMain": "3c04334c0ab1c02cc8fbd45c2f190130cf2267aa",
+    "latestUnpublishedMain": "d672935cdae3cd85e18216e51d631aeccdb500fd",
     "production": 0,
     "latestProductionAttempt": {
       "status": "ready_alias_and_representative_ui_verified",
@@ -99465,7 +99562,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
+    "latestObservedMain": "d672935cdae3cd85e18216e51d631aeccdb500fd",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -102868,6 +102965,252 @@
           "scopeEvidence": "국내 단품 30ml 공식 상세 및 상품명, 얼굴용 세럼 고시 확인."
         }
       ]
+    },
+    "brandSearchEvidenceHandoffMdoc": {
+      "checkedAt": "2026-12-27T09:47:17Z",
+      "searchPr": 1323,
+      "head": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "id": "listed:b74ebd64ccefbe0e6c2cc286",
+          "name": "엠도씨 릴리프 에센스 에멀젼",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "3",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=bmp7W1pF&branduid=3&current_category=008&mcode=004&scode=&search=&sort=manual&type=X&xcode=008",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=bmp7W1pF&branduid=3&current_category=008&mcode=004&scode=&search=&sort=manual&type=X&xcode=008",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=bmp7W1pF&branduid=3&current_category=008&mcode=004&scode=&search=&sort=manual&type=X&xcode=008",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000011087",
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보."
+        },
+        {
+          "id": "listed:473750e9a8825975f5dd624f",
+          "name": "엠도씨 릴리프 수딩 겔",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "volume": "100g",
+          "sourceProductId": "64",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=Zmx3UlQ%3D&branduid=64&current_category=008&mcode=005&scode=&search=&sort=manual&type=X&xcode=008",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=Zmx3UlQ%3D&branduid=64&current_category=008&mcode=005&scode=&search=&sort=manual&type=X&xcode=008",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?GfDT=Zmx3UlQ%3D&branduid=64&current_category=008&mcode=005&scode=&search=&sort=manual&type=X&xcode=008",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": "https://www.mdoc.co.kr/global/pdf/MdoC_Brand_book.pdf#page=8",
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보."
+        },
+        {
+          "id": "listed:04b76b8d84866a7008da526e",
+          "name": "엠도씨 나이트 이펙트 화이트닝 겔",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "volume": "100g",
+          "sourceProductId": "65",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=65",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=65",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=65",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=0000009663644",
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보."
+        },
+        {
+          "id": "listed:7f423aed21617946df4d6aee",
+          "name": "엠도씨 수딩 샤벳 크림",
+          "brand": "엠도씨",
+          "brandAlias": "MdoC",
+          "category": "moisturizer",
+          "sourceProductId": "2553277",
+          "listingUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2553277",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2553277",
+          "officialDetailUrl": "https://www.mdockorea.com/shop/shopdetail.html?branduid=2553277",
+          "market": "KR",
+          "checkedAt": "2026-12-27T09:47:17Z",
+          "discontinuedStatus": "not_indicated",
+          "volumeEvidenceUrl": null,
+          "status": "search_pr_open",
+          "searchPr": 1323,
+          "searchHead": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 제품 상세를 동일 ID로 인계. 대표 이미지 URL은 이번 회차 미확보.",
+          "volumeStatus": "unconfirmed_official_sku_identity_confirmed"
+        }
+      ]
+    },
+    "brandSearchEvidenceHandoffAxisYFollowUp": {
+      "checkedAt": "2026-12-27T09:47:17Z",
+      "searchPr": 1321,
+      "head": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+      "status": "merged_main_pending_production",
+      "items": [
+        {
+          "id": "listed:a50af7d49841db7e1c42f978",
+          "name": "엑시스와이 레티놀 딥 퍼밍 세럼",
+          "category": "serum",
+          "sourceProductId": "119",
+          "listingUrl": "https://www.axis-y.co.kr/product/%EB%A0%88%ED%8B%B0%EB%86%80-%EB%94%A5-%ED%8D%BC%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/119/category/24/display/1/",
+          "brand": "엑시스와이",
+          "brandAlias": "AXIS-Y",
+          "volume": "30ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.axis-y.co.kr/product/%EB%A0%88%ED%8B%B0%EB%86%80-%EB%94%A5-%ED%8D%BC%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/119/category/24/display/1/",
+          "officialDetailUrl": "https://www.axis-y.co.kr/product/%EB%A0%88%ED%8B%B0%EB%86%80-%EB%94%A5-%ED%8D%BC%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/119/category/24/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T08:53:27.917Z",
+          "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
+          "status": "merged_main",
+          "searchPr": 1321,
+          "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
+        },
+        {
+          "id": "listed:7afb034ea83bcfc631890aba",
+          "name": "엑시스와이 코직 유자 클렌징 워터",
+          "category": "cleanser",
+          "sourceProductId": "114",
+          "listingUrl": "https://www.axis-y.co.kr/product/%EC%BD%94%EC%A7%81-%EC%9C%A0%EC%9E%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-250ml/114/category/24/display/1/",
+          "brand": "엑시스와이",
+          "brandAlias": "AXIS-Y",
+          "volume": "250ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.axis-y.co.kr/product/%EC%BD%94%EC%A7%81-%EC%9C%A0%EC%9E%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-250ml/114/category/24/display/1/",
+          "officialDetailUrl": "https://www.axis-y.co.kr/product/%EC%BD%94%EC%A7%81-%EC%9C%A0%EC%9E%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-250ml/114/category/24/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T08:53:27.917Z",
+          "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
+          "status": "merged_main",
+          "searchPr": 1321,
+          "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
+        },
+        {
+          "id": "listed:8c14b69a68147931d28c5662",
+          "name": "엑시스와이 트리플 PDRN 젤 토너",
+          "category": "toner",
+          "sourceProductId": "110",
+          "listingUrl": "https://axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EC%A0%A4-%ED%86%A0%EB%84%88-270ml/110/category/43/display/1/",
+          "brand": "엑시스와이",
+          "brandAlias": "AXIS-Y",
+          "volume": "270ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EC%A0%A4-%ED%86%A0%EB%84%88-270ml/110/category/43/display/1/",
+          "officialDetailUrl": "https://axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EC%A0%A4-%ED%86%A0%EB%84%88-270ml/110/category/43/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T08:53:27.917Z",
+          "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
+          "status": "merged_main",
+          "searchPr": 1321,
+          "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "identityNote": "단품 SKU 110 270ml와 공식 세트 118 상품 고시 내 175ml 표기: 다른 용량/구성 가능, 동일 처방·용량으로 합치지 않음.",
+          "identityComparisonSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%8F%AC%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%84%B8%ED%8A%B8/118/category/49/display/1/",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
+        },
+        {
+          "id": "listed:a416442665477e07a1bf9deb",
+          "name": "엑시스와이 바이옴 컴포팅 인퓨즈드 토너",
+          "category": "toner",
+          "sourceProductId": "61",
+          "listingUrl": "https://axis-y.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%BB%B4%ED%8F%AC%ED%8C%85-%EC%9D%B8%ED%93%A8%EC%A6%88%EB%93%9C-%ED%86%A0%EB%84%88-200ml/61/category/43/display/1/",
+          "brand": "엑시스와이",
+          "brandAlias": "AXIS-Y",
+          "volume": "200ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://axis-y.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%BB%B4%ED%8F%AC%ED%8C%85-%EC%9D%B8%ED%93%A8%EC%A6%88%EB%93%9C-%ED%86%A0%EB%84%88-200ml/61/category/43/display/1/",
+          "officialDetailUrl": "https://axis-y.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%BB%B4%ED%8F%AC%ED%8C%85-%EC%9D%B8%ED%93%A8%EC%A6%88%EB%93%9C-%ED%86%A0%EB%84%88-200ml/61/category/43/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T08:53:27.917Z",
+          "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
+          "status": "merged_main",
+          "searchPr": 1321,
+          "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
+        },
+        {
+          "id": "listed:a9a5df8df485978e0c30409e",
+          "name": "엑시스와이 어성초 마이타입 수분크림",
+          "category": "moisturizer",
+          "sourceProductId": "58",
+          "listingUrl": "https://www.axis-y.co.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%A7%88%EC%9D%B4%ED%83%80%EC%9E%85-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-60ml/58/category/24/display/1/",
+          "brand": "엑시스와이",
+          "brandAlias": "AXIS-Y",
+          "volume": "60ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "sourceUrl": "https://www.axis-y.co.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%A7%88%EC%9D%B4%ED%83%80%EC%9E%85-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-60ml/58/category/24/display/1/",
+          "officialDetailUrl": "https://www.axis-y.co.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%A7%88%EC%9D%B4%ED%83%80%EC%9E%85-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-60ml/58/category/24/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T08:53:27.917Z",
+          "discontinuedStatus": "unconfirmed_no_notice_official_domestic_detail",
+          "status": "merged_main",
+          "searchPr": 1321,
+          "searchHead": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+          "photoStatus": "pending_independent_photo_review",
+          "photoObservation": "공식 상세 확인; 대표 이미지 URL 미확보, 별도 담당 대기. 게시 승인 아님.",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
+          "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+          "mergedAt": "2026-12-27T09:47:17Z",
+          "productionStatus": "pending_verified_release"
+        }
+      ],
+      "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
     }
   },
   "queueExclusions": {
@@ -102876,140 +103219,72 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T08:53:27.917Z",
-    "latestObservedMain": "687c40296145596b1d10627b089d48a754397d78",
+    "checkedAt": "2026-12-27T09:47:17Z",
+    "latestObservedMain": "d672935cdae3cd85e18216e51d631aeccdb500fd",
     "checkedBrands": [
-      "엑시스와이"
+      "엠도씨",
+      "비오투름"
     ],
     "newQueueBrands": 0,
-    "newCandidates": 5,
-    "mainSearchRegistered": 4,
-    "productionSearchVerified": 4,
+    "newCandidates": 4,
+    "mainSearchRegistered": 5,
+    "productionSearchVerified": 0,
     "mainSearchRegistrations": [
       {
-        "pr": 1314,
-        "commit": "5b399ba489cb3bab0aa0d51bb1743ffcaa2f090e",
-        "head": "91272c72fe3e5449d0153f33ba7416d70e5741f2",
+        "pr": 1321,
+        "commit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
+        "head": "94cb1ceb086e39f225573070500ae7a8acb0780f",
         "ids": [
-          "listed:10d43e4fbfec38a2e0214462"
+          "listed:a50af7d49841db7e1c42f978",
+          "listed:7afb034ea83bcfc631890aba",
+          "listed:8c14b69a68147931d28c5662",
+          "listed:a416442665477e07a1bf9deb",
+          "listed:a9a5df8df485978e0c30409e"
         ],
-        "validationRun": 52076418160
-      },
-      {
-        "pr": 1317,
-        "commit": "687c40296145596b1d10627b089d48a754397d78",
-        "head": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
-        "ids": [
-          "listed:c5599f6697a10da6feb2cba6",
-          "listed:72098462c39ce7c0b5f8411e",
-          "listed:72b4e2364c6263b0e5f28154"
-        ],
-        "validationRun": 52076751401
+        "validationRun": 52084075707
       }
     ],
     "searchPrs": [
       {
-        "pr": 1314,
-        "commit": "5b399ba489cb3bab0aa0d51bb1743ffcaa2f090e",
-        "head": "91272c72fe3e5449d0153f33ba7416d70e5741f2",
-        "ids": [
-          "listed:10d43e4fbfec38a2e0214462"
-        ],
-        "validationRun": 52076418160,
-        "status": "merged_main_pending_production"
-      },
-      {
-        "pr": 1317,
-        "commit": "687c40296145596b1d10627b089d48a754397d78",
-        "head": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
-        "ids": [
-          "listed:c5599f6697a10da6feb2cba6",
-          "listed:72098462c39ce7c0b5f8411e",
-          "listed:72b4e2364c6263b0e5f28154"
-        ],
-        "validationRun": 52076751401,
-        "status": "merged_main_pending_production"
-      },
-      {
-        "pr": 1321,
-        "head": "94cb1ceb086e39f225573070500ae7a8acb0780f",
+        "pr": 1323,
+        "head": "6e9b45b0b5c05187ae2ca10d16d4a886559bd0d1",
         "status": "open_ci_pending",
-        "localSearchRegressionPassed": 16,
-        "workflowRuns": [
-          {
-            "id": 52084075639,
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52084075665,
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52084075670,
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52084075707,
-            "status": "in_progress",
-            "conclusion": null
-          }
+        "localSearchRegressionPassed": 4,
+        "ids": [
+          "listed:b74ebd64ccefbe0e6c2cc286",
+          "listed:473750e9a8825975f5dd624f",
+          "listed:04b76b8d84866a7008da526e",
+          "listed:7f423aed21617946df4d6aee"
         ]
       }
     ],
-    "nextBrandKey": "엠도씨",
+    "nextBrandKey": "엠브리올리스",
     "cumulativeProgress": {
       "queue": 475,
       "brandsChecked": 475,
-      "brandsFullyCovered": 37,
-      "firstPassCoverage": "전체 착수, 전수 확인 완료 범위만 37브랜드."
+      "brandsFullyCovered": 37
     },
     "production": {
-      "checkedAt": "2026-12-27T08:53:27.917Z",
-      "latestObservedMain": "687c40296145596b1d10627b089d48a754397d78",
+      "checkedAt": "2026-12-27T09:47:17Z",
+      "latestObservedMain": "d672935cdae3cd85e18216e51d631aeccdb500fd",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-      "aliasCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "readyState": "READY",
       "lastRequestAt": "2026-12-27T07:46:20.934Z",
-      "readyAt": "2026-12-27T07:46:58.839Z",
       "slotStartedAt": "2026-12-27T07:15:00Z",
-      "activeProductionRequests": 0,
+      "readyState": "READY",
       "currentSlotExistingRequests": 1,
+      "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T13:46:20.934Z",
       "deploymentRequestedThisRound": false,
-      "status": "ready_alias_and_representative_ui_verified_deferred_new_request_current_slot",
-      "reason": "이전 회차 운영 요청 READY 및 alias 일치. 현재 구간 이미 1회 요청, 직전 후 6시간 미경과. 다음 허용 KST 22:46:20.934 이후 최신 CI 및 이력 재확인. 새 배포 없음.",
-      "releasedSearchIds": 9,
-      "releasedLookupIds": [
-        "listed:3484369c57b20608fe4138ce",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:06305b7644a505c8ebd4586c",
-        "listed:a704c932584e923bbb406893",
-        "listed:f2ac6fbbe7c915262fe1ae5e",
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:3ece0d2bd67c03c9c2e2818a",
-        "listed:33e969d0fda1443c63b911eb",
-        "listed:ebfc137f506e49e7e762b239"
-      ],
-      "productionSearchVerifiedIds": [
-        "listed:94d3e26995bfed56a6c73257",
-        "listed:0ad785c9f9b1050d07d6bc10",
-        "listed:ebfc137f506e49e7e762b239",
-        "listed:3ece0d2bd67c03c9c2e2818a"
-      ],
-      "productionSearchVerifiedThisRun": 4,
-      "allProductsVerified": false,
-      "productionCatalogCount": 9184,
-      "formulaFilesChanged": false,
-      "latestMainWorkflowRunId": 52083592678,
-      "latestMainWorkflowStatus": "in_progress"
+      "productionSearchVerifiedThisRun": 0,
+      "lastVerifiedMainCandidate": "687c40296145596b1d10627b089d48a754397d78",
+      "lastVerifiedMainRunId": 52083592678,
+      "reason": "현재 구간 이미 1회, 6시간 미경과. 운영 alias 동일. 이전 회차 UI 4건 기록 유지. 최신 main CI 재확인 후 다음 운영 구간."
     },
     "blockedSources": [],
     "unconfirmedSources": [
-      "AXIS-Y 공식 별도 세안제 카테고리/사이트맵 및 독립 판매처 전 범위 미확인; 조회한 공식 상세 정상."
+      "엠도씨 공개 사이트맵 및 독립 판매처 전수",
+      "비오투름 독립 판매처 전수"
     ]
   },
   "formulaReviewHandoffs": [
@@ -108255,6 +108530,71 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1314,
       "mainCommit": "5b399ba489cb3bab0aa0d51bb1743ffcaa2f090e"
+    },
+    {
+      "id": "listed:a50af7d49841db7e1c42f978",
+      "name": "엑시스와이 레티놀 딥 퍼밍 세럼",
+      "brand": "엑시스와이",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "119",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%EB%A0%88%ED%8B%B0%EB%86%80-%EB%94%A5-%ED%8D%BC%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/119/category/24/display/1/",
+      "observedAt": "2026-12-27T09:47:17Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1321,
+      "mainCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
+    },
+    {
+      "id": "listed:7afb034ea83bcfc631890aba",
+      "name": "엑시스와이 코직 유자 클렌징 워터",
+      "brand": "엑시스와이",
+      "category": "cleanser",
+      "volume": "250ml",
+      "sourceProductId": "114",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%EC%BD%94%EC%A7%81-%EC%9C%A0%EC%9E%90-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-250ml/114/category/24/display/1/",
+      "observedAt": "2026-12-27T09:47:17Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1321,
+      "mainCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
+    },
+    {
+      "id": "listed:8c14b69a68147931d28c5662",
+      "name": "엑시스와이 트리플 PDRN 젤 토너",
+      "brand": "엑시스와이",
+      "category": "toner",
+      "volume": "270ml",
+      "sourceProductId": "110",
+      "sourceUrl": "https://axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EC%A0%A4-%ED%86%A0%EB%84%88-270ml/110/category/43/display/1/",
+      "observedAt": "2026-12-27T09:47:17Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1321,
+      "mainCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
+    },
+    {
+      "id": "listed:a416442665477e07a1bf9deb",
+      "name": "엑시스와이 바이옴 컴포팅 인퓨즈드 토너",
+      "brand": "엑시스와이",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "61",
+      "sourceUrl": "https://axis-y.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%BB%B4%ED%8F%AC%ED%8C%85-%EC%9D%B8%ED%93%A8%EC%A6%88%EB%93%9C-%ED%86%A0%EB%84%88-200ml/61/category/43/display/1/",
+      "observedAt": "2026-12-27T09:47:17Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1321,
+      "mainCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
+    },
+    {
+      "id": "listed:a9a5df8df485978e0c30409e",
+      "name": "엑시스와이 어성초 마이타입 수분크림",
+      "brand": "엑시스와이",
+      "category": "moisturizer",
+      "volume": "60ml",
+      "sourceProductId": "58",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%A7%88%EC%9D%B4%ED%83%80%EC%9E%85-%EC%88%98%EB%B6%84%ED%81%AC%EB%A6%BC-60ml/58/category/24/display/1/",
+      "observedAt": "2026-12-27T09:47:17Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1321,
+      "mainCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -108953,6 +109293,19 @@
       "status": "search_merged_pending_independent_formula_review",
       "sourcePr": 1317,
       "mainCommit": "687c40296145596b1d10627b089d48a754397d78"
+    },
+    {
+      "id": "listed:8c14b69a68147931d28c5662",
+      "brand": "엑시스와이",
+      "name": "엑시스와이 트리플 PDRN 젤 토너",
+      "sourceProductId": "110",
+      "sourceUrl": "https://axis-y.co.kr/product/%ED%8A%B8%EB%A6%AC%ED%94%8C-pdrn-%EC%A0%A4-%ED%86%A0%EB%84%88-270ml/110/category/43/display/1/",
+      "comparisonSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%8F%AC%EC%BA%90%EC%8A%A4%ED%8A%B8-%EC%84%B8%ED%8A%B8/118/category/49/display/1/",
+      "observedAt": "2026-12-27T09:47:17Z",
+      "observation": "단품 SKU 110 270ml와 공식 세트 118 상품 고시 내 175ml 표기: 다른 용량/구성 가능, 동일 처방·용량으로 합치지 않음.",
+      "status": "search_merged_pending_independent_formula_review",
+      "sourcePr": 1321,
+      "mainCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd"
     }
   ]
 }
