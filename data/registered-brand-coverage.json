@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:47:34Z",
-  "baseCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+  "updatedAt": "2026-12-27T07:44:57Z",
+  "baseCommit": "8b509e010b243477e07cd89167752635ea577c36",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,13 +2380,13 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "에스테덤",
+  "nextBrandKey": "엑시스와이",
   "counts": {
     "queue": 475,
     "brandsChecked": 475,
     "brandsFullyCovered": 37,
-    "newCandidates": 766,
-    "pendingPublication": 409,
+    "newCandidates": 769,
+    "pendingPublication": 412,
     "pendingPublicationCountBasis": "운영에 미반영된 이전 후보 유지, 이 회차 확인한 신규 후보를 추가."
   },
   "brands": {
@@ -69665,10 +69665,10 @@
       "status": "partial",
       "checkedAt": "2026-12-14T16:17:36.943Z",
       "categories": {
-        "cleanser": "NAOS Face 1~4페이지와 공식 상세를 대조. 퓨어 클렌징 폼 150mL를 신규 국내 단품으로 직접 확인.",
-        "toner": "NAOS Face 1~4페이지와 공식 상세를 대조. 카밍 리하이드레이팅 로션 200mL를 신규 국내 단품으로 직접 확인.",
-        "serum": "NAOS Face 1~4페이지와 공식 상세를 대조. 인텐시브 비타민 E2 세럼 30mL를 신규 국내 단품으로 직접 확인. 셀룰러 컨센트레이트 세럼 30ml(1402)를 추가 대조.",
-        "moisturizer": "NAOS Face 1~4페이지와 공식 상세를 대조. 리프트 앤 리페어 크림 50mL를 신규 국내 단품으로 직접 확인."
+        "cleanser": "Face 1~4페이지 확인. 기존 113·밀크 200ml 매칭; 1348 리뉴얼 및 소용량 1449 별도 동일품 여부 대기. 1209/1464 모공팩 용도 대조 대기.",
+        "toner": "Face 1~4페이지 확인. 1392 200ml 및 1335 400ml 기존 제품; 1450 50ml 정규 판매 구분 대기.",
+        "serum": "Face 1~4페이지 확인. 1520·1211 직접 상세 확인 PR #1317. 1489·1364·1539·961 옵션 및 상세 대기.",
+        "moisturizer": "Face 1~4페이지 확인. 1238 직접 상세에서 얼굴용 남겨 쓰는 밤-크림 확인(클렌징밤 아님). 1318·1259·1470·1469 등 추가 상세/동일품 대조 대기."
       },
       "sources": [
         {
@@ -69725,6 +69725,113 @@
           "pagesChecked": [],
           "lastPage": null,
           "note": "색인별 표시 총량 59~62로 다르며 같은 시점의 전체 스냅샷으로 간주하지 않음."
+        },
+        {
+          "url": "https://naosmall.kr/product/list.html?cate_no=143",
+          "scope": "공식 Face 전 페이지 실제 DOM 상품 ID 대조",
+          "pagesChecked": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "lastPage": 4,
+          "observedListingRows": 58,
+          "pageProductIds": [
+            [
+              "860",
+              "270",
+              "1002",
+              "872",
+              "117",
+              "1507",
+              "1335",
+              "727",
+              "1209",
+              "859",
+              "118",
+              "113",
+              "106",
+              "1510",
+              "1447",
+              "1348"
+            ],
+            [
+              "973",
+              "1345",
+              "231",
+              "116",
+              "1489",
+              "1449",
+              "1420",
+              "1351",
+              "1318",
+              "1259",
+              "1227",
+              "1226",
+              "1165",
+              "817",
+              "115",
+              "1539"
+            ],
+            [
+              "1523",
+              "1520",
+              "1470",
+              "1469",
+              "1464",
+              "1450",
+              "1430",
+              "1429",
+              "1405",
+              "1403",
+              "1402",
+              "1397",
+              "1394",
+              "1392",
+              "1387",
+              "1364"
+            ],
+            [
+              "1265",
+              "1241",
+              "1238",
+              "1211",
+              "1131",
+              "1000",
+              "961",
+              "132",
+              "1319",
+              "1426"
+            ]
+          ],
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "status": "all_pages_read_product_level_partial",
+          "note": "16+16+16+10 행·4 페이지. 공급처별/소용량 정규 판매 및 추가 상품 세부 대조 대기."
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "scope": "국내 공식 단품 상세",
+          "sourceProductId": "1520",
+          "status": "search_pr_open",
+          "pr": 1317,
+          "checkedAt": "2026-12-27T07:44:57Z"
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "scope": "국내 공식 단품 상세",
+          "sourceProductId": "1238",
+          "status": "search_pr_open",
+          "pr": 1317,
+          "checkedAt": "2026-12-27T07:44:57Z"
+        },
+        {
+          "url": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "scope": "국내 공식 단품 상세",
+          "sourceProductId": "1211",
+          "status": "search_pr_open",
+          "pr": 1317,
+          "checkedAt": "2026-12-27T07:44:57Z"
         }
       ],
       "existingLookupIds": [
@@ -69834,9 +69941,86 @@
           "checkedAt": "2026-12-14T16:49:29Z",
           "market": "KR",
           "discontinued": false,
-          "status": "pr_955_ci_pending",
+          "status": "main_search_confirmed_legacy_production_unchecked",
           "pr": 955,
-          "prHead": "f896ef6e2108e7528de387919c4f923972174e9b"
+          "prHead": "f896ef6e2108e7528de387919c4f923972174e9b",
+          "mainObservedAt": "2026-12-27T07:44:57Z",
+          "mainObservedCommit": "8b509e010b243477e07cd89167752635ea577c36"
+        },
+        {
+          "id": "listed:c5599f6697a10da6feb2cba6",
+          "name": "에스테덤 인텐시브 레티놀+ 오일 세럼",
+          "category": "serum",
+          "sourceProductId": "1520",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "volume": "15ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "discontinuedStatus": "unconfirmed_no_notice_available_for_purchase",
+          "status": "search_pr_open",
+          "searchPr": 1317,
+          "searchHead": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+          "representativeImageCandidateUrl": "https://naosmall.kr/web/product/extra/small/202604/95b6bf065f11d2c7c87d76f30dd0d28e.jpg",
+          "representativeImageSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "국내 단품 15ml 공식 상세 표시 및 실제 정면 포장 확인; 현행 ES262 V4 고시 색인; 이전 1317 ES262 V3 미활성으로 개별 구분."
+        },
+        {
+          "id": "listed:72098462c39ce7c0b5f8411e",
+          "name": "에스테덤 엑셀라쥬NT 밤-크림",
+          "category": "moisturizer",
+          "sourceProductId": "1238",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "volume": "50ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "discontinuedStatus": "unconfirmed_no_notice_available_for_purchase",
+          "status": "search_pr_open",
+          "searchPr": 1317,
+          "searchHead": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+          "representativeImageCandidateUrl": "https://naosmall.kr/web/product/big/202611/e46f4eab8387ea47c3e6c1ae589bc367.png",
+          "representativeImageSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "국내 공식 제품 상세와 고시의 얼굴 도포 용도로 보습 밤-크림 확인. 세안용 아님."
+        },
+        {
+          "id": "listed:72b4e2364c6263b0e5f28154",
+          "name": "에스테덤 엑셀라쥬NT 세럼",
+          "category": "serum",
+          "sourceProductId": "1211",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "volume": "30ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "discontinuedStatus": "unconfirmed_no_notice_available_for_purchase",
+          "status": "search_pr_open",
+          "searchPr": 1317,
+          "searchHead": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+          "representativeImageCandidateUrl": "https://naosmall.kr/web/product/big/202611/5ae03aa5b84cd04f993a649898101fe9.png",
+          "representativeImageSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "국내 단품 30ml 공식 상세 및 상품명, 얼굴용 세럼 고시 확인."
         }
       ],
       "excluded": [
@@ -69851,12 +70035,12 @@
         }
       ],
       "unconfirmed": [
-        "공식 Face 목록 표시 총량이 같은 날 58개에서 59개로 달라진 원인과 추가 1개 품목.",
-        "공식 Face 목록의 나머지 품목별 기존 17개 검색 ID·제외 범위·국내 단품 여부의 완전 대조.",
-        "레티놀+ 오일 세럼 15ml SKU 1520은 공식 고시 색인에서 확인. 직접 상세 화면·제품 사진 재확인 대기."
+        "독립 국내 판매처 및 공식 사이트맵 범위 미확인.",
+        "Face 1~4페이지 실제 58행 확인; 상세 제품 정체성 대조 대기: 1348,1449,1209,1464,1450,1489,1364,1539,961,1318,1259,1470,1469. 소용량 정규 판매 및 리뉴얼 동일성은 추측 금지.",
+        "1520 구 1317 공식 색인 ES262 V3와 현행 1520 ES262 V4의 처방 상세 대조는 검수 담당. 구 1317 별도 활성화 안 함."
       ],
-      "nextAction": "PR #955 CI와 배포 후 대표 상품 조회 확인. 페이스 전체의 품목별 대조와 1520 상세·사진 확인을 후속 조사로 남김.",
-      "recheckedAt": "2026-12-14T16:49:29Z"
+      "nextAction": "PR #1317 전체 CI와 가드 확인 후 병합, 나머지 공식 단품 상세·용량·리뉴얼 및 독립 판매처 범위 조사.",
+      "recheckedAt": "2026-12-27T07:44:57Z"
     },
     "에스트라": {
       "brand": "에스트라",
@@ -96302,7 +96486,7 @@
           "formulaVerified": false,
           "id": "listed:10d43e4fbfec38a2e0214462",
           "searchPr": 1314,
-          "searchHead": "561e5693bb5077651fe577f485326784d8503446",
+          "searchHead": "91272c72fe3e5449d0153f33ba7416d70e5741f2",
           "formulaReviewHandoff": "after_main_search_registration"
         }
       ],
@@ -96437,14 +96621,16 @@
           "officialDetailUrl": "https://cosdebaha.co.kr/products/gs-toner-200/",
           "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1313,
           "searchHead": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
           "representativeImageCandidateUrl": "https://gdimg.gmarket.co.kr/2139959657/still/600?ver=1794807992",
           "representativeImageSourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "GS Facial Toner 200mL 단독 정면. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "mergeCommit": "8b509e010b243477e07cd89167752635ea577c36",
+          "mainCommit": "8b509e010b243477e07cd89167752635ea577c36"
         }
       ],
       "nextAction": "PR #1313의 CI 확인. CF·VC 독립 국내 판매 상세와 브랜드관 후속 목록 확인."
@@ -97514,7 +97700,7 @@
         ]
       }
     ],
-    "mainSearchRegisteredThisRun": 8,
+    "mainSearchRegisteredThisRun": 1,
     "latestProductionComparison": {
       "main": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
       "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
@@ -99185,7 +99371,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+    "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -99850,29 +100036,29 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-27T05:47:34Z",
-      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+      "checkedAt": "2026-12-27T07:44:57Z",
+      "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
       "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "readyState": "READY",
       "lastRequestAt": "2026-12-27T01:46:10.000Z",
       "lastCreatedAt": "2026-12-27T01:46:12.666Z",
-      "slotStartedAt": "2026-12-27T01:15:00Z",
+      "slotStartedAt": "2026-12-27T07:15:00Z",
       "activeProductionRequests": 0,
-      "currentSlotExistingRequests": 1,
+      "currentSlotExistingRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
-      "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
-      "mainWorkflowRunId": 52060927253,
+      "latestVerifiedMainCandidate": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "mainWorkflowRunId": 52069426962,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
-      "mainAheadBy": 13,
+      "mainAheadBy": 16,
       "deploymentRequestedThisRound": false,
       "requestCreated": false,
-      "status": "waiting_six_hour_interval_and_slot",
-      "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
+      "status": "waiting_six_hour_interval",
+      "reason": "직전 운영 생성 후 6시간 미경과; 07:46:12.666Z 이후 기록·alias·최신 CI 재조회.",
       "productionSearchVerifiedIds": [],
-      "latestMainWorkflowRunId": 52064656632,
+      "latestMainWorkflowRunId": 52076364011,
       "latestMainWorkflowStatus": "in_progress",
       "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
@@ -102428,7 +102614,7 @@
       "checkedAt": "2026-12-27T05:47:34Z",
       "searchPr": 1313,
       "head": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
-      "status": "open_ci_pending",
+      "status": "merged_main_pending_production",
       "items": [
         {
           "name": "코스드바하 GS 페이셜 토너",
@@ -102446,22 +102632,24 @@
           "officialDetailUrl": "https://cosdebaha.co.kr/products/gs-toner-200/",
           "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main",
           "searchPr": 1313,
           "searchHead": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
           "representativeImageCandidateUrl": "https://gdimg.gmarket.co.kr/2139959657/still/600?ver=1794807992",
           "representativeImageSourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=2139959657",
           "photoStatus": "pending_independent_photo_review",
           "photoObservation": "GS Facial Toner 200mL 단독 정면. 이용 및 게시 검수 대기.",
-          "formulaReviewHandoff": "after_main_search_registration"
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "mainCommit": "8b509e010b243477e07cd89167752635ea577c36"
         }
-      ]
+      ],
+      "mergeCommit": "8b509e010b243477e07cd89167752635ea577c36"
     },
     "brandSearchEvidenceHandoffVtRedBooster": {
       "checkedAt": "2026-12-27T05:47:34Z",
       "searchPr": 1314,
-      "head": "561e5693bb5077651fe577f485326784d8503446",
-      "status": "open_ci_pending",
+      "head": "91272c72fe3e5449d0153f33ba7416d70e5741f2",
+      "status": "updated_head_ci_pending_after_conflict_resolution",
       "items": [
         {
           "brand": "브이티",
@@ -102485,8 +102673,91 @@
           "formulaVerified": false,
           "id": "listed:10d43e4fbfec38a2e0214462",
           "searchPr": 1314,
-          "searchHead": "561e5693bb5077651fe577f485326784d8503446",
+          "searchHead": "91272c72fe3e5449d0153f33ba7416d70e5741f2",
           "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ]
+    },
+    "brandSearchEvidenceHandoffEsthederm": {
+      "checkedAt": "2026-12-27T07:44:57Z",
+      "searchPr": 1317,
+      "head": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "id": "listed:c5599f6697a10da6feb2cba6",
+          "name": "에스테덤 인텐시브 레티놀+ 오일 세럼",
+          "category": "serum",
+          "sourceProductId": "1520",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "volume": "15ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "discontinuedStatus": "unconfirmed_no_notice_available_for_purchase",
+          "status": "search_pr_open",
+          "searchPr": 1317,
+          "searchHead": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+          "representativeImageCandidateUrl": "https://naosmall.kr/web/product/extra/small/202604/95b6bf065f11d2c7c87d76f30dd0d28e.jpg",
+          "representativeImageSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "국내 단품 15ml 공식 상세 표시 및 실제 정면 포장 확인; 현행 ES262 V4 고시 색인; 이전 1317 ES262 V3 미활성으로 개별 구분."
+        },
+        {
+          "id": "listed:72098462c39ce7c0b5f8411e",
+          "name": "에스테덤 엑셀라쥬NT 밤-크림",
+          "category": "moisturizer",
+          "sourceProductId": "1238",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "volume": "50ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "discontinuedStatus": "unconfirmed_no_notice_available_for_purchase",
+          "status": "search_pr_open",
+          "searchPr": 1317,
+          "searchHead": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+          "representativeImageCandidateUrl": "https://naosmall.kr/web/product/big/202611/e46f4eab8387ea47c3e6c1ae589bc367.png",
+          "representativeImageSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1238",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "국내 공식 제품 상세와 고시의 얼굴 도포 용도로 보습 밤-크림 확인. 세안용 아님."
+        },
+        {
+          "id": "listed:72b4e2364c6263b0e5f28154",
+          "name": "에스테덤 엑셀라쥬NT 세럼",
+          "category": "serum",
+          "sourceProductId": "1211",
+          "listingUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "brand": "에스테덤",
+          "brandAlias": "INSTITUT ESTHEDERM ESTHEDERM",
+          "volume": "30ml",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "market": "KR",
+          "checkedAt": "2026-12-27T07:44:57Z",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "officialDetailUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "discontinuedStatus": "unconfirmed_no_notice_available_for_purchase",
+          "status": "search_pr_open",
+          "searchPr": 1317,
+          "searchHead": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
+          "representativeImageCandidateUrl": "https://naosmall.kr/web/product/big/202611/5ae03aa5b84cd04f993a649898101fe9.png",
+          "representativeImageSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1211",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "after_main_search_registration",
+          "scopeEvidence": "국내 단품 30ml 공식 상세 및 상품명, 얼굴용 세럼 고시 확인."
         }
       ]
     }
@@ -102497,173 +102768,88 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T05:47:34Z",
-    "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+    "checkedAt": "2026-12-27T07:44:57Z",
+    "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
     "checkedBrands": [
-      "비오투름",
-      "코스드바하",
-      "코어바이유랑",
-      "vt"
+      "에스테덤"
     ],
     "newQueueBrands": 0,
-    "newCandidates": 2,
-    "mainSearchRegistered": 8,
+    "newCandidates": 3,
+    "mainSearchRegistered": 1,
     "productionSearchVerified": 0,
     "mainSearchRegistrations": [
       {
-        "pr": 1310,
-        "commit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
+        "pr": 1313,
+        "commit": "8b509e010b243477e07cd89167752635ea577c36",
         "ids": [
-          "listed:94d3e26995bfed56a6c73257",
-          "listed:3ece0d2bd67c03c9c2e2818a",
-          "listed:33e969d0fda1443c63b911eb",
-          "listed:ebfc137f506e49e7e762b239"
-        ]
-      },
-      {
-        "pr": 1312,
-        "commit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
-        "ids": [
-          "listed:3484369c57b20608fe4138ce",
-          "listed:0ad785c9f9b1050d07d6bc10",
-          "listed:06305b7644a505c8ebd4586c",
-          "listed:a704c932584e923bbb406893"
+          "listed:2627b753cbdedb0f0bebd064"
         ]
       }
     ],
     "searchPrs": [
       {
-        "pr": 1310,
-        "head": "6bc0be07e491de468c4ddd0b9e2065a36e3cbdd9",
-        "mergeCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
-        "status": "merged_main_pending_production",
-        "validationRuns": [
-          {
-            "id": 52058457799,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52058457790,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52058457800,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52058457818,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "combinedSearchRegressionPassed": 10
-      },
-      {
-        "pr": 1312,
-        "head": "c2d9ff4d88c24c368371248bfd211593dca83c69",
-        "mergeCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
-        "status": "merged_main_pending_production",
-        "validationRuns": [
-          {
-            "id": 52058990787,
-            "name": "Qualification evidence dry run",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52058990637,
-            "name": "Basic care approval contract review",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52058990586,
-            "name": "Qualification approval proposal",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52058990605,
-            "name": "Product and app regression checks",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "combinedSearchRegressionPassed": 10
-      },
-      {
         "pr": 1313,
         "head": "72ab3a59e82b013a506ac0e3d5234523d70b151d",
-        "status": "open_ci_pending",
+        "status": "merged_main_pending_production",
+        "mergeCommit": "8b509e010b243477e07cd89167752635ea577c36",
         "validationRuns": [
           {
             "id": 52064481338,
             "name": "Qualification evidence dry run",
             "status": "completed",
-            "conclusion": "success"
+            "conclusion": "success",
+            "run_number": 1648,
+            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481338/jobs",
+            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481338/logs",
+            "workflow_id": 440418488
           },
           {
             "id": 52064481312,
             "name": "Basic care approval contract review",
             "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 52064481345,
-            "name": "Product and app regression checks",
-            "status": "in_progress",
-            "conclusion": null
+            "conclusion": "success",
+            "run_number": 1205,
+            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481312/jobs",
+            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481312/logs",
+            "workflow_id": 442089547
           },
           {
             "id": 52064481366,
             "name": "Qualification approval proposal",
             "status": "completed",
-            "conclusion": "success"
+            "conclusion": "success",
+            "run_number": 1500,
+            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481366/jobs",
+            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481366/logs",
+            "workflow_id": 440422813
+          },
+          {
+            "id": 52064481345,
+            "name": "Product and app regression checks",
+            "status": "completed",
+            "conclusion": "success",
+            "run_number": 3718,
+            "jobs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481345/jobs",
+            "logs_url": "https://api.github.com/repos/woo36511-cpu/derma-match/actions/runs/52064481345/logs",
+            "workflow_id": 381143775
           }
         ],
-        "localSearchRegressionPassed": 1
+        "combinedSearchRegressionPassed": 12
       },
       {
         "pr": 1314,
-        "head": "561e5693bb5077651fe577f485326784d8503446",
+        "head": "91272c72fe3e5449d0153f33ba7416d70e5741f2",
+        "status": "updated_head_ci_pending_after_conflict_resolution",
+        "localSearchRegressionPassed": 6
+      },
+      {
+        "pr": 1317,
+        "head": "c7b1b850fecabde7bf7f670a904f3ecf50464b4e",
         "status": "open_ci_pending",
-        "localSearchRegressionPassed": 1,
-        "validationRuns": [
-          {
-            "id": 52064864132,
-            "name": "Basic care approval contract review",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 52064864146,
-            "name": "Qualification evidence dry run",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 52064864142,
-            "name": "Qualification approval proposal",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 52064864145,
-            "name": "Product and app regression checks",
-            "status": "queued",
-            "conclusion": null
-          }
-        ]
+        "localSearchRegressionPassed": 6
       }
     ],
-    "nextBrandKey": "에스테덤",
+    "nextBrandKey": "엑시스와이",
     "cumulativeProgress": {
       "queue": 475,
       "brandsChecked": 475,
@@ -102671,35 +102857,34 @@
       "firstPassCoverage": "전체 브랜드 착수, 일부 범위 후속 조사 중."
     },
     "production": {
-      "checkedAt": "2026-12-27T05:47:34Z",
-      "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+      "checkedAt": "2026-12-27T07:44:57Z",
+      "latestObservedMain": "8b509e010b243477e07cd89167752635ea577c36",
       "productionCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "aliasDeploymentId": "dpl_HDQtu1BVZVWi5RGGJit7ozSwaNvF",
       "aliasCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "readyState": "READY",
       "lastRequestAt": "2026-12-27T01:46:10.000Z",
       "lastCreatedAt": "2026-12-27T01:46:12.666Z",
-      "slotStartedAt": "2026-12-27T01:15:00Z",
+      "slotStartedAt": "2026-12-27T07:15:00Z",
       "activeProductionRequests": 0,
-      "currentSlotExistingRequests": 1,
+      "currentSlotExistingRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T07:46:12.666Z",
-      "latestVerifiedMainCandidate": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
-      "mainWorkflowRunId": 52060927253,
+      "latestVerifiedMainCandidate": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "mainWorkflowRunId": 52069426962,
       "mainWorkflowConclusion": "success",
       "compareStatus": "ahead",
-      "mainAheadBy": 13,
+      "mainAheadBy": 16,
       "deploymentRequestedThisRound": false,
       "requestCreated": false,
-      "status": "waiting_six_hour_interval_and_slot",
-      "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
+      "status": "waiting_six_hour_interval",
+      "reason": "직전 운영 생성 후 6시간 미경과; 07:46:12.666Z 이후 기록·alias·최신 CI 재조회.",
       "productionSearchVerifiedIds": [],
-      "latestMainWorkflowRunId": 52064656632,
+      "latestMainWorkflowRunId": 52076364011,
       "latestMainWorkflowStatus": "in_progress",
       "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "blockedSources": [
-      "코스드바하 공개 wp-sitemap.xml 조회 불가. 공식 전제품 3페이지 및 유형별 공개 목록 대체 확인.",
-      "코어바이유랑 공개 사이트맵 조회 불가. 공식 브랜드관 1페이지 종결 확인."
+      "에스테덤 공식몰 웹 인덱스 직접 열기 실패; 실제 브라우저 공식 Face 1~4페이지와 상세 확인 완료. 독립 판매처/사이트맵 미확인."
     ]
   },
   "formulaReviewHandoffs": [
@@ -107880,6 +108065,19 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1312,
       "mainCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530"
+    },
+    {
+      "id": "listed:2627b753cbdedb0f0bebd064",
+      "name": "코스드바하 GS 페이셜 토너",
+      "brand": "코스드바하",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceProductId": "2139959657",
+      "sourceUrl": "https://cosdebaha.co.kr/products/gs-toner-200/",
+      "observedAt": "2026-12-27T07:44:57Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1313,
+      "mainCommit": "8b509e010b243477e07cd89167752635ea577c36"
     }
   ],
   "existingCatalogScopeIssues": {
@@ -108560,10 +108758,23 @@
     "previousMeasuredSearchableRows": 9111,
     "latestInputDelta": 15,
     "expectedSearchableRows": 9126,
-    "latestObservedCatalogCommit": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
+    "latestObservedCatalogCommit": "8b509e010b243477e07cd89167752635ea577c36",
     "latestBrandDelta": 0,
-    "latestBrandDeltaSource": "#1310·#1312에서 기존 대기열의 엑시스와이·브이티만 추가."
+    "latestBrandDeltaSource": "이번 회차 #1313 기존 코스드바하 1개 검색 추가, 기존 브랜드 정규화 대기열 유지."
   },
   "firstPassObservedAt": "2026-12-27T01:52:21.000Z",
-  "formulaReviewSourceObservations": []
+  "formulaReviewSourceObservations": [
+    {
+      "id": "listed:c5599f6697a10da6feb2cba6",
+      "brand": "에스테덤",
+      "name": "에스테덤 인텐시브 레티놀+ 오일 세럼",
+      "sourceProductId": "1520",
+      "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1520",
+      "comparisonSourceUrl": "https://naosmall.kr/product/detail.html?product_no=1317",
+      "observedAt": "2026-12-27T07:44:57Z",
+      "observation": "현재 등록 후보 공식 SKU 1520 고시 ES262 V4와 구 SKU 1317 색인 ES262 V3 코드 상이. 처방 동일성 확정하지 않음. 구 SKU 직접 조회는 이전 회차 홈 리디렉션 관찰. 1520 신규 검색 PR #1317; 병합 후 독립 검수 대기열에서 제품별 원문 대조.",
+      "status": "pending_independent_formula_review_after_search_merge",
+      "sourcePr": 1317
+    }
+  ]
 }
