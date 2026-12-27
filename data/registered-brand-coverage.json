@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T23:52:23Z",
-  "baseCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+  "updatedAt": "2026-12-27T00:47:45Z",
+  "baseCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
   "queue": [
     {
       "key": "비오투름",
@@ -95796,15 +95796,16 @@
           "sourceType": "domestic_official_importer_retail_detail",
           "checkedAt": "2026-12-26T23:52:23Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main_pending_production",
           "searchPr": 1303,
           "searchPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000769061598&itemSsgCollectYn=N&salestrNo=6005&siteNo=6004",
           "photoObservation": "대표 이미지 표시 확인, 직접 URL과 게시 적격은 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인.",
+          "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
         },
         {
           "name": "SVR 토피알리즈 젤라방",
@@ -95822,15 +95823,16 @@
           "sourceType": "domestic_official_importer_retail_detail",
           "checkedAt": "2026-12-26T23:52:23Z",
           "discontinued": "unconfirmed_no_notice",
-          "status": "search_pr_open",
+          "status": "merged_main_pending_production",
           "searchPr": 1303,
           "searchPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
           "photoStatus": "pending_independent_photo_review",
           "representativeImageCandidateUrl": null,
           "representativeImageSourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000869815532&salestrNo=6005&siteNo=6004",
           "photoObservation": "대표 이미지 표시 확인, 직접 URL과 게시 적격은 사진 담당 인계.",
-          "formulaReviewHandoff": "after_main_search_registration",
-          "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인."
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "scopeEvidence": "공식수입 판매 상세의 400ml 단품, 케이엔유 책임판매, 얼굴·바디 겸용 사용 지시 확인.",
+          "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
         }
       ],
       "pendingIdentities": [
@@ -95981,13 +95983,13 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-    "newlyMerged": 1299,
+    "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+    "newlyMerged": 1303,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified",
     "newPr": 1303,
     "newPrHead": "e6c6e9eca0833855a56366ae0923344960c15a28",
-    "newPrStatus": "open_ci_pending",
+    "newPrStatus": "merged_main_pending_production",
     "newlySubmitted": 2,
     "latestReadyProductionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
     "latestReadyProductionAt": "2026-12-26T19:42:51.532Z",
@@ -96578,7 +96580,7 @@
       "status": "in_progress",
       "conclusion": null
     },
-    "latestVerifiedMainCandidate": "07264376cfbd3dd92826faff255891ac63f0c38f",
+    "latestVerifiedMainCandidate": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
     "requestCreatedThisBatch": false,
     "latestMainProductionComparison": {
       "checkedAt": "2026-12-21T12:48:12Z",
@@ -101316,7 +101318,8 @@
         "listed:8bd9c3d52622346dfcb5fd8e",
         "listed:976992459a7b0f309401bd09"
       ],
-      "status": "photos_independent_formula_after_merge"
+      "status": "search_merged_pending_formula_review",
+      "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
     }
   },
   "queueExclusions": {
@@ -101325,61 +101328,20 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T23:52:23Z",
-    "latestObservedMain": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-    "checkedBrands": [
-      "SVR",
-      "VDL",
-      "비오투름"
-    ],
-    "newQueueBrands": [
-      "svr",
-      "vdl"
-    ],
-    "newCandidates": 2,
-    "verifiedDomesticCandidates": 2,
-    "newlySubmitted": 2,
-    "mainSearchRegistered": 21,
+    "checkedAt": "2026-12-27T00:47:45Z",
+    "latestObservedMain": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+    "checkedBrands": [],
+    "newQueueBrands": [],
+    "newCandidates": 0,
+    "mainSearchRegistered": 2,
     "productionSearchVerified": 0,
     "searchPrs": [
       {
-        "pr": 1299,
-        "head": "44d4dfc9fc194ce6eda6afe6d47f55d14b85cbac",
-        "status": "merged",
-        "mergeCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-        "validateRunId": 52019906900
-      },
-      {
         "pr": 1303,
         "head": "e6c6e9eca0833855a56366ae0923344960c15a28",
-        "status": "open_ci_pending",
-        "localRegressionTestsPassed": 3,
-        "workflowRuns": [
-          {
-            "name": "Product and app regression checks",
-            "id": 52027420099,
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "name": "Qualification approval proposal",
-            "id": 52027420114,
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "name": "Qualification evidence dry run",
-            "id": 52027420169,
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "name": "Basic care approval contract review",
-            "id": 52027420150,
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ]
+        "status": "merged",
+        "mergeCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
+        "validateRunId": 52027420099
       }
     ],
     "nextBrandKey": "vt",
@@ -101389,16 +101351,10 @@
       "brandsFullyCovered": 37,
       "newCandidates": 759,
       "pendingPublication": 430,
-      "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함.",
-      "percentChecked": 99.2
+      "pendingPublicationCountBasis": "기존 대기 428건 + 국내 판매 신규 2건. main 병합 21건은 운영 반영 전까지 포함."
     },
-    "blockedSources": [
-      "SVR 공식 네이버몰 및 올리브영·29CM 전체 상품 끝 페이지 미확인",
-      "VDL 픽서/미스트·사이트맵 미확인",
-      "비오투름 독립 판매처 기존 대기"
-    ],
     "production": {
-      "checkedAt": "2026-12-26T23:52:23Z",
+      "checkedAt": "2026-12-27T00:47:45Z",
       "productionCommit": "75f03d80419d0f4085802e4f7a8c9b0e62c04ba6",
       "aliasDeploymentId": "dpl_BQzfsDTWwcM54ctZjViVL6ZcEhyK",
       "readyState": "READY",
@@ -101406,11 +101362,11 @@
       "nextProductionEligibleAt": "2026-12-27T01:42:16.388Z",
       "requestCreated": false,
       "status": "hold_same_six_hour_slot_and_interval",
-      "latestVerifiedMainCandidate": "16cbe18af1501c62f4513332ae7b101b9b0bc22c",
-      "mainValidationRunId": 52019566413,
-      "latestMainCandidate": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "latestVerifiedMainCandidate": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "mainValidationRunId": 52026838903,
+      "latestMainCandidate": "732a833853bfdea1c70d41d1daa5bcafe266a03f",
       "latestMainValidationRunId": 52026838903,
-      "latestMainValidationStatus": "in_progress",
+      "latestMainValidationStatus": "unconfirmed",
       "productionSearchVerified": 0
     }
   },
@@ -106448,6 +106404,32 @@
       "status": "search_merged_pending_formula_review",
       "sourcePr": 1299,
       "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+    },
+    {
+      "id": "listed:8bd9c3d52622346dfcb5fd8e",
+      "name": "SVR 토피알리즈 크림",
+      "brand": "SVR",
+      "category": "moisturizer",
+      "volume": "400ml",
+      "sourceProductId": "1000769061598",
+      "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000769061598&itemSsgCollectYn=N&salestrNo=6005&siteNo=6004",
+      "observedAt": "2026-12-27T00:47:45Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1303,
+      "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
+    },
+    {
+      "id": "listed:976992459a7b0f309401bd09",
+      "name": "SVR 토피알리즈 젤라방",
+      "brand": "SVR",
+      "category": "cleanser",
+      "volume": "400ml",
+      "sourceProductId": "1000869815532",
+      "sourceUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000869815532&salestrNo=6005&siteNo=6004",
+      "observedAt": "2026-12-27T00:47:45Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1303,
+      "mainCommit": "732a833853bfdea1c70d41d1daa5bcafe266a03f"
     }
   ],
   "existingCatalogScopeIssues": {
