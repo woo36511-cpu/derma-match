@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:56:54Z",
+  "updatedAt": "2026-12-27T21:58:14Z",
   "catalogCommit": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:dd6ac0c8c6862a0e8cefe979",
@@ -68150,6 +68150,22 @@
         "sameAsKnown1336Replay": true,
         "newlyObservedThisRun": 0,
         "mainDataLossObserved": 0
+      },
+      "latestCiRunId": 52177206989,
+      "latestReplay": {
+        "head": "29a6fd16ed274891fe2192cc3d25890dc0014216",
+        "runId": 52177207014,
+        "artifactId": 18004030188,
+        "sha256": "b71de0e40ac2a08b17ff087fad830bbcd6d21c27cd7e185a86f61104144a7b8e",
+        "before": 621,
+        "after": 325,
+        "reviewOnly": 302,
+        "comparedPriorRun": 52170114781,
+        "addedIds": [],
+        "removedIds": [],
+        "samePriorIdSet": true,
+        "newlyObservedThisRun": 0,
+        "mainDataLossObserved": 0
       }
     },
     "exactFailureReplay1333": {
@@ -81127,6 +81143,21 @@
         "newlyObservedThisRun": 0,
         "mainDataLossObserved": 0,
         "status": "previously_known_302_id_set_reconfirmed_not_a_new_issue_no_merge"
+      },
+      "latest1338RepairArtifactCrossCheck": {
+        "head": "29a6fd16ed274891fe2192cc3d25890dc0014216",
+        "runId": 52177207014,
+        "artifactId": 18004030188,
+        "sha256": "b71de0e40ac2a08b17ff087fad830bbcd6d21c27cd7e185a86f61104144a7b8e",
+        "before": 621,
+        "after": 325,
+        "reviewOnly": 302,
+        "comparedPriorRun": 52170114781,
+        "addedIds": [],
+        "removedIds": [],
+        "samePriorIdSet": true,
+        "newlyObservedThisRun": 0,
+        "mainDataLossObserved": 0
       }
     }
   },
@@ -92553,9 +92584,9 @@
       "lookupIds": [
         "listed:1553f4eb0c934e0d872fbc44"
       ],
-      "status": "legacy_search_test_exact_hash_fixed_latest_ci_pending_existing_replay_hold",
-      "ciRunId": null,
-      "replayRunId": null,
+      "status": "regression_fix_ci_in_progress_replay_same_known_302_hold",
+      "ciRunId": 52177206989,
+      "replayRunId": 52177207014,
       "localTestsPassed": 10,
       "priorPreservationIssue": "#1333/#1324/#1273 unresolved",
       "merged": false,
@@ -92574,20 +92605,17 @@
         "localRuntime": "재사용 로컬 코드 스냅샷에 PR head의 실제 카탈로그·원장·검사 파일을 대입; 전체 CI 대체 아님."
       },
       "latestReplay": {
-        "head": "0448d2df60c34dc7f70f7d04b51ec2ac83704980",
-        "runId": 52170114781,
-        "artifactId": 17999443855,
-        "sha256": "fbf7ef249821c219d4c8ed5b0d094e6941145a3a9451c6cfa95ecf685a89efd3",
+        "head": "29a6fd16ed274891fe2192cc3d25890dc0014216",
+        "runId": 52177207014,
+        "artifactId": 18004030188,
+        "sha256": "b71de0e40ac2a08b17ff087fad830bbcd6d21c27cd7e185a86f61104144a7b8e",
         "before": 621,
         "after": 325,
         "reviewOnly": 302,
-        "comparedPriorPr": 1330,
-        "priorReviewOnly": 301,
-        "addedVsPrior": [
-          "listed:ff0a20456ac872239a87512b"
-        ],
-        "removedVsPrior": [],
-        "sameAsKnown1336Replay": true,
+        "comparedPriorRun": 52170114781,
+        "addedIds": [],
+        "removedIds": [],
+        "samePriorIdSet": true,
         "newlyObservedThisRun": 0,
         "mainDataLossObserved": 0
       },
