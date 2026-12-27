@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:46:47.516Z",
-  "baseCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+  "updatedAt": "2026-12-27T15:47:49.055Z",
+  "baseCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
   "queue": [
     {
       "key": "비오투름",
@@ -2380,14 +2380,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "오가나셀",
+  "nextBrandKey": "오드로이",
   "counts": {
     "queue": 475,
     "brandsChecked": 475,
     "brandsFullyCovered": 36,
-    "newCandidates": 793,
-    "pendingPublication": 427,
-    "pendingPublicationCountBasis": "기존 415 + 신규로 고유 ID 확정한 12 검색 PR 대기. 신규 운영 배포 없음."
+    "newCandidates": 796,
+    "pendingPublication": 430,
+    "pendingPublicationCountBasis": "기존 427 + 신규 안정 ID 확정 3; 이전 대기 수 전체 재계산 미실시. 운영 표본 확인 4건은 전수 게시 집계 아님."
   },
   "brands": {
     "스콧해미쉬": {
@@ -71016,7 +71016,9 @@
           "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
           "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
           "mergedAt": "2026-12-27T09:47:17Z",
-          "productionStatus": "pending_verified_release"
+          "productionStatus": "search_ui_verified",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         },
         {
           "id": "listed:7afb034ea83bcfc631890aba",
@@ -72150,8 +72152,10 @@
           "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001381",
           "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
           "mergedAt": "2026-12-27T12:46:38.125Z",
-          "productionStatus": "pending_verified_release",
-          "formulaReviewHandoff": "search_merged_pending_formula_review"
+          "productionStatus": "search_ui_verified",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         },
         {
           "name": "연작 알파낙스 크림 50ml",
@@ -72178,8 +72182,10 @@
           "domesticRetailEvidence": "https://m.shinsegaev.com/goods/initDetailGoods.siv?conts_dist_no=2408058464&conts_divi_cd=20&conts_form_cd=100&goods_no=2408058464",
           "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
           "mergedAt": "2026-12-27T12:46:38.125Z",
-          "productionStatus": "pending_verified_release",
-          "formulaReviewHandoff": "search_merged_pending_formula_review"
+          "productionStatus": "search_ui_verified",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         },
         {
           "id": "listed:f3f9b89a623f2a59958a5f63",
@@ -72205,8 +72211,10 @@
           "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001389",
           "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
           "mergedAt": "2026-12-27T12:46:38.125Z",
-          "productionStatus": "pending_verified_release",
-          "formulaReviewHandoff": "search_merged_pending_formula_review"
+          "productionStatus": "search_ui_verified",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         }
       ],
       "held": [
@@ -72471,12 +72479,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:d13432e52936d7517ed57c92",
@@ -72494,12 +72503,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:3a5e048f28eda5d3692b4424",
@@ -72518,12 +72528,13 @@
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
           "retailerStockStatus": "temporarily_sold_out",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:50ca56904b4ffb327d7e4e62",
@@ -72541,12 +72552,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:774406945c2e6bad006669dc",
@@ -72564,12 +72576,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:ddaccb7db0d3f75fb8f722cf",
@@ -72587,12 +72600,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:17d914f7d9fb4c9b8daa9b51",
@@ -72610,12 +72624,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:2a545f89936c0f75faa02f08",
@@ -72633,12 +72648,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:b4fb5bf187f0178701c44637",
@@ -72656,12 +72672,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:4aade9ad1e765ffc3198ef39",
@@ -72679,12 +72696,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:152bfb3ec70c2c893bdfecb8",
@@ -72702,12 +72720,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:9fa74ae5e96fe03ec559a8d6",
@@ -72725,9 +72744,79 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+        },
+        {
+          "id": "listed:e69fba71585e5f2a0044af51",
+          "name": "오가나셀 더마알엑스 브이모드 300 부스터샷",
+          "brand": "오가나셀",
+          "brandAlias": "OGANACELL",
+          "category": "serum",
+          "sourceProductId": "755",
+          "listingUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "volume": null,
+          "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+          "officialDetailUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "discontinuedStatus": "not_indicated",
+          "status": "search_pr_open_ci_pending",
+          "pr": 1331,
+          "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "productionStatus": "pending_search_main_merge"
+        },
+        {
+          "id": "listed:c951e15f62ed7d486dfc4c74",
+          "name": "오가나셀 더마알엑스 브이모드 600 부스터샷",
+          "brand": "오가나셀",
+          "brandAlias": "OGANACELL",
+          "category": "serum",
+          "sourceProductId": "753",
+          "listingUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "volume": null,
+          "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+          "officialDetailUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "discontinuedStatus": "not_indicated",
+          "status": "search_pr_open_ci_pending",
+          "pr": 1331,
+          "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "productionStatus": "pending_search_main_merge"
+        },
+        {
+          "id": "listed:0cc597992a5c66f14df4425c",
+          "name": "오가나셀 더마알엑스 브이모드 1100 부스터샷",
+          "brand": "오가나셀",
+          "brandAlias": "OGANACELL",
+          "category": "serum",
+          "sourceProductId": "751",
+          "listingUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "volume": null,
+          "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+          "officialDetailUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "discontinuedStatus": "not_indicated",
+          "status": "search_pr_open_ci_pending",
+          "pr": 1331,
+          "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
           "photoStatus": "pending_independent_photo_review",
           "formulaReviewHandoff": "pending_search_main_merge",
           "productionStatus": "pending_search_main_merge"
@@ -72749,7 +72838,7 @@
         "SKU 421와 기존 더마알엑스 클렌저 120ml 리뉴얼 연결 검증 보류.",
         "300/600/1100 부스터샷 단품 및 세럼패드 추가 범위/정체성 확인 대기. 세트·리필은 신규 제외."
       ],
-      "nextAction": "PR #1329 최신 head 전체 CI 및 main 호환성/병합 가드 확인. 추가 755/753/751의 고유 ID 신규 검색 등록 대조 후 오늘31. 세럼패드 범위와 사이트맵·대체 판매처 전수 미확인 계속. 기존 수집 반복 금지.",
+      "nextAction": "#1331 최신 head 전체 CI 및 mergeable 확인·게시 충돌 가드. 사이트맵/독립 국내 판매처 전체 미확인. 세럼패드 범위 보류.",
       "latestFollowUp": {
         "checkedAt": "2026-12-27T12:46:38.125Z",
         "artifact": {
@@ -72817,156 +72906,180 @@
             "name": "리바이탈 텐션 스킨부스터 50ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%ED%85%90%EC%85%98-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/767/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:59b4e2153bad785b617a45d9",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "766",
             "name": "코어 토닝 스킨부스터 50ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EC%BD%94%EC%96%B4-%ED%86%A0%EB%8B%9D-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/766/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:d13432e52936d7517ed57c92",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "765",
             "name": "하이드라 볼륨 스킨부스터 50ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%B3%BC%EB%A5%A8-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/765/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:3a5e048f28eda5d3692b4424",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "543",
             "name": "바이오 액티옴 젤 크림 50ml",
             "category": "moisturizer",
             "sourceUrl": "https://www.oganacell.com/product/%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%95%A1%ED%8B%B0%EC%98%B4-%EC%A0%A4-%ED%81%AC%EB%A6%BC-50ml/543/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:50ca56904b4ffb327d7e4e62",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "570",
             "name": "펩타이드 리커버리 크림 250ml",
             "category": "moisturizer",
             "sourceUrl": "https://www.oganacell.com/product/%EC%9E%AC%EC%9E%85%EA%B3%A0-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EB%A6%AC%EC%BB%A4%EB%B2%84%EB%A6%AC-%ED%81%AC%EB%A6%BC-250ml/570/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:774406945c2e6bad006669dc",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "801",
             "name": "더마알엑스 캄 액티브 클렌저 30ml",
             "category": "cleanser",
             "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EC%BA%84-%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-30ml/801/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:ddaccb7db0d3f75fb8f722cf",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "744",
             "name": "브이모드 하이드레이트 업 120ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8A%B8-%EC%97%85-120ml/744/category/94/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:17d914f7d9fb4c9b8daa9b51",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "743",
             "name": "브이모드 카밍 업 120ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%EC%B9%B4%EB%B0%8D-%EC%97%85-120ml/743/category/110/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:2a545f89936c0f75faa02f08",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "815",
             "name": "브이모드 밸런싱 업 120ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%85-120ml/815/category/110/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:b4fb5bf187f0178701c44637",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "814",
             "name": "브이모드 토닝 업 120ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%ED%86%A0%EB%8B%9D-%EC%97%85-120ml/814/category/110/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:4aade9ad1e765ffc3198ef39",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "813",
             "name": "브이모드 퍼밍 업 120ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%ED%8D%BC%EB%B0%8D-%EC%97%85-120ml/813/category/110/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:152bfb3ec70c2c893bdfecb8",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           },
           {
             "sourceProductId": "812",
             "name": "브이모드 리바이탈 업 120ml",
             "category": "serum",
             "sourceUrl": "https://www.oganacell.com/product/new-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%97%85-120ml/812/category/110/display/1/",
-            "status": "search_pr_open_ci_pending",
+            "status": "search_merged_awaiting_production",
             "market": "KR",
             "checkedAt": "2026-12-27T12:46:38.125Z",
             "discontinuedStatus": "not_indicated",
             "id": "listed:9fa74ae5e96fe03ec559a8d6",
             "pr": 1329,
-            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd"
+            "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
+            "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+            "productionStatus": "pending_verified_release"
           }
         ],
         "remaining": "다음 회차 정확 SKU 중복/분류 및 안정 ID 확정 후 PR (젤크림 543과 일반크림 343 별도 공식 상세, 용량 옵션 570/801 별도; 300/600/1100 부스터샷 본품 용량과 ID도 추가 확인; 세럼패드 범위 보류). SITE MAP 및 독립 국내 판매처 전체 미확인. 공식 분류별 마지막 페이지는 확인. 판매처 전체까지 완료로 처리하지 않음.",
@@ -72992,14 +73105,17 @@
             "listed:9fa74ae5e96fe03ec559a8d6"
           ],
           "localTargetedTests": "12/12 passed",
-          "fullCI": "pending",
+          "fullCI": "success",
           "serumCategoryEvidence": [
             "https://www.oganacell.com/category/%EC%84%B8%EB%9F%BC%EC%95%B0%ED%94%8C/110/",
             "https://www.oganacell.com/category/%EC%84%B8%EB%9F%BC%EC%95%B0%ED%94%8C/110/?page=2"
           ],
           "duplicateComparison": "기존 main 4915 retail / 오가나셀 7행 및 기존 공식/기본·열린 검색 PR 대조, 12개 고유 SKU/ID 신규. 543은 젤 별도 타입, 570 및 801은 별도 판매 용량; 동일 국내 처방 가정하지 않음.",
           "photo": "대표 이미지 URL 별도 검증 미수행, 검색에 승인되지 않은 이미지 미연결. 동일 ID와 상세 URL 사진 담당에 인계 예정.",
-          "formula": "원문 재검수 미수행. main 병합 후 고유 ID와 출처로 검수 담당 인계."
+          "formula": "원문 재검수 미수행. main 병합 후 고유 ID와 출처로 검수 담당 인계.",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+          "workflowRunId": 52117369311,
+          "status": "merged_main"
         },
         "additionalOfficialEvidence": {
           "checkedAt": "2026-12-27T13:45:38Z",
@@ -73034,8 +73150,11 @@
                 "category": "serum",
                 "volume": null,
                 "market": "KR",
-                "status": "official_domestic_single_product_confirmed_pending_next_registration",
-                "checkedAt": "2026-12-27T13:45:38Z"
+                "status": "search_pr_open_ci_pending",
+                "checkedAt": "2026-12-27T13:45:38Z",
+                "id": "listed:e69fba71585e5f2a0044af51",
+                "pr": 1331,
+                "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976"
               },
               {
                 "sourceProductId": "753",
@@ -73044,8 +73163,11 @@
                 "category": "serum",
                 "volume": null,
                 "market": "KR",
-                "status": "official_domestic_single_product_confirmed_pending_next_registration",
-                "checkedAt": "2026-12-27T13:45:38Z"
+                "status": "search_pr_open_ci_pending",
+                "checkedAt": "2026-12-27T13:45:38Z",
+                "id": "listed:c951e15f62ed7d486dfc4c74",
+                "pr": 1331,
+                "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976"
               },
               {
                 "sourceProductId": "751",
@@ -73054,8 +73176,11 @@
                 "category": "serum",
                 "volume": null,
                 "market": "KR",
-                "status": "official_domestic_single_product_confirmed_pending_next_registration",
-                "checkedAt": "2026-12-27T13:45:38Z"
+                "status": "search_pr_open_ci_pending",
+                "checkedAt": "2026-12-27T13:45:38Z",
+                "id": "listed:0cc597992a5c66f14df4425c",
+                "pr": 1331,
+                "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976"
               }
             ]
           }
@@ -73155,11 +73280,12 @@
           "market": "KR",
           "discontinuedStatus": "not_indicated",
           "sourceEvidenceUrl": "https://www.onul31.co.kr/product/new-%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%EB%A9%9C%ED%8A%B8-%EC%95%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/46/category/42/display/1/",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main",
           "pr": 1001,
           "prHead": "cd4d76ea694d777b1f1d71dd48661c5eb2b2ce3b",
           "registration": "merged",
-          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+          "productionStatus": "not_ui_verified_this_round"
         },
         {
           "id": "listed:9de348ba55c90ee466d93f41",
@@ -73177,11 +73303,12 @@
           "market": "KR",
           "discontinuedStatus": "not_indicated",
           "sourceEvidenceUrl": "https://www.onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5%EC%84%B8%EB%9F%BC/44/category/42/display/1/",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main",
           "pr": 1001,
           "prHead": "cd4d76ea694d777b1f1d71dd48661c5eb2b2ce3b",
           "registration": "merged",
-          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+          "productionStatus": "not_ui_verified_this_round"
         },
         {
           "id": "listed:a4fea509a8f90e6e6b1aa55f",
@@ -73199,11 +73326,12 @@
           "market": "KR",
           "discontinuedStatus": "not_indicated",
           "sourceEvidenceUrl": "https://www.onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%ED%83%80%EC%9D%B4%ED%8A%B8-%EC%97%85-%ED%81%AC%EB%A6%BC-50ml-%ED%83%84%EB%A0%A5%ED%81%AC%EB%A6%BC/43/category/42/display/1/",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main",
           "pr": 1001,
           "prHead": "cd4d76ea694d777b1f1d71dd48661c5eb2b2ce3b",
           "registration": "merged",
-          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+          "productionStatus": "not_ui_verified_this_round"
         },
         {
           "id": "listed:16d38f5d8960917c8b07f2d0",
@@ -73221,11 +73349,12 @@
           "market": "KR",
           "discontinuedStatus": "not_indicated",
           "sourceEvidenceUrl": "https://onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%9B%84%EC%BD%94%EC%9D%B4%EB%8B%A8-%EC%83%88%ED%8B%B4-%EC%84%B8%EB%9F%BC-50ml-%EC%A7%84%EC%A0%95%EC%95%B0%ED%94%8C-%EB%B3%B4%EC%8A%B5-%EC%86%8D%EA%B1%B4%EC%A1%B0-%EC%86%8D%EB%8B%B9%EA%B9%80-%EA%B0%9C%EC%84%A0/12/category/1/display/2/?icid=MAIN.product_listmain_1",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main",
           "pr": 1001,
           "prHead": "cd4d76ea694d777b1f1d71dd48661c5eb2b2ce3b",
           "registration": "merged",
-          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+          "productionStatus": "not_ui_verified_this_round"
         },
         {
           "id": "listed:b83a5654d5363f2d8305f426",
@@ -73243,17 +73372,51 @@
           "market": "KR",
           "discontinuedStatus": "not_indicated",
           "sourceEvidenceUrl": "https://onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%9B%84%EC%BD%94%EC%9D%B4%EB%8B%A8-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%A6%AC%EC%B9%98%ED%81%AC%EB%A6%BC-50ml-%EC%98%81%EC%96%91-%EB%B3%B4%EC%8A%B5-%EC%A7%84%EC%A0%95-%EA%B3%A0%EC%88%98%EB%B6%84-%EC%9C%A4%EA%B4%91%ED%81%AC%EB%A6%BC/13/category/1/display/2/?icid=MAIN.product_listmain_1",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main",
           "pr": 1001,
           "prHead": "cd4d76ea694d777b1f1d71dd48661c5eb2b2ce3b",
           "registration": "merged",
-          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d"
+          "mergeCommit": "7e01c43c58fcec6684dcfa1bf76c03da4508cc6d",
+          "productionStatus": "not_ui_verified_this_round"
         }
       ],
       "unconfirmed": [
         "유형별 묶음 목록 두 번째 페이지와 판매처 브랜드관 전체 범위, 공개 사이트맵 원문 미확인. 공식 ALL 1–2페이지 및 네 하위 목록 마지막 페이지는 대조 완료."
       ],
-      "nextAction": "PR #1001 CI 및 병합 확인. 남은 공개 판매처 브랜드관과 사이트맵 범위 재확인."
+      "nextAction": "공식 목록 및 동일 사업자 G마켓 전제품 1페이지 범위 대조 완료, 올리브영 직접 확인 1건·전체 브랜드관과 사이트맵 미확인. 별도 공개 신규 신호 우선.",
+      "latestFollowUp": {
+        "checkedAt": "2026-12-27T15:47:49.055Z",
+        "artifactRun": 52125723059,
+        "artifactId": 17983225394,
+        "artifactCoverage": "오늘31/오가나셀 미지원; 공식 기검토 결과 재사용",
+        "seller": {
+          "url": "https://minishop.gmarket.co.kr/ltokorea/List?DisplayType=None&SortType=None",
+          "lastPage": 1,
+          "listedRows": 11,
+          "eligibleSingleProducts": 7,
+          "matchedMain": 7,
+          "newCandidates": 0,
+          "operator": "공식몰과 동일 (주)엘투코리아 사업자번호 471-81-03154"
+        },
+        "relatedOfficialCategories": [
+          {
+            "url": "https://www.onul31.co.kr/product/list.html?cate_no=44",
+            "scope": "수분진정",
+            "lastPage": 1
+          },
+          {
+            "url": "https://www.onul31.co.kr/product/list.html?cate_no=45",
+            "scope": "모공탄력",
+            "lastPage": 1
+          }
+        ],
+        "oliveyoung": {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001006486",
+          "status": "기존 200ml 토너 직접 교차 확인, 전체 브랜드관 미확인"
+        },
+        "sitemapStatus": "원문 미확인",
+        "newCandidates": 0
+      }
     },
     "오드로이": {
       "key": "오드로이",
@@ -97924,16 +98087,16 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "687c40296145596b1d10627b089d48a754397d78",
+    "mainCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
     "newlyMerged": 1303,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified_deferred_new_request_current_slot",
-    "newPr": 1329,
-    "newPrHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-    "newPrStatus": "open_ci_pending",
+    "newPr": 1331,
+    "newPrHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+    "newPrStatus": "in_progress",
     "newlySubmitted": 2,
-    "latestReadyProductionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-    "latestReadyProductionAt": "2026-12-27T07:46:58.839Z",
+    "latestReadyProductionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+    "latestReadyProductionAt": "2026-12-27T15:47:49.055Z",
     "otherPendingPrs": [],
     "otherPendingPrStatus": {
       "402": {
@@ -97956,10 +98119,10 @@
     },
     "graymelinLocalTests": 49,
     "graymelinLocalBuild": "passed",
-    "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-    "productionVerifiedAt": "2026-12-27T08:53:27.917Z",
+    "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+    "productionVerifiedAt": "2026-12-27T15:47:49.055Z",
     "productionDomain": "dearsince.vercel.app",
-    "productionCatalogCount": 9184,
+    "productionCatalogCount": 9201,
     "productionSearchSample": {
       "name": "SVR 토피알리즈 젤라방 및 크림",
       "volume": "400ml",
@@ -97976,7 +98139,7 @@
       "listed:976992459a7b0f309401bd09"
     ],
     "productionLedgerRowsMarked": 142,
-    "productionDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+    "productionDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
     "latestProductionRequest": {
       "id": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "sha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
@@ -98003,8 +98166,8 @@
     },
     "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
     "priorityProductionPending": null,
-    "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
-    "aliasCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
+    "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+    "aliasCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
     "aliasCheckedAt": "2026-12-27T08:53:27.917Z",
     "workflowRunId": 48659452465,
     "mergeCommit": "731066c0776e52ce2ba1fabbc45a125efc50b05d",
@@ -98669,33 +98832,12 @@
     "mainCatalogCount": 4780,
     "mainWorkflowRunId": 51885210950,
     "mainWorkflowStatus": "in_progress",
-    "newlyMergedSearchPrs": [
-      1299
-    ],
+    "newlyMergedSearchPrs": [],
     "reconciledMergedSearchPrs": [
-      {
-        "pr": 1282,
-        "mergeCommit": "3c04334c0ab1c02cc8fbd45c2f190130cf2267aa",
-        "ids": [
-          "listed:6ee269b5f39b7ab4ec90c43c",
-          "listed:cd5988c46d166a289c0c06da",
-          "listed:cdb1962e906fbdd90d8a6149",
-          "listed:2b8ef98356c466e6ceb17f70",
-          "listed:b1ed8b894602d6dee328ad1e",
-          "listed:fc97f82f7e0b1b7d737338d6",
-          "listed:9257781109ded7f7ddde622f",
-          "listed:7d90c0d050d4f0189f483334",
-          "listed:4f95c1f1fafd25bb10ea3caa",
-          "listed:b8d83fff6bd56f3d28d6d603",
-          "listed:3701bf3fc4043a7c059807a7",
-          "listed:842ec26aec51af60fe41d975",
-          "listed:1cd035c63ac5e1e559d47c8e",
-          "listed:7b213e1f813ef63f2e874c14",
-          "listed:028364237912dbce8b8ee405"
-        ]
-      }
+      1329,
+      1001
     ],
-    "mainSearchRegisteredThisRun": 4,
+    "mainSearchRegisteredThisRun": 0,
     "latestProductionComparison": {
       "main": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf",
       "latestObservedMain": "ce41f0b637dd6ccd68e165ed698bedaca4eaa530",
@@ -98709,6 +98851,20 @@
       "checkedAt": "2026-12-27T05:47:34Z"
     },
     "latestProductionUiVerification": {
+      "checkedAt": "2026-12-27T15:47:49.055Z",
+      "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "deploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
+      "productionCatalogCount": 9201,
+      "searchVerifiedIds": [
+        "listed:198d4331858ae768bb5f898f",
+        "listed:9bf9c7a53e30f7abe9765b87",
+        "listed:f3f9b89a623f2a59958a5f63",
+        "listed:a50af7d49841db7e1c42f978"
+      ],
+      "allProductsVerified": false,
+      "observation": "대표 4개 상품 카드·분류·용량·전성분 검수 전·루틴 담기 버튼·공식 판매처 링크 직접 확인. 사용자 기록에 쓰기 없음; 독립 사진 검수 대기."
+    },
+    "previousProductionUiVerification": {
       "checkedAt": "2026-12-27T08:53:27.917Z",
       "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
       "deploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
@@ -98721,51 +98877,6 @@
       ],
       "allProductsVerified": false,
       "observation": "4개 대표 상품 검색 카드·분류·용량·전성분 검수 전 문구·루틴 담기 버튼·판매처 링크 직접 확인, 실제 루틴 기록 저장 안함. 사진 없음은 독립 사진 대기."
-    },
-    "previousProductionUiVerification": {
-      "status": "ready_alias_and_representative_ui_verified",
-      "sha": "24f070cb582e3463cdeb118c738d5475ea857a87",
-      "deploymentId": "dpl_AcgedidQouCW8Bdr5BYv24tLNeec",
-      "target": "production",
-      "createdAt": "2026-12-11T11:45:57.281Z",
-      "requestedAt": "2026-12-11T11:45:57.281Z",
-      "readyAt": "2026-12-11T11:46:36.206Z",
-      "checkedAt": "2026-12-11T11:48:48Z",
-      "alias": "dearsince.vercel.app",
-      "slotStartedAt": "2026-12-11T07:15:00.000Z",
-      "nextEligibleAt": "2026-12-11T17:45:57.281Z",
-      "previousReadySha": "a0d4067ab188b796018dc20866d870726c7b857c",
-      "mainWorkflowRunId": 48767916165,
-      "representativeSearchSamples": [
-        {
-          "id": "listed:cbdc75a4bd530e98e53f91ec",
-          "name": "시모먼트 안티 트러블 브러쉬 클렌저",
-          "volume": "150ml",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:10f8fde78e27b7ba91d0e8d1",
-          "name": "시모먼트 글루타치온 펄 화이트닝 크림",
-          "volume": "50ml",
-          "status": "search_and_add_button_visible"
-        },
-        {
-          "id": "listed:1ab798e8eac04f618ec91e17",
-          "name": "시드물 라하 요철 케어 폼 클렌징",
-          "volume": "250ml",
-          "status": "search_and_add_button_visible",
-          "photoVisible": true
-        }
-      ],
-      "representativeFormulaDisplaySamples": [
-        {
-          "id": "listed:67fdeea95371d0950a408c5f",
-          "status": "verified_formula_label_visible"
-        }
-      ],
-      "productionSearchVerifiedThisRun": 3,
-      "allProductsVerified": false,
-      "productionCatalogDisplayedCount": 8571
     },
     "searchRegistrationPending": {
       "pr": 1329,
@@ -98862,7 +98973,7 @@
       "regressionRunId": 48989653132,
       "scopeSamplesCountedAsNewProducts": false
     },
-    "newPrWorkflowRunId": 51937120784,
+    "newPrWorkflowRunId": 52132322348,
     "supersededDuplicatePr": {
       "pr": 840,
       "status": "closed_unmerged",
@@ -99849,14 +99960,14 @@
       "mainCommit": "04cfe4ad55b4ce271e2dce5d8f2bcb12d02b63ff"
     },
     "latestCatalogPublicationBlock": {
-      "checkedAt": "2026-12-26T14:50:41.528Z",
-      "publicationRunId": 51960193060,
-      "jobId": 160651479028,
+      "checkedAt": "2026-12-27T15:47:49.055Z",
+      "publicationRunId": 52124014436,
+      "jobId": 161175217886,
       "status": "recurring_combined_catalog_validation_failed_no_photo_diff",
-      "impact": "이전 회차와 동일한 7개 검수 연결 회귀 테스트가 합본 준비 단계에서 실패. 이전 실패의 retail ID 전수 테스트는 이번 반복되지 않음. 사진 단독 diff도 없어 정기 카탈로그 게시 없음. Vercel 운영 alias 정상 유지.",
-      "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/51960193060",
-      "previousPublicationRunId": 51835409747,
-      "checkoutCommit": "8936f75f1340c8c65130e437a53319d582bc1705"
+      "impact": "동일 합본 7개 회귀 실패 지속, 사진 단독 diff 없음; 운영 alias READY 직접 확인. 개별 CI 검증 검색 변경 대기.",
+      "url": "https://github.com/woo36511-cpu/derma-match/actions/runs/52124014436",
+      "previousPublicationRunId": 51960193060,
+      "checkoutCommit": "0262d6fad81b5ea41250e4a827b2815050181708"
     },
     "brandSearchEvidenceHandoffTroublessTovegan": {
       "checkedAt": "2026-12-21T21:47:59.000Z",
@@ -100316,7 +100427,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
+    "latestObservedMain": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -100981,23 +101092,19 @@
       "mergeCommit": "abfedd5237fdbd8276f99ff991d58ac87b97a625"
     },
     "latestProductionGate": {
-      "checkedAt": "2026-12-27T13:46:47.516Z",
-      "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-      "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+      "checkedAt": "2026-12-27T15:47:49.055Z",
+      "latestObservedMain": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+      "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "readyState": "READY",
       "lastRequestAt": "2026-12-27T13:46:47.516Z",
       "currentSlotExistingRequests": 1,
-      "activeProductionRequests": 1,
+      "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
-      "deploymentRequestedThisRound": true,
-      "productionSearchVerifiedThisRun": 0,
-      "verifiedMainWorkflowRun": 52110409538,
-      "regularPublicationRecoveryRun": 52117233590,
-      "reason": "22:15 KST 구간 첫 요청. 6시간 간격 충족, 5개 활성 게시 상태 (0/0/0/0/0 해당 workflow) 확인, 최신 main 정확 SHA 전체 CI 성공, 독립 검색 변경. 정기 recovery 최근 종료·현재 게시 활성 없음, 운영 요청 이력/alias 재조회 후 1회 요청. READY/alias/실제 화면 확인 대기.",
-      "deploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
-      "requestedSha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-      "requestState": "INITIALIZING"
+      "deploymentRequestedThisRound": false,
+      "productionSearchVerifiedThisRun": 4,
+      "verifiedMainWorkflowRun": 52124740811,
+      "reason": "현재 구간 이미 요청 1회, 최소 6시간 미경과. #1329 12개 및 #1328 분류 변경 최신 main 검증 성공·다음 허용 구간 대기."
     },
     "brandSearchEvidenceHandoffPrimera": {
       "checkedAt": "2026-12-22T18:51:11.000Z",
@@ -103855,7 +103962,9 @@
           "scopeEvidence": "국내 공식 정규 단품 상품명·상품번호·용량·분류 및 구매 상세 확인; 동일 브랜드·기존 ID·열린 PR 중복 대조.",
           "mergeCommit": "d672935cdae3cd85e18216e51d631aeccdb500fd",
           "mergedAt": "2026-12-27T09:47:17Z",
-          "productionStatus": "pending_verified_release"
+          "productionStatus": "search_ui_verified",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         },
         {
           "id": "listed:7afb034ea83bcfc631890aba",
@@ -104000,8 +104109,10 @@
           "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001381",
           "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
           "mergedAt": "2026-12-27T12:46:38.125Z",
-          "productionStatus": "pending_verified_release",
-          "formulaReviewHandoff": "search_merged_pending_formula_review"
+          "productionStatus": "search_ui_verified",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         },
         {
           "name": "연작 알파낙스 크림 50ml",
@@ -104028,8 +104139,10 @@
           "domesticRetailEvidence": "https://m.shinsegaev.com/goods/initDetailGoods.siv?conts_dist_no=2408058464&conts_divi_cd=20&conts_form_cd=100&goods_no=2408058464",
           "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
           "mergedAt": "2026-12-27T12:46:38.125Z",
-          "productionStatus": "pending_verified_release",
-          "formulaReviewHandoff": "search_merged_pending_formula_review"
+          "productionStatus": "search_ui_verified",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         },
         {
           "id": "listed:f3f9b89a623f2a59958a5f63",
@@ -104055,19 +104168,21 @@
           "representativeImageSourceUrl": "https://www.yunjac.com/ko/product/view/100001389",
           "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
           "mergedAt": "2026-12-27T12:46:38.125Z",
-          "productionStatus": "pending_verified_release",
-          "formulaReviewHandoff": "search_merged_pending_formula_review"
+          "productionStatus": "search_ui_verified",
+          "formulaReviewHandoff": "search_merged_pending_formula_review",
+          "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+          "productionVerifiedAt": "2026-12-27T15:47:49.055Z"
         }
       ],
       "mergeCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "validationRun": 52096761335
     },
-    "latestProductionCatalogCountObservation": 9184,
+    "latestProductionCatalogCountObservation": 9201,
     "brandSearchEvidenceHandoffOganacell": {
-      "checkedAt": "2026-12-27T13:43:39Z",
+      "checkedAt": "2026-12-27T15:47:49.055Z",
       "searchPr": 1329,
       "head": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-      "status": "search_pr_open_ci_pending",
+      "status": "search_merged_awaiting_production",
       "items": [
         {
           "id": "listed:59b4e2153bad785b617a45d9",
@@ -104085,12 +104200,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:d13432e52936d7517ed57c92",
@@ -104108,12 +104224,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:3a5e048f28eda5d3692b4424",
@@ -104132,12 +104249,13 @@
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
           "retailerStockStatus": "temporarily_sold_out",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:50ca56904b4ffb327d7e4e62",
@@ -104155,12 +104273,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:774406945c2e6bad006669dc",
@@ -104178,12 +104297,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:ddaccb7db0d3f75fb8f722cf",
@@ -104201,12 +104321,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:17d914f7d9fb4c9b8daa9b51",
@@ -104224,12 +104345,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:2a545f89936c0f75faa02f08",
@@ -104247,12 +104369,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:b4fb5bf187f0178701c44637",
@@ -104270,12 +104393,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:4aade9ad1e765ffc3198ef39",
@@ -104293,12 +104417,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:152bfb3ec70c2c893bdfecb8",
@@ -104316,12 +104441,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         },
         {
           "id": "listed:9fa74ae5e96fe03ec559a8d6",
@@ -104339,12 +104465,13 @@
           "market": "KR",
           "checkedAt": "2026-12-27T13:43:39Z",
           "discontinuedStatus": "not_indicated",
-          "status": "search_pr_open_ci_pending",
+          "status": "search_merged_awaiting_production",
           "pr": 1329,
           "prHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
           "photoStatus": "pending_independent_photo_review",
-          "formulaReviewHandoff": "pending_search_main_merge",
-          "productionStatus": "pending_search_main_merge"
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "productionStatus": "pending_verified_release",
+          "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
         }
       ],
       "formulaVersionObservations": [
@@ -104369,6 +104496,88 @@
         }
       ],
       "currentWorkflowRunId": 52117369311,
+      "currentWorkflowStatus": "success",
+      "mergeCommit": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843"
+    },
+    "brandSearchEvidenceHandoffOganacellBooster": {
+      "checkedAt": "2026-12-27T15:47:49.055Z",
+      "searchPr": 1331,
+      "head": "476fecc9cb043a6df38fa3054e67f761c3506976",
+      "status": "search_pr_open_ci_pending",
+      "items": [
+        {
+          "id": "listed:e69fba71585e5f2a0044af51",
+          "name": "오가나셀 더마알엑스 브이모드 300 부스터샷",
+          "brand": "오가나셀",
+          "brandAlias": "OGANACELL",
+          "category": "serum",
+          "sourceProductId": "755",
+          "listingUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "volume": null,
+          "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+          "officialDetailUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-300-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/755/category/110/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "discontinuedStatus": "not_indicated",
+          "status": "search_pr_open_ci_pending",
+          "pr": 1331,
+          "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "productionStatus": "pending_search_main_merge"
+        },
+        {
+          "id": "listed:c951e15f62ed7d486dfc4c74",
+          "name": "오가나셀 더마알엑스 브이모드 600 부스터샷",
+          "brand": "오가나셀",
+          "brandAlias": "OGANACELL",
+          "category": "serum",
+          "sourceProductId": "753",
+          "listingUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "volume": null,
+          "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+          "officialDetailUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-600%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/753/category/110/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "discontinuedStatus": "not_indicated",
+          "status": "search_pr_open_ci_pending",
+          "pr": 1331,
+          "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "productionStatus": "pending_search_main_merge"
+        },
+        {
+          "id": "listed:0cc597992a5c66f14df4425c",
+          "name": "오가나셀 더마알엑스 브이모드 1100 부스터샷",
+          "brand": "오가나셀",
+          "brandAlias": "OGANACELL",
+          "category": "serum",
+          "sourceProductId": "751",
+          "listingUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "volume": null,
+          "sourceUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+          "officialDetailUrl": "https://www.oganacell.com/product/%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%B8%8C%EC%9D%B4%EB%AA%A8%EB%93%9C-1100-%EB%B6%80%EC%8A%A4%ED%84%B0%EC%83%B7/751/category/110/display/1/",
+          "market": "KR",
+          "checkedAt": "2026-12-27T13:45:38Z",
+          "discontinuedStatus": "not_indicated",
+          "status": "search_pr_open_ci_pending",
+          "pr": 1331,
+          "prHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+          "photoStatus": "pending_independent_photo_review",
+          "formulaReviewHandoff": "pending_search_main_merge",
+          "productionStatus": "pending_search_main_merge"
+        }
+      ],
+      "source": "https://www.shinemage-global.com/m05_01/31",
+      "localTargetedTests": "3/3 success",
+      "currentWorkflowRunId": 52132322348,
       "currentWorkflowStatus": "in_progress"
     }
   },
@@ -104378,48 +104587,45 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T13:43:39Z",
-    "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+    "checkedAt": "2026-12-27T15:47:49.055Z",
+    "latestObservedMain": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
     "checkedBrands": [
-      "오가나셀"
+      "오가나셀",
+      "오늘31"
     ],
     "newQueueBrands": 0,
-    "newCandidates": 12,
-    "confirmedPriorDetailLeadsReused": 12,
-    "submittedSearchPr": 1329,
-    "submittedSearchPrHead": "808b4055663f80ba79782b69d8d9cdc0e38d62dd",
-    "localTargetedTests": 12,
+    "newCandidates": 3,
+    "confirmedPriorDetailLeadsReused": 3,
+    "submittedSearchPr": 1331,
+    "submittedSearchPrHead": "476fecc9cb043a6df38fa3054e67f761c3506976",
+    "localTargetedTests": 3,
     "mainSearchRegistered": 0,
-    "productionSearchVerified": 0,
-    "nextBrandKey": "오가나셀",
+    "mainSearchReconciled": 12,
+    "productionSearchVerified": 4,
+    "nextBrandKey": "오드로이",
     "cumulativeProgress": {
       "queue": 475,
       "brandsChecked": 475,
       "brandsFullyCovered": 36
     },
     "production": {
-      "checkedAt": "2026-12-27T13:46:47.516Z",
-      "latestObservedMain": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-      "productionCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
-      "aliasDeploymentId": "dpl_5RZuh5B4XLEBqiafzXK5Gjo7GbCh",
+      "checkedAt": "2026-12-27T15:47:49.055Z",
+      "latestObservedMain": "8e23a3a7c14eced0b94ba20ba1f226ca0cc76843",
+      "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
+      "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "readyState": "READY",
       "lastRequestAt": "2026-12-27T13:46:47.516Z",
       "currentSlotExistingRequests": 1,
-      "activeProductionRequests": 1,
+      "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
-      "deploymentRequestedThisRound": true,
-      "productionSearchVerifiedThisRun": 0,
-      "verifiedMainWorkflowRun": 52110409538,
-      "regularPublicationRecoveryRun": 52117233590,
-      "reason": "22:15 KST 구간 첫 요청. 6시간 간격 충족, 5개 활성 게시 상태 (0/0/0/0/0 해당 workflow) 확인, 최신 main 정확 SHA 전체 CI 성공, 독립 검색 변경. 정기 recovery 최근 종료·현재 게시 활성 없음, 운영 요청 이력/alias 재조회 후 1회 요청. READY/alias/실제 화면 확인 대기.",
-      "deploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
-      "requestedSha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
-      "requestState": "INITIALIZING"
+      "deploymentRequestedThisRound": false,
+      "productionSearchVerifiedThisRun": 4,
+      "verifiedMainWorkflowRun": 52124740811,
+      "reason": "현재 구간 이미 요청 1회, 최소 6시간 미경과. #1329 12개 및 #1328 분류 변경 최신 main 검증 성공·다음 허용 구간 대기."
     },
-    "artifactId": 17978526100,
-    "artifactRun": 52114878089,
-    "newDetailLeadsPendingRegistration": 3,
-    "prWorkflowRunId": 52117369311
+    "artifactId": 17983225394,
+    "artifactRun": 52125723059,
+    "prWorkflowRunId": 52132322348
   },
   "formulaReviewHandoffs": [
     {
