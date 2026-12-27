@@ -96158,7 +96158,7 @@
       "unconfirmed": [
         "PC 스킨케어 4페이지 이후와 전제품·유형별·사이트맵 종결 및 올리브영 브랜드관 남은 범위 미확인. 모바일 2~3페이지는 이번 조회에서 확인되지 않아 같은 목록의 PC 공개 페이지를 사용."
       ],
-      "nextAction": "공식 PC 스킨케어 5페이지부터 재개. 1616 검색 등록과 2301 기존 버전 대조. PR #1312 4개 운영 반영 대기.",
+      "nextAction": "공식 PC 스킨케어 5페이지부터 재개. #1314 CI 및 2301 기존 버전 대조. #1312 4개 운영 반영 대기.",
       "status": "partial",
       "checkedAt": "2026-12-27T05:47:34Z",
       "candidates": [
@@ -96292,11 +96292,18 @@
           "market": "KR",
           "checkedAt": "2026-12-27T05:47:34Z",
           "discontinuedStatus": "unconfirmed_no_notice",
-          "status": "detail_confirmed_pending_registration",
+          "status": "search_pr_open",
           "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202611/334b8ea638edf55ba601b92175a7e1c4.jpg",
           "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
           "photoStatus": "pending_independent_photo_review",
-          "scopeEvidence": "공식 고시 제품명, 50mL, 국내 책임판매 및 얼굴용 에센스 확인. 레드 부스터 300과 기존 일반 리들샷 300의 이름·제형 구분."
+          "scopeEvidence": "공식 고시 제품명, 50mL, 국내 책임판매 및 얼굴용 에센스 확인. 레드 부스터 300과 기존 일반 리들샷 300의 이름·제형 구분.",
+          "listingUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:10d43e4fbfec38a2e0214462",
+          "searchPr": 1314,
+          "searchHead": "561e5693bb5077651fe577f485326784d8503446",
+          "formulaReviewHandoff": "after_main_search_registration"
         }
       ],
       "latestPage4Review": {
@@ -98349,7 +98356,7 @@
       "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
       "productionSearchVerifiedIds": [],
       "latestMainWorkflowRunId": 52064656632,
-      "latestMainWorkflowStatus": "queued",
+      "latestMainWorkflowStatus": "in_progress",
       "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "brandSearchEvidenceHandoffKeenoniks": {
@@ -99866,7 +99873,7 @@
       "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
       "productionSearchVerifiedIds": [],
       "latestMainWorkflowRunId": 52064656632,
-      "latestMainWorkflowStatus": "queued",
+      "latestMainWorkflowStatus": "in_progress",
       "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "brandSearchEvidenceHandoffPrimera": {
@@ -102449,6 +102456,39 @@
           "formulaReviewHandoff": "after_main_search_registration"
         }
       ]
+    },
+    "brandSearchEvidenceHandoffVtRedBooster": {
+      "checkedAt": "2026-12-27T05:47:34Z",
+      "searchPr": 1314,
+      "head": "561e5693bb5077651fe577f485326784d8503446",
+      "status": "open_ci_pending",
+      "items": [
+        {
+          "brand": "브이티",
+          "brandAlias": "VT Cosmetics",
+          "name": "브이티 레드 부스터 리들샷 300",
+          "sourceProductId": "1616",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "officialDetailUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "market": "KR",
+          "checkedAt": "2026-12-27T05:47:34Z",
+          "discontinuedStatus": "unconfirmed_no_notice",
+          "status": "search_pr_open",
+          "representativeImageCandidateUrl": "https://vt-cosmetics.com/web/product/big/202611/334b8ea638edf55ba601b92175a7e1c4.jpg",
+          "representativeImageSourceUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "photoStatus": "pending_independent_photo_review",
+          "scopeEvidence": "공식 고시 제품명, 50mL, 국내 책임판매 및 얼굴용 에센스 확인. 레드 부스터 300과 기존 일반 리들샷 300의 이름·제형 구분.",
+          "listingUrl": "https://vt-cosmetics.com/product/detail.html?cate_no=510&display_group=1&product_no=1616",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "id": "listed:10d43e4fbfec38a2e0214462",
+          "searchPr": 1314,
+          "searchHead": "561e5693bb5077651fe577f485326784d8503446",
+          "formulaReviewHandoff": "after_main_search_registration"
+        }
+      ]
     }
   },
   "queueExclusions": {
@@ -102589,6 +102629,38 @@
           }
         ],
         "localSearchRegressionPassed": 1
+      },
+      {
+        "pr": 1314,
+        "head": "561e5693bb5077651fe577f485326784d8503446",
+        "status": "open_ci_pending",
+        "localSearchRegressionPassed": 1,
+        "validationRuns": [
+          {
+            "id": 52064864132,
+            "name": "Basic care approval contract review",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52064864146,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52064864142,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52064864145,
+            "name": "Product and app regression checks",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
       }
     ],
     "nextBrandKey": "에스테덤",
@@ -102622,7 +102694,7 @@
       "reason": "현재 구간에 기존 운영 요청 1건. 직전 배포 생성 이후 6시간 미경과. 이번 회차 병합 SHA는 main CI 완료 후 다음 배포 판단.",
       "productionSearchVerifiedIds": [],
       "latestMainWorkflowRunId": 52064656632,
-      "latestMainWorkflowStatus": "queued",
+      "latestMainWorkflowStatus": "in_progress",
       "comparisonAsOfMain": "d4c13dd89cd7e7e87b33eeca7fa7c333ef062fcf"
     },
     "blockedSources": [
