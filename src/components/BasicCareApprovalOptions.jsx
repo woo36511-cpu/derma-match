@@ -7,12 +7,21 @@ const confirmation={adult:true,sensitive:false,activeSkinProblem:false,irritated
  barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
 const tendencyLabels={moisture_sealing_signal:"보습막 관련 성분 중심",mixed_moisture_signal:"수분·유분 보습 성분 혼합",humectant_forward_signal:"수분 성분 중심",lipid_signal:"유분 보습 성분 중심",unconfirmed:"피부 유형별 배합 경향 미확인",rinse_off_unconfirmed:"세안 후 피부 적합성 미확인"};
 const matchLabels={inferred_match:"현재 피부 유형과 방향 일치 추정",different_tendency:"다른 피부 유형 방향의 배합 신호",unconfirmed:"개인 적합성 미확인"};
+const skinPatternLabels={dry:"건조함 중심",balanced:"중성 성향",oily:"유분 중심",combination:"복합성 성향",oily_with_dryness:"유분·건조함 동반",unconfirmed:"피부 성향 미확인"};
+const roleLabels={humectant:"수분 보유 관련",emollient:"유연제 관련",occlusive:"수분 증발 억제 관련",barrierLipid:"장벽 지질 관련",soothingRelated:"진정 관련",toneRelated:"피부톤 관련",exfoliatingRelated:"각질 관리 관련",surfactant:"세정 관련 후보",oilAbsorbent:"유분 흡착 관련",cautionSignal:"개인별 주의 신호"};
 function FormulaFitDetails({fit}){
  if(!fit)return null;
  return <div className="text-xs space-y-1">
-  <p>전성분 기반 추정: {tendencyLabels[fit.tendency]} · {matchLabels[fit.match]}</p>
-  {fit.supportMatches.map(x=><p key={x.goal}>{x.label} 도움 후보 성분: {x.ingredients.join(", ")}</p>)}
-  {fit.tendency!=="rinse_off_unconfirmed"&&<p>성분 존재와 표시 순서에 따른 추정이며 실제 효능·함량·제형을 확인한 것은 아니에요.</p>}
+  <p>전성분 기반 추정 (C등급) · {tendencyLabels[fit.tendency]} · {matchLabels[fit.match]}</p>
+  {fit.skinPattern&&<p>설문에서 추정한 성향 · {skinPatternLabels[fit.skinPattern]??"미확인"}</p>}
+  {fit.supportMatches.map(x=><p key={x.goal}>{x.label} 성분 · {x.ingredients.join(", ")}</p>)}
+  {fit.informationalMatches?.map(x=><p key={x.goal}>{x.label} 성분 · {x.ingredients.join(", ")} (참고용, 순위에 미반영)</p>)}
+  {fit.composition&&<details><summary>전성분 분류 근거</summary>
+   {Object.entries(fit.composition).filter(([,names])=>names.length).map(([role,names])=><p key={role}>{roleLabels[role]}: {names.join(", ")}</p>)}
+   {fit.disclosedAmounts?.length>0&&<p>제품에 표시된 함량 · {fit.disclosedAmounts.join(", ")}</p>}
+   <p>분류표에서 미분류된 성분 {fit.unclassifiedLabelCount}개 · 미분류는 기능이 없다는 뜻이 아니에요.</p>
+  </details>}
+  <p>{fit.tendency==="rinse_off_unconfirmed"?"성분 분류만으로 실제 세정력과 씻은 뒤 당김은 알 수 없어요.":"성분명과 표시 순서로 추정했어요. 실제 보습력·사용감·자극·효능은 측정하지 않았어요."}</p>
  </div>;
 }
 const labels={cleanser:"세안",toner:"토너",serum:"세럼",cream:"보습",sunscreen:"자외선 차단"};
@@ -50,7 +59,7 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
     <ol className="space-y-2 text-sm">{comparison.map(p=><li key={p.id} className="border-b pb-2 last:border-b-0">
      {p.name} {p.volume??"용량 미확인"} · {p.kind==="established"?"기존 추천":`추가 기본 ${labels[slot]}`} · {p.finishBasis==="internal_reviewed_profile"?"내부 평가":p.finishBasis==="manufacturer_description"?"공식 설명":"제형 미확인"} · {p.comparison==="matches"?"선호 일치":p.comparison==="differs"?"선호와 다름":p.comparison==="not_comparable"?"제형 비교 불가":"별도 선호 없음"}
      <p className="text-xs">종합 적합도: {p.overallFit===null?"비교 자료 부족":`${p.overallFit.toFixed(1)} (내부 평가, 임상 효과 아님)`} · {slot==="cleanser"?"세안 후 당김: 비교 자료 부족":slot==="sunscreen"?(p.sunProtection?`SPF${p.sunProtection.spf} PA${p.sunProtection.pa}`:"SPF·PA 미확인"):`보습 지원: ${p.hydrationSupport===null?"미확인":p.hydrationSupport+"/10 (내부 평가)"}`}</p>
-     <p className="text-xs">확인된 관련 성분: {p.ingredientSignals?.length?p.ingredientSignals.join(", "):"비교 자료 부족"} · 사용감 보정: {p.experienceFit===null?"적용 근거 없음":"검증된 집계 반영"}</p>
+     <p className="text-xs">확인된 관련 성분: {p.ingredientSignals?.length?p.ingredientSignals.join(", "):"비교 자료 부족"} · 사용감 보정: {p.experienceFit===null?"보정 미적용":"사용자 응답 집계 반영 (자가 보고)"}</p>
      <FormulaFitDetails fit={p.formulaFit}/>
     </li>)}</ol>
     {rows.map(p=><article key={p.id} className="rounded-xl border p-3 space-y-1">
