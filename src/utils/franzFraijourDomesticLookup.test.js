@@ -125,6 +125,13 @@ const listings = [
   }
 ];
 
+const verifiedIds = new Set([
+  "listed:3191805423f4918f76813c1b",
+  "listed:14cfa7f7ccc430692b6f411f",
+  "listed:ce642fff3f251d21694e96fa"
+]);
+const unverifiedListings = listings.filter(listing => !verifiedIds.has(listing.id));
+
 test.each(listings)("finds and restores domestic search listing $name", listing => {
   const product = getRoutineLookupProduct(listing.id);
   const query = [listing.name, listing.volume].filter(Boolean).join(" ");
@@ -133,7 +140,10 @@ test.each(listings)("finds and restores domestic search listing $name", listing 
   expect(searchRoutineProducts(query, 20, false, [listing.category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 20, false, [listing.category === "toner" ? "cleanser" : "toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(formulas[product.id]).toBeUndefined();
-  expect(readOfficialFormula(null, product)).toBeNull();
   expect(getRankedProductCandidates(listing.category, 30).map(candidate => candidate.id)).not.toContain(listing.id);
+});
+
+test.each(unverifiedListings)("keeps unverified listing $id without an active formula", listing => {
+  expect(formulas[listing.id]).toBeUndefined();
+  expect(readOfficialFormula(null, getRoutineLookupProduct(listing.id))).toBeNull();
 });
