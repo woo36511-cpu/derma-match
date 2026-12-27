@@ -146,7 +146,7 @@ test.each([
   expect(searchRoutineProducts(name, 12, false, ["serum"]).matches).toContain(product);
   expect(searchRoutineProducts(name, 12, false, ["toner"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product)).toMatchObject({ name, category: "serum", volume, sourceUrl: officialUrl });
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
