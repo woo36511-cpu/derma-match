@@ -95,4 +95,29 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
   }
   return {ready,rows};
 }
-module.exports={buildListedBridge,normalizeVolume,titleVolumeHint};
+
+/** A newly discovered legacy row must not shadow an exact verified listed ID.
+ * Existing catalog records and explicit discontinuation remain untouched.
+ * Return only identities already active before applying the discovery snapshot.
+ */
+function protectedListedDiscoveryKeys(retail, legacy, discontinued, sources, formulas, scopeCheck) {
+  const { ready } = buildListedBridge(retail, legacy, discontinued, sources, scopeCheck);
+  const pages=new Set(), identities=new Set();
+  for(const p of ready) {
+    const saved=formulas[p.id];
+    if(!saved || saved.name!==p.name || saved.category!==p.category ||
+      saved.volume!==p.volume || saved.sourceUrl!==p.officialUrl ||
+      !Number.isFinite(Date.parse(saved.checkedAt)) ||
+      !Array.isArray(saved.ingredients) || !saved.ingredients.length) continue;
+    for(const value of [p.officialUrl,p.listingUrl]) {
+      const key=page(value); if(key)pages.add(key);
+    }
+    identities.add(identity(p));
+  }
+  return {pages,identities};
+}
+function shadowsVerifiedListed(p, keys) {
+  const key=page(p.officialUrl);
+  return Boolean((key && keys.pages.has(key)) || keys.identities.has(identity(p)));
+}
+module.exports={buildListedBridge,normalizeVolume,titleVolumeHint,protectedListedDiscoveryKeys,shadowsVerifiedListed};
