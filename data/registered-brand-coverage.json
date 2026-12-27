@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T18:44:33Z",
-  "baseCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+  "updatedAt": "2026-12-27T19:42:10Z",
+  "baseCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
   "queue": [
     {
       "key": "비오투름",
@@ -74883,17 +74883,21 @@
           "formulaVerified": false,
           "market": "KR",
           "checkedAt": "2026-12-27T18:44:33Z",
-          "status": "search_pr_open_ci_pending",
-          "registration": "search_pr_open_ci_pending",
+          "status": "merged_main_awaiting_production",
+          "registration": "merged_main_awaiting_production",
           "sourceEvidenceUrl": "https://m.ooznary.com/goods/goods_view.php?goodsNo=1000000000",
           "discontinuedStatus": "not_indicated",
           "pr": 1335,
           "prHead": "a71ed015d827b1d8f2d8abb7f6f68d4b31b78b37",
-          "formulaHandoff": "공식 상세 전체 성분 공개 확인, main 검색 병합 뒤 검수 담당 인계",
+          "formulaHandoff": "search_merged_pending_formula_review",
           "photoHandoff": {
-            "status": "reference_image_not_confirmed",
-            "sourceUrl": "https://m.ooznary.com/goods/goods_view.php?goodsNo=1000000000"
-          }
+            "status": "reference_intake_persisted_pending_independent_review",
+            "imageUrl": null,
+            "sourceUrl": "https://m.ooznary.com/goods/goods_view.php?goodsNo=1000000000",
+            "productId": "listed:3fd81a1b00153c952c2cbcdc",
+            "intakeCommit": "8357922a1397fcf49a977095b3ecdcd120d5ee7f"
+          },
+          "mergeCommit": "1139df60016dbd72600e6048ea69dadeb010d856"
         }
       ],
       "deferredProducts": [
@@ -98250,8 +98254,8 @@
   "publication": {
     "checkedAt": "2026-12-27T08:53:27.917Z",
     "latestPendingProductionGate": {
-      "checkedAt": "2026-12-27T18:44:33Z",
-      "latestObservedMain": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "checkedAt": "2026-12-27T19:42:10Z",
+      "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
       "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "readyState": "READY",
@@ -98263,13 +98267,11 @@
       "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "priorVerifiedMainSha": "777740478b849d7b24a9e3324625c275b0214e95",
-      "priorVerifiedMainRunId": 52139680511,
-      "currentMainWorkflow": {
-        "id": 52153721525,
-        "status": "in_progress"
-      },
-      "reason": "6시간/구간 제한으로 신규 요청 금지. 최신 main의 운영 대비 검색 변경만 확인; 정기 게시 우선."
+      "priorVerifiedMainSha": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "priorVerifiedMainRunId": 52153721525,
+      "currentMainWorkflow": null,
+      "reason": "직전 요청 13:46:47.516Z; 19:15Z 새 슬롯이지만 6시간 19:46:47.516Z까지 미경과. 이 회차 요청하지 않음. 실제 정기 게시 최근 실패는 이전 동일 장애. 독립 검색 main 병합 검증 성공.",
+      "status": "six_hour_interval_wait_until_19_46_47_utc"
     },
     "latestBrandCycleDeployment": {
       "checkedAt": "2026-12-27T08:53:27.917Z",
@@ -98323,13 +98325,13 @@
     },
     "oldPendingPr": 692,
     "oldPendingPrStatus": "merged_and_production_search_verified",
-    "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
-    "newlyMerged": 1332,
+    "mainCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+    "newlyMerged": 1335,
     "productionVerified": 2,
     "deploymentStatus": "ready_alias_and_representative_ui_verified_deferred_new_request_current_slot",
     "newPr": 1335,
     "newPrHead": "a71ed015d827b1d8f2d8abb7f6f68d4b31b78b37",
-    "newPrStatus": "open_ci_pending",
+    "newPrStatus": "merged_main_awaiting_production",
     "newlySubmitted": 1,
     "latestReadyProductionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
     "latestReadyProductionAt": "2026-12-27T15:47:49.055Z",
@@ -98994,7 +98996,7 @@
       "fullOperatingUiEnumeration": false
     },
     "newPrValidationRunId": 48635653554,
-    "newPrMergeCommit": "40ccdbd5606312b2b67e448ed9a2a37400640dfc",
+    "newPrMergeCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
     "latestObservedProductionRequest": {
       "id": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "sha": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
@@ -104859,59 +104861,38 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T18:44:33Z",
-    "latestObservedMain": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+    "checkedAt": "2026-12-27T19:42:10Z",
+    "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
     "checkedBrands": [
-      "오우즈너리"
+      "오휘"
     ],
-    "newCandidates": 1,
-    "submittedSearchPr": 1335,
-    "submittedSearchPrHead": "a71ed015d827b1d8f2d8abb7f6f68d4b31b78b37",
-    "localTargetedTests": 1,
-    "mainSearchRegistered": 7,
+    "newCandidates": 0,
+    "mainSearchRegistered": 1,
     "mainSearchRegisteredIds": [
-      "listed:ea0488a72cd87da0edb18c12",
-      "listed:1049f2404175f786b488b535",
-      "listed:91e777d03ea7b0d27fe63a8c",
-      "listed:24ba4f62f287b5f40f12efc4",
-      "listed:34beb4e3419bc1a22ad02be6",
-      "listed:f1bd0c1a02201ae74893c1be",
-      "listed:79a7830813668283c12bde51"
+      "listed:3fd81a1b00153c952c2cbcdc"
     ],
-    "mergedSearchPr": 1332,
+    "mergedSearchPr": 1335,
     "fullCiBeforeMerge": [
-      52139976065,
-      52139976039,
-      52139976038,
-      52139976124
+      52154229555,
+      52154229582,
+      52154229532,
+      52154229548
     ],
-    "mainSearchCatalogRows": 4937,
+    "mainSearchCatalogRows": 4938,
     "productionSearchVerified": 0,
     "nextBrandKey": "오휘",
-    "cumulativeProgress": {
-      "queue": 475,
-      "brandsChecked": 475,
-      "brandsFullyCovered": 36
-    },
+    "scopeNotes": "오휘 최신 아티팩트에는 브랜드 순회 없음. 공식 전체 페이지 2~5는 공개 조회 미지원, 올리브영·화해·글로우픽 공개 단서에서 4개 후보 공식 상품 상세 확인 과정 중, 등록 브랜드 담당 인계. 오우즈너리 이미 병합 및 사진 원장 인계 완료.",
+    "artifactRun": 52157192010,
+    "artifactId": 17994922386,
     "photoIntake": {
-      "checkedAt": "2026-12-27T18:44:33Z",
-      "catalogCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
-      "photoIntakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729",
-      "photoIntakePath": "docs/dearsince-photo-audit-state.json",
-      "photoIntakeBranch": "dearsince/photo-collection-pilot-20261204",
-      "sourceRecords": 418,
-      "added": 415,
-      "existing": 3,
-      "representativeImageReferencesAdded": 147,
-      "actualApprovalAdded": 0,
-      "retrievedAndVerified": 415,
-      "formulaHandoffPriorMatched": 411,
-      "formulaHandoffNewlyQueued": 7,
-      "reason": "실제 source_research_queue가 읽는 원장에 출처 참조만 추가. 권한/게시 승인 추정 없음."
+      "added": 1,
+      "photoIntakeCommit": "8357922a1397fcf49a977095b3ecdcd120d5ee7f",
+      "representativeImageReferencesAdded": 0,
+      "actualApprovalAdded": 0
     },
     "production": {
-      "checkedAt": "2026-12-27T18:44:33Z",
-      "latestObservedMain": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "checkedAt": "2026-12-27T19:42:10Z",
+      "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
       "productionCommit": "c2d5b21fd2fc26212e8ac9537f1305b79200e1af",
       "aliasDeploymentId": "dpl_5QmmQgzqnDiDFw3Pmcjg1jht915p",
       "readyState": "READY",
@@ -104923,17 +104904,12 @@
       "nextProductionEligibleAt": "2026-12-27T19:46:47.516Z",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "priorVerifiedMainSha": "777740478b849d7b24a9e3324625c275b0214e95",
-      "priorVerifiedMainRunId": 52139680511,
-      "currentMainWorkflow": {
-        "id": 52153721525,
-        "status": "in_progress"
-      },
-      "reason": "6시간/구간 제한으로 신규 요청 금지. 최신 main의 운영 대비 검색 변경만 확인; 정기 게시 우선."
-    },
-    "artifactId": 17986542794,
-    "artifactRun": 52136154375,
-    "scopeNotes": "오브제/오아조/오어스의 기존 후보 현재 main 존재 확인만 재사용. 오우즈너리 기존 보류 공식 300ml 직접 상세 확인 1건. 완전 조사로 승격 없음. 7개 신규 검색 main 병합, 운영 배포 미완료."
+      "priorVerifiedMainSha": "2a7767689e797458020d5e0b18c611ee1dcfeb7d",
+      "priorVerifiedMainRunId": 52153721525,
+      "currentMainWorkflow": null,
+      "reason": "직전 요청 13:46:47.516Z; 19:15Z 새 슬롯이지만 6시간 19:46:47.516Z까지 미경과. 이 회차 요청하지 않음. 실제 정기 게시 최근 실패는 이전 동일 장애. 독립 검색 main 병합 검증 성공.",
+      "status": "six_hour_interval_wait_until_19_46_47_utc"
+    }
   },
   "formulaReviewHandoffs": [
     {
@@ -110515,6 +110491,26 @@
         "productId": "listed:79a7830813668283c12bde51",
         "intakeCommit": "36c2f3c15b0ac1fad07ebeb012394f824562d729"
       }
+    },
+    {
+      "id": "listed:3fd81a1b00153c952c2cbcdc",
+      "name": "오우즈너리 젯 블루 토너 300ml",
+      "brand": "오우즈너리",
+      "category": "toner",
+      "sourceProductId": "1000000000",
+      "sourceUrl": "https://m.ooznary.com/goods/goods_view.php?goodsNo=1000000000",
+      "observedAt": "2026-12-27T19:42:10Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1335,
+      "mainCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "imageUrl": null,
+        "sourceUrl": "https://m.ooznary.com/goods/goods_view.php?goodsNo=1000000000",
+        "productId": "listed:3fd81a1b00153c952c2cbcdc",
+        "intakeCommit": "8357922a1397fcf49a977095b3ecdcd120d5ee7f"
+      },
+      "formulaSourceObservation": "공식 공개 고시 있음, 전성분 검수 담당 확인 필요"
     }
   ],
   "existingCatalogScopeIssues": {
