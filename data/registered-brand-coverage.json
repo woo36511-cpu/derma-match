@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:50:00Z",
+  "updatedAt": "2026-12-28T05:56:09Z",
   "baseCommit": "287a181286455373d8ffa33cc309e467c671bda0",
   "queue": [
     {
@@ -106152,75 +106152,32 @@
       "actualApprovalAdded": 0
     },
     "latestRecoveryPrChecks": {
-      "checkedAt": "2026-12-28T00:47:37.332Z",
+      "checkedAt": "2026-12-28T05:55:00Z",
       "checks": [
         {
-          "n": 1333,
+          "pr": 1240,
+          "head": "09dadb20b74c3d8b77dffceca7757e8ee2339361",
+          "runId": 52230615734,
+          "jobId": 161517359034,
+          "status": "same_combined_eight_regressions_then_empty_isolated_photo_diff",
+          "fallbackEligibleChanges": 0,
+          "merged": false
+        },
+        {
+          "pr": 1333,
           "head": "b725cac470b8c66d3591e7d9096f024e58923a60",
-          "merged": false,
-          "mergeable": null,
-          "ci": [
-            [
-              52147677558,
-              "Formula publication replay (read only)",
-              "completed",
-              "success"
-            ],
-            [
-              52147677554,
-              "Product and app regression checks",
-              "completed",
-              "success"
-            ]
-          ]
+          "status": "exact_failed_input_preservation_unresolved",
+          "merged": false
         },
         {
-          "n": 1240,
-          "head": "f56785dcf12e9926be12105dadd9613e0c115f33",
-          "merged": false,
-          "mergeable": null,
-          "ci": [
-            [
-              52187904517,
-              "Product photo audit pilot checks",
-              "completed",
-              "failure"
-            ],
-            [
-              52187904506,
-              "Photo-only publication replay (read only)",
-              "completed",
-              "cancelled"
-            ],
-            [
-              52187904529,
-              "Product and app regression checks",
-              "completed",
-              "success"
-            ]
-          ]
-        },
-        {
-          "n": 1273,
+          "pr": 1273,
           "head": "71b648f1932580e0374b96257f6b148558c67523",
-          "merged": false,
-          "mergeable": null,
-          "ci": [
-            [
-              52089844079,
-              "Photo-only publication replay (read only)",
-              "completed",
-              "cancelled"
-            ],
-            [
-              52089844098,
-              "Product and app regression checks",
-              "completed",
-              "success"
-            ]
-          ]
+          "runId": 52089844079,
+          "status": "photo_replay_cancelled",
+          "merged": false
         }
-      ]
+      ],
+      "comparison": "#1240 최신 아티팩트에 기존 8개 연결 회귀 동일. 독립 사진 경로에서 배포할 변경 없음."
     },
     "brandSearchEvidenceHandoffOhui": {
       "checkedAt": "2026-12-27T20:46:11Z",
@@ -106441,7 +106398,7 @@
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "readyState": "READY",
       "lastRequestAt": "2026-12-28T02:41:50.266Z",
-      "sameDayProductionRequests": 1,
+      "sameDayProductionRequests": 2,
       "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-28T08:41:50.266Z",
       "latestPublicationRunId": 52211774263,
@@ -106453,7 +106410,21 @@
       "status": "current_slot_used_minimum_6h_not_elapsed",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음."
+      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음.",
+      "productionCatalogCount": 9242,
+      "smokeSamples": [
+        {
+          "name": "엑쎄라피 24K 금톡스 모공 세럼",
+          "result": "exact_search_and_add_to_routine_button_visible",
+          "writes": 0
+        },
+        {
+          "name": "제이엠솔루션 어성초 모이스처 클렌징 젤",
+          "result": "not_found_on_current_ready_sha",
+          "expectedMainOnly": true
+        }
+      ],
+      "photoRecommendationAndSave": "새 운영 배포 없음. 신규 사진·추천·저장 경로 확인은 배포 후 수행."
     }
   },
   "queueExclusions": {
@@ -106476,12 +106447,12 @@
     "searchPr": 1349,
     "searchPrHead": "7b56d40619b3c571a736b610e26b97856db30a38",
     "searchPrValidationRunId": 52234482469,
-    "searchPrStatus": "open_ci_pending",
+    "searchPrStatus": "open_mergeable_full_ci_pending",
     "photoIntakeMatched": 1,
     "formulaIntakeMatched": 0,
     "photoReferenceConfirmed": 1,
     "production": {
-      "checkedAt": "2026-12-28T05:50:00Z",
+      "checkedAt": "2026-12-28T05:56:09Z",
       "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
@@ -106499,7 +106470,21 @@
       "status": "current_slot_used_minimum_6h_not_elapsed",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음."
+      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음.",
+      "productionCatalogCount": 9242,
+      "smokeSamples": [
+        {
+          "name": "엑쎄라피 24K 금톡스 모공 세럼",
+          "result": "exact_search_and_add_to_routine_button_visible",
+          "writes": 0
+        },
+        {
+          "name": "제이엠솔루션 어성초 모이스처 클렌징 젤",
+          "result": "not_found_on_current_ready_sha",
+          "expectedMainOnly": true
+        }
+      ],
+      "photoRecommendationAndSave": "새 운영 배포 없음. 신규 사진·추천·저장 경로 확인은 배포 후 수행."
     },
     "discoverySourceCounts": {
       "official": {
@@ -106524,7 +106509,9 @@
       }
     },
     "nextBrandKey": "톰",
-    "photoIntakeCommit": "730415a9788638c398076885fc4e02af01693ab5"
+    "photoIntakeCommit": "730415a9788638c398076885fc4e02af01693ab5",
+    "searchCiStatusCheckedAt": "2026-12-28T05:56:09Z",
+    "formulaHandoffPendingReason": "정확 상품 ID 및 공식 URL은 조사 원장 저장. 검색 병합 이후 실제 검색 전성분 원장에 전달."
   },
   "formulaReviewHandoffs": [
     {
