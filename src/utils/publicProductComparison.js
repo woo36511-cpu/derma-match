@@ -22,7 +22,18 @@ function readPublicComparison(graded,fit,slot){
    observations.push({field:row.field,sourceUrl:row.sourceUrl,checkedAt:row.checkedAt});seen.add(key);
   }
  }
- return {texture,skinTarget:target,targetMatch,studies,observations};
+ // Report evidence strength by attribute, never a universal confidence score.
+ // A product's eligibility and rank are independent from evidence quantity.
+ const inferred=fit?.evidenceType==='ingredient_inference';
+ const confidence={
+  formulaFit:inferred?'ingredient_inference':'unconfirmed',
+  texture: texture?'reviewed_description':'unconfirmed',
+  skinTarget: target?'reviewed_description':'unconfirmed',
+  finishedProductEndpoints:[...new Set(studies.map(x=>x.field))],
+  externalObservationFields:[...new Set(observations.map(x=>x.field))],
+  measuredPersonalFit:false,
+ };
+ return {texture,skinTarget:target,targetMatch,studies,observations,confidence};
 }
 const rank={matches:0,unconfirmed:1,differs:2};
 function comparePublicTarget(a,b){
