@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:53:02.461Z",
+  "updatedAt": "2026-12-28T22:53:45.957Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -107568,7 +107568,23 @@
         "remainingReactFailures": 97
       },
       "next": "CI #1379 확인. 새 자동 정기 회차의 결과, READY/alias와 실사이트 표본 확인. #1376–#1378은 수동 진행 중 중복 변경 금지. #1362/#1366은 새 main 전체 호환성 검증 뒤 처리, #1360은 app CI 취소로 병합 보류. 미처리 174개는 exact ID/URL 단순 차이라 신규 제품 수가 아니며 기존 동일 SKU·기획·미지원/재고 검증 후 순차 분류.",
-      "mainSearchAdditionCommit": "e671634ae400f35d10e160034384a5bcfe010832"
+      "mainSearchAdditionCommit": "e671634ae400f35d10e160034384a5bcfe010832",
+      "newerEvidenceBatch": {
+        "checkedAt": "2026-12-28T22:53:45.957Z",
+        "run": 52401459303,
+        "artifact": 18094996049,
+        "brandsChecked": 24,
+        "readyBrandKeys": [
+          "arencia",
+          "fully",
+          "acwell",
+          "phytomer",
+          "cnp"
+        ],
+        "rawCandidateCatalogRows": 4559,
+        "nonmatchingIdsAgainstPreviousDiscoveryAndIndexes": 345,
+        "scope": "기존 169 브랜드 스냅샷과 추가 후보 혼합, 345는 raw ID 차이. 5개 브랜드를 신규 등록으로 집계하지 않음. 다른 수집 경로와 브랜드 대조 원장 및 국내 단품 동일성에 우선 대조."
+      }
     },
     "parnell1362": {
       "checkedAt": "2026-12-28T22:53:02.461Z",
