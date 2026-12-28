@@ -1,4 +1,5 @@
-import { getIngredientFamilies, hasIntensiveActives } from "./ingredientCompatibility";
+import { getIngredientFamilies } from "./ingredientCompatibility";
+import { getLayerRiskResearch } from "./ingredientCombinationResearch";
 import { hasExfoliatingActive } from "./productCatalog";
 import { cosmeticProductProfiles } from "../data/cosmeticAddOns";
 
@@ -22,15 +23,8 @@ export function getRoutineRiskFamilies(product) {
 }
 
 export function getRoutineStackingRisk(left = [], right = []) {
-  const a = new Set(left), b = new Set(right);
-  const aIntensive = hasIntensiveActives([...a]), bIntensive = hasIntensiveActives([...b]);
-  if ((aIntensive && bIntensive) ||
-      (aIntensive && ["medicine", "unknown", "vitaminC"].some(f => b.has(f))) ||
-      (bIntensive && ["medicine", "unknown", "vitaminC"].some(f => a.has(f)))) return "active_stacking";
-  for (const f of ["niacinamide", "vitaminC"]) {
-    if (a.has(f) && b.has(f) && (a.has("high:" + f) || b.has("high:" + f))) return "reviewed_high_intensity_overlap";
-  }
-  return null;
+  const rule = getLayerRiskResearch(left, right);
+  return !rule ? null : rule.id === "known_high_intensity_overlap" ? "reviewed_high_intensity_overlap" : "active_stacking";
 }
 
 export function getRoutineCombinationRisk(candidate, others = [], context = {}) {
