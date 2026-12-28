@@ -35,3 +35,50 @@ test("trial data retains exact endpoint and study limits; review remains observa
  expect(result.texture).toBeNull();expect(result.targetMatch).toBe("unconfirmed");
  expect(read([assess({field:"hydrationMeasurement",sourceType:"same_finished_product_study",value:{measurement:10,unit:"units"},study:{...study,versionVerified:false}})]).studies).toEqual([]);
 });
+
+// Real active formula and approved record. The independent batch is not an
+// approval or published evidence; replay a pure merge and compare live selectors.
+import {createHash} from "crypto";
+import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
+import batch from "../../scripts/qualification/evidence-batches/avene-control-cream-texture-20261228.json";
+import actualFormulas from "../data/verifiedRoutineFormulas.json";
+import actualEvidence from "../data/catalogQualificationEvidence.json";
+import registry from "../data/basicCareRecommendationApprovals.json";
+import listings from "./qualificationListings";
+import baseListings from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
+import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
+
+test("real approved Avene formula: reviewed optional texture changes preference comparison without changing approved membership",async()=>{
+ const id="lookup:avene:3282770138801";
+ const at=Date.parse("2026-12-28T11:51:00Z");
+ const fp=f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
+ const before=JSON.stringify({registry,actualFormulas,actualEvidence});
+ const original=actualEvidence[id];
+ expect(fp(actualFormulas[id])).toBe(batch[id].formulaHash);
+ const merged=mergeEvidence({main:actualEvidence,batches:[batch],formulas:actualFormulas,listings:listings(baseListings,expansion,retail,listedSources),fingerprint:fp});
+ expect(merged.approvalEffect).toBe("none");
+ expect(merged.added).toEqual([]);
+ expect(merged.evidence[id].observations).toEqual(original.observations);
+ const records=registry.records;
+ const safety={blocked:false},routineReview={safetyBlocked:false,personalProductFeedback:{avoided:new Set()}};
+ const summary=[];
+ for(const [level,mainConcern] of [[3,"dehydration"],[5,"none"],[8,"oiliness"]]){
+  const inputs={safety,context:{level,mainConcern,isSensitive:false,troubleScore:0,careNeeds:{lightTextureNeed:8}},routineReview,retained:[],slotReviews:{}};
+  const confirmation={adult:true,dry:level===3,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
+  const select=evidenceData=>selectReviewedBasicCare({inputs,confirmation,records,evidenceData,fingerprint:async f=>fp(f),now:at});
+  const a=(await select(actualEvidence)).filter(x=>x.slot==="cream");
+  const b=(await select(merged.evidence)).filter(x=>x.slot==="cream");
+  expect(a.map(x=>[x.id,x.formulaHash]).sort()).toEqual(b.map(x=>[x.id,x.formulaHash]).sort());
+  const p=b.find(x=>x.id===id),old=a.find(x=>x.id===id);
+  expect(old).toBeTruthy();
+  expect(p).toMatchObject({manufacturerFinish:"light",comparison:"description_matches_preference",hydrationLevel:null,texture:null,tolerability:"unconfirmed",sensitivitySafe:false});
+  expect(p.formulaHash).toBe(old.formulaHash);
+  expect(b.findIndex(x=>x.id===id)).toBeLessThanOrEqual(a.findIndex(x=>x.id===id));
+  summary.push({level,eligibleCreams:b.length,before:a.findIndex(x=>x.id===id)+1,after:b.findIndex(x=>x.id===id)+1,oldComparison:old.comparison,newComparison:p.comparison});
+ }
+ expect(JSON.stringify({registry,actualFormulas,actualEvidence})).toBe(before);
+ console.log("PUBLIC_EVIDENCE_REAL_RUNTIME "+JSON.stringify({id,summary,approvalEffect:"none",productionEffect:"none"}));
+});
