@@ -939,3 +939,13 @@ test("the new facial catalogues preserve verified uses and exclude misleading li
       assert.match(results[0].image, /\/web\/product\/\d+\.jpg$/);
   }
 });
+
+test("VT pharmacy RX 1632 is a sunscreen without reclassifying other essences", () => {
+  const row = (id, title) => `<a class="name" href="/product/detail.html?product_no=${id}">${title}</a>`;
+  const html = row(1632, "피디알엔 모이스트 톤업 선 에센스 RX 60ml") +
+    row(1730, "피디알엔 모이스트 에센스 60ml");
+  assert.deepEqual(extractOfficialListings(html, "vt", stores.vt).map(({ id, category, volume }) => [id, category, volume]), [
+    ["lookup:vt:1632", "sunscreen", "60ml"],
+    ["lookup:vt:1730", "serum", "60ml"],
+  ]);
+});
