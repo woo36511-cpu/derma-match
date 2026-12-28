@@ -133,7 +133,13 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
   if(isDaily){
    const expected=daily.buildRecord({id,listing:p,formula:f,hash,evidence:e,alternate:alternateData[id],resolved:resolvedFacts,functionalReviewRecord:functionalRecords[id],now,legacyDryScope:r.scope===basicCareScopeBySlot[slot]});
    const {legacyRestoration,...withoutRestoration}=r;
-   if(!expected||JSON.stringify(expected)!==JSON.stringify(withoutRestoration))continue;
+   // A fresh verification of the identical formula must not invalidate an
+   // immutable approval merely because its original verification date is older.
+   // Both dates remain subject to the existing 90-day/future-date gates above.
+   // Preserve exact equality for every other approval field, and never accept
+   // a formula verification predating the approval's recorded verification.
+   if(!expected||parseReviewDate(expected.checkedAt)<parseReviewDate(r.checkedAt)||
+    JSON.stringify({...expected,checkedAt:r.checkedAt})!==JSON.stringify(withoutRestoration))continue;
    const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
    if(target&&!target.bands.includes(reviewEvidence.band(inputs.context.level)))continue;
   }else if(isPractical){
