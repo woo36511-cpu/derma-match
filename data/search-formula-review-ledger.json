@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:46:54.425Z",
+  "updatedAt": "2026-12-28T18:48:22.331Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -44348,7 +44348,81 @@
       "publicationHead": "e73ddabca31a77f1f7d88ebf66864b617ffaa780",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
-      "mergeCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004"
+      "mergeCommit": "f58985a1e0349546a7e8541b3e84cc168f89d004",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T18:47:34.576Z",
+        "catalogCommit": "236da92cf2bd0c47e11411c63013aa89ff5a957d",
+        "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+        "manufacturer": "㈜노디너리",
+        "responsibleSeller": "주식회사 지놈앤컴퍼니",
+        "market": "KR",
+        "sourceProductId": "834",
+        "volume": "30ml",
+        "identity": "정확한 국내 공식 동일 제품 30ml, 제품 정보 제공고시 및 전체 38개 원문·순서 확인. 최신 수집기의 identity_fields_conflicting은 제품정보 고시와 기존 처방 정확 일치로 직접 재검수. 공식 원문 표기 보존.",
+        "ingredientsCount": 38,
+        "ingredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+        "formulaHash": "c90edf91b6dcae7c89897a17078550d11e8c1e4d27a205f7f249d4990538b660",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-17T09:49:00+09:00",
+        "previousEvidenceHash": "b2131b224a927ad629da409371d0b9f3deebb6f38b4358f3c7f75fb7b817ef70",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_conflicting",
+          "retryAction": "reverify_current_label",
+          "declarationState": "single",
+          "observedIngredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+          "unresolvedSince": "2026-12-27T04:46:14.979Z",
+          "name": "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml",
+          "volume": "30ml",
+          "officialUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+          "attemptedAt": "2026-12-27T11:54:46.365Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+          "formulaChanged": false,
+          "lastAttemptStatus": "official_source_unavailable",
+          "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+          "lastAttemptAt": "2026-12-27T11:54:46.365Z"
+        },
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 545,
+          "after": 550,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "archiveVersionsModified": 0,
+          "scope": "actual latest formula report; combined discovery/production pending"
+        },
+        "nextAction": "추천 담당에게 즉시 근거 인계. #1353 이후 23개 고유 후보 직렬 통합, 최신 실제 결합 replay와 전체 CI 및 5상태 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:d21eb8d8b6b46cc9deaffa0c",
+        "formulaHash": "c90edf91b6dcae7c89897a17078550d11e8c1e4d27a205f7f249d4990538b660",
+        "ingredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+        "checkedAt": "2026-12-28T18:47:34.576Z",
+        "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "스핑고모나스발효추출물",
+            "raw": "스핑고모나스발효추출물 (500ppm)",
+            "value": 500,
+            "unit": "ppm",
+            "basis": "declared_extract_not_pure_active",
+            "ingredientPosition": 11
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [
+          "미백",
+          "주름개선"
+        ],
+        "roleInference": null,
+        "recommendationHandoff": "동일 국내 전체 전성분·순서 검수 협의 완료 및 즉시 추천 인계. 원문 표기는 제조사 정정 없이 임의 변경하지 않음. 함량과 기능성 표시는 제품 실측 효능·자극 근거로 자동 사용하지 않음."
+      }
     },
     {
       "id": "listed:96a74609f927382bc12610fc",
@@ -49842,6 +49916,74 @@
         },
         "retainedInMain": true,
         "reviewStatus": "requires_fresh_collector_recheck_no_automatic_hold_release"
+      },
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T18:47:34.576Z",
+        "catalogCommit": "236da92cf2bd0c47e11411c63013aa89ff5a957d",
+        "sourceUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+        "manufacturer": "(주)아우딘퓨쳐스",
+        "responsibleSeller": null,
+        "market": "KR",
+        "sourceProductId": "1234",
+        "volume": "150ml",
+        "identity": "정확한 국내 공식 동일 제품 150ml, 제품 정보 제공고시 및 전체 28개 원문·순서 확인. 최신 수집기의 identity_fields_conflicting은 제품정보 고시와 기존 처방 정확 일치로 직접 재검수. 공식 원문 표기 보존.",
+        "ingredientsCount": 28,
+        "ingredientHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+        "formulaHash": "ac95b3a3875e2b586d51c9a78ac724acf427b32bad7a91484286c3077dd6802b",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-21T10:56:00Z",
+        "previousEvidenceHash": "d61c98ba5f969fe4e27c5633bd2bafd171059c7eb5780eb412e47c55b425ce11",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_conflicting",
+          "retryAction": "reverify_current_label",
+          "declarationState": "single",
+          "observedIngredientHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+          "unresolvedSince": "2026-12-28T15:46:06.831Z",
+          "name": "[NEW/씻을수록광채/딥클리어] 네오젠 리얼 나이아신아마이드 모공 버블 클렌징폼 150ml",
+          "volume": "150ml",
+          "officialUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+          "attemptedAt": "2026-12-28T15:46:06.831Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+          "formulaChanged": false
+        },
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 545,
+          "after": 550,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "archiveVersionsModified": 0,
+          "scope": "actual latest formula report; combined discovery/production pending"
+        },
+        "nextAction": "추천 담당에게 즉시 근거 인계. #1353 이후 23개 고유 후보 직렬 통합, 최신 실제 결합 replay와 전체 CI 및 5상태 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:d6a21a885bf1a5395139b818",
+        "formulaHash": "ac95b3a3875e2b586d51c9a78ac724acf427b32bad7a91484286c3077dd6802b",
+        "ingredientHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+        "checkedAt": "2026-12-28T18:47:34.576Z",
+        "sourceUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "나이아신아마이드",
+            "raw": "나이아신아마이드(20,000ppm)",
+            "value": 20000,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 8
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [],
+        "roleInference": null,
+        "recommendationHandoff": "동일 국내 전체 전성분·순서 검수 협의 완료 및 즉시 추천 인계. 원문 표기는 제조사 정정 없이 임의 변경하지 않음. 함량과 기능성 표시는 제품 실측 효능·자극 근거로 자동 사용하지 않음."
       }
     },
     {
@@ -51398,6 +51540,93 @@
           "safetyReason": "identity_fields_conflicting"
         },
         "retainedInMain": true
+      },
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T18:47:34.576Z",
+        "catalogCommit": "236da92cf2bd0c47e11411c63013aa89ff5a957d",
+        "sourceUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
+        "manufacturer": null,
+        "responsibleSeller": "(주)닥터스코스메틱",
+        "market": "KR",
+        "sourceProductId": "184",
+        "volume": "500ml",
+        "identity": "정확한 국내 공식 동일 제품 500ml, 제품 정보 제공고시 및 전체 31개 원문·순서 확인. 최신 수집기의 identity_fields_conflicting은 제품정보 고시와 기존 처방 정확 일치로 직접 재검수. 공식 원문 표기 보존.",
+        "ingredientsCount": 31,
+        "ingredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+        "formulaHash": "1981316567d06fa0e0565e0b9dc47ecc27604e9cd0c647adf95111a13ea2002b",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-21T20:46:00.000Z",
+        "previousEvidenceHash": "836f1e13b6229b6467adc90dc125cb8b43a89d8411447baf4291aaeb81bc4b70",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_conflicting",
+          "retryAction": "reverify_current_label",
+          "declarationState": "single",
+          "observedIngredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+          "unresolvedSince": "2026-12-27T04:46:14.979Z",
+          "name": "테라로직 히알시카 토탈 모이스처 10D 토너",
+          "volume": "500ml",
+          "officialUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
+          "attemptedAt": "2026-12-27T11:54:46.365Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+          "formulaChanged": false,
+          "lastAttemptStatus": "official_source_unavailable",
+          "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+          "lastAttemptAt": "2026-12-27T11:54:46.365Z"
+        },
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 545,
+          "after": 550,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "archiveVersionsModified": 0,
+          "scope": "actual latest formula report; combined discovery/production pending"
+        },
+        "nextAction": "추천 담당에게 즉시 근거 인계. #1353 이후 23개 고유 후보 직렬 통합, 최신 실제 결합 replay와 전체 CI 및 5상태 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:f92be308990d0679829b53cb",
+        "formulaHash": "1981316567d06fa0e0565e0b9dc47ecc27604e9cd0c647adf95111a13ea2002b",
+        "ingredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+        "checkedAt": "2026-12-28T18:47:34.576Z",
+        "sourceUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "하이알루로닉애씨드",
+            "raw": "하이알루로닉애씨드(1.25 ppm)",
+            "value": 1.25,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 25
+          },
+          {
+            "ingredient": "병풀추출물",
+            "raw": "병풀추출물(0.4 ppm)",
+            "value": 0.4,
+            "unit": "ppm",
+            "basis": "declared_extract_not_pure_active",
+            "ingredientPosition": 28
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [
+          "주름개선"
+        ],
+        "roleInference": null,
+        "recommendationHandoff": "동일 국내 전체 전성분·순서 검수 협의 완료 및 즉시 추천 인계. 원문 표기는 제조사 정정 없이 임의 변경하지 않음. 함량과 기능성 표시는 제품 실측 효능·자극 근거로 자동 사용하지 않음.",
+        "manufacturerQualitativePhClaim": {
+          "raw": "약산성 토너",
+          "value": null,
+          "measurementConditions": null,
+          "sourceUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/"
+        }
       }
     },
     {
@@ -110338,10 +110567,13 @@
         "discoveryArtifact": 18071281328,
         "formulaOnlyReplay": {
           "before": 545,
-          "after": 547,
+          "after": 550,
           "added": [
             "listed:3e939419099ca5435bc38420",
-            "listed:ca5b02576eb692158cf96d56"
+            "listed:ca5b02576eb692158cf96d56",
+            "listed:d21eb8d8b6b46cc9deaffa0c",
+            "listed:d6a21a885bf1a5395139b818",
+            "listed:f92be308990d0679829b53cb"
           ],
           "lost": 0,
           "changed": 0,
@@ -110367,6 +110599,33 @@
             "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
             "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
             "concentrationCount": 8
+          },
+          {
+            "id": "listed:d21eb8d8b6b46cc9deaffa0c",
+            "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+            "checkedAt": "2026-12-28T18:47:34.576Z",
+            "ingredientCount": 38,
+            "ingredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+            "formulaHash": "c90edf91b6dcae7c89897a17078550d11e8c1e4d27a205f7f249d4990538b660",
+            "concentrationCount": 1
+          },
+          {
+            "id": "listed:d6a21a885bf1a5395139b818",
+            "sourceUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+            "checkedAt": "2026-12-28T18:47:34.576Z",
+            "ingredientCount": 28,
+            "ingredientHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+            "formulaHash": "ac95b3a3875e2b586d51c9a78ac724acf427b32bad7a91484286c3077dd6802b",
+            "concentrationCount": 1
+          },
+          {
+            "id": "listed:f92be308990d0679829b53cb",
+            "sourceUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
+            "checkedAt": "2026-12-28T18:47:34.576Z",
+            "ingredientCount": 31,
+            "ingredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+            "formulaHash": "1981316567d06fa0e0565e0b9dc47ecc27604e9cd0c647adf95111a13ea2002b",
+            "concentrationCount": 2
           }
         ],
         "holds": [
@@ -110385,14 +110644,20 @@
             "sourceProductId": "44",
             "alternateOfficialURL": "https://www.onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5%EC%84%B8%EB%9F%BC/44/category/43/display/1/",
             "referenceOnlyUrl": "https://sungyesa.com/beauty/127790"
+          },
+          {
+            "id": "listed:bd2ef031a94051945279f3db",
+            "sourceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
+            "checkedAt": "2026-12-28T18:48:22.331Z",
+            "reason": "공식 현재 동일 제품 페이지 접근 성공, 전성분 고시 텍스트 미표시; 전체 현행 고시 확인 전 보류 유지."
           }
         ],
         "priorQueueBasis": {
           "originalActive": 104,
           "archiveOnly": 160,
-          "update": "Two additional original active products confirmed; prior two CNP and new two Wellage pending current combined replay; maintain separate archive-only queue."
+          "update": "이번 실제 동일 처방 5개 원본 active 검수 완료; 이전 2 CNP와 구분. 실제 결합 replay로 잔여 재산정; archive-only 별도 유지."
         },
-        "serialCandidateUniqueIds": 20,
+        "serialCandidateUniqueIds": 23,
         "recommendationHandoff": [
           {
             "id": "listed:3e939419099ca5435bc38420",
@@ -110411,9 +110676,36 @@
             "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
             "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
             "concentrationCount": 8
+          },
+          {
+            "id": "listed:d21eb8d8b6b46cc9deaffa0c",
+            "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+            "checkedAt": "2026-12-28T18:47:34.576Z",
+            "ingredientCount": 38,
+            "ingredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+            "formulaHash": "c90edf91b6dcae7c89897a17078550d11e8c1e4d27a205f7f249d4990538b660",
+            "concentrationCount": 1
+          },
+          {
+            "id": "listed:d6a21a885bf1a5395139b818",
+            "sourceUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+            "checkedAt": "2026-12-28T18:47:34.576Z",
+            "ingredientCount": 28,
+            "ingredientHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+            "formulaHash": "ac95b3a3875e2b586d51c9a78ac724acf427b32bad7a91484286c3077dd6802b",
+            "concentrationCount": 1
+          },
+          {
+            "id": "listed:f92be308990d0679829b53cb",
+            "sourceUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
+            "checkedAt": "2026-12-28T18:47:34.576Z",
+            "ingredientCount": 31,
+            "ingredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+            "formulaHash": "1981316567d06fa0e0565e0b9dc47ecc27604e9cd0c647adf95111a13ea2002b",
+            "concentrationCount": 2
           }
         ],
-        "nextAction": "After #1353 latest all CI/replay/merge gate, serialize new candidates, avoiding duplicate #1355; #1354 assertions preserved. Re-evaluate current combined artifact; no deployment request."
+        "nextAction": "After #1353 latest all CI/replay/merge gate, serialize 23 unique candidates, avoiding duplicate #1355; #1354 assertions preserved. Re-evaluate current combined artifact; no deployment request."
       }
     },
     "latestBiodermaSourceObservations": {
