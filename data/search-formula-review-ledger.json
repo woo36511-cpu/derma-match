@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:49:23Z",
+  "updatedAt": "2026-12-28T16:52:47Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -58230,20 +58230,47 @@
         "nextAction": "#1353 latest full CI+replay+5-status guard 병합 이후 #1354와 조율해 원본 보존 3건 serial batch. 별도 추천 승인/운영 배포 금지."
       },
       "publicFormulaInformation": {
-        "lookupId": "listed:5907dbd77f3cfe7dcc4c0d6f",
-        "formulaHash": "13972160ebf3959fcb9eefd00be19856878891b4aa4e0e2f86042f4a286fda0a",
-        "ingredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
-        "checkedAt": "2026-12-28T12:53:38Z",
+        "formulaHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+        "checkedAt": "2026-12-28T16:52:47Z",
         "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
-        "sourceType": "official_domestic_legal_disclosure",
-        "concentrations": [],
+        "explicitConcentrations": [],
         "pH": 5.9,
-        "pHRaw": "pH5.9 약산성 클렌저",
-        "pHMeasurementConditions": null,
-        "concentrationOther": null,
-        "manufacturerFunctionalClaim": [],
-        "roleInference": null,
-        "recommendationHandoff": "확인된 공개 표시만. 제품 효능/자극/세정력/측정 pH 추정 및 평가 점수 생성 금지."
+        "pHMeasurementCondition": null,
+        "pHEvidenceLevel": "manufacturer_claim_not_independent_measurement",
+        "ingredientRoles": null
+      },
+      "latestActualOfficialRecheckAfterNewCollectorHold": {
+        "checkedAt": "2026-12-28T16:52:47Z",
+        "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+        "evidenceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+        "market": "KR",
+        "volume": "200ml",
+        "sourceSku": "1629",
+        "manufacturer": null,
+        "responsibleDistributor": "㈜이디케이 스파 솔루션",
+        "ingredientCount": 20,
+        "ingredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+        "previousEvidenceHash": "5089d71e091120c69245252b2ec116b87cfb1ef1396acb300858ba1459a646bb",
+        "previousCheckedAt": "2026-12-28T12:53:38Z",
+        "originalText": "정제수, 글리세린, 데실글루코사이드, 소듐코코일애플아미노산, 부틸렌글라이콜, 1,2-헥산다이올, 헥실렌글라이콜, 소듐클로라이드, 판테놀, 알란토인, 테트라소듐글루타메이트다이아세테이트, 다이포타슘글리시리제이트, 초피나무열매추출물, 할미꽃추출물, 우스니아추출물, 버지니아풍년화추출물, 포도주추출물, 율무씨추출물, 시트릭애씨드, 다이소듐이디티에이",
+        "orderedExactMatch": true,
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_conflicting",
+          "retryAction": "reverify_current_label",
+          "declarationState": "single",
+          "observedIngredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+          "unresolvedSince": "2026-12-28T15:46:06.831Z",
+          "name": "피몽쉐 내추럴 폼 워시",
+          "volume": "200ml",
+          "officialUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+          "attemptedAt": "2026-12-28T15:46:06.831Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+          "formulaChanged": false
+        },
+        "sourceObservation": "최신 15:46UTC 보고서의 식별 충돌 이후 공개 공식 원문에서 국내 200ml, 책임판매업자, 20개 순서 및 동일 hash 재확인. 공식 표기 pH 5.9, 측정 조건 미공개. 새로운 보류를 무시하지 않고 직전 기록과 원본 보존 후 검수 후보만 갱신.",
+        "publication": "local_candidate_not_main_not_production"
       }
     },
     {
@@ -109738,17 +109765,34 @@
           "listed:5907dbd77f3cfe7dcc4c0d6f"
         ],
         "newlyHeldReason": "최신 보고서 15:46의 identity_fields_conflicting. 해당 제품은 새로운 확인 전까지 보류하고 이전 검수만 보존.",
-        "remainingOriginalActive": 105,
+        "remainingOriginalActive": 104,
         "remainingOriginalArchiveOnly": 160,
-        "remainingOriginalTotal": 265,
-        "remainingCountBasis": "이전 108+160에서 네 개 기존 active 복원 및 피몽쉐 1개 최신 재보류 반영(원장 과거 기준). 운영 수치 아님.",
+        "remainingOriginalTotal": 264,
+        "remainingCountBasis": "이전 108+160에서 네 개 기존 active 복원; 피몽쉐 신규 재보류는 해당 제품 원문 신규 재확인 후 직전 회복 상태 재현. 104+160은 기존 큐 기준, 운영 수치 아님.",
         "platformChecks": {
           "oliveyoung": "정확한 후보 검색 결과 없음",
           "hwahae": "다른 티르티르 제품만 표시",
           "glowpick": "다른 제품만 표시; 사용하지 않음"
         },
         "publication": "local_fixture_replay_not_production",
-        "nextAction": "#1353 최신 main CI 및 재현 후 병합 먼저, 이전 12건과 이번 4건 증분 통합. 피몽쉐 신규 보류는 독립 재검수 전 활성화 금지. #1354 원문 보존 테스트 유지."
+        "nextAction": "#1353 최신 main 전체 CI 및 replay 후 병합 먼저, 그 뒤 이전 12건+이번 4건과 피몽쉐 재검수 시각/이력의 16개 고유 ID 증분 통합. #1354 안전 테스트 유지. 더 최신 보류 발생 시 해당 제품만 격리.",
+        "latestReplayAfterIndependentRecheck": {
+          "before": 539,
+          "after": 544,
+          "added": [
+            "listed:e972964b67202a31dd74ff30",
+            "listed:23950c7ee5affa8c72eb1875",
+            "listed:ed135ebf4001a0c2321dc758",
+            "listed:a6d543b36c3f02cd26ae2f41",
+            "listed:5907dbd77f3cfe7dcc4c0d6f"
+          ],
+          "lost": 0,
+          "changed": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "30/30",
+          "checkedAt": "2026-12-28T16:52:47Z",
+          "discoveryZipSha256": "d33a6dfc132892fcfb0afb41eaecd2d3de8a7bcdfb582789cf442305381e1d37"
+        }
       }
     },
     "latestBiodermaSourceObservations": {
