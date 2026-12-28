@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T07:47:00Z",
+  "updatedAt": "2026-12-28T10:52:34Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -99656,6 +99656,87 @@
     }
   },
   "publication": {
+    "latestTissDomestic280AndPublication1945": {
+      "checkedAt": "2026-12-28T10:52:34Z",
+      "mainCommit": "1059923821038f6edd12918ad46b857e8f501b73",
+      "latestDiscoverySuccess": 52267672906,
+      "product": {
+        "id": "listed:6a730ba537ba459ea5bfd559",
+        "name": "티스 딥 오프 클렌징 오일 N",
+        "brand": "티스",
+        "brandAlias": "TISS",
+        "category": "cleanser",
+        "volume": "280ml",
+        "sourceProductId": "1128228843",
+        "listingUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+        "listingOnly": true,
+        "formulaVerified": false
+      },
+      "searchPr": 1356,
+      "searchPrHead": "86486d0d71011097c4efd271169d72f1b6083f95",
+      "searchStatus": "open_ci_pending",
+      "newCandidates": 1,
+      "mainSearchRegistered": 0,
+      "productionSearchVerified": 0,
+      "photoIntakeCommit": "26478f1f108131e40cb879af1ec546dddbb50d39",
+      "formulaIntakeCommit": "11239dd0838af6985268d04376fdc26c8e5d2ae0",
+      "phaseIntake": {
+        "photo": 1,
+        "formula": 1
+      },
+      "sourceChecks": {
+        "GSShop": {
+          "originalConfirmed": 1,
+          "url": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843"
+        },
+        "OliveYoung": {
+          "differentSkuComparators": 2,
+          "existingDoublePackId": "listed:c3f0a9b0b16d47e9a0218229",
+          "blueId": "listed:fb0b1ded2e9e2c4ad3e71663"
+        },
+        "Hwahae": {
+          "candidateCorroborated": 1,
+          "url": "https://www.hwahae.com/en/products/TISS-deep-off-oil/2096947"
+        },
+        "Glowpick": {
+          "differentVersionOrSizeComparators": 1,
+          "url": "https://www.glowpick.com/products/188220/details"
+        }
+      },
+      "variantDecision": "280ml N official import and standalone independently verified. Existing 320ml double set and blue 230ml retained. Formula equivalence remains unverified.",
+      "nextBrandKey": "티암",
+      "publication": {
+        "lastSixHourRun": 52253439747,
+        "lastConclusion": "failure",
+        "failedStep": "combined staged formula fixtures, photo fallback had zero ready candidates at that run",
+        "recoveryRun": 52273284841,
+        "recoveryOutcome": "current_slot_already_attempted",
+        "productionDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
+        "productionAlias": "dearsince.vercel.app",
+        "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
+        "productionReady": true,
+        "productionCatalogCount": 9242,
+        "requestedThisRun": false,
+        "formula1352Merged": true,
+        "formula1353Pending": true,
+        "formula1354StagedListedBridgeTestsPassed": 29,
+        "photoPr": 1240,
+        "previousPhotoReplayId": 52273739966,
+        "photoReplayReadyId": "listed:3337e54aefb40d4316e58b80",
+        "photoReplayReadyCount": 1,
+        "photoReplayOutcome": "30-minute job limit hit during full serial app regression",
+        "photoTimeoutFixHead": "6075944083559dc342cce58b917b0428fbd627e8",
+        "photoNewReplayId": 52279351787,
+        "productionSample": {
+          "name": "넘버즈인 2번 로즈 PDRN 콜라겐 플럼핑 세럼 투엑스 30ml",
+          "searchFound": true,
+          "formulaVerifiedShown": true,
+          "addButtonVisible": true,
+          "photoShown": false
+        },
+        "productionSavePathExercised": false
+      }
+    },
     "checkedAt": "2026-12-27T08:53:27.917Z",
     "latestPendingProductionGate": {
       "checkedAt": "2026-12-28T02:45:07.120Z",
