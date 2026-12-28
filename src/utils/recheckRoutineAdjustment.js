@@ -19,7 +19,7 @@ export function readRecheckDetails(usage, category) {
   const reaction = valid(usage.routineReaction, routineReactionValues);
   const wash = recheckSlot(category) === "cleanser";
   return {
-    routineReaction: reaction === "wash_tight" && !wash || wash && ["heavy","moisture_tight","later_oil"].includes(reaction) ? null : reaction,
+    routineReaction: (reaction === "wash_tight" && !wash) || (wash && ["heavy","moisture_tight","later_oil"].includes(reaction)) ? null : reaction,
     perceivedChange: valid(usage.perceivedChange, perceivedChangeValues),
     cleansingResult: wash ? valid(usage.cleansingResult, cleansingResultValues) : null,
   };
