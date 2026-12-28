@@ -58,7 +58,17 @@ test("real approved Avene formula: reviewed optional texture changes preference 
  const before=JSON.stringify({registry,actualFormulas,actualEvidence});
  const original=actualEvidence[id];
  expect(fp(actualFormulas[id])).toBe(batch[id].formulaHash);
- const merged=mergeEvidence({main:actualEvidence,batches:[batch],formulas:actualFormulas,listings:listings(baseListings,expansion,retail,listedSources),fingerprint:fp});
+ // CRA's jsdom test realm lacks structuredClone. These inputs are JSON
+ // ledgers; use a scoped JSON clone only in that realm, leaving the Node
+ // production merge implementation and its native tests untouched.
+ const originalClone=globalThis.structuredClone;
+ let merged;
+ try{
+  if(typeof originalClone!=="function")globalThis.structuredClone=value=>JSON.parse(JSON.stringify(value));
+  merged=mergeEvidence({main:actualEvidence,batches:[batch],formulas:actualFormulas,listings:listings(baseListings,expansion,retail,listedSources),fingerprint:fp});
+ }finally{
+  if(typeof originalClone!=="function")delete globalThis.structuredClone;
+ }
  expect(merged.approvalEffect).toBe("none");
  expect(merged.added).toEqual([]);
  expect(merged.evidence[id].observations).toEqual(original.observations);
