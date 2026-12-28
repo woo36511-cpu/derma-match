@@ -28,6 +28,10 @@ on:
       - 'src/utils/qualificationAvailabilityBlocked.js'
       - 'src/data/basicCareRecommendationApprovals.json'
       - 'src/data/verifiedRoutineFormulas.json'
+      - 'src/data/cleanserOfficialFormats.json'
+      - 'src/data/qualificationFunctionalReviewRecords.json'
+      - 'src/utils/discontinuedProducts.js'
+      - 'src/utils/productExperienceIdentity.js'
       - 'src/utils/qualificationListings.js'
       - 'src/utils/listedFormulaBridge.js'
       - 'src/data/retailRoutineLookup.json'
@@ -65,6 +69,10 @@ on:
       - 'src/utils/qualificationAvailabilityBlocked.js'
       - 'src/data/basicCareRecommendationApprovals.json'
       - 'src/data/verifiedRoutineFormulas.json'
+      - 'src/data/cleanserOfficialFormats.json'
+      - 'src/data/qualificationFunctionalReviewRecords.json'
+      - 'src/utils/discontinuedProducts.js'
+      - 'src/utils/productExperienceIdentity.js'
       - 'src/utils/qualificationListings.js'
       - 'src/utils/listedFormulaBridge.js'
       - 'src/data/retailRoutineLookup.json'
@@ -113,7 +121,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs scripts/qualification/qualificationTriggerCoverage.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
