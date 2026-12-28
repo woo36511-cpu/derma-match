@@ -263,3 +263,24 @@ class StageTests(unittest.TestCase):
         photos,_,r=stage([p],{}, {},{'p':self.c},{},{'p':self.a},{'__retailer_products__':{'p':e}},{})
         self.assertNotIn('p',photos)
         self.assertIn(r['sourceRightsDisposition']['p'],('known_restricted_asset','explicit_asset_restriction'))
+
+    def test_direct_review_batch_preserves_existing_and_rejects_ineligible(self):
+        # Synthetic unit test only, not a claim of actual image publication.
+        rows=[{'id':f'fixture-{i}', 'name':f'Fixture {i}', 'brand':'Bulk fixture',
+               'category':'toner', 'volume':'100ml'} for i in range(1000)]
+        records=[{'id':p['id'],'identity':checkpoint_identity(p),
+                  'status':'direct_photo_reviewed','image':f'https://images.example.org/{i}.png',
+                  'directImageReviewed':True,'productIdentityMatched':True,
+                  'productIdentifiable':True,'photoSuitabilityVerified':True,
+                  'visualEvidence':'synthetic test fixture','reviewedAt':'fixture'}
+                 for i,p in enumerate(rows)]
+        records[-1]['productIdentityMatched']=False
+        records[-2]['reuseProhibited']=True
+        existing={'old': 'https://old.example/existing.jpg'}
+        photos,sources,report=stage(rows,existing,{},{},{},{},{},{},research={'records':records})
+        self.assertEqual(report['readyCount'],998)
+        self.assertEqual(photos['old'],existing['old'])
+        self.assertEqual(len(sources),998)
+        self.assertNotIn(rows[-1]['id'],photos)
+        self.assertNotIn(rows[-2]['id'],photos)
+        self.assertFalse(report['publicationPerformed'])
