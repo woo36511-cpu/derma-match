@@ -127,3 +127,16 @@ test("complete ledger pair inventory distinguishes observed raw strings from res
  console.info("combination coverage audit",JSON.stringify({screened,leaveOn,matched,noMatchingGroup:screened-matched,normalizedRawStrings:names.size,observedRawPairs:pairs.size,groupAssociatedRawPairs:associated.size,noMatchedGroupRawPairs:pairs.size-associated.size,groups,priority}));
  // Association is not pair-specific study coverage, and no match is not evidence of safety.
 });
+
+test("active-focused research distinguishes exact vitamin E and vitamin C forms and preserves high-risk rules",()=>{
+ const find=(p,id)=>getFormulaCombinationResearch(p).find(x=>x.id===id);
+ const b3b5e="niacinamide_panthenol_tocopheryl_acetate";
+ expect(find(product("나이아신아마이드","판테놀","토코페릴아세테이트"),b3b5e)).toMatchObject({rolePreference:false,productEffect:"unconfirmed"});
+ expect(find(product("나이아신아마이드","판테놀","토코페롤"),b3b5e)).toBeUndefined();
+ expect(find(product("niacinamide","panthenol","palmitoylethanolamide"),"panthenol_niacinamide_pea")).toBeTruthy();
+ const p=product("나이아신아마이드","마그네슘아스코빌포스페이트","하이알루로닉애씨드");
+ expect(find(p,"niacinamide_map_hyaluronic_acid")).toMatchObject({rolePreference:false,eligibilityEffect:"none"});
+ expect(find(product("나이아신아마이드","소듐아스코빌포스페이트","소듐하이알루로네이트"),"niacinamide_map_hyaluronic_acid")).toBeUndefined();
+ expect(getToneCombinationRolePreference(p,{goal:"tone",comfort:"comfortable",special:"none",isSensitive:false})).toBe(0);
+ expect(getLayerRiskResearch(["acid"],["benzoyl"]).id).toBe("exfoliant_benzoyl");
+});
