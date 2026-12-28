@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:51:13Z",
+  "updatedAt": "2026-12-28T14:18:54Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -107388,7 +107388,7 @@
       "mainCI": 52302302449
     },
     "latestBrandRecovery2244": {
-      "checkedAt": "2026-12-28T13:51:13Z",
+      "checkedAt": "2026-12-28T14:18:54Z",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "productionReady": true,
       "productionDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
@@ -107404,8 +107404,12 @@
       "recoveryRunAttempt": 2,
       "recoveryConclusion": "success",
       "publicationRun": 52308686642,
-      "publicationStatus": "in_progress",
-      "publicationBaseCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286"
+      "publicationStatus": "completed",
+      "publicationBaseCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+      "publicationLaneObservation": "combined blocked by exact three VT/VT-GASH/Missha fixture assertions; unchanged-main photo-only fallback staged 1 eligible photo, full regression pending",
+      "stagedPhotoReadyCount": 1,
+      "stagedFormulaOutputCount": 507,
+      "stagedFormulaOutputPublished": false
     }
   },
   "queueExclusions": {
