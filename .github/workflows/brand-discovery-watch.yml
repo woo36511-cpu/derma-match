@@ -119,6 +119,7 @@ jobs:
           input=official-brand-discovery.json
           if [[ "$DISCOVERY_READY" != true ]]; then
             input=src/data/routineLookupExpansion.json
+            unset ROUTINE_BRAND_DIRECTORY
             echo "::warning::Reviewing the committed catalog only"
           fi
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
