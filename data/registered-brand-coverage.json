@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:18:54Z",
+  "updatedAt": "2026-12-28T14:21:20Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -107388,28 +107388,50 @@
       "mainCI": 52302302449
     },
     "latestBrandRecovery2244": {
-      "checkedAt": "2026-12-28T14:18:54Z",
-      "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
+      "checkedAt": "2026-12-28T14:21:20Z",
+      "productionCommit": "ffe6773e547782557c215462881cd91e899dd0d5",
       "productionReady": true,
-      "productionDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
-      "productionNewPhotoVerified": 0,
+      "productionDeploymentId": "dpl_FvhGDL2gp64qJRYaLz49ULf82HJM",
+      "productionNewPhotoVerified": 1,
       "photoTarget": "listed:3337e54aefb40d4316e58b80",
       "lastRecoveryRun": 52307513331,
       "recoveryOutcome": "Initial trigger preceded 30-minute grace; reran the single recovery job after grace and after confirming current slot empty, all five states clear, Vercel requests 2 today and no active request.",
       "mainAppCI": 52302302449,
       "mainAppCIConclusion": "success",
-      "deploymentRequestedThisRun": false,
+      "deploymentRequestedThisRun": true,
       "openEvidenceVerification": 1353,
-      "main": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+      "main": "ffe6773e547782557c215462881cd91e899dd0d5",
       "recoveryRunAttempt": 2,
       "recoveryConclusion": "success",
       "publicationRun": 52308686642,
-      "publicationStatus": "completed",
+      "publicationStatus": "completed_success",
       "publicationBaseCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
       "publicationLaneObservation": "combined blocked by exact three VT/VT-GASH/Missha fixture assertions; unchanged-main photo-only fallback staged 1 eligible photo, full regression pending",
       "stagedPhotoReadyCount": 1,
       "stagedFormulaOutputCount": 507,
-      "stagedFormulaOutputPublished": false
+      "stagedFormulaOutputPublished": false,
+      "publicationLane": "photo-only",
+      "productionRequestsToday": 3,
+      "productionNewFormulaPublished": 0,
+      "productionCatalogCount": 9259
+    },
+    "firstDirectPhotoProductionVerification": {
+      "verifiedAt": "2026-12-28T14:21:20Z",
+      "productionCommit": "ffe6773e547782557c215462881cd91e899dd0d5",
+      "deploymentId": "dpl_FvhGDL2gp64qJRYaLz49ULf82HJM",
+      "publicationRun": 52308686642,
+      "productId": "listed:3337e54aefb40d4316e58b80",
+      "productName": "넘버즈인 2번 로즈 PDRN 콜라겐 플럼핑 세럼 투엑스 30ml",
+      "naturalWidth": 720,
+      "naturalHeight": 720,
+      "photoSource": "https://tshop.r10s.jp/cosmori/cabinet/12129548/12306399/imgrc0127937222.jpg?fitin=720%3A720",
+      "result": "live_card_image_and_source_link_verified",
+      "searchMatches": 3,
+      "publicSearchCatalogCount": 9259,
+      "addToRoutineButtonVisible": true,
+      "accountWrites": 0,
+      "photoMapCount": 601,
+      "firstCompletionNotification": "recorded_in_current_run"
     }
   },
   "queueExclusions": {
