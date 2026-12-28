@@ -13,6 +13,7 @@ import { COSMETIC_TRACKS_BY_GOAL } from "../data/productObservationGoals";
 import { COSMETIC_OBSERVATION_FIT_BONUS, getReviewedCosmeticObservation } from "./reviewedProductObservations";
 import { avoidPersonalProduct, getPersonalCosmeticFit } from "./personalProductFeedback";
 import { getIngredientFamilies, getCompatibilityRisk } from "./ingredientCompatibility";
+import { getRoutineCombinationRisk } from "./routineCombination";
 import { getRoutineFitSignals } from "./routineFitContext";
 
 export function getSuggestedCosmeticGoal(plan, assessment) {
@@ -94,6 +95,7 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
     const intensive = ["high", "exfoliant"].includes(extra.intensity);
     if (answers.goal === "tone" && extra.families.some(family => actives.has(family))) return false;
     if (getCompatibilityRisk(candidateFamilies, actives, intensive)) return false;
+    if (!basicProducts.some(item => item.id === product.id) && getRoutineCombinationRisk(product, basicProducts, { ...currentRoutine, currentFamilies: [...actives], uncertainActives: answers.unlistedIngredientsChecked ? [] : currentRoutine.uncertainActives })) return false;
     if (!basicProducts.some(item => item.id === product.id) &&
       getCompatibilityRisk(candidateFamilies, proposedFamilies.filter(family => ["acid", "retinoid", "benzoyl"].includes(family) ||
         (family === "niacinamide" && extra.intensity === "high")), intensive)) return false;
