@@ -1,3 +1,4 @@
+import { getRoutineCombinationRisk } from "../utils/routineCombination";
 import { useApprovedExperienceFit } from "../hooks/useApprovedExperienceFit";
 import { ProvisionalCareCandidates } from "../components/ProvisionalCareCandidates";
 import { getRecordedRoutineCards, getRoutineSlot, getRoutineSlotReviews, RoutinePlan } from "../components/RoutinePlan";
@@ -132,6 +133,7 @@ export function CombinationMoisturizerGuide({ profile, product, context, rendere
   if (!comfortable && !sustained) return null;
 
   const richer = persistent && getRankedProductCandidates("cream", 3, context).find(candidate =>
+    !getRoutineCombinationRisk(candidate, Object.entries(context.routineProducts ?? {}).filter(([slot]) => slot !== "cream").map(([, p]) => p), context) &&
     candidate.id !== product.id && !hasExfoliatingActive(candidate) &&
     candidate.careProfile.hydrationSupport > product.careProfile.hydrationSupport);
 
@@ -223,7 +225,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
   const currentCream = slotReviews?.cream?.alternative ?? routine.products.cream ??
     retainedCards.find(product => getRoutineSlot(product) === "cream" && product.retentionStatus === "사용 중 · 유지");
   const seasonalCream = !routineBlocked && !barrierCareFirst && !routine.isHistorical &&
-    getOppositeSeasonCream(profile.hydrationLevel, recommendationContext, currentCream);
+    getOppositeSeasonCream(profile.hydrationLevel, { ...recommendationContext, routineProducts: { ...routine.products, ...Object.fromEntries(Object.entries(slotReviews ?? {}).filter(([, row]) => row.alternative).map(([slot, row]) => [slot, row.alternative])) } }, currentCream);
   const compareHydration = routine.isHistorical ? undefined : (slot, product) =>
     <>
       {slot === "toner" && recommendationContext?.supportTonerForSerum && <p className="mt-2 text-sm text-slate-700">
@@ -276,7 +278,7 @@ export function SimpleCareResult({ profile, routine, plan, onReviewRoutine, seru
         <ProvisionalCareCandidates context={recommendationContext} level={profile.hydrationLevel} skinProfile={profile}
           retained={retainedCards} slotReviews={slotReviews} onRegister={onReviewRoutine} />}
       {!routine.isHistorical && <CombinationMoisturizerGuide profile={profile} product={routine.products.cream}
-        context={recommendationContext} renderedComparison={compareHydration} />}
+        context={{ ...recommendationContext, routineProducts: routine.products }} renderedComparison={compareHydration} />}
       {seasonalCream && <section className="care-panel space-y-3" aria-label="반대 계절 크림 추천">
         <h3 className="font-bold">{seasonalCream.season}에 비교할 크림</h3>
         <p className="text-sm text-slate-700">지금 루틴의 크림은 {currentCream.name}이에요. {seasonalCream.season === "겨울"
