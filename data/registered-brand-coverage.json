@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:51:21.581Z",
+  "updatedAt": "2026-12-28T22:53:02.461Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -107534,7 +107534,7 @@
     },
     "latestBrandAudit20261229_0744": {
       "checkedAt": "2026-12-28T22:51:21.581Z",
-      "currentMain": "1a9656ae7c8ec8353f942da41751b597921aacb3",
+      "currentMain": "e671634ae400f35d10e160034384a5bcfe010832",
       "sourceRun": 52395707737,
       "discoveryArtifact": 18092506590,
       "officialCoverageBrands": 177,
@@ -107546,12 +107546,11 @@
         "lookup:haedals:65",
         "lookup:wellage:1942"
       ],
-      "searchNewlyMerged": 0,
+      "searchNewlyMerged": 4,
       "productionNewlyVerified": 0,
       "photoIntake": 2,
       "formulaSourceHandoffs": 2,
       "unresolvedPreviousPrs": [
-        1362,
         1366,
         1360
       ],
@@ -107568,7 +107567,31 @@
         "conclusion": "failure",
         "remainingReactFailures": 97
       },
-      "next": "CI #1379 확인. 새 자동 정기 회차의 결과, READY/alias와 실사이트 표본 확인. #1376–#1378은 수동 진행 중 중복 변경 금지. #1362/#1366은 새 main 전체 호환성 검증 뒤 처리, #1360은 app CI 취소로 병합 보류. 미처리 174개는 exact ID/URL 단순 차이라 신규 제품 수가 아니며 기존 동일 SKU·기획·미지원/재고 검증 후 순차 분류."
+      "next": "CI #1379 확인. 새 자동 정기 회차의 결과, READY/alias와 실사이트 표본 확인. #1376–#1378은 수동 진행 중 중복 변경 금지. #1362/#1366은 새 main 전체 호환성 검증 뒤 처리, #1360은 app CI 취소로 병합 보류. 미처리 174개는 exact ID/URL 단순 차이라 신규 제품 수가 아니며 기존 동일 SKU·기획·미지원/재고 검증 후 순차 분류.",
+      "mainSearchAdditionCommit": "e671634ae400f35d10e160034384a5bcfe010832"
+    },
+    "parnell1362": {
+      "checkedAt": "2026-12-28T22:53:02.461Z",
+      "pr": 1362,
+      "head": "14a761fb51533a5d61786c0b2ebafcb28bea9080",
+      "merge": "e671634ae400f35d10e160034384a5bcfe010832",
+      "ids": [
+        "listed:e57286ecdce16f5387446057",
+        "listed:7b046cc3c37aa490872b5e64",
+        "listed:60d4d58633fd1b1dd2a6131e",
+        "listed:246760a97ab37487667bd360"
+      ],
+      "exactHeadCIPassed": 4,
+      "latestMainLocalRegressionPassed": 5,
+      "publicationGateActiveCounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mainSearchRegistered": 4,
+      "productionSearchVerified": 0
     }
   },
   "queueExclusions": {
