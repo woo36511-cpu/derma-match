@@ -2,7 +2,7 @@
 const families = {
   niacinamide: /나이아신|niacinamide|니코틴아마이드/i,
   vitaminC: /비타민\s*(?:씨|c)|vitamin\s*c|아스코빅애씨드|아스코빌글루코사이드|아스코빌포스페이트|ascorbic acid|ascorbyl glucoside/i,
-  retinoid: /레티놀|레티날|레틴알|retinol|retinal|retinoid|하이드록시피나콜론레티노에이트/i,
+  retinoid: /레티놀|레티날|레틴알|retinol|retinal|retinoid|하이드록시피나콜론레티노에이트|hydroxypinacolone retinoate|아다팔렌|adapalene|트레티노인|tretinoin|타자로텐|tazarotene|트리파로텐|trifarotene/i,
   pdrn: /pdrn|피디알엔|소듐디엔에이|하이드롤라이즈드디엔에이/i,
   peptide: /펩타이드|peptide/i,
   acid: /(^|[^a-z])(?:aha|bha|pha|lha)([^a-z]|$)|살리실릭애씨드|살리실산|살리실레이트|글라이콜릭애씨드|만델릭애씨드|글루코노락톤|salicylic acid|glycolic acid|mandelic acid|gluconolactone/i,
