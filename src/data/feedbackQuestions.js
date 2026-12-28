@@ -1,7 +1,7 @@
 export const feedbackQuestions = [
   {
     id: "dry",
-    q: "2주 사용 후 피부 당김은 어떤가요?",
+    q: "지난 검사 이후 실제로 사용한 루틴에서 피부 당김은 어떤가요?",
     options: [
       { label: "여전히 많이 당김", value: -2 },
       { label: "조금 당김", value: -1 },
@@ -73,7 +73,7 @@ export const feedbackQuestions = [
   },
   {
     id: "routineUsage",
-    q: "추천받은 루틴을 실제로 어느 정도 사용했나요?",
+    q: "등록하거나 추천받은 현재 루틴을 실제로 어느 정도 사용했나요?",
     options: [
       { label: "대부분의 제품을 꾸준히 사용함", value: "consistent" },
       { label: "대부분 사용했지만 빠뜨린 날이 있음", value: "mostly" },

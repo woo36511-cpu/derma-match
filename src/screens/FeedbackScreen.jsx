@@ -7,11 +7,13 @@ import { PrimaryButton } from "../components/PrimaryButton";
 import React from "react";
 import { ConcernTrackingFields } from "../components/ConcernTracking";
 import { ProductUsageFields } from "../components/ProductUsageFields";
+import { RecheckAdjustmentFields } from "../components/RecheckAdjustmentFields";
 
 export function FeedbackScreen({
   onSymptomRecheck,
   safetyBlocked,
   continueFeedback,
+  onRegister,
   feedbackTargetProducts,
   concernTracking,
   productUsageFeedback,
@@ -27,14 +29,14 @@ export function FeedbackScreen({
     if (!usage?.status || usage.status === "never_used") return [];
     return [{ product, entry: {
       id: product.id,
-      reaction: usage.irritationObserved === true || usage.stopReason === "irritation" ? "irritation" : null,
+      reaction: usage.irritationObserved === true || usage.stopReason === "irritation" || usage.routineReaction === "irritation" ? "irritation" : null,
     } }];
   });
   return (
     <section>
       <SectionTitle
         title="사용 후 피드백"
-        desc="추천받은 루틴을 약 2주 사용한 후 느낀 피부 변화를 선택해주세요."
+        desc="현재 쓰는 세안제와 화장품을 기준으로 편한 제품은 유지하고, 불편한 제품만 조정해요."
       />
 
       <div className="max-w-3xl mx-auto mb-6 rounded-2xl bg-amber-50 p-4 text-sm">
@@ -43,14 +45,16 @@ export function FeedbackScreen({
       </div>
       <div className="max-w-3xl mx-auto space-y-5">
         <ConcernTrackingFields questions={concernTracking?.questions} answers={answers} onAnswer={handleAnswer} />
+        {onRegister && <button type="button" className="care-secondary" onClick={() => onRegister()}>현재 사용하는 세안제·화장품 추가·수정</button>}
+        {!feedbackTargetProducts.length && <p className="text-sm text-slate-600">아직 등록된 제품이 없어요. 실제로 사용 중인 제품이 있다면 추가해 주세요. 사용하지 않았다면 피부 상태만 기록할 수 있어요.</p>}
         {feedbackTargetProducts.length > 0 && (
           <div className="bg-gray-50 border border-gray-100 rounded-3xl p-5 sm:p-6">
             <p className="text-base sm:text-lg font-semibold mb-2">
               실제로 사용한 제품을 확인해주세요
             </p>
             <p className="text-sm text-gray-600 leading-relaxed break-keep mb-5">
-              추천만 받은 제품과 실제 사용한 제품을 구분해야 제품 효과 데이터를
-              정확하게 분석할 수 있어요.
+              등록한 현재 제품과 지난 추천 제품 중 실제로 사용한 제품을 구분해요.
+              사용하지 않은 제품은 효과를 판단하지 않아요.
               사용 세부정보는 아는 항목만 입력해도 돼요. 빠진 정보는 기록 신뢰도에 반영돼요.
             </p>
 
@@ -93,6 +97,7 @@ export function FeedbackScreen({
                               ...option,
                               stoppedEarly: option.status === "stopped" ? true : null,
                               stopReason: null,
+                              ...(option.status === "never_used" ? { routineReaction: null, perceivedChange: null, cleansingResult: null, irritationObserved: null, durationDays: null, frequency: null, amount: null, usedAsDirected: null } : {}),
                             })
                           }
                           className={`px-3 py-2 rounded-xl text-sm border transition ${
@@ -106,6 +111,7 @@ export function FeedbackScreen({
                       ))}
                     </div>
                     <ProductUsageFields productId={product.id} usage={productUsageFeedback[product.id]} onChange={handleProductUsageAnswer} />
+                    <RecheckAdjustmentFields product={product} usage={productUsageFeedback[product.id]} onChange={handleProductUsageAnswer} />
                   </div>
                 );
               })}

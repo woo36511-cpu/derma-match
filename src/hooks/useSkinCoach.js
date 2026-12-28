@@ -49,7 +49,9 @@ import { useConcernCheck, isConcernCheckRecord } from "./useConcernCheck";
 import { useSymptomCheck, isSymptomCheckRecord } from "./useSymptomCheck";
 import { applyRoutineSafety, getRoutineSafety, getFeedbackRoutineSafety, feedbackNeedsSymptomReview } from "../utils/symptomAssessment";
 import { useCurrentRoutine } from "../components/CurrentRoutineReview";
-import { getCurrentRoutineContext } from "../utils/currentRoutineReview";
+import { getCurrentRoutineContext, getCurrentRoutineProduct } from "../utils/currentRoutineReview";
+import { getRoutineLookupProduct } from "../utils/routineLookup";
+import { reconcileRecheckEntries, recheckAdjustmentRows, recheckSlot } from "../utils/recheckRoutineAdjustment";
 import { readRoutineSurveyContext } from "../data/routineSurveyContext";
 import { getRoutinePreferences } from "../utils/routineAdvice";
 
@@ -137,16 +139,37 @@ export function useSkinCoach() {
     const evaluated = new Map(feedbackJourneyRecords.filter(record => record.id !== feedbackDraft?.savedRecordId)
       .flatMap(record => (record.actualProductUsage ?? []).map(item => [item.productId, record.savedAt])));
     const targets = new Map();
+    const add = (product, category, startedAt, currentEntry) => {
+      if (!product) return;
+      category = recheckSlot(product.category) ?? recheckSlot(category);
+      if (!category) return;
+      const key = String(getRoutineLookupProduct(product.id)?.id ?? product.id);
+      const old = targets.get(key);
+      targets.set(key, { category, product: old?.product ?? product, startedAt: startedAt ?? old?.startedAt,
+        currentEntry: currentEntry ?? old?.currentEntry });
+    };
+    // The registered routine is the primary source; recommended-only entries
+    // remain separate until the user confirms actual use.
+    for (const entry of currentRoutine.entries) add(getCurrentRoutineProduct(entry), null, undefined, entry);
     for (const { category, productId, startedAt } of starts) {
-      const product = getProductById(productId);
-      if (product && (!evaluated.has(productId) || startedAt > evaluated.get(productId))) targets.set(productId, { category, product, startedAt });
+      if (!evaluated.has(productId) || startedAt > evaluated.get(productId))
+        add(getProductById(productId) ?? getRoutineLookupProduct(productId), category, startedAt);
     }
-    for (const [category, productId] of Object.entries(feedbackTargetRecord?.routine ?? {})) {
-      const product = getProductById(productId);
-      if (product && !targets.has(productId)) targets.set(productId, { category, product });
+    for (const [category, productId] of Object.entries(feedbackTargetRecord?.routine ?? {}))
+      add(getProductById(productId) ?? getRoutineLookupProduct(productId), category);
+    // A product retained at the preceding recheck might not be in the new
+    // recommendation slots. Keep it in the next actual-use survey.
+    for (const row of feedbackTargetRecord?.actualProductUsage ?? []) {
+      if (["consistent","occasional"].includes(row.actualUsage?.status))
+        add(getProductById(row.productId) ?? getRoutineLookupProduct(row.productId), row.category);
     }
     return [...targets.values()];
-  }, [feedbackTargetRecord, feedbackJourneyRecords, feedbackDraft?.savedRecordId]);
+  }, [currentRoutine.entries, feedbackTargetRecord, feedbackJourneyRecords, feedbackDraft?.savedRecordId]);
+
+  const recheckEntries = useMemo(() => reconcileRecheckEntries(currentRoutine.entries, feedbackTargetProducts,
+    productUsageFeedback, getCurrentRoutineProduct), [currentRoutine.entries, feedbackTargetProducts, productUsageFeedback]);
+  const recheckContext = useMemo(() => getCurrentRoutineContext(recheckEntries.active), [recheckEntries.active]);
+  const recheckAdjustments = recheckAdjustmentRows(feedbackTargetProducts, productUsageFeedback);
 
   const isProductUsageComplete =
     feedbackTargetProducts.length === 0 ||
@@ -260,7 +283,7 @@ export function useSkinCoach() {
 
   const starterRoutine = buildDynamicRoutine(starterLevel, { ...routineFilter(), mainConcern: "none", basicOnly: true, isSensitive: true, personalProductFeedback });
   const observationFeedbackHold = observationFeedback && (!feedbackSurveyComplete || followUpSurveyResult.observationAssessment?.canRecommendBasics === false);
-  const feedbackSafety = observationFeedbackHold ? { blocked: true, reason: followUpSurveyResult.observationAssessment?.recommendationReason ?? "현재 피부 상태 답변을 먼저 확인해요." } : symptomFeedbackSafety;
+  const feedbackSafety = observationFeedbackHold ? { blocked: true, reason: followUpSurveyResult.observationAssessment?.recommendationReason ?? "현재 피부 상태 답변을 먼저 확인해요." } : recheckEntries.review.some(entry => entry.reaction === "irritation") || recheckAdjustments.some(row => row.action === "자극 우선 확인") ? { blocked: true, reason: "현재 쓰는 제품에 자극 기록이 있어 새 제품 추가보다 불편했던 제품부터 확인해요." } : symptomFeedbackSafety;
   const feedbackProfile = feedbackSurveyComplete ? followUpSurveyResult : surveyResult;
   const nextPersonalProductFeedback = useMemo(() => {
     if (!Object.keys(productUsageFeedback).length) return personalProductFeedback;
@@ -273,7 +296,8 @@ export function useSkinCoach() {
   }, [feedbackTargetProducts, feedbackDraft?.savedRecordId, personalProductFeedback, productUsageFeedback, storedHistory]);
   const feedbackRecommendationContext = {
     approvedExperience, experienceSkinProfile: feedbackProfile,
-    ...routineFilter(feedbackProfile.observationAssessment?.resolvedObservations),
+    ...recheckContext,
+    suppressedSlots: getRoutinePreferences(recheckContext, feedbackProfile.observationAssessment?.resolvedObservations).suppressedSlots,
     basicOnly: feedbackSurveyVersion === ADAPTIVE_SURVEY_VERSION,
     mainConcern: feedbackMainConcern,
     personalProductFeedback: nextPersonalProductFeedback,
@@ -295,7 +319,11 @@ export function useSkinCoach() {
   };
   const requestedSlots = activeJourneyId && activeJourneyId === (savedSurvey?.journeyId || savedSurvey?.id)
     ? readRoutineSurveyContext(savedSurvey.surveyAnswers?.routineIntake)?.requestedSlots : undefined;
-  for (const slot of requestedSlots ?? []) feedbackRecommendationContext.suppressedSlots.delete(slot);
+  // The first survey’s requested slots do not override confirmed comfortable products.
+  for (const slot of requestedSlots ?? []) {
+    if (!recheckContext.rowsBySlot[slot]?.length && !(slot === "sunscreen" && recheckContext.comfortableSunscreen))
+      feedbackRecommendationContext.suppressedSlots.delete(slot);
+  }
   if (feedbackRecommendationContext.observedSkin?.surfaceObservation === "flakes") {
     feedbackRecommendationContext.suppressedSlots.delete("cream");
   }
@@ -491,6 +519,7 @@ export function useSkinCoach() {
   const levelChangeMessage = getLevelChangeMessage(baseLevel, nextLevel);
   const feedbackAdvice = getFeedbackAdvice(answers);
   const userContext = {
+    ...recheckContext,
     approvedExperience, experienceSkinProfile: feedbackProfile,
     mainConcern: feedbackMainConcern,
     personalProductFeedback: nextPersonalProductFeedback,
@@ -898,7 +927,7 @@ export function useSkinCoach() {
     surveyReviewConsent, agreeToSurveyReview, withdrawSurveyReview, surveyConsentError,
     savedSurveyReviewConsent: visibleSurveyConsentRecord?.surveyReviewConsent,
     symptomCheck, concernCheck, moisturizerObservation, routineSafety, feedbackSafety, quickSafety, startSymptomRecheck,
-    continueFeedback: () => feedbackNeedsSymptomReview(answers) ? symptomCheck.begin("recheck") : setStep("recheck"),
+    continueFeedback: () => feedbackNeedsSymptomReview(answers) || recheckAdjustments.some(row => row.action === "자극 우선 확인") ? symptomCheck.begin("recheck") : setStep("recheck"),
     account,
     concernCheckHistory: storedHistory.filter(record => isConcernCheckRecord(record) &&
       record.concernTracking?.sourceRecordId === viewedJourneyStartRecord?.id),
@@ -977,6 +1006,7 @@ export function useSkinCoach() {
     starterLevel,
     setAnswers,
     feedbackTargetProducts,
+    recheckEntries, recheckAdjustments, nextPersonalProductFeedback,
     concernTracking,
     productUsageFeedback,
     handleProductUsageAnswer,

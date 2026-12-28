@@ -30,6 +30,8 @@ import { RoutineProductLookup } from "./components/RoutineProductLookup";
 import { RoutineSafetyNotice } from "./components/RoutineSafetyNotice";
 import { requestedRoutineSlots } from "./data/routineSurveyContext";
 import { getRecheckExperienceProducts } from "./utils/recheckProductExperience";
+import { getCurrentRoutineProduct } from "./utils/currentRoutineReview";
+import { reconcileRecheckEntries } from "./utils/recheckRoutineAdjustment";
 
 export default function App() {
   const supportDialog = useRef(null);
@@ -117,6 +119,7 @@ export default function App() {
     starterLevel,
     setAnswers,
     feedbackTargetProducts,
+    recheckEntries, recheckAdjustments, nextPersonalProductFeedback,
     concernTracking,
     productUsageFeedback,
     handleProductUsageAnswer,
@@ -167,6 +170,13 @@ export default function App() {
     setStep("routineReviewFromResult");
   };
   const retainedRoutineCards = () => getRecordedRoutineCards(currentRoutine.entries, personalProductFeedback);
+  const recheckRetainedCards = () => getRecordedRoutineCards(recheckEntries.active, nextPersonalProductFeedback);
+  const recheckSlotReviews = () => getRoutineSlotReviews(recheckEntries.review, nextPersonalProductFeedback);
+  const savedRecheckEntries = () => {
+    const rows = latestSavedRecheck?.actualProductUsage ?? [];
+    const targets = rows.map(row => ({ product: { id: row.productId }, currentEntry: currentRoutine.entries.find(entry => entry.id === row.productId || getCurrentRoutineProduct(entry)?.id === row.productId) }));
+    return reconcileRecheckEntries(currentRoutine.entries, targets, Object.fromEntries(rows.map(row => [row.productId, row.actualUsage])), getCurrentRoutineProduct);
+  };
   const routineSlotReviews = () => getRoutineSlotReviews(currentRoutine.entries, personalProductFeedback);
   const openProcedureGuide = () => {
     procedureReturn.current = step;
@@ -357,6 +367,7 @@ export default function App() {
 
         {step === "feedback" && (
           <FeedbackScreen
+            onRegister={openResultRoutineReview}
             continueFeedback={continueFeedback}
             onSymptomRecheck={startSymptomRecheck}
             safetyBlocked={feedbackSafety.blocked || routineReview.safetyBlocked}
@@ -389,7 +400,7 @@ export default function App() {
         )}
 
         {step === "savedRecheck" && latestSavedRecheck && (
-          <SavedRecheckResult onProcedureGuide={openProcedureGuide} record={latestSavedRecheck} retained={retainedRoutineCards()} slotReviews={routineSlotReviews()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
+          <SavedRecheckResult onProcedureGuide={openProcedureGuide} record={latestSavedRecheck} retained={getRecordedRoutineCards(savedRecheckEntries().active, personalProductFeedback)} slotReviews={getRoutineSlotReviews(savedRecheckEntries().review, personalProductFeedback)} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
         )}
         {step === "result" && nextRoutine && (
           <ResultScreen
@@ -404,7 +415,8 @@ export default function App() {
             feedbackAdvice={feedbackAdvice}
             routineReason={routineReason}
             nextRoutine={nextRoutine}
-            retained={retainedRoutineCards()} slotReviews={routineSlotReviews()}
+            adjustmentRows={recheckAdjustments}
+            retained={recheckRetainedCards()} slotReviews={recheckSlotReviews()}
             onRegister={openResultRoutineReview}
             userContext={userContext}
             ingredients={ingredients}

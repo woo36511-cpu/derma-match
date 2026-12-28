@@ -104,14 +104,13 @@ export function RecheckScreen({
     <section>
       <SectionTitle
         title="현재 피부 상태 다시 확인"
-        desc="처음 기록과 같은 설문 버전으로 답하고, 확인된 항목끼리 변화를 비교해요."
+        desc="현재 제품을 쓰는 평소 루틴에서 피부가 어떻게 달라졌는지 같은 기준으로 비교해요."
       />
 
       <div className="max-w-3xl mx-auto mb-6">
         <div className="bg-gray-50 rounded-3xl p-5 sm:p-6">
           <p className="text-sm text-gray-600 leading-relaxed break-keep">
-            이 단계는 제품 효과를 단정하기 위한 검사가 아니라, 처음과 동일한
-            기준으로 현재 피부 상태 변화를 기록하기 위한 재체크예요.
+            평소 사용법을 유지한 상태에서 답해주세요. 문항에 세안 직후나 제품을 바르기 전처럼 특정 시점이 적혀 있으면 그 시점을 기준으로 답해요. 피부 변화는 이전 검사와 비교하고, 제품별 사용감과 함께 다음 루틴을 조정해요.
           </p>
         </div>
       </div>

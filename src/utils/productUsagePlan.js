@@ -1,4 +1,5 @@
 import { getProductCareProfile } from "./productCareProfile";
+import { readRecheckDetails } from "./recheckRoutineAdjustment";
 
 export function getProductEvidenceSnapshot(product) {
   const evidence = product?.evidence || {};
@@ -61,6 +62,7 @@ export function buildProductUsageRecord(
       stopReason: feedback.stopReason ?? null,
       irritationObserved: feedback.irritationObserved ?? null,
       usedAsDirected: feedback.usedAsDirected ?? null,
+      ...Object.fromEntries(Object.entries(readRecheckDetails(feedback, category)).filter(([, value]) => value !== null)),
     },
   };
 }
