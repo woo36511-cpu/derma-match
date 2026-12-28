@@ -33,7 +33,7 @@ test('recompute every loaded product under normal and sensitive survey contexts 
  for(const product of products){
   const normal=getSurveyCautionFit(product,{isSensitive:false});
   const sensitive=getSurveyCautionFit(product,{isSensitive:true});
-  const expectedSensitive=normal===null?null:{...normal,fragrancePreference:normal.matches.some(m=>m.family==='fragrance')};
+  const expectedSensitive=normal===null?null:{...normal,vulnerable:true,fragrancePreference:normal.matches.some(m=>m.family==='fragrance')};
   expect(sensitive).toEqual(expectedSensitive);
   expect(normal===null?null:normal.eligibilityEffect).toBe(normal===null?null:'none');
   expect(normal===null?null:normal.fragrancePreference).toBe(normal===null?null:false);
