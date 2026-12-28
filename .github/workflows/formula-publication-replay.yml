@@ -26,7 +26,7 @@ jobs:
   replay:
     if: github.repository == 'woo36511-cpu/derma-match'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
         with:
