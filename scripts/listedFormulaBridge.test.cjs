@@ -583,3 +583,20 @@ test('reviewed rdrd listed formulas enter qualification under stable IDs without
     assert.equal(approvals.some(candidate=>candidate.lookupId===id),false);
   }
 });
+
+test('new discovery cannot shadow active listed formula; conflicts and unrelated rows stay distinct',()=>{
+ const {protectedListedDiscoveryKeys,shadowsVerifiedListed}=require('../src/utils/listedFormulaBridge.js');
+ const id='listed:1ab798e8eac04f618ec91e17';
+ const listing=retail.find(p=>p.id===id);
+ const formula=require('../src/data/verifiedRoutineFormulas.json')[id];
+ const ready=run([listing],[],[],{[id]:sources[id]}).ready[0];
+ assert.ok(ready); assert.ok(formula);
+ const keys=protectedListedDiscoveryKeys([listing],[],[],{[id]:sources[id]},{[id]:formula},scopeCheck);
+ assert.equal(shadowsVerifiedListed({...ready,id:'lookup:sidmool:77426'},keys),true);
+ assert.equal(shadowsVerifiedListed({...ready,id:'lookup:sidmool:77426',officialUrl:'https://www.sidmool.com/shop/shopdetail.html?branduid=77426'},keys),true);
+ assert.equal(shadowsVerifiedListed({...ready,id:'lookup:sidmool:99999',name:'다른 세안제',officialUrl:'https://www.sidmool.com/shop/shopdetail.html?branduid=99999'},keys),false);
+ const invalid=protectedListedDiscoveryKeys([listing],[],[],{[id]:sources[id]},{[id]:{...formula,sourceUrl:'https://example.org/changed'}},scopeCheck);
+ assert.equal(shadowsVerifiedListed(ready,invalid),false);
+ const discontinued=protectedListedDiscoveryKeys([listing],[],[{id}],{[id]:sources[id]},{[id]:formula},scopeCheck);
+ assert.equal(shadowsVerifiedListed(ready,discontinued),false);
+});
