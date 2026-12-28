@@ -45467,9 +45467,49 @@
           }
         ],
         "imageEvidenceOrigin": "domestic_retail_detail_primary_image_link_only_not_visually_reviewed"
+      },
+      "lookup:vt:1632": {
+        "id": "lookup:vt:1632",
+        "name": "브이티 피디알엔 모이스트 톤업 선 에센스 RX",
+        "brand": "브이티",
+        "brandAlias": "VT Cosmetics",
+        "category": "sunscreen",
+        "volume": "60ml",
+        "sourceProductId": "1632",
+        "listingUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=674&display_group=1&product_no=1632",
+        "sourcePage": "https://m.vt-cosmetics.com/product/detail.html?cate_no=674&display_group=1&product_no=1632",
+        "market": "KR",
+        "listingOnly": true,
+        "formulaVerified": false,
+        "sourcePr": 1366,
+        "searchPrHead": "2098a82f8876428dec3f3bce563cd14485c1200c",
+        "registrationStatus": "search_pr_pending_merge",
+        "catalogCommit": "e01f678d32789b73f27262f9bec390e09d9150d6",
+        "checkedAt": "2026-12-28T15:53:34Z",
+        "referenceImage": "https://www.vt-cosmetics.com/web/product/big/202606/2b08c619b3d419ac9985f0a242b76289.jpg",
+        "sourceReferences": [
+          {
+            "id": "lookup:vt:1632",
+            "page": "https://m.vt-cosmetics.com/product/detail.html?cate_no=674&display_group=1&product_no=1632",
+            "image": "https://www.vt-cosmetics.com/web/product/big/202606/2b08c619b3d419ac9985f0a242b76289.jpg"
+          }
+        ],
+        "imageEvidenceOrigin": "official discovery artifact 18063993295; candidate only",
+        "publicFormulaSource": "https://m.vt-cosmetics.com/product/detail.html?cate_no=674&display_group=1&product_no=1632",
+        "manufacturer": "㈜한국화장품제조",
+        "responsibleDistributor": "㈜브이티코스메틱",
+        "countryOfManufacture": "KR",
+        "officialFunctionality": [
+          "자외선 차단",
+          "미백",
+          "주름 개선"
+        ],
+        "spf": null,
+        "pa": null,
+        "reviewStatus": "photo_and_formula_reviews_pending"
       }
     },
-    "updatedAt": "2026-12-28T15:49:36Z"
+    "updatedAt": "2026-12-28T15:53:34Z"
   },
   "bulkPublicationVerification20261229": {
     "checkedAt": "2026-12-28T15:49:36Z",
@@ -45668,5 +45708,38 @@
     ],
     "sourceReuseBasis": "unverified; known restricted candidates excluded as documented in PR",
     "ongoingWork": "No new deployment requested; release was already requested once and is live."
+  },
+  "brandCatalogIntakeVerification20261229": {
+    "checkedAt": "2026-12-28T15:53:34Z",
+    "sourceRun": 52327701820,
+    "discoveryArtifact": 18063993295,
+    "officialListingCount": 4388,
+    "incrementalIds": [
+      "lookup:benton:841",
+      "lookup:koy:1324",
+      "lookup:vt:1632"
+    ],
+    "platformUse": {
+      "oliveyoung": "파넬 단품 사진 후보 1건 기존 원장 재사용",
+      "hwahae": "파넬 제품 식별 기존 자료 재사용",
+      "glowpick": "파넬 제품군 교차 근거 기존 자료 재사용"
+    },
+    "queued": [
+      {
+        "id": "lookup:benton:841",
+        "sourceUrl": "https://bentoncosmetic.com/product/%EB%B2%A4%ED%8A%BC-%EC%8B%9C%EC%B9%B4-%EC%88%98%EB%B6%84-%EC%84%A0%EC%BF%A0%EC%85%98-spf50pa-15g-%EC%BF%A8%EB%A7%81-%EA%B3%A8%ED%94%84-%ED%8C%8C%EB%8D%B0%ED%94%84%EB%A6%AC-%EC%9D%B4%EC%A7%80%EC%9B%8C%EC%8B%9C/841/",
+        "reason": "공식 단품 및 자외선 기능 확인. 기존 게시와 자동 반영 검증 대기."
+      },
+      {
+        "id": "lookup:koy:1324",
+        "sourceUrl": "https://koybeauty.kr/product/up-to-20-%EA%B3%A0%EB%86%8D%EC%B6%95-%ED%83%84%EB%A0%A5-%EC%95%B0%ED%94%8C/1324/",
+        "reason": "공식 카탈로그 아티팩트 발견. 상세가 웹 조회에서 열리지 않아 용량·구성 확인 전 미기입."
+      },
+      {
+        "id": "lookup:vt:1632",
+        "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=674&display_group=1&product_no=1632",
+        "reason": "국내 60ml 자외선 차단 고시 확인. 세럼 오분류 수정 PR #1366, 이미지 후보 및 고시 링크 인계 완료."
+      }
+    ]
   }
 }
