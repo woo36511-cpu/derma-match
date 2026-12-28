@@ -140,7 +140,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs scripts/qualification/qualificationTriggerCoverage.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs scripts/qualification/qualificationTriggerCoverage.test.mjs scripts/qualification/proposalHandoff.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
@@ -265,14 +265,14 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: write
-      pull-requests: write
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           name: qualification-approval-proposal
           path: ${{ runner.temp }}
-      - name: Open a review PR only, never merge or deploy
+      - name: Prepare verified proposal branch for authorized review, never merge or deploy
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -289,14 +289,25 @@ jobs:
             exit 0
           fi
           branch="automation/qualification-${GITHUB_SHA:0:12}"
+          handoff() {
+            local ref="$1" reason="$2" remote_sha
+            remote_sha="$(git ls-remote --exit-code --heads origin "refs/heads/$ref" | cut -f1)"
+            if [[ "$reason" == new_branch && "$remote_sha" != "$(git rev-parse HEAD)" ]]; then
+              echo 'Pushed proposal head mismatch' >&2
+              return 1
+            fi
+            node scripts/qualification/proposalHandoff.mjs strict "$GITHUB_SHA" "$ref" "$remote_sha" "$reason" "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-proposal-handoff.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          }
           if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
             echo 'Proposal branch already exists; inspect before retry'
+            handoff "$branch" existing_branch
             exit 0
           fi
           node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/catalogRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.approvals)!==JSON.stringify([...current,...p.added]))throw Error("Non-append proposal");fs.writeFileSync(file,JSON.stringify(p.approvals,null,2)+"\n")' "$RUNNER_TEMP/qualification-proposal.json"
           duplicate="$(node scripts/qualification/identicalProposalOutput.mjs strict "$RUNNER_TEMP/qualification-proposal.json")"
           if [[ -n "$duplicate" ]]; then
             echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
+            handoff "${duplicate#refs/heads/}" identical_previous_output
             exit 0
           fi
           git switch -c "$branch"
@@ -309,7 +320,15 @@ jobs:
             exit 0
           fi
           git push origin "$branch"
-          gh pr create --base main --head "$branch" --title "Evidence-qualified recommendation approval proposal" --body "Append-only approval proposals from the current verified formula and reviewed evidence inputs. Verify all repository checks and evidence before merging; no automatic merge or deployment."
+          handoff "$branch" new_branch
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: strict-proposal-handoff
+          path: ${{ runner.temp }}/strict-proposal-handoff.json
+          if-no-files-found: ignore
+          retention-days: 7
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -326,14 +345,14 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: write
-      pull-requests: write
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           name: basic-care-approval-proposal
           path: ${{ runner.temp }}
-      - name: Open separate basic-care approval review PR, never merge
+      - name: Prepare separate basic-care proposal branch for authorized review, never merge
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -350,14 +369,25 @@ jobs:
             exit 0
           fi
           branch="automation/qualification-basic-${GITHUB_SHA:0:12}"
+          handoff() {
+            local ref="$1" reason="$2" remote_sha
+            remote_sha="$(git ls-remote --exit-code --heads origin "refs/heads/$ref" | cut -f1)"
+            if [[ "$reason" == new_branch && "$remote_sha" != "$(git rev-parse HEAD)" ]]; then
+              echo 'Pushed proposal head mismatch' >&2
+              return 1
+            fi
+            node scripts/qualification/proposalHandoff.mjs basic "$GITHUB_SHA" "$ref" "$remote_sha" "$reason" "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-proposal-handoff.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          }
           if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
             echo 'Proposal branch already exists; inspect before retry'
+            handoff "$branch" existing_branch
             exit 0
           fi
           node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/basicCareRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.registry)!==JSON.stringify({...current,records:[...current.records,...p.added]}))throw Error("Non-append basic proposal");fs.writeFileSync(file,JSON.stringify(p.registry,null,2)+"\n")' "$RUNNER_TEMP/basic-care-proposal.json"
           duplicate="$(node scripts/qualification/identicalProposalOutput.mjs basic "$RUNNER_TEMP/basic-care-proposal.json")"
           if [[ -n "$duplicate" ]]; then
             echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
+            handoff "${duplicate#refs/heads/}" identical_previous_output
             exit 0
           fi
           git switch -c "$branch"
@@ -370,7 +400,15 @@ jobs:
             exit 0
           fi
           git push origin "$branch"
-          gh pr create --base main --head "$branch" --title "Reviewed basic-care recommendation approval proposal" --body "Append-only basic-care proposal; actual runtime and experience identity checked. Unknown measurements stay unknown. Verify source evidence, CI and obtain user approval before merging. No automatic merge or deployment."
+          handoff "$branch" new_branch
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: basic-proposal-handoff
+          path: ${{ runner.temp }}/basic-proposal-handoff.json
+          if-no-files-found: ignore
+          retention-days: 7
 
       - uses: actions/upload-artifact@v4
         if: always()
