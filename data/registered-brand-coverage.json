@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T03:44:00Z",
-  "baseCommit": "f91e2e133af2297c68fec0b8a373c162239e0451",
+  "updatedAt": "2026-12-28T05:50:00Z",
+  "baseCommit": "287a181286455373d8ffa33cc309e467c671bda0",
   "queue": [
     {
       "key": "비오투름",
@@ -2385,14 +2385,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "토리든",
+  "nextBrandKey": "톰",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
     "brandsFullyCovered": 35,
-    "newCandidates": 815,
-    "pendingPublication": 436,
-    "pendingPublicationCountBasis": "직전 431 + 신규 공식 확인 엑쎄라피 5. PR 미병합 온그리디언츠 5는 기존 포함."
+    "newCandidates": 816,
+    "pendingPublication": 437,
+    "pendingPublicationCountBasis": "직전 인계 대기 통계 + 토리든 SKU228 1개. 전체 기준 재산출 미실시."
   },
   "brands": {
     "스콧해미쉬": {
@@ -85775,7 +85775,7 @@
       "aliases": [
         "Torriden"
       ],
-      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "checkedAt": "2026-12-28T05:50:00Z",
       "status": "partial",
       "sources": [
         {
@@ -85847,26 +85847,93 @@
           "pagesChecked": [],
           "lastPage": null,
           "status": "public_document_unavailable"
+        },
+        {
+          "url": "https://www.torriden.com/goods/goods_list.php?cateCd=006",
+          "scope": "공식 피부 고민별 공개 목록에서 SKU2294 50ml 확인",
+          "pagesChecked": [
+            1
+          ],
+          "lastPage": null,
+          "status": "observed_scope_only"
         }
       ],
       "categories": {
         "cleanser": "공식 005009와 전체의 클렌징 폼·밀크·워터·오일·시카 젤과 팩을 기존 공식 및 검색 ID와 대조. 증정 행사 제외. 밸런스풀 팩 120g 대 기존 판매처 제목 120ml는 단위 불일치로 별도 검토.",
-        "toner": "공식 005002에서 다이브인 300mL, 솔리드인 200mL, 시카 및 비타C와 기존 ID 대조.",
+        "toner": "공식 SKU2469 250ml와 2269 300ml 토너는 공식 확장 등록. 올리브영 기획/증정 구성으로 새 ID 만들지 않음.",
         "serum": "공식 005003에서 다이브인 50mL, 더메이징 NAD·레티노이드·PDRN, 밸런스풀, 비타C 대조.",
-        "moisturizer": "공식 005004에서 다이브인 인텐시브 튜브(2468), 기존 80mL 크림·100mL 수딩, 밸런스풀 및 솔리드인 확인."
+        "moisturizer": "공식 및 올리브영에서 SKU228 포맨 올인원 200g 누락 확인. 정규 본품 RRP 및 국내 단품 옵션 확인. SKU2294 50ml 크림은 기본 목록에 이미 등록. 2468 인텐시브 크림 및 2486 수딩크림도 기존 등록."
       },
       "unconfirmed": [
         "공식 카테고리별 실제 끝 페이지 및 올리브영 전체 수록 범위",
         "밸런스풀 팩 120g 및 120ml의 판매 옵션 동일성. 기존 제품 ID를 별도 신규로 세지 않음."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "id": "listed:ac14ba56c773d9e6dabaf2cf",
+          "name": "토리든 다이브인 포맨 저분자 히알루론산 올인원",
+          "brand": "토리든",
+          "brandAlias": "Torriden",
+          "category": "moisturizer",
+          "volume": "200g",
+          "sourceProductId": "228",
+          "listingUrl": "https://www.torriden.com/goods/goods_view.php?goodsNo=228",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-28T05:50:00Z",
+          "sourceUrls": [
+            "https://www.torriden.com/goods/goods_view.php?goodsNo=228",
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207111"
+          ],
+          "representativeImageUrl": "https://godomall-storage.cdn-nhncommerce.com/4d7876b81b0d37f8a7cfa4d402d68be4/goods/228/image/detail/228_detail_07.png",
+          "imageSource": "https://www.torriden.com/goods/goods_view.php?goodsNo=228",
+          "market": "KR",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "official_purchase_unavailable_but_domestic_standalone_retail_available",
+          "registration": "search_pr_open_pending_ci",
+          "pr": 1349,
+          "head": "7b56d40619b3c571a736b610e26b97856db30a38",
+          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake",
+          "photoReviewStatus": "official_reference_confirmed_pending_collection_review",
+          "scopeEvidence": "국내 공식 SKU228 본품과 올리브영 A000000207111의 200g 단품. 200ml 젤 로션 lookup:torriden:2272와 상품명이 다르고 공식 SKU가 별개.",
+          "photoIntakeCommit": "730415a9788638c398076885fc4e02af01693ab5"
+        }
+      ],
+      "latestArtifact": {
+        "runId": 52232951376,
+        "artifactId": 18025496834,
+        "sha256": "b11a23b0444c90fd3192f6a547d5c6caa5b1b7236c4a525f9ad6a6428e909f1e",
+        "checkedPaths": 4,
+        "rows": 39,
+        "allConfiguredPathsExhausted": true,
+        "completeBrandCatalog": false
+      },
+      "platformCrossChecks": {
+        "OliveYoung": {
+          "newConfirmed": 1,
+          "preExistingMatches": 3,
+          "links": [
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207111",
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267652",
+            "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002820"
+          ]
+        },
+        "Hwahae": {
+          "brandClue": "https://www.hwahae.co.kr/search?q=C&type=goods",
+          "newConfirmed": 0
+        },
+        "Glowpick": {
+          "brandClue": "https://www.glowpick.com/brands/5996?cate1Id=1&monthTerm=24",
+          "newConfirmed": 0
+        }
+      }
     },
     "토코보": {
       "brand": "토코보",
       "aliases": [
         "TOCOBO"
       ],
-      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "checkedAt": "2026-12-28T05:50:00Z",
       "status": "partial",
       "sources": [
         {
@@ -85967,7 +86034,25 @@
           "imageSource": "https://tocobo.co.kr/product/detail.html?cate_no=47&display_group=1&product_no=85",
           "mergeCommit": "6cae16261ee0240d113495d8d93c53b746e55269"
         }
-      ]
+      ],
+      "latestArtifact": {
+        "runId": 52232951376,
+        "artifactId": 18025496834,
+        "sha256": "b11a23b0444c90fd3192f6a547d5c6caa5b1b7236c4a525f9ad6a6428e909f1e",
+        "rows": 25,
+        "allConfiguredPathsExhausted": false,
+        "completeBrandCatalog": false
+      },
+      "platformCrossChecks": {
+        "Hwahae": {
+          "newConfirmed": 0
+        },
+        "officialArtifact": {
+          "reason": "robots_unavailable_or_unrecognized",
+          "priorRows": 25
+        },
+        "note": "기존 파우더 워시 1건 main ID 일치 및 공식 확장 25건 대조. 수집 제한 재시도 없이 미확인 유지."
+      }
     },
     "톡스앤필": {
       "brand": "톡스앤필",
@@ -85975,7 +86060,7 @@
         "TOXNFILL",
         "톡스앤필 코스메틱"
       ],
-      "checkedAt": "2026-12-21T18:53:19.000Z",
+      "checkedAt": "2026-12-28T05:50:00Z",
       "status": "partial",
       "sources": [
         {
@@ -86171,14 +86256,29 @@
           "classificationEvidence": "국내 판매처 고시의 사용부위 얼굴, 보습 제형 밤, 30mL. 공식 단품 ID 35를 채택. 15mL 별도 제품과 합치지 않음.",
           "mergeCommit": "6cae16261ee0240d113495d8d93c53b746e55269"
         }
-      ]
+      ],
+      "latestArtifact": {
+        "runId": 52232951376,
+        "artifactId": 18025496834,
+        "sha256": "b11a23b0444c90fd3192f6a547d5c6caa5b1b7236c4a525f9ad6a6428e909f1e",
+        "rows": 0,
+        "allConfiguredPathsExhausted": false,
+        "completeBrandCatalog": false
+      },
+      "platformCrossChecks": {
+        "OliveYoung": {
+          "preExistingMatches": 1,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000201753"
+        },
+        "note": "판테놀 세럼 기존 ID 및 원장 6건 전부 main 확인. 전체 더보기 끝 상태는 미확인."
+      }
     },
     "톤28": {
       "brand": "톤28",
       "aliases": [
         "TOUN28"
       ],
-      "checkedAt": "2026-12-21T19:48:00.000Z",
+      "checkedAt": "2026-12-28T05:50:00Z",
       "status": "partial",
       "sources": [
         {
@@ -86251,7 +86351,8 @@
       },
       "unconfirmed": [
         "공식 목록의 실제 최종 페이지와 국내 유통처 전체",
-        "세안바 단품 옵션 및 추가 세럼·크림의 정확한 본품 구분"
+        "세안바 단품 옵션 및 추가 세럼·크림의 정확한 본품 구분",
+        "히알루론 시카 세럼 30ml SKU1153/1264의 현행 판매·리뉴얼 동일성."
       ],
       "candidates": [
         {
@@ -86369,7 +86470,29 @@
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
           "mergeCommit": "04cfe4ad55b4ce271e2dce5d8f2bcb12d02b63ff"
         }
-      ]
+      ],
+      "latestArtifact": {
+        "runId": 52232951376,
+        "artifactId": 18025496834,
+        "sha256": "b11a23b0444c90fd3192f6a547d5c6caa5b1b7236c4a525f9ad6a6428e909f1e",
+        "rows": 0,
+        "allConfiguredPathsExhausted": false,
+        "completeBrandCatalog": false
+      },
+      "platformCrossChecks": {
+        "Glowpick": {
+          "newUnresolvedClues": 1,
+          "link": "https://www.glowpick.com/products/182928/details"
+        },
+        "official": {
+          "links": [
+            "https://www.toun28.com/renew/product/1153",
+            "https://www.toun28.com/renew/product/1264"
+          ],
+          "note": "동일 계열 현행 해남404 SKU1264 및 SKU1153 동일 판매 버전 미확정. 중복 등록 보류."
+        },
+        "note": "기존 원장 5건 main 확인. 전체 페이지 끝 미확인."
+      }
     },
     "톰": {
       "brand": "톰",
@@ -101845,7 +101968,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "1139df60016dbd72600e6048ea69dadeb010d856",
+    "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -106312,22 +106435,25 @@
       "formulaIntakeCommit": "d69b9a2cf57d85b4e35c9472bace9976cca372b1"
     },
     "latestProductionGateCheck": {
-      "checkedAt": "2026-12-28T03:44:00Z",
-      "latestObservedMain": "f91e2e133af2297c68fec0b8a373c162239e0451",
+      "checkedAt": "2026-12-28T05:50:00Z",
+      "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "readyState": "READY",
       "lastRequestAt": "2026-12-28T02:41:50.266Z",
-      "readyAt": "2026-12-28T02:42:21.591Z",
-      "slotStartedAt": "2026-12-28T01:15:00.000Z",
-      "currentSlotExistingRequests": 1,
+      "sameDayProductionRequests": 1,
       "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-28T08:41:50.266Z",
+      "latestPublicationRunId": 52211774263,
+      "latestPublicationConclusion": "failure",
+      "recoveryRunId": 52233957193,
+      "recoveryConclusion": "success_no_dispatch_current_slot_attempt_exists",
+      "latestMainAppCiRunId": 52227075927,
+      "latestMainAppCiConclusion": "success",
+      "status": "current_slot_used_minimum_6h_not_elapsed",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "releasedSearchIds": [],
-      "status": "current_slot_used_minimum_6h_not_elapsed",
-      "reason": "운영 READY·alias 동일. 현 구간 1회 이미 요청, 6시간 미경과. 정기 게시 run 52211774263(ecd09cc) 회귀 실패, 사진 독립 재게시 변경도 없어 차단. 신규 운영 확인은 0, 다음 허용 시각 이후 최신 검증 및 이력 재확인."
+      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음."
     }
   },
   "queueExclusions": {
@@ -106336,65 +106462,69 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T03:44:00Z",
-    "latestObservedMain": "f91e2e133af2297c68fec0b8a373c162239e0451",
+    "checkedAt": "2026-12-28T05:50:00Z",
+    "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
     "checkedBrands": [
-      "키오스킨",
-      "테라로직",
-      "토니모리",
-      "토르홉"
+      "토리든",
+      "토코보",
+      "톡스앤필",
+      "톤28"
     ],
-    "newCandidates": 0,
-    "reusedConfirmedCandidates": 1,
-    "mainSearchRegistered": 1,
+    "newCandidates": 1,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
-    "productionReleasedSearchRows": 0,
-    "searchPr": 1346,
-    "searchPrHead": "d466b36d69dac64b5865a822fbcea8f8d528159e",
-    "searchPrValidationRunId": 52211730040,
-    "searchPrStatus": "merged",
-    "searchMergeCommit": "f91e2e133af2297c68fec0b8a373c162239e0451",
+    "searchPr": 1349,
+    "searchPrHead": "7b56d40619b3c571a736b610e26b97856db30a38",
+    "searchPrValidationRunId": 52234482469,
+    "searchPrStatus": "open_ci_pending",
+    "photoIntakeMatched": 1,
+    "formulaIntakeMatched": 0,
+    "photoReferenceConfirmed": 1,
     "production": {
-      "checkedAt": "2026-12-28T03:44:00Z",
-      "latestObservedMain": "f91e2e133af2297c68fec0b8a373c162239e0451",
+      "checkedAt": "2026-12-28T05:50:00Z",
+      "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "readyState": "READY",
       "lastRequestAt": "2026-12-28T02:41:50.266Z",
-      "readyAt": "2026-12-28T02:42:21.591Z",
-      "slotStartedAt": "2026-12-28T01:15:00.000Z",
-      "currentSlotExistingRequests": 1,
+      "sameDayProductionRequests": 2,
       "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-28T08:41:50.266Z",
+      "latestPublicationRunId": 52211774263,
+      "latestPublicationConclusion": "failure",
+      "recoveryRunId": 52233957193,
+      "recoveryConclusion": "success_no_dispatch_current_slot_attempt_exists",
+      "latestMainAppCiRunId": 52227075927,
+      "latestMainAppCiConclusion": "success",
+      "status": "current_slot_used_minimum_6h_not_elapsed",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "releasedSearchIds": [],
-      "status": "current_slot_used_minimum_6h_not_elapsed",
-      "reason": "운영 READY·alias 동일. 현 구간 1회 이미 요청, 6시간 미경과. 정기 게시 run 52211774263(ecd09cc) 회귀 실패, 사진 독립 재게시 변경도 없어 차단. 신규 운영 확인은 0, 다음 허용 시각 이후 최신 검증 및 이력 재확인."
+      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음."
     },
-    "photoIntakeMatched": 1,
-    "formulaIntakeMatched": 1,
     "discoverySourceCounts": {
       "official": {
-        "existingProductMatches": 1
+        "originalSourceConfirmed": 1,
+        "existingBaseMatches": 1
       },
       "OliveYoung": {
-        "existingProductMatches": 2
+        "newConfirmed": 1,
+        "existingProductMatches": 4
       },
       "Hwahae": {
-        "newCandidates": 0
+        "newConfirmed": 0
       },
       "Glowpick": {
-        "newCandidates": 0
+        "newUnresolvedClues": 1,
+        "newConfirmed": 0
       },
       "artifact": {
-        "runId": 52213117518,
-        "artifactId": 18017561183,
-        "existingProductMatches": 3,
-        "scopeExclusions": 2
+        "runId": 52232951376,
+        "artifactId": 18025496834,
+        "retainedRowsReviewed": 64
       }
     },
-    "nextBrandKey": "토리든"
+    "nextBrandKey": "톰",
+    "photoIntakeCommit": "730415a9788638c398076885fc4e02af01693ab5"
   },
   "formulaReviewHandoffs": [
     {
