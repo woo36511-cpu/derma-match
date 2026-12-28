@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:15:26Z",
+  "updatedAt": "2026-12-28T13:17:07Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -88232,7 +88232,27 @@
           "photoReviewStatus": "representative_image_unverified_pending_independent_review",
           "mergeCommit": "5f91a5ee354f41cc8a067091ffdb86d08e813109"
         }
-      ]
+      ],
+      "latestFollowup2210": {
+        "checkedAt": "2026-12-28T13:17:07Z",
+        "latestSuccessfulDiscoveryArtifactRun": 52296425208,
+        "artifactMatchedBrandRows": 0,
+        "priorRegisteredRetailRows": 14,
+        "publicResearchBeforeLiveAccessAttempt": {
+          "officialIndexedClues": 3,
+          "oliveyoungExistingClue": "https://m.oliveyoung.co.kr/m/mtn/brand/A003561",
+          "oliveyoungNewVerified": 0,
+          "hwahaeClues": 1,
+          "glowpickClues": 3,
+          "independentCurrentLiveVerified": 0
+        },
+        "browserLiveOfficialCatalogStatus": "environment access denied: role mismatch (formula-only interpretation); no retry or alternate browser path",
+        "newSearchRegistered": 0,
+        "newFormulaHandoff": 0,
+        "newPhotoHandoff": 0,
+        "decision": "No additional PR or approval based only on stale indexed clues. Next authorized brand run can reconcile official category/standalone product and current domestic status; no bulk data copied.",
+        "nextBrandKey": "파넬"
+      }
     },
     "파이코어": {
       "brand": "파이코어",
@@ -107175,7 +107195,14 @@
       "latestDiscoveryRunStatus": "success",
       "nextBrandKey": "파넬",
       "formulaAndPhotoOwners": "independent; no duplicate approvals",
-      "pendingPhotoTarget": "listed:3337e54aefb40d4316e58b80"
+      "pendingPhotoTarget": "listed:3337e54aefb40d4316e58b80",
+      "currentSlotObservedAt": "2026-12-28T13:17:07Z",
+      "currentSlotAttempts": [],
+      "recoveryRun": 52302844699,
+      "recoveryStatus": "success; current slot under 30min schedule grace; no dispatch",
+      "photoReplayVerifiedRun": 52279351787,
+      "photoReplayStatus": "successful photo-only lane; actual map contained target; not production",
+      "mainCI": 52302302449
     }
   },
   "queueExclusions": {
