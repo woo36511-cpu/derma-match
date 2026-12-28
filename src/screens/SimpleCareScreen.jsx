@@ -123,7 +123,7 @@ export function HydrationComparison({ slot, product, entries = [] }) {
   </section>;
 }
 
-export function CombinationMoisturizerGuide({ profile, product, context, renderedComparison }) {
+export function CombinationMoisturizerGuide({ profile, product, context = {}, renderedComparison }) {
   const observations = profile.observationAssessment?.resolvedObservations;
   if (!product || observations?.observedOil !== "tzone") return null;
 
