@@ -8,3 +8,10 @@ git show "$evidence_sha:docs/dearsince-photo-collector-checkpoint.json" > "$RUNN
 git show "$evidence_sha:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-evidence/ledger.json"
 git show "$evidence_sha:scripts/product-photo-audit/approved-thumbnail-evidence.json" > "$RUNNER_TEMP/photo-evidence/approvals.json"
 git show "$evidence_sha:scripts/product-photo-audit/policy.seed.json" > "$RUNNER_TEMP/photo-evidence/policy.json"
+
+# Keep reviewed alternate source registrations in the SAME immutable snapshot.
+if git cat-file -e "$evidence_sha:docs/dearsince-google-image-research-20261222.json" 2>/dev/null; then
+  git show "$evidence_sha:docs/dearsince-google-image-research-20261222.json" > "$RUNNER_TEMP/photo-evidence/research.json"
+else
+  printf '{"records":[]}\n' > "$RUNNER_TEMP/photo-evidence/research.json"
+fi

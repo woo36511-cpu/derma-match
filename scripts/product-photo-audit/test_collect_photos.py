@@ -418,6 +418,75 @@ class Tests(unittest.TestCase):
         prior={'__retailer_products__':{p['id']:e}}
         self.assertEqual(reuse_reviewed_search_sources([p],prior,{'records':[r]}),(prior,[]))
 
+
+    def test_reviewed_alternative_can_use_new_exact_route_without_overwriting_old_evidence(self):
+        p,e,n=self.retailer_fixture()
+        p={**p,'officialUrl':U}
+        e={**e,'identity':checkpoint_identity(p)}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],
+           'status':'collection_source_reviewed','directImageReviewed':True,
+           'productIdentityMatched':True,'productIdentifiable':True,
+           'publicationAllowed':False,'reviewedCollectionSource':e}
+        prev={'status':'review_required','page':U,'image':I,'sha256':'a'*64,
+              'identity':checkpoint_identity(p),'attempts':5,'attemptedSource':U}
+        old={p['id']:prev}
+        self.assertEqual(reuse_reviewed_search_sources([p],policy,{'records':[r]})[1],[])
+        alternate,ids=reviewed_search_alternative_policy([p],policy,{'records':[r]},old,{})
+        self.assertEqual(ids,[p['id']])
+        self.assertEqual(collection_source(p,policy),U)
+        self.assertEqual(collection_source(p,alternate),e['page'])
+        buf=io.BytesIO(); Image.new('RGB',(200,200),'white').save(buf,'PNG')
+        class Mock:
+            def get(self,url,hosts,limit):
+                if url==e['page']: return ('<script type="application/ld+json">'+json.dumps(n)+'</script>').encode(),'text/html',url
+                if url!=e['image_urls'][0]: raise AssertionError('unexpected source')
+                return buf.getvalue(),'image/png',url
+        v=collect(p,alternate,Mock(),{I},{'a'*64})
+        self.assertEqual(v['status'],'review_required')
+        self.assertFalse(v['rightsConfirmed'])
+        failed=record_alternative_attempt(prev,{'status':'hold','reason':'http_403','attempts':1},e['page'])
+        self.assertEqual(failed['image'],I)
+        self.assertEqual(failed['sha256'],'a'*64)
+        self.assertEqual(failed['status'],'review_required')
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:failed},{})[1],[])
+        success=record_alternative_attempt(prev,{**v,'attempts':1},e['page'])
+        self.assertEqual(success['previousCandidates'][0]['image'],I)
+        self.assertEqual(success['image'],e['image_urls'][0])
+        self.assertFalse(success['rightsConfirmed'])
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:success},{})[1],[])
+
+    def test_reviewed_alternative_retains_safety_gates(self):
+        p,e,_=self.retailer_fixture()
+        p={**p,'officialUrl':U}
+        e={**e,'identity':checkpoint_identity(p)}
+        r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],
+           'status':'collection_source_reviewed','directImageReviewed':True,
+           'productIdentityMatched':True,'productIdentifiable':True,
+           'publicationAllowed':False,'reviewedCollectionSource':e}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        prev={'status':'review_required','page':U,'image':I,'sha256':'a'*64,
+              'identity':checkpoint_identity(p),'attempts':2,'attemptedSource':U}
+        for changes in ({'takedownRequested':True},{'reuseProhibited':True},{'identity':{**prev['identity'],'name':'different'}}):
+            self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:{**prev,**changes}}, {})[1],[])
+        for bad in ({'status':'candidate_source_review'},{'productIdentityMatched':False},{'restriction':'prohibited'}):
+            self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[{**r,**bad}]},{p['id']:prev},{})[1],[])
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},{p['id']:{'image':I,'status':'visual_verified'}})[1],[])
+        # Explicitly unresolved receipts do not block an independent collection
+        # route. They remain immutable and cannot authorize publication.
+        for rights in (None,'unverified'):
+            receipt={'image':I,'status':'visual_verified','rightsConfirmed':False,
+                     'publicationAllowed':False,'rightsStatus':rights,'sourcePage':U}
+            approvals={p['id']:receipt}
+            before=json.dumps(approvals,sort_keys=True)
+            self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},approvals)[1],[p['id']])
+            self.assertEqual(json.dumps(approvals,sort_keys=True),before)
+            for flag in ('rightsConfirmed','publicationAllowed','takedownRequested','reuseProhibited','collectionAccessDenied'):
+                blocked_receipt={**receipt,flag:True}
+                self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},{p['id']:blocked_receipt})[1],[])
+        denied={**r,'status':'explicit_source_restriction'}
+        self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r,denied]},{p['id']:prev},{})[1],[])
+
     def test_search_preview_history_does_not_grant_access(self):
         p,e,_=self.retailer_fixture()
         r={'id':p['id'],'page':e['page'],'image':e['image_urls'][0],'status':'candidate_source_review'}
@@ -591,6 +660,23 @@ class SourceDiscoveryPlanTests(unittest.TestCase):
 
 
 class SourceResearchQueueTests(unittest.TestCase):
+    def test_research_includes_blocked_registered_source_without_authorization(self):
+        p={**P,'category':'serum','listingUrl':U}
+        fresh={**p,'id':'listed:fresh','listingUrl':'https://retailer.example/product/42'}
+        policy={P['brand']:{'page_hosts':['rataplan.co.kr']}}
+        self.assertIsNotNone(collection_source(p,policy))
+        self.assertEqual(source_research_queue([p],{},policy,set(),{}, {})['total'],0)
+        q=source_research_queue([p,fresh],{},policy,set(),{}, {},limit=2,recovery_ids={p['id']})
+        self.assertEqual(q['recoveryResearchCount'],1)
+        self.assertEqual(len(q['rows']),2)
+        row=q['rows'][0]
+        self.assertEqual(row['id'],p['id'])
+        self.assertEqual(row['action'],'find_independent_alternative_source')
+        self.assertIn(U,row['previousReferenceUrls'])
+        self.assertFalse(row['collectionAuthorized'])
+        self.assertFalse(row['publicationAllowed'])
+        self.assertFalse(q['rows'][1]['recoveryResearch'])
+
     def test_missing_retailer_only_rows_are_actionable_without_permission(self):
         p={**P,'category':'serum','listingUrl':'https://retailer.example/product/42'}
         q=source_research_queue([p],{}, {},set(),{}, {})
@@ -796,3 +882,22 @@ class ReviewedCatalogSourceReuseTests(unittest.TestCase):
         for bad in ({**p,'name':p['name']+' 리뉴얼'},{**p,'listingUrl':'https://retailer.example/item/2'},{**p,'volume':'100ml'}):
             self.assertIsNone(collection_source(bad,policy))
         self.assertIsNone(collection_source(p,{p['brand']:{**cfg,'collectionAccessDenied':True}}))
+
+
+class CollectionQueueDiagnosticsTests(unittest.TestCase):
+    def test_exclusive_queue_reasons_preserve_existing_and_access_guards(self):
+        p={**P,'listingUrl':U}
+        policy={p['brand']:{'page_hosts':['rataplan.co.kr']}}
+        self.assertIsNone(collection_skip_reason(p,{},policy,now=100))
+        self.assertEqual(collection_skip_reason(p,{}, {},now=100),'source_not_registered')
+        self.assertEqual(collection_skip_reason(p,{},policy,True,False,100),'existing_photo_preserved')
+        self.assertIsNone(collection_skip_reason(p,{},policy,True,True,100))
+        self.assertEqual(collection_skip_reason(p,{'status':'review_required'},policy,now=100),'pending_candidate_review')
+        for flag in ('takedownRequested','reuseProhibited'):
+            self.assertEqual(collection_skip_reason(p,{flag:True},policy,now=100),'explicit_restriction')
+        denied={'status':'hold','reason':'http_403','attempts':1,'identity':checkpoint_identity(p),'attemptedSource':U}
+        self.assertEqual(collection_skip_reason(p,denied,policy,now=100),'terminal_hold:http_403')
+        self.assertEqual(collection_skip_reason(p,{**denied,'attempts':5},policy,now=100),'retry_budget_exhausted')
+        self.assertEqual(collection_skip_reason(p,{'status':'retry','attempts':1,'nextRetry':101},policy,now=100),'retry_backoff')
+        self.assertIsNone(collection_skip_reason(p,{'status':'retry','attempts':1,'nextRetry':100},policy,now=100))
+        self.assertIsNone(collection_skip_reason(p,{'status':'hold','auditOnly':True},policy,now=100))

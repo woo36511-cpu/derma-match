@@ -48,7 +48,12 @@ jobs:
           git show "$evidence_sha:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-evidence/ledger.json"
           git show "$evidence_sha:scripts/product-photo-audit/approved-thumbnail-evidence.json" > "$RUNNER_TEMP/photo-evidence/approvals.json"
           git show "$evidence_sha:scripts/product-photo-audit/policy.seed.json" > "$RUNNER_TEMP/photo-evidence/policy.json"
-          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-evidence/state.json" --ledger "$RUNNER_TEMP/photo-evidence/ledger.json" --approvals "$RUNNER_TEMP/photo-evidence/approvals.json" --policy "$RUNNER_TEMP/photo-evidence/policy.json" --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
+          if git cat-file -e "$evidence_sha:docs/dearsince-google-image-research-20261222.json" 2>/dev/null; then
+            git show "$evidence_sha:docs/dearsince-google-image-research-20261222.json" > "$RUNNER_TEMP/photo-evidence/research.json"
+          else
+            echo '{"records":[]}' > "$RUNNER_TEMP/photo-evidence/research.json"
+          fi
+          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-evidence/state.json" --ledger "$RUNNER_TEMP/photo-evidence/ledger.json" --approvals "$RUNNER_TEMP/photo-evidence/approvals.json" --policy "$RUNNER_TEMP/photo-evidence/policy.json" --research "$RUNNER_TEMP/photo-evidence/research.json" --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
           python - <<'PY'
           import json, os
           from pathlib import Path
