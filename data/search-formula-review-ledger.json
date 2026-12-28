@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:53:02.461Z",
+  "updatedAt": "2026-12-28T23:46:18.817Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -111185,6 +111185,40 @@
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%81%AC%EB%A6%BC-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/1942/category/258/display/1/",
       "sourceObservation": "국내 공식 단품 전체 전성분 표시 위치 확인. 원문·처방 검수는 전성분 담당 독립 진행."
+    },
+    "lookup:arencia:202": {
+      "id": "lookup:arencia:202",
+      "name": "아렌시아 비타민 C 글루타치온 부스터 샷 에센스",
+      "brand": "아렌시아",
+      "category": "serum",
+      "volume": "95ml",
+      "market": "KR",
+      "sourceProductId": "202",
+      "sourcePr": 1380,
+      "searchPrHead": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+      "sourceUrl": "https://arencia.co.kr/product/detail.html?product_no=202",
+      "observedAt": "2026-12-28T23:46:18.817Z",
+      "status": "search_pr_pending_merge",
+      "officialProductInfoAvailable": true,
+      "additionalDisclosureUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=77&display_group=1&product_no=202",
+      "sourceObservation": "동일 국내 본품 공개 전체 고시 위치 확인. 전성분 원문과 처방 검수는 별도 진행."
+    },
+    "lookup:fully:463": {
+      "id": "lookup:fully:463",
+      "name": "풀리 포어 펩타이드 피지 멜팅 크림 투 오일",
+      "brand": "풀리",
+      "category": "cleanser",
+      "volume": "50ml",
+      "market": "KR",
+      "sourceProductId": "463",
+      "sourcePr": 1380,
+      "searchPrHead": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+      "sourceUrl": "https://full-y.co.kr/product/%ED%8F%AC%EC%96%B4-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%ED%94%BC%EC%A7%80-%EB%A9%9C%ED%8C%85-%ED%81%AC%EB%A6%BC-%ED%88%AC-%EC%98%A4%EC%9D%BC-50ml/463/",
+      "observedAt": "2026-12-28T23:46:18.817Z",
+      "status": "search_pr_pending_merge",
+      "officialProductInfoAvailable": true,
+      "additionalDisclosureUrl": "https://www.full-y.co.kr/product/detail.html?cate_no=1&display_group=3&product_no=463",
+      "sourceObservation": "동일 국내 본품 공개 전체 고시 위치 확인. 전성분 원문과 처방 검수는 별도 진행."
     }
   },
   "formulaRecoverySerialHandoff": {
@@ -112239,6 +112273,27 @@
           "scope": "local formula-only serial replay, not production"
         },
         "nextAction": "기존 #1355 최신 CI 재실행 없이 별도 신규 archive-only 검수 결과를 후속 순차 배치에 연결. 이전 archive 및 5건 CNP/NR 검수 보존. #1355 main 병합·정기 게시 완료 후 동일 최신 main 기반 CI/combined replay/5상태 가드. 150ml 토너와 30ml 앰플은 hold."
+      },
+      "latestVerifiedRecoveryReplay20261229": {
+        "checkedAt": "2026-12-28T23:46:18.817Z",
+        "pr": 1355,
+        "head": "d692c05ce31f3d73fc2251492aa7dc4451d60205",
+        "currentMain": "8d5a05790ec5ad9e2de76e25e9f064881f3d431d",
+        "passedCI": 8,
+        "combinedReplay": 52401742550,
+        "sourceRun": 52395707737,
+        "localLatestMainCompatibility": {
+          "before": 527,
+          "after": 532,
+          "outputLoss": 0,
+          "outputChanged": 0,
+          "archiveVersionCount": 319,
+          "archiveLoss": 0,
+          "archiveChanged": 0,
+          "searchChanged": 0
+        },
+        "status": "validated_pending_active_publication_guard",
+        "blockingPublication": 52407503867
       }
     },
     "latestBiodermaSourceObservations": {
