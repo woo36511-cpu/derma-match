@@ -30,7 +30,7 @@ for(const p of getSearchableCleanserEntries()){
   if(e?.formulaVerified||readOfficialFormula(null,p))r.publishedFormulaOrReviewedFlags++;
   if(e?.eligible)r.engineEvidenceEligible++;
 }
-const runtimeReviewedComparisons=products.filter(p=>classifyCleanser(p)&&getProductEvidenceStatus(p).eligible).flatMap(p=>{const comparison=getCleanserReviewedComparison(p,getProductEvidenceStatus(p));return comparison?[{productId:p.id,lookupId:comparison.lookupId,formulaHash:comparison.formulaHash,subCategory:classifyCleanser(p).subCategory,application:comparison.application,stage:comparison.stage,performance:comparison.performance}]:[];});
+const runtimeReviewedComparisons=products.filter(p=>classifyCleanser(p)&&getProductEvidenceStatus(p).eligible).flatMap(p=>{const comparison=getCleanserReviewedComparison(p,getProductEvidenceStatus(p));return comparison?[{productId:p.id,lookupId:comparison.lookupId,formulaHash:comparison.formulaHash,subCategory:classifyCleanser(p).subCategory,application:comparison.application,stage:comparison.stage,conditionalStage:comparison.conditionalStage,performance:comparison.performance}]:[];});
 // Diagnostic only: distinguish missing runtime profiles from existing profiles blocked by the evidence gate.
 const runtimeDirectionCandidates=products.flatMap(p=>{
   const lookupIds=[...new Set([p.id,...(p.legacyLookupIds??[])].filter(id=>typeof id==='string'&&/^(?:lookup:|listed:)/.test(id)))];
@@ -71,5 +71,5 @@ async function collectReviewedBasicCare(){
 }
 (async()=>{
  const reviewedBasicCareCandidates=await collectReviewedBasicCare();
- console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups,runtimeComparisonSubtypeVersion:1,runtimeComparisonStageVersion:1,runtimeReviewedComparisons,runtimeDirectionCandidates,directionApprovalProfiles,reviewedBasicCareCandidates},null,2));
+ console.log(JSON.stringify({schemaVersion:2,reportedAt:new Date().toISOString(),searchIds,excludedBalmCount:excludedBalmEntries.length,excludedBalmEntries,unknownQueue,basis:'search index canonical IDs, formula flags/resolver (not independently verified current hash), engine evidence gate (not actual production availability)',excluded,rows,scenarioGroups,runtimeComparisonSubtypeVersion:1,runtimeComparisonStageVersion:1,runtimeComparisonConditionalStageVersion:1,runtimeReviewedComparisons,runtimeDirectionCandidates,directionApprovalProfiles,reviewedBasicCareCandidates},null,2));
 })().catch(e=>{console.error(e);process.exitCode=1;});

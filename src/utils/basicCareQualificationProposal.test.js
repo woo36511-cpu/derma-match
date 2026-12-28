@@ -153,6 +153,17 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  const gradeAudit={grades,gaps,existingEligible:old.map(x=>x.id),proposed:result.added.map(x=>x.lookupId),comparison:comparisons.map(x=>({id:x.id,slot:x.slot,comparison:x.comparison,evidenceGrades:x.evidenceGrades})),mainApprovalEffect:"none",productionEffect:"none"};
  console.log("FIELD_EVIDENCE_INTEGRATED_AUDIT "+JSON.stringify(gradeAudit));
  result.fieldEvidenceAudit=gradeAudit;
+ // Reuse actual selector runs already performed above: one census per band,
+ // no extra proposal runs, and no change to approved records or rank scores.
+ const policyAudit={formulaCount:Object.keys(formulas).length,registryCount:registry.records.length,
+  approvedOrProposedBands:Object.fromEntries(bands.map(band=>{
+   const existing=byBand[band], next=allAfter.filter(q=>q.formulaFit?.band===band);
+   const slotRanks=rows=>{const counters={};return rows.map(p=>({id:p.id,formulaHash:p.formulaHash,slot:p.slot,rank:counters[p.slot]=(counters[p.slot]??0)+1,confidence:p.publicEvidence?.confidence??null}));};
+   expect(existing.every(p=>next.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
+   return [band,{before:slotRanks(existing),after:slotRanks(next)}];
+  })),dailyReviewResults:result.dailyReviewResults,approvalEffect:"proposal_only",productionEffect:"none"};
+ result.publicMinimumConfidenceAudit=policyAudit;
+ console.log("PUBLIC_MINIMUM_CONFIDENCE_CENSUS "+JSON.stringify({formulaCount:policyAudit.formulaCount,registryCount:policyAudit.registryCount,proposed:result.added.length,bands:Object.fromEntries(bands.map(b=>[b,{before:policyAudit.approvedOrProposedBands[b].before.length,after:policyAudit.approvedOrProposedBands[b].after.length}]))}));
  const output=process.env.BASIC_CARE_PROPOSAL_PATH;
  console.log("BASIC_CARE_APPROVAL_PROPOSAL "+JSON.stringify({added:result.added.map(x=>({id:x.lookupId,name:x.name,formulaHash:x.formulaHash})),blocked:result.blocked.length,needsEvidence:result.needsEvidence.length,existing:old.length}));
  if(output){const resolved=path.resolve(output),relative=path.relative(process.cwd(),resolved);if(!relative.startsWith(".."+path.sep)||path.isAbsolute(relative))throw Error("Output must be outside checkout");fs.writeFileSync(resolved,JSON.stringify(result,null,2)+"\n",{flag:"wx"});}

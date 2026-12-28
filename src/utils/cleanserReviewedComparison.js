@@ -17,6 +17,8 @@ export function getCleanserReviewedComparison(product,evidence,context={},source
   const preference=permitted.includes(context.cleanserUsagePreference)?context.cleanserUsagePreference:null;
   // Unknown is not incompatible. No numerical efficacy or safety contribution.
   const stagePreference=['firstCleanse','secondCleanse','standalone'].includes(context.cleanserStagePreference)?context.cleanserStagePreference:null;
-  return {...profile,preference,preferenceMatch:preference&&profile.application[preference]===true?true:null,
+  const condition=context.cleanserUseCondition;
+  const conditionalKey=stagePreference==='standalone'&&condition==='sunscreenOnly'?'standaloneSunscreenOnly':stagePreference==='secondCleanse'&&condition==='afterMakeupRemoval'?'secondCleanseAfterMakeup':null;
+  return {...profile,conditionalStagePreferenceMatch:conditionalKey&&profile.conditionalStage[conditionalKey]===true?true:null,preference,preferenceMatch:preference&&profile.application[preference]===true?true:null,
     stagePreference,stagePreferenceMatch:stagePreference&&profile.stage[stagePreference]===true?true:null};
 }

@@ -47,7 +47,7 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
  if(sourceType==="same_finished_product_study"){
   const t=claim.study;
   if(!sku||!declaration||!trialFields.has(field)||!t||t.versionVerified!==true||!https(t.versionProofUrl)||!nonempty(t.versionProof)||!nonempty(t.institution)||!Number.isInteger(t.sampleSize)||t.sampleSize<1||!nonempty(t.population)||!nonempty(t.duration)||!nonempty(t.conditions)||!nonempty(t.endpoint)||!nonempty(t.method)||!nonempty(t.limitations)||!Number.isFinite(value?.measurement)||!nonempty(value?.unit))return reject("study_version_or_method_unverified");
-  return ok("S","endpoint_specific_measurement","trial_version_reviewed");
+  return {...ok("S","endpoint_specific_measurement","trial_version_reviewed"),study:{institution:t.institution,sampleSize:t.sampleSize,population:t.population,duration:t.duration,conditions:t.conditions,endpoint:t.endpoint,method:t.method,limitations:t.limitations}};
  }
  if(sourceType==="internal_verified_formula_analysis"){
   if(sourceUrl!==formula.sourceUrl||field!=="hydrationRoleSignal"||value!==true||formula.hydrationSignal!==true)return reject("unsupported_internal_inference");
