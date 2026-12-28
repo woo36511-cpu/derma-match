@@ -345,11 +345,68 @@ test('mixed-volume SVR promotion remains held until the selected domestic SKU is
   assert.equal(result.ready.some(row=>row.id===id),false);
 });
 
+// Publication can quarantine precisely these three historical fixtures.
+// Assert the live exclusion separately, then replay the original contracts in memory.
+const reviewedHolds = new Map([
+  ['listed:d84db7c04be7db1a8e42a267', ['identity_fields_mismatch','5a8ce06b589a2b4655783be44f193ceaadb2b8132b5acccc2ae521bd7b6081ea']],
+  ['listed:2779877fadfe95df22580931', ['identity_fields_mismatch','a8121500205a27baedfac294db3ef953e1b5b1f61c8f8e95a3ac34e24d9d0515']],
+  ['listed:b00adf5ae2a30682015702e6', ['identity_fields_missing_or_unparseable','579cf61ddb52950cf68114847740310f48b9c0c4324eca55ae34a23799b41057']],
+]);
+function withReviewedFixture(id, live, history, approvals) {
+  const [reason, hash] = reviewedHolds.get(id);
+  const row = history.products[id];
+  assert.equal(approvals.some(p=>p.lookupId===id),false);
+  if (Object.hasOwn(live,id)) {
+    if (row) assert.equal(row.currentlyActive,true);
+    return live;
+  }
+  assert.equal(history.purpose,'review_only_not_recommendation');
+  assert.equal(row?.eligibility,'review_only');
+  assert.equal(row.currentlyActive,false);
+  const check = row.latestRecheck;
+  assert.equal(check.reason,'full_formula_or_identity_unconfirmed');
+  assert.equal(check.failureReason,reason);
+  assert.equal(check.previousEvidenceHash,hash);
+  const saved = row.versions[hash].previousVerified;
+  assert.equal(require('node:crypto').createHash('sha256').update(JSON.stringify(saved)).digest('hex'),hash);
+  assert.equal(check.sourceUrl,saved.sourceUrl);
+  assert.ok(Date.parse(check.attemptedAt)>Date.parse(saved.checkedAt));
+  return {...live,[id]:saved};
+}
+
+test('quarantined formulas cannot enter live qualification or lose historical evidence',async()=>{
+  const {evaluateBatch}=await import('./qualification/evaluate.mjs');
+  const live=require('../src/data/verifiedRoutineFormulas.json');
+  const history=require('../src/data/formulaRecheckArchive.json');
+  const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const listings=require('../src/utils/qualificationListings.js')(base,expansion,retail,sources);
+  const results=evaluateBatch({listings,formulas:live,approvals,scopeCheck});
+  for(const id of reviewedHolds.keys()){
+    assert.ok(listings.products.some(p=>p.id===id));
+    const active=Object.hasOwn(live,id);
+    const fixture=withReviewedFixture(id,live,history,approvals);
+    assert.equal(results.some(r=>r.lookupId===id),active);
+    assert.equal(Object.hasOwn(live,id),active);
+    assert.ok(fixture[id]);
+    const missing={...live};
+    delete missing[id];
+    assert.throws(()=>withReviewedFixture(id,missing,{...history,products:{}},approvals));
+    assert.throws(()=>withReviewedFixture(id,missing,history,[{lookupId:id}]));
+    if(!active){
+      const changed=structuredClone(history);
+      const row=changed.products[id];
+      row.versions[row.latestRecheck.previousEvidenceHash].previousVerified.ingredients.pop();
+      assert.throws(()=>withReviewedFixture(id,missing,changed,approvals));
+    }
+  }
+});
+
 test('reviewed VT listed formulas enter qualification under stable listed IDs without recommendation approval',async()=>{
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
-  const formulas=require('../src/data/verifiedRoutineFormulas.json');
   const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const formulas=withReviewedFixture('listed:d84db7c04be7db1a8e42a267',require('../src/data/verifiedRoutineFormulas.json'),
+    require('../src/data/formulaRecheckArchive.json'),approvals);
   const listings=qualificationListings(base,expansion,retail,sources);
   const ids=[
     'listed:d84db7c04be7db1a8e42a267',
@@ -373,8 +430,9 @@ test('reviewed VT listed formulas enter qualification under stable listed IDs wi
 test('current VT and GASH domestic formulas enter qualification without recommendation approval',async()=>{
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
-  const formulas=require('../src/data/verifiedRoutineFormulas.json');
   const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const formulas=withReviewedFixture('listed:2779877fadfe95df22580931',require('../src/data/verifiedRoutineFormulas.json'),
+    require('../src/data/formulaRecheckArchive.json'),approvals);
   const listings=qualificationListings(base,expansion,retail,sources);
   const expected=new Map([
     ['listed:2779877fadfe95df22580931',{volume:'15ml',count:53,first:'정제수',last:'포타슘하이알루로네이트'}],
@@ -465,8 +523,9 @@ test('reviewed MISSHA pore foam and hyalron cream keep their cleanser IDs and re
 test('reviewed MISSHA formulas keep exact domestic IDs without recommendation approval', async () => {
   const {evaluateBatch}=await import('./qualification/evaluate.mjs');
   const qualificationListings=require('../src/utils/qualificationListings.js');
-  const formulas=require('../src/data/verifiedRoutineFormulas.json');
   const approvals=require('../src/data/catalogRecommendationApprovals.json');
+  const formulas=withReviewedFixture('listed:b00adf5ae2a30682015702e6',require('../src/data/verifiedRoutineFormulas.json'),
+    require('../src/data/formulaRecheckArchive.json'),approvals);
   const listings=qualificationListings(base,expansion,retail,sources);
   const results=evaluateBatch({listings,formulas,approvals,scopeCheck});
   const reviewed=[
