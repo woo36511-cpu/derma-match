@@ -13,6 +13,7 @@ function PublicEvidenceDetails({evidence}){
  if(!evidence)return null;
  const targetLabels={dry:"건성",normal:"중성",oily:"지성",combination:"복합성",normal_dry:"중성·건성",normal_combination:"중성·복합성",combination_oily:"복합성·지성"};
  return <div className="text-xs space-y-1">
+  {evidence.confidence&&<p>추가 근거 · {evidence.confidence.texture==="reviewed_description"?"제형 설명 확인":"제형 미확인"} · {evidence.confidence.skinTarget==="reviewed_description"?"대상 피부 설명 확인":"대상 피부 미확인"} · 개인 적합성 실측 아님</p>}
   {evidence.texture&&<p><a className="underline" href={evidence.texture.sourceUrl} target="_blank" rel="noreferrer">{evidence.texture.tier==="B"?"검수된 판매처 제형 설명":"제조사 제형 설명"}</a> · 실측 아님</p>}
   {evidence.skinTarget&&<p><a className="underline" href={evidence.skinTarget.sourceUrl} target="_blank" rel="noreferrer">공개 대상 피부: {targetLabels[evidence.skinTarget.value]}</a> · 개인 적합성 보장 아님</p>}
   {evidence.studies?.map((x,i)=><details key={i}><summary>완제품 공개 시험: {x.study.endpoint} · {x.value.measurement} {x.value.unit}</summary><p>{x.study.institution} · {x.study.sampleSize}명 · {x.study.population} · {x.study.duration}</p><p>방법: {x.study.method} · 조건: {x.study.conditions}</p><p>한계: {x.study.limitations} · <a className="underline" href={x.sourceUrl} target="_blank" rel="noreferrer">출처</a> · 다른 시험과 직접 순위 비교하지 않음</p></details>)}
@@ -54,7 +55,7 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
  const slots=basicCareSlots.filter(slot=>visible.some(x=>(x.slot??"cream")===slot));
  return <section className="max-w-3xl mx-auto space-y-3 rounded-2xl border p-4" aria-label="추가 기본관리 추천">
   <h3 className="font-semibold">추가 기본관리 추천</h3>
-  <p className="text-sm">안전 조건을 충족하고 확인된 공개 정보와 현행 전성분에 기반한 제한적 성인 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 사용감과 개인 내약성은 보장하지 않아요.</p>
+  <p className="text-sm">안전 조건을 충족하고 확인된 공개 정보와 현행 전성분에 기반한 제한적 성인 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 추가 정보 부족만으로 일반 기본관리 후보에서 제외하지 않으며, 실제 사용 제한은 지켜요. 사용감과 개인 내약성은 보장하지 않아요.</p>
   <label className="flex gap-2 items-start text-sm"><input type="checkbox" checked={confirmed}
    onChange={e=>{setOptions([]);setConfirmed(e.target.checked);}} />
    <span>성인이고 현재 치료가 필요한 피부 문제, 민감함, 자극·손상, 알려진 알레르기 또는 과거 제품 이상반응이 없습니다. 하나라도 해당하거나 확실하지 않으면 선택하지 않겠습니다.</span>

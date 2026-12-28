@@ -140,8 +140,8 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    // a formula verification predating the approval's recorded verification.
    if(!expected||parseReviewDate(expected.checkedAt)<parseReviewDate(r.checkedAt)||
     JSON.stringify({...expected,checkedAt:r.checkedAt})!==JSON.stringify(withoutRestoration))continue;
-   const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
-   if(target&&!target.bands.includes(reviewEvidence.band(inputs.context.level)))continue;
+   const {target,hold}=daily.dailyTarget({id,formula:f,hash,evidence:e,now});
+   if(hold||(target&&!target.bands.includes(reviewEvidence.band(inputs.context.level))))continue;
   }else if(isPractical){
    const derived=practical.derive({id,formula:f,hash,evidence:e,resolved:resolvedFacts,functionalReviewRecord:functionalRecords[id],now});
    if(!derived||JSON.stringify(derived)!==JSON.stringify(r.practicalReview))continue;
