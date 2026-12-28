@@ -13,10 +13,10 @@ export const FORMULA_COMBINATION_RESEARCH = [
  {id:"barrier_lipid_mixture",goal:"barrier",ingredients:["ceramide","cholesterol","free_fatty_acid"],scope:"same_formula",grade:"human_model_and_preclinical",
   sources:[pubmed(12482041),pubmed(8618046)],finding:"세라마이드와 콜레스테롤·유리지방산을 함께 배합한 장벽 연구가 있어요.",
   limitation:"손상 피부 모델과 특정 배합 비율에 대한 근거예요. 성분명만으로 최적 비율이나 장벽 회복을 확정하지 않아요.",rolePreference:false},
- {id:"niacinamide_txa",goal:"tone",ingredients:["niacinamide","tranexamic_acid"],scope:"same_formula",grade:"human_vehicle_controlled",
+ {id:"niacinamide_txa",goal:"tone",ingredients:["niacinamide","tranexamic_acid"],testedPercent:{niacinamide:2,tranexamic_acid:2},scope:"same_formula",grade:"human_vehicle_controlled",
   sources:[pubmed(24033822)],finding:"나이아신아마이드와 트라넥사믹애씨드 복합 보습제의 피부톤 연구가 있어요.",
   limitation:"42명 성인 여성·8주·2%+2% 특정 처방과 자외선 차단 병행. 이 제품의 효과나 단일 성분 대비 시너지는 미확인.",rolePreference:false},
- {id:"niacinamide_nag",goal:"tone",ingredients:["niacinamide","n_acetyl_glucosamine"],scope:"same_formula",grade:"human_vehicle_controlled",
+ {id:"niacinamide_nag",goal:"tone",ingredients:["niacinamide","n_acetyl_glucosamine"],testedPercent:{niacinamide:4,n_acetyl_glucosamine:2},scope:"same_formula",grade:"human_vehicle_controlled",
   sources:[pubmed(19845667),pubmed(17348991)],finding:"나이아신아마이드와 N-아세틸글루코사민 복합 처방의 피부톤 연구가 있어요.",
   limitation:"4%+2% 연구 처방의 결과예요. 별개 제품을 겹쳐 바르거나 동일 농도·효과라고 가정하지 않아요.",rolePreference:false},
  {id:"c_e_ferulic",goal:"antioxidant",ingredients:["ascorbic_acid","tocopherol","ferulic_acid"],scope:"same_formula",grade:"small_human_uv_challenge",
@@ -72,7 +72,24 @@ export function getFormulaCombinationResearch(product) {
     !Array.isArray(product.fullIngredients)||!["toner","serum","cream","sunscreen"].includes(product.category??product.slot))return [];
  const names=product.fullIngredients.map(normalize);
  return FORMULA_COMBINATION_RESEARCH.filter(rule=>rule.ingredients.every(key=>names.some(name=>patterns[key].test(name))))
-   .map(rule=>({...rule,match:"declared_same_formula_only",concentrationMatch:"unconfirmed",productEffect:"unconfirmed",eligibilityEffect:"none"}));
+   .map(rule=>({...rule,match:"declared_same_formula_only",concentrationMatch:matchesVerifiedPercent(product,rule)?"same_disclosed_percent_only":"unconfirmed",productEffect:"unconfirmed",eligibilityEffect:"none"}));
+}
+
+function matchesVerifiedPercent(product,rule){
+ if(!rule.testedPercent||!Array.isArray(product.activeIngredients))return false;
+ return Object.entries(rule.testedPercent).every(([key,percent])=>{
+  const matches=product.activeIngredients.filter(x=>patterns[key].test(normalize(x?.name)));
+  return matches.length===1&&matches[0].concentrationVerified===true&&
+    matches[0].unit==="%"&&matches[0].concentration===percent&&/^official_/u.test(matches[0].sourceType??"");
+ });
+}
+// Exact tied eligible tone candidates only; similar disclosed percentages
+// are not proof that the full formulation, stability or effects match.
+export function getToneCombinationRolePreference(product,context={}){
+ if(context.goal!=="tone"||context.comfort!=="comfortable"||context.special!=="none"||
+    context.isSensitive!==false||context.experience==="reacted"||context.highIntensity||
+    context.pricePreference==="important")return 0;
+ return getFormulaCombinationResearch(product).some(x=>x.goal==="tone"&&x.concentrationMatch==="same_disclosed_percent_only")?1:0;
 }
 
 // Only use a qualitative complementary-role clue at an otherwise exact fit
