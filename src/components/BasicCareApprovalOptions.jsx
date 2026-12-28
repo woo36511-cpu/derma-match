@@ -1,3 +1,4 @@
+import { IngredientCombinationResearchDetails } from "./IngredientCombinationResearchDetails";
 import { getRoutineCombinationRisk } from "../utils/routineCombination";
 import React, { useState, useEffect } from "react";
 import { compareBasicCareRecommendations } from "../utils/compareMoisturizerRecommendations";
@@ -80,6 +81,7 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
      <p className="text-sm">{p.manufacturerPurpose} · {p.dailyReview?"현행 전성분 확인":"전성분 및 공식 사용법 확인"}</p>
      <FormulaFitDetails fit={p.formulaFit}/>
      <PublicEvidenceDetails evidence={p.publicEvidence}/>
+     <IngredientCombinationResearchDetails product={p} context={context} reviewedFormula/>
      {p.sunProtection&&<p className="text-sm">공식 표시 SPF{p.sunProtection.spf} PA{p.sunProtection.pa}</p>}
      {p.comparison==="description_matches_preference"&&slot!=="cleanser"&&<p className="text-sm font-medium">가벼운 제형 선호와 검수된 공개 설명이 일치해요.</p>}
      {p.directions?<p className="text-sm">{p.directions}</p>:<p className="text-xs">제품별 상세 사용법 미확인 · 제품 표시를 확인하세요.</p>}
