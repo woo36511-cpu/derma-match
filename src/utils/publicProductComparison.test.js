@@ -99,3 +99,13 @@ test("real approved Avene formula: reviewed optional texture changes preference 
  expect(JSON.stringify({registry,actualFormulas,actualEvidence})).toBe(before);
  console.log("PUBLIC_EVIDENCE_REAL_RUNTIME "+JSON.stringify({id,summary,approvalEffect:"none",productionEffect:"none"}));
 });
+
+test("confidence is field-specific; missing or conflicting descriptions are not measured fit",()=>{
+ const fit={evidenceType:"ingredient_inference",skinPattern:"dry"};
+ const empty=readPublicComparison(summarizeFields([]),fit,"cream");
+ expect(empty.confidence).toEqual({formulaFit:"ingredient_inference",texture:"unconfirmed",skinTarget:"unconfirmed",finishedProductEndpoints:[],externalObservationFields:[],measuredPersonalFit:false});
+ const withTexture=readPublicComparison(summarizeFields([assess()]),fit,"cream");
+ expect(withTexture.confidence).toEqual({...empty.confidence,texture:"reviewed_description"});
+ expect(readPublicComparison(summarizeFields([assess(),assess({value:"rich"})]),fit,"cream").confidence).toEqual(empty.confidence);
+ expect(comparePublicTarget({publicEvidence:empty},{publicEvidence:withTexture})).toBe(0);
+});
