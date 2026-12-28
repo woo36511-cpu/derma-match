@@ -1,3 +1,4 @@
+import { getRoutineCombinationRisk } from "../utils/routineCombination";
 import React, { useState, useEffect } from "react";
 import { compareBasicCareRecommendations } from "../utils/compareMoisturizerRecommendations";
 import { canOfferBasicCare, selectReviewedBasicCare, hasReviewedBasicCareRecords, availableBasicCareSlots } from "../utils/basicCareApprovedOptions";
@@ -51,11 +52,12 @@ export function BasicCareApprovalOptions({safety,context,routineReview,retained,
   return()=>{active=false;};
  },[eligible,confirmed,safety,context,routineReview,retained,slotReviews]);
  if(!eligible)return null;
- const visible=confirmed?options.filter(x=>canOfferBasicCare(inputs,x.slot??"cream")&&!routineReview.personalProductFeedback?.avoided?.has(x.id)&&!context.ownedProductIds?.has(x.id)):[];
+ const currentProposals={...routine?.products,...Object.fromEntries(Object.entries(slotReviews??{}).filter(([,row])=>row.alternative).map(([slot,row])=>[slot,row.alternative]))};
+ const visible=confirmed?options.filter(x=>canOfferBasicCare(inputs,x.slot??"cream")&&!routineReview.personalProductFeedback?.avoided?.has(x.id)&&!context.ownedProductIds?.has(x.id)&&!getRoutineCombinationRisk({...x,evidence:{domesticFormulaVerified:true,fullIngredientsVerified:true}},Object.entries(currentProposals).filter(([slot])=>slot!==(x.slot??"cream")).map(([,p])=>p),context)):[];
  const slots=basicCareSlots.filter(slot=>visible.some(x=>(x.slot??"cream")===slot));
  return <section className="max-w-3xl mx-auto space-y-3 rounded-2xl border p-4" aria-label="추가 기본관리 추천">
   <h3 className="font-semibold">추가 기본관리 추천</h3>
-  <p className="text-sm">안전 조건을 충족하고 확인된 공개 정보와 현행 전성분에 기반한 제한적 성인 기본관리 후보입니다. 기존 추천은 유지하며 확인된 항목만 비교해요. 추가 정보 부족만으로 일반 기본관리 후보에서 제외하지 않으며, 실제 사용 제한은 지켜요. 사용감과 개인 내약성은 보장하지 않아요.</p>
+  <p className="text-sm">안전 조건을 충족하고 확인된 공개 정보와 현행 전성분에 기반한 제한적 성인 기본관리 후보입니다. 기존 추천과 함께 쓸 때의 성분 중복을 확인하고 같은 단계에서 한 가지 대체 후보로만 비교해요. 여러 단계의 비교 후보를 한꺼번에 시작하지 않아요. 추가 정보 부족만으로 일반 기본관리 후보에서 제외하지 않으며, 실제 사용 제한은 지켜요. 사용감과 개인 내약성은 보장하지 않아요.</p>
   <label className="flex gap-2 items-start text-sm"><input type="checkbox" checked={confirmed}
    onChange={e=>{setOptions([]);setConfirmed(e.target.checked);}} />
    <span>성인이고 현재 치료가 필요한 피부 문제, 민감함, 자극·손상, 알려진 알레르기 또는 과거 제품 이상반응이 없습니다. 하나라도 해당하거나 확실하지 않으면 선택하지 않겠습니다.</span>
