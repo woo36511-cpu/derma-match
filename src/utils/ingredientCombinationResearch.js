@@ -1,12 +1,15 @@
 import { getIngredientFamilies, hasIntensiveActives } from "./ingredientCompatibility";
 // Research scope is essential: a tested co-formulation is not an arbitrary
 // layered routine. No entry establishes individual efficacy or eligibility.
-export const COMBINATION_RESEARCH_VERSION = "combination-research-v3";
+export const COMBINATION_RESEARCH_VERSION = "combination-research-v4";
 const pubmed = id => "https://pubmed.ncbi.nlm.nih.gov/" + id + "/";
 const AAD = "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home";
 const FDA = "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids";
 
 export const FORMULA_COMBINATION_RESEARCH = [
+ {id:"panthenol_niacinamide_ceramide_np",goal:"barrier",ingredients:["panthenol","niacinamide","ceramide_np"],scope:"same_formula",grade:"small_human_untreated_control",
+  sources:[pubmed(27425824)],finding:"판테놀·나이아신아마이드·세라마이드 NP를 포함한 다성분 보습제의 장벽 및 수분 연구가 있어요.",
+  limitation:"건강한 성인 23명 전완 SDS 손상 모델·3주·무처치 대조. 1명이 홍반·가려움·구진으로 중단했어요. 개별 성분 기여, 얼굴 효과 및 다른 보습제 대비 우월성은 미확인.",rolePreference:false},
  {id:"glycerol_petrolatum",goal:"hydration",ingredients:["glycerol","petrolatum"],scope:"same_formula",grade:"human_component_comparison",
   sources:[pubmed(31532576)],finding:"건성 피부의 수분 공급과 수분 손실 억제 역할을 보완하는 배합 연구가 있어요.",
   limitation:"51명 전완·12시간 교차 연구. 이 제품의 농도, 얼굴에서의 효과 및 사용감은 검증되지 않았어요.",rolePreference:true},
@@ -109,6 +112,7 @@ export const LAYER_RISK_RESEARCH = [
 
 const normalize = x => String(x??"").normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,"").toLowerCase();
 const patterns={
+ ceramide_np:/^(?:세라마이드엔피|세라마이드3|세라마이드 3|ceramide\s+(?:np|3))$/iu,
  tocopheryl_acetate:/^(토코페릴아세테이트|tocopheryl acetate|tocopherol acetate)$/iu,
  palmitoylethanolamide:/^(팔미토일에탄올아마이드|팔미토일에탄올아미드|palmitoylethanolamide|palmidrol)$/iu,
  magnesium_ascorbyl_phosphate:/^(마그네슘아스코빌포스페이트|magnesium ascorbyl phosphate)$/iu,

@@ -140,3 +140,14 @@ test("active-focused research distinguishes exact vitamin E and vitamin C forms 
  expect(getToneCombinationRolePreference(p,{goal:"tone",comfort:"comfortable",special:"none",isSensitive:false})).toBe(0);
  expect(getLayerRiskResearch(["acid"],["benzoyl"]).id).toBe("exfoliant_benzoyl");
 });
+
+
+test("panthenol niacinamide and exact ceramide NP study never implies efficacy or rank gain",()=>{
+ const id="panthenol_niacinamide_ceramide_np";
+ for(const alias of ["세라마이드엔피","세라마이드3","Ceramide NP","Ceramide 3"]){
+  expect(getFormulaCombinationResearch(product("판테놀","나이아신아마이드",alias)).find(x=>x.id===id)).toMatchObject({rolePreference:false,productEffect:"unconfirmed",eligibilityEffect:"none",concentrationMatch:"unconfirmed"});
+ }
+ expect(getFormulaCombinationResearch(product("판테놀","나이아신아마이드","세라마이드에이피")).some(x=>x.id===id)).toBe(false);
+ expect(getFormulaCombinationResearch(product("판테놀","나이아신아마이드","세라마이드")).some(x=>x.id===id)).toBe(false);
+ expect(getCombinationRolePreference(product("판테놀","나이아신아마이드","세라마이드엔피"),dry,3)).toBe(0);
+});
