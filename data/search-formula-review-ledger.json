@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T17:50:43.755Z",
+  "updatedAt": "2026-12-28T18:44:33.416Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -42889,7 +42889,108 @@
       "publication": "merged_main_awaiting_production_handoff",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
-      "publicationMergeCommit": "8844464b04102d3ff0bb25db2e060e7517606444"
+      "publicationMergeCommit": "8844464b04102d3ff0bb25db2e060e7517606444",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T18:43:39.664Z",
+        "catalogCommit": "236da92cf2bd0c47e11411c63013aa89ff5a957d",
+        "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+        "manufacturer": "코스맥스㈜",
+        "responsibleSeller": "휴젤㈜",
+        "market": "KR",
+        "sourceProductId": "1785",
+        "volume": "80ml",
+        "identity": "SKU1785 국내 80ml 본품 제품정보 고시. 20ml 증정품은 별도 제품으로 검수/활성화하지 않음. 공식 상세 고시 제품명·용량·제조·책임판매자·49개 전성분 순서 확인.",
+        "ingredientsCount": 49,
+        "ingredientHash": "30f34adfba8a176feaf8e46abc5021c22404744acf5cbd2d2df926c3ff321734",
+        "formulaHash": "dd5933acf1667c72f652faca3fd198e0618aea57a244fb7b436d29eb61fb05e6",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-16T13:41:17.075Z",
+        "previousEvidenceHash": "2b966546a0ae743a7cf0142fbcd654415d9bdec5c4a42c6c53bf8e442939c56b",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_conflicting",
+          "retryAction": "reverify_current_label",
+          "declarationState": "absent",
+          "unresolvedSince": "2026-12-28T12:46:21.973Z",
+          "name": "웰라쥬 리얼 시카 카밍 95 크림 80ml",
+          "volume": "80ml",
+          "officialUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+          "attemptedAt": "2026-12-28T12:46:21.973Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "30f34adfba8a176feaf8e46abc5021c22404744acf5cbd2d2df926c3ff321734",
+          "formulaChanged": false
+        },
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 545,
+          "after": 547,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "archiveVersionsModified": 0,
+          "scope": "latest actual formula report against committed catalog; not combined discovery or production"
+        },
+        "nextAction": "추천 담당에게 동일 국내 처방 검수 근거 즉시 인계; #1353 이후 20개 고유 후보 직렬 통합. 실제 결합 replay/전체 CI/5상태 가드 후 병합 및 정기 배포 인계."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:3e939419099ca5435bc38420",
+        "formulaHash": "dd5933acf1667c72f652faca3fd198e0618aea57a244fb7b436d29eb61fb05e6",
+        "ingredientHash": "30f34adfba8a176feaf8e46abc5021c22404744acf5cbd2d2df926c3ff321734",
+        "checkedAt": "2026-12-28T18:43:39.664Z",
+        "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "병풀잎추출물",
+            "raw": "병풀잎추출물(350 ppb)",
+            "value": 350,
+            "unit": "ppb",
+            "basis": "declared_extract_not_pure_active",
+            "ingredientPosition": 14
+          },
+          {
+            "ingredient": "마데카소사이드",
+            "raw": "마데카소사이드(9,100 ppb)",
+            "value": 9100,
+            "unit": "ppb",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 44
+          },
+          {
+            "ingredient": "아시아티코사이드",
+            "raw": "아시아티코사이드(950 ppb)",
+            "value": 950,
+            "unit": "ppb",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 46
+          },
+          {
+            "ingredient": "마데카식애씨드",
+            "raw": "마데카식애씨드(400 ppb)",
+            "value": 400,
+            "unit": "ppb",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 47
+          },
+          {
+            "ingredient": "아시아틱애씨드",
+            "raw": "아시아틱애씨드(300 ppb)",
+            "value": 300,
+            "unit": "ppb",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 48
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [
+          "주름개선"
+        ],
+        "roleInference": null,
+        "recommendationHandoff": "정확한 동일 국내 제품 및 순서 검수 완료. 추천 평가에 즉시 인계; 선택적 pH/함량/시험/제형 정보의 미확인은 차단하지 않음. 함량 표시는 실측 효능/자극/순수 성분 농도로 간주하지 않음. 게시·추천 승인은 별도."
+      }
     },
     {
       "id": "listed:ab4bc0f91242bec46f70e630",
@@ -43034,7 +43135,130 @@
       "publication": "merged_main_awaiting_production_handoff",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
-      "publicationMergeCommit": "8844464b04102d3ff0bb25db2e060e7517606444"
+      "publicationMergeCommit": "8844464b04102d3ff0bb25db2e060e7517606444",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T18:43:39.664Z",
+        "catalogCommit": "236da92cf2bd0c47e11411c63013aa89ff5a957d",
+        "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-300ml-%ED%99%94%EC%9E%A5%EC%86%9C-60%EB%A7%A4-%ED%8F%AC%ED%95%A8/1789/",
+        "manufacturer": "㈜정코스",
+        "responsibleSeller": "휴젤㈜",
+        "market": "KR",
+        "sourceProductId": "1789",
+        "volume": "300ml",
+        "identity": "SKU1789 국내 300ml 본품 제품정보 고시. 화장솜 60매 구성은 처방과 무관. 공식 상세 고시 제품명·용량·제조·책임판매자·34개 전성분 순서 확인.",
+        "ingredientsCount": 34,
+        "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
+        "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-16T13:41:17.075Z",
+        "previousEvidenceHash": "9bf4a3eaa47c5a1ec7db3a2aaa773d3f639139464399cd75d747e2f530c38c1c",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_conflicting",
+          "retryAction": "reverify_current_label",
+          "declarationState": "absent",
+          "unresolvedSince": "2026-12-28T12:46:21.973Z",
+          "name": "웰라쥬 리얼 히알루로닉 100 토너 300ml",
+          "volume": "300ml",
+          "officialUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-300ml-%ED%99%94%EC%9E%A5%EC%86%9C-60%EB%A7%A4-%ED%8F%AC%ED%95%A8/1789/",
+          "attemptedAt": "2026-12-28T12:46:21.973Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
+          "formulaChanged": false
+        },
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 545,
+          "after": 547,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "archiveVersionsModified": 0,
+          "scope": "latest actual formula report against committed catalog; not combined discovery or production"
+        },
+        "nextAction": "추천 담당에게 동일 국내 처방 검수 근거 즉시 인계; #1353 이후 20개 고유 후보 직렬 통합. 실제 결합 replay/전체 CI/5상태 가드 후 병합 및 정기 배포 인계."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:ca5b02576eb692158cf96d56",
+        "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
+        "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
+        "checkedAt": "2026-12-28T18:43:39.664Z",
+        "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-300ml-%ED%99%94%EC%9E%A5%EC%86%9C-60%EB%A7%A4-%ED%8F%AC%ED%95%A8/1789/",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "하이드롤라이즈드하이알루로닉애씨드",
+            "raw": "하이드롤라이즈드하이알루로닉애씨드(932601.50052ppm)",
+            "value": 932601.50052,
+            "unit": "ppm",
+            "basis": "declared_label_basis_unclear_not_pure_active",
+            "ingredientPosition": 1
+          },
+          {
+            "ingredient": "소듐하이알루로네이트",
+            "raw": "소듐하이알루로네이트(1.0052ppm)",
+            "value": 1.0052,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 5
+          },
+          {
+            "ingredient": "하이알루로닉애씨드",
+            "raw": "하이알루로닉애씨드(1.00001ppm)",
+            "value": 1.00001,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 18
+          },
+          {
+            "ingredient": "하이드롤라이즈드글라이코사미노글리칸",
+            "raw": "하이드롤라이즈드글라이코사미노글리칸(0.0056ppm)",
+            "value": 0.0056,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 19
+          },
+          {
+            "ingredient": "하이드롤라이즈드소듐하이알루로네이트",
+            "raw": "하이드롤라이즈드소듐하이알루로네이트(1.5ppm)",
+            "value": 1.5,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 20
+          },
+          {
+            "ingredient": "하이드록시프로필트라이모늄하이알루로네이트",
+            "raw": "하이드록시프로필트라이모늄하이알루로네이트(0.80012ppm)",
+            "value": 0.80012,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 21
+          },
+          {
+            "ingredient": "소듐아세틸레이티드하이알루로네이트",
+            "raw": "소듐아세틸레이티드하이알루로네이트(0.400002ppm)",
+            "value": 0.400002,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 25
+          },
+          {
+            "ingredient": "소듐하이알루로네이트크로스폴리머",
+            "raw": "소듐하이알루로네이트크로스폴리머(0.801ppm)",
+            "value": 0.801,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 27
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [],
+        "roleInference": null,
+        "recommendationHandoff": "정확한 동일 국내 제품 및 순서 검수 완료. 추천 평가에 즉시 인계; 선택적 pH/함량/시험/제형 정보의 미확인은 차단하지 않음. 함량 표시는 실측 효능/자극/순수 성분 농도로 간주하지 않음. 게시·추천 승인은 별도."
+      }
     },
     {
       "id": "listed:bef1898647708e41b510ec27",
@@ -110069,6 +110293,93 @@
         },
         "scope": "formula only; no main write, no deployment, no recommendation approval",
         "nextAction": "#1353 latest full CI and actual combined replay first; then existing 16 + these 2 CNP (18 unique IDs, #1355 overlap) serialize with SHA-pinned original history and #1354 independent assertions; re-check latest main and all five publication status values. Do not duplicate #1355 or merge its outdated failed head."
+      },
+      "latestSerialReview20261229_0342": {
+        "checkedAt": "2026-12-28T18:44:33.416Z",
+        "mainObserved": "236da92cf2bd0c47e11411c63013aa89ff5a957d",
+        "pr1353Head": "677063d19bdfb42cf80563bb2fb686e150bc084c",
+        "previousHead": "7fd45eea1b9f046934d8d71f6638c517b17e2592",
+        "pr1353LatestChecks": {
+          "success": 6,
+          "pending": [
+            52360508273,
+            52360508415
+          ],
+          "previousHeadAllEightSuccessful": true
+        },
+        "sourceFormulaRun": 52343861484,
+        "formulaArtifact": 18071676064,
+        "discoveryArtifact": 18071281328,
+        "formulaOnlyReplay": {
+          "before": 545,
+          "after": 547,
+          "added": [
+            "listed:3e939419099ca5435bc38420",
+            "listed:ca5b02576eb692158cf96d56"
+          ],
+          "lost": 0,
+          "changed": 0,
+          "archiveVersionsLost": 0,
+          "archiveVersionsModified": 0,
+          "scope": "latest successful actual formula report. Current combined discovery replay pending; not production."
+        },
+        "currentRechecks": [
+          {
+            "id": "listed:3e939419099ca5435bc38420",
+            "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+            "checkedAt": "2026-12-28T18:43:39.664Z",
+            "ingredientCount": 49,
+            "ingredientHash": "30f34adfba8a176feaf8e46abc5021c22404744acf5cbd2d2df926c3ff321734",
+            "formulaHash": "dd5933acf1667c72f652faca3fd198e0618aea57a244fb7b436d29eb61fb05e6",
+            "concentrationCount": 5
+          },
+          {
+            "id": "listed:ca5b02576eb692158cf96d56",
+            "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-300ml-%ED%99%94%EC%9E%A5%EC%86%9C-60%EB%A7%A4-%ED%8F%AC%ED%95%A8/1789/",
+            "checkedAt": "2026-12-28T18:43:39.664Z",
+            "ingredientCount": 34,
+            "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
+            "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
+            "concentrationCount": 8
+          }
+        ],
+        "holds": [
+          {
+            "id": "listed:8ce896215126c9495f2751ee",
+            "reason": "registered official SKU46 not accessible; matching domestic full declaration not verified; keep hold"
+          },
+          {
+            "id": "listed:9de348ba55c90ee466d93f41",
+            "reason": "registered official SKU44 not accessible; matching domestic full declaration not verified; keep hold"
+          }
+        ],
+        "priorQueueBasis": {
+          "originalActive": 104,
+          "archiveOnly": 160,
+          "update": "Two additional original active products confirmed; prior two CNP and new two Wellage pending current combined replay; maintain separate archive-only queue."
+        },
+        "serialCandidateUniqueIds": 20,
+        "recommendationHandoff": [
+          {
+            "id": "listed:3e939419099ca5435bc38420",
+            "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+            "checkedAt": "2026-12-28T18:43:39.664Z",
+            "ingredientCount": 49,
+            "ingredientHash": "30f34adfba8a176feaf8e46abc5021c22404744acf5cbd2d2df926c3ff321734",
+            "formulaHash": "dd5933acf1667c72f652faca3fd198e0618aea57a244fb7b436d29eb61fb05e6",
+            "concentrationCount": 5
+          },
+          {
+            "id": "listed:ca5b02576eb692158cf96d56",
+            "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-300ml-%ED%99%94%EC%9E%A5%EC%86%9C-60%EB%A7%A4-%ED%8F%AC%ED%95%A8/1789/",
+            "checkedAt": "2026-12-28T18:43:39.664Z",
+            "ingredientCount": 34,
+            "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
+            "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
+            "concentrationCount": 8
+          }
+        ],
+        "nextAction": "After #1353 latest all CI/replay/merge gate, serialize new candidates, avoiding duplicate #1355; #1354 assertions preserved. Re-evaluate current combined artifact; no deployment request."
       }
     },
     "latestBiodermaSourceObservations": {
