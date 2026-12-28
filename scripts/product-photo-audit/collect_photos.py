@@ -1111,7 +1111,7 @@ def run_locked(args):
     # Only emit diagnostics; never write the proposed photo map or grant approvals.
     from stage_thumbnail_batch import stage
     approvals=read(repo/'scripts/product-photo-audit/approved-thumbnail-evidence.json',{})
-    _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled)
+    _,_,publication=stage(effective_rows,photos,{},state,{'records':ledger},approvals,policy,bundled,research=search_research)
     recovery_ids={r['id'] for r in publication['reviewQueue'] if r['lane'] in ('permitted_source_alternative','alternate_photo')}
     # For terminal holds, research another exact source rather than reopening a denied route.
     for p in effective_rows:

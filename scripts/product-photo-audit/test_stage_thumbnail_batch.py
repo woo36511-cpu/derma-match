@@ -17,6 +17,34 @@ class StageTests(unittest.TestCase):
         self.assertEqual(s['p']['sourcePage'],self.c['page'])
         self.assertEqual(p['old'],'https://old.example/a.jpg')
         self.assertFalse(r['publicationPerformed'])
+    def test_reviewed_search_source_survives_pinned_publication_handoff(self):
+        page='https://independent.example/product/1'
+        image='https://independent.example/p.jpg'
+        c={**self.c,'page':page,'image':image}
+        a={**self.a,'sourcePage':page,'image':image}
+        policy={'B':{'page_hosts':['example.com'],'rightsStatus':'prior_permission_needed_for_this_source'}}
+        e={'identity':checkpoint_identity(self.p),'page':page,'image_urls':[image],
+           'sourceType':'retailer','accessAllowed':True,'publicationAllowed':False,
+           'accessEvidence':'https://independent.example/terms','identityEvidence':page,
+           'checkedAt':'2026-12-28'}
+        rec={'id':'p','status':'collection_source_reviewed','page':page,'image':image,
+             'directImageReviewed':True,'productIdentityMatched':True,'productIdentifiable':True,
+             'publicationAllowed':False,'reviewedCollectionSource':e}
+        def staged(approval,records,base=policy):
+            return stage([self.p],{},{},{'p':c},{},approval,base,{},research={'records':records})
+        self.assertNotIn('p',staged({'p':a},[])[0])
+        photos,sources,report=staged({'p':a},[rec])
+        self.assertEqual(photos['p'],image)
+        self.assertEqual(sources['p']['reuseBasis'],'license')
+        self.assertEqual(report['sourceRightsDisposition']['p'],'independent_source_permitted')
+        self.assertFalse(report['publicationPerformed'])
+        self.assertNotIn('p',staged({},[rec])[0])
+        self.assertNotIn('p',staged({'p':a},[{**rec,'restriction':'explicit restriction'}])[0])
+        self.assertNotIn('p',staged({'p':a},[{**rec,'reviewedCollectionSource':{**e,'accessAllowed':False}}])[0])
+        self.assertNotIn('p',staged({'p':a},[{**rec,'image':'https://independent.example/other.jpg'}])[0])
+        restricted_policy={**policy,'__retailer_products__':{'p':{**e,'reuseProhibited':True}}}
+        self.assertNotIn('p',staged({'p':a},[rec],restricted_policy)[0])
+
     def test_wrong_source_and_browser_still_block(self):
         for a in ({**self.a,'sourcePage':'https://example.com/product/2'},{**self.a,'productionBrowserVerified':False}):
             self.assertNotIn('p',self.run_stage({'p':a})[0])

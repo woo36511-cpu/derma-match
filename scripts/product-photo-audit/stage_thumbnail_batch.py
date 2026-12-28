@@ -2,14 +2,33 @@
 import argparse
 from collections import Counter
 from pathlib import Path
-from collect_photos import read,atomic,checkpoint_identity,allowed,host,page_key
+from collect_photos import read,atomic,checkpoint_identity,allowed,host,page_key,reuse_reviewed_search_sources
 from prepare_publication import identifiable, review_status_ok, prepare, independently_permitted_source, restricted, scoped_restricted_assets, source_rights_disposition, SOURCE_BLOCKS
 from audit_existing_photos import repair_needed
 
-def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled):
+def stage(rows,photos,sources,candidates,ledger,approvals,policy,bundled,research=None):
     candidates=dict(candidates)
     by_id={str(p['id']):p for p in rows}
     known_assets=scoped_restricted_assets(rows,candidates,approvals,policy,ledger)
+    # Reconstruct transient collector source registrations from the pinned
+    # evidence snapshot. Require a matching collected candidate and approval,
+    # retain existing restrictions; intake alone never grants publication.
+    if research:
+        reviewed, ids = reuse_reviewed_search_sources(rows,policy,research,allow_existing=True)
+        original = policy.get('__retailer_products__') or {}
+        accepted = {}
+        for k in ids:
+            entry=reviewed['__retailer_products__'][k]
+            c=candidates.get(k,{})
+            a=approvals.get(k,{})
+            if (c.get('status')!='review_required' or c.get('page')!=entry['page']
+                or c.get('image') not in entry['image_urls'] or a.get('sourcePage')!=entry['page']
+                or a.get('image')!=c.get('image') or not review_status_ok(a)
+                or restricted(original.get(k,{}))):
+                continue
+            accepted[k]=entry
+        if accepted:
+            policy={**policy,'__retailer_products__':{**original,**accepted}}
     # Reuse earlier verified photo bytes only if identity remains exactly the same.
     # This never manufactures a visual, browser or reuse approval.
     for k,v in ledger.get('records',{}).items():
@@ -146,10 +165,11 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     for k in ('effective','photos','sources','candidates','ledger','approvals','policy','bundled','out'):
         parser.add_argument('--'+k,required=True)
+    parser.add_argument('--research')
     args=parser.parse_args()
     out=Path(args.out).resolve()
     repo=Path(__file__).resolve().parents[2]
     if out==repo or repo in out.parents: raise SystemExit('staging must be outside checkout')
-    maps=stage(*(read(Path(getattr(args,k))) for k in ('effective','photos','sources','candidates','ledger','approvals','policy','bundled')))
+    maps=stage(*(read(Path(getattr(args,k))) for k in ('effective','photos','sources','candidates','ledger','approvals','policy','bundled')),research=read(Path(args.research),{}) if args.research else None)
     for name,value in zip(('officialProductPhotos.json','productPhotoSources.json','publication-report.json'),maps):
         atomic(out/name,value)
