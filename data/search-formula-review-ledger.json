@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:14:25Z",
+  "updatedAt": "2026-12-28T14:51:41Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -109270,7 +109270,88 @@
         "lookup:abib:330",
         "lookup:abib:200"
       ],
-      "publication": "local_candidate_only"
+      "publication": "local_candidate_only",
+      "latestReplay": {
+        "checkedAt": "2026-12-28T14:51:41Z",
+        "main": "ffe6773e547782557c215462881cd91e899dd0d5",
+        "head": "a2ddc9fb3dcbf97cf4c95b91c3322a12a38ed49f",
+        "sourceRun": 52311484749,
+        "discoveryArtifact": 18057816039,
+        "formulaArtifact": 18056029517,
+        "approvedBatchOutput": 528,
+        "withSevenPreviouslyReviewed": 535,
+        "outputLost": 0,
+        "outputModified": 0,
+        "archiveVersionsLost": 0,
+        "bridgeTests": "30/30",
+        "candidateIds": [
+          "listed:5907dbd77f3cfe7dcc4c0d6f",
+          "lookup:abib:142",
+          "listed:3337e54aefb40d4316e58b80",
+          "lookup:abib:306",
+          "lookup:abib:366",
+          "lookup:abib:330",
+          "lookup:abib:200"
+        ],
+        "remainingOriginalActive": 113,
+        "remainingOriginalActiveReasons": {
+          "identityUnreadable": 47,
+          "mismatch": 30,
+          "conflict": 28,
+          "changed": 3,
+          "missingText": 2,
+          "brandSpecific": 2,
+          "rejected": 1
+        },
+        "remainingOriginalArchiveOnly": 160,
+        "remainingOriginalArchiveOnlyReasons": {
+          "mismatch": 89,
+          "identityUnreadable": 59,
+          "brandSpecific": 6,
+          "changed": 5,
+          "conflict": 1
+        },
+        "remainingOriginalTotal": 273,
+        "remoteReplayRun": 52318259879,
+        "remoteAppRegressionRun": 52318258881,
+        "status": "local_replay_only_not_production; exact head CI still running; no duplicate dispatch; recheck five status gate before merge"
+      }
+    },
+    "latestBiodermaSourceObservations": {
+      "checkedAt": "2026-12-28T14:51:41Z",
+      "sourceType": "search index and seller product identity clues only; not direct current complete label verification",
+      "rows": [
+        {
+          "id": "lookup:bioderma:1204",
+          "name": "센시비오 에이알 플러스 크림 40ml",
+          "url": "https://naosmall.kr/product/detail.html?product_no=1204",
+          "indexedIngredientCount": 29,
+          "identityCrossReference": [
+            "https://www.doctorskin.kr/m/product.html?branduid=753659",
+            "https://www.hwahae.co.kr/products/바이오더마-센시비오-에이알-플러스-크림/2199299"
+          ]
+        },
+        {
+          "id": "lookup:bioderma:1305",
+          "name": "하이드라비오 토너 250ml",
+          "url": "https://m.naosmall.kr/product/detail.html?product_no=1305",
+          "indexedIngredientCount": 18
+        },
+        {
+          "id": "lookup:bioderma:1332",
+          "name": "센시비오 디펜시브 세럼 30ml",
+          "url": "https://naosmall.kr/product/detail.html?product_no=1332",
+          "indexedIngredientCount": 26
+        },
+        {
+          "id": "lookup:bioderma:1439",
+          "name": "하이드라비오 세럼 40ml",
+          "url": "https://m.naosmall.kr/product/detail.html?product_no=1439",
+          "indexedIngredientCount": 33
+        }
+      ],
+      "result": "공식 검색 색인에 제품과 전성분 표기 단서가 있으나 직접 공개 원문 열람 불가. 기존 처방과 검수시각 유지, 현재 원문 또는 포장 이미지의 전체 고시 확인 전 추가 활성화하지 않음. 닥터스킨은 제품 및 국내 책임판매업자만 교차 확인, 전성분은 이미지 참조. 플랫폼 자료 일괄 복제 없음.",
+      "newVerified": 0
     }
   }
 }
