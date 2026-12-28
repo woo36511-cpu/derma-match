@@ -1,5 +1,18 @@
+/* global globalThis */
 import tier from "./fieldEvidenceTiers";
 import comparison from "./publicProductComparison";
+import {createHash} from "crypto";
+import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
+import batch from "../../scripts/qualification/evidence-batches/avene-control-cream-texture-20261228.json";
+import actualFormulas from "../data/verifiedRoutineFormulas.json";
+import actualEvidence from "../data/catalogQualificationEvidence.json";
+import registry from "../data/basicCareRecommendationApprovals.json";
+import listings from "./qualificationListings";
+import baseListings from "../data/routineLookupProducts.json";
+import expansion from "../data/routineLookupExpansion.json";
+import retail from "../data/retailRoutineLookup.json";
+import listedSources from "../data/listedFormulaSources.json";
+import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 const {assessEvidence,summarizeFields}=tier;
 const {readPublicComparison,comparePublicTarget}=comparison;
 const id="lookup:fixture:public",hash="fixture-hash",now=Date.parse("2026-12-28T12:00:00Z");
@@ -38,18 +51,6 @@ test("trial data retains exact endpoint and study limits; review remains observa
 
 // Real active formula and approved record. The independent batch is not an
 // approval or published evidence; replay a pure merge and compare live selectors.
-import {createHash} from "crypto";
-import {mergeEvidence} from "../../scripts/qualification/mergeEvidence.mjs";
-import batch from "../../scripts/qualification/evidence-batches/avene-control-cream-texture-20261228.json";
-import actualFormulas from "../data/verifiedRoutineFormulas.json";
-import actualEvidence from "../data/catalogQualificationEvidence.json";
-import registry from "../data/basicCareRecommendationApprovals.json";
-import listings from "./qualificationListings";
-import baseListings from "../data/routineLookupProducts.json";
-import expansion from "../data/routineLookupExpansion.json";
-import retail from "../data/retailRoutineLookup.json";
-import listedSources from "../data/listedFormulaSources.json";
-import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 
 test("real approved Avene formula: reviewed optional texture changes preference comparison without changing approved membership",async()=>{
  const id="lookup:avene:3282770138801";
