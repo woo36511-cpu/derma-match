@@ -485,9 +485,13 @@ def reviewed_search_alternative_policy(rows,policy,research_doc,state,approvals)
         if prev.get('status') not in ('review_required','hold','retry') or prev.get('auditOnly'): continue
         if prev.get('identity')!=checkpoint_identity(p) or prev.get('takedownRequested') or prev.get('reuseProhibited'): continue
         approval=approvals.get(key,{})
-        # A new search result must not invalidate an already reviewed approval
-        # unless its original source was explicitly recorded as restricted.
-        if approval and approval.get('rightsStatus')!='prior_permission_needed_for_this_source': continue
+        # An unresolved visual-review receipt is not a publication approval.
+        # Allow a separately verified alternative to enter collection only;
+        # never modify the prior approval or admit a takedown/confirmed asset.
+        if approval:
+            if any(approval.get(f) is True for f in ('rightsConfirmed','publicationAllowed','takedownRequested','reuseProhibited','collectionAccessDenied')): continue
+            rights=approval.get('rightsStatus')
+            if rights!='prior_permission_needed_for_this_source' and not (approval.get('rightsConfirmed') is False and rights in (None,'unverified')): continue
         choices.append(p)
     alternate,ids=reuse_reviewed_search_sources(choices,policy,research_doc,allow_existing=True)
     selected=[]

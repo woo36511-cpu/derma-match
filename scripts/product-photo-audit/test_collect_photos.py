@@ -472,6 +472,18 @@ class Tests(unittest.TestCase):
         for bad in ({'status':'candidate_source_review'},{'productIdentityMatched':False},{'restriction':'prohibited'}):
             self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[{**r,**bad}]},{p['id']:prev},{})[1],[])
         self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},{p['id']:{'image':I,'status':'visual_verified'}})[1],[])
+        # Explicitly unresolved receipts do not block an independent collection
+        # route. They remain immutable and cannot authorize publication.
+        for rights in (None,'unverified'):
+            receipt={'image':I,'status':'visual_verified','rightsConfirmed':False,
+                     'publicationAllowed':False,'rightsStatus':rights,'sourcePage':U}
+            approvals={p['id']:receipt}
+            before=json.dumps(approvals,sort_keys=True)
+            self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},approvals)[1],[p['id']])
+            self.assertEqual(json.dumps(approvals,sort_keys=True),before)
+            for flag in ('rightsConfirmed','publicationAllowed','takedownRequested','reuseProhibited','collectionAccessDenied'):
+                blocked_receipt={**receipt,flag:True}
+                self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r]},{p['id']:prev},{p['id']:blocked_receipt})[1],[])
         denied={**r,'status':'explicit_source_restriction'}
         self.assertEqual(reviewed_search_alternative_policy([p],policy,{'records':[r,denied]},{p['id']:prev},{})[1],[])
 

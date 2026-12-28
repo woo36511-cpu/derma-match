@@ -113,7 +113,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
@@ -219,6 +219,8 @@ jobs:
             fi
             blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" "$target" "$proposal" "$RUNNER_TEMP/$target-preview-review.json")"
             echo "$target: blockers=$blockers (review only)"
+            duplicate="$(node scripts/qualification/identicalProposalOutput.mjs "$target" "$proposal")"
+            echo "$target: identical previous ledger output=${duplicate:-none} (review only)"
           done
           git diff --exit-code
       - uses: actions/upload-artifact@v4
@@ -265,6 +267,11 @@ jobs:
             exit 0
           fi
           node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/catalogRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.approvals)!==JSON.stringify([...current,...p.added]))throw Error("Non-append proposal");fs.writeFileSync(file,JSON.stringify(p.approvals,null,2)+"\n")' "$RUNNER_TEMP/qualification-proposal.json"
+          duplicate="$(node scripts/qualification/identicalProposalOutput.mjs strict "$RUNNER_TEMP/qualification-proposal.json")"
+          if [[ -n "$duplicate" ]]; then
+            echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
+            exit 0
+          fi
           git switch -c "$branch"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -321,6 +328,11 @@ jobs:
             exit 0
           fi
           node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/basicCareRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.registry)!==JSON.stringify({...current,records:[...current.records,...p.added]}))throw Error("Non-append basic proposal");fs.writeFileSync(file,JSON.stringify(p.registry,null,2)+"\n")' "$RUNNER_TEMP/basic-care-proposal.json"
+          duplicate="$(node scripts/qualification/identicalProposalOutput.mjs basic "$RUNNER_TEMP/basic-care-proposal.json")"
+          if [[ -n "$duplicate" ]]; then
+            echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
+            exit 0
+          fi
           git switch -c "$branch"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
