@@ -10,6 +10,7 @@ import qualificationEvidenceBlocker from "./qualificationEvidenceBlocker";
 import restoration from "./legacyBasicCareRestoration";
 import daily from "./dailyBasicCareReview";
 import formulaFit from "./dailyFormulaFit";
+import publicComparison from "./publicProductComparison";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import evidence from "../data/catalogQualificationEvidence.json";
 import approvals from "../data/catalogRecommendationApprovals.json";
@@ -67,7 +68,7 @@ export function rankBasicCareOptions(rows, context={}){
  const preference=Number.isFinite(context.careNeeds?.lightTextureNeed)&&context.careNeeds.lightTextureNeed>=7?"light":null;
  const classified=rows.map(row=>{if(row.comparisonEvidence){const [result]=tiers.compareDescriptivePreference([{eligible:true,evidence:row.comparisonEvidence}],"texture",preference);return {...row,comparison:result.comparison};}return {...row,comparison:!preference?"not_requested":row.manufacturerFinish===preference?"description_matches_preference":row.manufacturerFinish?"description_differs":"not_comparable"};});
  const order={description_matches_preference:0,not_comparable:1,description_differs:2,not_requested:0};
- return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||Number(Boolean(a.cautionIngredients?.length))-Number(Boolean(b.cautionIngredients?.length))||formulaFit.compareFormulaFit(a,b)||String(a.id).localeCompare(String(b.id)));
+ return classified.sort((a,b)=>order[a.comparison]-order[b.comparison]||Number(Boolean(a.cautionIngredients?.length))-Number(Boolean(b.cautionIngredients?.length))||formulaFit.compareFormulaFit(a,b)||publicComparison.comparePublicTarget(a,b)||String(a.id).localeCompare(String(b.id)));
 }
 export async function selectReviewedBasicCare({inputs,confirmation,records=registry.records,
  listingData=currentListings,formulaData=formulas,evidenceData=evidence,alternateData=alternateEvidence,strictApprovals=approvals,
@@ -146,16 +147,17 @@ export async function selectReviewedBasicCare({inputs,confirmation,records=regis
    if(target&&!target.bands.includes(reviewEvidence.band(inputs.context.level)))continue;
   }else if(fact('facialUse')!=='face'||fact('role')!==(slot==='cleanser'?'cleansing':'hydration')||typeof directions!=='string'||!directions.trim())continue;
   if(!limitedPolicy&&slot!=='cream'&&!expandedBasicCareGate({slot,record:r,formula:f,hash,lookupId:id,functionalReviewRecord:functionalRecords[id],evidence:{...e,facts:resolvedFacts.facts,observations:resolvedFacts.observations},directions,now}))continue;
-  const officialFinish=fact('texture'),descriptor=resolvedFacts.graded.descriptive.texture;
-  const verifiedFinish=slot!=='cleanser'&&['light','medium','rich'].includes(officialFinish)&&descriptor?.value===officialFinish&&['A','B'].includes(descriptor.tier)&&['canonical_record','declared_formula_match'].includes(descriptor.link);
-  const manufacturerFinish=verifiedFinish?officialFinish:null;
-  const comparisonEvidence={descriptive:verifiedFinish?{texture:descriptor}:{},conflicts:resolvedFacts.graded.conflicts};
+  const fit=formulaFit.inferDailyFormulaFit({ingredients:f.ingredients,slot,context:inputs.context});
+  const publicEvidence=publicComparison.readPublicComparison(resolvedFacts.graded,fit,slot);
+  const descriptor=publicEvidence.texture;
+  const manufacturerFinish=descriptor?.value??null;
+  const comparisonEvidence={descriptive:descriptor?{texture:descriptor}:{},conflicts:resolvedFacts.graded.conflicts};
   const evidenceGrades=Object.fromEntries(Object.entries(resolvedFacts.graded.fields).map(([key,values])=>[key,[...new Set(values.map(x=>x.tier))]]));
-  results.push({id:candidateId,...(restoring&&{lookupId:id,restoredExistingId:candidateId}),slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,
+  results.push({id:candidateId,...(restoring&&{lookupId:id,restoredExistingId:candidateId}),slot,name:r.name,volume:r.volume,sourceUrl:r.sourceUrl,directions,manufacturerPurpose:r.manufacturerPurpose,manufacturerFinish,comparisonEvidence,evidenceGrades,publicEvidence,
    ...(slot==="cleanser"&&{cleanserUsageProfile:cleanserUsageEvidence.readUsageProfile({lookupId:id,formula:f,evidence:e,hash,now})}),
    ...(isPractical&&{practicalReview:r.practicalReview,cautionIngredients:r.practicalReview.cautionIngredients}),
    ...(isDaily&&{dailyReview:r.dailyReview,cautionIngredients:r.dailyReview.cautionIngredients,...(r.dailyReview.sunProtection?{sunProtection:r.dailyReview.sunProtection}:{})}),
-   formulaFit:formulaFit.inferDailyFormulaFit({ingredients:f.ingredients,slot,context:inputs.context}),formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
+   formulaFit:fit,formulaHash:hash,fullIngredients:f.ingredients,hydrationLevel:null,texture:null,tolerability:'unconfirmed',sensitivitySafe:false});
  }
  return rankBasicCareOptions(results,inputs.context);
 }
