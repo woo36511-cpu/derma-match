@@ -55,7 +55,8 @@ test('late formula regression fully validates the remaining pair',()=>{
   const validate=io.validate;
   io.validate=lanes=>validate(lanes) && !lanes.includes('formulas');
   assert.equal(selectSubset(all,io),'photos+search');
-  assert.deepEqual(checks,['photos+search+formulas','photos+search']);
+  assert.deepEqual(checks,['photos+search+formulas','photos+search+formulas','photos+search']);
+  assert.equal(tree.get(files.search[0]),'search-normal');
   for (const p of files.formulas) assert.ok(!tree.has(p));
 });
 test('a photo failure also permits both non-photo lanes',()=>{
@@ -89,4 +90,13 @@ test('validation cannot rewrite even the allowed proposal',()=>{
   const {io,tree}=fixture();
   io.validate=()=>{tree.set(files.photos[0],'unvalidated');return true;};
   assert.throws(()=>selectSubset(all,io),/changed during validation/);
+});
+
+test('a late full-suite search failure still allows validated additions',()=>{
+  const {io,tree,checks}=fixture();
+  const validate=io.validate;
+  io.validate=lanes=>validate(lanes) && tree.get(files.search[0])==='search-additions';
+  assert.equal(selectSubset(all,io),'photos+search+formulas');
+  assert.equal(tree.get(files.search[0]),'search-additions');
+  assert.deepEqual(checks,['photos+search+formulas','photos+search+formulas']);
 });

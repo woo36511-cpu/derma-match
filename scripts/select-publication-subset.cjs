@@ -15,6 +15,7 @@ function selectSubset(available, io) {
   check(io.changed(), []);
   const proposals = new Map();
   let failed = false;
+  let searchVariant, additions;
   function reset() {
     check(io.changed(), ALL);
     io.restore(ALL);
@@ -40,6 +41,7 @@ function selectSubset(available, io) {
         continue;
       }
       if (paths.length) {
+        if (lane==='search') searchVariant=variant;
         proposals.set(lane, paths.map(p => [p,io.read(p)]));
         io.log(lane+' '+variant+' proposal ready');
       } else io.log(lane+' has no new changes');
@@ -50,24 +52,37 @@ function selectSubset(available, io) {
   if (!proposals.size && !failed) return 'no-op';
   for (const lanes of order) {
     if (!lanes.every(lane => proposals.has(lane))) continue;
-    reset();
-    const proposal = lanes.flatMap(lane => proposals.get(lane));
-    const assertUnchanged = () => {
-      const changed = io.changed();
-      check(changed, proposal.map(([p]) => p));
-      if (changed.length !== proposal.length || proposal.some(([p,data]) => io.read(p)!==data))
-        throw new Error('Proposal changed during validation');
-    };
-    for (const [path,data] of proposal) io.write(path,data);
-    assertUnchanged();
-    const valid = io.validate(lanes);
-    assertUnchanged();
-    if (valid) {
-      const excluded = [...proposals.keys()].filter(x => !lanes.includes(x));
-      if (excluded.length) warn('Deferred after regression: '+excluded.join(', '));
-      return lanes.join('+');
+    const retrySearch = lanes.includes('search') && searchVariant==='normal';
+    for (const retry of retrySearch ? [false,true] : [false]) {
+      reset();
+      if (retry && additions===undefined) {
+        // Late failures may reveal aliases not covered by fast preflight.
+        const ok=io.prepare('search','additions');
+        const paths=io.changed();
+        check(paths,files.search);
+        additions=ok && paths.length ? paths.map(p=>[p,io.read(p)]) : null;
+        if (additions && additions[0][1]===proposals.get('search')[0][1]) additions=null;
+        reset();
+      }
+      if (retry && !additions) continue;
+      const proposal = lanes.flatMap(lane => retry && lane==='search' ? additions : proposals.get(lane));
+      const assertUnchanged = () => {
+        const changed = io.changed();
+        check(changed, proposal.map(([p]) => p));
+        if (changed.length !== proposal.length || proposal.some(([p,data]) => io.read(p)!==data))
+          throw new Error('Proposal changed during validation');
+      };
+      for (const [path,data] of proposal) io.write(path,data);
+      assertUnchanged();
+      const valid = io.validate(lanes);
+      assertUnchanged();
+      if (valid) {
+        const excluded = [...proposals.keys()].filter(x => !lanes.includes(x));
+        if (excluded.length) warn('Deferred after regression: '+excluded.join(', '));
+        return lanes.join('+');
+      }
+      warn('Regression failed for '+lanes.join('+'));
     }
-    warn('Regression failed for '+lanes.join('+'));
   }
   reset();
   throw new Error('No validated change; at least one lane failed');
@@ -76,7 +91,11 @@ function selectSubset(available, io) {
 const discovery = 'discovery/official-brand-discovery.json';
 const formulas = 'formula/official-formula-review.json';
 function run(cmd,...args) {
-  const r = spawnSync(cmd,args,{stdio:'inherit',env:{...process.env,CI:'true'}});
+  const env={...process.env,CI:'true'};
+  delete env.ROUTINE_BRAND_DIRECTORY;
+  if (args[0]==='scripts/publish-brand-search-snapshot.mjs' && env.SEARCH_DIRECTORY)
+    env.ROUTINE_BRAND_DIRECTORY=env.SEARCH_DIRECTORY;
+  const r = spawnSync(cmd,args,{stdio:'inherit',env});
   return !r.error && r.status === 0;
 }
 function git(...args) {

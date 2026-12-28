@@ -131,7 +131,7 @@ jobs:
           if [[ -z "$DIRECTORY_URL" ]]; then exit 0; fi
           directory="$RUNNER_TEMP/official-brand-directory.json"
           curl --fail --silent --show-error --proto '=https' --max-time 20 --max-filesize 200000 --output "$directory" -- "$DIRECTORY_URL"
-          echo "ROUTINE_BRAND_DIRECTORY=$directory" >> "$GITHUB_ENV"
+          echo "path=$directory" >> "$GITHUB_OUTPUT"
       - run: npm ci
       - uses: actions/setup-python@v5
         id: python
@@ -145,6 +145,7 @@ jobs:
         run: bash scripts/pin-publication-photo-evidence.sh
       - name: Stage each lane independently and regress the exact publication
         env:
+          SEARCH_DIRECTORY: ${{ steps.directory.outputs.path }}
           SEARCH_READY: ${{ steps.restore_search.outcome == 'success' && steps.directory.outcome == 'success' }}
           FORMULAS_READY: ${{ steps.restore_formulas.outcome == 'success' }}
           PHOTOS_READY: ${{ steps.photos.outcome == 'success' }}
