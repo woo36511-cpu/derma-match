@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:53:45.957Z",
+  "updatedAt": "2026-12-28T23:46:18.817Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -62528,6 +62528,41 @@
           "mainCommit": "59c70068ce3e024cc65a9482b1f7a3fd0456d94e",
           "prRunId": 48971874566,
           "runId": 48973024627
+        },
+        {
+          "id": "lookup:arencia:202",
+          "name": "아렌시아 비타민 C 글루타치온 부스터 샷 에센스",
+          "brand": "아렌시아",
+          "category": "serum",
+          "volume": "95ml",
+          "market": "KR",
+          "sourceProductId": "202",
+          "sourcePr": 1380,
+          "searchPrHead": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+          "registration": "open_ci_pending",
+          "pr": 1380,
+          "prHead": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+          "checkedAt": "2026-12-28T23:46:18.817Z",
+          "listingOnly": true,
+          "officialProductUrl": "https://arencia.co.kr/product/detail.html?product_no=202",
+          "proofUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=77&display_group=1&product_no=202",
+          "representativeImageCandidateUrl": "https://arencia.co.kr/web/product/medium/202607/4aa51f7ba92c60f8e6e648c15974743d.jpg",
+          "productInformation": {
+            "manufacturer": "코스메카코리아",
+            "responsibleDistributor": "아렌시아",
+            "country": "KR",
+            "price": 28800,
+            "unitPricePerMl": 303.1578947368421,
+            "paoMonths": 12,
+            "shelfLifeMonths": 36,
+            "form": "흡수형 에센스",
+            "applicationArea": "얼굴",
+            "functionalLabel": [
+              "미백",
+              "주름개선"
+            ],
+            "stockStatus": "sold_out_control_seen_discontinuation_unconfirmed"
+          }
         }
       ],
       "excluded": [
@@ -91006,6 +91041,38 @@
           "officialProductUrl": "https://full-y.co.kr/product/detail.html?cate_no=82&display_group=1&product_no=739",
           "categoryBasis": "공식 클렌저 카테고리 및 피지·노폐물을 닦아내는 설명. 토너 패드와 별도 제품.",
           "mergeCommit": "bbf9d326847f4d1ace9ced6f496822015ed6e8ab"
+        },
+        {
+          "id": "lookup:fully:463",
+          "name": "풀리 포어 펩타이드 피지 멜팅 크림 투 오일",
+          "brand": "풀리",
+          "category": "cleanser",
+          "volume": "50ml",
+          "market": "KR",
+          "sourceProductId": "463",
+          "sourcePr": 1380,
+          "searchPrHead": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+          "registration": "open_ci_pending",
+          "pr": 1380,
+          "prHead": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+          "checkedAt": "2026-12-28T23:46:18.817Z",
+          "listingOnly": true,
+          "officialProductUrl": "https://full-y.co.kr/product/%ED%8F%AC%EC%96%B4-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%ED%94%BC%EC%A7%80-%EB%A9%9C%ED%8C%85-%ED%81%AC%EB%A6%BC-%ED%88%AC-%EC%98%A4%EC%9D%BC-50ml/463/",
+          "proofUrl": "https://www.full-y.co.kr/product/detail.html?cate_no=1&display_group=3&product_no=463",
+          "representativeImageCandidateUrl": "https://full-y.co.kr/img/search/img_search_prd_38.jpg",
+          "productInformation": {
+            "manufacturer": null,
+            "responsibleDistributor": "어댑트",
+            "country": "KR",
+            "price": 22000,
+            "unitPricePerMl": 440,
+            "paoMonths": null,
+            "shelfLifeMonths": null,
+            "form": "헹구는 크림 투 오일",
+            "applicationArea": "코·T존",
+            "functionalLabel": null,
+            "stockStatus": "sold_out_control_seen_discontinuation_unconfirmed"
+          }
         }
       ],
       "unconfirmed": [
@@ -107608,6 +107675,31 @@
       ],
       "mainSearchRegistered": 4,
       "productionSearchVerified": 0
+    },
+    "latestBrandAudit20261229_0842": {
+      "checkedAt": "2026-12-28T23:46:18.817Z",
+      "latestMain": "8d5a05790ec5ad9e2de76e25e9f064881f3d431d",
+      "run": 52401459303,
+      "artifact": 18094996049,
+      "pr": 1380,
+      "head": "7d1aa24615230db6d1d3e833f14cdc45d6411951",
+      "sourceSearchCounts": {
+        "officialVerified": 2,
+        "glowpickExactIdentity": 1,
+        "oliveYoungDisambiguation": 1,
+        "hwahaeDisambiguation": 1
+      },
+      "duplicates": {
+        "arencia:228": "listed:f4027edbd2fefa5f1e39c6f8",
+        "arencia:229": "listed:7c47ebbfe985ecb857c056a2",
+        "fully:881": "고유 본품 미확인"
+      },
+      "newCandidates": 2,
+      "localRegressionPassed": 3,
+      "currentScheduleRun": 52407503867,
+      "currentScheduleState": "in_progress",
+      "latestReadyProduction": "7e2c930ebf84b949a5df4cc9acab9e1cab1e0bc0",
+      "productionVerifiedNew": 0
     }
   },
   "queueExclusions": {
