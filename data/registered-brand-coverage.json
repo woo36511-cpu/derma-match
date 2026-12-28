@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T00:47:37.332Z",
+  "updatedAt": "2026-12-28T01:49:03.917Z",
   "baseCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "잇퍼",
+  "nextBrandKey": "야무",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -79056,10 +79056,12 @@
           "number": 1344,
           "head": "b1d68a329988ea06206b965a91634695404912fc",
           "ciRunId": 52197264544,
-          "status": "in_progress"
+          "status": "retry_attempt_2_in_progress",
+          "previousConclusion": "cancelled",
+          "targetedRerunJobId": 161410539683
         }
       },
-      "nextAction": "PR #1344 최신 전체 CI와 main 게시 충돌 가드 확인 후 병합. 대표 이미지 네 건과 국내 고시 교차 확인 관찰을 각 인계 원장에 기록."
+      "nextAction": "전체 CI에서 취소된 remaining 작업만 1회 재검증 요청. 최종 validate 성공과 main 충돌 가드 확인 뒤 사진·전성분 실제 intake."
     },
     "일리윤": {
       "key": "일리윤",
@@ -79589,7 +79591,26 @@
           "reason": "허용 판매처의 국내 단품 상세가 현재 열리며 공식 단종 공지를 직접 확인하지 못함.",
           "checkedAt": "2026-12-17T05:42:56.290Z"
         }
-      ]
+      ],
+      "latestFollowUp": {
+        "checkedAt": "2026-12-28T01:49:03.917Z",
+        "status": "partial",
+        "existingLookupId": "listed:049b2ba6ebae9c90ef196a37",
+        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000153714",
+        "samples": [
+          {
+            "url": "https://www.glowpick.com/products/125433/details",
+            "product": "엔도미세스 아쿠아 카밍 파워 세럼",
+            "status": "identity_clue_only_unconfirmed_current_domestic_sale"
+          },
+          {
+            "url": "https://www.glowpick.com/products/157094/details",
+            "product": "코리안 페어 플러스 비타민C 퓨리파잉 클렌징 젤",
+            "status": "identity_clue_only_unconfirmed_current_domestic_sale"
+          }
+        ],
+        "nextAction": "이전 공식 전제품 목록 재사용. 두 공개 식별 단서에 국내 본품 판매/제조사 세부 URL 확인 시 재대조."
+      }
     },
     "저메인드카푸치니": {
       "key": "저메인드카푸치니",
@@ -80603,7 +80624,11 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "ledger_verified_pending_search_pr"
+          "registration": "source_confirmed_pending_brand_search_pr",
+          "officialIdentityReference": "https://www.jmsolution.com/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%AA%A8%EC%9D%B4%EC%B2%98-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4/2788/",
+          "alternatePromotionEvidence": "https://www.jmsolution.com/product/detail.html?cate_no=874&display_group=1&product_no=3668",
+          "lastIdentityVerifiedAt": "2026-12-28T01:49:03.917Z",
+          "sourceObservation": "공식 SKU2788 공개 상세 한국어 상품명 150ml 및 KRW 판매가 확인. SKU3668 동일 150ml 행사 행은 별도 신규 집계하지 않음. 원장의 기존 ID와 URL 보존."
         },
         {
           "id": "listed:d16f23544cf455f8a82a8bea",
@@ -80660,6 +80685,37 @@
       "publication": {
         "status": "ledger_verified_pending_search_pr",
         "productionStatus": "not_merged"
+      },
+      "latestFollowUp": {
+        "checkedAt": "2026-12-28T01:49:03.917Z",
+        "artifactCoverage": "robots_unavailable_or_unrecognized",
+        "observations": [
+          {
+            "sku": "2788",
+            "status": "confirmed_domestic_single",
+            "url": "https://www.jmsolution.com/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%AA%A8%EC%9D%B4%EC%B2%98-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4/2788/",
+            "alternateListing": "https://www.jmsolution.com/product/detail.html?cate_no=874&display_group=1&product_no=3668"
+          },
+          {
+            "sku": "2711",
+            "status": "hold",
+            "url": "https://jmsolutionbm.com/product/list.html?cate_no=555",
+            "reason": "국내 공식 목록 600ml와 7종 선택 행사 참고. 정확 SKU 국내 상세 조회 실패."
+          },
+          {
+            "sku": "2689",
+            "status": "hold",
+            "url": "https://www.jmsolution.com/category/%ED%94%BC%EB%B6%80-%EA%B2%B0/817/",
+            "reason": "국내 카테고리에서 30ml 확인, 정확 SKU 상세 조회 불가. 미국 동일 SKU는 국내 구매 근거에서 제외."
+          },
+          {
+            "sku": "1151",
+            "status": "hold",
+            "url": "https://www.jmsolutionbm.com/product/list.html?cate_no=557",
+            "reason": "국내 크림 목록 4ml 30개입 표본. 현재 정확 상세 및 정규 본품 구성 확인 대기."
+          }
+        ],
+        "nextAction": "2788 기존 후보 검색 PR은 진행 중 #1344의 동일 카탈로그 행 추가가 끝난 뒤 검증. 나머지 3개 국내 정확 상세 및 본품 구성 확인."
       }
     },
     "조선미녀": {
@@ -82190,7 +82246,26 @@
             "verifiedAt": "2026-12-20T18:51:34.000Z"
           }
         }
-      ]
+      ],
+      "latestFollowUp": {
+        "checkedAt": "2026-12-28T01:49:03.917Z",
+        "status": "partial",
+        "sources": [
+          {
+            "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A005931",
+            "observation": "커버크림 기획은 색조, 기존 범위 밖."
+          },
+          {
+            "url": "https://www.glowpick.com/brands/10988?ageGroups=20early",
+            "observation": "공개 제품 식별 참고, 신규 대상 확정 없음."
+          },
+          {
+            "url": "https://www.gochasinrabbits.com/product/%EC%98%AC%EC%96%B4%EB%B0%94%EC%9B%83-%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%A4/29/category/1/display/3/",
+            "observation": "공식 SKU29 클렌징밤 제외."
+          }
+        ],
+        "nextAction": "공식 및 독립 판매처 마지막 페이지 미확인 유지."
+      }
     },
     "야무": {
       "brand": "야무",
@@ -100795,7 +100870,7 @@
       "mergeCommit": "d9b7f694e13c5bfcb6cab86fd2dd0542aa9b7303"
     },
     "latestObservedProductionGate": {
-      "checkedAt": "2026-12-28T00:47:37.332Z",
+      "checkedAt": "2026-12-28T01:49:03.917Z",
       "main": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
       "aliasDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
@@ -100803,12 +100878,16 @@
       "latestProductionRequest": "2026-12-27T20:40:23.560Z",
       "nextProductionEligibleAt": "2026-12-28T02:40:23.560Z",
       "requestCreated": false,
-      "reason": "직전 요청 6시간 미경과 및 현재 슬롯 요청 1회. 정기 게시 우선.",
+      "reason": "현재 슬롯은 10:15 KST에 시작했으나 최근 요청 후 6시간이 지나지 않음. 11:40:23 KST 이후 최신 이력과 정기 게시 재확인.",
       "latestMainWorkflowRun": 52197128929,
-      "latestMainWorkflowStatus": "in_progress",
+      "latestMainWorkflowStatus": "completed_success",
       "previousMainValidatedRun": 52189384535,
       "previousMainValidatedSha": "2e28be4eb2b595f070ce448ab5e652ecbcc12907",
-      "mainToProductionChangedApprovalCount": 21
+      "mainToProductionChangedApprovalCount": 21,
+      "slotStartedAt": "2026-12-28T01:15:00.000Z",
+      "productionSearchVerifiedThisRun": 0,
+      "scheduledRecoveryRun": 52201602818,
+      "scheduledRecoveryIsProductionDeployment": false
     },
     "brandSearchEvidenceHandoffKeenoniks": {
       "checkedAt": "2026-12-21T14:49:58.518Z",
@@ -106110,44 +106189,25 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T00:47:37.332Z",
+    "checkedAt": "2026-12-28T01:49:03.917Z",
     "latestObservedMain": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
     "checkedBrands": [
-      "엑쎄라피",
-      "인포디플러스",
-      "일리윤",
-      "일소",
-      "잇츠스킨"
+      "잇퍼",
+      "제이엠솔루션",
+      "체이싱래빗"
     ],
     "newCandidates": 0,
-    "reusedConfirmedCandidates": 9,
-    "mainSearchRegistered": 5,
-    "mainSearchCatalogRows": 4956,
-    "mergedSearchPr": 1342,
-    "mergedSearchPrCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
-    "searchPr": 1344,
-    "searchPrHead": "b1d68a329988ea06206b965a91634695404912fc",
-    "searchPrStatus": "open_ci_pending",
-    "searchPrValidationRunId": 52197264544,
+    "reusedConfirmedCandidates": 1,
+    "mainSearchRegistered": 0,
     "productionSearchVerified": 0,
     "productionReleasedSearchRows": 0,
-    "photoIntake": {
-      "checkedAt": "2026-12-28T00:47:37.332Z",
-      "catalogCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
-      "sourcePr": 1342,
-      "photoIntakeCommit": "c25cbc4d72b290900d7b8d18c13b6bccfc165d22",
-      "formulaIntakeCommit": "28fd7bf9edbf68c4a8ecbd59eca732b50abeafb5",
-      "sourceRecords": 446,
-      "added": 5,
-      "retrievedAndVerified": 5,
-      "formulaHandoffNewlyQueued": 5,
-      "formulaHandoffMatched": 5,
-      "formulaHandoffTotal": 489,
-      "representativeImageReferencesAdded": 0,
-      "actualApprovalAdded": 0
-    },
+    "searchPr": 1344,
+    "searchPrHead": "b1d68a329988ea06206b965a91634695404912fc",
+    "searchPrValidationRunId": 52197264544,
+    "searchPrStatus": "cancelled_job_rerun_in_progress",
+    "rerunJob": 161410539683,
     "production": {
-      "checkedAt": "2026-12-28T00:47:37.332Z",
+      "checkedAt": "2026-12-28T01:49:03.917Z",
       "main": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
       "aliasDeploymentId": "dpl_CSWuwLEHvhheX56C2EijbwueVZ3W",
@@ -106155,35 +106215,40 @@
       "latestProductionRequest": "2026-12-27T20:40:23.560Z",
       "nextProductionEligibleAt": "2026-12-28T02:40:23.560Z",
       "requestCreated": false,
-      "reason": "직전 요청 6시간 미경과 및 현재 슬롯 요청 1회. 정기 게시 우선.",
+      "reason": "현재 슬롯은 10:15 KST에 시작했으나 최근 요청 후 6시간이 지나지 않음. 11:40:23 KST 이후 최신 이력과 정기 게시 재확인.",
       "latestMainWorkflowRun": 52197128929,
-      "latestMainWorkflowStatus": "in_progress",
+      "latestMainWorkflowStatus": "completed_success",
       "previousMainValidatedRun": 52189384535,
       "previousMainValidatedSha": "2e28be4eb2b595f070ce448ab5e652ecbcc12907",
-      "mainToProductionChangedApprovalCount": 21
+      "mainToProductionChangedApprovalCount": 21,
+      "slotStartedAt": "2026-12-28T01:15:00.000Z",
+      "productionSearchVerifiedThisRun": 0,
+      "scheduledRecoveryRun": 52201602818,
+      "scheduledRecoveryIsProductionDeployment": false
     },
     "reusedArtifact": {
-      "runId": 52190817653,
-      "artifactId": 18009080649,
-      "digest": "ee877dd6cd89fc5da448f26b1c8918b62ed3e55176a0922ec42927c3cd326e14",
-      "checkedBrands": 177,
-      "scope": "artifact coverage includes results and blocked spans; not count of fully surveyed brands"
+      "runId": 52200619768,
+      "artifactId": 18012421770,
+      "digest": "4d099b413a2e590bfe495e82af0f75d19af8662283b41bbe927e00797df3c184"
     },
     "discoverySourceCounts": {
+      "official": {
+        "reusedConfirmedProduct": 1,
+        "variantOrDetailHolds": 3,
+        "excludedBalm": 1
+      },
       "OliveYoung": {
-        "existingExactIds": 4,
-        "existingPackVariant": 1,
-        "variantUnconfirmed": 1,
-        "newProductCandidates": 0
+        "existingIdentity": 1,
+        "excludedColorProduct": 1
       },
       "Hwahae": {
-        "sameIdentityClue": 1
+        "newCandidates": 0
       },
       "Glowpick": {
-        "sameIdentityClue": 1
+        "identityCluesPending": 2
       }
     },
-    "nextBrandKey": "잇퍼"
+    "nextBrandKey": "야무"
   },
   "formulaReviewHandoffs": [
     {
