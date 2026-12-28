@@ -1,7 +1,7 @@
 import { getIngredientFamilies, hasIntensiveActives } from "./ingredientCompatibility";
 // Research scope is essential: a tested co-formulation is not an arbitrary
 // layered routine. No entry establishes individual efficacy or eligibility.
-export const COMBINATION_RESEARCH_VERSION = "combination-research-v1";
+export const COMBINATION_RESEARCH_VERSION = "combination-research-v2";
 const pubmed = id => "https://pubmed.ncbi.nlm.nih.gov/" + id + "/";
 const AAD = "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home";
 const FDA = "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids";
@@ -22,6 +22,31 @@ export const FORMULA_COMBINATION_RESEARCH = [
  {id:"c_e_ferulic",goal:"antioxidant",ingredients:["ascorbic_acid","tocopherol","ferulic_acid"],scope:"same_formula",grade:"small_human_uv_challenge",
   sources:[pubmed(18603326),pubmed(16185284)],finding:"안정화된 비타민 C·E·페룰릭애씨드 복합 용액의 항산화·자외선 노출 연구가 있어요.",
   limitation:"특정 15% L-아스코빅애씨드·1% 알파토코페롤·0.5% 페룰릭애씨드 처방. 이 제품의 안정성·SPF·장기 효과는 미확인; 선크림 대체 불가.",rolePreference:false},
+ {id:"niacinamide_glycerol",goal:"hydration",ingredients:["niacinamide","glycerol"],scope:"same_formula",grade:"human_body_moisturizer_comparison",
+  sources:[pubmed(22206073)],finding:"나이아신아마이드와 글리세린을 포함한 보습제의 건조 및 각질층 장벽 연구가 있어요.",
+  limitation:"여성 63명·58명의 두 35일 바디 보습제 연구. 다른 배합 성분도 달라 얼굴용 제품이나 두 성분만의 상승효과는 미확인.",rolePreference:false},
+ {id:"panthenol_niacinamide_glycyrrhizate",goal:"barrier",ingredients:["panthenol","niacinamide","dipotassium_glycyrrhizate"],scope:"same_formula",grade:"human_untreated_control",
+  sources:[pubmed(42108609)],finding:"판테놀·나이아신아마이드·다이포타슘글리시리제이트 함유 보습제의 수분·장벽 연구가 있어요.",
+  limitation:"건조·민감 피부의 28일 다리 연구, 무처치 대조. 기제 대조군이 없어 세 성분의 효과를 분리하지 못해요.",rolePreference:false},
+ {id:"ascorbic_madecassoside",goal:"lines",ingredients:["ascorbic_acid","madecassoside"],scope:"same_formula",grade:"small_human_randomized",
+  sources:[pubmed(18503551)],finding:"순수 비타민 C와 마데카소사이드 복합 처방의 광노화 피부 연구가 있어요.",
+  limitation:"20명 여성·6개월·5% 비타민 C+0.1% 마데카소사이드 처방. 별개 제품이나 비타민 C 유도체·병풀 추출물 전체로 확대할 수 없어요.",rolePreference:false},
+ {id:"ceramide_niacinamide_acne_adjunct",goal:"barrier",ingredients:["ceramide","niacinamide"],scope:"same_formula_in_medical_regimen",grade:"human_randomized_drug_context",
+  sources:[pubmed(38299457)],finding:"세라마이드·나이아신아마이드 보습제를 여드름 의약품 치료와 병행한 비교 연구가 있어요.",
+  limitation:"40명·8주 분할 얼굴 연구, 벤조일퍼옥사이드와 아다팔렌 병행. 수분·TEWL 등 일부 지표는 비교군 간 유의차가 없었어요. 화장품 단독의 치료 효과와 임의 병용은 미확인.",rolePreference:false},
+ {id:"alpha_arbutin_kojic",goal:"tone",ingredients:["alpha_arbutin","kojic_acid"],scope:"same_formula",grade:"small_human_comparative_pilot",
+  sources:[pubmed(39555866)],finding:"알파알부틴과 코직애씨드 복합 처방의 색소침착 비교 연구가 있어요.",
+  limitation:"30명·12주 기미 환자 비교 예비연구. 일부 지표 차이 없음은 동등성 보장이 아니며 연구 농도는 국내 화장품 허용·사용 안전 기준이 아니에요.",rolePreference:false},
+ {id:"retinal_bakuchiol_vigna",goal:"lines",ingredients:["retinal","bakuchiol","vigna_aconitifolia_extract"],scope:"same_formula",grade:"preclinical_and_open_label",
+  sources:[pubmed(37615835),pubmed(38564402)],finding:"레티날·바쿠치올·비그나 추출물을 포함한 복합 처방의 초기 연구가 있어요.",
+  limitation:"전임상 및 다성분 공개형 임상 연구. 개별 기여·독립 시너지·임의 병용 안전성은 확인되지 않았으며 고위험 검토를 유지해요.",rolePreference:false},
+ {id:"melatonin_bakuchiol_ascorbyl_tetraisopalmitate",goal:"lines",ingredients:["melatonin","bakuchiol","ascorbyl_tetraisopalmitate"],scope:"same_formula",grade:"observational_multistudy",
+  sources:[pubmed(30924254),pubmed(38564402)],finding:"멜라토닌·바쿠치올·아스코빌테트라이소팔미테이트 조합의 다성분 세럼 연구가 있어요.",
+  limitation:"특정 제품의 관찰 연구 묶음. 순수 비타민 C나 다른 유도체로 대체하거나 개별 성분 효과를 단정하지 않아요.",rolePreference:false},
+ {id:"retinyl_propionate_hexylresorcinol_niacinamide",goal:"lines",ingredients:["retinyl_propionate","hexylresorcinol","niacinamide"],scope:"same_formula",grade:"human_comparative_and_ex_vivo",
+  sources:[pubmed(38685700)],finding:"레티닐프로피오네이트·4-헥실레조시놀·나이아신아마이드의 특정 광노화 복합 처방 연구가 있어요.",
+  limitation:"16주 시제품 및 트레티노인 비교. 레티놀 등 타 레티노이드로 일반화하거나 의약품 대체를 권하지 않아요.",rolePreference:false},
+
 ];
 
 export const ADJUNCT_RESEARCH = {
@@ -31,7 +56,8 @@ export const ADJUNCT_RESEARCH = {
   limitation:"아다팔렌·트레티노인 의약품 연구예요. 화장품 레티놀 및 임의 보습제의 효과를 직접 검증한 것은 아니에요."},
  exfoliant_moisturizer:{id:"exfoliant_moisturizer",scope:"general_support_guidance",grade:"dermatology_guidance",
   sources:[AAD],finding:"각질 관리 중에는 보습을 통해 피부 부담을 줄이는 기본 관리가 권장돼요.",
-  limitation:"개별 제품 조합의 안전성을 보증하지 않으며 자극이 있으면 기존 안전 기준이 먼저예요."}
+  limitation:"개별 제품 조합의 안전성을 보증하지 않으며 자극이 있으면 기존 안전 기준이 먼저예요."},
+ acne_therapy_ceramide_niacinamide:{id:"acne_therapy_ceramide_niacinamide",scope:"separate_products_adjuvant",grade:"human_randomized_drug_context",sources:[pubmed(38299457)],finding:"아다팔렌·벤조일퍼옥사이드 치료 중 세라마이드·나이아신아마이드 보습제 비교 연구가 있어요.",limitation:"특정 의약품 병행 40명·8주 연구. 이 제품의 치료 성과나 무자극을 확정하지 않아요."}
 };
 
 export const LAYER_RISK_RESEARCH = [
@@ -54,6 +80,18 @@ export const LAYER_RISK_RESEARCH = [
 
 const normalize = x => String(x??"").normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,"").toLowerCase();
 const patterns={
+ panthenol:/^(판테놀|덱스판테놀|panthenol|dexpanthenol)$/iu,
+ dipotassium_glycyrrhizate:/^(다이포타슘글리시리제이트|디포타슘글리시리제이트|dipotassium glycyrrhizate)$/iu,
+ madecassoside:/^(마데카소사이드|madecassoside)$/iu,
+ alpha_arbutin:/^(알파-알부틴|알파알부틴|alpha-arbutin|alpha arbutin)$/iu,
+ kojic_acid:/^(코직애씨드|코직산|kojic acid)$/iu,
+ retinal:/^(레티날|레틴알|retinal|retinaldehyde)$/iu,
+ bakuchiol:/^(바쿠치올|bakuchiol)$/iu,
+ vigna_aconitifolia_extract:/^(?:비그나아코니티폴리아씨추출물|vigna aconitifolia seed extract|vigna aconitifolia extract)$/iu,
+ melatonin:/^(멜라토닌|melatonin)$/iu,
+ ascorbyl_tetraisopalmitate:/^(아스코빌테트라이소팔미테이트|아스코빌테트라아이소팔미테이트|ascorbyl tetraisopalmitate)$/iu,
+ retinyl_propionate:/^(레티닐프로피오네이트|retinyl propionate)$/iu,
+ hexylresorcinol:/^(4-헥실레조시놀|헥실레조시놀|4-hexylresorcinol|hexylresorcinol)$/iu,
  glycerol:/^(글리세린|글리세롤|glycerin|glycerol)$/iu,
  petrolatum:/^(페트롤라툼|petrolatum|white petrolatum)$/iu,
  ceramide:/^(?:세라마이드(?:엔피|에이피|이오피|엔에스|에이에스|이오에스|엔디에스|엔지|엔피에이치|[0-9]+)?|ceramide(?:\s+(?:np|ap|eop|ns|as|eos|nds|ng|[0-9]+))?)$/iu,
@@ -67,11 +105,16 @@ const patterns={
  ferulic_acid:/^(페룰릭애씨드|페룰산|ferulic acid)$/iu
 };
 
+export function getDeclaredResearchIngredientKeys(ingredients=[]) {
+ const names=Array.isArray(ingredients)?ingredients.map(normalize):[];
+ return Object.keys(patterns).filter(key=>names.some(name=>patterns[key].test(name)));
+}
+
 export function getFormulaCombinationResearch(product) {
  if(product?.evidence?.domesticFormulaVerified!==true||product?.evidence?.fullIngredientsVerified!==true||
     !Array.isArray(product.fullIngredients)||!["toner","serum","cream","sunscreen"].includes(product.category??product.slot))return [];
- const names=product.fullIngredients.map(normalize);
- return FORMULA_COMBINATION_RESEARCH.filter(rule=>rule.ingredients.every(key=>names.some(name=>patterns[key].test(name))))
+ const keys=new Set(getDeclaredResearchIngredientKeys(product.fullIngredients));
+ return FORMULA_COMBINATION_RESEARCH.filter(rule=>rule.ingredients.every(key=>keys.has(key)))
    .map(rule=>({...rule,match:"declared_same_formula_only",concentrationMatch:matchesVerifiedPercent(product,rule)?"same_disclosed_percent_only":"unconfirmed",productEffect:"unconfirmed",eligibilityEffect:"none"}));
 }
 
@@ -111,7 +154,8 @@ export function getMoisturizerAdjunctResearch(product,context={}) {
     product?.evidence?.fullIngredientsVerified!==true||!product?.sensitivitySafe||
     !(product.careProfile?.hydrationSupport>=5)||!(product.careProfile?.barrierSupport>=5)||hasIntensiveActives(getIngredientFamilies(product)))return [];
  const current=context.currentFamilies??[];
- return [current.includes("retinoid")&&ADJUNCT_RESEARCH.retinoid_moisturizer,current.includes("acid")&&ADJUNCT_RESEARCH.exfoliant_moisturizer].filter(Boolean)
+ return [current.includes("retinoid")&&ADJUNCT_RESEARCH.retinoid_moisturizer,current.includes("acid")&&ADJUNCT_RESEARCH.exfoliant_moisturizer,
+ current.includes("retinoid")&&current.includes("benzoyl")&&getFormulaCombinationResearch(product).some(x=>x.id==="ceramide_niacinamide_acne_adjunct")&&ADJUNCT_RESEARCH.acne_therapy_ceramide_niacinamide].filter(Boolean)
   .map(rule=>({...rule,match:"support_role_only",productEffect:"unconfirmed",eligibilityEffect:"none"}));
 }
 
