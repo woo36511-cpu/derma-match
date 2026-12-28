@@ -7,6 +7,11 @@ test("photo audit snapshot matches the real search index", () => {
   expect(rows).toHaveLength(routineLookupCount);
   expect(new Set(rows.map(p => String(p.id))).size).toBe(rows.length);
   for (const row of rows) {
+    if (row.photoLookupId) {
+      expect(row.photoLookupId).toMatch(/^lookup:/);
+      expect(getRoutineLookupProduct(row.photoLookupId)?.id).toBe(row.id);
+      expect(row.id).toMatch(/^listed:/);
+    }
     expect(getRoutineLookupProduct(row.id)).toMatchObject({id: row.id, name: row.name, category: row.category});
   }
   if (process.env.PHOTO_AUDIT_EXPORT) {

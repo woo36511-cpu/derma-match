@@ -13,7 +13,7 @@ jobs:
   publish:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 145
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -35,24 +35,20 @@ jobs:
           if git log origin/main --format=%s --fixed-strings --grep="Catalog six-hour publication $slot" | grep -Fx "Catalog six-hour publication $slot" >/dev/null; then
             echo 'skip=true' >> "$GITHUB_OUTPUT"
           fi
-      - name: Restore latest successful collection
-        id: restore_catalog
+      - name: Download fresh search data independently
+        id: restore_search
         continue-on-error: true
         if: steps.guard.outputs.skip != 'true'
-        run: |
-          set -euo pipefail
-          previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
-          test -n "$previous"
-          updated=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$previous" --jq .updated_at)
-          test "$(date -u -d "$updated" +%s)" -ge "$(date -u -d '24 hours ago' +%s)"
-          gh run download "$previous" --name official-brand-discovery --dir discovery
-          gh run download "$previous" --name official-formula-review --dir formula
-          test -s discovery/official-brand-discovery.json
-          test -s formula/official-formula-review.json
+        run: bash scripts/restore-publication-input.sh official-brand-discovery discovery
+      - name: Download fresh ingredient data independently
+        id: restore_formulas
+        continue-on-error: true
+        if: steps.guard.outputs.skip != 'true'
+        run: bash scripts/restore-publication-input.sh official-formula-review formula
       - name: Load approved official brand directory
         id: directory
         continue-on-error: true
-        if: steps.guard.outputs.skip != 'true' && steps.restore_catalog.outcome == 'success'
+        if: steps.guard.outputs.skip != 'true' && steps.restore_search.outcome == 'success'
         env:
           DIRECTORY_URL: ${{ vars.ROUTINE_BRAND_DIRECTORY_URL }}
         run: |
@@ -62,29 +58,26 @@ jobs:
           echo "ROUTINE_BRAND_DIRECTORY=$directory" >> "$GITHUB_ENV"
       - if: steps.guard.outputs.skip != 'true'
         run: npm ci
-      - name: Prepare publication with existing evidence gates
-        id: catalog
-        continue-on-error: true
-        if: steps.guard.outputs.skip != 'true' && steps.restore_catalog.outcome == 'success' && steps.directory.outcome == 'success'
-        run: |
-          set -euo pipefail
-          node scripts/publish-brand-search-snapshot.mjs discovery/official-brand-discovery.json src/data/routineLookupExpansion.json formula/official-formula-review.json
-          node scripts/publish-survey-formulas.mjs formula/official-formula-review.json
-          node scripts/audit-product-catalog.cjs product-catalog-audit.json discovery/official-brand-discovery.json formula/official-formula-review.json discovery/oliveyoung-discovery.json
       - uses: actions/setup-python@v5
+        id: python
+        continue-on-error: true
         if: steps.guard.outputs.skip != 'true'
         with:
           python-version: '3.11'
       - name: Pin one immutable photo evidence snapshot
-        if: steps.guard.outputs.skip != 'true'
+        id: photos
+        continue-on-error: true
+        if: steps.guard.outputs.skip != 'true' && steps.python.outcome == 'success'
         run: bash scripts/pin-publication-photo-evidence.sh
-      - name: Validate combined publication or independently restage photos on unchanged main
+      - name: Stage each lane independently and regress the exact publication
         if: steps.guard.outputs.skip != 'true'
         env:
-          CATALOG_PREPARED: ${{ steps.catalog.outcome == 'success' }}
+          SEARCH_READY: ${{ steps.restore_search.outcome == 'success' && steps.directory.outcome == 'success' }}
+          FORMULAS_READY: ${{ steps.restore_formulas.outcome == 'success' }}
+          PHOTOS_READY: ${{ steps.photos.outcome == 'success' }}
         run: |
-          node --test scripts/select-publication-lane.test.cjs
-          node scripts/select-publication-lane.cjs
+          node --test scripts/select-publication*.test.cjs scripts/stage-search-additions.test.mjs
+          node scripts/select-publication-subset.cjs
       - name: Publish one validated catalog change to main
         if: steps.guard.outputs.skip != 'true'
         env:
