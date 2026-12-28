@@ -1,3 +1,4 @@
+import { manualApprovalReviewReason } from './manualApprovalReview.mjs';
 import functionalReview from '../../src/utils/qualificationFunctionalReview.js';
 import functionalRecords from '../../src/utils/qualificationFunctionalReviewRecords.js';
 import {fingerprint} from './evaluate.mjs';
@@ -29,6 +30,8 @@ async function proposeLegacyBasicCareApprovals({registry,formulas,evidenceById,s
   if(occupiedCheck(id,f)||[...records,...added].some(x=>x.status==='reviewed_basic'&&sameProduct(f,formulas[x.lookupId]))){stop('duplicate_or_existing_product');continue;}
   if(specialName.test(f.name)){stop('special_use_needs_separate_policy');continue;}
   const hash=fingerprint(f),e=evidenceById[id];
+  const manualReview=manualApprovalReviewReason(id,hash);
+  if(manualReview){stop(manualReview);continue;}
   const hardVeto=qualificationEvidenceBlocker(e);
   if(hardVeto){stop(hardVeto);continue;}
   const resolvedFacts=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
@@ -76,6 +79,7 @@ async function proposePriorBasicCareApprovals(args){
   const f=formulas[id],scope=scopes[f.category];
   if(!scope||seen.has(id)||occupiedCheck(id,f)||[...records,...added].some(r=>r.status==='reviewed_basic'&&sameProduct(f,formulas[r.lookupId])))continue;
   const hash=fingerprint(f),e=evidenceById[id];
+  if(manualApprovalReviewReason(id,hash))continue;
   const resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate:alternateEvidenceById[id],now});
   const assessment=practical.assess({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord:functionalRecords[id],now});
   const review=assessment.review;
@@ -120,7 +124,10 @@ export async function proposeBasicCareApprovals(args){
   if((!scopes[f.category]&&f.category!=='sunscreen')||seen.has(id))continue;
   const stop=reason=>dailyReviewResults.push({lookupId:id,reason});
   if(excluded.has(id)||occupiedCheck(id,f)||classifyReviewCandidate({lookupId:id,formula:f,listing:p,occupiedProducts,approvals:strictApprovals,basicRecords:[...prior.registry.records,...added],formulas})){stop('duplicate_or_existing_product');continue;}
-  const hash=fingerprint(f),alternate=alternateEvidenceById[id],resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate,now});
+  const hash=fingerprint(f);
+  const manualReview=manualApprovalReviewReason(id,hash);
+  if(manualReview){stop(manualReview);continue;}
+  const alternate=alternateEvidenceById[id],resolved=factContract.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate,now});
   const reviewArgs={id,listing:p,formula:f,hash,evidence:e,alternate,resolved,functionalReviewRecord:functionalRecords[id],now};
   const assessment=daily.assess(reviewArgs),candidate=daily.buildRecord(reviewArgs);
   if(!candidate){stop(assessment.reason??'verified_target_context_not_available');continue;}

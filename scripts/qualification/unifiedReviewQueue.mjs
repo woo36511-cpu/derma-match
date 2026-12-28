@@ -14,7 +14,7 @@ const index=(rows,label)=>{
  return result;
 };
 const slots=['cleanser','toner','serum','moisturizer','sunscreen'];
-const hardGaps=new Set(['source_conflict_review','explicit_safety_review','alternate_source_conflict_review','canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict','functional_source_conflict_review','functional_identity_review_pending','formula_identity_mismatch','missing_listing_or_formula']);
+const hardGaps=new Set(['manual_approval_review_pending','manual_approval_identity_review','source_conflict_review','explicit_safety_review','alternate_source_conflict_review','canonical_identity_mismatch','declared_formula_conflict','existing_fact_conflict','functional_source_conflict_review','functional_identity_review_pending','formula_identity_mismatch','missing_listing_or_formula']);
 export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicPlan,legacyReport,strictRegistry,basicRegistry}){
  const evaluations=index(strictReport.results,'strict evaluation'), strictAdded=index(strictPlan.added,'strict proposal');
  const strictQueue=index(strictPlan.reviewQueue,'strict queue'), strictDeferred=index(strictPlan.deferred,'strict deferred');
@@ -58,6 +58,7 @@ export function buildUnifiedReviewQueue({formulas,strictReport,strictPlan,basicP
   if(existing)return row(e.status==='existing_reviewed'?'existing_strict':'existing_review',e.status,e.gaps);
   if(limited)return row(limited.status==='reviewed_basic'?'existing_basic_registry':'identity_review',limited.status);
   if(e.status==='excluded')return row('excluded','out_of_scope_or_discontinued',e.gaps);
+  if(hard.includes('manual_approval_identity_review'))return row('identity_review','manual_approval_identity_review',[...new Set(hard)]);
   if(hard.length)return row('policy_review','hard_evidence_veto',[...new Set(hard)]);
   if(sp)return row('ready_strict','runtime_validated_proposal');
   if(bp)return row('ready_basic','runtime_validated_proposal');

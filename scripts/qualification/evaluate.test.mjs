@@ -875,6 +875,7 @@ test('functional four-state parser and linked research records',async()=>{
 
 test('functional four-state full-catalog baseline comparison and AVCA identity lock',async()=>{
  const {evaluateBatch:baseline}=await import('./evaluate.baseline.fixture.mjs');
+ const {manualApprovalReviewReason}=await import('./manualApprovalReview.mjs');
  const {readFile}=await import('node:fs/promises');
  const {createRequire}=await import('node:module');
  const require=createRequire(import.meta.url);
@@ -902,7 +903,12 @@ test('functional four-state full-catalog baseline comparison and AVCA identity l
   if(missingOnly&&b.status==='hold'&&b.gaps.length===1&&b.gaps[0]==='formula_identity_mismatch'&&!gap&&!functional.additionalActiveReview(f.ingredients)){
     assert.deepEqual(z,{...b,formulaHash:fingerprint(f),gaps:['strict_volume_unverified']},id);
     assert.equal(z.draft,undefined,id);
-  } else if(!gap&&!functional.additionalActiveReview(f.ingredients))assert.deepEqual(z,b,id);
+  } else if(!gap&&!functional.additionalActiveReview(f.ingredients)){
+   const manual=manualApprovalReviewReason(id,fingerprint(f));
+   if(manual&&b.status==='hold'&&z.gaps.includes(manual))assert.deepEqual({...z,gaps:z.gaps.filter(g=>g!==manual)},b,id);
+   else assert.deepEqual(z,b,id);
+  }
+  if(manualApprovalReviewReason(id,fingerprint(f))&&z.status!=='excluded'&&z.status!=='existing_reviewed'&&z.formulaHash){assert.equal(z.status,'hold',id);assert.equal(z.draft,undefined,id);}
   if(b.status==='existing_reviewed'||b.status==='excluded')assert.equal(z.status,b.status,id);
   if(gap&&z.status!=='existing_reviewed'&&z.status!=='excluded'&&z.formulaHash)assert.equal(z.status,'hold',id);
   if(b.status!==z.status||JSON.stringify(b.gaps)!==JSON.stringify(z.gaps))changes.push({id,before:b.status,after:z.status,beforeGaps:b.gaps,afterGaps:z.gaps});
