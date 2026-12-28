@@ -10,6 +10,7 @@ import { getProductCareProfile } from "./productCareProfile";
 import { hasExfoliatingActive } from "./productCatalog";
 import { getReviewedProductObservation, OBSERVATION_FIT_BONUS } from "./reviewedProductObservations";
 import { getCleanserTargetLevel, getRoutineFitSignals } from "./routineFitContext";
+import { getFormulaCombinationResearch, getMoisturizerAdjunctResearch, getCombinationRolePreference } from "./ingredientCombinationResearch";
 
 const minimumReviewReports = 20;
 
@@ -188,7 +189,9 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
     beginnerFit: product.beginnerFriendly ? 1.5 : 0,
     ...(observation && { reviewedObservation: OBSERVATION_FIT_BONUS }), ...(personalFit && { personalFit }),
     ...(reportedUseFit && { reportedUseFit }), ...(collectedExperienceFit && { collectedExperienceFit }) };
+  const combinationResearch = evidence.eligible && evidence.formulaVerified === true ? [...getFormulaCombinationResearch(product), ...getMoisturizerAdjunctResearch(product, userContext)] : [];
   return { ruleVersion: RECOMMENDATION_RULE_VERSION, parts, total: Object.values(parts).reduce((sum, value) => sum + value, 0),
+    ...(combinationResearch.length && { combinationResearch }),
     moistureDistance, evidence, clinicalSuccessProbability: null,
     ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product), cleanserFitRuleVersion: 'no-unverified-format-bonus-v1', cleanserReviewedComparison: getCleanserReviewedComparison(product,evidence,userContext) }),
     ...(observation && { reviewedObservation: { protocol: observation.protocol, reviewedOn: observation.reviewedOn } }) };
@@ -281,7 +284,15 @@ export function sortProductsForRecommendation(
 
     const bBeginner = b.beginnerFriendly ? 1 : 0;
 
-    return bBeginner - aBeginner || (a.id ?? 0) - (b.id ?? 0);
+    if (aBeginner !== bBeginner) return bBeginner - aBeginner;
+    const as = scores.get(a.id), bs = scores.get(b.id);
+    if (as.evidence.eligible && bs.evidence.eligible && as.evidence.formulaVerified === true && bs.evidence.formulaVerified === true &&
+        a.category === b.category && a.texture === b.texture && a.recommendationScope === b.recommendationScope && a.sensitivitySafe === b.sensitivitySafe &&
+        JSON.stringify(as.parts) === JSON.stringify(bs.parts)) {
+      const preference = getCombinationRolePreference(b, userContext, currentLevel) - getCombinationRolePreference(a, userContext, currentLevel);
+      if (preference) return preference;
+    }
+    return (a.id ?? 0) - (b.id ?? 0);
   });
   return preferComparablePrice(compareDailyFormulaFitTies(compareInternalCompositionTies(ranked,scores,userContext),scores,{...userContext,level:currentLevel}), product => scores.get(product.id).total, userContext.pricePreference);
 }
