@@ -53885,16 +53885,16 @@
         },
         "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
         "localActualReplay": {
-          "sourceRun": 52366317454,
-          "formulaArtifact": 18079223965,
-          "discoveryArtifact": 18080257044,
-          "before": 548,
-          "after": 550,
+          "sourceRun": 52380659404,
+          "formulaArtifact": 18085874274,
+          "discoveryArtifact": 18086142925,
+          "before": 545,
+          "after": 547,
           "existingOutputLost": 0,
           "existingOutputModified": 0,
           "archiveVersionsLost": 0,
           "archiveVersionsModified": 0,
-          "scope": "latest successful actual formula-only publisher replay against main catalog with prior serial evidence candidates; combined discovery/production pending",
+          "scope": "latest actual formula-only publisher run on staged serial candidate catalog; combined replay not verified locally (parse5 dependency unavailable); remote CI required",
           "added": [
             "listed:f43f0f24c13dc2fd3def5313",
             "listed:af79771b62531b11cf43fa2f"
@@ -54363,16 +54363,16 @@
         },
         "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
         "localActualReplay": {
-          "sourceRun": 52366317454,
-          "formulaArtifact": 18079223965,
-          "discoveryArtifact": 18080257044,
-          "before": 548,
-          "after": 550,
+          "sourceRun": 52380659404,
+          "formulaArtifact": 18085874274,
+          "discoveryArtifact": 18086142925,
+          "before": 545,
+          "after": 547,
           "existingOutputLost": 0,
           "existingOutputModified": 0,
           "archiveVersionsLost": 0,
           "archiveVersionsModified": 0,
-          "scope": "latest successful actual formula-only publisher replay against main catalog with prior serial evidence candidates; combined discovery/production pending",
+          "scope": "latest actual formula-only publisher run on staged serial candidate catalog; combined replay not verified locally (parse5 dependency unavailable); remote CI required",
           "added": [
             "listed:f43f0f24c13dc2fd3def5313",
             "listed:af79771b62531b11cf43fa2f"
@@ -111352,24 +111352,24 @@
         "checkedAt": "2026-12-28T20:48:28Z",
         "mainObserved": "c9a8d183da5b631429c4442d88d1ab9255021197",
         "pr1353": "merged_21_not_production_confirmed",
-        "pr1354Head": "0389a344fa6fd24010725e85a1f09e89410dd96a",
+        "pr1354Head": "6ba1973b734b7495aa83139f1984a6ed859f9da5",
         "pr1355Head": "cf3c0fd016005afbe5a6083db015107e0e39bc13",
-        "sourceFormulaRun": 52366317454,
-        "formulaArtifact": 18079223965,
-        "discoveryArtifact": 18080257044,
+        "sourceFormulaRun": 52380659404,
+        "formulaArtifact": 18085874274,
+        "discoveryArtifact": 18086142925,
         "newerSourceRun": 52380659404,
-        "newerSourceStatus": "in_progress",
+        "newerSourceStatus": "completed_success",
         "formulaOnlyReplay": {
-          "sourceRun": 52366317454,
-          "formulaArtifact": 18079223965,
-          "discoveryArtifact": 18080257044,
-          "before": 548,
-          "after": 550,
+          "sourceRun": 52380659404,
+          "formulaArtifact": 18085874274,
+          "discoveryArtifact": 18086142925,
+          "before": 545,
+          "after": 547,
           "existingOutputLost": 0,
           "existingOutputModified": 0,
           "archiveVersionsLost": 0,
           "archiveVersionsModified": 0,
-          "scope": "latest successful actual formula-only publisher replay against main catalog with prior serial evidence candidates; combined discovery/production pending",
+          "scope": "latest actual formula-only publisher run on staged serial candidate catalog; combined replay not verified locally (parse5 dependency unavailable); remote CI required",
           "added": [
             "listed:f43f0f24c13dc2fd3def5313",
             "listed:af79771b62531b11cf43fa2f"
@@ -111396,6 +111396,21 @@
           }
         ],
         "holds": [
+          {
+            "id": "listed:20d005cb1e8a190fd238db7b",
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "identity_fields_mismatch",
+            "retryAction": "reverify_current_label",
+            "declarationState": "absent",
+            "unresolvedSince": "2026-12-28T20:46:15.583Z",
+            "name": "살사랑 라이스 토닝 앰플",
+            "volume": "50ml",
+            "officialUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+            "attemptedAt": "2026-12-28T20:46:15.583Z",
+            "formulaGuardVersion": 1,
+            "lastFormulaHash": "8d68a5ea50e80663e52bba87033a90d344488823b03b41e0ce2d30c61ad70b7b",
+            "formulaChanged": false
+          },
           {
             "id": "listed:9c0206d2226002549ec42933",
             "status": "full_formula_or_identity_unconfirmed",
@@ -111425,6 +111440,34 @@
             "attemptedAt": "2026-12-28T19:22:49.371Z",
             "formulaGuardVersion": 1,
             "lastFormulaHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+            "formulaChanged": false
+          },
+          {
+            "id": "listed:04e414bd4bd8cd3eb1e85eb2",
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "complete_ingredient_text_missing",
+            "retryAction": "inspect_official_label_or_authorized_source",
+            "declarationState": "absent",
+            "name": "차앤박 딥 클렌징 퍼펙타",
+            "volume": "150ml",
+            "officialUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/60/display/1/",
+            "attemptedAt": "2026-12-28T20:46:15.583Z",
+            "formulaGuardVersion": 1,
+            "lastFormulaHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
+            "formulaChanged": false
+          },
+          {
+            "id": "listed:c6a1ebe0d2d371d742e35bed",
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "complete_ingredient_text_missing",
+            "retryAction": "inspect_official_label_or_authorized_source",
+            "declarationState": "absent",
+            "name": "차앤박 프로폴리스 레스큐 파우더 워시",
+            "volume": "70g",
+            "officialUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/60/display/1/",
+            "attemptedAt": "2026-12-28T20:46:15.583Z",
+            "formulaGuardVersion": 1,
+            "lastFormulaHash": "a2c3758a0f4b9e61aa7074599d3b74d500802bbbf67448a0b5518d15cf6a2646",
             "formulaChanged": false
           },
           {
@@ -111460,14 +111503,14 @@
           }
         ],
         "priorQueueBasis": {
-          "originalActive": 97,
+          "originalActive": 100,
           "archiveOnly": 160,
-          "total": 257,
-          "latestMainUnpublished": 97,
-          "scope": "original active vs original archive-only separately; local nonproduction"
+          "total": 260,
+          "latestMainUnpublished": 100,
+          "scope": "original active and archive-only separately; local formula-only nonproduction"
         },
         "serialCandidateUniqueIds": 27,
-        "serialCandidatesNewerIdentityHeld": 4,
+        "serialCandidatesNewerIdentityHeld": 5,
         "recommendationHandoff": [
           {
             "id": "listed:f43f0f24c13dc2fd3def5313",
@@ -111488,7 +111531,41 @@
             "concentrationCount": 2
           }
         ],
-        "nextAction": "현재 검수된 두 SKU와 이전 적격 후보만 직렬 통합; #1354/#1355 최신 CI와 실제 결합 replay 완료 전 병합 금지. 최신 5상태 출판 가드 SHA 고정 병합, 운영 배포 담당에게만 인계."
+        "nextAction": "최신 수집에서 새로 보류된 살사랑 1·차앤박 2개를 명시적 보류 유지, #1355 최신 실제 결합 replay 및 해당 보류 근거 재대조 전 병합 금지. #1354 누락된 기존 충돌 회귀 테스트 복원 후 새 head 전체 CI 완료 확인. 27개 후보 중 최신 보고서 보류 7개는 별도 격리. 적격 후보만 순차 안전 검증·병합 후 배포 담당 인계.",
+        "formulaArtifactZipSha256": "2c3a4898939205c33d9e8254f5b357eb8f02099d4a6a8f07ce05987113589466",
+        "discoveryArtifactZipSha256": "da082128ee615c77dc8267bb311a62cff0e6c1d7c950e8d1c6b7845f00fd7a0f",
+        "serialCandidatesNewerDisclosureHeld": 2,
+        "pr1354Regression": "30/30 pass on actual latest formula-only output; restored main's omitted collision test, no CI rerun on unchanged head; fresh head CI required",
+        "pr1355LatestReportHolds": [
+          {
+            "id": "listed:04e414bd4bd8cd3eb1e85eb2",
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "complete_ingredient_text_missing",
+            "retryAction": "inspect_official_label_or_authorized_source",
+            "declarationState": "absent",
+            "name": "차앤박 딥 클렌징 퍼펙타",
+            "volume": "150ml",
+            "officialUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/60/display/1/",
+            "attemptedAt": "2026-12-28T20:46:15.583Z",
+            "formulaGuardVersion": 1,
+            "lastFormulaHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
+            "formulaChanged": false
+          },
+          {
+            "id": "listed:c6a1ebe0d2d371d742e35bed",
+            "status": "full_formula_or_identity_unconfirmed",
+            "failureReason": "complete_ingredient_text_missing",
+            "retryAction": "inspect_official_label_or_authorized_source",
+            "declarationState": "absent",
+            "name": "차앤박 프로폴리스 레스큐 파우더 워시",
+            "volume": "70g",
+            "officialUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/60/display/1/",
+            "attemptedAt": "2026-12-28T20:46:15.583Z",
+            "formulaGuardVersion": 1,
+            "lastFormulaHash": "a2c3758a0f4b9e61aa7074599d3b74d500802bbbf67448a0b5518d15cf6a2646",
+            "formulaChanged": false
+          }
+        ]
       }
     },
     "latestBiodermaSourceObservations": {
