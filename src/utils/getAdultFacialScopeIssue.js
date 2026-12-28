@@ -42,6 +42,8 @@ module.exports = function getAdultFacialScopeIssue(product) {
   if (product?.category === "cleansing_balm" || product?.id === "lookup:drceuracle:1529" || /클렌징\s*밤|클렌저\s*밤|밤\s*(?:투|to)\s*폼|\b(?:cleansing|cleanser)[\s-]*balm\b|\bbalm[\s-]*to[\s-]*foam\b/iu.test(name)) return "클렌징밤 제외 범위";
   if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";
+  // TIAM SKU 195 is explicitly tagged [해외전용] by the brand; keep saved IDs intact.
+  if (product?.id === "lookup:tiam:195") return "국내 유통 범위 밖 제품";
   // The official detail for this listing identifies it as a North America-only SKU.
   if (product?.id === "lookup:medipeel:3218" || /북미\s*전용/u.test(name)) return "국내 유통 범위 밖 제품";
   // Mixsoon 615 is a dispenser for a separate essence bottle.
