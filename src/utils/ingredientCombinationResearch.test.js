@@ -1,4 +1,4 @@
-import { getFormulaCombinationResearch, getLayerRiskResearch, getCombinationRolePreference, getToneCombinationRolePreference, getMoisturizerAdjunctResearch } from "./ingredientCombinationResearch";
+import { COMBINATION_RESEARCH_GAPS, getDeclaredResearchIngredientKeys, getFormulaCombinationResearch, getLayerRiskResearch, getCombinationRolePreference, getToneCombinationRolePreference, getMoisturizerAdjunctResearch } from "./ingredientCombinationResearch";
 import { getRoutineStackingRisk } from "./routineCombination";
 import { products } from "../data/products";
 import { compareCombinationResearchTies } from "./recommendationScoring";
@@ -79,4 +79,51 @@ test("actual recommendation tie comparator never displaces higher score or unver
  expect(compareCombinationResearchTies(ranked,scores,dry,3)).toEqual(ranked);
  scores.set(supported.id,{...score,evidence:{eligible:true,formulaVerified:false}});
  expect(compareCombinationResearchTies(ranked,scores,dry,3)).toEqual(ranked);
+});
+
+test("expanded research matches exact ingredients without granting efficacy or routine synergy",()=>{
+ const find=(p,id)=>getFormulaCombinationResearch(p).find(x=>x.id===id);
+ expect(find(product("글리세린","나이아신아마이드"),"niacinamide_glycerol")).toMatchObject({rolePreference:false,productEffect:"unconfirmed",eligibilityEffect:"none"});
+ expect(find(product("아스코빅애씨드","마데카소사이드"),"ascorbic_madecassoside")).toBeTruthy();
+ expect(find(product("아스코빌글루코사이드","병풀추출물"),"ascorbic_madecassoside")).toBeUndefined();
+ expect(find(product("레티날","바쿠치올"),"retinal_bakuchiol_vigna")).toBeUndefined();
+ expect(find(product("알파알부틴","코직애씨드"),"alpha_arbutin_kojic")).toMatchObject({rolePreference:false,concentrationMatch:"unconfirmed"});
+ expect(getDeclaredResearchIngredientKeys(["판테놀 (100ppm)","다이포타슘글리시리제이트"])).toEqual(["panthenol","dipotassium_glycyrrhizate"]);
+ const p={...product("세라마이드엔피","나이아신아마이드"),sensitivitySafe:true,careProfile:{hydrationSupport:6,barrierSupport:6}};
+ expect(getMoisturizerAdjunctResearch(p,{currentFamilies:["retinoid","benzoyl"]}).map(x=>x.id)).toContain("acne_therapy_ceramide_niacinamide");
+ expect(getMoisturizerAdjunctResearch(p,{currentFamilies:["retinoid"]}).map(x=>x.id)).not.toContain("acne_therapy_ceramide_niacinamide");
+ for(const gap of COMBINATION_RESEARCH_GAPS)expect(gap).toMatchObject({rankEffect:"none",eligibilityEffect:"none"});
+});
+
+test("complete ledger pair inventory distinguishes observed raw strings from research-group matches",()=>{
+ const names=new Set(), pairs=new Map(), associated=new Set(), groups={};
+ let matched=0, screened=0, leaveOn=0;
+ const active=/판테놀|나이아신|세라마이드|마데카소사이드|글리시리제이트|레티[놀날닐]|바쿠치올|펩타이드|알부틴|코직|아스코빅|아스코빌|트라넥|살리실|글라이콜릭|락틱애씨드|히알루론|페룰/u;
+ const key=(a,b)=>JSON.stringify([a,b]); // already sorted
+ for(const f of Object.values(verifiedFormulas)){
+  screened++;
+  const ns=[...new Set(f.ingredients.map(x=>String(x).normalize("NFKC").trim()).filter(Boolean))].sort();
+  ns.forEach(x=>names.add(x));
+  for(let i=0;i<ns.length;i++)for(let j=i+1;j<ns.length;j++){
+   const k=key(ns[i],ns[j]);pairs.set(k,(pairs.get(k)||0)+1);
+  }
+  const category=f.category==="moisturizer"?"cream":f.category;
+  if(["toner","serum","cream","sunscreen"].includes(category))leaveOn++;
+  const hits=getFormulaCombinationResearch({category,fullIngredients:f.ingredients,evidence:{domesticFormulaVerified:true,fullIngredientsVerified:true}});
+  if(hits.length)matched++;
+  for(const h of hits){
+   groups[h.id]=(groups[h.id]||0)+1;
+   expect(h.productEffect).toBe("unconfirmed");
+   expect(h.eligibilityEffect).toBe("none");
+   const relevant=ns.map(n=>[n,getDeclaredResearchIngredientKeys([n]).filter(k=>h.ingredients.includes(k))]).filter(([,ks])=>ks.length);
+   for(let i=0;i<relevant.length;i++)for(let j=i+1;j<relevant.length;j++)
+    if(relevant[i][1].some(x=>relevant[j][1].some(y=>x!==y)))associated.add(key(relevant[i][0],relevant[j][0]));
+  }
+ }
+ for(const k of associated)expect(pairs.has(k)).toBe(true);
+ expect(screened).toBe(Object.keys(verifiedFormulas).length);
+ expect(matched).toBeLessThanOrEqual(leaveOn);
+ const priority=[...pairs].filter(([k])=>!associated.has(k)&&JSON.parse(k).every(n=>active.test(n))).sort((a,b)=>b[1]-a[1]).slice(0,20);
+ console.info("combination coverage audit",JSON.stringify({screened,leaveOn,matched,noMatchingGroup:screened-matched,normalizedRawStrings:names.size,observedRawPairs:pairs.size,groupAssociatedRawPairs:associated.size,noMatchedGroupRawPairs:pairs.size-associated.size,groups,priority}));
+ // Association is not pair-specific study coverage, and no match is not evidence of safety.
 });
