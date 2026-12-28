@@ -1,3 +1,4 @@
+import bridge from "../src/utils/listedFormulaBridge.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
@@ -17,6 +18,16 @@ if (formulaReport && formulaReport.scope !== "ingredient_signals_pending_product
   throw new Error("Unrecognized formula review report");
 
 const catalogStores = await loadCatalogStores(stores);
+const [retail, base, listedSources] = await Promise.all([
+  read(new URL("../src/data/retailRoutineLookup.json", import.meta.url)),
+  read(new URL("../src/data/routineLookupProducts.json", import.meta.url)),
+  read(new URL("../src/data/listedFormulaSources.json", import.meta.url)),
+]);
+const protectedKeys = bridge.protectedListedDiscoveryKeys(retail,
+  [...existing.products, ...base.products],
+  [...(existing.discontinued ?? []), ...(base.discontinued ?? [])],
+  listedSources, verifiedFormulas, getAdultFacialScopeIssue);
+const deferredListedOverlaps = [];
 const items = new Map(existing.products.map(item => [item.id, item]));
 const host = name => name.replace(/^(?:www|m)\./i, "");
 const discontinued = new Map((existing.discontinued ?? []).map(entry => [entry.id, entry]));
@@ -45,6 +56,10 @@ for (const candidate of fresh.products) {
   if (url.protocol !== "https:" || url.port || url.username || url.password || host(url.hostname) !== host(store.domain)) continue;
   const { id, name, brand, category } = candidate;
   const old = items.get(id);
+  if (!old && bridge.shadowsVerifiedListed({id,name,brand,category,volume:candidate.volume,officialUrl:url.href}, protectedKeys)) {
+    deferredListedOverlaps.push(id);
+    continue;
+  }
   if (old && (old.brand !== brand || old.category !== category)) continue;
   // A listing-only refresh must not silently invalidate a verified formula's exact identity.
   // A genuine discontinued listing is handled above; a fresh exact formula review can update identity.
@@ -75,6 +90,7 @@ for (const candidate of fresh.products) {
     ...(old?.aliases && old.name === name && old.volume === nextVolume && old.officialUrl === url.href ? { aliases: old.aliases } : {}),
     officialUrl: url.href, ...(store.sourceMarket && { sourceMarket: store.sourceMarket }), ...(image && { image }) });
 }
+if (deferredListedOverlaps.length) console.log("Deferred new discovery IDs that shadow verified listed products: "+deferredListedOverlaps.join(", "));
 const publishedKeys = new Set([...items.values()].filter(item => !getAdultFacialScopeIssue(item)).map(item => item.id.split(":")[1]));
 const newBrands = Object.fromEntries(Object.entries(fresh.brands ?? {}).filter(([key, metadata]) =>
   !Object.hasOwn(stores, key) && Object.hasOwn(catalogStores, key) && publishedKeys.has(key) &&
