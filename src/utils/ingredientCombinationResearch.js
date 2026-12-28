@@ -1,7 +1,7 @@
 import { getIngredientFamilies, hasIntensiveActives } from "./ingredientCompatibility";
 // Research scope is essential: a tested co-formulation is not an arbitrary
 // layered routine. No entry establishes individual efficacy or eligibility.
-export const COMBINATION_RESEARCH_VERSION = "combination-research-v2";
+export const COMBINATION_RESEARCH_VERSION = "combination-research-v3";
 const pubmed = id => "https://pubmed.ncbi.nlm.nih.gov/" + id + "/";
 const AAD = "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home";
 const FDA = "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids";
@@ -47,12 +47,27 @@ export const FORMULA_COMBINATION_RESEARCH = [
   sources:[pubmed(38685700)],finding:"레티닐프로피오네이트·4-헥실레조시놀·나이아신아마이드의 특정 광노화 복합 처방 연구가 있어요.",
   limitation:"16주 시제품 및 트레티노인 비교. 레티놀 등 타 레티노이드로 일반화하거나 의약품 대체를 권하지 않아요.",rolePreference:false},
 
+
+ {id:"niacinamide_panthenol_tocopheryl_acetate",goal:"tone",ingredients:["niacinamide","panthenol","tocopheryl_acetate"],scope:"same_formula",grade:"human_randomized_double_blind",
+  sources:[pubmed(20061726)],finding:"나이아신아마이드·판테놀·토코페릴아세테이트 함유 로션의 피부톤 및 피부결 비교 연구가 있어요.",
+  limitation:"인도 여성 246명 무작위 배정, 207명 완료, 10주 연구. 일시적 가벼운 작열감 보고. 토코페롤 자체나 별개 제품으로 확대하지 않으며 개별 성분 상승효과는 미확인.",rolePreference:false},
+ {id:"panthenol_niacinamide_pea",goal:"barrier",ingredients:["panthenol","niacinamide","palmitoylethanolamide"],scope:"same_formula",grade:"human_and_in_vitro",
+  sources:[pubmed(31309600)],finding:"판테놀·나이아신아마이드·팔미토일에탄올아마이드 함유 제품의 겨울 건조·민감 피부 홍조 연구가 있어요.",
+  limitation:"여러 임상 안전성·효능 연구의 총 382명이며 특정 개발 처방의 결과예요. 일반 민감 피부 무자극이나 홍조 질환 치료 효과를 보장하지 않아요.",rolePreference:false},
+ {id:"niacinamide_map_hyaluronic_acid",goal:"tone",ingredients:["niacinamide","magnesium_ascorbyl_phosphate","hyaluronic_acid"],scope:"same_formula_in_medical_study",grade:"human_randomized_double_blind",
+  sources:[pubmed(39376788)],finding:"나이아신아마이드·마그네슘아스코빌포스페이트·히알루론산 복합 처방의 기미 비교 연구가 있어요.",
+  limitation:"50명 여성·60일·10%/5%/5% 특정 처방. 대조 의약품보다 수치상 효능이 낮았고 일부 지표 차이 없음은 동등성이 아니에요. 고함량 나이아신아마이드 사용 우선권, 치료 대체 및 임의 비타민 C 병용 근거로 쓰지 않아요.",rolePreference:false},
 ];
 
 
  // The following records document reviewed leads that must not be converted
  // into general-purpose clinical pair effects or added to ranking.
 export const COMBINATION_RESEARCH_GAPS = [
+
+ {id:"salicylic_niacinamide_benzoyl",sources:[pubmed(38051857),pubmed(37941097),pubmed(38111320),pubmed(38618759)],scope:"specific_dermocosmetic_or_medical_regimen",limitation:"특정 살리실산+나이아신아마이드 복합 제형, 다성분 크림 또는 의료적 슈퍼몰레큘러 처방에 대한 연구. BPO 임의 병용이나 각질제 중복 제한의 해제 근거가 아님."},
+ {id:"panthenol_ceramide_linoleic",sources:[pubmed(33865303)],scope:"childhood_atopic_dermatitis_specific_formula",limitation:"소아 아토피 38명·4주, Defensil 포함 특정 5% 덱스판테놀·세라마이드 크림 비교. 성인 얼굴 화장품의 일반 병용 효과로 전이하지 않음."},
+ {id:"panthenol_madecassoside",sources:[pubmed(40613435)],scope:"post_laser_specific_mask",limitation:"레이저 시술 후 60명에게 특정 마스크(마데카소사이드로 설명된 병풀 성분·판테놀·비사보롤)와 생리식염수 비교. 일상 화장품 병용 효과, 병풀 이명 확정 또는 시술 직후 임의 사용 근거가 아님."},
+ {id:"acetyl_hexapeptide_palmitoyl_pentapeptide",sources:[pubmed(36909866),pubmed(18492182)],scope:"separate_comparison_or_single_active",limitation:"개별 펩타이드 제품 비교 또는 단일 펩타이드 연구이며 병용 상승효과 입증 아님. 펩타이드 이명·종류를 임의 통합하지 않음."},
  {id:"copper_peptide_vitamin_c",sources:[pubmed(25384620)],scope:"preformulation_only",limitation:"GHK-Cu 제형 안정성 연구는 비타민 C와 별개 제품의 임상적 병용 금기를 입증하지 않음."},
  {id:"pdrn_retinol",sources:[pubmed(42430369)],scope:"product_comparison_not_combination",limitation:"특정 아이크림 비교 연구로 PDRN과 레티놀 병용 또는 주사제 근거 전이를 평가하지 않음."},
  {id:"bakuchiol_retinoid",sources:[pubmed(29947134),pubmed(37915337),pubmed(38564402)],scope:"alternative_or_specific_formulation",limitation:"대체 성분 연구나 특정 복합 제품 연구를 일반 레티노이드 병용 허가 또는 시너지로 해석하지 않음."},
@@ -94,6 +109,10 @@ export const LAYER_RISK_RESEARCH = [
 
 const normalize = x => String(x??"").normalize("NFKC").trim().replace(/\s*\([\d,.\s]+(?:ppm|ppb|ppt|%)\)\s*$/iu,"").toLowerCase();
 const patterns={
+ tocopheryl_acetate:/^(토코페릴아세테이트|tocopheryl acetate|tocopherol acetate)$/iu,
+ palmitoylethanolamide:/^(팔미토일에탄올아마이드|팔미토일에탄올아미드|palmitoylethanolamide|palmidrol)$/iu,
+ magnesium_ascorbyl_phosphate:/^(마그네슘아스코빌포스페이트|magnesium ascorbyl phosphate)$/iu,
+ hyaluronic_acid:/^(하이알루로닉애씨드|히알루론산|hyaluronic acid)$/iu,
  panthenol:/^(판테놀|덱스판테놀|panthenol|dexpanthenol)$/iu,
  dipotassium_glycyrrhizate:/^(다이포타슘글리시리제이트|디포타슘글리시리제이트|dipotassium glycyrrhizate)$/iu,
  madecassoside:/^(마데카소사이드|madecassoside)$/iu,
