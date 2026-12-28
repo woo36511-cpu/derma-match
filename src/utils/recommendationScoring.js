@@ -239,6 +239,25 @@ export function compareDailyFormulaFitTies(ranked,scores,userContext={}){
  return result;
 }
 
+// Reorder within otherwise identical existing evidence/fit ties only.
+export function compareCombinationResearchTies(ranked,scores,userContext={},level) {
+  if(userContext.pricePreference==="important")return ranked;
+  const groups=new Map(),result=[...ranked];
+  ranked.forEach((p,i)=>{
+    const s=scores.get(p.id);
+    if(!s?.evidence?.eligible||s.evidence.formulaVerified!==true)return;
+    const key=JSON.stringify([p.category,s.total,s.moistureDistance,p.beginnerFriendly,p.sensitivitySafe,
+      getConcernMatchScore(p,userContext.mainConcern),p.texture,p.recommendationScope,s.parts]);
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push({p,i,preference:getCombinationRolePreference(p,userContext,level)});
+  });
+  for(const group of groups.values()){
+    const sorted=[...group].sort((a,b)=>b.preference-a.preference||a.i-b.i);
+    group.forEach((x,j)=>{result[x.i]=sorted[j].p;});
+  }
+  return result;
+}
+
 export function sortProductsForRecommendation(
   productList,
   currentLevel,
@@ -284,17 +303,9 @@ export function sortProductsForRecommendation(
 
     const bBeginner = b.beginnerFriendly ? 1 : 0;
 
-    if (aBeginner !== bBeginner) return bBeginner - aBeginner;
-    const as = scores.get(a.id), bs = scores.get(b.id);
-    if (as.evidence.eligible && bs.evidence.eligible && as.evidence.formulaVerified === true && bs.evidence.formulaVerified === true &&
-        a.category === b.category && a.texture === b.texture && a.recommendationScope === b.recommendationScope && a.sensitivitySafe === b.sensitivitySafe &&
-        JSON.stringify(as.parts) === JSON.stringify(bs.parts)) {
-      const preference = getCombinationRolePreference(b, userContext, currentLevel) - getCombinationRolePreference(a, userContext, currentLevel);
-      if (preference) return preference;
-    }
-    return (a.id ?? 0) - (b.id ?? 0);
+    return bBeginner - aBeginner || (a.id ?? 0) - (b.id ?? 0);
   });
-  return preferComparablePrice(compareDailyFormulaFitTies(compareInternalCompositionTies(ranked,scores,userContext),scores,{...userContext,level:currentLevel}), product => scores.get(product.id).total, userContext.pricePreference);
+  return preferComparablePrice(compareDailyFormulaFitTies(compareInternalCompositionTies(compareCombinationResearchTies(ranked,scores,userContext,currentLevel),scores,userContext),scores,{...userContext,level:currentLevel}), product => scores.get(product.id).total, userContext.pricePreference);
 }
 
 export function sortProductsForDisplay(productList, currentLevel) {
