@@ -14,6 +14,7 @@ import { COSMETIC_OBSERVATION_FIT_BONUS, getReviewedCosmeticObservation } from "
 import { avoidPersonalProduct, getPersonalCosmeticFit } from "./personalProductFeedback";
 import { getIngredientFamilies, getCompatibilityRisk } from "./ingredientCompatibility";
 import { getRoutineCombinationRisk } from "./routineCombination";
+import { getToneCombinationRolePreference } from "./ingredientCombinationResearch";
 import { getRoutineFitSignals } from "./routineFitContext";
 
 export function getSuggestedCosmeticGoal(plan, assessment) {
@@ -129,7 +130,11 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
       (getReviewedCosmeticObservation(p, getProductEvidenceStatus(p), level, observationContext) ? COSMETIC_OBSERVATION_FIT_BONUS : 0);
   };
   const scores = new Map(candidates.map(candidate => [candidate.id, score(candidate)]));
-  candidates.sort((a, b) => scores.get(b.id) - scores.get(a.id) || a.id - b.id);
+  const combinationPreference = p => getToneCombinationRolePreference(p,{
+    ...answers,isSensitive:profile.observationAssessment?.isSensitive===false&&!sensitiveReaction?false:undefined,
+    highIntensity:cosmeticProductProfiles[p.id]?.intensity==="high",pricePreference:readPricePreference(surveyAnswers)
+  });
+  candidates.sort((a, b) => scores.get(b.id) - scores.get(a.id) || combinationPreference(b) - combinationPreference(a) || a.id - b.id);
   const preferred = answers.serumFocus
     ? candidates.filter(p => cosmeticProductProfiles[p.id].focus === answers.serumFocus)
     : answers.experience === "tolerated_vitamin_c"
