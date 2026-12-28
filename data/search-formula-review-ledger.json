@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:56:15Z",
+  "updatedAt": "2026-12-28T14:14:25Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -7638,7 +7638,122 @@
       "publication": "merged",
       "prHead": "75024facc5575e194890100b6978c9605daf2df6",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/440",
-      "mergeCommit": "d39ddac38993b18c185ce91123124a1a3490f01b"
+      "mergeCommit": "d39ddac38993b18c185ce91123124a1a3490f01b",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "sourceUrl": "https://abib.com/product/detail.html?cate_no=94&display_group=0&product_no=200",
+        "market": "KR",
+        "sourceProductId": "200",
+        "volume": "80ml",
+        "ingredientsCount": 48,
+        "ingredientHash": "a1b750a96d35f6efd729e8bbf2b82384f826cacbb68cba4edea417159a215c65",
+        "formulaHash": "62d57ef93fabfb7627fbaa359e3d150d3350de4a510a63bd212b32471e8fa45c",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-03T12:40:12.267Z",
+        "originalArchiveRecordHashes": [
+          "717ee355389b4de3240c64483f9920fb1e1c9a52519f9889f7367d63fb0b4b17"
+        ],
+        "crossCheckUrl": "https://www.glowpick.com/products/157802",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "note": "등록 동일 국내 공식 SKU의 상품명·용량·제조국·㈜포컴퍼니·전체 표시 순서를 대조. 이전 보류 사유는 상품 정체성 파서 미인식. 과거 버전 해시와 검수일 보존.",
+        "localActualReplay": {
+          "sourceRun": 52296425208,
+          "baseline": 531,
+          "withFour": 535,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "30/30, previous shadow protection test retained"
+        },
+        "nextAction": "#1353과 #1354 검증 병합 후 원본 해시 보존 7건 직렬 통합. 전체 최신 CI 및 실제 replay 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "lookup:abib:200",
+        "formulaHash": "62d57ef93fabfb7627fbaa359e3d150d3350de4a510a63bd212b32471e8fa45c",
+        "ingredientHash": "a1b750a96d35f6efd729e8bbf2b82384f826cacbb68cba4edea417159a215c65",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "sourceUrl": "https://abib.com/product/detail.html?cate_no=94&display_group=0&product_no=200",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "돌나물추출물",
+            "raw": "돌나물추출물(1,000 ppm)",
+            "value": 1000,
+            "unit": "ppm",
+            "basis": "declared_extract_or_fermentation_material",
+            "ingredientPosition": 10
+          },
+          {
+            "ingredient": "소듐하이알루로네이트",
+            "raw": "소듐하이알루로네이트(130 ppm)",
+            "value": 130,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 11
+          },
+          {
+            "ingredient": "하이드롤라이즈드하이알루로닉애씨드",
+            "raw": "하이드롤라이즈드하이알루로닉애씨드(0.1 ppm)",
+            "value": 0.1,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 14
+          },
+          {
+            "ingredient": "하이알루로닉애씨드",
+            "raw": "하이알루로닉애씨드(0.025 ppm)",
+            "value": 0.025,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 15
+          },
+          {
+            "ingredient": "하이드록시프로필트라이모늄하이알루로네이트",
+            "raw": "하이드록시프로필트라이모늄하이알루로네이트(1 ppm)",
+            "value": 1,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 40
+          },
+          {
+            "ingredient": "소듐아세틸레이티드하이알루로네이트",
+            "raw": "소듐아세틸레이티드하이알루로네이트(0.1 ppm)",
+            "value": 0.1,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 41
+          },
+          {
+            "ingredient": "하이드롤라이즈드소듐하이알루로네이트",
+            "raw": "하이드롤라이즈드소듐하이알루로네이트(0.01 ppm)",
+            "value": 0.01,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 44
+          },
+          {
+            "ingredient": "소듐하이알루로네이트크로스폴리머",
+            "raw": "소듐하이알루로네이트크로스폴리머(0.01 ppm)",
+            "value": 0.01,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 45
+          },
+          {
+            "ingredient": "포타슘하이알루로네이트",
+            "raw": "포타슘하이알루로네이트(0.002 ppm)",
+            "value": 0.002,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 46
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [],
+        "roleInference": null
+      }
     },
     {
       "id": "lookup:abib:223",
@@ -7769,7 +7884,122 @@
       "publication": "merged",
       "prHead": "1f480e107a7833f8ebe84afcad20abce46028660",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/442",
-      "mergeCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081"
+      "mergeCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "sourceUrl": "https://abib.com/product/detail.html?cate_no=85&display_group=1&product_no=306",
+        "market": "KR",
+        "sourceProductId": "306",
+        "volume": "150ml",
+        "ingredientsCount": 41,
+        "ingredientHash": "41f1a5f861bc77deba3a001df9b8594db97f593ab738ad3953493bfe424f2420",
+        "formulaHash": "1c1f27f05571819fad47196c21e256c063ef8b1b0951d720a641c8dc279c4787",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-03T13:45:53.585Z",
+        "originalArchiveRecordHashes": [
+          "9caec32a3e5a464e98d0ef15dce2f7848654b7f5c701121ff13e654038fe50fb"
+        ],
+        "crossCheckUrl": null,
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "note": "등록 동일 국내 공식 SKU의 상품명·용량·제조국·㈜포컴퍼니·전체 표시 순서를 대조. 이전 보류 사유는 상품 정체성 파서 미인식. 과거 버전 해시와 검수일 보존.",
+        "localActualReplay": {
+          "sourceRun": 52296425208,
+          "baseline": 531,
+          "withFour": 535,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "30/30, previous shadow protection test retained"
+        },
+        "nextAction": "#1353과 #1354 검증 병합 후 원본 해시 보존 7건 직렬 통합. 전체 최신 CI 및 실제 replay 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "lookup:abib:306",
+        "formulaHash": "1c1f27f05571819fad47196c21e256c063ef8b1b0951d720a641c8dc279c4787",
+        "ingredientHash": "41f1a5f861bc77deba3a001df9b8594db97f593ab738ad3953493bfe424f2420",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "sourceUrl": "https://abib.com/product/detail.html?cate_no=85&display_group=1&product_no=306",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "돌나물추출물",
+            "raw": "돌나물추출물(103 ppm)",
+            "value": 103,
+            "unit": "ppm",
+            "basis": "declared_extract_or_fermentation_material",
+            "ingredientPosition": 12
+          },
+          {
+            "ingredient": "소듐하이알루로네이트",
+            "raw": "소듐하이알루로네이트(52 ppm)",
+            "value": 52,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 13
+          },
+          {
+            "ingredient": "하이드록시프로필트라이모늄하이알루로네이트",
+            "raw": "하이드록시프로필트라이모늄하이알루로네이트(4 ppm)",
+            "value": 4,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 17
+          },
+          {
+            "ingredient": "하이드롤라이즈드하이알루로닉애씨드",
+            "raw": "하이드롤라이즈드하이알루로닉애씨드(0.4 ppm)",
+            "value": 0.4,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 19
+          },
+          {
+            "ingredient": "소듐아세틸레이티드하이알루로네이트",
+            "raw": "소듐아세틸레이티드하이알루로네이트(0.4 ppm)",
+            "value": 0.4,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 20
+          },
+          {
+            "ingredient": "하이알루로닉애씨드",
+            "raw": "하이알루로닉애씨드(0.1 ppm)",
+            "value": 0.1,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 24
+          },
+          {
+            "ingredient": "하이드롤라이즈드소듐하이알루로네이트",
+            "raw": "하이드롤라이즈드소듐하이알루로네이트(0.04 ppm)",
+            "value": 0.04,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 29
+          },
+          {
+            "ingredient": "소듐하이알루로네이트크로스폴리머",
+            "raw": "소듐하이알루로네이트크로스폴리머(0.04 ppm)",
+            "value": 0.04,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 30
+          },
+          {
+            "ingredient": "포타슘하이알루로네이트",
+            "raw": "포타슘하이알루로네이트(0.008 ppm)",
+            "value": 0.008,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 41
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [],
+        "roleInference": null
+      }
     },
     {
       "id": "lookup:abib:328",
@@ -7901,7 +8131,77 @@
       "publication": "merged",
       "prHead": "1f480e107a7833f8ebe84afcad20abce46028660",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/442",
-      "mergeCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081"
+      "mergeCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "sourceUrl": "https://abib.com/product/%EB%B6%80%ED%99%9C%EC%B4%88-%EB%B9%84%ED%94%BC%EB%8B%A4-%EC%84%B8%EB%9F%BC-%ED%8D%BC%EB%B0%8D-%EB%93%9C%EB%A1%AD/330/category/1/display/5/?icid=MAIN.product_listmain_4",
+        "market": "KR",
+        "sourceProductId": "330",
+        "volume": "50ml",
+        "ingredientsCount": 56,
+        "ingredientHash": "d27a411f6512e414c7ae82b16cea4352c49a5357c7900fa706b461f83df5ddcf",
+        "formulaHash": "7266a0a2979c9f60fd69124cd90c5df5a1eb064f19fbab2effe5a29e83497b4e",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-03T13:45:53.585Z",
+        "originalArchiveRecordHashes": [
+          "deca889577d3bdcaff21582be79fbda6a764ef6819491704553b3fba7ec8e39b"
+        ],
+        "crossCheckUrl": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001728",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "note": "등록 동일 국내 공식 SKU의 상품명·용량·제조국·㈜포컴퍼니·전체 표시 순서를 대조. 이전 보류 사유는 상품 정체성 파서 미인식. 과거 버전 해시와 검수일 보존.",
+        "localActualReplay": {
+          "sourceRun": 52296425208,
+          "baseline": 531,
+          "withFour": 535,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "30/30, previous shadow protection test retained"
+        },
+        "nextAction": "#1353과 #1354 검증 병합 후 원본 해시 보존 7건 직렬 통합. 전체 최신 CI 및 실제 replay 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "lookup:abib:330",
+        "formulaHash": "7266a0a2979c9f60fd69124cd90c5df5a1eb064f19fbab2effe5a29e83497b4e",
+        "ingredientHash": "d27a411f6512e414c7ae82b16cea4352c49a5357c7900fa706b461f83df5ddcf",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "sourceUrl": "https://abib.com/product/%EB%B6%80%ED%99%9C%EC%B4%88-%EB%B9%84%ED%94%BC%EB%8B%A4-%EC%84%B8%EB%9F%BC-%ED%8D%BC%EB%B0%8D-%EB%93%9C%EB%A1%AD/330/category/1/display/5/?icid=MAIN.product_listmain_4",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "트루로즈오브예리코추출물",
+            "raw": "트루로즈오브예리코추출물(2,072 ppm)",
+            "value": 2072,
+            "unit": "ppm",
+            "basis": "declared_extract_or_fermentation_material",
+            "ingredientPosition": 8
+          },
+          {
+            "ingredient": "비피다발효여과물",
+            "raw": "비피다발효여과물(28.5 ppm)",
+            "value": 28.5,
+            "unit": "ppm",
+            "basis": "declared_extract_or_fermentation_material",
+            "ingredientPosition": 19
+          },
+          {
+            "ingredient": "비피다발효용해물",
+            "raw": "비피다발효용해물(13 ppm)",
+            "value": 13,
+            "unit": "ppm",
+            "basis": "declared_extract_or_fermentation_material",
+            "ingredientPosition": 20
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [
+          "주름개선",
+          "미백"
+        ],
+        "roleInference": null
+      }
     },
     {
       "id": "lookup:abib:366",
@@ -7975,7 +8275,69 @@
       "publication": "merged",
       "prHead": "1f480e107a7833f8ebe84afcad20abce46028660",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/442",
-      "mergeCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081"
+      "mergeCommit": "5b1b20b609c33ca187ed78767bcd09c6c0ec0081",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "sourceUrl": "https://pages.abib.com/product/detail.html?cate_no=74&display_group=1&product_no=366",
+        "market": "KR",
+        "sourceProductId": "366",
+        "volume": "200ml",
+        "ingredientsCount": 52,
+        "ingredientHash": "37fcc4e1c0a028e3a539995036b042b1a51bd369200b46726c4e242e97e1f726",
+        "formulaHash": "806d5f16642848925e3ff8b146120f33ea21bdaf84e6bcb02624910d7cd03dca",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-03T13:45:53.585Z",
+        "originalArchiveRecordHashes": [
+          "24cd373e42965dcfea6198c7bcf498213e218beede90c7d7a8257efcc791051a"
+        ],
+        "crossCheckUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000201363",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "note": "등록 동일 국내 공식 SKU의 상품명·용량·제조국·㈜포컴퍼니·전체 표시 순서를 대조. 이전 보류 사유는 상품 정체성 파서 미인식. 과거 버전 해시와 검수일 보존.",
+        "localActualReplay": {
+          "sourceRun": 52296425208,
+          "baseline": 531,
+          "withFour": 535,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "30/30, previous shadow protection test retained"
+        },
+        "nextAction": "#1353과 #1354 검증 병합 후 원본 해시 보존 7건 직렬 통합. 전체 최신 CI 및 실제 replay 확인."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "lookup:abib:366",
+        "formulaHash": "806d5f16642848925e3ff8b146120f33ea21bdaf84e6bcb02624910d7cd03dca",
+        "ingredientHash": "37fcc4e1c0a028e3a539995036b042b1a51bd369200b46726c4e242e97e1f726",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "sourceUrl": "https://pages.abib.com/product/detail.html?cate_no=74&display_group=1&product_no=366",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "글루코노락톤",
+            "raw": "글루코노락톤(50,000 ppm)",
+            "value": 50000,
+            "unit": "ppm",
+            "basis": "declared_ingredient_in_list",
+            "ingredientPosition": 4
+          },
+          {
+            "ingredient": "트루로즈오브예리코추출물",
+            "raw": "트루로즈오브예리코추출물(440 ppm)",
+            "value": 440,
+            "unit": "ppm",
+            "basis": "declared_extract_or_fermentation_material",
+            "ingredientPosition": 18
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "manufacturerFunctionalClaim": [
+          "주름개선",
+          "미백"
+        ],
+        "roleInference": null
+      }
     },
     {
       "id": "lookup:abib:428",
@@ -29721,6 +30083,14 @@
         "beforeLookupId": "listed:2779877fadfe95df22580931",
         "afterLookupId": "listed:2779877fadfe95df22580931",
         "failedRunId": 52077315995
+      },
+      "publicationHoldEvidence20261228": {
+        "status": "verified_source_identity_mismatch",
+        "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "note": "등록 출처 1280은 50ml 제품 53성분. 국내 올리브영 15ml 별도 상품. 79성분 제3자 단서는 현행 15ml 법정 고시 또는 포장으로 확인 필요.",
+        "activeSourceModified": false
       }
     },
     {
@@ -30118,6 +30488,14 @@
         "activeInObservedMain": true,
         "priorIssue": true,
         "failedRunId": 52077315995
+      },
+      "publicationHoldEvidence20261228": {
+        "status": "new_official_disclosure_formula_conflicts",
+        "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "note": "동일 에이블샵 200ml 상품의 현행 고시 50개와 보존 처방 48개가 7번째부터 다름. 구형 판매처 고시와 리뉴얼 단서가 존재. 현행 포장/출고 버전 구분과 처방 변경 심사 필요.",
+        "activeSourceModified": false
       }
     },
     {
@@ -67377,7 +67755,15 @@
         "mainCommit": "2a7767689e797458020d5e0b18c611ee1dcfeb7d"
       },
       "reason": "올리브영 A000000260515 15ml 리필 기획(본품 15ml+리필 15ml) 직접 확인. 공식 1914 단품 15ml 전성분 88개 순서와 기존 기록 일치, 공식 2030 리필도 88개 순서 일치. 단품/리필 기획 SKU 대상 연결 근거가 아직 불충분하므로 자동 동일 처방 확정 또는 재생성 금지. 실제 replay identity_fields_mismatch 유지.",
-      "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay."
+      "nextAction": "현행 국내 기획 상품 동봉 본품/리필 및 공식 1914/2030 간 구성이 동일하다는 실제 상품 고시/제조사 근거 확인, 현재 처방 해시 보존 및 정확 ID별 replay.",
+      "publicationHoldEvidence20261228": {
+        "status": "kit_identity_link_unverified",
+        "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260515",
+        "checkedAt": "2026-12-28T14:13:42Z",
+        "catalogCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+        "note": "15ml 본품+15ml 리필 기획 확인. 구성품별 전성분·공식 SKU 1914/2030 연결은 고시 원문 확보 필요.",
+        "activeSourceModified": false
+      }
     },
     {
       "id": "listed:3f0790c4840bb29bf021a058",
@@ -108857,6 +109243,34 @@
       ],
       "latestReadOnlyReplayStep": "success",
       "publicationGuardEarlierObservation": "all five statuses absent at 12:57Z; must recheck immediately before merge"
+    },
+    "latestEvidenceBatch": {
+      "checkedAt": "2026-12-28T14:13:42Z",
+      "sourceRun": 52296425208,
+      "latestHead": "3a1b3c81f10cd1d7a71d5fe94d93eebf01b78fc9",
+      "latestBase": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+      "replayRun": 52307163911,
+      "wholeAppTests": 3632,
+      "replayApprovedBatchOutput": 528,
+      "localAdditionalPreviouslyReviewed": 3,
+      "newlyReviewedArchiveOnly": 4,
+      "combinedCandidateOutput": 535,
+      "localOutputLost": 0,
+      "localOutputModified": 0,
+      "archiveVersionsLost": 0,
+      "bridgeTests": "30/30",
+      "remainingOriginalActive": 113,
+      "remainingArchiveOnly": 160,
+      "remainingTotal": 273,
+      "blockingPublicationRun": 52308686642,
+      "blockingPublicationStatus": "in_progress",
+      "candidateIds": [
+        "lookup:abib:306",
+        "lookup:abib:366",
+        "lookup:abib:330",
+        "lookup:abib:200"
+      ],
+      "publication": "local_candidate_only"
     }
   }
 }
