@@ -10,8 +10,8 @@ const families = {
 };
 const familyCache = new WeakMap();
 const intensiveFamilies = ["acid", "retinoid", "benzoyl"];
-// Butyloctyl salicylate is a distinct ester used in sunscreen formulas.
-const butyloctylSalicylate = /^(?:부틸옥틸살리실레이트|butyloctyl salicylate)$/iu;
+// Fragrance and UV-filter salicylate esters are not exfoliant evidence.
+const nonExfoliatingSalicylates = /^(?:부틸옥틸살리실레이트|벤질살리실레이트|에틸헥실살리실레이트|옥틸살리실레이트|butyloctyl salicylate|benzyl salicylate|ethylhexyl salicylate|octyl salicylate)(?:\s*\([\d,.\s]+(?:ppm|%)\))?$/iu;
 
 export const hasIntensiveActives = list => list.some(family => intensiveFamilies.includes(family));
 
@@ -21,7 +21,7 @@ export function getIngredientFamilies(product) {
   const verified = product.evidence?.domesticFormulaVerified && product.evidence?.fullIngredientsVerified;
   const names = [product.name ?? "", ...(verified ? product.fullIngredients ?? [] : [])];
   const result = Object.entries(families).filter(([family, pattern]) => names.some(name =>
-    pattern.test(name) && (family !== "acid" || !butyloctylSalicylate.test(name.trim())),
+    pattern.test(name) && (family !== "acid" || !nonExfoliatingSalicylates.test(name.trim())),
   )).map(([family]) => family);
   familyCache.set(product, result);
   return result;
