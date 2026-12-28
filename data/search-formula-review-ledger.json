@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T12:53:38Z",
+  "updatedAt": "2026-12-28T13:09:25Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -108770,6 +108770,19 @@
     "reviewRecords": "동일 ID records.latestActualOfficialRecheck + publicFormulaInformation. 새 활성 기록의 checkedAt은 실제 확인일, 원본 record/hash/old checkedAt 유지.",
     "remaining": "최신 재생에서 3건의 대상만 신규 일치 후보. 나머지 1637/1619/1638/1636은 등록 현행 링크 직접 확인 불가, 다른 SKU·함량표 차이는 구분 보류. 114+165 원래 미복구 큐의 최신 ID 재계산 후 이어서 검수.",
     "publication": "staged_local_replay_only_not_main_not_production",
-    "nextAction": "#1353 병합 뒤 기존 archive 원본/hold/해시 유지 3건 증분 통합, #1354 회귀 조건 유지, latest main full CI+combined replay+5-state gate 후 SHA 고정 병합. 중복 CI 금지."
+    "nextAction": "#1353 병합 뒤 기존 archive 원본/hold/해시 유지 3건 증분 통합, #1354 회귀 조건 유지, latest main full CI+combined replay+5-state gate 후 SHA 고정 병합. 중복 CI 금지.",
+    "unrecoveredOriginalActiveCount": 113,
+    "unrecoveredArchiveOnlyCount": 164,
+    "totalOriginalUnrecovered": 277,
+    "latestMainGateObservation": {
+      "checkedAt": "2026-12-28T13:09:25Z",
+      "status": "CI_wait_not_merge_eligible",
+      "remainingChecks": [
+        52298361285,
+        52298361275
+      ],
+      "latestReadOnlyReplayStep": "success",
+      "publicationGuardEarlierObservation": "all five statuses absent at 12:57Z; must recheck immediately before merge"
+    }
   }
 }
