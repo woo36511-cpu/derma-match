@@ -36,6 +36,7 @@ const runtimeInputs=[
   "src/utils/legacyBasicCareRestoration.js",
   "src/utils/dailyBasicCareReview.js",
   "src/utils/dailyFormulaFit.js",
+  "src/utils/publicProductComparison.js",
   "src/data/verifiedRoutineFormulas.json",
   "src/data/catalogQualificationEvidence.json",
   "src/data/catalogRecommendationApprovals.json",
