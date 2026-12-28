@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T09:49:48Z",
+  "updatedAt": "2026-12-28T09:53:00Z",
   "catalogCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -70153,8 +70153,17 @@
           "status": "separate staged quarantine regression; no test weakening; verify latest combined tree before merge"
         },
         "1355": {
-          "head": "51f0243ce406cd7249eb33c79320a029fe6d3c9b",
-          "status": "five actual exact existing formula rechecks, pending #1353 dependency and CI"
+          "head": "74f0ddf6ad3a8913f3363a459467455913693016",
+          "status": "current head CI pending; initial proposal CI detected historical approval timestamp replay mismatch (not formula/approval mutation)",
+          "initialHead": "51f0243ce406cd7249eb33c79320a029fe6d3c9b",
+          "failedRun": 52269628252,
+          "failedTest": "basicCareQualificationProposal.test.js exact Dec22 cohort",
+          "approvedIds": [
+            "listed:26dcabf5db4dd8d196f5c1a5",
+            "listed:c5fbfbab9ee2b2819a452f7d"
+          ],
+          "repair": "Historical exact cohort replay pins original approval time and formula hash; separate live replay demands identical rows except rechecked current formula timestamps, with every live runtime safety and experience check retained. Registry untouched. No weakening.",
+          "currentFormulaOnlyChanges": 5
         }
       },
       "recheckDetails": [
@@ -70242,7 +70251,7 @@
       "productionPublicationVerified": false,
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
-      "handoff": "Brand publication coordination: use existing six-hour slot only following #1353/#1354/#1355 verified merges; verify production READY/alias and display. The numbers here are replay results, not production counts."
+      "handoff": "Brand publication coordination: use existing six-hour slot for approved and fully validated changes; do not initiate extra deployment or merge unvalidated follow-ups. #1354 quarantine fixture separation still requires latest combined verification. Verify production READY/alias and display. The numbers here are replay results, not production counts."
     },
     "status": "confirmed_actual_main_formula_archive_transition",
     "firstObservedAt": "2026-12-04T20:59:38.000Z",
