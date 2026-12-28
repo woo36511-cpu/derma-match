@@ -78,7 +78,23 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(dec22Ids.size).toBe(15);
  const preDec22={...registry,records:registry.records.filter(p=>!dec22Ids.has(p.lookupId))};
  const replayDec22=await proposeBasicCareApprovals({...proposalArgs,registry:preDec22,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
- expect(replayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22);
+ // The historical approval snapshot must remain immutable even after an
+ // exact same-formula recheck. Check both historical and live proposals.
+ const recheckedDec22={
+  "listed:26dcabf5db4dd8d196f5c1a5":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"388a16dcd3c9bfbf736a91ec11eff63b9d090cfbea658496c692ff64a2a977af"},
+  "listed:c5fbfbab9ee2b2819a452f7d":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"d28e946961918241625f31ef167bae0d89d90380818c5c191049f2847915e63a"}
+ };
+ const historicalFormulas={...formulas};
+ for(const [id,proof] of Object.entries(recheckedDec22)){
+  const recorded=dec22.find(record=>record.lookupId===id);
+  expect(recorded).toMatchObject({checkedAt:proof.checkedAt,formulaHash:proof.formulaHash});
+  expect(await fingerprint(formulas[id])).toBe(proof.formulaHash);
+  expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
+  historicalFormulas[id]={...formulas[id],checkedAt:proof.checkedAt};
+ }
+ const historicalReplayDec22=await proposeBasicCareApprovals({...proposalArgs,formulas:historicalFormulas,registry:preDec22,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
+ expect(historicalReplayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22);
+ expect(replayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22.map(record=>recheckedDec22[record.lookupId]?{...record,checkedAt:formulas[record.lookupId].checkedAt}:record));
  for(const record of dec22){
   expect(record.formulaHash).toBe(await fingerprint(formulas[record.lookupId]));
   const actual=bands.filter(band=>byBand[band].some(p=>p.id===record.lookupId&&p.formulaHash===record.formulaHash));
