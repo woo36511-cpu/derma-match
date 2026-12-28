@@ -15,7 +15,8 @@ permissions:
 jobs:
   replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Full serial app regression exceeded 30 minutes on the actual photo candidate.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:

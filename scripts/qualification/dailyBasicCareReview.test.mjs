@@ -48,3 +48,21 @@ test('sunscreen daily minimum additionally requires exact reviewed SPF/PA, not a
  assert.deepEqual(record.dailyReview.sunProtection,sun.value);assert.equal(record.hydrationLevel,null);
  assert.equal(daily.buildRecord({...a,evidence:{...e,facts:{sunProtection:{...sun,value:{spf:'100',pa:'++++'}}}}}),null);
 });
+
+test('ordinary target description without current texture or current verification is optional; exclusions are not',()=>{
+ const cases=[
+  {value:'oily',quote:'지성 피부 권장'},
+  {value:'oily',quote:'지성 피부 권장',checkedAt:'2025-01-01'},
+ ];
+ for(const t of cases){
+  const evidence=entry({skinTarget:{...fact(t.value),...t}});
+  const record=daily.buildRecord({...args,evidence});
+  assert.ok(record);
+  assert.equal(record.scope,'general_adult_daily_formula_toner');
+  assert.equal(record.skinTargetReview,undefined);
+  assert.equal(record.hydrationLevel,null);
+ }
+ for(const t of [{value:'oily',quote:'지성 피부 전용'},{value:'oily',quote:'건성 피부 사용 금지'},{value:'bogus',quote:'알 수 없음'},{value:'oily',quote:'지성 피부 권장',unresolvedConflict:true}]){
+  assert.equal(daily.buildRecord({...args,evidence:entry({skinTarget:{...fact(t.value),...t}})}),null);
+ }
+});
