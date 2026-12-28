@@ -58,6 +58,9 @@ test("real approved Avene formula: reviewed optional texture changes preference 
  const fp=f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
  const before=JSON.stringify({registry,actualFormulas,actualEvidence});
  const original=actualEvidence[id];
+ expect(original.facts.texture).toEqual(batch[id].facts.texture);
+ const historicalEvidence={...actualEvidence,[id]:{...original,facts:{...original.facts}}};
+ delete historicalEvidence[id].facts.texture;
  expect(fp(actualFormulas[id])).toBe(batch[id].formulaHash);
  // CRA's jsdom test realm lacks structuredClone. These inputs are JSON
  // ledgers; use a scoped JSON clone only in that realm, leaving the Node
@@ -66,12 +69,15 @@ test("real approved Avene formula: reviewed optional texture changes preference 
  let merged;
  try{
   if(typeof originalClone!=="function")globalThis.structuredClone=value=>JSON.parse(JSON.stringify(value));
-  merged=mergeEvidence({main:actualEvidence,batches:[batch],formulas:actualFormulas,listings:listings(baseListings,expansion,retail,listedSources),fingerprint:fp});
+  merged=mergeEvidence({main:historicalEvidence,batches:[batch],formulas:actualFormulas,listings:listings(baseListings,expansion,retail,listedSources),fingerprint:fp});
  }finally{
   if(typeof originalClone!=="function")delete globalThis.structuredClone;
  }
  expect(merged.approvalEffect).toBe("none");
  expect(merged.added).toEqual([]);
+ expect(merged.updated).toEqual([id]);
+ expect(merged.addedFacts).toEqual([{id,field:"texture"}]);
+ expect(merged.evidence).toEqual(actualEvidence);
  expect(merged.evidence[id].observations).toEqual(original.observations);
  const records=registry.records;
  const safety={blocked:false},routineReview={safetyBlocked:false,personalProductFeedback:{avoided:new Set()}};
@@ -80,8 +86,8 @@ test("real approved Avene formula: reviewed optional texture changes preference 
   const inputs={safety,context:{level,mainConcern,isSensitive:false,troubleScore:0,careNeeds:{lightTextureNeed:8}},routineReview,retained:[],slotReviews:{}};
   const confirmation={adult:true,dry:level===3,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
   const select=evidenceData=>selectReviewedBasicCare({inputs,confirmation,records,evidenceData,fingerprint:async f=>fp(f),now:at});
-  const a=(await select(actualEvidence)).filter(x=>x.slot==="cream");
-  const b=(await select(merged.evidence)).filter(x=>x.slot==="cream");
+  const a=(await select(historicalEvidence)).filter(x=>x.slot==="cream");
+  const b=(await select(actualEvidence)).filter(x=>x.slot==="cream");
   expect(a.map(x=>[x.id,x.formulaHash]).sort()).toEqual(b.map(x=>[x.id,x.formulaHash]).sort());
   const p=b.find(x=>x.id===id),old=a.find(x=>x.id===id);
   expect(old).toBeTruthy();
