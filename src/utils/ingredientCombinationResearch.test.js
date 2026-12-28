@@ -1,6 +1,7 @@
 import { getFormulaCombinationResearch, getLayerRiskResearch, getCombinationRolePreference, getToneCombinationRolePreference, getMoisturizerAdjunctResearch } from "./ingredientCombinationResearch";
 import { getRoutineStackingRisk } from "./routineCombination";
 import { products } from "../data/products";
+import { compareCombinationResearchTies } from "./recommendationScoring";
 import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 
 const product=(...fullIngredients)=>({name:"fixture",category:"cream",fullIngredients,evidence:{domesticFormulaVerified:true,fullIngredientsVerified:true}});
@@ -64,4 +65,18 @@ test("census of verified formula candidates and runtime products never assigns e
  }
  for(const p of products)for(const m of getFormulaCombinationResearch(p))expect(m.productEffect).toBe("unconfirmed");
  console.info("combination research census",JSON.stringify({verified:Object.keys(verifiedFormulas).length,counts}));
+});
+
+test("actual recommendation tie comparator never displaces higher score or unverified evidence",()=>{
+ const basic={...product("글리세린"),id:10001,texture:"rich",sensitivitySafe:false,beginnerFriendly:true};
+ const supported={...product("글리세린","페트롤라툼"),id:10002,texture:"rich",sensitivitySafe:false,beginnerFriendly:true};
+ const score={total:10,moistureDistance:0,parts:{careFit:10},evidence:{eligible:true,formulaVerified:true}};
+ const ranked=[basic,supported];
+ const scores=new Map([[basic.id,score],[supported.id,score]]);
+ expect(compareCombinationResearchTies(ranked,scores,dry,3)).toEqual([supported,basic]);
+ expect(compareCombinationResearchTies(ranked,scores,{...dry,pricePreference:"important"},3)).toEqual(ranked);
+ scores.set(supported.id,{...score,total:9});
+ expect(compareCombinationResearchTies(ranked,scores,dry,3)).toEqual(ranked);
+ scores.set(supported.id,{...score,evidence:{eligible:true,formulaVerified:false}});
+ expect(compareCombinationResearchTies(ranked,scores,dry,3)).toEqual(ranked);
 });
