@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:56:09Z",
-  "baseCommit": "287a181286455373d8ffa33cc309e467c671bda0",
+  "updatedAt": "2026-12-28T06:49:35Z",
+  "baseCommit": "10923acbca501ffd29be26c9fe71ea9977291c96",
   "queue": [
     {
       "key": "비오투름",
@@ -2385,14 +2385,14 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "톰",
+  "nextBrandKey": "티스",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
     "brandsFullyCovered": 35,
-    "newCandidates": 816,
-    "pendingPublication": 437,
-    "pendingPublicationCountBasis": "직전 인계 대기 통계 + 토리든 SKU228 1개. 전체 기준 재산출 미실시."
+    "newCandidates": 821,
+    "pendingPublication": 441,
+    "pendingPublicationCountBasis": "직전 통계 + 신규 검색 후보 5 − 토리든 병합 1. 전체 수치 재계산 미실시."
   },
   "brands": {
     "스콧해미쉬": {
@@ -85890,13 +85890,15 @@
           "market": "KR",
           "discontinuedStatus": "unconfirmed",
           "stockStatus": "official_purchase_unavailable_but_domestic_standalone_retail_available",
-          "registration": "search_pr_open_pending_ci",
+          "registration": "merged_main_pending_production",
           "pr": 1349,
           "head": "7b56d40619b3c571a736b610e26b97856db30a38",
-          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake",
+          "formulaReviewStatus": "search_merged_pending_formula_review",
           "photoReviewStatus": "official_reference_confirmed_pending_collection_review",
           "scopeEvidence": "국내 공식 SKU228 본품과 올리브영 A000000207111의 200g 단품. 200ml 젤 로션 lookup:torriden:2272와 상품명이 다르고 공식 SKU가 별개.",
-          "photoIntakeCommit": "730415a9788638c398076885fc4e02af01693ab5"
+          "photoIntakeCommit": "d56a5f90b3ca1631268bf49deab0e6527517dfd0",
+          "mergeCommit": "10923acbca501ffd29be26c9fe71ea9977291c96",
+          "formulaIntakeCommit": "09e9b38bbda0b14db6997c3894b75d66a8bc9572"
         }
       ],
       "latestArtifact": {
@@ -86499,7 +86501,7 @@
       "aliases": [
         "THOME"
       ],
-      "checkedAt": "2026-12-21T19:48:00.000Z",
+      "checkedAt": "2026-12-28T06:49:35Z",
       "status": "partial",
       "sources": [
         {
@@ -86603,7 +86605,14 @@
           "salesEvidenceUrl": "https://www.athomecorp.com/news_detail_thome/74",
           "mergeCommit": "04cfe4ad55b4ce271e2dce5d8f2bcb12d02b63ff"
         }
-      ]
+      ],
+      "lastIndependentSourceCheck": {
+        "official": "https://thome.kr/category/daily-care/96/",
+        "OliveYoung": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A016033",
+        "Hwahae": "https://www.hwahae.co.kr/products/2194572",
+        "Glowpick": "https://www.glowpick.com/products/180774",
+        "result": "혼합형 SKU192는 공식 사용법상 15g 앰플+60ml 워터 두 제형을 직접 혼합하는 키트. 단일 완제품 등록 보류. 프로그램·리필 제외."
+      }
     },
     "투비건": {
       "brand": "투비건",
@@ -86611,7 +86620,7 @@
         "TOvegan",
         "Tovegan"
       ],
-      "checkedAt": "2026-12-21T20:52:00.000Z",
+      "checkedAt": "2026-12-28T06:49:35Z",
       "status": "partial",
       "sources": [
         {
@@ -86718,15 +86727,65 @@
           "representativeImageUrl": "https://tovegan.co.kr/web/product/big/202612/c808026c76f568c4e706d185a155f6ea.jpg",
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
           "mergeCommit": "34237b0d7c3ce34e598deddcb6966ae620247bb8"
+        },
+        {
+          "id": "listed:d2367ce7b7813fc026958004",
+          "name": "투비건 컬러푸드 시리즈 레드 레미디 토너",
+          "brand": "투비건",
+          "brandAlias": "Tovegan",
+          "category": "toner",
+          "volume": "150ml",
+          "sourceProductId": "313",
+          "listingUrl": "https://yo-go.co.kr/product/%ED%88%AC%EB%B9%84%EA%B1%B4-%EB%A0%88%EB%93%9C-%EB%A0%88%EB%AF%B8%EB%94%94-%ED%86%A0%EB%84%88-150ml/313/category/1023/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-28T06:49:35Z",
+          "registration": "search_pr_open_pending_ci",
+          "pr": 1350,
+          "head": "3ae3bd39e217dfb44276380cbfb7a04cdf196f46",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_listing_confirmed_stock_not_a_registration_gate",
+          "representativeImageUrl": "https://yo-go.co.kr/web/product/small/202406/0fe824aacbc68627276f5f303c2bb153.jpg",
+          "imageSource": "https://yo-go.co.kr/product/%ED%88%AC%EB%B9%84%EA%B1%B4-%EB%A0%88%EB%93%9C-%EB%A0%88%EB%AF%B8%EB%94%94-%ED%86%A0%EB%84%88-150ml/313/category/1023/display/1/",
+          "photoIntakeCommit": "e796ca9564d03f1df7cc1dde05f52c73154bddba",
+          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake"
+        },
+        {
+          "id": "listed:19475fc76f15e85fdecfe749",
+          "name": "투비건 컬러푸드 시리즈 오렌지 오아시스 세럼",
+          "brand": "투비건",
+          "brandAlias": "Tovegan",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "314",
+          "listingUrl": "https://yo-go.co.kr/product/%ED%88%AC%EB%B9%84%EA%B1%B4-%EC%98%A4%EB%A0%8C%EC%A7%80-%EC%98%A4%EC%95%84%EC%8B%9C%EC%8A%A4-%EC%84%B8%EB%9F%BC-50ml/314/category/1023/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-28T06:49:35Z",
+          "registration": "search_pr_open_pending_ci",
+          "pr": 1350,
+          "head": "3ae3bd39e217dfb44276380cbfb7a04cdf196f46",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_listing_confirmed_stock_not_a_registration_gate",
+          "representativeImageUrl": "https://yo-go.co.kr/web/product/small/202406/9bd0f0903ce15bc8e8e9ac8b8dea4e5d.jpg",
+          "imageSource": "https://yo-go.co.kr/product/%ED%88%AC%EB%B9%84%EA%B1%B4-%EC%98%A4%EB%A0%8C%EC%A7%80-%EC%98%A4%EC%95%84%EC%8B%9C%EC%8A%A4-%EC%84%B8%EB%9F%BC-50ml/314/category/1023/display/1/",
+          "photoIntakeCommit": "e796ca9564d03f1df7cc1dde05f52c73154bddba",
+          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake"
         }
-      ]
+      ],
+      "lastIndependentSourceCheck": {
+        "official": "https://www.tovegan.co.kr/category/%241/23/",
+        "Hwahae": "https://www.hwahae.co.kr/goods/47336",
+        "Glowpick": "https://www.glowpick.com/products/149313/details",
+        "result": "국내 판매처 제품번호 313·314의 단품, 용량, 제품 라벨 확인. 공식 SKU9/10의 +GIFT 및 동일 제품 조합으로 별도 ID 미생성. 크림 단품 직접 열람 실패와 판매처 추가 구성만 확인해 보류."
+      }
     },
     "트러블레스": {
       "brand": "트러블레스",
       "aliases": [
         "Troubless"
       ],
-      "checkedAt": "2026-12-21T20:52:00.000Z",
+      "checkedAt": "2026-12-28T06:49:35Z",
       "status": "partial",
       "sources": [
         {
@@ -86951,14 +87010,19 @@
           "photoReviewStatus": "official_product_page_image_candidate_pending_independent_review",
           "mergeCommit": "34237b0d7c3ce34e598deddcb6966ae620247bb8"
         }
-      ]
+      ],
+      "lastIndependentSourceCheck": {
+        "official": "https://troubless.kr/product/list.html?cate_no=72",
+        "OliveYoung": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158225",
+        "result": "클리어 젤 크림 15ml SKU38은 공식몰/올리브영에서 티트리 국소 스팟 제품으로 제시. 전체 얼굴 보습제 근거가 없어 분류 경계 보류. 기존 8개 ID 최신 main에 있음."
+      }
     },
     "티르티르": {
       "brand": "티르티르",
       "aliases": [
         "TIRTIR"
       ],
-      "checkedAt": "2026-12-21T21:47:59.000Z",
+      "checkedAt": "2026-12-28T06:49:35Z",
       "status": "partial",
       "sources": [
         {
@@ -87164,8 +87228,84 @@
           "mergeCommit": "897754b6a0c05a45af09e4fa5fc1af478096ac3c",
           "productionDeploymentId": "dpl_5FBtRV8xnHsGGp44Vivq52gdTyqc",
           "productionCheckedAt": "2026-12-22T00:48:00.000Z"
+        },
+        {
+          "id": "listed:84b8840011296df2cc6aecd7",
+          "name": "티르티르 아이스 쿨링 워터 드롭 세럼",
+          "brand": "티르티르",
+          "brandAlias": "TIRTIR",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1843",
+          "listingUrl": "https://tirtir.co.kr/product/%EC%95%84%EC%9D%B4%EC%8A%A4-%EC%BF%A8%EB%A7%81-%EC%9B%8C%ED%84%B0-%EB%93%9C%EB%A1%AD-%EC%84%B8%EB%9F%BC/1843",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-28T06:49:35Z",
+          "registration": "search_pr_open_pending_ci",
+          "pr": 1350,
+          "head": "3ae3bd39e217dfb44276380cbfb7a04cdf196f46",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_listing_confirmed_stock_not_a_registration_gate",
+          "representativeImageUrl": null,
+          "imageSource": null,
+          "photoIntakeCommit": "e796ca9564d03f1df7cc1dde05f52c73154bddba",
+          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake"
+        },
+        {
+          "id": "listed:6c5e3d38e5d5b69fd2b74418",
+          "name": "티르티르 PHA 15% 세럼",
+          "brand": "티르티르",
+          "brandAlias": "TIRTIR",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "2001",
+          "listingUrl": "https://tirtir.co.kr/product/pha-15-%EC%84%B8%EB%9F%BC/2001/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-28T06:49:35Z",
+          "registration": "search_pr_open_pending_ci",
+          "pr": 1350,
+          "head": "3ae3bd39e217dfb44276380cbfb7a04cdf196f46",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_listing_confirmed_stock_not_a_registration_gate",
+          "representativeImageUrl": null,
+          "imageSource": null,
+          "photoIntakeCommit": "e796ca9564d03f1df7cc1dde05f52c73154bddba",
+          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake"
+        },
+        {
+          "id": "listed:44c38081c1bd87d4e002760f",
+          "name": "티르티르 글로시 코팅 미스트",
+          "brand": "티르티르",
+          "brandAlias": "TIRTIR",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "1999",
+          "listingUrl": "https://www.tirtir.co.kr/product/%EA%B8%80%EB%A1%9C%EC%8B%9C-%EC%BD%94%ED%8C%85-%EB%AF%B8%EC%8A%A4%ED%8A%B8/1999/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-28T06:49:35Z",
+          "registration": "search_pr_open_pending_ci",
+          "pr": 1350,
+          "head": "3ae3bd39e217dfb44276380cbfb7a04cdf196f46",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_listing_confirmed_stock_not_a_registration_gate",
+          "representativeImageUrl": null,
+          "imageSource": null,
+          "photoIntakeCommit": "e796ca9564d03f1df7cc1dde05f52c73154bddba",
+          "formulaReviewStatus": "pending_search_merge_then_formula_source_intake"
         }
-      ]
+      ],
+      "lastIndependentSourceCheck": {
+        "official": "https://www.tirtir.co.kr/category/skincare/203/",
+        "artifact": {
+          "runId": 52232951376,
+          "artifactId": 18025496834,
+          "configuredPathsExhausted": false,
+          "reason": "robots_unavailable_or_unrecognized"
+        },
+        "result": "공식 상세 SKU1843/2001 에센스 단계, 1999 얼굴 보습용 분사와 국내 용량 확인. 2196 공개 상세가 공식 홈으로 이동해 원문 직접 미확인. 패밀리세일/합포장/색조는 신규에서 제외."
+      }
     },
     "티스": {
       "brand": "티스",
@@ -101968,7 +102108,7 @@
       ],
       "mainCommit": "9c746e25517b2d482befda6054df6c57139d7407"
     },
-    "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
+    "latestObservedMain": "10923acbca501ffd29be26c9fe71ea9977291c96",
     "brandSearchEvidenceHandoffPaparecipe": {
       "checkedAt": "2026-12-22T03:47:29.000Z",
       "searchPr": 1214,
@@ -106392,8 +106532,8 @@
       "formulaIntakeCommit": "d69b9a2cf57d85b4e35c9472bace9976cca372b1"
     },
     "latestProductionGateCheck": {
-      "checkedAt": "2026-12-28T05:50:00Z",
-      "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
+      "checkedAt": "2026-12-28T06:49:35Z",
+      "latestObservedMain": "10923acbca501ffd29be26c9fe71ea9977291c96",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "readyState": "READY",
@@ -106405,12 +106545,12 @@
       "latestPublicationConclusion": "failure",
       "recoveryRunId": 52233957193,
       "recoveryConclusion": "success_no_dispatch_current_slot_attempt_exists",
-      "latestMainAppCiRunId": 52227075927,
-      "latestMainAppCiConclusion": "success",
+      "latestMainAppCiRunId": 52241897388,
+      "latestMainAppCiConclusion": "in_progress",
       "status": "current_slot_used_minimum_6h_not_elapsed",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음.",
+      "reason": "기존 생산 alias 동일 READY. 이전 요청 6시간 미경과. 신규 운영 배포/검색 확인 대상 없음.",
       "productionCatalogCount": 9242,
       "smokeSamples": [
         {
@@ -106433,27 +106573,31 @@
     "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T05:50:00Z",
-    "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
+    "checkedAt": "2026-12-28T06:49:35Z",
+    "latestObservedMain": "10923acbca501ffd29be26c9fe71ea9977291c96",
     "checkedBrands": [
-      "토리든",
-      "토코보",
-      "톡스앤필",
-      "톤28"
+      "톰",
+      "투비건",
+      "트러블레스",
+      "티르티르"
     ],
-    "newCandidates": 1,
-    "mainSearchRegistered": 0,
+    "newCandidates": 5,
+    "mainSearchRegistered": 1,
     "productionSearchVerified": 0,
-    "searchPr": 1349,
-    "searchPrHead": "7b56d40619b3c571a736b610e26b97856db30a38",
-    "searchPrValidationRunId": 52234482469,
-    "searchPrStatus": "open_mergeable_full_ci_pending",
-    "photoIntakeMatched": 1,
-    "formulaIntakeMatched": 0,
-    "photoReferenceConfirmed": 1,
+    "searchPr": 1350,
+    "searchPrHead": "3ae3bd39e217dfb44276380cbfb7a04cdf196f46",
+    "searchPrValidationRunId": 52242320501,
+    "searchPrStatus": "open_ci_pending",
+    "mergedSearchPr": 1349,
+    "searchMergeCommit": "10923acbca501ffd29be26c9fe71ea9977291c96",
+    "photoIntakeMatched": 6,
+    "photoReferencesForNewCandidates": 2,
+    "photoIntakeCommit": "e796ca9564d03f1df7cc1dde05f52c73154bddba",
+    "formulaIntakeMatched": 1,
+    "formulaIntakeCommit": "09e9b38bbda0b14db6997c3894b75d66a8bc9572",
     "production": {
-      "checkedAt": "2026-12-28T05:56:09Z",
-      "latestObservedMain": "287a181286455373d8ffa33cc309e467c671bda0",
+      "checkedAt": "2026-12-28T06:49:35Z",
+      "latestObservedMain": "10923acbca501ffd29be26c9fe71ea9977291c96",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "readyState": "READY",
@@ -106465,12 +106609,12 @@
       "latestPublicationConclusion": "failure",
       "recoveryRunId": 52233957193,
       "recoveryConclusion": "success_no_dispatch_current_slot_attempt_exists",
-      "latestMainAppCiRunId": 52227075927,
-      "latestMainAppCiConclusion": "success",
+      "latestMainAppCiRunId": 52241897388,
+      "latestMainAppCiConclusion": "in_progress",
       "status": "current_slot_used_minimum_6h_not_elapsed",
       "deploymentRequestedThisRound": false,
       "productionSearchVerifiedThisRun": 0,
-      "reason": "운영 alias READY. 이전 요청 후 최소 6시간 미경과 및 최신 정기 게시 실패 지속. 12월 28일 KST 17:41:50 이전 요청하지 않음. 신규 배포 및 신규 검색 표시 확인 없음.",
+      "reason": "기존 생산 alias 동일 READY. 이전 요청 6시간 미경과. 신규 운영 배포/검색 확인 대상 없음.",
       "productionCatalogCount": 9242,
       "smokeSamples": [
         {
@@ -106488,30 +106632,23 @@
     },
     "discoverySourceCounts": {
       "official": {
-        "originalSourceConfirmed": 1,
-        "existingBaseMatches": 1
+        "confirmedTirtir": 3,
+        "unresolvedThome": 1
+      },
+      "domesticRetail": {
+        "confirmedTovegan": 2
       },
       "OliveYoung": {
-        "newConfirmed": 1,
-        "existingProductMatches": 4
+        "scopeChecks": 2
       },
       "Hwahae": {
-        "newConfirmed": 0
+        "productClues": 2
       },
       "Glowpick": {
-        "newUnresolvedClues": 1,
-        "newConfirmed": 0
-      },
-      "artifact": {
-        "runId": 52232951376,
-        "artifactId": 18025496834,
-        "retainedRowsReviewed": 64
+        "productClues": 4
       }
     },
-    "nextBrandKey": "톰",
-    "photoIntakeCommit": "730415a9788638c398076885fc4e02af01693ab5",
-    "searchCiStatusCheckedAt": "2026-12-28T05:56:09Z",
-    "formulaHandoffPendingReason": "정확 상품 ID 및 공식 URL은 조사 원장 저장. 검색 병합 이후 실제 검색 전성분 원장에 전달."
+    "nextBrandKey": "티스"
   },
   "formulaReviewHandoffs": [
     {
@@ -112113,6 +112250,27 @@
         "intakeCommit": "8357922a1397fcf49a977095b3ecdcd120d5ee7f"
       },
       "formulaSourceObservation": "공식 공개 고시 있음, 전성분 검수 담당 확인 필요"
+    },
+    {
+      "id": "listed:ac14ba56c773d9e6dabaf2cf",
+      "name": "토리든 다이브인 포맨 저분자 히알루론산 올인원",
+      "brand": "토리든",
+      "volume": "200g",
+      "category": "moisturizer",
+      "sourceProductId": "228",
+      "sourceUrl": "https://www.torriden.com/goods/goods_view.php?goodsNo=228",
+      "observedAt": "2026-12-28T06:49:35Z",
+      "status": "search_merged_pending_formula_review",
+      "sourcePr": 1349,
+      "mainCommit": "10923acbca501ffd29be26c9fe71ea9977291c96",
+      "formulaIntakeCommit": "09e9b38bbda0b14db6997c3894b75d66a8bc9572",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "imageUrl": "https://godomall-storage.cdn-nhncommerce.com/4d7876b81b0d37f8a7cfa4d402d68be4/goods/228/image/detail/228_detail_07.png",
+        "sourceUrl": "https://www.torriden.com/goods/goods_view.php?goodsNo=228",
+        "productId": "listed:ac14ba56c773d9e6dabaf2cf",
+        "intakeCommit": "d56a5f90b3ca1631268bf49deab0e6527517dfd0"
+      }
     }
   ],
   "existingCatalogScopeIssues": {
