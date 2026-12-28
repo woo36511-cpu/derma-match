@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:54:00Z",
-  "catalogCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
+  "updatedAt": "2026-12-28T12:53:38Z",
+  "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
   "nextLookupIds": [
@@ -7350,7 +7350,65 @@
       "publication": "merged",
       "prHead": "96d719e61e911c98144e3ad2e069b7b599b2b7de",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/438",
-      "mergeCommit": "dc9f4451044876b0838a7cc8b250d6a95fc2372c"
+      "mergeCommit": "dc9f4451044876b0838a7cc8b250d6a95fc2372c",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T12:53:38Z",
+        "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
+        "sourceUrl": "https://abib.com/product/%EB%B6%80%ED%99%9C%EC%B4%88-%ED%81%AC%EB%A6%BC-%EB%89%B4%ED%8A%B8%EB%A6%AC%EC%85%98-%ED%8A%9C%EB%B8%8C/142/category/1/display/5/?icid=MAIN.product_listmain_4",
+        "market": "KR",
+        "sourceProductId": "142",
+        "volume": "75ml",
+        "ingredientsCount": 40,
+        "ingredientHash": "f58009d936aabc0b3d8f7af93fdc85cc724fb4ba2a5c87f7de125f015486537a",
+        "formulaHash": "f83d027dd21d3274f2c5fccc61c8c812f2089054acdc4da16cda83d6c81acc6e",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-03T11:45:02.664Z",
+        "originalArchiveRecordHashes": [
+          "054b8aa52d7e9dc9db9f972874442b72c1a0ad05a52c2363ac4c65b52fc88485"
+        ],
+        "crossCheckUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=1000001000100010004&goodsNo=A000000148409",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "note": "한국 공식 동일 SKU142 75ml, 책임판매 ㈜포컴퍼니 및 한국 제조, 한국어 전체 고시 40개 순서가 archive 원본과 정확히 일치. 1,240 ppm은 표시된 추출물 함량으로 기록, 추출물의 순수 활성성분 농도는 미확인. 올리브영 75ml 단품 식별 참고, 성분표 전체 미확인. 화해/글로우픽 공개 검색은 정확 원문 미발견. archive-only에서 신규 현행 원문 직접 확인 후 복구 후보; 원본 해시 보존.",
+        "localActualReplay": {
+          "sourceRun": 52296425208,
+          "formulaArtifact": 18052395151,
+          "discoveryArtifact": 18050098673,
+          "baseline": 528,
+          "withThreeIds": 531,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "29/29 with #1354 assertions"
+        },
+        "nextAction": "#1353 latest full CI+replay+5-status guard 병합 이후 #1354와 조율해 원본 보존 3건 serial batch. 별도 추천 승인/운영 배포 금지."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "lookup:abib:142",
+        "formulaHash": "f83d027dd21d3274f2c5fccc61c8c812f2089054acdc4da16cda83d6c81acc6e",
+        "ingredientHash": "f58009d936aabc0b3d8f7af93fdc85cc724fb4ba2a5c87f7de125f015486537a",
+        "checkedAt": "2026-12-28T12:53:38Z",
+        "sourceUrl": "https://abib.com/product/%EB%B6%80%ED%99%9C%EC%B4%88-%ED%81%AC%EB%A6%BC-%EB%89%B4%ED%8A%B8%EB%A6%AC%EC%85%98-%ED%8A%9C%EB%B8%8C/142/category/1/display/5/?icid=MAIN.product_listmain_4",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "트루로즈오브예리코추출물",
+            "raw": "트루로즈오브예리코추출물(1,240 ppm)",
+            "value": 1240,
+            "unit": "ppm",
+            "basis": "declared_extract_not_pure_active",
+            "ingredientPosition": 19
+          }
+        ],
+        "pH": null,
+        "pHRaw": null,
+        "pHMeasurementConditions": null,
+        "concentrationOther": null,
+        "manufacturerFunctionalClaim": [
+          "주름개선"
+        ],
+        "roleInference": null,
+        "recommendationHandoff": "확인된 공개 표시만. 제품 효능/자극/세정력/측정 pH 추정 및 평가 점수 생성 금지."
+      }
     },
     {
       "id": "lookup:abib:15",
@@ -38663,7 +38721,19 @@
           "existingOutputModified": 0,
           "bridgeTests": "29/29 with #1354 assertions"
         },
-        "nextAction": "#1353/#1354 진행 head와 충돌 없이 순차 통합. 기존 67개 배열, formula hash, 원본 승인 시각 및 archive 원본 보존; 실제 검수 시각만 2026-12-28T11:52:00Z로 새 활성 확인 기록에 반영. 기존 CI 진행중이므로 이번 조사에서 독립 중복 CI/PR 생성 안 함. 최신 실제 replay 및 전체 CI, 5-status gate, pinned merge 후 정기 게시 인계."
+        "nextAction": "#1353/#1354 진행 head와 충돌 없이 순차 통합. 기존 67개 배열, formula hash, 원본 승인 시각 및 archive 원본 보존; 실제 검수 시각만 2026-12-28T11:52:00Z로 새 활성 확인 기록에 반영. 기존 CI 진행중이므로 이번 조사에서 독립 중복 CI/PR 생성 안 함. 최신 실제 replay 및 전체 CI, 5-status gate, pinned merge 후 정기 게시 인계.",
+        "latestCombinedReplay": {
+          "sourceRun": 52296425208,
+          "formulaArtifact": 18052395151,
+          "discoveryArtifact": 18050098673,
+          "baseline": 528,
+          "combined": 531,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "29/29",
+          "note": "기존 확인일 11:52Z 재사용; 원래 12/15 승인 원본 archive SHA 검증, 신·구 timestamp 별도 버전; 재생 보고서 전체 checkedAt은 실제 해당 ID의 12/27 고시 시도가 아니므로 실제 attempt 시간과 별도 보존. #1353 뒤 직렬 통합."
+        }
       },
       "publicFormulaInformation": {
         "lookupId": "listed:3337e54aefb40d4316e58b80",
@@ -57405,6 +57475,53 @@
         "currentMain": "8804f85ddb5e9760d6befdfaeb5d1abb3e1efc50",
         "status": "existing_main_exact_source_match",
         "nextAction": "공식 전체 순서 보존, 자동 수집 식별 오류 원인 정정."
+      },
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T12:53:38Z",
+        "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
+        "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+        "market": "KR",
+        "sourceProductId": "1629",
+        "volume": "200ml",
+        "ingredientsCount": 20,
+        "ingredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+        "formulaHash": "13972160ebf3959fcb9eefd00be19856878891b4aa4e0e2f86042f4a286fda0a",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-26T08:49:43.723Z",
+        "originalArchiveRecordHashes": [
+          "91e72ba152311aefef1dbfc4ca26458a0c5b672dd927c9967fe6a186d9eecd5c"
+        ],
+        "crossCheckUrl": "https://www.glowpick.com/products/20083",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "note": "등록 공식 SKU1629 200ml, 정확한 국내 법정 고시의 얼굴용도, 책임판매업자 ㈜이디케이 스파 솔루션, 한국 제조, 20개 전체 및 순서 일치. 공식 페이지 pH5.9 표시(측정 조건은 공개되지 않음). 글로우픽 개별 페이지 제품명·200ml 식별 참고, 리뷰/평점/성분 DB 미사용. 최신 report의 identity_fields_conflicting은 실제 현행 공식 고시로 해결; 이전 원본과 hold 이력 유지.",
+        "localActualReplay": {
+          "sourceRun": 52296425208,
+          "formulaArtifact": 18052395151,
+          "discoveryArtifact": 18050098673,
+          "baseline": 528,
+          "withThreeIds": 531,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "archiveVersionsLost": 0,
+          "bridgeTests": "29/29 with #1354 assertions"
+        },
+        "nextAction": "#1353 latest full CI+replay+5-status guard 병합 이후 #1354와 조율해 원본 보존 3건 serial batch. 별도 추천 승인/운영 배포 금지."
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:5907dbd77f3cfe7dcc4c0d6f",
+        "formulaHash": "13972160ebf3959fcb9eefd00be19856878891b4aa4e0e2f86042f4a286fda0a",
+        "ingredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+        "checkedAt": "2026-12-28T12:53:38Z",
+        "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [],
+        "pH": 5.9,
+        "pHRaw": "pH5.9 약산성 클렌저",
+        "pHMeasurementConditions": null,
+        "concentrationOther": null,
+        "manufacturerFunctionalClaim": [],
+        "roleInference": null,
+        "recommendationHandoff": "확인된 공개 표시만. 제품 효능/자극/세정력/측정 pH 추정 및 평가 점수 생성 금지."
       }
     },
     {
@@ -108627,5 +108744,32 @@
       "officialProductInfoAvailable": true,
       "sourceObservation": "국내 공식 상세에 전성분 표시 위치 확인, 전체 처방 및 순서 검수 담당 대조 필요."
     }
+  },
+  "formulaRecoverySerialHandoff": {
+    "checkedAt": "2026-12-28T12:53:38Z",
+    "currentMain": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
+    "priorPr": 1353,
+    "priorHead": "5af63f012e42878fd5dc663d4e6517353c28e8be",
+    "previousFullCiHead": "fedb909bdafd089a1d92e38a91816ffed7036a77",
+    "snapshotRun": 52296425208,
+    "formulaArtifact": 18052395151,
+    "discoveryArtifact": 18050098673,
+    "priorLocalOutput": 528,
+    "withThreeIds": 531,
+    "activePriorRechecked": 2,
+    "archiveOnlyNewCurrentDisclosure": 1,
+    "preservedHistoricVersionLoss": 0,
+    "replayOutputLost": 0,
+    "replayOutputChanged": 0,
+    "bridgeTests": "29/29",
+    "candidateIds": [
+      "listed:5907dbd77f3cfe7dcc4c0d6f",
+      "lookup:abib:142",
+      "listed:3337e54aefb40d4316e58b80"
+    ],
+    "reviewRecords": "동일 ID records.latestActualOfficialRecheck + publicFormulaInformation. 새 활성 기록의 checkedAt은 실제 확인일, 원본 record/hash/old checkedAt 유지.",
+    "remaining": "최신 재생에서 3건의 대상만 신규 일치 후보. 나머지 1637/1619/1638/1636은 등록 현행 링크 직접 확인 불가, 다른 SKU·함량표 차이는 구분 보류. 114+165 원래 미복구 큐의 최신 ID 재계산 후 이어서 검수.",
+    "publication": "staged_local_replay_only_not_main_not_production",
+    "nextAction": "#1353 병합 뒤 기존 archive 원본/hold/해시 유지 3건 증분 통합, #1354 회귀 조건 유지, latest main full CI+combined replay+5-state gate 후 SHA 고정 병합. 중복 CI 금지."
   }
 }
