@@ -49,6 +49,20 @@ export const FORMULA_COMBINATION_RESEARCH = [
 
 ];
 
+
+ // The following records document reviewed leads that must not be converted
+ // into general-purpose clinical pair effects or added to ranking.
+export const COMBINATION_RESEARCH_GAPS = [
+ {id:"copper_peptide_vitamin_c",sources:[pubmed(25384620)],scope:"preformulation_only",limitation:"GHK-Cu 제형 안정성 연구는 비타민 C와 별개 제품의 임상적 병용 금기를 입증하지 않음."},
+ {id:"pdrn_retinol",sources:[pubmed(42430369)],scope:"product_comparison_not_combination",limitation:"특정 아이크림 비교 연구로 PDRN과 레티놀 병용 또는 주사제 근거 전이를 평가하지 않음."},
+ {id:"bakuchiol_retinoid",sources:[pubmed(29947134),pubmed(37915337),pubmed(38564402)],scope:"alternative_or_specific_formulation",limitation:"대체 성분 연구나 특정 복합 제품 연구를 일반 레티노이드 병용 허가 또는 시너지로 해석하지 않음."},
+ {id:"niacinamide_peptide_retinyl_propionate",sources:[pubmed(20374604)],scope:"specific_multistep_regimen",limitation:"특정 다단계 루틴의 비교 결과이며 임의의 펩타이드 종류나 제품 조합 효과로 일반화하지 않음."},
+ {id:"ha_glycerol_centella",sources:[pubmed(28860834)],scope:"specific_complete_formula",limitation:"히알루론산·글리세린·특정 병풀 줄기세포 추출물 처방 연구이며 일반 병풀추출물이나 두 성분만의 효과를 분리하지 않음."},
+ {id:"phenoxyethanol_ethylhexylglycerin",sources:[pubmed(27783695)],scope:"preservation_in_vitro",limitation:"제형의 미생물 보존 연구로 피부 효능이나 환자별 안전성을 입증하지 않음."},
+ {id:"urea_lactic_acid",sources:[pubmed(12046488)],scope:"diabetic_foot_not_face",limitation:"당뇨 환자의 발 피부 연구로 얼굴용 각질·보습 제품의 임의 병용 근거가 아님."},
+ {id:"azelaic_acid_other_actives",sources:[pubmed(10898830),pubmed(9737831)],scope:"specific_medical_regimen",limitation:"특정 의약품·치료 맥락의 연구로 화장품의 일반 병용 허가, 금기 또는 효능을 확정하지 않음."}
+].map(rule=>({...rule,rankEffect:"none",eligibilityEffect:"none"}));
+
 export const ADJUNCT_RESEARCH = {
  retinoid_moisturizer:{id:"retinoid_moisturizer",scope:"separate_products_adjuvant",grade:"human_randomized_drug_context",
   sources:[pubmed(22384983),pubmed(23135655),pubmed(24930436)],
