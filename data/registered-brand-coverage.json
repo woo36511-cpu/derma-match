@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:45:07.120Z",
-  "baseCommit": "ecd09cc827dd2b7148c6109c33041dff4363fa28",
+  "updatedAt": "2026-12-28T03:44:00Z",
+  "baseCommit": "f91e2e133af2297c68fec0b8a373c162239e0451",
   "queue": [
     {
       "key": "비오투름",
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "키오스킨",
+  "nextBrandKey": "토리든",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -80662,13 +80662,20 @@
           "checkedAt": "2026-12-17",
           "stockStatus": "available_or_sale_listed",
           "discontinuedStatus": "not_indicated",
-          "registration": "pr_open_ci_pending",
+          "registration": "search_merged_pending_production",
           "officialIdentityReference": "https://www.jmsolution.com/product/%EC%96%B4%EC%84%B1%EC%B4%88-%EB%AA%A8%EC%9D%B4%EC%B2%98-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4/2788/",
           "alternatePromotionEvidence": "https://www.jmsolution.com/product/detail.html?cate_no=874&display_group=1&product_no=3668",
           "lastIdentityVerifiedAt": "2026-12-28T01:49:03.917Z",
           "sourceObservation": "공식 SKU2788 공개 상세 한국어 상품명 150ml 및 KRW 판매가 확인. SKU3668 동일 150ml 행사 행은 별도 신규 집계하지 않음. 원장의 기존 ID와 URL 보존.",
           "pr": 1346,
-          "prHead": "d466b36d69dac64b5865a822fbcea8f8d528159e"
+          "prHead": "d466b36d69dac64b5865a822fbcea8f8d528159e",
+          "status": "search_merged_pending_production",
+          "mergeCommit": "f91e2e133af2297c68fec0b8a373c162239e0451",
+          "validationRunId": 52211730040,
+          "photoStatus": "source_intake_verified_pending_independent_review",
+          "formulaReviewHandoff": "queued_in_formula_review_ledger",
+          "photoIntakeCommit": "d6031906521a5d7d09f619386e2464446ecfbe62",
+          "formulaIntakeCommit": "d40693137b781cfecd26bb218f9ea0625d6c6541"
         },
         {
           "id": "listed:d16f23544cf455f8a82a8bea",
@@ -85267,7 +85274,7 @@
       "aliases": [
         "KIOSKIN"
       ],
-      "checkedAt": "2026-12-21T16:51:27.000Z",
+      "checkedAt": "2026-12-28T03:44:00Z",
       "status": "partial",
       "categories": {
         "cleanser": "신규/현행 공개 전체 목록의 디판테놀 클렌징 폼은 기존 ID. 클렌징 분류의 상품 그리드는 비표시.",
@@ -85384,14 +85391,21 @@
           "url": "https://kioskin.co.kr/product/detail.html?product_no=30",
           "discontinuedStatus": "unconfirmed"
         }
-      ]
+      ],
+      "lastFollowUp": {
+        "checkedAt": "2026-12-28T03:44:00Z",
+        "note": "기존 16개 공식 ID를 최신 검색 인덱스와 재대조, 구 목록 96/30과 동일 명칭 검색은 블랑카우/닥터로완 결과만 확인되어 키오스킨 동일품 증거 아님. 화해·글로우픽 공개 검색 결과에서 식별 가능한 해당 키오스킨 제품 없음. 기존 공식 상세 접근 불가 재요청하지 않음.",
+        "source": "https://m.drrowan.co.kr/product/detail.html?cate_no=48&display_group=1&product_no=1360",
+        "status": "other_brand_identity_not_confirmed",
+        "latestMain": "f91e2e133af2297c68fec0b8a373c162239e0451"
+      }
     },
     "테라로직": {
       "brand": "테라로직",
       "aliases": [
         "Theralogic"
       ],
-      "checkedAt": "2026-12-21T16:51:27.000Z",
+      "checkedAt": "2026-12-28T03:44:00Z",
       "status": "partial",
       "categories": {
         "cleanser": "공식 마데셀 143, 펜타마이드 357 국내 단품 확인.",
@@ -85579,7 +85593,14 @@
           "formulaReviewStatus": "queued_for_independent_review",
           "mergeCommit": "05cd7292688786d6b0df4f2b2d8c81b942811fa2"
         }
-      ]
+      ],
+      "lastFollowUp": {
+        "checkedAt": "2026-12-28T03:44:00Z",
+        "note": "올리브영 공개 상품 상세 검색과 브랜드관에서 마데셀 더마 리페어 B5 토너 280ml A000000198834 확인, 기존 listed:4b64f35c4aafa04f42565f2e 일치. 기존 4종 검색 등록과 이전 카테고리 조사 재사용. 마지막 페이지·미확인 범위 유지.",
+        "source": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000198834",
+        "status": "existing_same_retail_product",
+        "latestMain": "f91e2e133af2297c68fec0b8a373c162239e0451"
+      }
     },
     "토니모리": {
       "brand": "토니모리",
@@ -85587,7 +85608,7 @@
         "TONYMOLY",
         "토니스트리트"
       ],
-      "checkedAt": "2026-12-21T17:48:59.000Z",
+      "checkedAt": "2026-12-28T03:44:00Z",
       "status": "partial",
       "sources": [
         {
@@ -85680,14 +85701,21 @@
           "formulaReviewStatus": "search_merged_pending_formula_review",
           "mergeCommit": "bcaf5f4c6c5d1a07efe8130c95e502c5543a1129"
         }
-      ]
+      ],
+      "lastFollowUp": {
+        "checkedAt": "2026-12-28T03:44:00Z",
+        "note": "공식 상세 SKU TM20260320000152821 국내 500ml 세라마이드 모찌 토너 확인. 올리브영 A000000258792 리뉴얼 500ml 본품 기획(+100ml 및 크림30ml), 기존 listed:4d90760f736f5a3d1f7669b3 본품 근거 일치; 별도 신규 집계하지 않음. 100ml 기존 SKU TM20260407000152858 별도 유지. 화해·글로우픽 공개 검색에 확인 가능한 추가 원출처 단서 없음. 공식 전체 카테고리 마지막 페이지 미확인 유지.",
+        "source": "https://tonymoly.com/products/ceramide-mochi-toner-500ml.do?i_sProductcd=TM20260320000152821&i_sTypecd=0001&slide=1-3",
+        "status": "existing_500ml_main_product_retail_set",
+        "latestMain": "f91e2e133af2297c68fec0b8a373c162239e0451"
+      }
     },
     "토르홉": {
       "brand": "토르홉",
       "aliases": [
         "Torhop"
       ],
-      "checkedAt": "2026-12-21T17:48:59.000Z",
+      "checkedAt": "2026-12-28T03:44:00Z",
       "status": "partial",
       "sources": [
         {
@@ -85733,7 +85761,14 @@
       "unconfirmed": [
         "올리브영 브랜드관의 전수 범위 및 별도 공개 사이트맵 미확인."
       ],
-      "candidates": []
+      "candidates": [],
+      "lastFollowUp": {
+        "checkedAt": "2026-12-28T03:44:00Z",
+        "note": "Catalog evidence batch 52213117518 artifact 18017561183: 지정 3페이지 모두 유효·소진, 목록 5개. SKU21 세안밴드 제외(미용소품), SKU34 젤밤 제외 범위 유지(기존 검색 ID 기록은 변경하지 않음). SKU32/36/56은 본품명 일치 검색 등록 ID listed:6b54ecd1d1826df2ea6adc0b, listed:a9a4b4e3868d868febca994a, listed:a381619c2ec2e848546ff558에 대응. 기존 판매처 전체 범위 미확인으로 partial 유지.",
+        "source": "https://torhop.com/category/all/24/",
+        "status": "artifact_configured_paths_exhausted_existing_products",
+        "latestMain": "f91e2e133af2297c68fec0b8a373c162239e0451"
+      }
     },
     "토리든": {
       "brand": "토리든",
@@ -105979,18 +106014,18 @@
       "currentWorkflowStatus": "in_progress"
     },
     "latestSearchPhotoIntake": {
-      "checkedAt": "2026-12-28T02:45:07.120Z",
-      "catalogCommit": "ecd09cc827dd2b7148c6109c33041dff4363fa28",
-      "sourcePr": 1344,
-      "photoIntakeCommit": "b264e1b50463d40eca66302a4c5fabedd908468b",
-      "formulaIntakeCommit": "673c96c1baf371bbdf7c71251ee909797b38ebc4",
-      "sourceRecords": 450,
-      "added": 4,
-      "retrievedAndVerified": 4,
-      "formulaHandoffNewlyQueued": 4,
-      "formulaHandoffMatched": 4,
-      "formulaHandoffTotal": 493,
-      "representativeImageReferencesAdded": 4,
+      "checkedAt": "2026-12-28T03:44:00Z",
+      "catalogCommit": "f91e2e133af2297c68fec0b8a373c162239e0451",
+      "sourcePr": 1346,
+      "photoIntakeCommit": "d6031906521a5d7d09f619386e2464446ecfbe62",
+      "formulaIntakeCommit": "d40693137b781cfecd26bb218f9ea0625d6c6541",
+      "sourceRecords": 451,
+      "added": 1,
+      "retrievedAndVerified": 1,
+      "formulaHandoffNewlyQueued": 1,
+      "formulaHandoffMatched": 1,
+      "formulaHandoffTotal": 494,
+      "representativeImageReferencesAdded": 1,
       "actualApprovalAdded": 0
     },
     "latestRecoveryPrChecks": {
@@ -106275,39 +106310,11 @@
       "validationRunId": 52168833637,
       "photoIntakeCommit": "9eb7c961531ca9a246b5f686ef9b9a5c2f7148e7",
       "formulaIntakeCommit": "d69b9a2cf57d85b4e35c9472bace9976cca372b1"
-    }
-  },
-  "queueExclusions": {
-    "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
-    "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
-    "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
-  },
-  "lastBatch": {
-    "checkedAt": "2026-12-28T02:45:07.120Z",
-    "latestObservedMain": "ecd09cc827dd2b7148c6109c33041dff4363fa28",
-    "checkedBrands": [
-      "야무",
-      "키노닉스",
-      "키엘"
-    ],
-    "newCandidates": 0,
-    "reusedConfirmedCandidates": 1,
-    "mainSearchRegistered": 4,
-    "productionSearchVerified": 18,
-    "productionReleasedSearchRows": 18,
-    "searchPr": 1344,
-    "searchPrHead": "b1d68a329988ea06206b965a91634695404912fc",
-    "searchPrValidationRunId": 52197264544,
-    "searchPrStatus": "merged",
-    "searchMergeCommit": "ecd09cc827dd2b7148c6109c33041dff4363fa28",
-    "nextSearchPr": 1346,
-    "nextSearchPrHead": "d466b36d69dac64b5865a822fbcea8f8d528159e",
-    "nextSearchPrStatus": "open_ci_pending",
-    "production": {
-      "checkedAt": "2026-12-28T02:45:07.120Z",
-      "latestObservedMain": "3697ba5f49c44d39200bf4805f4b8ec3546a8bc5",
+    },
+    "latestProductionGateCheck": {
+      "checkedAt": "2026-12-28T03:44:00Z",
+      "latestObservedMain": "f91e2e133af2297c68fec0b8a373c162239e0451",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
-      "previousProductionCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
       "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "readyState": "READY",
       "lastRequestAt": "2026-12-28T02:41:50.266Z",
@@ -106316,55 +106323,78 @@
       "currentSlotExistingRequests": 1,
       "activeProductionRequests": 0,
       "nextProductionEligibleAt": "2026-12-28T08:41:50.266Z",
-      "mainWorkflowRunId": 52197128929,
-      "mainWorkflowConclusion": "success",
-      "deploymentRequestedThisRound": true,
-      "productionSearchVerifiedThisRun": 18,
-      "releasedSearchIds": [
-        "listed:084251f3640daed365ebc5e4",
-        "listed:e85b30e1a0b67c57a2582f4f",
-        "listed:928e07e9b82991f2015d4b73",
-        "listed:b56202eac3783bebc8594b29",
-        "listed:2ab094d8300c7e6286e56b1c",
-        "listed:ed4cdd526bfacfdf64342793",
-        "listed:4940aef38fe3980b9f87a2ad",
-        "listed:616f7ae7cd9c390e5505ea0c",
-        "listed:6352fb12c976a05c014b01df",
-        "listed:019fd7d8c9b5e81972f5f325",
-        "listed:5f0eb4705dfb07d61bd4679d",
-        "listed:9cac90c077f39920782e1388",
-        "listed:4900b3006de68a7014f0c3f8",
-        "listed:d7be129bde290898ec0a5da4",
-        "listed:3b6de0afe5a6125ac66943cd",
-        "listed:55890400995c716a586b4e79",
-        "listed:9a90ab8ff46b54d20518092b",
-        "listed:349ad6bb57a06ebbe460d2e4"
-      ],
-      "productionCatalogCount": 9242,
-      "formulaFilesChanged": false,
-      "photoFilesChanged": false,
-      "recommendationRegistryAdded": 21,
-      "reason": "정기 게시 실패 이후 최신 main CI 진행 중이므로 이전 정확 main 전체 검증 SHA로 6시간 게이트 충족 후 단독 요청. READY·alias 일치. 신규 18 검색 결과 전체 및 루틴 담기 버튼, 공개 건성 기본 추천 4종 렌더링과 사진 요소 확인. 실제 사용자 기록 쓰기/설문 제출은 하지 않음.",
-      "status": "ready_alias_and_representative_ui_verified"
+      "deploymentRequestedThisRound": false,
+      "productionSearchVerifiedThisRun": 0,
+      "releasedSearchIds": [],
+      "status": "current_slot_used_minimum_6h_not_elapsed",
+      "reason": "운영 READY·alias 동일. 현 구간 1회 이미 요청, 6시간 미경과. 정기 게시 run 52211774263(ecd09cc) 회귀 실패, 사진 독립 재게시 변경도 없어 차단. 신규 운영 확인은 0, 다음 허용 시각 이후 최신 검증 및 이력 재확인."
+    }
+  },
+  "queueExclusions": {
+    "궁중비책": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
+    "벨라수": "현재 검색 필터를 통과한 해당 브랜드 상품 없음",
+    "야무": "현재 main 실제 검색 목록에서 야무·기존 예시 ID가 확인되지 않아 활성 대기열에서 제외. 역사적 조사 기록은 보존."
+  },
+  "lastBatch": {
+    "checkedAt": "2026-12-28T03:44:00Z",
+    "latestObservedMain": "f91e2e133af2297c68fec0b8a373c162239e0451",
+    "checkedBrands": [
+      "키오스킨",
+      "테라로직",
+      "토니모리",
+      "토르홉"
+    ],
+    "newCandidates": 0,
+    "reusedConfirmedCandidates": 1,
+    "mainSearchRegistered": 1,
+    "productionSearchVerified": 0,
+    "productionReleasedSearchRows": 0,
+    "searchPr": 1346,
+    "searchPrHead": "d466b36d69dac64b5865a822fbcea8f8d528159e",
+    "searchPrValidationRunId": 52211730040,
+    "searchPrStatus": "merged",
+    "searchMergeCommit": "f91e2e133af2297c68fec0b8a373c162239e0451",
+    "production": {
+      "checkedAt": "2026-12-28T03:44:00Z",
+      "latestObservedMain": "f91e2e133af2297c68fec0b8a373c162239e0451",
+      "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
+      "aliasDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
+      "readyState": "READY",
+      "lastRequestAt": "2026-12-28T02:41:50.266Z",
+      "readyAt": "2026-12-28T02:42:21.591Z",
+      "slotStartedAt": "2026-12-28T01:15:00.000Z",
+      "currentSlotExistingRequests": 1,
+      "activeProductionRequests": 0,
+      "nextProductionEligibleAt": "2026-12-28T08:41:50.266Z",
+      "deploymentRequestedThisRound": false,
+      "productionSearchVerifiedThisRun": 0,
+      "releasedSearchIds": [],
+      "status": "current_slot_used_minimum_6h_not_elapsed",
+      "reason": "운영 READY·alias 동일. 현 구간 1회 이미 요청, 6시간 미경과. 정기 게시 run 52211774263(ecd09cc) 회귀 실패, 사진 독립 재게시 변경도 없어 차단. 신규 운영 확인은 0, 다음 허용 시각 이후 최신 검증 및 이력 재확인."
     },
-    "photoIntakeMatched": 4,
-    "formulaIntakeMatched": 4,
+    "photoIntakeMatched": 1,
+    "formulaIntakeMatched": 1,
     "discoverySourceCounts": {
       "official": {
-        "reusedConfirmedProduct": 1,
-        "variantOrDetailHolds": 4
+        "existingProductMatches": 1
       },
       "OliveYoung": {
-        "identityCluesPending": 1
+        "existingProductMatches": 2
       },
       "Hwahae": {
         "newCandidates": 0
       },
       "Glowpick": {
         "newCandidates": 0
+      },
+      "artifact": {
+        "runId": 52213117518,
+        "artifactId": 18017561183,
+        "existingProductMatches": 3,
+        "scopeExclusions": 2
       }
     },
-    "nextBrandKey": "키오스킨"
+    "nextBrandKey": "토리든"
   },
   "formulaReviewHandoffs": [
     {
