@@ -1,3 +1,4 @@
+import { getIngredientFamilies, hasIntensiveActives } from "./ingredientCompatibility";
 // Research scope is essential: a tested co-formulation is not an arbitrary
 // layered routine. No entry establishes individual efficacy or eligibility.
 export const COMBINATION_RESEARCH_VERSION = "combination-research-v1";
@@ -77,7 +78,9 @@ export function getFormulaCombinationResearch(product) {
 // Only use a qualitative complementary-role clue at an otherwise exact fit
 // tie for dry-skin cream, never trial effect size or inferred concentration.
 export function getCombinationRolePreference(product, context={}, level) {
- if(product?.category!=="cream"||context.pricePreference==="important"||
+ if(context.pricePreference==="important")return 0;
+ if(getMoisturizerAdjunctResearch(product,context).length)return 1;
+ if(product?.category!=="cream"||
    !Number.isFinite(level)||level>4||context.careNeeds?.lightTextureNeed>=7||
    context.observedSkin?.observedOil==="whole"||context.isSensitive!==false||
    context.irritated?.length||context.reactionProductId!=null||
@@ -89,8 +92,23 @@ export function getCombinationRolePreference(product, context={}, level) {
 export function getMoisturizerAdjunctResearch(product,context={}) {
  if(product?.category!=="cream"||product?.evidence?.domesticFormulaVerified!==true||
     product?.evidence?.fullIngredientsVerified!==true||!product?.sensitivitySafe||
-    !(product.careProfile?.hydrationSupport>=5)||!(product.careProfile?.barrierSupport>=5))return [];
+    !(product.careProfile?.hydrationSupport>=5)||!(product.careProfile?.barrierSupport>=5)||hasIntensiveActives(getIngredientFamilies(product)))return [];
  const current=context.currentFamilies??[];
  return [current.includes("retinoid")&&ADJUNCT_RESEARCH.retinoid_moisturizer,current.includes("acid")&&ADJUNCT_RESEARCH.exfoliant_moisturizer].filter(Boolean)
   .map(rule=>({...rule,match:"support_role_only",productEffect:"unconfirmed",eligibilityEffect:"none"}));
+}
+
+export function getLayerRiskResearch(left=[],right=[]) {
+ const a=new Set(left),b=new Set(right);
+ const find=id=>LAYER_RISK_RESEARCH.find(rule=>rule.id===id);
+ const both=(x,y)=>(a.has(x)&&b.has(y))||(a.has(y)&&b.has(x));
+ for(const rule of LAYER_RISK_RESEARCH.filter(x=>x.pair))if(both(...rule.pair))return rule;
+ const aIntensive=hasIntensiveActives([...a]),bIntensive=hasIntensiveActives([...b]);
+ if(aIntensive&&bIntensive)return find("duplicate_intensive");
+ if((aIntensive&&["medicine","unknown"].some(f=>b.has(f)))||(bIntensive&&["medicine","unknown"].some(f=>a.has(f))))return find("unknown_or_medicine");
+ if((aIntensive&&b.has("vitaminC"))||(bIntensive&&a.has("vitaminC")))return find("intensive_vitamin_c_unknown");
+ for(const f of ["niacinamide","vitaminC"]){
+  if(a.has(f)&&b.has(f)&&(a.has("high:"+f)||b.has("high:"+f)))return find("known_high_intensity_overlap");
+ }
+ return null;
 }
