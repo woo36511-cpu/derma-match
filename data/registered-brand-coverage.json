@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:49:02Z",
+  "updatedAt": "2026-12-28T13:51:13Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -107388,18 +107388,24 @@
       "mainCI": 52302302449
     },
     "latestBrandRecovery2244": {
-      "checkedAt": "2026-12-28T13:49:02Z",
+      "checkedAt": "2026-12-28T13:51:13Z",
       "productionCommit": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
       "productionReady": true,
       "productionDeploymentId": "dpl_63raCqZB7T2Aio65gf6bTRudXZiC",
       "productionNewPhotoVerified": 0,
       "photoTarget": "listed:3337e54aefb40d4316e58b80",
       "lastRecoveryRun": 52307513331,
-      "recoveryOutcome": "early trigger outside 30-minute grace, no request",
+      "recoveryOutcome": "Initial trigger preceded 30-minute grace; reran the single recovery job after grace and after confirming current slot empty, all five states clear, Vercel requests 2 today and no active request.",
       "mainAppCI": 52302302449,
       "mainAppCIConclusion": "success",
       "deploymentRequestedThisRun": false,
-      "openEvidenceVerification": 1353
+      "openEvidenceVerification": 1353,
+      "main": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286",
+      "recoveryRunAttempt": 2,
+      "recoveryConclusion": "success",
+      "publicationRun": 52308686642,
+      "publicationStatus": "in_progress",
+      "publicationBaseCommit": "6bb824fa5bb5ee8e6fd0ca17dfd7507042f5d286"
     }
   },
   "queueExclusions": {
