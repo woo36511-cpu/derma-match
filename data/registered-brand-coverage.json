@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:52:34Z",
+  "updatedAt": "2026-12-28T11:45:42Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "티스",
+  "nextBrandKey": "티엘스",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -99674,7 +99674,7 @@
       },
       "searchPr": 1356,
       "searchPrHead": "86486d0d71011097c4efd271169d72f1b6083f95",
-      "searchStatus": "open_ci_pending",
+      "searchStatus": "latest_main_sync_ci_pending",
       "newCandidates": 1,
       "mainSearchRegistered": 0,
       "productionSearchVerified": 0,
@@ -99734,8 +99734,10 @@
           "addButtonVisible": true,
           "photoShown": false
         },
-        "productionSavePathExercised": false
-      }
+        "productionSavePathExercised": false,
+        "photoPrMerged": "a13642801b22816bdd0f94092b739d934aafee2d"
+      },
+      "latestSearchPrHead": "ab02052de7bf883542e9f9ebecd09cfe721716ac"
     },
     "checkedAt": "2026-12-27T08:53:27.917Z",
     "latestPendingProductionGate": {
@@ -106656,6 +106658,68 @@
         }
       ],
       "photoRecommendationAndSave": "새 운영 배포 없음. 신규 사진·추천·저장 경로 확인은 배포 후 수행."
+    },
+    "latestBrandRecovery2045": {
+      "checkedAt": "2026-12-28T11:45:42Z",
+      "mainAfterPhotoMerge": "a13642801b22816bdd0f94092b739d934aafee2d",
+      "photoPr": 1240,
+      "photoHead": "6075944083559dc342cce58b917b0428fbd627e8",
+      "photoReplayRuns": [
+        52279351787,
+        52279351857,
+        52279351806
+      ],
+      "photoStagedReadyCount": 1,
+      "photoReadyId": "listed:3337e54aefb40d4316e58b80",
+      "fullRegression": {
+        "suites": 409,
+        "tests": 3625
+      },
+      "photoStagedMaps": 601,
+      "productionPhotoVerified": false,
+      "productionAliasSHA": "587bc0d0e3b62814ebb7b263ac8ab7480161c87b",
+      "deploymentRequested": false,
+      "tissPr": 1356,
+      "tissPreviousFullCI": 52279214279,
+      "tissSyncedHead": "ab02052de7bf883542e9f9ebecd09cfe721716ac",
+      "tissStatus": "latest_head_ci_pending",
+      "tiamLatestDiscovery": 52281997790,
+      "tiamArtifact": 18045551111,
+      "tiamExistingOfficialRows": 23,
+      "tiamExistingRetailRows": 2,
+      "tiamNewSearch": 0,
+      "tiamScopeIssuePr": 1360,
+      "tiamScopeIssueId": "lookup:tiam:195",
+      "tiamScopeIssueEvidence": "https://m.tiam.co.kr/product/%ED%95%B4%EC%99%B8%EC%A0%84%EC%9A%A9-txa-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8B%9D-%ED%81%AC%EB%A6%BC/195/category/123/display/1/",
+      "tiamScopeTest": "1/1 locally; exact ID remains",
+      "nextBrandKey": "티엘스",
+      "publicInfo": {
+        "id": "listed:492c8885daa4c9e26d883129",
+        "source": "https://tiam.co.kr/product/detail.html?product_no=133",
+        "checkedAt": "2026-12-28T11:45:42Z",
+        "category": "serum",
+        "priceKRW": 13000,
+        "promotionalPriceKRW": 12300,
+        "volume": null,
+        "unitPrice": null,
+        "publicClaim": "비타민 C 20% 표시(검수 담당 확인 필요)",
+        "sourceType": "official product detail",
+        "formulaVerified": false,
+        "photoReview": "existing handoff reused",
+        "manufacturer": null,
+        "country": null,
+        "directions": null,
+        "precautions": null,
+        "stockStatus": null,
+        "expiry": null,
+        "PAO": null,
+        "pH": null
+      },
+      "sourceChecks": {
+        "glowpick": "existing 4 identities corroborated, no new exact IDs",
+        "hwahae": "existing C24 153 corroborated",
+        "oliveyoung": "no usable new exact source"
+      }
     }
   },
   "queueExclusions": {
