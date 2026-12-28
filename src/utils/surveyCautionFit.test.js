@@ -1,3 +1,4 @@
+import verifiedFormulas from '../data/verifiedRoutineFormulas.json';
 import { CAUTION_FAMILIES, getSurveyCautionFit, reviewDeclaredCautions } from './surveyCautionFit';
 import { products } from '../data/products';
 
@@ -39,4 +40,20 @@ test('recompute every loaded product under normal and sensitive survey contexts 
   expect(normal.fragrancePreference).toBe(false);
   expect(sensitive.fragrancePreference).toBe(sensitive.matches.some(m=>m.family==='fragrance'));
  }
+});
+
+test('scan every verified formula and report coverage without assigning unverified product effects', () => {
+ const counts=Object.fromEntries(CAUTION_FAMILIES.map(f=>[f.id,0]));
+ const rows=Object.values(verifiedFormulas);
+ expect(rows.length).toBeGreaterThan(0);
+ for(const formula of rows){
+  expect(Array.isArray(formula.ingredients)).toBe(true);
+  const normal=reviewDeclaredCautions(formula.ingredients,{isSensitive:false});
+  const sensitive=reviewDeclaredCautions(formula.ingredients,{isSensitive:true});
+  expect(normal.matches).toEqual(sensitive.matches);
+  expect(sensitive.eligibilityEffect).toBe('none');
+  expect(normal.fragrancePreference).toBe(false);
+  for(const match of normal.matches)counts[match.family]++;
+ }
+ console.info('survey-caution-fit census',JSON.stringify({formulas:rows.length,counts}));
 });
