@@ -1,3 +1,4 @@
+import { getSurveyCautionFit } from "./surveyCautionFit";
 import formulaFit from "./dailyFormulaFit";
 import { getCleanserReviewedComparison } from './cleanserReviewedComparison';
 import { classifyCleanser } from './cleanserTaxonomy';
@@ -170,8 +171,10 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
   }[slot] ?? [0.12, 0.08, 0.07];
   const oilOnlyInTZone = fit?.zonedOil && !fit.heavy;
   const reactionFit = getReactionIngredientFit(product, userContext);
+  const cautionFit = evidence.formulaVerified && evidence.eligible ? getSurveyCautionFit(product, userContext) : null;
   const collectedExperienceFit = getApprovedExperienceFit(product,evidence,currentLevel,userContext);
   const parts = { careFit, concernSupport, ...(reactionFit && { reactionFit }),
+    ...(cautionFit?.fragrancePreference && { surveyCautionPreference: -1 }),
     ...(moistureDistance === null ? {} : {
       moistureFit: -moistureDistance * (fit ? (fit.washTight || fit.postMoistureTight || fit.heavy ? 0.9 : 1.6) : 2.5),
     }),
@@ -190,6 +193,7 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
     ...(reportedUseFit && { reportedUseFit }), ...(collectedExperienceFit && { collectedExperienceFit }) };
   return { ruleVersion: RECOMMENDATION_RULE_VERSION, parts, total: Object.values(parts).reduce((sum, value) => sum + value, 0),
     moistureDistance, evidence, clinicalSuccessProbability: null,
+    ...(cautionFit?.matches.length && { cautionFit }),
     ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product), cleanserFitRuleVersion: 'no-unverified-format-bonus-v1', cleanserReviewedComparison: getCleanserReviewedComparison(product,evidence,userContext) }),
     ...(observation && { reviewedObservation: { protocol: observation.protocol, reviewedOn: observation.reviewedOn } }) };
 }
