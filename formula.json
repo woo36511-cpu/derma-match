@@ -1478,7 +1478,7 @@
       "name": "바이오더마 아토덤 인텐시브밤",
       "volume": "500ml",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1300",
-      "attemptedAt": "2026-12-27T07:45:53.312Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "eaade43e51a1f473f64e629ceeef61558b43918f84c17894f29bba94065d807a",
       "formulaChanged": false
@@ -6321,7 +6321,7 @@
       "name": "셀퓨전씨 111 스틱 썬스크린",
       "volume": "19g",
       "officialUrl": "https://cellfusionc.co.kr/product/111-%EC%8A%A4%ED%8B%B1-%EC%8D%AC%EC%8A%A4%ED%81%AC%EB%A6%B0-19g/352/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -16225,7 +16225,7 @@
       "name": "메디힐 대용량 마데카소사이드 흔적 리페어 세럼",
       "volume": "100ml",
       "officialUrl": "https://www.medihealshop.com/product/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%9D%94%EC%A0%81-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-100ml/1157/",
-      "attemptedAt": "2026-12-27T07:45:53.312Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "de96881d08ae18a7bcaebe04d413c7f7ec4b8ab297014ead5119aff84cb9d299",
       "formulaChanged": false
@@ -23798,10 +23798,109 @@
       "formulaChanged": false
     },
     "lookup:numbuzin:49": {
+      "status": "formula_analysis_ready_for_review",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "글리세린",
+        "나이아신아마이드",
+        "1,2-헥산다이올",
+        "부틸렌글라이콜",
+        "폴리글리세린-3",
+        "비타민나무수",
+        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+        "트로메타민",
+        "에리스리톨",
+        "펜틸렌글라이콜",
+        "3-O-에틸아스코빅애씨드",
+        "에틸헥실글리세린",
+        "폴리글리세릴-4카프레이트",
+        "아데노신",
+        "글루타티온",
+        "하이드로제네이티드레시틴",
+        "다이소듐이디티에이",
+        "마데카소사이드",
+        "황련뿌리추출물",
+        "데실글루코사이드",
+        "카프릴릴글라이콜",
+        "세라마이드엔피",
+        "아스코빅애씨드",
+        "비사보롤",
+        "판테놀",
+        "토코페롤",
+        "알부틴",
+        "아세틸헥사펩타이드-8",
+        "헥사펩타이드-9",
+        "노나펩타이드-1",
+        "팔미토일펜타펩타이드-4",
+        "팔미토일트라이펩타이드-1",
+        "팔미토일테트라펩타이드-7"
+      ],
+      "hash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
+      "declarationState": "single",
+      "observedIngredientHash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
+      "ingredientSignals": [
+        {
+          "ingredient": "나이아신아마이드",
+          "concerns": [
+            "피지",
+            "모공",
+            "칙칙함"
+          ],
+          "possibleFit": "번들거림이 신경 쓰이거나 피부톤과 결을 함께 정리하고 싶은 편",
+          "caution": "민감 피부는 고함량 제품에서 자극을 느낄 수 있어 처음엔 순한 제품부터 보는 게 좋음"
+        },
+        {
+          "ingredient": "세라마이드엔피",
+          "concerns": [
+            "건조",
+            "민감",
+            "장벽"
+          ],
+          "possibleFit": "세안 후 당김이 심하거나 피부가 쉽게 예민해지는 편",
+          "caution": "지성 피부는 제형이 무거우면 답답하게 느껴질 수 있음"
+        },
+        {
+          "ingredient": "판테놀",
+          "concerns": [
+            "민감",
+            "건조",
+            "진정"
+          ],
+          "possibleFit": "피부가 쉽게 붉어지거나 예민하고 건조함도 함께 느끼는 편",
+          "caution": "강한 트러블 개선 성분은 아니라서 주된 목적이 피지 관리면 다른 성분과 함께 보는 게 좋음"
+        }
+      ],
+      "productFitReview": {
+        "texture": {
+          "status": "unconfirmed",
+          "description": null
+        },
+        "hydration": {
+          "humectants": [
+            "글리세린",
+            "부틸렌글라이콜",
+            "판테놀"
+          ],
+          "emollients": [],
+          "perceivedLevel": "unconfirmed"
+        },
+        "irritation": {
+          "markers": [],
+          "sensitiveSkinFit": "unconfirmed"
+        },
+        "activeIngredients": {
+          "concentrations": [],
+          "concentrationStatus": "unconfirmed"
+        }
+      },
       "name": "넘버즈인 5번 글루타치온c 비타수액 에센셜 토너",
-      "officialUrl": "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/",
       "volume": "200ml",
-      "status": "queued_for_formula_review"
+      "officialUrl": "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
+      "formulaGuardVersion": 1,
+      "lastFormulaHash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
+      "formulaChanged": false
     },
     "lookup:numbuzin:50": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -25668,7 +25767,7 @@
       "name": "프리메라 오가니언스 베리어 리페어 하이드레이션 크림 에멀젼",
       "volume": "160ml",
       "officialUrl": "https://prmrbeauty.com/product/%EC%98%A4%EA%B0%80%EB%8B%88%EC%96%B8%EC%8A%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC-%EC%97%90%EB%A9%80%EC%A0%BC/75/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -26050,7 +26149,7 @@
       "name": "편강율 아토 인텐시브 수딩 미스트",
       "volume": "145ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%95%84%ED%86%A0-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%EC%88%98%EB%94%A9-%EB%AF%B8%EC%8A%A4%ED%8A%B8-145ml/357/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -31150,7 +31249,7 @@
       "name": "스킨1004 마다가스카르 센텔라 프로바이오시카 글로우 선 앰플",
       "volume": "50ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4%C2%A0%EC%84%BC%ED%85%94%EB%9D%BC%C2%A0%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EC%B9%B4%C2%A0%EA%B8%80%EB%A1%9C%EC%9A%B0%C2%A0%EC%84%A0%C2%A0%EC%95%B0%ED%94%8C%C2%A050ml/349/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -34303,7 +34402,7 @@
       "name": "땡큐파머 피토 릴리풀TM 시카 앰플",
       "volume": "50ml",
       "officialUrl": "https://tyfmall.co.kr/product/%ED%94%BC%ED%86%A0-%EB%A6%B4%EB%A6%AC%ED%92%80-%EC%8B%9C%EC%B9%B4-%EC%95%B0%ED%94%8C-50ml/63/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -49715,7 +49814,7 @@
       "name": "세바메드 클래식 클렌징 바",
       "volume": "100g",
       "officialUrl": "https://www.isebamed.com/product/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%94-100g/406/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -51112,7 +51211,7 @@
       "name": "용카 로션 용카 png",
       "volume": "200ml",
       "officialUrl": "https://yonka.co.kr/product/%EB%A1%9C%EC%85%98-%EC%9A%A9%EC%B9%B4-png-200ml/30/",
-      "attemptedAt": "2026-12-26T19:45:54.287Z",
+      "attemptedAt": "2026-12-28T15:46:06.831Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -93601,7 +93700,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:cellfusionc:352",
       "lookup:cellfusionc:356",
       "lookup:cellfusionc:359",
       "lookup:cellfusionc:361",
@@ -93614,12 +93712,10 @@
       "lookup:paparecipe:538",
       "lookup:paparecipe:872",
       "lookup:paparecipe:986",
-      "lookup:primera:75",
       "lookup:primera:76",
       "lookup:primera:77",
       "lookup:primera:79",
       "lookup:primera:80",
-      "lookup:pyunkangyul:357",
       "lookup:pyunkangyul:369",
       "lookup:pyunkangyul:374",
       "lookup:pyunkangyul:380",
@@ -93631,10 +93727,7 @@
       "lookup:rejuran:954",
       "lookup:rejuran:997",
       "lookup:rejuran:999",
-      "lookup:sebamed:406",
       "lookup:sebamed:410",
-      "lookup:skin1004:349",
-      "lookup:tyf:63",
       "lookup:tyf:64",
       "lookup:tyf:65",
       "lookup:tyf:70",
@@ -93643,7 +93736,6 @@
       "lookup:tyf:84",
       "lookup:tyf:85",
       "lookup:wellage:1878",
-      "lookup:yonka:30",
       "lookup:yonka:31",
       "lookup:yonka:32",
       "lookup:yonka:42",
@@ -93657,10 +93749,8 @@
       "lookup:aplb:247",
       "lookup:aplb:248",
       "lookup:aplb:249",
-      "lookup:numbuzin:49",
       "lookup:numbuzin:53",
       "lookup:numbuzin:59",
-      "lookup:bioderma:1300",
       "lookup:bioderma:1330",
       "lookup:bioderma:1332",
       "lookup:bioderma:1333",
@@ -93669,7 +93759,6 @@
       "lookup:bioderma:1362",
       "lookup:bioderma:1365",
       "lookup:bioderma:1368",
-      "lookup:mediheal:1157",
       "lookup:mediheal:1496",
       "lookup:mediheal:1765",
       "lookup:mediheal:1854",
