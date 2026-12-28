@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:52:47Z",
+  "updatedAt": "2026-12-28T17:50:43.755Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -39147,37 +39147,34 @@
         "note": "공식 상품 143의 2X/인텐시브 30ml 고시는 기존 67개 전체 및 순서와 일치. 131 마일드는 별개이며 재현의 identity_fields_mismatch를 기존 처방 변경으로 해석하지 않는다. 자동 재현에는 정확한 대체 공식 경로 적용 여부가 남아 있다."
       },
       "latestActualOfficialRecheck": {
-        "checkedAt": "2026-12-28T11:52:00Z",
-        "catalogCommit": "a13642801b22816bdd0f94092b739d934aafee2d",
+        "checkedAt": "2026-12-28T17:47:29.027Z",
+        "catalogCommit": "a4e9648ee3702069a106dfeb6a9be53ac9d2441b",
         "sourceUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
         "manufacturer": "㈜씨앤씨인터내셔널",
         "responsibleSeller": "(주)비나우",
         "market": "KR",
         "sourceProductId": "143",
         "volume": "30ml",
-        "identity": "2X 인텐시브 30ml; 공식몰 실시간 상품정보 제공고시 펼쳐 국내 본품 및 전성분 전체 확인",
+        "identity": "동일 공식 상품 143, 2X 인텐시브 30ml 본품·국내 제조/책임판매자·전성분 67개 순서 전체 직접 확인. 홀리데이 표제 충돌 후 재확인; 마일드 SKU131 제외.",
         "ingredientsCount": 67,
         "ingredientHash": "96722aab934deb10c46f2786ccb8b06eb78eba635e37771ff1dc44366b105841",
         "formulaHash": "2224ad5cd49f27372ceb5bc6db85be2d02ec5c1d1bc74839d7efc3ada41bd684",
         "orderedIngredientsMatch": true,
-        "originalCheckedAt": "2026-12-15T06:50:00Z",
+        "originalCheckedAt": "2026-12-28T11:52:00Z",
         "originalArchiveRecordHash": "36b6ee3b2df8d196bd8e54be35b85169fdd2d4a91820209100a159a6c3082638",
         "crossCheckUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230934",
         "crossCheckUse": "올리브영 명칭·용량 일치, 성분 표 전체 미확인. 글로우픽 마일드 131은 다른 처방이며 사용하지 않음.",
         "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
         "localActualReplay": {
-          "sourceRun": 52281997790,
-          "formulaArtifact": 18045705383,
-          "discoveryArtifact": 18045551111,
-          "baseline": 508,
-          "withThisId": 509,
-          "with1353": 530,
-          "base1353": 529,
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 542,
+          "withThisId": 543,
           "existingOutputLost": 0,
           "existingOutputModified": 0,
-          "bridgeTests": "29/29 with #1354 assertions"
+          "scope": "formula publisher only on latest main search snapshot, not combined discovery replay"
         },
-        "nextAction": "#1353/#1354 진행 head와 충돌 없이 순차 통합. 기존 67개 배열, formula hash, 원본 승인 시각 및 archive 원본 보존; 실제 검수 시각만 2026-12-28T11:52:00Z로 새 활성 확인 기록에 반영. 기존 CI 진행중이므로 이번 조사에서 독립 중복 CI/PR 생성 안 함. 최신 실제 replay 및 전체 CI, 5-status gate, pinned merge 후 정기 게시 인계.",
+        "nextAction": "#1353 이후 기존 후보에 합산, 신규 PR 중복 생성하지 않음. 최신 실제 결합 replay 및 전체 CI 필요; 운영 확인 전 미게시.",
         "latestCombinedReplay": {
           "sourceRun": 52296425208,
           "formulaArtifact": 18052395151,
@@ -39189,13 +39186,28 @@
           "archiveVersionsLost": 0,
           "bridgeTests": "29/29",
           "note": "기존 확인일 11:52Z 재사용; 원래 12/15 승인 원본 archive SHA 검증, 신·구 timestamp 별도 버전; 재생 보고서 전체 checkedAt은 실제 해당 ID의 12/27 고시 시도가 아니므로 실제 attempt 시간과 별도 보존. #1353 뒤 직렬 통합."
+        },
+        "previousEvidenceHash": "e4364028945b3e51fce03dac62d27c2b2cda96e24b4f5b759fd46061ee1b2b56",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "identity_fields_mismatch",
+          "retryAction": "reverify_current_label",
+          "declarationState": "absent",
+          "unresolvedSince": "2026-12-28T17:16:01.097Z",
+          "name": "넘버즈인 2번 로즈 PDRN 콜라겐 플럼핑 세럼 투엑스 30ml",
+          "volume": "30ml",
+          "officialUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
+          "attemptedAt": "2026-12-28T17:16:01.097Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "96722aab934deb10c46f2786ccb8b06eb78eba635e37771ff1dc44366b105841",
+          "formulaChanged": false
         }
       },
       "publicFormulaInformation": {
         "lookupId": "listed:3337e54aefb40d4316e58b80",
         "formulaHash": "2224ad5cd49f27372ceb5bc6db85be2d02ec5c1d1bc74839d7efc3ada41bd684",
         "ingredientHash": "96722aab934deb10c46f2786ccb8b06eb78eba635e37771ff1dc44366b105841",
-        "checkedAt": "2026-12-28T11:52:00Z",
+        "checkedAt": "2026-12-28T17:47:29.027Z",
         "sourceUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
         "sourceType": "official_domestic_legal_disclosure",
         "concentrations": [
@@ -39246,7 +39258,54 @@
         ],
         "roleInference": null,
         "recommendationHandoff": "exact verified formula evidence; do not treat concentration label, manufacturer claims, or product usage sensations as measured efficacy or tolerability; actual publication pending"
-      }
+      },
+      "latestActualOfficialRecheckHistory": [
+        {
+          "checkedAt": "2026-12-28T11:52:00Z",
+          "catalogCommit": "a13642801b22816bdd0f94092b739d934aafee2d",
+          "sourceUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
+          "manufacturer": "㈜씨앤씨인터내셔널",
+          "responsibleSeller": "(주)비나우",
+          "market": "KR",
+          "sourceProductId": "143",
+          "volume": "30ml",
+          "identity": "2X 인텐시브 30ml; 공식몰 실시간 상품정보 제공고시 펼쳐 국내 본품 및 전성분 전체 확인",
+          "ingredientsCount": 67,
+          "ingredientHash": "96722aab934deb10c46f2786ccb8b06eb78eba635e37771ff1dc44366b105841",
+          "formulaHash": "2224ad5cd49f27372ceb5bc6db85be2d02ec5c1d1bc74839d7efc3ada41bd684",
+          "orderedIngredientsMatch": true,
+          "originalCheckedAt": "2026-12-15T06:50:00Z",
+          "originalArchiveRecordHash": "36b6ee3b2df8d196bd8e54be35b85169fdd2d4a91820209100a159a6c3082638",
+          "crossCheckUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230934",
+          "crossCheckUse": "올리브영 명칭·용량 일치, 성분 표 전체 미확인. 글로우픽 마일드 131은 다른 처방이며 사용하지 않음.",
+          "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+          "localActualReplay": {
+            "sourceRun": 52281997790,
+            "formulaArtifact": 18045705383,
+            "discoveryArtifact": 18045551111,
+            "baseline": 508,
+            "withThisId": 509,
+            "with1353": 530,
+            "base1353": 529,
+            "existingOutputLost": 0,
+            "existingOutputModified": 0,
+            "bridgeTests": "29/29 with #1354 assertions"
+          },
+          "nextAction": "#1353/#1354 진행 head와 충돌 없이 순차 통합. 기존 67개 배열, formula hash, 원본 승인 시각 및 archive 원본 보존; 실제 검수 시각만 2026-12-28T11:52:00Z로 새 활성 확인 기록에 반영. 기존 CI 진행중이므로 이번 조사에서 독립 중복 CI/PR 생성 안 함. 최신 실제 replay 및 전체 CI, 5-status gate, pinned merge 후 정기 게시 인계.",
+          "latestCombinedReplay": {
+            "sourceRun": 52296425208,
+            "formulaArtifact": 18052395151,
+            "discoveryArtifact": 18050098673,
+            "baseline": 528,
+            "combined": 531,
+            "existingOutputLost": 0,
+            "existingOutputModified": 0,
+            "archiveVersionsLost": 0,
+            "bridgeTests": "29/29",
+            "note": "기존 확인일 11:52Z 재사용; 원래 12/15 승인 원본 archive SHA 검증, 신·구 timestamp 별도 버전; 재생 보고서 전체 checkedAt은 실제 해당 ID의 12/27 고시 시도가 아니므로 실제 attempt 시간과 별도 보존. #1353 뒤 직렬 통합."
+          }
+        }
+      ]
     },
     {
       "id": "listed:a16e293033b970cbb25f20a9",
@@ -46983,7 +47042,64 @@
       "userRecordsModified": false,
       "publicationHead": "9f07f9d75765b23bad813297460f42f4f22522c0",
       "publication": "merged_main",
-      "mergeCommit": "2eaa79cff376ea2131d7abb057e480adcd4c7095"
+      "mergeCommit": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T17:48:46.797Z",
+        "catalogCommit": "a4e9648ee3702069a106dfeb6a9be53ac9d2441b",
+        "sourceUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/60/display/1/",
+        "evidenceUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/84/display/1/",
+        "manufacturer": "㈜엘지생활건강",
+        "responsibleSeller": "㈜엘지생활건강",
+        "market": "KR",
+        "sourceProductId": "917",
+        "volume": "150ml",
+        "identity": "공식몰 동일 상품번호 본품, 국내 제조 및 용량 확인. 증정품 제외. 대체 카테고리 URL의 법정 전성분 원문 전부 및 순서 동일.",
+        "ingredientsCount": 39,
+        "ingredientHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-20T20:48:45.804Z",
+        "previousEvidenceHash": "cfaa7342538368bf10dc54c6f53c3d4395fd3090ac1b8a5f3d412e9fcbff1727",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "complete_ingredient_text_missing",
+          "retryAction": "inspect_official_label_or_authorized_source",
+          "declarationState": "absent",
+          "name": "차앤박 딥 클렌징 퍼펙타",
+          "volume": "150ml",
+          "officialUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/60/display/1/",
+          "attemptedAt": "2026-12-28T12:46:21.973Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
+          "formulaChanged": false
+        },
+        "supersedesPendingPr": 1355,
+        "supersedesEvidenceCheckedAt": "2026-12-28T09:45:36Z",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "nextAction": "같은 ID #1355 기존 증거 재사용/최신 보류 이후 확인을 통합하되 중복 PR 병합 금지.",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 543,
+          "withBothCnpIds": 545,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "scope": "formula publisher only; full combined pending"
+        }
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:04e414bd4bd8cd3eb1e85eb2",
+        "ingredientHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
+        "checkedAt": "2026-12-28T17:48:46.797Z",
+        "sourceUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/84/display/1/",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "concentrationOther": null,
+        "roleInference": null,
+        "manufacturerFunctionalClaim": [],
+        "recommendationHandoff": "정확한 동일 제품의 공개 전체 원문 및 표시 함량. 실제 효능·자극·세정력 측정값 아님."
+      }
     },
     {
       "id": "listed:4b7ca304747c3c17d2b95a9f",
@@ -47098,7 +47214,73 @@
       "userRecordsModified": false,
       "publicationHead": "9f07f9d75765b23bad813297460f42f4f22522c0",
       "publication": "merged_main",
-      "mergeCommit": "2eaa79cff376ea2131d7abb057e480adcd4c7095"
+      "mergeCommit": "2eaa79cff376ea2131d7abb057e480adcd4c7095",
+      "latestActualOfficialRecheck": {
+        "checkedAt": "2026-12-28T17:48:46.798Z",
+        "catalogCommit": "a4e9648ee3702069a106dfeb6a9be53ac9d2441b",
+        "sourceUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/60/display/1/",
+        "evidenceUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/43/display/1/",
+        "manufacturer": "㈜엘지생활건강",
+        "responsibleSeller": "㈜엘지생활건강",
+        "market": "KR",
+        "sourceProductId": "1788",
+        "volume": "70g",
+        "identity": "공식몰 동일 상품번호 본품, 국내 제조 및 용량 확인. 증정품 제외. 대체 카테고리 URL의 법정 전성분 원문 전부 및 순서 동일.",
+        "ingredientsCount": 22,
+        "ingredientHash": "a2c3758a0f4b9e61aa7074599d3b74d500802bbbf67448a0b5518d15cf6a2646",
+        "orderedIngredientsMatch": true,
+        "originalCheckedAt": "2026-12-20T20:48:45.804Z",
+        "previousEvidenceHash": "4b1a1e66fe5e7847dd52c103afd78cdb9f6b33509cc95fbdfc67c8c3ca039002",
+        "latestCollectorHold": {
+          "status": "full_formula_or_identity_unconfirmed",
+          "failureReason": "complete_ingredient_text_missing",
+          "retryAction": "inspect_official_label_or_authorized_source",
+          "declarationState": "absent",
+          "name": "차앤박 프로폴리스 레스큐 파우더 워시",
+          "volume": "70g",
+          "officialUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/60/display/1/",
+          "attemptedAt": "2026-12-28T12:46:21.973Z",
+          "formulaGuardVersion": 1,
+          "lastFormulaHash": "a2c3758a0f4b9e61aa7074599d3b74d500802bbbf67448a0b5518d15cf6a2646",
+          "formulaChanged": false
+        },
+        "supersedesPendingPr": 1355,
+        "supersedesEvidenceCheckedAt": "2026-12-28T09:45:36Z",
+        "status": "exact_same_domestic_formula_rechecked_pending_serial_batch",
+        "nextAction": "같은 ID #1355 기존 증거 재사용/최신 보류 이후 확인을 통합하되 중복 PR 병합 금지.",
+        "localActualReplay": {
+          "sourceRun": 52343861484,
+          "formulaArtifact": 18071676064,
+          "before": 543,
+          "withBothCnpIds": 545,
+          "existingOutputLost": 0,
+          "existingOutputModified": 0,
+          "scope": "formula publisher only; full combined pending"
+        }
+      },
+      "publicFormulaInformation": {
+        "lookupId": "listed:c6a1ebe0d2d371d742e35bed",
+        "ingredientHash": "a2c3758a0f4b9e61aa7074599d3b74d500802bbbf67448a0b5518d15cf6a2646",
+        "checkedAt": "2026-12-28T17:48:46.798Z",
+        "sourceUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/43/display/1/",
+        "sourceType": "official_domestic_legal_disclosure",
+        "concentrations": [
+          {
+            "ingredient": "프로폴리스추출물",
+            "raw": "프로폴리스추출물(1.97ppm)",
+            "value": 1.97,
+            "unit": "ppm",
+            "basis": "declared_extract_not_pure_active",
+            "ingredientPosition": 19
+          }
+        ],
+        "pH": null,
+        "pHMeasurementConditions": null,
+        "concentrationOther": null,
+        "roleInference": null,
+        "manufacturerFunctionalClaim": [],
+        "recommendationHandoff": "정확한 동일 제품의 공개 전체 원문 및 표시 함량. 실제 효능·자극·세정력 측정값 아님."
+      }
     },
     {
       "id": "listed:8cf76bf9dc99c1bb74ebeef9",
@@ -109793,6 +109975,100 @@
           "checkedAt": "2026-12-28T16:52:47Z",
           "discoveryZipSha256": "d33a6dfc132892fcfb0afb41eaecd2d3de8a7bcdfb582789cf442305381e1d37"
         }
+      },
+      "latestSerialReview20261229_0242": {
+        "checkedAt": "2026-12-28T17:50:43.755Z",
+        "mainObserved": "a4e9648ee3702069a106dfeb6a9be53ac9d2441b",
+        "pr1353Head": "7fd45eea1b9f046934d8d71f6638c517b17e2592",
+        "pr1353PreviousHead": "a4d55be66421f6b8a0fd94a8eba06c6f425605ff",
+        "pr1353LatestChecks": {
+          "success": 6,
+          "pending": [
+            52350417050,
+            52350417039
+          ],
+          "lastReplayStep": "Replay publication without any repository writes completed success, remaining regression pending"
+        },
+        "sourceFormulaRun": 52343861484,
+        "formulaArtifact": 18071676064,
+        "formulaZipSha256": "3bbd945b86e37cc3713294be95b408159853a4c7f87974b60faa990800b3d58d",
+        "discoveryArtifact": 18071281328,
+        "discoveryZipSha256": "48ff09ce6f7e75528e119bdf25ff06628e9268bfb13cdcfb506f9f1c4176df83",
+        "formulaOnlyReplay": {
+          "previousCombinedCandidate": 544,
+          "latestBefore": 542,
+          "latestAfter": 545,
+          "added": [
+            "listed:3337e54aefb40d4316e58b80",
+            "listed:04e414bd4bd8cd3eb1e85eb2",
+            "listed:c6a1ebe0d2d371d742e35bed"
+          ],
+          "lost": 0,
+          "changed": 0,
+          "archiveVersionsLost": 0,
+          "scope": "actual latest formula report + currently committed main catalog; fresh combined discovery replay not yet run (local parse5 dependency unavailable); neither count is production"
+        },
+        "currentRechecks": [
+          {
+            "id": "listed:3337e54aefb40d4316e58b80",
+            "checkedAt": "2026-12-28T17:47:29.027Z",
+            "ingredientHash": "96722aab934deb10c46f2786ccb8b06eb78eba635e37771ff1dc44366b105841",
+            "sourceUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
+            "previouslyCandidate": true
+          },
+          {
+            "id": "listed:04e414bd4bd8cd3eb1e85eb2",
+            "checkedAt": "2026-12-28T17:48:46.797Z",
+            "ingredientHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
+            "sourceUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/84/display/1/",
+            "alsoInPr": 1355
+          },
+          {
+            "id": "listed:c6a1ebe0d2d371d742e35bed",
+            "checkedAt": "2026-12-28T17:48:46.798Z",
+            "ingredientHash": "a2c3758a0f4b9e61aa7074599d3b74d500802bbbf67448a0b5518d15cf6a2646",
+            "sourceUrl": "https://www.cnpmall.com/product/cnp-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%EC%8A%A4-%EB%A0%88%EC%8A%A4%ED%81%90-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1788/category/43/display/1/",
+            "alsoInPr": 1355
+          }
+        ],
+        "holds": [
+          {
+            "id": "lookup:numbuzin:184",
+            "reason": "latest official_source_unavailable; direct alternate URL inaccessible; search index only; do not restore",
+            "sourceProductId": "184"
+          },
+          {
+            "id": "listed:362e13595101911d2e2eb6e0",
+            "reason": "domestic same 80g identity verified, ingredient modal not readable; #1355 existing evidence predates newer report; retain hold"
+          },
+          {
+            "id": "listed:c5fbfbab9ee2b2819a452f7d",
+            "reason": "domestic same 500ml identity verified, ingredient modal not readable; #1355 previous evidence predates newer report; retain hold"
+          },
+          {
+            "id": "listed:d535a0e52a853fdd4622c8fe",
+            "reason": "direct new storefront redirects / exact full current disclosure not read. Alternate cream SKU not assumed identical."
+          },
+          {
+            "id": "listed:f468f4efc2fa24627c330286",
+            "reason": "direct new storefront redirects / exact full current disclosure not read. Alternate cream SKU not assumed identical."
+          },
+          {
+            "id": "listed:036844a126de0025d97b2625",
+            "reason": "direct new storefront redirects / exact full current disclosure not read. Alternate cream SKU not assumed identical."
+          },
+          {
+            "id": "listed:2b2df789210f0bd5c2bc3c6c",
+            "reason": "direct new storefront redirects / exact full current disclosure not read. Alternate cream SKU not assumed identical."
+          }
+        ],
+        "priorQueueBasis": {
+          "originalActive": 104,
+          "archiveOnly": 160,
+          "update": "2 additional original-active CNP proven, existing numbuzin candidate restored; actual combined replay required to recalculate exact remaining; keep distinct archive-only queue unchanged"
+        },
+        "scope": "formula only; no main write, no deployment, no recommendation approval",
+        "nextAction": "#1353 latest full CI and actual combined replay first; then existing 16 + these 2 CNP (18 unique IDs, #1355 overlap) serialize with SHA-pinned original history and #1354 independent assertions; re-check latest main and all five publication status values. Do not duplicate #1355 or merge its outdated failed head."
       }
     },
     "latestBiodermaSourceObservations": {
