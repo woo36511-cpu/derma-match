@@ -240,7 +240,8 @@ export function getOppositeSeasonCream(level, context, current, date = new Date(
 
 export function buildDynamicRoutine(level, userContext = {}) {
   const categories = ["cleanser", "toner", "serum", "cream"];
-  const pools = Object.fromEntries(categories.map(category => [category, getRankedProductCandidates(category, level, userContext)]));
+  const requested = userContext.requestedSlots;
+  const pools = Object.fromEntries(categories.map(category => [category, requested?.length && !requested.includes(category) ? [] : getRankedProductCandidates(category, level, userContext)]));
   const cleanser = pools.cleanser[0] ?? null;
   const { toner, serum, cream } = chooseCompatibleLeaveOn(pools, userContext, [cleanser]);
   const chosen = { cleanser, toner, serum, cream };
