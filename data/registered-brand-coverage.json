@@ -109416,7 +109416,40 @@
       },
       "earliestAllowedNextRequestKst": "2026-12-30 01:59:28.480",
       "nextOrdinarySlotKst": "2026-12-30 04:15",
-      "next": "Prior published Graymelin aliases and Aromatica 2477 existing saved ID overlap; no weakening or blind rerun. Keep search-only PRs separate from failed formula lane."
+      "next": "Prior published Graymelin aliases and Aromatica 2477 existing saved ID overlap; no weakening or blind rerun. Keep search-only PRs separate from failed formula lane.",
+      "searchRegressionRootCauses": {
+        "sourceRun": 52533993208,
+        "sourceArtifact": 18146295966,
+        "failedTests": [
+          "graymelinRetailCoverage:541",
+          "graymelinRetailCoverage:136",
+          "aromaticaDomesticLookup:2477"
+        ],
+        "graymelin": [
+          {
+            "id": "lookup:graymelin:541",
+            "canonical": "listed:36303b3e7eae5e7cda677340",
+            "old": "그레이멜린 아르간 폼클렌징 고보습",
+            "currentDiscovery": "그레이멜린 아르간 폼클렌징 고보습 영양 세안 저자극 폼"
+          },
+          {
+            "id": "lookup:graymelin:136",
+            "canonical": "listed:f7845a03adee0db588aa5abc",
+            "old": "그레이멜린 히알루론산 세럼 수분보습",
+            "currentDiscovery": "그레이멜린 히알루론산 세럼 속건조 해결 촘촘 수분 보습"
+          }
+        ],
+        "graymelinFinding": "새 목록 홍보 제목과 /11-.../ URL이 기존 expansion 제목을 교체함. routineLookup이 동일 페이지 retail ID는 유지하지만 새 이름만 aliases에 추가하여 이전 공식 정확 검색 문구가 사라짐. 기존 정확 ID와 문구 보호 필요. 재현 로그에서 ID 동일 통과, exactRoutineLookupProducts만 실패.",
+        "aromatica": {
+          "existing": "listed:a09e67190652c8efab5833b7",
+          "incoming": "lookup:aromatica:2477",
+          "existingPage": "https://aromatica.co/product/detail.html?product_no=2477",
+          "incomingPage": "https://www.aromatica.co.kr/product/detail.html?product_no=2477",
+          "finding": "양쪽 이름·상품군·50ml 같지만 hostname .co vs .co.kr이라 runtime page bridge 불일치. incoming identity는 retailEntries의 exact identity exclusion을 작동시켜 기존 ID를 없앰. 검수되지 않은 기존 listed ID를 유지하고 신규 충돌 후보만 보류하는 방향. 도메인 전체 무단 동일화 금지."
+        },
+        "safeAddOnly": "기존 add-only lane 재현 72/72, 새 적격 0. 세 상품의 기존 assertion을 완화/삭제하지 않음.",
+        "action": "다음 최신 검색 수정에서 기존 SKU/별칭 보존 및 신규 exact-overlap 보류를 실제 실패 source와 최신 source 양쪽에서 재현; 기존 정확 ID·source·안전/범위와 기존 검증 보존. 로컬 React 의존성 미준비 상태로 이번에는 새 검색 publisher 코드/CI 중복 실행 없이 원인만 기록."
+      }
     }
   },
   "queueExclusions": {
