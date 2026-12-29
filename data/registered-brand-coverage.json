@@ -109450,6 +109450,162 @@
         "safeAddOnly": "기존 add-only lane 재현 72/72, 새 적격 0. 세 상품의 기존 assertion을 완화/삭제하지 않음.",
         "action": "다음 최신 검색 수정에서 기존 SKU/별칭 보존 및 신규 exact-overlap 보류를 실제 실패 source와 최신 source 양쪽에서 재현; 기존 정확 ID·source·안전/범위와 기존 검증 보존. 로컬 React 의존성 미준비 상태로 이번에는 새 검색 publisher 코드/CI 중복 실행 없이 원인만 기록."
       }
+    },
+    "latestBrandAudit20261230_0457": {
+      "checkedAt": "2026-12-29T19:54:39Z",
+      "main": "c8a517e59eac3d7f4aa64674049855020231fb07",
+      "discovery": {
+        "run": 52590364657,
+        "artifact": 18173557819,
+        "brands": 169,
+        "coverage": 177,
+        "sourceRows": 4388,
+        "formulaArtifact": 18174362304,
+        "scopeOnly": "Verified identity only. Coverage metadata is not a claim of audited completion."
+      },
+      "searchPublicationRepair": {
+        "pr": 1409,
+        "head": "f68738278458486c6db09f3300cee33096525207",
+        "failingRun": 52533993208,
+        "failedInput": 18146295966,
+        "latestInput": 18173557819,
+        "fixtureAndPublisherTestsPassed": 82,
+        "focusedReactTestsPassed": 40,
+        "changedFromBaselineReplay": [
+          "lookup:graymelin:136",
+          "lookup:graymelin:541",
+          "lookup:aromatica:2477"
+        ],
+        "rawStagedIndexCount": 4510,
+        "addOnlyEligibleCount": 0,
+        "addOnlyDeferredExistingIdentities": 13,
+        "addOnlyDeferredScope": 1,
+        "wellage1942": "public retained",
+        "wellage1943": "absent in both replays",
+        "status": "Full PR CI pending. Keep historical canonical IDs, promotion aliases, and protected listed rows."
+      },
+      "searchPrs": {
+        "paula": {
+          "pr": 1402,
+          "head": "b5303e64baa5d5fe222f25625653cb9c150539eb",
+          "searchId": "listed:a6866237982765e0be93fbe6",
+          "old237mLId": "listed:ac29555bda38b9da060fb69a",
+          "existingRowsPreserved": 4998,
+          "localSearchAndSavePathPassed": true,
+          "status": "full current CI pending",
+          "sourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144053",
+          "sourceIntake": "No newly verified representative image in this audit. Existing facts and sources reused."
+        },
+        "arencia": {
+          "pr": 1404,
+          "registered": 0,
+          "reason": "Same retail ledger and previous CI already successful; serial update on next merged main to avoid duplicate runs."
+        }
+      },
+      "domesticCrossReference": {
+        "rows": [
+          {
+            "id": "lookup:haedals:50",
+            "name": "해달씨 아줄렌 1100 딥블루 카밍 로션",
+            "brand": "해달씨",
+            "brandAlias": "HAEDAL'S",
+            "category": "moisturizer",
+            "volume": "200ml",
+            "officialUrl": "https://haedals.com/product/%ED%95%B4%EB%8B%AC%EC%94%A8-%EC%95%84%EC%A4%84%EB%A0%8C-1100-%EB%94%A5%EB%B8%94%EB%A3%A8-%EC%B9%B4%EB%B0%8D-%EB%A1%9C%EC%85%98-200ml/50/",
+            "image": "https://haedals.com/web/product/medium/202611/601fd4d0ee7b95fc674c28db9b8643d1.png",
+            "status": "no_new_registration",
+            "reason": "Existing official SKU or matching retail listing; reused."
+          },
+          {
+            "id": "lookup:innisfree:106469",
+            "name": "이니스프리 블랙 화산송이 파하 모공 클렌징 오일",
+            "brand": "이니스프리",
+            "brandAlias": "innisfree",
+            "category": "cleanser",
+            "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/106469",
+            "image": "https://inm-cdn.innisfree.com/origin-image/product/product/00/00/10/64/69/6d33beeb-9ea6-406c-a85c-bf2800d9e3cf.webp",
+            "status": "no_new_registration",
+            "reason": "Official 106469 is 200ml, public Olive Young/Hwahae/Glowpick corroborate name and size; existing ID 104789 with same name, different offer version unproven."
+          },
+          {
+            "id": "lookup:mixsoon:581",
+            "name": "믹순 프리미엄 병풀 세럼",
+            "brand": "믹순",
+            "brandAlias": "mixsoon",
+            "category": "serum",
+            "volume": "50ml",
+            "officialUrl": "https://mixsoon.co.kr/product/%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EB%B3%91%ED%92%80-%EC%84%B8%EB%9F%BC-50ml/581/",
+            "image": "https://mixsoon.co.kr/web/product/big/202607/61def7fabb46fca65808a48f007e03aa.jpg",
+            "status": "no_new_registration",
+            "reason": "Existing official SKU or matching retail listing; reused."
+          },
+          {
+            "id": "lookup:physiogel:697",
+            "name": "피지오겔 사이언수티컬즈 데일리뮨 클래리파잉 투명광채 에센스",
+            "brand": "피지오겔",
+            "brandAlias": "Physiogel",
+            "category": "serum",
+            "volume": "100ml",
+            "officialUrl": "https://www.physiogel.co.kr/product/detail.html?product_no=697",
+            "image": "https://www.physiogel.co.kr/web/product/medium/202612/9ff8ca289002cdf3b1a93e46b56d1a6b.png",
+            "status": "no_new_registration",
+            "reason": "Existing official SKU or matching retail listing; reused."
+          },
+          {
+            "id": "lookup:swanicoco:1399",
+            "name": "스와니코코 알래스카 빙하 크림",
+            "brand": "스와니코코",
+            "brandAlias": "SWANICOCO",
+            "category": "moisturizer",
+            "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=1399",
+            "image": "https://swanicoco.co.kr/web/product/medium/202612/635a62cf9dafeae5c2789dc9a97cfdbe.png",
+            "status": "no_new_registration",
+            "reason": "Official single item 150ml confirmed; same official SKU used by existing promotional retail ID. Preserve saved ID and separate offer identifiers before any new search registration."
+          },
+          {
+            "id": "lookup:swanicoco:287",
+            "name": "스와니코코 AC 딥 클렌저",
+            "brand": "스와니코코",
+            "brandAlias": "SWANICOCO",
+            "category": "cleanser",
+            "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=287",
+            "image": "https://swanicoco.co.kr/web/product/medium/202612/352d68d648ebc1f92205ef813a30c7f4.png",
+            "status": "no_new_registration",
+            "reason": "Official single item 150ml confirmed; same official SKU used by existing promotional retail ID. Preserve saved ID and separate offer identifiers before any new search registration."
+          }
+        ],
+        "references": [
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000249781",
+          "https://www.hwahae.com/en/products/INNISFREE-BLACK-VOLCANIC-PHA-PORE-CLARIFYING-CLEANSING-OIL/2196782",
+          "https://www.glowpick.com/products/187835/details",
+          "https://www.glowpick.com/products/193864",
+          "https://m.mixsoon.co.kr/product/detail.html?cate_no=65&display_group=1&product_no=581"
+        ],
+        "newRegistered": 0,
+        "notes": "Public source identity checks only. Swanico­co official full-scope reconciliation remains incomplete; collector coverage cannot prove exhaustion."
+      },
+      "production": {
+        "deploymentId": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "alias": "dearsince.vercel.app",
+        "ready": true,
+        "lastRequestedAt": "2026-12-29T10:59:28.480Z",
+        "minSixHourAt": "2026-12-29T16:59:28.480Z",
+        "observedProductionRequestsKstToday": 0,
+        "nextOrdinarySlotKst": "2026-12-30 10:15",
+        "searchUiCount": 9441,
+        "sample": {
+          "brand": "파넬",
+          "matched": 29,
+          "visible": "라이스 브라이트닝 세럼 30ml, 바쿠치올 퍼밍 크림 50ml, 시카마누 약산성 젤 클렌저 100ml",
+          "addButtonsVisible": true
+        },
+        "newCatalogVerified": 0,
+        "accountDataChanged": false,
+        "deploymentRequested": false,
+        "publication": "04:15 KST scheduled run not visible at check, recovery 52597189989 ran at 04:31 KST outside its configured window. Main CI 52599153081 still in progress. Do not rerun 52533993208."
+      },
+      "next": "Recheck ordinary publication and recovery. Complete #1402 and #1409 full CI and exact-head gate serially. Carry Ponds review position forward. Follow up on individual catalog identities only when an exact new SKU or legitimate offer distinction is proven."
     }
   },
   "queueExclusions": {
