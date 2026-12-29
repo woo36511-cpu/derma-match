@@ -5,7 +5,7 @@ import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 
 const ids=["listed:26dcabf5db4dd8d196f5c1a5","listed:c5fbfbab9ee2b2819a452f7d"];
 const fingerprint=async f=>createHash("sha256").update(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients])).digest("hex");
-const now=Date.parse("2026-12-28T10:00:00Z");
+const now=Math.max(...ids.map(id=>Date.parse(formulas[id]?.checkedAt)))+60_000;
 const inputs={safety:{blocked:false},context:{isSensitive:false,troubleScore:0,mainConcern:"dehydration",level:3},routineReview:{safetyBlocked:false,personalProductFeedback:{avoided:new Set()}},retained:[],slotReviews:{}};
 const confirmation={adult:true,dry:true,sensitive:false,activeSkinProblem:false,irritated:false,barrierCompromised:false,priorProductReaction:false,knownAllergies:[]};
 const records=ids.map(id=>registry.records.find(r=>r.lookupId===id));
@@ -14,15 +14,19 @@ const select=(extra={})=>selectReviewedBasicCare({inputs,confirmation,records,fi
 test("exact real historical serum and toner approvals remain valid after identical current-formula verification",async()=>{
  const before=JSON.stringify({records,formulas});
  expect(records.every(Boolean)).toBe(true);
- const rechecked={...formulas};
+ const historical={...formulas},rechecked={...formulas};
  for(const r of records){
-  expect(await fingerprint(formulas[r.lookupId])).toBe(r.formulaHash);
-  rechecked[r.lookupId]={...formulas[r.lookupId],checkedAt:"2026-12-28T09:45:36Z"};
+  const formula=formulas[r.lookupId];
+  expect(await fingerprint(formula)).toBe(r.formulaHash);
+  historical[r.lookupId]={...formula,checkedAt:r.checkedAt};
+  expect(Date.parse(formula.checkedAt)).toBeGreaterThanOrEqual(Date.parse(r.checkedAt));
+  rechecked[r.lookupId]=formula;
  }
  for(const [level,mainConcern] of [[3,"dehydration"],[5,"none"],[8,"oiliness"]]){
   const context={...inputs.context,level,mainConcern};
   const opts={inputs:{...inputs,context},confirmation:{...confirmation,dry:level===3}};
-  const baseline=await select(opts),updated=await select({...opts,formulaData:rechecked});
+  const baseline=await select({...opts,formulaData:historical});
+  const updated=await select({...opts,formulaData:rechecked});
   expect(baseline.map(r=>r.id).sort()).toEqual([...ids].sort());
   expect(updated).toEqual(baseline);
  }
@@ -31,7 +35,7 @@ test("exact real historical serum and toner approvals remain valid after identic
   const f=rechecked[id];
   for(const altered of [
    {...f,checkedAt:"2026-12-20T00:00:00Z"},
-   {...f,checkedAt:"2026-12-29T00:00:00Z"},
+   {...f,checkedAt:new Date(now+1).toISOString()},
    {...f,checkedAt:"invalid"},
    {...f,checkedAt:"2026-09-01T00:00:00Z"},
    {...f,ingredients:[...f.ingredients,"향료"]},
