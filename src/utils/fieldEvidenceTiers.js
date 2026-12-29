@@ -1,4 +1,5 @@
 // Review-only field-level evidence. This module never grants eligibility or writes approvals.
+const quantitative=require('./quantitativeFacts');
 const basicFields=new Set(["facialUse","useDirections","role","format","texture","skinTarget","routineFormat","precautions"]);
 const trialFields=new Set(["hydrationMeasurement","irritationMeasurement","cleansingMeasurement"]);
 const experienceFields=new Set(["absorption","spread","finish","tightness","irritationObserved"]);
@@ -28,6 +29,27 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
  if(!canonical&&identity?.observedIngredients!=null&&(!Array.isArray(identity.observedIngredients)||!same(identity.observedIngredients,formula.ingredients)))return reject("declared_formula_conflict");
  const declaration=canonical||declaredFormulaMatch(identity,formula,hash);
  const ok=(tier,use,link)=>({accepted:true,tier,use,link,field,value,sourceUrl,checkedAt,quote,sourceType,formulaHash:hash});
+ // Dedicated optional fields. Never emit a descriptive_fact or an eligibility fact.
+ if(field==="ingredientAmount"||field==="productPH"){
+  if(!current(formula.checkedAt,now)||claim.unresolvedVersionConflict===true||!Array.isArray(formula.ingredients))return reject("quantitative_identity_unverified");
+  const copiedLabel=sourceType==="verified_formula_label"&&field==="ingredientAmount"&&
+   sourceUrl===(formula.officialIngredientImage||formula.evidenceUrl||formula.sourceUrl)&&checkedAt===formula.checkedAt;
+  if(canonical||copiedLabel){
+   const parsed=quantitative.declaredValue(claim,formula);
+   if(!parsed||(value!==undefined&&!same(value,parsed)))return reject("ambiguous_declaration");
+   return {...ok(copiedLabel?"B":"A","declared_quantity",copiedLabel?"verified_label_copy":"canonical_label"),value:parsed};
+  }
+  const a=claim.analysis;
+  if(sourceType!=="same_finished_product_analysis"||!sku||!declaration||!a||
+     a.versionVerified!==true||!https(a.versionProofUrl)||!nonempty(a.versionProof)||
+     ![a.batch,a.method,a.institution,a.conditions,a.limitations].every(nonempty))return reject("analysis_not_verified");
+  const parsed=quantitative.measuredValue(claim,formula);
+  if(!parsed)return reject("invalid_measurement");
+  const {batch,method,institution,conditions,limitations,versionProofUrl}=a;
+  return {...ok("S","analytical_measurement","batch_verified"),value:parsed,
+   analysis:{batch,method,institution,conditions,limitations,versionProofUrl,
+    ...(field==="productPH"&&{temperatureC:a.temperatureC,dilution:a.dilution,preparation:a.preparation})}};
+ }
  if(sourceType==="official_domestic_product_page"){
   if(!canonical)return reject("canonical_url_mismatch");
   if(!(basicFields.has(field)||field==="sunProtection")||!goodValue(field,value,formula,quote))return reject("unsupported_official_claim");
@@ -47,7 +69,9 @@ function assessEvidence({id,formula,hash,claim,now=Date.now()}={}){
  if(sourceType==="same_finished_product_study"){
   const t=claim.study;
   if(!sku||!declaration||!trialFields.has(field)||!t||t.versionVerified!==true||!https(t.versionProofUrl)||!nonempty(t.versionProof)||!nonempty(t.institution)||!Number.isInteger(t.sampleSize)||t.sampleSize<1||!nonempty(t.population)||!nonempty(t.duration)||!nonempty(t.conditions)||!nonempty(t.endpoint)||!nonempty(t.method)||!nonempty(t.limitations)||!Number.isFinite(value?.measurement)||!nonempty(value?.unit))return reject("study_version_or_method_unverified");
-  return {...ok("S","endpoint_specific_measurement","trial_version_reviewed"),study:{institution:t.institution,sampleSize:t.sampleSize,population:t.population,duration:t.duration,conditions:t.conditions,endpoint:t.endpoint,method:t.method,limitations:t.limitations}};
+  const protocol=claim.unresolvedVersionConflict===true||!current(formula.checkedAt,now)?null:
+   quantitative.reviewedProtocol(field,t,value,sourceUrl);
+  return {...ok("S","endpoint_specific_measurement","trial_version_reviewed"),...(protocol&&{protocol}),study:{institution:t.institution,sampleSize:t.sampleSize,population:t.population,duration:t.duration,conditions:t.conditions,endpoint:t.endpoint,method:t.method,limitations:t.limitations}};
  }
  if(sourceType==="internal_verified_formula_analysis"){
   if(sourceUrl!==formula.sourceUrl||field!=="hydrationRoleSignal"||value!==true||formula.hydrationSignal!==true)return reject("unsupported_internal_inference");
