@@ -118500,6 +118500,196 @@
           "approvalEffect": "none"
         },
         "publication": "Only #1406 merged. #1407 and #1408 not merged or published; next cycle serial full CI and actual replay with 5-state gate. No independent deployment/search/photo/recommendation approval or user record modification."
+      },
+    "latestReplay20261230_0644": {
+      "checkedAt": "2026-12-29T21:44:17Z",
+      "main": "c8a517e59eac3d7f4aa64674049855020231fb07",
+      "inputs": {
+        "run": 52606077406,
+        "formulaArtifact": 18181017365,
+        "quantitativeArtifact": 18182240551,
+        "discoveryArtifact": 18180293319
+      },
+      "priorMerged": {
+        "pr": 1407,
+        "merge": "c8a517e59eac3d7f4aa64674049855020231fb07",
+        "remoteReplayArtifact": 18177220769
+      },
+      "bioderma": {
+        "pr": 1408,
+        "head": "cdf87135e43b4561c509f67586ffcbbf342df549",
+        "latestLocalReplay": {
+          "before": 544,
+          "after": 552,
+          "added": [
+            "lookup:bioderma:1204",
+            "lookup:bioderma:1398",
+            "lookup:bioderma:1400",
+            "lookup:bioderma:1401",
+            "lookup:bioderma:1422",
+            "lookup:bioderma:1425",
+            "lookup:bioderma:1435",
+            "lookup:bioderma:1462"
+          ],
+          "preservedOutputs": 544,
+          "preservedArchiveVersions": 321,
+          "existingActiveHeld": 92,
+          "archiveOnly": 165,
+          "heldReasons": {
+            "identity_fields_mismatch": 31,
+            "identity_fields_missing_or_unparseable": 28,
+            "identity_fields_conflicting": 29,
+            "ingredient_text_rejected_by_parser": 1,
+            "formula_hash_changed": 3
+          }
+        },
+        "productionVerified": false,
+        "status": "New head CI and remote replay pending. Current publication run 52610416759 is in progress."
+      },
+      "latestFormulaPublicationBlock": {
+        "run": 52603601146,
+        "publisherOutput": 544,
+        "failedReactTests": 86,
+        "passedReactTests": 3633,
+        "failedSuites": 44,
+        "case": "Existing active expectations diverged from staged automatic holds. Official evidence and safety requirements unchanged.",
+        "productionWritten": false
+      },
+      "quantitative": {
+        "previousRows": 44,
+        "currentRows": 42,
+        "newIds": 14,
+        "deltas": [
+          {
+            "lookupId": "listed:70b05d484274b6a91e8a767e",
+            "sourceUrl": "https://clubclio.co.kr/shop/goodsView/0000005158",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "listed:bedeb0163b123493e0468052",
+            "sourceUrl": "https://clubclio.co.kr/shop/goodsView/05421",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "listed:c97c4dc1ac4ece929f92c8b1",
+            "sourceUrl": "https://clubclio.co.kr/shop/goodsView/5420",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:dalba:1000000811",
+            "sourceUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000811",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:mildlab:961",
+            "sourceUrl": "https://mildlab.co.kr/product/%EB%B2%A0%ED%83%80%ED%8A%B8%EB%A6%AC%EC%B9%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/961/",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:sidmool:183",
+            "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=183",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10321966",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10321966",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10322036",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322036",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10322163",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322163",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10322169",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322169",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10322201",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322201",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10323362",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323362",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:10323363",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323363",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          },
+          {
+            "lookupId": "lookup:skinfood:1796",
+            "sourceUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1796",
+            "checkedAt": "2026-12-29T20:28:23.659Z",
+            "formulaHash": null,
+            "status": "identity_or_formula_required"
+          }
+        ],
+        "officialReview": {
+          "id": "lookup:sidmool:183",
+          "name": "시드물 바하 블랙헤드 클리어 토너",
+          "category": "toner",
+          "volume": "200ml",
+          "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=183",
+          "evidenceUrl": "https://www.sidmool.com/m/product.html?GfDT=bGt3UF0%3D&acec=000016&branduid=183&mcode=002&scode=&sec=concern&special=8&xcode=022",
+          "checkedAt": "2026-12-29T21:44:17Z",
+          "ingredients": [
+            "정제수",
+            "미네랄워터",
+            "편백수",
+            "녹차추출물",
+            "쇠비름추출물(구명칭:마치현추출물)",
+            "글리세린",
+            "부틸렌글라이콜",
+            "황금추출물",
+            "모란뿌리추출물",
+            "알지닌",
+            "살리실릭애씨드(0.5%)"
+          ],
+          "formulaHash": "da28dff47d95d3b729ce8cf95b2e441aabdfafef5b12238d07ee24668d72e9ac",
+          "formulaHashStatus": "reviewed direct Korean disclosure; pending runtime integration",
+          "sourceSupports": "Full domestic declaration including ingredient amount inline. Desktop also labels weakly acidic; pH number, conditions and product trial protocol unavailable.",
+          "sourceCrossCheck": "https://www.sidmool.com/shop/shopdetail.html?GfDT=a293U1Q%3D&branduid=183&current_category=027003&mcode=003&scode=002&sort=regdate&type=Y&xcode=027",
+          "next": "Integrate exact formula in verified flow and preserve original ingredient text. Recommendation review may use source and hash without treating the test claim as measured."
+        },
+        "mildlab961": "Official page confirms qualitative acidity only. Third-party ingredient claim lacks independently confirmed current domestic full label.",
+        "newQuantitativeDatabaseRows": 0,
+        "explicitIngredientAmountDuplication": 0
       }
+    }
   }
 }
