@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "파넬",
+  "nextBrandKey": "파티온",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -89596,7 +89596,46 @@
       "unconfirmed": [
         "공식 전체 101의 6페이지 도구 조회 실패, 7~8페이지는 이전 색인이라 전체 현재 마지막 페이지 확정 불가. 공개 사이트맵 및 독립 판매처 전수 미확인.",
         "올리브영 300ml 토너 2개입·60ml 크림 기획은 공식 기존 500ml·90ml 옵션과 현행 본품 동일성 미확인. 중복 방지 대기."
-      ]
+      ],
+      "latestVariantCrossCheck20261229": {
+        "checkedAt": "2026-12-29T10:09:39.488Z",
+        "artifact": {
+          "run": 52495132755,
+          "id": 18134990756,
+          "listedItems": 34,
+          "checkedPaths": 9,
+          "configuredPathsExhausted": true,
+          "entireBrandCoverageAsserted": false
+        },
+        "officialProductIds": [
+          "lookup:fation:996",
+          "lookup:fation:997"
+        ],
+        "reviews": [
+          {
+            "sku": "A000000222849",
+            "source": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000222849",
+            "reference": "https://www.ctkorean.com/ko/products/fation-glucose-hydro-essence-toner-double-pack-300-ml",
+            "volume": "300ml",
+            "count": 2,
+            "status": "retail_only_double_pack_no_standalone_match",
+            "decision": "300mL 용기 두 개 구성 확인. 기존 500mL SKU와 병합하거나 새 일반 단품 ID로 계산하지 않음."
+          },
+          {
+            "sku": "A000000222848",
+            "source": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000222848",
+            "reference": "https://m.fation.co.kr/product/detail.html?product_no=1039",
+            "crossCheck": "https://www.glowpick.com/products/180009",
+            "volume": "60ml",
+            "gift": "10ml",
+            "status": "official_component_and_retail_bundle_no_separate_listing",
+            "decision": "공식 2종 세트에서 60mL 본품 고시와 국내 기획 판매를 각각 확인. 90mL SKU와 합치지 않고 10mL는 증정 제외. 독립 단품 URL 또는 기존 ID 연결 근거 미확인."
+          }
+        ],
+        "newSearchRegistered": 0,
+        "existingIdsChanged": 0,
+        "next": "Continue from two exact size-specific variants only if a domestic single-item listing becomes available; official all page 6 remains outside the presently exhausted configured paths."
+      }
     },
     "파파레서피": {
       "brand": "파파레서피",
