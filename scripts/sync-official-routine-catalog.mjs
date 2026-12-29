@@ -2,6 +2,7 @@ import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
+import { employeeOffer } from "./search-audience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -230,8 +231,10 @@ function classify(name) {
 }
 
 function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinued) {
+  const lookupId = `lookup:${storeKey}:${id}`;
   let name = nameInput.normalize("NFKC").replace(/\s+/g, " ").trim();
-  name = normalizeOfficialListingTitle(`lookup:${storeKey}:${id}`, name);
+  if (employeeOffer({ id: lookupId, name, officialUrl: url })) return null;
+  name = normalizeOfficialListingTitle(lookupId, name);
   if (/^\[(?:단종|판매\s*종료)\]|(?:\[(?:단종|판매\s*종료)\]|\((?:단종|판매\s*종료)\)|\s(?:단종|판매\s*종료))$/u.test(name)) {
     onDiscontinued?.({ id: `lookup:${storeKey}:${id}`, officialUrl: url });
     return null;
@@ -1228,7 +1231,7 @@ async function main() {
   function snapshot(incomplete) {
   const canonical = new Map();
   for (const p of products.values()) {
-    if (discontinued.has(p.id) || getAdultFacialScopeIssue(p)) continue;
+    if (discontinued.has(p.id) || employeeOffer(p) || getAdultFacialScopeIssue(p)) continue;
     const key = entryKey(p);
     if (!knownIds.has(p.id) && !knownNames.has(key) && !canonical.has(key)) canonical.set(key, p);
   }
