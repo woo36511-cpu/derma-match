@@ -31,6 +31,11 @@ module.exports = function getAdultFacialScopeIssue(product) {
   const scope = product?.usageArea;
   // The Korean importer lists Clubman SKU 31 as eau de toilette, not a facial toner.
   if (product?.id === "listed:712fd3285cc831717ef3ac05") return "향수 제외 범위";
+  // Exact Korean 200 ml SKU 1463 matches the manufacturer’s 23-ingredient
+  // Sébium Hydra cleansing balm (https://www.bioderma.fr/p/sebium-hydra-cleanser).
+  // Korean disclosure: https://naosmall.kr/product/detail.html?product_no=1463
+  // Reviewed 2026-12-29; numeric 110 is the historical held identity, not an approval.
+  if (product?.id === "lookup:bioderma:1463" || product?.id === 110) return "클렌징밤 제외 범위";
   // Exclude only explicit cleansing balms; retain saved IDs and original catalog records.
   // Dr.Ceuracle 1529 is explicitly described as melting balm-to-foam on its domestic product page:
   // https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1529
