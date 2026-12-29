@@ -378,3 +378,65 @@ test("two current NAOS Korean serum declarations retain exact ordered formulas a
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+test("three current domestic Bioderma micellar water disclosures preserve exact historical formula evidence and block later conflicting holds", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "bioderma-micellar-water-recheck-"));
+  try {
+    const read = async p => JSON.parse(await readFile(p, "utf8"));
+    const saved = await read("src/data/verifiedRoutineFormulas.json");
+    const proofs = await read("data/reviewed-retailer-formula-disclosures.json");
+    const history = await read("src/data/formulaRecheckArchive.json");
+    const catalog = await read("src/data/routineLookupExpansion.json");
+    const expected = Object.fromEntries(["1228","1257","1365"].map(sku=>[sku,[10,"371926934fc9944fac715d14a5d88826bc7d275e0c73a948504b07c886cb5368"]]));
+    const ids = Object.keys(expected).map(sku => "lookup:bioderma:" + sku);
+    const products = catalog.products.filter(p => ids.includes(p.id));
+    assert.equal(products.length, ids.length);
+    const active = Object.fromEntries(ids.map(id => [id, saved[id]]));
+    const reviews = Object.fromEntries(products.map(product => {
+      const id = product.id, f = saved[id], proof = proofs[id], row = history.products[id];
+      const older = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
+      const [count, hash] = expected[id.split(":").at(-1)];
+      assert.equal(f.ingredients.length, count);
+      assert.equal(formulaHash(f.ingredients), hash);
+      assert.equal(proof.ingredientHash, hash);
+      assert.deepEqual(older.ingredients, f.ingredients);
+      assert.equal(older.sourceUrl, f.sourceUrl);
+      assert.equal(older.volume, f.volume);
+      assert.ok(Date.parse(older.checkedAt) < Date.parse(f.checkedAt));
+      assert.equal(proof.officialUrl, product.officialUrl);
+      assert.equal(proof.volume, product.volume);
+      assert.equal(proof.evidenceUrl, f.evidenceUrl);
+      assert.equal(proof.checkedAt, f.checkedAt);
+      return [id, {name: product.name, volume: product.volume, officialUrl: product.officialUrl,
+        attemptedAt: new Date(Date.parse(f.checkedAt) + 60000).toISOString(),
+        status: "full_formula_or_identity_unconfirmed", failureReason: "identity_fields_missing_or_unparseable",
+        declarationState: "absent", formulaChanged: false, lastFormulaHash: hash}];
+    }));
+    const output = join(dir,"active.json"), report = join(dir,"report.json"), archive = join(dir,"archive.json"), lookup = join(dir,"lookup.json");
+    await writeFile(lookup, JSON.stringify({products}));
+    const publish = async (existing, selected, initialHistory = history) => {
+      await writeFile(output, JSON.stringify(existing));
+      await writeFile(archive, JSON.stringify(initialHistory));
+      await writeFile(report, JSON.stringify({scope:"ingredient_signals_pending_product_fit_review", products:selected}));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs",report,lookup,output],
+        {env:{...process.env,ROUTINE_FORMULA_RECHECK_ARCHIVE:archive}});
+      const result = await read(output), retained = await read(archive);
+      for(const id of ids) for(const [hash, row] of Object.entries(history.products[id].versions)) {
+        assert.deepEqual(retained.products[id].versions[hash],row);
+      }
+      return Object.fromEntries(ids.filter(id => Object.hasOwn(result,id)).map(id => [id,result[id]]));
+    };
+    assert.deepEqual(await publish(active,reviews),active);
+    const [a,b,c] = ids;
+    assert.deepEqual(await publish(active,{
+      ...reviews, [a]:{...reviews[a],declarationState:"conflicting"},
+      [b]:{...reviews[b],formulaChanged:true},
+      [c]:{...reviews[c],failureReason:"identity_fields_mismatch"}
+    }),{});
+    const recent = structuredClone(history);
+    for(const id of ids) recent.products[id].latestRecheck.attemptedAt = reviews[id].attemptedAt;
+    assert.deepEqual(await publish(active,reviews,recent),{});
+    assert.deepEqual(await publish(active,Object.fromEntries(ids.map(id=>[id,{...reviews[id],declarationState:"unparseable"}]))),{});
+    assert.deepEqual(await publish({},reviews),{});
+  } finally { await rm(dir,{recursive:true,force:true}); }
+});
