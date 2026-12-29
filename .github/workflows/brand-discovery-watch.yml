@@ -110,6 +110,7 @@ jobs:
         id: formulas
         continue-on-error: true
         env:
+          QUANTITATIVE_REVIEW_OUTPUT: quantitative-candidates.json
           DISCOVERY_READY: ${{ steps.discovery.outcome == 'success' }}
         run: |
           set -euo pipefail
@@ -141,6 +142,14 @@ jobs:
           path: official-formula-review.json
           if-no-files-found: error
           retention-days: 90
+      - uses: actions/upload-artifact@v4
+        if: steps.formulas.outcome == 'success'
+        continue-on-error: true
+        with:
+          name: quantitative-candidates
+          path: quantitative-candidates.json
+          if-no-files-found: warn
+          retention-days: 14
       - name: Audit independently completed outputs
         env:
           SEARCH_OK: ${{ steps.search_upload.outcome == 'success' }}
