@@ -242,7 +242,8 @@ export function buildDynamicRoutine(level, userContext = {}) {
   const categories = ["cleanser", "toner", "serum", "cream"];
   const requested = userContext.requestedSlots;
   const pools = Object.fromEntries(categories.map(category => [category, requested?.length && !requested.includes(category) ? [] : getRankedProductCandidates(category, level, userContext)]));
-  const cleanser = pools.cleanser[0] ?? null;
+  // Apply the same current-routine safety check before fixing the cleanser slot.
+  const cleanser = pools.cleanser.find(product => !getRoutineCombinationRisk(product, [], userContext)) ?? null;
   const { toner, serum, cream } = chooseCompatibleLeaveOn(pools, userContext, [cleanser]);
   const chosen = { cleanser, toner, serum, cream };
   const selectionEvidence = Object.fromEntries(Object.entries(chosen).map(([category, product]) => {

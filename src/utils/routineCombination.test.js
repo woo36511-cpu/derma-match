@@ -61,3 +61,20 @@ test("every actual recommendation bundle and its single-slot replacements avoid 
   }
  }
 });
+
+test("retinoid context excludes incompatible actual cleanser before fixing the routine", () => {
+ const context = {isSensitive:false,mainConcern:"none",troubleScore:0,basicOnly:true,currentFamilies:["retinoid"],level:5};
+ const rejected = getProductById(61);
+ expect(rejected).toBeTruthy();
+ expect(getRoutineCombinationRisk(rejected,[],context)).toBeTruthy();
+ const routine = buildDynamicRoutine(5,context);
+ expect(routine.products.cleanser).toBeTruthy();
+ expect(routine.products.cleanser.id).not.toBe(61);
+ for (const [slot,product] of Object.entries(routine.products)) {
+   const others = Object.entries(routine.products).filter(([s])=>s!==slot).map(([,p])=>p);
+   expect(getRoutineCombinationRisk(product,others,context)).toBeNull();
+   for (const row of routine.selectionEvidence[slot]?.alternatives??[]) {
+     expect(getRoutineCombinationRisk(getProductById(row.productId),others,context)).toBeNull();
+   }
+ }
+});

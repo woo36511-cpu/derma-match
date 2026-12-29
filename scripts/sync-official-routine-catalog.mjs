@@ -231,6 +231,7 @@ function classify(name) {
 
 function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinued) {
   let name = nameInput.normalize("NFKC").replace(/\s+/g, " ").trim();
+  name = normalizeOfficialListingTitle(`lookup:${storeKey}:${id}`, name);
   if (/^\[(?:단종|판매\s*종료)\]|(?:\[(?:단종|판매\s*종료)\]|\((?:단종|판매\s*종료)\)|\s(?:단종|판매\s*종료))$/u.test(name)) {
     onDiscontinued?.({ id: `lookup:${storeKey}:${id}`, officialUrl: url });
     return null;
@@ -436,6 +437,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
+  category = officialCategoryOverride(`lookup:${storeKey}:${id}`, name) ?? category;
   // These names are ambiguous on their own, but the Korean official catalog places them
   // in toner/serum and cream respectively.
   if (storeKey === "skinnlab") {
@@ -561,6 +563,18 @@ function extractInnisfree(source, storeKey, store, submit) {
       return candidate ? [candidate] : [];
     });
   } catch { return []; }
+}
+
+// ANUA's promotional card can fall back to the product image's alt text.
+export function normalizeOfficialListingTitle(id, name) {
+  if (id !== "lookup:anua:622") return name;
+  return name.replace(/\s*[-–]\s*ANUA 보습 스킨케어 제품 이미지$/iu, "").trim();
+}
+
+export function officialCategoryOverride(id, name) {
+  // Korean statutory disclosure for the pharmacy RX SKU identifies UV protection.
+  if (id === "lookup:vt:1632" && /피디알엔 모이스트 톤업 선 에센스 rx/iu.test(name)) return "sunscreen";
+  return null;
 }
 
 export function extractOfficialListings(source, storeKey, store, sitemap = false, onDiscontinued) {
