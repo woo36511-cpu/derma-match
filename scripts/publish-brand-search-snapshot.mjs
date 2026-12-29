@@ -4,7 +4,7 @@ import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile } from "node:fs/promises";
-import { officialCategoryOverride, stores } from "./sync-official-routine-catalog.mjs";
+import { normalizeOfficialListingTitle, officialCategoryOverride, stores } from "./sync-official-routine-catalog.mjs";
 
 const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
 const formulaPath = process.env.ROUTINE_EXISTING_FORMULAS || new URL("../src/data/verifiedRoutineFormulas.json", import.meta.url);
@@ -55,7 +55,8 @@ for (const candidate of fresh.products) {
   let url;
   try { url = new URL(candidate.officialUrl); } catch { continue; }
   if (url.protocol !== "https:" || url.port || url.username || url.password || host(url.hostname) !== host(store.domain)) continue;
-  const { id, name, brand } = candidate;
+  const { id, brand } = candidate;
+  const name = normalizeOfficialListingTitle(id, candidate.name);
   const category = officialCategoryOverride(id, name) ?? candidate.category;
   const old = items.get(id);
   if (!old && bridge.shadowsVerifiedListed({id,name,brand,category,volume:candidate.volume,officialUrl:url.href}, protectedKeys)) {
