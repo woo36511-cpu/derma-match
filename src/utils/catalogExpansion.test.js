@@ -3,7 +3,9 @@ import additions from "../data/catalogExpansion.json";
 import { products } from "../data/products";
 import { cosmeticProductProfiles } from "../data/cosmeticAddOns";
 import { getProductEvidenceStatus } from "./productEvidence";
-import { buildRoutineSurveyContext } from "./currentRoutineReview";
+import archive from "../data/formulaRecheckArchive.json";
+import activeFormulas from "../data/verifiedRoutineFormulas.json";
+import { readCurrentRoutine, writeCurrentRoutine, buildRoutineSurveyContext } from "./currentRoutineReview";
 import { getRankedProductCandidates } from "./routineRecommendation";
 import { hasExfoliatingActive } from "./productCatalog";
 import { getProductPurchaseLink } from "./productPurchaseLink";
@@ -164,11 +166,27 @@ test("the COSRX 20 mL review resolves both saved IDs to one searchable record", 
   }
 });
 
-test("Bioderma 200ml keeps the lookup alias and verified formula during the recommendation hold", () => {
+test("Bioderma 200ml keeps the saved alias and reaction, with an active formula only when verified", () => {
   const product = products.find(row => row.id === 110);
-  expect(product.catalogAudit.status).toBe("recheck_hold");
-  expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
-  expect(getRoutineLookupProduct("lookup:bioderma:1463")).toMatchObject({ id: 110, volume: "200ml", formulaVerified: true });
+  const lookupId="lookup:bioderma:1463", saved=getRoutineLookupProduct(lookupId);
+  if(activeFormulas[lookupId]){
+    expect(product.catalogAudit.status).toBe("recheck_hold");
+    expect(getProductEvidenceStatus(product)).toMatchObject({ formulaVerified: true, eligible: false });
+    expect(saved).toMatchObject({ id: 110, volume: "200ml", formulaVerified: true });
+  }else{
+    const row=archive.products[lookupId];
+    expect(row).toMatchObject({eligibility:"review_only",currentlyActive:false});
+    expect(row.latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
+    const original=row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
+    expect(original).toMatchObject({name:saved.name,volume:"200ml",sourceUrl:saved.officialUrl});
+    expect(product).toBeUndefined();
+    expect(saved).toMatchObject({id:110,volume:"200ml",formulaVerified:false});
+    expect(getProductEvidenceStatus(saved)).toMatchObject({formulaVerified:false,eligible:false});
+  }
+  expect(getRoutineLookupProduct(110)).toBe(saved);
+  const storage={value:null,getItem(){return this.value;},setItem(_,v){this.value=v;}};
+  writeCurrentRoutine(storage,"fixture",[{id:110,reaction:"comfortable"}]);
+  expect(readCurrentRoutine(storage,"fixture")).toEqual([{id:110,reaction:"comfortable"}]);
   expect(getRankedProductCandidates("cleanser", 5).map(row => row.id)).not.toContain(110);
 });
 
