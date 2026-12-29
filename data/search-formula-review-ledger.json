@@ -117627,6 +117627,247 @@
       "anua295": "already resolved; existing label quantities reused, no second entry",
       "publication": "No independent deployment requested; brand role to include #1403 in next eligible validated production slot. #1400 and #1405 latest heads require full CI and actual five-state guard. Search publication failure outside formula ownership; formula output remains independently reviewed.",
       "productionPublished": false
+    },
+    "latestReplay20261230_0142": {
+      "checkedAt": "2026-12-29T16:53:48Z",
+      "main": "b35c1f2443967638a07d144d8564701c773f905e",
+      "inputs": {
+        "run": 52554225757,
+        "formulaArtifact": 18158079127,
+        "discoveryArtifact": 18159421429,
+        "quantitativeArtifact": 18158458429
+      },
+      "point": {
+        "id": "listed:0c236a4efe6a71f206af95ab",
+        "formulaHash": "58e8628a025d0b9dd65194292a6533fcee3c31cc34b87f50a5c0f89260587d50",
+        "pr": 1400,
+        "head": "b5e18c3ba867c212afc592e6413d618527a3427c",
+        "base": "bbb2872f58e76a5d247cf1caf0d6f1f5267ba9e3",
+        "replayBefore": 534,
+        "replayAfter": 535,
+        "priorOutputChanged": 0,
+        "priorOutputLost": 0,
+        "archiveChanged": 0,
+        "ci": [
+          52556559833,
+          52556559915,
+          52556559999,
+          52556559757,
+          52556559866,
+          52556559791,
+          52556559727,
+          52556559733
+        ],
+        "localBridgeTests": 30,
+        "localFullPublisherTest": "not executable in environment: missing parse5; remote CI required",
+        "merge": "b35c1f2443967638a07d144d8564701c773f905e",
+        "replayArtifact": 18162655839,
+        "remoteBefore": 639,
+        "remoteAfter": 535,
+        "remotePending": 109,
+        "publicationGate": "in_progress/queued/waiting/requested/pending read, no publication active immediately before head-pinned merge",
+        "productionVerified": false
+      },
+      "biodermaSerums": {
+        "pr": 1405,
+        "head": "c1f0f70626820097f88e1896dfd98723c763ae8e",
+        "checkedAt": "2026-12-29T15:52:29Z",
+        "rows": [
+          {
+            "id": "lookup:bioderma:1332",
+            "sourceUrl": "https://naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%EC%84%B8%EB%9F%BC-30ml/1332/",
+            "alternateUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578874121&salestrNo=6005&siteNo=6004",
+            "formulaHash": "ba643a48f3fdd94e48d9ca0b9a7dcf9a903a1f5eeaf7033e0ae46ad8d91a43bd",
+            "count": 26
+          },
+          {
+            "id": "lookup:bioderma:1439",
+            "sourceUrl": "https://m.naosmall.kr/product/detail.html?product_no=1439",
+            "alternateUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000578874020&salestrNo=6005&siteNo=6004",
+            "formulaHash": "0f71c0b1e9fc43a1500a32d1fabebf4d0295bc5fa57895840d4ba78a05fa5a48",
+            "count": 33,
+            "olderVersion": "23-ingredient older retail disclosure; not used; exact official current 33 entries and SSG match; Glowpick identity-only renewal reference https://www.glowpick.com/products/193633/details"
+          }
+        ],
+        "replayBefore": 535,
+        "replayAfter": 537,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "originalArchiveVersionsLost": 0,
+        "localFocusedPass": true,
+        "ci": [
+          {
+            "id": 52566933857,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52566933844,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52566933948,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52566933848,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52566933908,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52566933860,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52566933983,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52566933851,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "base": "b35c1f2443967638a07d144d8564701c773f905e",
+        "mergeable": true
+      },
+      "biodermaTonerCream": {
+        "pr": 1406,
+        "head": "17fd48e75aab8f2896f4a167cbf4c14d0bba80d4",
+        "base": "b35c1f2443967638a07d144d8564701c773f905e",
+        "rows": [
+          {
+            "id": "lookup:bioderma:1272",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1272",
+            "evidenceUrl": "https://naosmall.kr/product/detail.html?page_4=15&page_6=2&product_no=1272",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 18,
+            "formulaHash": "78e5c25e8cdbc5c1df4d1b84db8152e9617ed685c1db5d174f59ec58b3619c9d",
+            "ingredientHash": "e6312ceedd5e319ad62a2f8551e491aa404949afcab94dc788bdc904b4370deb",
+            "priorEvidenceHash": "3233f6ff1948186e01b808e2bc6786c7fbea751b3ad68439a93aef7edd55b056"
+          },
+          {
+            "id": "lookup:bioderma:1271",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1271",
+            "evidenceUrl": "https://m.naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%ED%81%AC%EB%A6%BC-40ml/1271/category/108/display/1/",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 24,
+            "formulaHash": "0f618e3298cff2383e58551e4c1b9d4845e9c47ffe13f502c1e4762bc102dee0",
+            "ingredientHash": "35df8d98631e86790f39b0369a0b2691b530529bc8d96d88ccc19520c334aa27",
+            "priorEvidenceHash": "af35ed8b4556c12e1bb40165bd8dc102f3a65dd5cc41afee82302699ba092264"
+          },
+          {
+            "id": "lookup:bioderma:1262",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1262",
+            "evidenceUrl": "https://naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%EB%A6%AC%EC%B9%98-%ED%81%AC%EB%A6%BC-40ml/1262/",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 28,
+            "formulaHash": "0a989b3bf467002d5ed21f0178b9fa641f6c488c247160bafb496794b813e358",
+            "ingredientHash": "7379a113427bb4ec27f34cde525ef92a50c0edfdc4d58b3332db7f849d9ca497",
+            "priorEvidenceHash": "1649c451bf75393579edb358b03e8381c580ea646d15985c526fa99bd51ea8f1"
+          },
+          {
+            "id": "lookup:bioderma:1305",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1305",
+            "evidenceUrl": "https://naosmall.kr/product/detail.html?cate_no=0&display_group=0&product_no=1305",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 18,
+            "formulaHash": "073249a652d1719fca5122d8343f09928949e5020b58336c3284f2215b9f2fb1",
+            "ingredientHash": "e6312ceedd5e319ad62a2f8551e491aa404949afcab94dc788bdc904b4370deb",
+            "priorEvidenceHash": "5aafc59c33a2aaa4abb25d5a584e294df343fb51094e507325911c2350c18165"
+          }
+        ],
+        "replayBefore": 535,
+        "replayAfter": 539,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "originalArchiveVersionsLost": 0,
+        "focusedRegressionPassed": true,
+        "ci": [
+          {
+            "id": 52568450880,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52568450948,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52568451004,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52568450950,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52568450918,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52568450913,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52568450933,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52568450951,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "mergeable": true,
+        "sourceComparison": [
+          {
+            "id": "lookup:bioderma:1305",
+            "source": "https://lottemartzetta.com/products/OS3401399694356/details",
+            "result": "alternate retailer lists fragrance earlier; directly opened exact current NAOS 250ml statutory declaration takes precedence. No ingredient order modified."
+          },
+          {
+            "id": "lookup:bioderma:1330",
+            "sources": [
+              "https://www.ssg.com/item/itemView.ssg?itemId=1000578874967",
+              "https://www.ssg.com/item/itemView.ssg?itemId=1000019459960",
+              "https://www.bysuco.com/product/show/3407674",
+              "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247219",
+              "https://www.glowpick.com/products/81370"
+            ],
+            "result": "pending; SSG exact 16 list vs older/other seller listings 18 (lecithin and ascorbyl palmitate additionally listed); official direct full SKU page inaccessible and formula version unresolved. Olive Young and Glowpick identity-only. No active recheck timestamp or proof generated."
+          }
+        ]
+      },
+      "quantitative": {
+        "reusedPriorArtifact": true,
+        "artifact": 18158458429,
+        "previous81": 81,
+        "duplicateRecollection": 0,
+        "priorExactVerified": 5,
+        "priorUnlinked": 67,
+        "newQuantitativePromotions": 0
+      },
+      "zeroid325": "previous verified 17 and existing production evidence reused",
+      "anua117377": "unresolved source terms remain held; no invented normalization",
+      "anua295": "already resolved; existing label quantities reused, no second entry",
+      "publication": "#1400 merged; exact ID/hash handed off to brand and recommendation for normal publication/eligibility independently. #1405 and #1406 require full current head checks and replay, then serial merge only after five-state guard. No independent deployment, no recommendation or search/photo changes. 535/537/539 are replay outputs, not production counts.",
+      "productionPublished": false
     }
   }
 }
