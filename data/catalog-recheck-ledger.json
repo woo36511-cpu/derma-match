@@ -4424,15 +4424,29 @@
     }
   ],
   "latestSearchPublicationVerification": {
-    "checkedAt": "2026-12-29T06:54:06Z",
-    "main": "77a160f8763f6b04f6e2459058f2748bef8187a4",
-    "publication": {
+    "checkedAt": "2026-12-29T08:57:28.826Z",
+    "main": "97730cc5d957b8cf31ab178da506df3db3092968",
+    "previousPublication": {
       "run": 52427877617,
       "attempt": 2,
       "searchAdded": 156,
       "formula": "separately held after six failures",
       "repairPr": 1390,
       "newScheduledAttemptObserved": false
+    },
+    "publication": {
+      "run": 52480537851,
+      "attempt": 1,
+      "status": "success",
+      "checkout": "77a160f8763f6b04f6e2459058f2748bef8187a4",
+      "commit": "540c799011bb897f8de8eba32a1161a6e0fbdf0c",
+      "searchAdded": 1,
+      "addedId": "lookup:anua:622",
+      "sourceDiscoveryRun": 52467885047,
+      "reactSuitesPassed": 420,
+      "reactTestsPassed": 3674,
+      "formula": "five preflight failures against 532 staged formulas, lane held; repair #1390 exact head CI passed separately, delegated to formula owner",
+      "photoChanged": 0
     },
     "production": {
       "sha": "94f395be86b0a599e57f98dc791d3cde201f7828",
@@ -4445,35 +4459,56 @@
       "actualSearchCount": 9429,
       "tocoboPowderWashShown": true,
       "phytomer484Shown": false,
-      "savedRecordInteraction": false
+      "savedRecordInteraction": false,
+      "eligibilityDayLimit": 4,
+      "newRequestThisRun": false,
+      "requestGate": "last request 2026-12-29 13:06:10.783 KST, earliest 19:06:11 KST, 3 production requests observed on 12/29 KST",
+      "verifiedDeploymentSha": "94f395be86b0a599e57f98dc791d3cde201f7828"
     },
-    "preservedEmployeeExclusion": {
-      "id": "lookup:wellage:1943",
-      "rawArtifactIncluded": true,
-      "actualLocalPublisherExcluded": true
-    },
-    "pendingSearchPrs": [
+    "scopeMerges": [
       {
         "pr": 1360,
+        "sha": "3bde1d51b900ba4e73785833de36933f5a891947",
+        "merged": true,
+        "message": "Pull Request successfully merged",
         "head": "63665e69d66e1f423f18518365e8fe2b0cae902c",
-        "locallyPassed": 2
+        "focusedTests": "4/4",
+        "policy": "only exact overseas TIAM SKU 195 removed from new domestic search, saved ID preserved"
       },
       {
         "pr": 1366,
+        "sha": "97730cc5d957b8cf31ab178da506df3db3092968",
+        "merged": true,
+        "message": "Pull Request successfully merged",
         "head": "d71c148d66a9a192c867b0aace58ee168de16ee1",
-        "locallyPassed": 72,
-        "verifiedSku": "lookup:vt:1632",
-        "category": "sunscreen",
-        "otherSkuNote": "VT 1312 is separate; publisher replay left its category unchanged. Official listing 1312 needs separate category/size review."
+        "focusedTests": "72/72",
+        "candidateReplayDelta": [
+          "lookup:vt:1632"
+        ],
+        "policy": "exact VT pharmacy 1632 sunscreen, preserved 1312 category; employee-only not reintroduced"
       }
     ],
-    "handoff": {
-      "pr": 1386,
-      "items": 2,
-      "photoLedgerCommit": "1d1e8a9065832ba42c0ce996d4f59de7f2def51a",
-      "formulaLedgerCommit": "5b8937add47002c381954d4d7d8904f1249f29c2"
+    "anua622": {
+      "correctTitle": "아누아 어성초 70 데일리 로션",
+      "id": "lookup:anua:622",
+      "category": "moisturizer",
+      "volume": "200ml",
+      "renewal": "pre_renewal",
+      "discontinued": null,
+      "availability": "official public sale offer displayed; cart stock status unconfirmed",
+      "checkedAt": "2026-12-29T08:57:28.826Z",
+      "officialStore": "https://m.anua.kr/product/detail.html?cate_no=1&display_group=6&product_no=622",
+      "listSource": "https://m.anua.kr/index.html",
+      "offerEndKst": "2027-01-04T23:59:00+09:00",
+      "secondaryDiscontinuedSource": "https://www.glowpick.com/products/160686",
+      "functionalAndFormula": "unverified",
+      "keepRenewalSku": "lookup:anua:497",
+      "keepFamilySaleSku": "lookup:anua:610",
+      "fixPr": 1395,
+      "fixHead": "ae207e0008279dff6a14be4ef7ce9999bafc7855",
+      "replayTotalUnchanged": 4511
     },
-    "qualification1372": {
+    "qualifying1372": {
       "productionIncludes": true,
       "workflowRun": 52466657386,
       "handoffArtifact": 18121906778,
@@ -4487,10 +4522,128 @@
       },
       "actualAction": "no_eligible"
     },
-    "nextDiscovery": {
-      "run": 52467885047,
-      "status": "in_progress",
-      "newInputsUsed": false
-    }
+    "parnell1394": {
+      "pr": 1394,
+      "head": "be6a0bbef6b56d62bdb1267f49024554b556d2ec",
+      "mainAdded": 0,
+      "productionAdded": 0,
+      "localTests": "10/10",
+      "photoAndFormulaIntake": [
+        {
+          "added": 5,
+          "path": "docs/dearsince-photo-audit-state.json",
+          "commit_sha": "dc031cf1e34f51714ccc8a5f1be898e1f9ebb68b",
+          "content_sha": "3be5514369e1ea48f911808b47a5fbeb80dbc49c"
+        },
+        {
+          "added": 5,
+          "path": "data/search-formula-review-ledger.json",
+          "commit_sha": "dba2eac8141a140457cbc0cb2d165c091bfe567e",
+          "content_sha": "c3302ca52abe94d85bfaf4a87f1201e381b69be4"
+        }
+      ],
+      "registeredBrandEvidence": {
+        "commit_sha": "b9f9e7d5cc53091f4fd4aa5b2f20a390fe2de1b9",
+        "content_sha": "ffbc2d8426773157aa2c049cea9d221ef70a3b75"
+      }
+    },
+    "workflowStatus": [
+      [
+        52480848048,
+        "completed",
+        "success"
+      ],
+      [
+        [
+          52484996064,
+          "Basic care approval contract review",
+          "completed",
+          "success"
+        ],
+        [
+          52484996088,
+          "Product and app regression checks",
+          "in_progress",
+          null
+        ],
+        [
+          52484996083,
+          "Qualification evidence dry run",
+          "completed",
+          "success"
+        ],
+        [
+          52484996079,
+          "Qualification approval proposal",
+          "completed",
+          "success"
+        ]
+      ],
+      [
+        [
+          52486281078,
+          "Catalog publication schedule recovery",
+          "queued",
+          null
+        ],
+        [
+          52486281100,
+          "Photo collection schedule recovery",
+          "queued",
+          null
+        ],
+        [
+          52485937142,
+          "Product and app regression checks",
+          "in_progress",
+          null
+        ],
+        [
+          52485937184,
+          "Qualification approval proposal",
+          "in_progress",
+          null
+        ]
+      ],
+      [
+        [
+          52486230179,
+          "Formula publication replay (read only)",
+          "in_progress",
+          null
+        ],
+        [
+          52486230206,
+          "Qualification evidence dry run",
+          "completed",
+          "success"
+        ],
+        [
+          52486230188,
+          "Basic care approval contract review",
+          "completed",
+          "success"
+        ],
+        [
+          52486230131,
+          "Serial Bioderma evidence verification",
+          "completed",
+          "success"
+        ],
+        [
+          52486230195,
+          "Product and app regression checks",
+          "in_progress",
+          null
+        ],
+        [
+          52486230227,
+          "Qualification approval proposal",
+          "in_progress",
+          null
+        ]
+      ]
+    ],
+    "next": "Existing production slot after latest required CI; verify alias and actual new search, photograph only with independent photo worker and approval status only with recommendation owner. Recheck Anua sale after dated offer ends and keep the renewal SKU separate."
   }
 }
