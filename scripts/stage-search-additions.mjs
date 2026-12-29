@@ -1,3 +1,4 @@
+import { employeeOffer } from './search-audience.mjs';
 // Narrow the already vetted output of publish-brand-search-snapshot.mjs.
 // Never feed raw discovery data here. Only the search index may be written.
 import { execFileSync } from 'node:child_process';
@@ -79,6 +80,7 @@ export function searchAdditions({before, staged, base, retail, sources, strict, 
   const deferred = [], pending = [], counts = new Map();
   for (const [id,p] of next) {
     if (original.has(id)) continue;
+    if (employeeOffer(p)) { deferred.push({id,reason:'staff_only_offer'}); continue; }
     if (!eligible(p)) { deferred.push({id,reason:'scope_or_shape'}); continue; }
     const k = keys(p);
     if ([...k].some(key=>seen.has(key))) { deferred.push({id,reason:'existing_identity'}); continue; }
