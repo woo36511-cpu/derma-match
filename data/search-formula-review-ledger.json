@@ -112992,6 +112992,611 @@
       "productionVerified": 0,
       "recommendationHandoff": "전성분 검수 4개; 정확한 국내 처방·해시·명시 함량 기존 공개 원장 사용. 추천 승인 자체 변경 없음. 현재 PR/CI와 게시가 남아 운영 활성으로 세지 않음.",
       "nextAction": "#1355/#1382/#1385와 기존 원장 직렬 통합 및 최신 실제 전체 CI/replay와 게시 5상태 가드 충족 후 SHA 고정 병합. 4개 동일 원문 재수집 금지."
+    },
+    "latestSerialReplayAndQuantitativeIntake20261229_1348": {
+      "checkedAt": "2026-12-29T04:48:00Z",
+      "main": "94f395be86b0a599e57f98dc791d3cde201f7828",
+      "sourceRun": 52444250436,
+      "formulaArtifact": 18113720331,
+      "discoveryArtifact": 18112512410,
+      "quantitativeArtifact": 18112128246,
+      "pr1355": {
+        "head": "acefc4fe26a00e53ae07876d6b9f44779ccf0b1f",
+        "base": "94f395be86b0a599e57f98dc791d3cde201f7828",
+        "files": 4,
+        "sourceReuse": 5,
+        "newExternalReview": 0,
+        "baseline": 529,
+        "withPr": 534,
+        "addedIds": [
+          "listed:362e13595101911d2e2eb6e0",
+          "listed:04e414bd4bd8cd3eb1e85eb2",
+          "listed:c6a1ebe0d2d371d742e35bed",
+          "listed:26dcabf5db4dd8d196f5c1a5",
+          "listed:c5fbfbab9ee2b2819a452f7d"
+        ],
+        "existingLoss": 0,
+        "existingChange": 0,
+        "archiveVersionsPreserved": 317,
+        "latestHeadFullCiPending": true,
+        "merged": false
+      },
+      "priorPrs": [
+        {
+          "pr": 1382,
+          "head": "92f8895f8a14a978c148e92c9f84bb0d6f4a0b6a"
+        },
+        {
+          "pr": 1385,
+          "head": "4a362df36627c49a2e8c2a4a534ba2db678a28e9"
+        },
+        {
+          "pr": 1388,
+          "head": "0c72a2e394bb147ce87f99d731d66f6dc6a6c123"
+        }
+      ],
+      "quantitativeIntake": {
+        "candidateCount": 76,
+        "exactCurrentFormulaRows": 7,
+        "explicitLabelValuesAlreadyInFormula": 26,
+        "newDuplicateEntriesAdded": 0,
+        "rows": [
+          {
+            "id": "listed:5946e5fedf8fa323239d16e0",
+            "sourceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=1&display_group=11&product_no=212",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "1dd56d71e4a6474aa959afb01cb480b5d1c85442a69bb6b41dac99fba90367b2",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 2,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          },
+          {
+            "id": "listed:ef30bf3596567d1f5c2109cf",
+            "sourceUrl": "https://arencia.co.kr/product/detail.html?product_no=105",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "6ce362f7b21ea6ac99c1f53d8ed5e745799d2f792303001ba451c86036700304",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 1,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          },
+          {
+            "id": "lookup:mediheal:521",
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-40ml/521/",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "76cddf400892fe00200d9838efa332ec8d46916a568810c68d1e882e41df5959",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 5,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          },
+          {
+            "id": "lookup:mediheal:617",
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%9E%A5%EB%B2%BD-%EC%95%B0%ED%94%8C-50ml/617/",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "2878ec80864714c0ef5a88f0f780d5d33db335f4dacf129c0d165b2af2bd7575",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 4,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          },
+          {
+            "id": "lookup:mediheal:917",
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-100ml/917/",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "c6d46b719de91f6b7af089c96b4c3ddce38ad65c4d54a23725e6476223dcbb9f",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 5,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          },
+          {
+            "id": "lookup:mediheal:955",
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%9D%94%EC%A0%81-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-40ml/955/",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "159dc8cd4bd752eaed3dcbf59bdba05ab6066703e51f3e5bf44aaa5cd67350f5",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 6,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          },
+          {
+            "id": "lookup:numbuzin:59",
+            "sourceUrl": "https://numbuzin.com/product/9%EB%B2%88-nad-bio-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%9B%90%EC%95%A1-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/59/",
+            "sourceCheckedAt": "2026-12-29T04:00:40.902Z",
+            "formulaHash": "b178995628956c4859adde9b83b4a5b4327ec74e652b7161e502f08ea1585576",
+            "identityExact": true,
+            "activeFormulaExact": true,
+            "reportIngredientOrderExact": true,
+            "labelCount": 3,
+            "allLabelsInFormula": true,
+            "amountHintsInFormula": true,
+            "publishedOptionalRecord": false,
+            "phHints": 0,
+            "studyHints": 0
+          }
+        ],
+        "unverifiedIdentityOrFormula": [
+          {
+            "id": "listed:120274d081f27744b043c0f5",
+            "existing": true,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:1d3c23a38861c3767aa97fa2",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:3337e54aefb40d4316e58b80",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:5907dbd77f3cfe7dcc4c0d6f",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:59a7a1adccda59f1647041c5",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:689eb65cb531bb63d20c3bdb",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "listed:6d8a525fed0968f759a04ed3",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:a44014cb994fe52571fc8b96",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:bd9f7ed77d92959182ad41e3",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:d46ef7a644b5daeba85056c9",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:e01d85994a14a6006c5b7496",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "listed:e4c0a4e19a73dab326b5986c",
+            "existing": true,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:130",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:236",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:246",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:254",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:257",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:258",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:279",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:307",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:308",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:318",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:avca:329",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:biodance:410",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:biodance:568",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:biodance:570",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:blancnature:204",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:bonajour:846",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:411",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:424",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:426",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:440",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:443",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:461",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:462",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:463",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cellfusionc:464",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:charde:448",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:charde:519",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:cosrx:555",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:dalba:1000000809",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:dalba:1000000814",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:129",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:136",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:18",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:20",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:21",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:25",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:26",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:drdifferent:28",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:efilow:151",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:efilow:34",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:efilow:35",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:efilow:36",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:efilow:40",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:neogen:319",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:neogen:494",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:realbarrier:379",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:realbarrier:95",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:rovectin:1138",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:somebymi:383",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:urang:66",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:vt:1843",
+            "existing": false,
+            "active": true,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:vt:1914",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": true
+          },
+          {
+            "id": "lookup:yadah:11",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:yadah:493",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:yadah:495",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:yadah:564",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          },
+          {
+            "id": "lookup:yadah:590",
+            "existing": false,
+            "active": false,
+            "hasPriorFormula": false
+          }
+        ],
+        "existingOptionalReviewRowsAmongUnverified": 2,
+        "recommendationHandoff": "7 exact current formula IDs, same source and ordered ingredients; 26 amounts already preserved in original ingredient declarations. No duplicate field insertion, no implied efficacy, no confirmed new pH/trial facts. 69 raw hints need source/identity review before linking; do not treat as approval or ranking evidence."
+      },
+      "zeroid325": "Existing production verified PR #1200, domestic 240ml 17 ordered ingredients; do not re-collect.",
+      "anua": {
+        "reviewDate": "2026-12-29",
+        "rows": [
+          {
+            "id": "listed:55e8b3b279679f46efbb9d05",
+            "sourceUrl": "https://anua.kr/product/detail.html?cate_no=121&display_group=1&product_no=117",
+            "crossCheck": "https://www.glowpick.com/products/149716",
+            "status": "unchanged_hold",
+            "reason": "Current indexed official disclosure still contains 1,2-산다이올 and 당느립나무뿌리추출물, no manufacturer correction or confirmed domestic packaging found."
+          },
+          {
+            "id": "listed:3174070f424efd63040c1b09",
+            "sourceUrl": "https://m.anua.kr/product/detail.html?cate_no=111&display_group=1&product_no=377",
+            "crossCheck": "https://sungyesa.com/beauty/104108",
+            "status": "unchanged_hold",
+            "reason": "Official mobile current listing continues 에틸엑실글리세린; third-party product listing shows 에틸헥실글리세린 but is not verified label/responsible seller. No arbitrary correction."
+          }
+        ],
+        "prior295": "already merged; untouched"
+      },
+      "publication": {
+        "run": 52427877617,
+        "attempt": 2,
+        "searchLane": "published separately",
+        "formulaLane": "blocked by six actual smoke failures across historical approval and numeric 110 active-vs-saved fixture suites",
+        "productionFormulaCount": 637,
+        "localReplayCount": 529,
+        "notProduction": true
+      },
+      "nextAction": "Complete #1355 latest head full CI and actual replay, serial later PRs only after exact current gate, qualify hold-aware historical vs active full tests without reactivating held formulas. No duplicate CI or deployment."
     }
   }
 }
