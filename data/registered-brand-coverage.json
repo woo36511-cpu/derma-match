@@ -109606,6 +109606,117 @@
         "publication": "04:15 KST scheduled run not visible at check, recovery 52597189989 ran at 04:31 KST outside its configured window. Main CI 52599153081 still in progress. Do not rerun 52533993208."
       },
       "next": "Recheck ordinary publication and recovery. Complete #1402 and #1409 full CI and exact-head gate serially. Carry Ponds review position forward. Follow up on individual catalog identities only when an exact new SKU or legitimate offer distinction is proven."
+    },
+    "latestBrandAudit20261230_0548": {
+      "checkedAt": "2026-12-29T20:48:03Z",
+      "observedMain": "c8a517e59eac3d7f4aa64674049855020231fb07",
+      "discovery": {
+        "run": 52606077406,
+        "artifact": 18180293319,
+        "previousArtifact": 18173557819,
+        "unchangedProductRows": 4388,
+        "newRows": 0,
+        "changedRows": 0,
+        "coverageEntries": 177,
+        "exhaustedListingPaths": 12,
+        "addOnlyNewEligible": 0,
+        "heldDuplicate": 13,
+        "heldScope": 1,
+        "employeeOnlyWellage1943Absent": true
+      },
+      "publication": {
+        "slotKst": "2026-12-30 04:15",
+        "recovery": 52603561618,
+        "recoveredRun": 52603601146,
+        "recoveredRunStartedKst": "2026-12-30 05:08",
+        "recoveredRunStatus": "in_progress",
+        "delayedOriginalRun": 52610416759,
+        "originalRunStatus": "pending",
+        "fiveStatuses": {
+          "in_progress": [
+            52603601146
+          ],
+          "queued": [],
+          "waiting": [],
+          "requested": [],
+          "pending": [
+            52610416759
+          ]
+        },
+        "noMainWrite": true,
+        "noDuplicateDispatch": true
+      },
+      "prs": {
+        "1402": {
+          "head": "b5303e64baa5d5fe222f25625653cb9c150539eb",
+          "latestCiSuccess": 4,
+          "mergeable": true,
+          "photoIntakeReused": true,
+          "formulaIntakeReused": true
+        },
+        "1404": {
+          "head": "cbf84cf3d091508272f75a25b7e5d1ff66ce787b",
+          "currentMainSyncPending": true,
+          "combinedLocalTestsPassed": 5,
+          "photoIntakeReused": 3
+        },
+        "1409": {
+          "head": "f68738278458486c6db09f3300cee33096525207",
+          "latestCiSuccess": 2,
+          "mergeable": true
+        }
+      },
+      "production": {
+        "deployment": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "alias": "dearsince.vercel.app",
+        "state": "READY",
+        "lastRequestedAt": "2026-12-29T10:59:28.480Z",
+        "observedRequestsKstToday": 0,
+        "requestedThisRun": false
+      },
+      "ponds": {
+        "duplicateCurrentFoam": {
+          "id": "listed:59db6b02d749c1d3219fead7",
+          "source": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232947"
+        },
+        "variants": [
+          {
+            "name": "아미노 애시드 클렌징 폼 쑥",
+            "sources": [
+              "https://www.hwahae.co.kr/products/1960564",
+              "https://www.glowpick.com/products/150605/details",
+              "https://price.enuri.com/catalog/72409666"
+            ],
+            "result": "화해 및 일시품절 가격비교 200ml, 글로우픽 200g. 현재 국내 포장 또는 책임판매업자 표시를 새로 확인해야 함."
+          },
+          {
+            "name": "아미노 애시드 클렌징 폼 율무",
+            "sources": [
+              "https://www.hwahae.co.kr/products/1960565",
+              "https://www.glowpick.com/products/151438/details"
+            ],
+            "result": "200ml·200g 표기 상충, 국내 현행 단품 판매 고시 미확인."
+          },
+          {
+            "name": "아미노 애시드 클렌징 폼 쌀",
+            "sources": [
+              "https://www.glowpick.com/products/151437/details"
+            ],
+            "result": "200g 식별 단서만 확인. 국내 현행 단품 판매 고시 미확인."
+          },
+          {
+            "name": "드라이 스킨 크림",
+            "sources": [
+              "https://www.glowpick.com/products/79654/details"
+            ],
+            "result": "110g 식별 단서만 확인. 국내 정규 단품과 수입원 미확인."
+          }
+        ],
+        "status": "partial",
+        "registered": 0,
+        "next": "국내 단품의 현행 용량 표시와 판매 SKU 대조. 기존 검색과 일치하는 제품은 계속 재사용."
+      }
     }
   },
   "queueExclusions": {
