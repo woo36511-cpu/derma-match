@@ -308,6 +308,10 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, know
                 or (removed(retailer) and image in retailer.get('image_urls',[]))
                 or (asset_keys(a)|asset_keys(c)) & (removed_assets or set())):
                 bad.append('takedown')
+            # An unknown reuse basis is not an explicit restriction. Preserve
+            # verified source-specific restrictions for thumbnail staging too.
+            if disposition in ('explicit_asset_restriction','known_restricted_asset','restricted_mall_source'):
+                bad.append('source_reuse_restricted')
             if not clean_thumbnail(a) or unsuitable_photo(c):
                 bad.append('clean_photo_unverified')
         elif disposition in SOURCE_BLOCKS:
