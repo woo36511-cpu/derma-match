@@ -117868,6 +117868,250 @@
       "anua295": "already resolved; existing label quantities reused, no second entry",
       "publication": "#1400 merged; exact ID/hash handed off to brand and recommendation for normal publication/eligibility independently. #1405 and #1406 require full current head checks and replay, then serial merge only after five-state guard. No independent deployment, no recommendation or search/photo changes. 535/537/539 are replay outputs, not production counts.",
       "productionPublished": false
+    },
+    "latestReplay20261230_0253": {
+      "checkedAt": "2026-12-29T17:53:03Z",
+      "main": "067d3791145da18e44e6f32338211013bcf65b7a",
+      "inputs": {
+        "run": 52571046050,
+        "formulaArtifact": 18164978050,
+        "discoveryArtifact": 18165862272,
+        "quantitativeArtifact": 18165098045,
+        "formulaRows": 9387
+      },
+      "biodermaSerums": {
+        "pr": 1405,
+        "head": "c1f0f70626820097f88e1896dfd98723c763ae8e",
+        "merge": "067d3791145da18e44e6f32338211013bcf65b7a",
+        "rows": [
+          {
+            "id": "lookup:bioderma:1332",
+            "sourceUrl": "https://naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%EC%84%B8%EB%9F%BC-30ml/1332/",
+            "alternateUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578874121&salestrNo=6005&siteNo=6004",
+            "formulaHash": "ba643a48f3fdd94e48d9ca0b9a7dcf9a903a1f5eeaf7033e0ae46ad8d91a43bd",
+            "count": 26
+          },
+          {
+            "id": "lookup:bioderma:1439",
+            "sourceUrl": "https://m.naosmall.kr/product/detail.html?product_no=1439",
+            "alternateUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000578874020&salestrNo=6005&siteNo=6004",
+            "formulaHash": "0f71c0b1e9fc43a1500a32d1fabebf4d0295bc5fa57895840d4ba78a05fa5a48",
+            "count": 33,
+            "olderVersion": "23-ingredient older retail disclosure; not used; exact official current 33 entries and SSG match; Glowpick identity-only renewal reference https://www.glowpick.com/products/193633/details"
+          }
+        ],
+        "ci": [
+          52566933857,
+          52566933848,
+          52566933908,
+          52566933860,
+          52566933983,
+          52566933851,
+          52566933948,
+          52566933844
+        ],
+        "remoteReplayArtifact": 18167717937,
+        "remoteReplayInput": 52554225757,
+        "remoteBefore": 639,
+        "remoteAfter": 537,
+        "remotePending": 107,
+        "currentLocalReplayBefore": 535,
+        "currentLocalReplayAfter": 537,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "originalArchiveVersionsLostOrChanged": 0,
+        "gate": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "productionVerified": false
+      },
+      "biodermaTonerCream": {
+        "pr": 1406,
+        "previousHead": "17fd48e75aab8f2896f4a167cbf4c14d0bba80d4",
+        "head": "6e4d732c7c8bc0b95f6de4f7827f534208fc6864",
+        "base": "067d3791145da18e44e6f32338211013bcf65b7a",
+        "rows": [
+          {
+            "id": "lookup:bioderma:1272",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1272",
+            "evidenceUrl": "https://naosmall.kr/product/detail.html?page_4=15&page_6=2&product_no=1272",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 18,
+            "formulaHash": "78e5c25e8cdbc5c1df4d1b84db8152e9617ed685c1db5d174f59ec58b3619c9d",
+            "ingredientHash": "e6312ceedd5e319ad62a2f8551e491aa404949afcab94dc788bdc904b4370deb",
+            "priorEvidenceHash": "3233f6ff1948186e01b808e2bc6786c7fbea751b3ad68439a93aef7edd55b056"
+          },
+          {
+            "id": "lookup:bioderma:1271",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1271",
+            "evidenceUrl": "https://m.naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%ED%81%AC%EB%A6%BC-40ml/1271/category/108/display/1/",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 24,
+            "formulaHash": "0f618e3298cff2383e58551e4c1b9d4845e9c47ffe13f502c1e4762bc102dee0",
+            "ingredientHash": "35df8d98631e86790f39b0369a0b2691b530529bc8d96d88ccc19520c334aa27",
+            "priorEvidenceHash": "af35ed8b4556c12e1bb40165bd8dc102f3a65dd5cc41afee82302699ba092264"
+          },
+          {
+            "id": "lookup:bioderma:1262",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1262",
+            "evidenceUrl": "https://naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%EB%A6%AC%EC%B9%98-%ED%81%AC%EB%A6%BC-40ml/1262/",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 28,
+            "formulaHash": "0a989b3bf467002d5ed21f0178b9fa641f6c488c247160bafb496794b813e358",
+            "ingredientHash": "7379a113427bb4ec27f34cde525ef92a50c0edfdc4d58b3332db7f849d9ca497",
+            "priorEvidenceHash": "1649c451bf75393579edb358b03e8381c580ea646d15985c526fa99bd51ea8f1"
+          },
+          {
+            "id": "lookup:bioderma:1305",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1305",
+            "evidenceUrl": "https://naosmall.kr/product/detail.html?cate_no=0&display_group=0&product_no=1305",
+            "checkedAt": "2026-12-29T16:51:08Z",
+            "count": 18,
+            "formulaHash": "073249a652d1719fca5122d8343f09928949e5020b58336c3284f2215b9f2fb1",
+            "ingredientHash": "e6312ceedd5e319ad62a2f8551e491aa404949afcab94dc788bdc904b4370deb",
+            "priorEvidenceHash": "5aafc59c33a2aaa4abb25d5a584e294df343fb51094e507325911c2350c18165"
+          }
+        ],
+        "previousCiAllEightSuccess": true,
+        "changedFiles": 4,
+        "localReplayBefore": 537,
+        "localReplayAfter": 541,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "focusedRegression": "2/2 exact historical cases in dependency-free focused local subset; full local suite missing parse5; remote full CI required",
+        "newCi": [
+          52578844709,
+          52578844633,
+          52578844598,
+          52578844749,
+          52578844647,
+          52578844664,
+          52578844644,
+          52578844573
+        ],
+        "status": "head_synced_full_ci_and_replay_pending",
+        "productionVerified": false
+      },
+      "currentReplay": {
+        "mainActive": 639,
+        "mainArchiveOnly": 165,
+        "exactMainRetained": 532,
+        "collectorNewCandidates": 5,
+        "priorActivePending": 107,
+        "priorActivePendingAfterCandidateIfValidated": 103,
+        "archiveOnlyPending": 165,
+        "holdReasons": {
+          "identity_fields_conflicting": 29,
+          "identity_fields_mismatch": 31,
+          "identity_fields_missing_or_unparseable": 43,
+          "formula_hash_changed": 3,
+          "ingredient_text_rejected_by_parser": 1
+        },
+        "currentReplayIsNotProduction": true
+      },
+      "quantitative": {
+        "previousRows": 81,
+        "currentRows": 24,
+        "newOrChangedHints": 22,
+        "unchangedHints": 2,
+        "confirmedIdentityAndCurrentFormula": 2,
+        "remainingHintsWithoutCollectorFormulaHash": 20,
+        "newOfficialStudyHandoffs": [
+          {
+            "id": "listed:c961cc1dbbecdf627795aeef",
+            "formulaHash": "ae8c08abdc2e40a1eccf43b2e18c8545af7922b039a86c8eec4128af67d51aed",
+            "sourceUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
+            "size": "60ml",
+            "currentIngredientsCount": 33,
+            "sourceType": "official_domestic_product_page",
+            "ingredientAmountAlreadyInOrderedList": "녹차추출물(6,566 ppm)",
+            "observations": [
+              {
+                "field": "hydrationMeasurement",
+                "observation": "single application, immediate temporary moisture improvement +64.6%",
+                "sampleSize": 22,
+                "institution": "피엔케이피부임상연구센타",
+                "period": "2025-07-09~2025-07-11",
+                "regimen": "single cream"
+              },
+              {
+                "field": "hydrationMeasurement",
+                "observation": "skin moisture +5.6% after single application of 6 products together",
+                "sampleSize": 22,
+                "regimen": "six-product combined use; not attributable to this cream alone"
+              },
+              {
+                "field": "hydrationMeasurement",
+                "observation": "24 h moisture persistence from green tea serum and cream together",
+                "sampleSize": 22,
+                "regimen": "two-product combined use; not individual product result"
+              },
+              {
+                "field": "irritationMeasurement",
+                "observation": "manufacturer reports non-irritating primary skin irritation test",
+                "sampleSize": 33,
+                "period": "2025-07-09~2025-07-11",
+                "institution": "피엔케이피부임상연구센타"
+              }
+            ],
+            "limitations": "Manufacturer's public study summary only. Actual report, lot/formula linkage, instrument, detailed conditions and comparison not disclosed; no measured ranking or universal tolerance claim."
+          },
+          {
+            "id": "listed:d5f4582fb7a454fd9419efb3",
+            "formulaHash": "5ddb1ec7b5ec49c52a46d0a67166543a14a5f1548bac9d3b856fa6df2f8ad828",
+            "sourceUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
+            "size": "100ml",
+            "currentIngredientsCount": 34,
+            "sourceType": "official_domestic_product_page",
+            "ingredientAmountAlreadyInOrderedList": "세라마이드엔피(5,000 ppb)",
+            "observations": [
+              {
+                "field": "hydrationMeasurement",
+                "observation": "263% improvement in moisture at stratum corneum depth, 3-product combined use",
+                "sampleSize": 21,
+                "period": "2026-04-08",
+                "institution": "㈜글로벌표준인증원 GSC 안티에이징랩",
+                "regimen": "toner, lotion, moisturizer; cannot assign to toner alone"
+              },
+              {
+                "field": "irritationMeasurement",
+                "observation": "sensitive skin test skin reaction index 0.0, official summary",
+                "sampleSize": 32,
+                "period": "2026-03-10~2026-03-12",
+                "institution": "㈜글로벌표준인증원 GSC 안티에이징랩"
+              },
+              {
+                "field": "descriptiveEvidence",
+                "observation": "single-use exfoliation and makeup adherence test reported; no numerical moisture or irritation endpoint here",
+                "sampleSize": 20,
+                "period": "2026-03-03"
+              }
+            ],
+            "limitations": "Manufacturer's public study summary only. No actual report, product lot linkage, full measurement protocol, or head-to-head comparability; no measured ranking or personal safety guarantee."
+          }
+        ],
+        "unlinkedPriority": {
+          "id": "listed:d535a0e52a853fdd4622c8fe",
+          "reason": "current discovery identity mismatch; registered SKU1499 detail inaccessible. Other official product bundles 2230/2254 show 300ml complete list but exact SKU/lot link and pH source not confirmed; pH 4~6 not promoted.",
+          "sources": [
+            "https://www.toun28.com/renew/product/1499",
+            "https://www.toun28.com/renew/product/2230",
+            "https://www.toun28.com/renew/product/2254"
+          ]
+        },
+        "newQuantitativePromotions": 0,
+        "amountsDuplicated": 0,
+        "approvalEffect": "none",
+        "recommendationHandoff": "Two exact identity/ordered current formula official study summaries to recommendation evidence owner; do not count combined trials as single-product score or turn 0.0 into personal tolerance. Lot/full report remains unknown."
+      },
+      "zeroid325": "previous verified 17 and existing production evidence reused",
+      "anua117377": "unresolved source terms remain held; no invented normalization",
+      "anua295": "already resolved; existing label quantities reused, no second entry",
+      "publication": "#1405 merged at exact head after all eight CI including full actual replay and all five publication statuses. Routine production coordination only; no separate deployment. #1406 updated against new main; existing proposals and archive preserved; latest remote CI pending. Source guard unchanged; no search/photo/recommendation approvals or user records modified."
     }
   }
 }
