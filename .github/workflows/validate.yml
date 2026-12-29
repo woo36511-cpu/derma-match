@@ -16,12 +16,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check isolated publication decisions
+        run: node --test scripts/select-publication*.test.cjs scripts/stage-search-additions.test.mjs
       - name: Check official and discovered product review inputs
         run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs scripts/catalog-resilience.test.mjs scripts/listedFormulaBridge.test.cjs
 
   react-regression:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix:

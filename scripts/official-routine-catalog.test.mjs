@@ -612,8 +612,18 @@ test("directory candidates are published only after their official catalog yield
     run("publish");
     const result = await readPublished();
     assert.deepEqual(result.products.map(product => product.category), ["toner", "serum"]);
-    assert.equal(result.products[0].image, officialPhoto);
+    // Archive the exact image as a candidate without granting visual approval.
+    const collected = JSON.parse(await readFile(snapshot, "utf8"));
+    assert.equal(collected.products.find(p => p.id === result.products[0].id).image, officialPhoto);
+    assert.equal(result.products[0].image, undefined);
     assert.equal(result.products[1].image, undefined);
+    // A later listing image cannot overwrite a reviewed one.
+    result.products[0].image = officialPhoto;
+    await writeFile(published, JSON.stringify(result));
+    collected.products.find(p => p.id === result.products[0].id).image = "https://fixturebrand.com/web/product/other.jpg";
+    await writeFile(snapshot, JSON.stringify(collected));
+    run("publish");
+    assert.equal((await readPublished()).products[0].image, officialPhoto);
     await rm(listPage);
     run("sync");
     run("publish");

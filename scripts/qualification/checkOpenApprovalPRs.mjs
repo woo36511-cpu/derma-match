@@ -45,7 +45,7 @@ if(!target){
    if(!/^[0-9a-f]{40}$/u.test(baseSha??''))throw Error('Missing exact review snapshot SHA');
    // Staged records are proposal-only, never a substitute for individual review,
    // the current planner, or the single shared-ledger integration gate.
-   if(result.staged.some(row=>!(/^[0-9a-f]{64}$/u.test(row.formulaHash??''))))throw Error('Missing proposal formula fingerprint');
+   if(result.staged.some(row=>!(/^[0-9a-f]{64}$/u.test((target==='strict'?row.catalogAudit?.formulaHash:row.formulaHash)??''))))throw Error('Missing proposal formula fingerprint');
    writeFileSync(stagePath,JSON.stringify({kind:'independent_approval_review_only',baseSha,target,approvalEffect:'none',blockedBy:result.blockers,excluded:result.excluded,added:result.staged},null,2)+'\n',{flag:'wx'});
    console.error('Staged non-overlapping review candidates without registry writes: '+result.staged.length);
   }

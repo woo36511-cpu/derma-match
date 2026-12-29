@@ -1,9 +1,10 @@
+import { employeeOffer } from './search-audience.mjs';
 import bridge from "../src/utils/listedFormulaBridge.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile } from "node:fs/promises";
-import { officialCategoryOverride, officialListingImage, stores } from "./sync-official-routine-catalog.mjs";
+import { officialCategoryOverride, stores } from "./sync-official-routine-catalog.mjs";
 
 const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
 const formulaPath = process.env.ROUTINE_EXISTING_FORMULAS || new URL("../src/data/verifiedRoutineFormulas.json", import.meta.url);
@@ -43,7 +44,7 @@ for (const entry of fresh.discontinued ?? []) {
 for (const id of discontinued.keys()) items.delete(id);
 
 for (const candidate of fresh.products) {
-  if (discontinued.has(candidate?.id)) continue;
+  if (discontinued.has(candidate?.id) || employeeOffer(candidate)) continue;
   const match = /^lookup:([a-z0-9]+):([a-z0-9-]{1,120})$/.exec(candidate?.id);
   const store = match && Object.hasOwn(catalogStores, match[1]) && catalogStores[match[1]];
   if (!store || (!store.sourceMarket && !(store.type === "tonymoly" ? /^\d{12,24}$/ : /^\d{1,12}$/).test(match[2])) || candidate.brand !== store.brand || typeof candidate.name !== "string" || !candidate.name.trim() ||
@@ -82,9 +83,9 @@ for (const candidate of fresh.products) {
         !Number.isFinite(Date.parse(formulaReport.checkedAt)) || review.attemptedAt !== formulaReport.checkedAt ||
         !Array.isArray(review.ingredients) || !review.ingredients.length) continue;
   }
-  const publishedImage = typeof candidate.image === "string" && candidate.image.startsWith("https://")
-    ? officialListingImage(candidate.image, store.domain) : null;
-  const image = publishedImage || old?.image;
+  // Raw listing images are inputs to visual review only. Keep established
+  // search photos intact. Reviewed additions come from officialProductPhotos.
+  const image = old?.image;
   items.set(id, { id, name, brand, brandAlias: store.alias, category,
     ...(candidate.volume === undefined ? (old?.volume ? { volume: old.volume } : {}) :
       typeof candidate.volume === "string" && /^\d+(?:\.\d+)?(?:ml|g|매)$/.test(candidate.volume) ? { volume: candidate.volume } : {}),
