@@ -1,3 +1,4 @@
+import { getSurveyCautionFit } from "./surveyCautionFit";
 import { getReactionIngredientFit } from "./reactionIngredientFit";
 import { readPricePreference } from "../data/pricePreference";
 import { getOfficialPriceReference, preferComparablePrice } from "./pricePreference";
@@ -13,6 +14,8 @@ import { COSMETIC_TRACKS_BY_GOAL } from "../data/productObservationGoals";
 import { COSMETIC_OBSERVATION_FIT_BONUS, getReviewedCosmeticObservation } from "./reviewedProductObservations";
 import { avoidPersonalProduct, getPersonalCosmeticFit } from "./personalProductFeedback";
 import { getIngredientFamilies, getCompatibilityRisk } from "./ingredientCompatibility";
+import { getRoutineCombinationRisk } from "./routineCombination";
+import { getToneCombinationRolePreference } from "./ingredientCombinationResearch";
 import { getRoutineFitSignals } from "./routineFitContext";
 
 export function getSuggestedCosmeticGoal(plan, assessment) {
@@ -94,6 +97,7 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
     const intensive = ["high", "exfoliant"].includes(extra.intensity);
     if (answers.goal === "tone" && extra.families.some(family => actives.has(family))) return false;
     if (getCompatibilityRisk(candidateFamilies, actives, intensive)) return false;
+    if (!basicProducts.some(item => item.id === product.id) && getRoutineCombinationRisk(product, basicProducts, { ...currentRoutine, currentFamilies: [...actives], uncertainActives: answers.unlistedIngredientsChecked ? [] : currentRoutine.uncertainActives })) return false;
     if (!basicProducts.some(item => item.id === product.id) &&
       getCompatibilityRisk(candidateFamilies, proposedFamilies.filter(family => ["acid", "retinoid", "benzoyl"].includes(family) ||
         (family === "niacinamide" && extra.intensity === "high")), intensive)) return false;
@@ -116,6 +120,7 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
     tracks: COSMETIC_TRACKS_BY_GOAL[answers.goal].filter(track =>
       !["closed", "blackhead", "dark_mark"].includes(track) || shapes.includes(track)),
   };
+  const cautionContext = { ...currentRoutine, isSensitive: Boolean(isSensitive || sensitiveReaction), careNeeds: profile.careNeeds, observedSkin };
   const score = p => {
     const fit = getRoutineFitSignals(p.category, { careNeeds: profile.careNeeds, observedSkin, slotReactions: currentRoutine.slotReactions });
     const axes = getProductCareProfile(p);
@@ -123,11 +128,16 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
     const currentFit = fit ? (fit.hydration * axes.hydrationSupport + texture * axes.lightweightFit + fit.barrier * axes.barrierSupport) / 35 : 0;
     return getCareNeedMatchScore(p, profile.careNeeds) / 10 + currentFit + getDirectGoalFit(answers.goal, axes) -
       Math.abs(p.hydrationLevel - level) * (fit ? 3.5 : 5) + (p.sensitivitySafe ? 1 : 0) +
-      getPersonalCosmeticFit(p, level, observationContext) + getReactionIngredientFit(p, currentRoutine) +
+      getPersonalCosmeticFit(p, level, observationContext) + getReactionIngredientFit(p, currentRoutine) -
+      (getSurveyCautionFit(p, cautionContext)?.fragrancePreference ? 1 : 0) +
       (getReviewedCosmeticObservation(p, getProductEvidenceStatus(p), level, observationContext) ? COSMETIC_OBSERVATION_FIT_BONUS : 0);
   };
   const scores = new Map(candidates.map(candidate => [candidate.id, score(candidate)]));
-  candidates.sort((a, b) => scores.get(b.id) - scores.get(a.id) || a.id - b.id);
+  const combinationPreference = p => getToneCombinationRolePreference(p,{
+    ...answers,isSensitive:profile.observationAssessment?.isSensitive===false&&!sensitiveReaction?false:undefined,
+    highIntensity:cosmeticProductProfiles[p.id]?.intensity==="high",pricePreference:readPricePreference(surveyAnswers)
+  });
+  candidates.sort((a, b) => scores.get(b.id) - scores.get(a.id) || combinationPreference(b) - combinationPreference(a) || a.id - b.id);
   const preferred = answers.serumFocus
     ? candidates.filter(p => cosmeticProductProfiles[p.id].focus === answers.serumFocus)
     : answers.experience === "tolerated_vitamin_c"
@@ -152,7 +162,7 @@ export function buildCosmeticAddOnPlan(input, { profile = {}, surveyAnswers = {}
   const oilArea = { tzone: "이마·코 주변", whole: "기름기가 느껴지는 얼굴 부위", other: "선택한 번들거리는 부위" }[answers.oilArea];
   const duplicateBasic = Object.values(routine.products ?? {}).some(p => p?.id === product.id);
   const roleFit = getRoutineFitSignals(product.category, { careNeeds: profile.careNeeds, observedSkin });
-  return { ...result, status: duplicateBasic ? "covered" : "candidate", product, classification: extra.label,
+  return { ...result, status: duplicateBasic ? "covered" : "candidate", product, classification: extra.label, cautionFit: getSurveyCautionFit(product, cautionContext),
     priceReference: pricePreference === "important" ? getOfficialPriceReference(product) : null,
     source: extra.source ?? product.evidence.sources?.find(s => s.sourceType.includes("official_domestic"))?.url,
     suppressPharmacy: hasExfoliatingActive(product) && answers.route === "cosmetic_first" && carePlan.answers?.medicine === "none",

@@ -12,6 +12,7 @@ import {
   getRecommendationBreakdown,
 } from "./recommendationScoring";
 import { getCleanserTargetLevel, getRoutineFitSignals } from "./routineFitContext";
+import { chooseCompatibleLeaveOn, getRoutineCombinationRisk } from "./routineCombination";
 
 export function getRecommendedIngredients(level, feedbackContext = {}) {
   const list = [];
@@ -231,7 +232,7 @@ export function getOppositeSeasonCream(level, context, current, date = new Date(
   const suppressedSlots = new Set(context.suppressedSlots);
   suppressedSlots.delete("cream");
   const candidate = getRankedProductCandidates("cream", seasonalLevel, { ...context, suppressedSlots })
-    .find(product => product.id !== current.id && (warmMonths
+    .find(product => product.id !== current.id && !getRoutineCombinationRisk(product, Object.entries(context.routineProducts ?? {}).filter(([slot]) => slot !== "cream").map(([, p]) => p), context) && (warmMonths
       ? moisture(product.careProfile) >= moisture(currentFit) + 2
       : product.careProfile.lightweightFit >= Math.max(7, currentFit.lightweightFit + 1)));
   return candidate ? { season: warmMonths ? "겨울" : "여름", product: candidate, level: seasonalLevel } : null;
@@ -239,37 +240,21 @@ export function getOppositeSeasonCream(level, context, current, date = new Date(
 
 export function buildDynamicRoutine(level, userContext = {}) {
   const categories = ["cleanser", "toner", "serum", "cream"];
-  const pools = Object.fromEntries(categories.map(category => [category, getRankedProductCandidates(category, level, userContext)]));
-  const cleanser = pools.cleanser[0] ?? null;
-  const toner = pools.toner[0] ?? null;
-  let serum = pools.serum[0] ?? null;
-  let cream = pools.cream[0] ?? null;
-
-  // 토너와 세럼에 각질 기능성이 동시에 들어가면
-  // 세럼을 순한 대체 제품으로 변경
-  if (hasExfoliatingActive(toner) && hasExfoliatingActive(serum)) {
-    serum = pools.serum.find(product => !hasExfoliatingActive(product)) ?? null;
-  }
-
-  // 토너 또는 세럼에 이미 각질 기능성이 있다면
-  // 크림까지 각질 기능성이 겹치지 않도록 변경
-  if (
-    (hasExfoliatingActive(toner) || hasExfoliatingActive(serum)) &&
-    hasExfoliatingActive(cream)
-  ) {
-    cream = pools.cream.find(product => !hasExfoliatingActive(product)) ?? null;
-  }
-
+  const requested = userContext.requestedSlots;
+  const pools = Object.fromEntries(categories.map(category => [category, requested?.length && !requested.includes(category) ? [] : getRankedProductCandidates(category, level, userContext)]));
+  // Apply the same current-routine safety check before fixing the cleanser slot.
+  const cleanser = pools.cleanser.find(product => !getRoutineCombinationRisk(product, [], userContext)) ?? null;
+  const { toner, serum, cream } = chooseCompatibleLeaveOn(pools, userContext, [cleanser]);
   const chosen = { cleanser, toner, serum, cream };
   const selectionEvidence = Object.fromEntries(Object.entries(chosen).map(([category, product]) => {
-    if (!product) return [category, { reason: "확인된 자료와 피부 조건을 통과한 후보가 없어요." }];
+    if (!product) return [category, { reason: pools[category].length ? "다른 단계 또는 사용 중인 성분과 겹치지 않는 후보가 없어요." : "확인된 자료와 피부 조건을 통과한 후보가 없어요." }];
     const context = { ...userContext, slot: category };
     const assessment = getRecommendationBreakdown(product, level, context);
     const ranked = pools[category];
     const priceOrdered = ranked[0]?.id === product.id && context.pricePreference === "important" &&
       ranked.slice(1).some(candidate => getRecommendationBreakdown(candidate, level, context).total > assessment.total);
-    const compatible = ranked.filter(candidate => candidate.id !== product.id && (!hasExfoliatingActive(candidate) ||
-      !Object.entries(chosen).some(([other, selected]) => other !== category && hasExfoliatingActive(selected))));
+    const otherProducts = Object.entries(chosen).filter(([other]) => other !== category).map(([, selected]) => selected);
+    const compatible = ranked.filter(candidate => candidate.id !== product.id && !getRoutineCombinationRisk(candidate, otherProducts, userContext));
     return [category, { productId: product.id, ...assessment,
       comparisonCandidateIds: [product.id, ...compatible.map(candidate => candidate.id)],
       selectionPath: priceOrdered ? "comparable_official_price" : ranked[0]?.id === product.id ? "highest_fit_in_eligible_pool" : "compatibility_substitution",
