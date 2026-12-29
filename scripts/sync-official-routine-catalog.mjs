@@ -231,6 +231,7 @@ function classify(name) {
 
 function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinued) {
   let name = nameInput.normalize("NFKC").replace(/\s+/g, " ").trim();
+  name = normalizeOfficialListingTitle(`lookup:${storeKey}:${id}`, name);
   if (/^\[(?:단종|판매\s*종료)\]|(?:\[(?:단종|판매\s*종료)\]|\((?:단종|판매\s*종료)\)|\s(?:단종|판매\s*종료))$/u.test(name)) {
     onDiscontinued?.({ id: `lookup:${storeKey}:${id}`, officialUrl: url });
     return null;
@@ -562,6 +563,12 @@ function extractInnisfree(source, storeKey, store, submit) {
       return candidate ? [candidate] : [];
     });
   } catch { return []; }
+}
+
+// ANUA's promotional card can fall back to the product image's alt text.
+export function normalizeOfficialListingTitle(id, name) {
+  if (id !== "lookup:anua:622") return name;
+  return name.replace(/\s*[-–]\s*ANUA 보습 스킨케어 제품 이미지$/iu, "").trim();
 }
 
 export function officialCategoryOverride(id, name) {
