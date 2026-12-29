@@ -3,7 +3,7 @@ import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile } from "node:fs/promises";
-import { officialListingImage, stores } from "./sync-official-routine-catalog.mjs";
+import { stores } from "./sync-official-routine-catalog.mjs";
 
 const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
 const formulaPath = process.env.ROUTINE_EXISTING_FORMULAS || new URL("../src/data/verifiedRoutineFormulas.json", import.meta.url);
@@ -81,9 +81,9 @@ for (const candidate of fresh.products) {
         !Number.isFinite(Date.parse(formulaReport.checkedAt)) || review.attemptedAt !== formulaReport.checkedAt ||
         !Array.isArray(review.ingredients) || !review.ingredients.length) continue;
   }
-  const publishedImage = typeof candidate.image === "string" && candidate.image.startsWith("https://")
-    ? officialListingImage(candidate.image, store.domain) : null;
-  const image = publishedImage || old?.image;
+  // Raw listing images are inputs to visual review only. Keep established
+  // search photos intact. Reviewed additions come from officialProductPhotos.
+  const image = old?.image;
   items.set(id, { id, name, brand, brandAlias: store.alias, category,
     ...(candidate.volume === undefined ? (old?.volume ? { volume: old.volume } : {}) :
       typeof candidate.volume === "string" && /^\d+(?:\.\d+)?(?:ml|g|매)$/.test(candidate.volume) ? { volume: candidate.volume } : {}),

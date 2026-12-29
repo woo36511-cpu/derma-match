@@ -38,13 +38,13 @@ jobs:
           if echo '{}' | empty; then exit 1; fi
           eligible() {
             local elapsed=$(( ($1 - 4500) % 21600 ))
-            test "$elapsed" -ge 1800 && test "$elapsed" -le 18600
+            test "$elapsed" -ge 1800 && test "$elapsed" -le 12600
           }
           eligible 6300
-          eligible 23100
+          eligible 17100
           eligible 27900
           if eligible 6299; then exit 1; fi
-          if eligible 23101; then exit 1; fi
+          if eligible 17101; then exit 1; fi
           if eligible 26100; then exit 1; fi
           echo 'Recovery decision fixtures passed; no dispatch performed.'
   recover:
@@ -76,9 +76,9 @@ jobs:
           now=$(date +%s)
           slot_epoch=$(( (now - 4500) / 21600 * 21600 + 4500 ))
           elapsed=$((now - slot_epoch))
-          # Allow 30 minutes for the scheduled run and leave 50 minutes
-          # for the existing publication's 45-minute execution timeout.
-          if (( elapsed < 1800 || elapsed > 18600 )); then
+          # Allow 30 minutes for the scheduled run and leave 150 minutes
+          # for the existing publication's 145-minute execution timeout.
+          if (( elapsed < 1800 || elapsed > 12600 )); then
             echo 'Outside recovery window; no dispatch.'
             exit 0
           fi
@@ -95,7 +95,7 @@ jobs:
           # Recheck the time window and current slot immediately before dispatch.
           now=$(date +%s)
           test "$slot_epoch" = "$(( (now - 4500) / 21600 * 21600 + 4500 ))" || exit 0
-          (( now - slot_epoch <= 18600 )) || exit 0
+          (( now - slot_epoch <= 12600 )) || exit 0
           runs=$(gh api --method GET "$endpoint/runs" -f branch=main -f created=">=$slot" -F per_page=1)
           if ! empty_runs <<< "$runs"; then echo 'Publication state changed; no dispatch.'; exit 0; fi
           # This invokes the existing workflow, which retains its own
