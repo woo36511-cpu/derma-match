@@ -4424,7 +4424,7 @@
     }
   ],
   "latestSearchPublicationVerification": {
-    "checkedAt": "2026-12-29T11:00:15Z",
+    "checkedAt": "2026-12-29T11:02:46Z",
     "main": "8dcf2f897d8cb82fc1e58c017da4cdc50f5a01cc",
     "previousPublication": {
       "run": 52427877617,
@@ -4449,21 +4449,65 @@
       "photoChanged": 0
     },
     "production": {
-      "sha": "94f395be86b0a599e57f98dc791d3cde201f7828",
-      "deploymentId": "dpl_9uhV1aa4ZkUApAtZqCegGVh3NzCX",
-      "lastRequestedAt": "2026-12-29T13:06:10.783+09:00",
-      "earliestSixHourRequest": "2026-12-29T19:06:11+09:00",
-      "actualRequestsTodayKst": 3,
+      "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+      "deploymentId": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+      "lastRequestedAt": "2026-12-29T10:59:28.480Z",
+      "readyAt": "2026-12-29T11:00:09.509Z",
+      "earliestSixHourRequest": "2026-12-29T16:59:28.480Z",
+      "actualRequestsTodayKst": 4,
       "ready": true,
       "alias": "dearsince.vercel.app",
-      "actualSearchCount": 9429,
-      "tocoboPowderWashShown": true,
-      "phytomer484Shown": false,
-      "savedRecordInteraction": false,
-      "eligibilityDayLimit": 4,
-      "newRequestThisRun": false,
-      "requestGate": "last request 2026-12-29 13:06:10.783 KST, earliest 19:06:11 KST, 3 production requests observed on 12/29 KST",
-      "verifiedDeploymentSha": "94f395be86b0a599e57f98dc791d3cde201f7828"
+      "actualSearchCount": 9441,
+      "previousActualSearchCount": 9429,
+      "netCanonicalSearchChange": 12,
+      "newRequestThisRun": true,
+      "regularPublicationRun": 52480537851,
+      "regularPublicationCommit": "540c799011bb897f8de8eba32a1161a6e0fbdf0c",
+      "exactMainCiRun": 52499709435,
+      "publicSearchCardSamples": [
+        {
+          "id": "listed:3d1c52478e124bc79bfdaf29",
+          "name": "파넬 토마토닝 TXA 부스터 크림",
+          "volume": "35ml",
+          "addControlVisible": true
+        },
+        {
+          "id": "lookup:anua:622",
+          "name": "아누아 어성초 70 데일리 로션",
+          "volume": "200ml",
+          "addControlVisible": true
+        },
+        {
+          "name": "피토메르 펄스 드 메르 롱제비티 크림",
+          "volume": "50ml",
+          "addControlVisible": true
+        }
+      ],
+      "publicRecommendationSmoke": {
+        "skinType": "건성",
+        "verifiedResult": "기본 제품 4종과 기록 시작 버튼, 토리든 다이브인 저분자 히알루론산 토너의 추천 이유 및 국내 공식 전성분 상세 표시"
+      },
+      "actualUserDataWritten": false,
+      "productionSavedAccountRoundTrip": false,
+      "saveAndReopenRegression": {
+        "run": 52499709435,
+        "job": 162418195720,
+        "tests": 51,
+        "conclusion": "success"
+      },
+      "photoMapCount": 998,
+      "photoMapNew": 0,
+      "formulaNew": 0,
+      "approvalRegistryPrior": 263,
+      "approvalRegistryAtRelease": 274,
+      "approvalRegistryDelta": 11,
+      "approvalRuntimeSampleVerified": true,
+      "recovery1372AncestryConfirmed": true,
+      "unmergedFeatures": [
+        1369,
+        1373,
+        1399
+      ]
     },
     "scopeMerges": [
       {
@@ -4660,7 +4704,7 @@
         ]
       ]
     ],
-    "next": "Existing production slot after latest required CI; verify alias and actual new search, photograph only with independent photo worker and approval status only with recommendation owner. Recheck Anua sale after dated offer ends and keep the renewal SKU separate.",
+    "next": "기존 정기 게시 회차 유지. 이번 운영 요청으로 12/29 KST 실제 요청 4회 도달. #1399의 진행 중인 최신 head CI를 재시작하지 않고 완료 후 최신 main 호환성 및 5개 상태 확인. #1373은 추천 담당의 실제 검증과 병합 후 별도 운영 합류.",
     "nextDiscovery": {
       "run": 52480848048,
       "status": "success",
@@ -4827,7 +4871,7 @@
       "newRequestThisRun": true,
       "requestedDeploymentId": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
       "fromRegularRun": 52480537851,
-      "status": "production_build_started",
+      "status": "ready_and_public_browser_verified",
       "validatedJobs": 5,
       "requestGuard": {
         "ok": true,
@@ -4932,6 +4976,23 @@
       "imageHandoff": "e16822e8e2c5e43ff7b503f053c16285138b0ebc",
       "formulaHandoff": "00fb1ffa861411d9b7e74a041ec013fdf308e6e8",
       "brandLedger": "259bed7930df5d71529cadb1a422e4b9d9dad4fb"
+    },
+    "previousProductionBaseline": {
+      "sha": "94f395be86b0a599e57f98dc791d3cde201f7828",
+      "deploymentId": "dpl_9uhV1aa4ZkUApAtZqCegGVh3NzCX",
+      "lastRequestedAt": "2026-12-29T13:06:10.783+09:00",
+      "earliestSixHourRequest": "2026-12-29T19:06:11+09:00",
+      "actualRequestsTodayKst": 3,
+      "ready": true,
+      "alias": "dearsince.vercel.app",
+      "actualSearchCount": 9429,
+      "tocoboPowderWashShown": true,
+      "phytomer484Shown": false,
+      "savedRecordInteraction": false,
+      "eligibilityDayLimit": 4,
+      "newRequestThisRun": false,
+      "requestGate": "last request 2026-12-29 13:06:10.783 KST, earliest 19:06:11 KST, 3 production requests observed on 12/29 KST",
+      "verifiedDeploymentSha": "94f395be86b0a599e57f98dc791d3cde201f7828"
     }
   }
 }
