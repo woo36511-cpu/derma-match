@@ -17136,6 +17136,32 @@
       "publicationAllowed": false,
       "reason": "Original image URLs could not be opened in web reader; preview does not prove original decode, hash or reuse. Container direct request DNS unavailable for official CDN. Do not treat as ready or replace existing records.",
       "nextAction": "Use exact original URL in an allowed binary/Chromium check, compare label and current identity, record any known reuse restrictions before direct-photo publication review. Do not repeat same failed requests without changed access conditions."
+    },
+    {
+      "id": "listed:5dda311e67c72749b87a7022",
+      "identity": {
+        "id": "listed:5dda311e67c72749b87a7022",
+        "brand": "라로슈포제",
+        "name": "[기미잡티광채세럼] 라로슈포제 멜라B3 세럼 30ml",
+        "volume": null,
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000203925",
+        "officialUrl": null
+      },
+      "officialPage": "https://www.larocheposay.co.kr/m/product/view/4717.do",
+      "sourcePage": "https://shoppinginkorea.com/products/la-roche-posay-mela-b3-serum-30ml",
+      "image": "https://shoppinginkorea.com/cdn/shop/files/A00000020392510ko.png?v=1780455121",
+      "status": "hold_search_preview_only",
+      "checkedAt": "2026-12-29",
+      "sourceType": "public_search_reference",
+      "directImageReviewed": false,
+      "productIdentityMatched": false,
+      "photoSuitabilityVerified": false,
+      "rightsConfirmed": false,
+      "reuseBasis": "unverified",
+      "publicationAllowed": false,
+      "visualEvidence": "공식 국내 상품 4717 멜라 B3 세럼 30ml 및 외부 판매처 동일 상품명 확인. 검색 미리보기는 보라색 단일 병, 흰 스포이드, MELA B3 SERUM 및 국내 라벨; 별도 광고/모델 없음. 공식 사진 자체와 실제 원본 바이트 비교는 미완료.",
+      "reason": "웹 원본 열기 실패 및 직접 HTTP 요청 DNS 해석 실패. 검색 미리보기만으로 원본 검증 또는 사용권을 확정하지 않음.",
+      "nextAction": "원본 접근이 가능한 환경에서 실제 이미지 검증 및 출처 제한 확인. 미리보기로 게시하지 않음."
     }
   ],
   "lastRun": {
@@ -17592,5 +17618,24 @@
       }
     ],
     "additionalDirectReviews": 3
+  },
+  "photoCollectionCheck20261229_1015": {
+    "checkedAt": "2026-12-29T10:15:07+09:00",
+    "collectionRun": 52419553746,
+    "artifact": 18103020663,
+    "searchable": 9263,
+    "sourceNotRegistered": 3711,
+    "pendingCandidateReview": 397,
+    "actualAttempts": 0,
+    "ready": 0,
+    "published": 0,
+    "mainPhotoMapCount": 998,
+    "productionPhotoMapCount": 731,
+    "productionSha": "7e2c930ebf84b949a5df4cc9acab9e1cab1e0bc0",
+    "publicationRun": 52407503867,
+    "publicationConclusion": "cancelled",
+    "publicationStep": "Validate combined publication or independently restage photos on unchanged main",
+    "newCandidateId": "listed:5dda311e67c72749b87a7022",
+    "newCandidateStatus": "hold_search_preview_only"
   }
 }
