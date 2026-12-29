@@ -4800,7 +4800,23 @@
       "pendingSearchRawUniqueIds": 8,
       "pendingFormulaNew": 0,
       "pendingPhotos": 0,
-      "gate": "Exact latest main full application regression required. Scheduled catalog workflow writes main and does not trigger Vercel because automatic Git deployment is disabled."
+      "gate": "Exact latest main full application regression required. Scheduled catalog workflow writes main and does not trigger Vercel because automatic Git deployment is disabled.",
+      "latestPrecheck": {
+        "checkedAt": "2026-12-29T10:17:59.080Z",
+        "testedMain": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
+        "appRegressionRun": 52495699579,
+        "qualificationProposalRun": 52495699687,
+        "eligibleTimePassed": true,
+        "productionRequestsKst": 3,
+        "productionAlias": "dearsince.vercel.app",
+        "lastProductionSha": "94f395be86b0a599e57f98dc791d3cde201f7828",
+        "vercelRequested": false,
+        "independentInProgressPr": [
+          1397,
+          1398
+        ],
+        "reason": "Exact latest main app regression remains active. The validated app and adaptive survey shards passed, remaining shard and build gates still await completion."
+      }
     },
     "staffUpstreamFilter": {
       "pr": 1398,
