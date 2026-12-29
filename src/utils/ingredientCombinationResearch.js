@@ -66,6 +66,8 @@ export const FORMULA_COMBINATION_RESEARCH = [
  // The following records document reviewed leads that must not be converted
  // into general-purpose clinical pair effects or added to ranking.
 export const COMBINATION_RESEARCH_GAPS = [
+ {id:"ceramide_np_multicomponent_ad_trial",sources:[pubmed(42868105)],scope:"specific_medical_adjunct_negative_comparison",limitation:"성인 중등도 아토피 60명 무작위 이중눈가림, 42일; 두 군 모두 항히스타민제·데소나이드 치료. 세라마이드 NP·스쿠알란·시어버터·소듐하이알루로네이트·올리브오일 불검화물·알란토인 복합 보습제와 대조 제형의 군간 변화는 유의하지 않음. 각 군 2등급 이상반응 1건, 모두 회복. 완제품 NP 함량 미공개, 농도/pH·얼굴 제품 전이 및 개별 성분 우월성 불명. 순위 또는 자격 가산 없음."},
+ {id:"panthenol_madecassoside_niacinamide_postlaser_cases",sources:["https://doi.org/10.66344/jpad.v33i2.2093"],scope:"post_laser_uncontrolled_case_series",limitation:"레이저 시술 후 3명 사례 보고, 특정 다층 에멀전 처방. 대조군·개별 성분 효과·일상 화장품 병용 효과 입증 없음. 별개 제품 조합 가산 또는 안전 확정 금지."},
 
  {id:"salicylic_niacinamide_benzoyl",sources:[pubmed(38051857),pubmed(37941097),pubmed(38111320),pubmed(38618759)],scope:"specific_dermocosmetic_or_medical_regimen",limitation:"특정 살리실산+나이아신아마이드 복합 제형, 다성분 크림 또는 의료적 슈퍼몰레큘러 처방에 대한 연구. BPO 임의 병용이나 각질제 중복 제한의 해제 근거가 아님."},
  {id:"panthenol_ceramide_linoleic",sources:[pubmed(33865303)],scope:"childhood_atopic_dermatitis_specific_formula",limitation:"소아 아토피 38명·4주, Defensil 포함 특정 5% 덱스판테놀·세라마이드 크림 비교. 성인 얼굴 화장품의 일반 병용 효과로 전이하지 않음."},
