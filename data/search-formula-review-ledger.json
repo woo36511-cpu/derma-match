@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T00:53:57Z",
+  "updatedAt": "2026-12-29T01:51:38Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -72188,7 +72188,7 @@
       "status": "verified_official_disclosure",
       "publication": "open_pr_ci_pending",
       "publicationPr": 1382,
-      "publicationHead": "8eff5ca499d5d5bff3326a8a0fd9b1aefa6d8e04",
+      "publicationHead": "13d3b8fab692346b215525e5f84c4591563dac2c",
       "publicFormulaInformation": {
         "concentrations": [
           {
@@ -112709,6 +112709,63 @@
         "remainingTotal": 274,
         "status": "both patches together in local replay, neither was counted as production"
       }
+    },
+    "latestRegressionRepair20261229_1050": {
+      "checkedAt": "2026-12-29T01:51:38Z",
+      "main": "0fe851c9de5808cd16f0febc8c15ee6570fddbc3",
+      "publicationActive": 52427877617,
+      "pr1355": {
+        "head": "d692c05ce31f3d73fc2251492aa7dc4451d60205",
+        "passedWorkflows": 8,
+        "state": "main_guard_publication_active_no_merge"
+      },
+      "pr1382": {
+        "previousHead": "8eff5ca499d5d5bff3326a8a0fd9b1aefa6d8e04",
+        "newHead": "13d3b8fab692346b215525e5f84c4591563dac2c",
+        "failedReplayRun": 52420406398,
+        "failedCI": 52420406466,
+        "failureCount": 2,
+        "fix": "Aperire 13 archive currentlyActive flag matches separately reviewed current formula, all former versions and prior exact hold preserved. SNP 3456 earlier search-only test now requires exact 33-ingredient fingerprint and wrong-size rejection for the newly reviewed SKU only; every other null/recommendation exclusion remains.",
+        "localTests": {
+          "suites": 3,
+          "passed": 377,
+          "failed": 0
+        },
+        "status": "latest_head_ci_and_replay_pending",
+        "stagedIds": [
+          "lookup:aperire:13",
+          "listed:1ac9dab10af34061ab9ad184"
+        ],
+        "additionalNewFormulasThisRun": 0
+      },
+      "quantitativeHandoff": {
+        "pr": 1383,
+        "mainMerged": false,
+        "latestArtifactNotYetAvailable": true,
+        "snpExistingDeclaredConcentrations": 7,
+        "duplicatesAdded": 0
+      },
+      "newSourceChecks": [
+        {
+          "id": "lookup:bioderma:53",
+          "sourceUrl": "https://m.naosmall.kr/product/detail.html?product_no=53",
+          "alternateUrl": "https://www.gsshop.com/prd/prd.gs?lseq=421978&prdid=1049035253",
+          "result": "공식 모바일 50ml 동일 상품명 직접 확인. 검색 색인 공식 SKU 53과 GS 법정 고시 39개 일치 단서, 원문 성분 위치를 직접 열람하지 못함. 1441은 50ml 제목/40ml 고시 및 다른 처방으로 제외. 현행 50ml 고시·버전 확인 전 기존 archive 유지.",
+          "status": "unverified_hold"
+        },
+        {
+          "id": "lookup:blancnature:13",
+          "sourceUrl": "https://blancnature.co.kr/product/%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A7%91%EC%A4%91%EC%BC%80%EC%96%B4%EC%97%AC%EB%93%9C%EB%A6%84%EA%B7%A0-%ED%96%A5%EA%B7%A0-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/13/",
+          "crossCheckUrls": [
+            "https://www.hwahae.co.kr/products/2163469",
+            "https://www.hwahae.co.kr/goods/62000",
+            "https://www.glowpick.com/products/165650"
+          ],
+          "result": "공식 150ml 페이지 실제 열람, 이미지 상세의 전체 전성분 텍스트 미판독. 화해/글로우픽 공개 자료는 제품·분류 식별만. 올리브영 검색에서 별도 원출처 없음. 가격 비교 사이트의 150+50ml 기획은 직접 원고시 아니므로 재사용 불가.",
+          "status": "unverified_hold"
+        }
+      ],
+      "nextAction": "게시 작업 종료 후 exact head 전체 CI 및 최신 실제 replay 확인. 다른 원장·추천·사진·배포 쓰기 없음. 새 후보 원문 확인 전 보류 유지."
     }
   }
 }
