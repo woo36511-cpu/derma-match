@@ -271,7 +271,22 @@ test.each(listings)("searches, filters, and restores $name", listing => {
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(query, 20, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
+  // This exact 220ml SKU now has separately verified current domestic evidence.
+  // Every other unverified listing still has to fail closed.
+  if (item.id === "listed:1ac9dab10af34061ab9ad184") {
+    const formula = readOfficialFormula(null, item, Date.parse("2026-12-29T01:00:00Z"));
+    expect(formula).toMatchObject({
+      name: listing.name, category, volume: listing.volume,
+      checkedAt: "2026-12-29T00:50:21Z",
+      sourceUrl: "https://www.snpmall.net/product/%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-220ml/3456/category/562/display/1/",
+    });
+    expect(formula.ingredients).toHaveLength(33);
+    expect(createHash("sha256").update(JSON.stringify([listing.name, category, listing.volume, formula.sourceUrl, formula.ingredients])).digest("hex"))
+      .toBe("4beec78029a5e1f2109e86f4711fcc04413e1bd6c6df1dc8057c4170276647cd");
+    expect(readOfficialFormula(null, { ...item, volume: "999ml" }, Date.parse(formula.checkedAt))).toBeNull();
+  } else {
+    expect(readOfficialFormula(null, item)).toBeNull();
+  }
   expect(products.some(candidate => candidate.id === item.id)).toBe(false);
   expect(getRankedProductCandidates(category, 30).map(candidate => candidate.id)).not.toContain(item.id);
 });

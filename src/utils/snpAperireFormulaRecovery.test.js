@@ -28,6 +28,11 @@ test.each(cases)("exposes the reviewed domestic formula on the existing search I
 
 test("preserves the historical Aperire disclosure and exact ingredient order", () => {
   const historical = archived.products["lookup:aperire:13"];
+  expect(historical).toMatchObject({ eligibility: "review_only", currentlyActive: true });
+  expect(historical.latestRecheck).toMatchObject({
+    failureReason: "identity_fields_missing_or_unparseable",
+    previousEvidenceHash: "a4dd0de37bbcedbdf562247d52162497cbc621fb223c36f8774b102b4a55e9da",
+  });
   const previous = historical.versions[historical.latestRecheck.previousEvidenceHash].previousVerified;
   expect(previous.checkedAt).toBe("2026-12-04T05:49:03.116Z");
   expect(previous.ingredients).toEqual(formulas["lookup:aperire:13"].ingredients);
