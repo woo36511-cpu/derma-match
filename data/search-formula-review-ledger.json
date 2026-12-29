@@ -118903,6 +118903,129 @@
         "knownSameAsPriorRun": 52603601146
       },
       "scope": "formula only; no search, photos, recommendation approval, independent deployment or user records modified."
+    },
+    "latestReplay20261230_0849": {
+      "checkedAt": "2026-12-29T23:50:02Z",
+      "main": "83887d18daaa692918b286fc167e329555ae60d2",
+      "inputs": {
+        "run": 52635961326,
+        "discoveryArtifact": 18193144915,
+        "formulaArtifact": 18193707447,
+        "quantitativeArtifact": 18193104077,
+        "discoveryIdentityUnchanged": true
+      },
+      "sidmool": {
+        "pr": 1410,
+        "head": "a799a616a327abcc0480675390435bddc60c77e8",
+        "merge": "83887d18daaa692918b286fc167e329555ae60d2",
+        "fullWorkflowsSuccess": 8,
+        "headCheckRuns": {
+          "success": 13,
+          "expectedDrySkipped": 2
+        },
+        "remoteReplayRun": 52630403391,
+        "remoteReplayArtifact": 18192542585,
+        "localCombinedReplay": {
+          "before": 552,
+          "after": 553,
+          "added": [
+            "lookup:sidmool:183"
+          ],
+          "existingOutputLost": 0,
+          "existingOutputChanged": 0,
+          "archiveIdentical": true
+        },
+        "fiveStatusCounts": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "productionVerified": false
+      },
+      "torriden": {
+        "pr": 1412,
+        "head": "e9c6122ba7229077b761e318d108ce977cd6a082",
+        "base": "83887d18daaa692918b286fc167e329555ae60d2",
+        "id": "lookup:torriden:2289",
+        "formulaHash": "bc755038f195bd032d3b10d72386e1fd9d73a3fb034f52198eda83c33ace7702",
+        "actualCombinedReplay": {
+          "before": 553,
+          "after": 554,
+          "added": [
+            "lookup:torriden:2289"
+          ],
+          "lost": 0,
+          "changed": 0,
+          "archiveIdentical": true
+        },
+        "pendingChecks": [
+          52639555650,
+          52639555511,
+          52639555506
+        ],
+        "status": "Opened on exact merged Sidmool tree. Five workflows completed successfully, three running at 08:48 KST. No merge or deployment yet."
+      },
+      "currentReplay": {
+        "inputActive": 640,
+        "stagedActive": 553,
+        "existingPending": 92,
+        "archiveOnlyExcludingCurrentActiveAndStaged": 165,
+        "archiveTotal": 308,
+        "notProduction": true
+      },
+      "quantitative": {
+        "priorRows": 30,
+        "currentRows": 44,
+        "newChangedContentRows": 17,
+        "existingInlineEvidenceReuse": [
+          "listed:664a5bbeb3648aa85508aa91",
+          "listed:70b05d484274b6a91e8a767e",
+          "listed:bedeb0163b123493e0468052",
+          "listed:c97c4dc1ac4ece929f92c8b1"
+        ],
+        "avene": {
+          "id": "lookup:avene:3282770148763",
+          "hint": "162명, 21일",
+          "existingFormulaRecord": true,
+          "status": "study report/lot link not established; no score or measurement"
+        },
+        "skinfood": {
+          "newPendingIds": [
+            "lookup:skinfood:10321612",
+            "lookup:skinfood:10322541",
+            "lookup:skinfood:10322593",
+            "lookup:skinfood:10322666",
+            "lookup:skinfood:10322994",
+            "lookup:skinfood:10323037",
+            "lookup:skinfood:12128",
+            "lookup:skinfood:12248",
+            "lookup:skinfood:138",
+            "lookup:skinfood:1464"
+          ],
+          "inspectedIds": [
+            "lookup:skinfood:10321612",
+            "lookup:skinfood:10323037",
+            "lookup:skinfood:12128",
+            "lookup:skinfood:1464"
+          ],
+          "officialAlternateSearchClues": [
+            {
+              "id": "lookup:skinfood:12128",
+              "url": "https://www.theskinfood.com/m/product.html?GfDT=bm54W1k%3D&branduid=10323340&mcode=000&scode=&search=&special=19&xcode=008"
+            },
+            {
+              "id": "lookup:skinfood:10323037",
+              "url": "https://www.theskinfood.com/shop/shopdetail.html?GfDT=Z2d3UQ%3D%3D&branduid=1647&mcode=019&scode=&search=&xcode=005"
+            }
+          ],
+          "status": "Official catalog IDs returned inconsistent page identities, including unrelated enzyme powder wash for multiple different URLs on follow-up; alternate exact-name indexed snippets are clues only; no source assignment or activation until direct exact identity plus full disclosure is independently verified. Search engine queries included Olive Young, Hwahae, Glowpick, no independently verified platform source."
+        },
+        "quantitativeDatabaseRowsAdded": 0,
+        "explicitIngredientAmountDuplicated": 0
+      },
+      "scope": "formula only; no search, photos, recommendation approval, independent deployment or user records modified."
     }
   }
 }
