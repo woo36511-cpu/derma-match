@@ -75,18 +75,20 @@ test("Bioderma 1474 basic moisturizing proposal: exact current identity, no fabr
  const id="lookup:bioderma:1474",r=registry.records.find(x=>x.lookupId===id),f=fixtureFormulas[id];
  const liveRows=await select();
  expect(await fingerprint(f)).toBe(r.formulaHash);
- if(!formulas[id]){
-  expect(archive.products[id]).toMatchObject({eligibility:"review_only",currentlyActive:false});
-  expect(archive.products[id].latestRecheck.reason).toBe("full_formula_or_identity_unconfirmed");
-  expect(liveRows.map(x=>x.id)).not.toContain(id);
-  const product=getRoutineLookupProduct(id);
-  expect(product).toMatchObject({id,volume:"200ml",formulaVerified:false});
-  expect(readOfficialFormula(null,product)).toBeNull();
-  const used=getRecheckExperienceProducts([{id,reaction:"comfortable"}],[],{[id]:{status:"consistent"}});
-  expect(used).toHaveLength(1);
-  expect(used[0]).toMatchObject({id,volume:"200ml",catalogFormula:null});
-  expect(used[0].experienceLookupId).toBeUndefined();
- }
+ const active=Boolean(formulas[id]);
+ const product=getRoutineLookupProduct(id);
+ const liveUsed=getRecheckExperienceProducts([{id,reaction:"comfortable"}],[],{[id]:{status:"consistent"}});
+ const liveState=active?{active,offered:liveRows.some(x=>x.id===id)}:{
+  active,offered:liveRows.some(x=>x.id===id),archive:archive.products[id],
+  reason:archive.products[id].latestRecheck.reason,product,official:readOfficialFormula(null,product),
+  used:liveUsed,experienceLookupId:liveUsed[0]?.experienceLookupId
+ };
+ const expectedHeldState={
+  active:false,offered:false,archive:expect.objectContaining({eligibility:"review_only",currentlyActive:false}),
+  reason:"full_formula_or_identity_unconfirmed",product:expect.objectContaining({id,volume:"200ml",formulaVerified:false}),
+  official:null,used:[expect.objectContaining({id,volume:"200ml",catalogFormula:null})],experienceLookupId:undefined
+ };
+ expect(liveState).toEqual(active?{active:true,offered:true}:expectedHeldState);
  const historicalSelect=extra=>select({formulaData:fixtureFormulas,...extra});
  const rows=await historicalSelect(),p=rows.find(x=>x.id===id);
  expect(rows.map(x=>x.id)).toContain("lookup:aestura:1117");
@@ -99,20 +101,22 @@ test("Bioderma 1474 basic moisturizing proposal: exact current identity, no fabr
  expect((await historicalSelect({inputs:{...inputs,context:{...inputs.context,isSensitive:true}}}))).toEqual([]);
  const clock=jest.spyOn(Date,"now").mockReturnValue(now);
  try{const collected=getRecheckExperienceProducts([{id,reaction:"comfortable"}],[],{[id]:{status:"consistent"}});
-  expect(collected).toHaveLength(1);expect(collected[0].id).toBe(id);expect(collected[0].volume).toBe("200ml");if(formulas[id])expect(await fingerprint(collected[0].catalogFormula)).toBe(r.formulaHash);
-  else {
-   expect(collected[0].catalogFormula).toBeNull();
-   // Historical fixture only, restored immediately; exercise the original
-   // exact experience path with the archived formula, never in live selection.
-   formulas[id]=f;
-   let historicalUsed;
-   try{historicalUsed=getRecheckExperienceProducts([{id,reaction:"comfortable"}],[],{[id]:{status:"consistent"}});}
-   finally{delete formulas[id];}
-   expect(historicalUsed).toHaveLength(1);
-   expect(historicalUsed[0]).toMatchObject({id,volume:"200ml"});
-   expect(await fingerprint(historicalUsed[0].catalogFormula)).toBe(r.formulaHash);
-   expect(readOfficialFormula(null,getRoutineLookupProduct(id),now)).toBeNull();
-  }
+  expect(collected).toHaveLength(1);expect(collected[0].id).toBe(id);expect(collected[0].volume).toBe("200ml");
+  const liveFormula=collected[0].catalogFormula;
+  expect(active?await fingerprint(liveFormula):liveFormula).toBe(active?r.formulaHash:null);
+  // Historical fixture only, restored immediately; exercise the original
+  // exact experience path without changing the live eligibility state.
+  const previous=formulas[id];
+  formulas[id]=f;
+  let historicalUsed;
+  try{historicalUsed=getRecheckExperienceProducts([{id,reaction:"comfortable"}],[],{[id]:{status:"consistent"}});}
+  finally{if(previous)formulas[id]=previous;else delete formulas[id];}
+  expect(historicalUsed).toHaveLength(1);
+  expect(historicalUsed[0]).toMatchObject({id,volume:"200ml"});
+  expect(await fingerprint(historicalUsed[0].catalogFormula)).toBe(r.formulaHash);
+  expect(formulas[id]).toBe(previous);
+  const restored=readOfficialFormula(null,getRoutineLookupProduct(id),now);
+  expect(restored).toBe(active?previous:null);
   expect(getRecheckExperienceProducts([{id}],[],{[id]:{status:"never_used"}})).toEqual([]);
  }finally{clock.mockRestore();}
 });

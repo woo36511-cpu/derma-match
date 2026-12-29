@@ -107,12 +107,11 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  };
  const byBand=Object.fromEntries(await Promise.all(bands.map(async band=>[band,await selectTarget(registry.records,band)])));
  expect(replay.added.filter(p=>authorizedIds.has(p.lookupId))).toEqual(authorized.filter(r=>!held.has(r.lookupId)));
- for(const record of authorized){
-  if(held.has(record.lookupId)){
-   await assertHeld(record);
-   expect(bands.every(band=>!byBand[band].some(p=>p.id===record.lookupId))).toBe(true);
-   continue;
-  }
+ for(const record of authorized.filter(r=>held.has(r.lookupId))){
+  await assertHeld(record);
+  expect(bands.every(band=>!byBand[band].some(p=>p.id===record.lookupId))).toBe(true);
+ }
+ for(const record of authorized.filter(r=>!held.has(r.lookupId))){
   expect(record.formulaHash).toBe(await fingerprint(formulas[record.lookupId]));
   const allowed=record.skinTargetReview?.bands??(Object.values(reviewEvidence.dailyScopeBySlot).includes(record.scope)?bands:["dry"]);
   const actual=bands.filter(band=>byBand[band].some(p=>p.id===record.lookupId&&p.formulaHash===record.formulaHash));
@@ -146,18 +145,19 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   expect(recorded).toMatchObject({checkedAt:proof.checkedAt,formulaHash:proof.formulaHash});
   expect(await fingerprint(originalFormulas[id])).toBe(proof.formulaHash);
   expect(Date.parse(originalFormulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.checkedAt));
-  if(formulas[id])expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
   historicalFormulas[id]={...originalFormulas[id],checkedAt:proof.checkedAt};
+ }
+ for(const [id,proof] of Object.entries(recheckedDec22).filter(([id])=>formulas[id])){
+  expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
  }
  const historicalReplayDec22=await proposeBasicCareApprovals({...historicalArgs(historicalFormulas),registry:preDec22,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
  expect(historicalReplayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22);
  expect(replayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22.filter(r=>!held.has(r.lookupId)).map(record=>recheckedDec22[record.lookupId]?{...record,checkedAt:formulas[record.lookupId].checkedAt}:record));
- for(const record of dec22){
-  if(held.has(record.lookupId)){
-   await assertHeld(record);
-   expect(bands.every(band=>!byBand[band].some(p=>p.id===record.lookupId))).toBe(true);
-   continue;
-  }
+ for(const record of dec22.filter(r=>held.has(r.lookupId))){
+  await assertHeld(record);
+  expect(bands.every(band=>!byBand[band].some(p=>p.id===record.lookupId))).toBe(true);
+ }
+ for(const record of dec22.filter(r=>!held.has(r.lookupId))){
   expect(record.formulaHash).toBe(await fingerprint(formulas[record.lookupId]));
   const actual=bands.filter(band=>byBand[band].some(p=>p.id===record.lookupId&&p.formulaHash===record.formulaHash));
   expect(actual.sort()).toEqual([...bands].sort());
