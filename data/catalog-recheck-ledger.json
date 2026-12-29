@@ -4801,6 +4801,20 @@
       "pendingFormulaNew": 0,
       "pendingPhotos": 0,
       "gate": "Exact latest main full application regression required. Scheduled catalog workflow writes main and does not trigger Vercel because automatic Git deployment is disabled."
+    },
+    "staffUpstreamFilter": {
+      "pr": 1398,
+      "head": "87d453355b1826856dcab61a996aa3849b976298",
+      "artifact": 18134990756,
+      "before": 4389,
+      "after": 4388,
+      "soleRemovedSku": "lookup:wellage:1943",
+      "publicSkuPreserved": "lookup:wellage:1942",
+      "unchangedOtherRows": 4388,
+      "localTests": "81/81",
+      "rawCollectorAndCheckpoint": true,
+      "searchPublicationGuardMaintained": true,
+      "productionApplied": false
     }
   }
 }
