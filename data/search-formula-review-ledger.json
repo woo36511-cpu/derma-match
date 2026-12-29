@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T15:02:20Z",
+  "updatedAt": "2026-12-29T15:57:35Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -117366,6 +117366,267 @@
       },
       "productionPublished": false,
       "next": "Reuse the 86 failed initial run assertions when separating approved historical snapshots from live verification. Keep genuinely conflicting products out of new public formula and recommendations. #1403 checks running. #1400 and other proof PRs keep existing history, and await sequential latest main verification before merge."
+    },
+    "latestReplay20261230_0044": {
+      "checkedAt": "2026-12-29T15:57:35Z",
+      "main": "bbb2872f58e76a5d247cf1caf0d6f1f5267ba9e3",
+      "inputs": {
+        "run": 52554225757,
+        "formulaArtifact": 18158079127,
+        "discoveryArtifact": 18159421429,
+        "quantitativeArtifact": 18158458429
+      },
+      "fully": {
+        "id": "listed:b3361f590a4a3facf0caa3c7",
+        "formulaHash": "4dd052d3dc1b814fefe98c126cd577c36d78d331cf93dc88c4800d209ae34162",
+        "pr": 1403,
+        "head": "6b3de1506f45076f46619b07bd5634c647ba2a37",
+        "merge": "bbb2872f58e76a5d247cf1caf0d6f1f5267ba9e3",
+        "reviewCount": 48,
+        "ci": [
+          52543827950,
+          52543827984,
+          52543827979,
+          52543827921,
+          52543827969,
+          52543828051,
+          52543828023,
+          52543827943
+        ],
+        "replayArtifact": 18156587205,
+        "replayAfter": 534,
+        "priorOutputChanges": 0,
+        "productionVerified": false
+      },
+      "point": {
+        "id": "listed:0c236a4efe6a71f206af95ab",
+        "formulaHash": "58e8628a025d0b9dd65194292a6533fcee3c31cc34b87f50a5c0f89260587d50",
+        "pr": 1400,
+        "head": "b5e18c3ba867c212afc592e6413d618527a3427c",
+        "base": "bbb2872f58e76a5d247cf1caf0d6f1f5267ba9e3",
+        "replayBefore": 534,
+        "replayAfter": 535,
+        "priorOutputChanged": 0,
+        "priorOutputLost": 0,
+        "archiveChanged": 0,
+        "ci": [
+          {
+            "id": 52556559833,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52556559915,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52556559999,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52556559733,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52556559757,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52556559727,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52556559866,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52556559791,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "localBridgeTests": 30,
+        "localFullPublisherTest": "not executable in environment: missing parse5; remote CI required"
+      },
+      "bioderma": {
+        "pr": 1405,
+        "head": "5b2846a67a98b9eac98d118a9d17b28fa9d26731",
+        "checkedAt": "2026-12-29T15:52:29Z",
+        "rows": [
+          {
+            "id": "lookup:bioderma:1332",
+            "sourceUrl": "https://naosmall.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%84%BC%EC%8B%9C%EB%B9%84%EC%98%A4-%EB%94%94%ED%8E%9C%EC%8B%9C%EB%B8%8C-%EC%84%B8%EB%9F%BC-30ml/1332/",
+            "alternateUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000578874121&salestrNo=6005&siteNo=6004",
+            "formulaHash": "ba643a48f3fdd94e48d9ca0b9a7dcf9a903a1f5eeaf7033e0ae46ad8d91a43bd",
+            "count": 26
+          },
+          {
+            "id": "lookup:bioderma:1439",
+            "sourceUrl": "https://m.naosmall.kr/product/detail.html?product_no=1439",
+            "alternateUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000578874020&salestrNo=6005&siteNo=6004",
+            "formulaHash": "0f71c0b1e9fc43a1500a32d1fabebf4d0295bc5fa57895840d4ba78a05fa5a48",
+            "count": 33,
+            "olderVersion": "23-ingredient older retail disclosure; not used; exact official current 33 entries and SSG match; Glowpick identity-only renewal reference https://www.glowpick.com/products/193633/details"
+          }
+        ],
+        "replayBefore": 534,
+        "replayAfter": 536,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "originalArchiveVersionsLost": 0,
+        "localFocusedPass": true,
+        "ci": [
+          {
+            "id": 52557690595,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52557690653,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52557690656,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52557690754,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52557690658,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52557690651,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52557690622,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52557690683,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      "quantitative": {
+        "previous": 79,
+        "current": 81,
+        "delta": 72,
+        "exact": [
+          {
+            "lookupId": "listed:05b42660e50eea108a2b61c7",
+            "sourceUrl": "https://irecipe.com/product/detail.html?cate_no=150&display_group=1&product_no=160",
+            "checkedAt": "2026-12-29T15:45:53.293Z",
+            "formulaHash": "ebb76e80ed2dc026f3720c4b5b8504be0ee5bde8d246521e7b24850b68c616dd",
+            "status": "review_required",
+            "approvalEffect": "none",
+            "rankingEffect": "none",
+            "labels": [
+              "하이드록시프로필비스팔미타마이드엠이에이(5,000ppm)",
+              "세라마이드엔피(50ppm)"
+            ],
+            "amountHints": [
+              "하이드록시프로필비스팔미타마이드엠이에이(5,000ppm)",
+              "세라마이드엔피(50ppm)"
+            ],
+            "phHints": [],
+            "studyHints": [],
+            "disposition": "exact ordered label amounts already in saved formula; no duplicate entry or eligibility effect"
+          },
+          {
+            "lookupId": "listed:6360979ff31a485a3140337c",
+            "sourceUrl": "https://anua.kr/product/detail.html?cate_no=90&display_group=1&product_no=295",
+            "checkedAt": "2026-12-29T15:45:53.293Z",
+            "formulaHash": "0e8751ef0f3027461132855d264032491b3780b0b5b4ccf35a00cd2b048a9729",
+            "status": "review_required",
+            "approvalEffect": "none",
+            "rankingEffect": "none",
+            "labels": [
+              "복숭아수(77%)",
+              "나이아신아마이드(2%)"
+            ],
+            "amountHints": [
+              "복숭아수(77%)"
+            ],
+            "phHints": [],
+            "studyHints": [],
+            "disposition": "exact ordered label amounts already in saved formula; no duplicate entry or eligibility effect"
+          },
+          {
+            "lookupId": "lookup:fation:1021",
+            "sourceUrl": "https://www.fation.co.kr/product/try-%ED%8F%AC%EB%8F%84%EB%8B%B9-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-20ml/1021/",
+            "checkedAt": "2026-12-29T15:45:53.293Z",
+            "formulaHash": "4830e1e1bdeeb024c05962a4582bbf17568b6ad16400001eefdaa4aaa16660b0",
+            "status": "review_required",
+            "approvalEffect": "none",
+            "rankingEffect": "none",
+            "labels": [
+              "글루코오스(100 ppb)"
+            ],
+            "amountHints": [],
+            "phHints": [],
+            "studyHints": [],
+            "disposition": "exact ordered label amounts already in saved formula; no duplicate entry or eligibility effect"
+          },
+          {
+            "lookupId": "lookup:fation:1022",
+            "sourceUrl": "https://www.fation.co.kr/product/try%ED%8F%AC%EB%8F%84%EB%8B%B9-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%ED%81%AC%EB%A6%BC-5ml/1022/",
+            "checkedAt": "2026-12-29T15:45:53.293Z",
+            "formulaHash": "0ec9c274bb43354217fd55797eb8e05c0a229a60039a2735a8e2a018f1e284e9",
+            "status": "review_required",
+            "approvalEffect": "none",
+            "rankingEffect": "none",
+            "labels": [
+              "글루코오스(4,010 ppb)"
+            ],
+            "amountHints": [],
+            "phHints": [],
+            "studyHints": [],
+            "disposition": "exact ordered label amounts already in saved formula; no duplicate entry or eligibility effect"
+          },
+          {
+            "lookupId": "lookup:mediheal:1759",
+            "sourceUrl": "https://www.medihealshop.com/product/pdrn-%EC%88%98%EB%B6%84-%EC%84%A0%EC%84%B8%EB%9F%BC-%EB%A7%A4%EB%81%88-%ED%86%A4%EC%97%85-15g/1759/",
+            "checkedAt": "2026-12-29T15:45:53.293Z",
+            "formulaHash": "d25951d7bf66513ce5eb856ee8c6f09561233b9f2e38a224aeb852c6f0fd8f40",
+            "status": "review_required",
+            "approvalEffect": "none",
+            "rankingEffect": "none",
+            "labels": [
+              "소듐디엔에이(1 ppm)"
+            ],
+            "amountHints": [
+              "소듐디엔에이(1 ppm)"
+            ],
+            "phHints": [],
+            "studyHints": [],
+            "disposition": "exact ordered label amounts already in saved formula; no duplicate entry or eligibility effect"
+          }
+        ],
+        "unlinked": 67,
+        "notAccepted": 67
+      },
+      "zeroid325": "previous verified 17 and existing production evidence reused",
+      "anua117377": "unresolved source terms remain held; no invented normalization",
+      "anua295": "already resolved; existing label quantities reused, no second entry",
+      "publication": "No independent deployment requested; brand role to include #1403 in next eligible validated production slot. #1400 and #1405 latest heads require full CI and actual five-state guard. Search publication failure outside formula ownership; formula output remains independently reviewed.",
+      "productionPublished": false
     }
   }
 }
