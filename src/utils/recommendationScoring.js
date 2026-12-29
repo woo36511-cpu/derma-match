@@ -1,3 +1,4 @@
+import { getSurveyCautionFit } from "./surveyCautionFit";
 import formulaFit from "./dailyFormulaFit";
 import { getCleanserReviewedComparison } from './cleanserReviewedComparison';
 import { classifyCleanser } from './cleanserTaxonomy';
@@ -10,6 +11,7 @@ import { getProductCareProfile } from "./productCareProfile";
 import { hasExfoliatingActive } from "./productCatalog";
 import { getReviewedProductObservation, OBSERVATION_FIT_BONUS } from "./reviewedProductObservations";
 import { getCleanserTargetLevel, getRoutineFitSignals } from "./routineFitContext";
+import { getFormulaCombinationResearch, getMoisturizerAdjunctResearch, getCombinationRolePreference } from "./ingredientCombinationResearch";
 
 const minimumReviewReports = 20;
 
@@ -170,8 +172,10 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
   }[slot] ?? [0.12, 0.08, 0.07];
   const oilOnlyInTZone = fit?.zonedOil && !fit.heavy;
   const reactionFit = getReactionIngredientFit(product, userContext);
+  const cautionFit = evidence.formulaVerified && evidence.eligible ? getSurveyCautionFit(product, userContext) : null;
   const collectedExperienceFit = getApprovedExperienceFit(product,evidence,currentLevel,userContext);
   const parts = { careFit, concernSupport, ...(reactionFit && { reactionFit }),
+    ...(cautionFit?.fragrancePreference && { surveyCautionPreference: -1 }),
     ...(moistureDistance === null ? {} : {
       moistureFit: -moistureDistance * (fit ? (fit.washTight || fit.postMoistureTight || fit.heavy ? 0.9 : 1.6) : 2.5),
     }),
@@ -188,8 +192,11 @@ export function getRecommendationBreakdown(product, currentLevel, userContext = 
     beginnerFit: product.beginnerFriendly ? 1.5 : 0,
     ...(observation && { reviewedObservation: OBSERVATION_FIT_BONUS }), ...(personalFit && { personalFit }),
     ...(reportedUseFit && { reportedUseFit }), ...(collectedExperienceFit && { collectedExperienceFit }) };
+  const combinationResearch = evidence.eligible && evidence.formulaVerified === true ? [...getFormulaCombinationResearch(product), ...getMoisturizerAdjunctResearch(product, userContext)] : [];
   return { ruleVersion: RECOMMENDATION_RULE_VERSION, parts, total: Object.values(parts).reduce((sum, value) => sum + value, 0),
+    ...(combinationResearch.length && { combinationResearch }),
     moistureDistance, evidence, clinicalSuccessProbability: null,
+    ...(cautionFit?.matches.length && { cautionFit }),
     ...(slot === 'cleanser' && { cleanserClassification: classifyCleanser(product), cleanserFitRuleVersion: 'no-unverified-format-bonus-v1', cleanserReviewedComparison: getCleanserReviewedComparison(product,evidence,userContext) }),
     ...(observation && { reviewedObservation: { protocol: observation.protocol, reviewedOn: observation.reviewedOn } }) };
 }
@@ -234,6 +241,25 @@ export function compareDailyFormulaFitTies(ranked,scores,userContext={}){
   group.forEach((x,j)=>{result[x.i]=sorted[j].p;});
  }
  return result;
+}
+
+// Reorder within otherwise identical existing evidence/fit ties only.
+export function compareCombinationResearchTies(ranked,scores,userContext={},level) {
+  if(userContext.pricePreference==="important")return ranked;
+  const groups=new Map(),result=[...ranked];
+  ranked.forEach((p,i)=>{
+    const s=scores.get(p.id);
+    if(!s?.evidence?.eligible||s.evidence.formulaVerified!==true)return;
+    const key=JSON.stringify([p.category,s.total,s.moistureDistance,p.beginnerFriendly,p.sensitivitySafe,
+      getConcernMatchScore(p,userContext.mainConcern),p.texture,p.recommendationScope,s.parts]);
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push({p,i,preference:getCombinationRolePreference(p,userContext,level)});
+  });
+  for(const group of groups.values()){
+    const sorted=[...group].sort((a,b)=>b.preference-a.preference||a.i-b.i);
+    group.forEach((x,j)=>{result[x.i]=sorted[j].p;});
+  }
+  return result;
 }
 
 export function sortProductsForRecommendation(
@@ -283,7 +309,7 @@ export function sortProductsForRecommendation(
 
     return bBeginner - aBeginner || (a.id ?? 0) - (b.id ?? 0);
   });
-  return preferComparablePrice(compareDailyFormulaFitTies(compareInternalCompositionTies(ranked,scores,userContext),scores,{...userContext,level:currentLevel}), product => scores.get(product.id).total, userContext.pricePreference);
+  return preferComparablePrice(compareDailyFormulaFitTies(compareInternalCompositionTies(compareCombinationResearchTies(ranked,scores,userContext,currentLevel),scores,userContext),scores,{...userContext,level:currentLevel}), product => scores.get(product.id).total, userContext.pricePreference);
 }
 
 export function sortProductsForDisplay(productList, currentLevel) {
