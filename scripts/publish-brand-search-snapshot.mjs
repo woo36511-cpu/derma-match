@@ -1,3 +1,4 @@
+import { employeeOffer } from './search-audience.mjs';
 import bridge from "../src/utils/listedFormulaBridge.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
@@ -43,7 +44,7 @@ for (const entry of fresh.discontinued ?? []) {
 for (const id of discontinued.keys()) items.delete(id);
 
 for (const candidate of fresh.products) {
-  if (discontinued.has(candidate?.id)) continue;
+  if (discontinued.has(candidate?.id) || employeeOffer(candidate)) continue;
   const match = /^lookup:([a-z0-9]+):([a-z0-9-]{1,120})$/.exec(candidate?.id);
   const store = match && Object.hasOwn(catalogStores, match[1]) && catalogStores[match[1]];
   if (!store || (!store.sourceMarket && !(store.type === "tonymoly" ? /^\d{12,24}$/ : /^\d{1,12}$/).test(match[2])) || candidate.brand !== store.brand || typeof candidate.name !== "string" || !candidate.name.trim() ||
