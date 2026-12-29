@@ -4425,7 +4425,7 @@
   ],
   "latestSearchPublicationVerification": {
     "checkedAt": "2026-12-29T09:56:18.219Z",
-    "main": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
+    "main": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
     "previousPublication": {
       "run": 52427877617,
       "attempt": 2,
@@ -4723,7 +4723,7 @@
       "pr": 1397,
       "head": "e9080007549e03993edd00cc950035940342109b",
       "newCandidates": 6,
-      "mainAdded": 0,
+      "mainAdded": 6,
       "productionAdded": 0,
       "localTests": "20/20",
       "source": "https://parnell.kr/categories/1270770",
@@ -4731,7 +4731,9 @@
       "photoIdentityHandoffs": 6,
       "confirmedImageReferences": 0,
       "formulaIdentityHandoffs": 6,
-      "existingDisclosureLeads": 4
+      "existingDisclosureLeads": 4,
+      "mergeCommit": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+      "localCombinedTests": "21/21"
     },
     "latestRealSearchReplay": {
       "run": 52495132755,
@@ -4791,16 +4793,16 @@
     },
     "pendingProduction": {
       "baseProduction": "94f395be86b0a599e57f98dc791d3cde201f7828",
-      "plannedReviewedMain": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
+      "plannedReviewedMain": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
       "ciRun": 52495699579,
       "latestActualRequestKst": "2026-12-29T13:06:10.783+09:00",
       "productionRequestsToday": 3,
       "earliestKst": "2026-12-29T19:06:11+09:00",
       "pendingBasicApprovalRecords": 11,
-      "pendingSearchRawUniqueIds": 8,
+      "pendingSearchRawUniqueIds": 14,
       "pendingFormulaNew": 0,
       "pendingPhotos": 0,
-      "gate": "Exact latest main full application regression required. Scheduled catalog workflow writes main and does not trigger Vercel because automatic Git deployment is disabled.",
+      "gate": "Latest main full app regression and five status publication gate. Six-hour timing and actual request cap must be refreshed before Vercel.",
       "latestPrecheck": {
         "checkedAt": "2026-12-29T10:17:59.080Z",
         "testedMain": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
@@ -4818,8 +4820,8 @@
         "reason": "Exact latest main app regression remains active. The validated app and adaptive survey shards passed, remaining shard and build gates still await completion."
       },
       "exactMainRuntime": {
-        "canonicalSearch": 9435,
-        "rawRetail": 4990,
+        "canonicalSearch": 9441,
+        "rawRetail": 4996,
         "exactSearchAndRoutineSaveRoundTrip": 9,
         "officialPhotoMap": 998,
         "excludedStaff": "lookup:wellage:1943",
@@ -4831,7 +4833,7 @@
       "pr1397Runtime": {
         "canonicalSearch": 9441,
         "rawRetail": 4996,
-        "notOnMain": true
+        "notOnMain": false
       }
     },
     "staffUpstreamFilter": {
