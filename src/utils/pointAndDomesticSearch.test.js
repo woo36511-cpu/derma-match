@@ -1,3 +1,4 @@
+import { createHash } from "crypto";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
@@ -20,5 +21,20 @@ test("the domestic 490ml oil is searchable and keeps the 200ml listing distinct"
   });
   expect(searchRoutineProducts(product.name, 30, false, ["cleanser"]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  const now = Date.parse("2026-12-29T12:00:00Z");
+  const formula = readOfficialFormula(null, product, now);
+  expect(formula).toMatchObject({
+    name: product.name,
+    category: "cleanser",
+    volume: "490ml",
+    sourceUrl: "https://lottemartzetta.com/products/OS8801046418796/details",
+    evidenceUrl: "https://lottemartzetta.com/products/OS8801046418796/details",
+    checkedAt: "2026-12-29T11:50:26Z",
+    hydrationSignal: false,
+  });
+  expect(formula.ingredients).toHaveLength(24);
+  expect(createHash("sha256").update(JSON.stringify(formula.ingredients)).digest("hex"))
+    .toBe("234a64441449a8e59bc57b9b148342ad4b64ab88e0a3efcbd74068091830a0ef");
+  expect(readOfficialFormula(null, { ...product, volume: "200ml" }, now)).toBeNull();
+  expect(readOfficialFormula(null, getRoutineLookupProduct("listed:cdb3b918d3bf107ca5cc11a1"), now)).toBeNull();
 });
