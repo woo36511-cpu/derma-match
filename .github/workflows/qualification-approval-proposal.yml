@@ -9,6 +9,11 @@ on:
       - 'src/utils/practicalBasicCareReview.js'
       - 'src/utils/dailyBasicCareReview.js'
       - 'src/utils/dailyFormulaFit.js'
+      - 'src/utils/quantitativeFacts.js'
+      - 'src/utils/publicQuantities.js'
+      - 'src/utils/quantitativeRanking.js'
+      - 'src/utils/quantitativeEvidence.test.js'
+      - 'src/data/quantitativeObservationReview.json'
       - 'src/utils/publicProductComparison.js'
       - 'src/utils/publicProductComparison.test.js'
       - 'src/utils/basicCareSameFormulaRecheck.test.js'
@@ -25,6 +30,7 @@ on:
       - 'src/utils/basicCareReviewEvidence.js'
       - 'src/utils/basicCareSlotPolicy.test.js'
       - 'src/components/BasicCareApprovalOptions.jsx'
+      - 'src/components/BasicCareApprovalOptions.test.jsx'
       - 'src/utils/basicCareEvidenceFacts.test.js'
       - 'src/data/basicCareAlternateEvidence.json'
       - 'src/utils/basicCareSlotPolicy.js'
@@ -63,6 +69,11 @@ on:
       - 'src/utils/practicalBasicCareReview.js'
       - 'src/utils/dailyBasicCareReview.js'
       - 'src/utils/dailyFormulaFit.js'
+      - 'src/utils/quantitativeFacts.js'
+      - 'src/utils/publicQuantities.js'
+      - 'src/utils/quantitativeRanking.js'
+      - 'src/utils/quantitativeEvidence.test.js'
+      - 'src/data/quantitativeObservationReview.json'
       - 'src/utils/publicProductComparison.js'
       - 'src/utils/publicProductComparison.test.js'
       - 'src/utils/basicCareSameFormulaRecheck.test.js'
@@ -79,6 +90,7 @@ on:
       - 'src/utils/basicCareReviewEvidence.js'
       - 'src/utils/basicCareSlotPolicy.test.js'
       - 'src/components/BasicCareApprovalOptions.jsx'
+      - 'src/components/BasicCareApprovalOptions.test.jsx'
       - 'src/utils/basicCareEvidenceFacts.test.js'
       - 'src/data/basicCareAlternateEvidence.json'
       - 'src/utils/basicCareSlotPolicy.js'
@@ -164,6 +176,9 @@ jobs:
           path: ${{ runner.temp }}/unified-review-queue.json
           if-no-files-found: error
           retention-days: 7
+      - run: node --test scripts/qualification/collectQuantitativeEvidence.test.mjs
+      - name: Check public quantities and comparable measurements
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/quantitativeEvidence.test.js src/components/BasicCareApprovalOptions.test.jsx src/utils/publicProductComparison.test.js src/utils/fieldEvidenceTiers.test.js
       - name: Check daily minimum runtime regression
         run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/dailyBasicCareReview.test.js src/utils/dailyFormulaFit.test.js
       - name: Check legacy restoration and restricted basic-care runtime
