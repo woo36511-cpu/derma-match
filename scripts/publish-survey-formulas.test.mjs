@@ -226,3 +226,53 @@ test("retains a single previously verified direct source only on a non-contradic
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+test("keeps two exact CNP alternate official disclosures through parser absence without clearing newer or conflicting holds", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "cnp-reviewed-disclosures-"));
+  try {
+    const ids = ["listed:04e414bd4bd8cd3eb1e85eb2", "listed:c6a1ebe0d2d371d742e35bed"];
+    const read = async p => JSON.parse(await readFile(p, "utf8"));
+    const saved = await read("src/data/verifiedRoutineFormulas.json");
+    const proofs = await read("data/reviewed-retailer-formula-disclosures.json");
+    const history = await read("src/data/formulaRecheckArchive.json");
+    const catalog = "src/data/routineLookupExpansion.json";
+    const output = join(dir, "active.json"), report = join(dir, "report.json"), archive = join(dir, "archive.json");
+    const active = Object.fromEntries(ids.map(id => [id, saved[id]]));
+    const reviews = Object.fromEntries(ids.map(id => {
+      const f = active[id], proof = proofs[id];
+      assert.equal(proof.ingredientHash, formulaHash(f.ingredients));
+      assert.equal(proof.officialUrl, f.sourceUrl);
+      assert.equal(proof.evidenceUrl, f.evidenceUrl);
+      assert.equal(proof.checkedAt, f.checkedAt);
+      assert.equal(proof.volume, f.volume);
+      assert.notEqual(proof.officialUrl, proof.evidenceUrl);
+      return [id, { name: f.name, volume: f.volume, officialUrl: f.sourceUrl,
+        attemptedAt: "2026-12-29T07:01:14.515Z",
+        status: "full_formula_or_identity_unconfirmed", failureReason: "complete_ingredient_text_missing",
+        declarationState: "absent", formulaChanged: false, lastFormulaHash: proof.ingredientHash }];
+    }));
+    const publish = async (existing, selectedReviews, initialHistory) => {
+      await writeFile(output, JSON.stringify(existing));
+      await writeFile(archive, JSON.stringify(initialHistory));
+      await writeFile(report, JSON.stringify({ scope: "ingredient_signals_pending_product_fit_review", products: selectedReviews }));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+        {env: {...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive}});
+      const result=await read(output), kept=await read(archive);
+      for(const id of ids) for(const [hash, version] of Object.entries(history.products[id].versions))
+        assert.deepEqual(kept.products[id].versions[hash], version);
+      return Object.fromEntries(ids.filter(id => Object.hasOwn(result,id)).map(id=>[id,result[id]]));
+    };
+    assert.deepEqual(await publish(active, reviews, history), active);
+    const [first, second] = ids;
+    assert.deepEqual(await publish(active, {
+      ...reviews, [first]: {...reviews[first], declarationState:"conflicting"},
+      [second]: {...reviews[second], formulaChanged:true}
+    }, history), {});
+    const recent=structuredClone(history);
+    for(const id of ids) recent.products[id].latestRecheck.attemptedAt="2026-12-29T06:00:00Z";
+    assert.deepEqual(await publish(active, reviews, recent), {}, "a newer unresolved hold blocks prior proof");
+    assert.deepEqual(await publish({}, reviews, history), {}, "retention cannot restore archive-only formulas");
+  } finally {
+    await rm(dir, {recursive:true,force:true});
+  }
+});
