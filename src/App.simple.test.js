@@ -888,3 +888,22 @@ test("a recommended cream can be started once and carries its start date into re
     expect(screen.getByText(/사용 시작 ·/)).toBeVisible();
   });
 });
+
+test("public quantity comparison requires current symptom clearance and separate confirmation",()=>{
+ render(<App/>);baseSurvey();extraCare({concern:'none'});
+ expect(screen.queryByRole('region',{name:'추가 기본관리 추천'})).toBeNull();
+ click('현재 증상 확인 후 함량·pH·시험 근거 비교하기');
+ const answers={concern:'none',surface:'intact',barrier:'none',recentProduct:'none',habit:'observe'};
+ for(const q of getVisibleSymptomQuestions(answers)){
+  click(q.options.find(o=>o.value===answers[q.id]).label);
+  click(screen.queryByRole('button',{name:'다음'})?'다음':'내 피부 관리 보기');
+ }
+ click('피부 관리 설문·기록 이어가기');
+ const region=screen.getByRole('region',{name:'추가 기본관리 추천'});
+ expect(within(region).getByRole('checkbox')).not.toBeChecked();
+ expect(within(region).queryByRole('article')).toBeNull();
+});
+test("repeated sensitivity prevents the quantity comparison entry",()=>{
+ render(<App/>);baseSurvey({reactionPattern:'repeated'});extraCare({concern:'none'});
+ expect(screen.queryByText('현재 증상 확인 후 함량·pH·시험 근거 비교하기')).toBeNull();
+});

@@ -1,7 +1,7 @@
 import { getRecordedRoutineCards, getRoutineSlotReviews } from "./components/RoutinePlan";
 import { useBasicRoutineTrial } from "./hooks/useBasicRoutineTrial";
 import { ProcedureGuide } from "./components/ProcedureOptions";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { SupportCenter } from "./components/SupportCenter";
 import { SkinPhotoStartScreen } from "./screens/SkinPhotoStartScreen";
 import { useSkinCoach } from "./hooks/useSkinCoach";
@@ -140,6 +140,16 @@ export default function App() {
     routineReason,
     ingredients,
   } = useSkinCoach();
+  // Bind this optional comparison to the current result and a fresh symptom check.
+  const [comparisonRecord,setComparisonRecord]=useState(null);
+  useEffect(()=>{
+    if(!["simpleCare","symptomCheck","symptomResult"].includes(step))setComparisonRecord(null);
+  },[step]);
+  const comparisonFlow=simpleRecord && {
+    begin:()=>{setComparisonRecord(simpleRecord);symptomCheck.begin("simpleCare");},
+    assessment:comparisonRecord===simpleRecord && !symptomCheck.historical && symptomCheck.saved ? symptomCheck.assessment : null,
+    safety:routineSafety,
+  };
   const { beginSurvey, markSurveyStage, markFeature } = useUsageFunnel(
     step, currentSurveyQuestion ? surveyIndex : null, currentIssueQuestion ? issueIndex : null
   );
@@ -301,7 +311,7 @@ export default function App() {
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen comparisonFlow={comparisonFlow} routineReview={routineReview} key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen

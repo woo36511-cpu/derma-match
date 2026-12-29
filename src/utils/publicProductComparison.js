@@ -1,10 +1,11 @@
 // Optional, exact-formula public evidence for comparison; never changes approval.
+const {readQuantities}=require('./publicQuantities');
 const targets={dry:['dry','normal_dry'],balanced:['normal','normal_dry','normal_combination'],oily:['oily','combination_oily'],combination:['combination','normal_combination','combination_oily']};
 const usable=(graded,key)=>{
  const fact=graded?.descriptive?.[key];
  return !graded?.conflicts?.includes(key)&&fact?.accepted===true&&['A','B'].includes(fact.tier)&&['canonical_record','declared_formula_match'].includes(fact.link)?fact:null;
 };
-function readPublicComparison(graded,fit,slot){
+function readPublicComparison(graded,fit,slot,source){
  const texture=slot==='cleanser'?null:usable(graded,'texture');
  const target=usable(graded,'skinTarget');
  const wanted=targets[fit?.skinPattern];
@@ -13,10 +14,10 @@ function readPublicComparison(graded,fit,slot){
  const seen=new Set();
  for(const row of Object.values(graded?.fields??{}).flat()){
   if(!row?.accepted||graded?.conflicts?.includes(row.field))continue;
-  const key=JSON.stringify([row.field,row.sourceUrl,row.value]);
+  const key=JSON.stringify([row.field,row.sourceUrl,row.value,row.study,row.protocol]);
   if(seen.has(key))continue;
   if(row.tier==='S'&&row.use==='endpoint_specific_measurement'&&row.study){
-   studies.push({field:row.field,value:row.value,study:row.study,sourceUrl:row.sourceUrl,checkedAt:row.checkedAt});seen.add(key);
+   studies.push({field:row.field,value:row.value,study:row.study,...(row.protocol&&{protocol:row.protocol}),sourceUrl:row.sourceUrl,checkedAt:row.checkedAt});seen.add(key);
   }else if(row.tier==='D'&&row.use==='observation_only'){
    // No review text, identifiers, count-derived scores or inferred tolerability.
    observations.push({field:row.field,sourceUrl:row.sourceUrl,checkedAt:row.checkedAt});seen.add(key);
@@ -33,7 +34,8 @@ function readPublicComparison(graded,fit,slot){
   externalObservationFields:[...new Set(observations.map(x=>x.field))],
   measuredPersonalFit:false,
  };
- return {texture,skinTarget:target,targetMatch,studies,observations,confidence};
+ const quantitative=source?readQuantities({...source,graded,fit}):undefined;
+ return {texture,skinTarget:target,targetMatch,studies,observations,confidence,...(quantitative&&{quantitative})};
 }
 const rank={matches:0,unconfirmed:1,differs:2};
 function comparePublicTarget(a,b){
