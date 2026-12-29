@@ -109773,6 +109773,90 @@
         "publicationRepair": 1409,
         "mainMutation": "deferred while actual scheduled publication active"
       }
+    },
+    "latestBrandAudit20261230_0742": {
+      "checkedAt": "2026-12-29T22:42:41Z",
+      "main": "f42cff8084a66eca5d61c2bf7c58453a93747a7b",
+      "publication": {
+        "regular": 52610416759,
+        "status": "failure_no_publish",
+        "recovery": 52603601146,
+        "recoveryStatus": "failed_without_publishing",
+        "formulaReact": {
+          "failed": 86,
+          "passed": 3633,
+          "failedSuites": 44
+        },
+        "searchRepair": {
+          "pr": 1409,
+          "head": "f68738278458486c6db09f3300cee33096525207",
+          "mergeSha": "6bd5343d0dd46ad051d1c8d2d269d9901e879f9b",
+          "actualReplay": 52600871799,
+          "checkCount": 6,
+          "latestArtifact": 18187137210,
+          "graymelinPreserved": 2,
+          "aromaticaShadowDeferred": true,
+          "employee1943Excluded": true
+        },
+        "productionSha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "productionDeployment": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "ready": true,
+        "alias": "dearsince.vercel.app",
+        "productionRequestsToday": 0,
+        "productionRequestsThisAudit": 0
+      },
+      "discovery": {
+        "run": 52621581762,
+        "artifact": 18187137210,
+        "unique": 4388,
+        "addedSincePrevious": 0,
+        "changedSincePrevious": 0
+      },
+      "search": {
+        "paula": {
+          "pr": 1402,
+          "head": "b5303e64baa5d5fe222f25625653cb9c150539eb",
+          "mergeSha": "f42cff8084a66eca5d61c2bf7c58453a93747a7b",
+          "added": 1,
+          "existingRowsPreserved": 4998,
+          "photoAndFormulaIntakeExisting": true
+        },
+        "arencia": {
+          "pr": 1404,
+          "head": "42263b4d3a028046d3a2d3b3a40eac632314c891",
+          "existingRowsPreserved": 4999,
+          "proposedAdds": 3,
+          "ci": "running",
+          "intakesExisting": true
+        }
+      },
+      "newDiscovery": {
+        "id": "listed:b8f77560d2abd8a00fb349e8",
+        "brand": "폴라초이스",
+        "name": "폴라초이스 리지스트 항산화 토너-지복합성",
+        "volume": "118ml",
+        "category": "toner",
+        "sourceProductId": "1000564878653",
+        "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000564878653",
+        "officialUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/778.html",
+        "crossCheck": "https://www.musinsa.com/products/3172538",
+        "status": "exact_domestic_retail_listing_confirmed; search PR and intake pending",
+        "notes": "오늘 신세계몰 상세 모델 7780, 용량 118ml, 배송 및 장바구니/바로구매 표시. 책임판매업자 고시는 해당 없음으로 표기되어 처방 확인에 그대로 사용하지 않음. 공식몰 직접 본문은 로고만 보임. 미검수 전성분 공개 원문 링크는 검수 담당에 전달 예정."
+      },
+      "otherLeads": [
+        {
+          "name": "스킨 리커버리 토너 190ml",
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000602499830",
+          "status": "indexed_only_live_body_unreadable",
+          "crossCheck": "https://www.hwahae.co.kr/products/1839387"
+        },
+        {
+          "name": "캄 너리싱 밀키 진정 토너 118ml",
+          "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/923-9230.html",
+          "crossCheck": "https://www.glowpick.com/products/162833",
+          "status": "official_index_plus_reference_only_live_detail_unreadable"
+        }
+      ]
     }
   },
   "queueExclusions": {
