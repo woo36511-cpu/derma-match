@@ -111639,10 +111639,12 @@
       "searchPrHead": "4eb7551bcd592b078c5214a5db7b8dd3f02b50d1",
       "sourceUrl": "https://phytomerkorea.com/product/%EB%A1%9C%EC%A0%9C-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B9%84%ED%83%80%EB%AF%BC-%EB%A0%88%EB%94%94%EC%96%B8%EC%8A%A4-%ED%94%8C%EB%9F%BC%ED%95%91-%ED%81%AC%EB%A6%BC-50ml/498/category/170/display/1/",
       "observedAt": "2026-12-29T02:52:46Z",
-      "status": "search_pr_pending_merge",
+      "status": "merged_main_pending_production",
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": null,
-      "sourceObservation": "공식 국내 50ml 크림 본품 상세와 기존 성공 아티팩트의 동일 SKU 확인. 전체 전성분 및 추천 적격 미검수."
+      "sourceObservation": "공식 국내 50ml 크림 본품 상세와 기존 성공 아티팩트의 동일 SKU 확인. 전체 전성분 및 추천 적격 미검수.",
+      "searchMergeCommit": "bc7542985ead0ef237b956b3d5960f61b9eff27a",
+      "registrationCheckedAt": "2026-12-29T06:52:38Z"
     },
     "listed:573ed9e991e40eddaafea92b": {
       "id": "listed:573ed9e991e40eddaafea92b",
@@ -111656,10 +111658,12 @@
       "searchPrHead": "4eb7551bcd592b078c5214a5db7b8dd3f02b50d1",
       "sourceUrl": "https://phytomerkorea.com/product/%ED%8E%84%EC%8A%A4-%EB%93%9C-%EB%A9%94%EB%A5%B4-%EB%A1%B1%EC%A0%9C%EB%B9%84%ED%8B%B0-%ED%81%AC%EB%A6%BC-50ml/484/category/170/display/1/",
       "observedAt": "2026-12-29T02:52:46Z",
-      "status": "search_pr_pending_merge",
+      "status": "merged_main_pending_production",
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": null,
-      "sourceObservation": "공식 국내 50ml 크림 본품 상세와 기존 성공 아티팩트의 동일 SKU 확인. 전체 전성분 및 추천 적격 미검수."
+      "sourceObservation": "공식 국내 50ml 크림 본품 상세와 기존 성공 아티팩트의 동일 SKU 확인. 전체 전성분 및 추천 적격 미검수.",
+      "searchMergeCommit": "bc7542985ead0ef237b956b3d5960f61b9eff27a",
+      "registrationCheckedAt": "2026-12-29T06:52:38Z"
     }
   },
   "formulaRecoverySerialHandoff": {
@@ -114897,11 +114901,26 @@
             "passed": 52,
             "failed": 0
           },
-          "workflow": "Retarget to latest main only after #1355 merges, complete latest full CI and actual replay; SHA pin and 5-state guard; no separate deploy."
+          "workflow": "Retarget to latest main only after #1355 merges, complete latest full CI and actual replay; SHA pin and 5-state guard; no separate deploy.",
+          "headAfterRetarget": "3aa8969c2606ccf7fd8b7cf5dfe96ad55110e543",
+          "base": "main",
+          "baseSha": "77a160f8763f6b04f6e2459058f2748bef8187a4"
         }
       },
       "ci": "new #1355 head workflows pending; no duplicate rerun",
-      "nextAction": "Pending #1355 latest head 8 full workflows (six success, two active last check); #1390 fixes six current actual formula-stage failures locally, stacked on #1355 and must retarget to main after parent merge. Then serial #1382/#1385/#1388. No duplicate CI or publication."
+      "nextAction": "Continue #1390 main-target CI and actual formula publication regression; verify then merge remaining approved serial PRs. Brand owner coordinates production; #1355 is merged.",
+      "pr1355Merge": {
+        "merged": true,
+        "mergeSha": "77a160f8763f6b04f6e2459058f2748bef8187a4",
+        "verifiedHead": "f1df256f89d72038756f10aaa9fa8c7c9495a209",
+        "actualReplayRun": 52459236561,
+        "testSuitesPassed": 420,
+        "testsPassed": 3674,
+        "fullWorkflowsSuccessful": 8,
+        "publicationActiveStatesAllClear": true,
+        "production": "pending existing six-hour handoff",
+        "confirmedAt": "2026-12-29T06:52:38Z"
+      }
     }
   }
 }
