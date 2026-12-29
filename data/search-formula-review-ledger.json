@@ -112605,7 +112605,7 @@
         "formula": 18092951526,
         "discovery": 18092506590
       },
-      "focusedTests": "3/3",
+      "focusedTests": "3/3 on latest main search runtime and indexed data",
       "newDomesticReviews": 1,
       "verifiedArchivedDisclosureReused": 1,
       "priorActiveRecoveredThisPr": 0,
@@ -112695,7 +112695,20 @@
         "scope": "separate non-overlapping lists calculated from current committed active and archive fixture; excludes separate open #1355"
       },
       "publication": "staged_open_pr_ci_pending",
-      "productionVerified": 0
+      "productionVerified": 0,
+      "combinedWith1355ActualReplay": {
+        "sourceRun": 52395707737,
+        "before": 532,
+        "after": 534,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "searchChanged": 0,
+        "archiveVersionsPreserved": 319,
+        "remainingOriginalActive": 110,
+        "remainingArchiveOnly": 164,
+        "remainingTotal": 274,
+        "status": "both patches together in local replay, neither was counted as production"
+      }
     }
   }
 }
