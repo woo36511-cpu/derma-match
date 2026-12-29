@@ -79036,7 +79036,63 @@
             "status": "existing_hold_unchanged",
             "reason": "공식 50g 에틸엑실글리세린 표기 유지. 책임판매업자 정정 또는 현행 국내 포장 후면 미확보."
           }
-        ]
+        ],
+        "followup20261229": {
+          "checkedAt": "2026-12-29T10:16:39.625Z",
+          "currentMain": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
+          "existingSearchIdsRetained": true,
+          "positions": [
+            {
+              "id": "listed:55e8b3b279679f46efbb9d05",
+              "sku": "117",
+              "volume": "30ml",
+              "official": "https://anua.kr/product/detail.html?product_no=117",
+              "crossCheck": [
+                "https://www.glowpick.com/products/149716/details?tab=ingredients",
+                "https://www.hwahae.co.kr/goods/32742"
+              ],
+              "holds": [
+                {
+                  "position": 7,
+                  "observed": "1,2-산다이올"
+                },
+                {
+                  "position": 20,
+                  "observed": "당느립나무뿌리추출물"
+                }
+              ],
+              "reason": "글로우픽의 7번째 표기는 보완 단서. 국내 제조사 정정과 동일 로트 후면은 아직 확인되지 않아 두 표현을 보존."
+            },
+            {
+              "id": "listed:3174070f424efd63040c1b09",
+              "sku": "377",
+              "volume": "50g",
+              "official": "https://m.anua.kr/product/detail.html?product_no=377",
+              "crossCheck": [
+                "https://anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=377",
+                "https://www.yesstyle.com/en/anua-retinol-3-peptide-night-repair-cream-50g/info.html/pid.1136608727"
+              ],
+              "holds": [
+                {
+                  "position": 5,
+                  "observed": "1,2-산 다이올"
+                },
+                {
+                  "position": 21,
+                  "observed": "에틸엑실글리세린"
+                }
+              ],
+              "reason": "국내 공식 URL 2종의 원문 표기 일치. 해외 판매처 표준 명칭은 국내 동일 라벨의 정정 근거로 사용하지 않음."
+            }
+          ],
+          "zeroid": {
+            "id": "lookup:zeroid:325",
+            "existingVerified": 17,
+            "volume": "240ml",
+            "productionDisplayAlreadyRecorded": true,
+            "reused": true
+          }
+        }
       }
     },
     "latestAnuaPeachMilkPublication": {
@@ -90464,6 +90520,23 @@
       "productionRequested": false,
       "productionVerified": false,
       "handoff": "브랜드 담당에게 #1352~#1355의 CI·병합 상태와 530은 로컬뿐임; 새 ID 후보 및 공개 함량 정확 ID/해시로 추천 담당 인계. 별도 운영 배포 없음."
+    },
+    "latestSuccessfulOfficialInputs": {
+      "run": 52495132755,
+      "formulaArtifact": 18135255653,
+      "discoveryArtifact": 18134990756,
+      "quantitativeArtifact": 18134721195,
+      "priorFormulaRows": 9376,
+      "formulaRows": 9380,
+      "formulaSubstantiveChanges": 5,
+      "unresolvedParnellListed": 5,
+      "newFormulaVerified": 0,
+      "quantitativeBefore": 77,
+      "quantitativeAfter": 84,
+      "relativeDelta": 74,
+      "exactAlreadyLabelled": 11,
+      "stillUnlinked": 63,
+      "extraStructuredFieldsApproved": 0
     }
   },
   "pendingPublication": {
@@ -116394,6 +116467,23 @@
         "onActual532Focused": "52/52 previously verified",
         "notes": "check compatibility against current main and merge single repair through formula owner; no CI or scheduled rerun by brand task"
       }
+    },
+    "latestReplay20261229_1916": {
+      "checkedAt": "2026-12-29T10:16:39.625Z",
+      "main": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
+      "pr": 1390,
+      "head": "67df1b0f90cd56ab6f58baedfc73b78e087f329d",
+      "artifact": 18135255653,
+      "totalStaged": 532,
+      "activeBefore": 637,
+      "originalExactUnchanged": 527,
+      "newStaged": 5,
+      "remainingPreviouslyActive": 110,
+      "previousArchiveOnly": 165,
+      "archiveVersionsLostOrChanged": 0,
+      "focusedCompatibility": "52/52",
+      "productionChanged": false,
+      "next": "Check the scheduled publication five-status gate and current eligible formula PR before applying any upstream patch."
     }
   }
 }
