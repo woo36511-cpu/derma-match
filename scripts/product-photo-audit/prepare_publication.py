@@ -226,7 +226,36 @@ def shared_thumbnail_allowed(key,p,a,c,byid,photos,candidates,approvals,policy,k
     owners|={k for k,v in candidates.items() if v.get('image')==image or (digest and v.get('sha256')==digest)}
     return owners<={key,source_id}
 
-def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, known_assets=None):
+def removed(record):
+    return bool(record.get('takedownRequested') or 'takedown' in str(record.get('rightsStatus') or '').lower()
+                or str(record.get('status') or '').startswith('takedown'))
+
+
+def unsuitable_photo(record):
+    flags=('modelPresent','hasModel','advertisingTextPresent','hasAdvertisingText','addedAdvertising',
+           'containsModel','containsAdvertisingText','promotionalOverlay')
+    visual=record.get('visualReview') or {}
+    return (any(record.get(k) is True for k in flags) or
+            (visual.get('image')==record.get('image') and visual.get('status') in
+             ('added_advertising_overlay','model_present','advertising_text_present')))
+
+
+def clean_thumbnail(record):
+    """Affirmative visual evidence only. Printed packaging labels are allowed."""
+    fields=('photoSuitabilityVerified','advertisingTextFreeVerified','modelFreeVerified',
+            'noAddedAdvertisingVerified','noModelVerified')
+    if unsuitable_photo(record) or any(record.get(k) is False for k in fields):
+        return False
+    ad_free=record.get('advertisingTextFreeVerified') is True or record.get('noAddedAdvertisingVerified') is True
+    model_free=record.get('modelFreeVerified') is True or record.get('noModelVerified') is True
+    # Legacy reviews used the single-product + ad-free pair under the original
+    # packaging-only review protocol. Unreviewed single-product matches fail.
+    return (record.get('photoSuitabilityVerified') is True or
+            (ad_free and (model_free or record.get('singleProductVerified') is True)))
+
+
+def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, known_assets=None,
+            *, thumbnails=False, removed_assets=None):
     policy=policy or {}; bundled=bundled or {}
     if len({str(p['id']) for p in rows}) != len(rows):
         raise ValueError('duplicate effective product IDs')
@@ -249,14 +278,15 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, know
         if not a: bad.append('approval_evidence_missing')
         if not p or c.get('identity')!=checkpoint_identity(p) or (a and a.get('identity')!=checkpoint_identity(p)):
             bad.append('identity_changed')
-        if c.get('status')!='review_required' or not review_status_ok(a):
+        if (c.get('status')!='review_required' or not review_status_ok(a)
+            or (thumbnails and a.get('productIdentityMatched') is False)):
             bad.append('visual_identity_unverified')
         image=c.get('image'); digest=c.get('sha256')
         # Direct review means the reviewer actually opened the exact image URL,
         # identified this product and confirmed it renders. Not a search snippet.
         direct=(a.get('directImageReviewed') is True and a.get('image')==image
                 and isinstance(a.get('visualEvidence'),str) and bool(a['visualEvidence'].strip())
-                and bool(a.get('reviewedAt')) and a.get('variantVerified') is True
+                and (thumbnails or bool(a.get('reviewedAt'))) and a.get('variantVerified') is True
                 and identifiable(a))
         if (a and a.get('image')!=image) or (a.get('sha256') and digest and a['sha256']!=digest) or (not direct and (a.get('sha256')!=digest or not re.fullmatch(r'[a-f0-9]{64}',str(digest or '')))):
             bad.append('binary_identity_unverified')
@@ -270,24 +300,33 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, know
                 bad.append('duplicate_image')
         disposition=source_rights_disposition(p,a,c,policy,known_assets)
         source_review[key]=disposition
-        if disposition in SOURCE_BLOCKS:
+        if thumbnails:
+            # Preserve actual source findings in the report. Publication and
+            # removal decisions are distinct from the collection access policy.
+            retailer=(policy.get('__retailer_products__') or {}).get(key,{})
+            if (disposition=='takedown' or removed(a) or removed(c)
+                or (removed(retailer) and image in retailer.get('image_urls',[]))
+                or (asset_keys(a)|asset_keys(c)) & (removed_assets or set())):
+                bad.append('takedown')
+            if not clean_thumbnail(a) or unsuitable_photo(c):
+                bad.append('clean_photo_unverified')
+        elif disposition in SOURCE_BLOCKS:
             bad.append('source_reuse_restricted')
         # Reuse the exact bytes already decoded and hashed by the collector.
         if not direct and a.get('binaryHashVerified') is not True and not (c.get('decodedFormat') in ('JPEG','PNG','WEBP') and re.fullmatch(r'[a-f0-9]{64}',str(digest or ''))):
             bad.append('binaryHashVerified_missing')
         if a.get('variantVerified') is not True: bad.append('variantVerified_missing')
         if not identifiable(a): bad.append('singleProductVerified_missing')
-        # Background, marketing copy and composition are quality/preferences,
-        # not publication gates where the intended actual product is clear.
-        # Unknown reuse status is recorded separately, not a technical eligibility gate.
-        # Explicit restrictions and takedowns above remain blocking; never infer a license.
         # Browser receipts are tied to the actual current candidate and collected digest.
         receipt=c.get('browserVerification') or {}
         receipt_ok=(receipt.get('status')=='verified' and receipt.get('image')==image and receipt.get('sha256')==digest and bool(receipt.get('checkedAt')) and isinstance(receipt.get('width'),int) and receipt['width']>0 and isinstance(receipt.get('height'),int) and receipt['height']>0)
         legacy_ok=((a.get('productionBrowserVerified') is True or a.get('previewBrowserVerified') is True) and isinstance(a.get('browserEvidence'),str) and bool(a['browserEvidence'].strip()))
-        if not (direct or receipt_ok or legacy_ok):
+        decoded=(thumbnails and re.fullmatch(r'[a-f0-9]{64}',str(digest or '')) and
+                 (c.get('decodedFormat') in ('JPEG','PNG','WEBP') or c.get('binaryHashVerified') is True
+                  or (a.get('binaryHashVerified') is True and a.get('sha256')==digest)))
+        if not (direct or receipt_ok or legacy_ok or decoded):
             bad.append('browser_unverified')
-        for field in ('visualEvidence','reviewedAt'):
+        for field in (('visualEvidence',) if thumbnails else ('visualEvidence','reviewedAt')):
             if not isinstance(a.get(field),str) or not a[field].strip(): bad.append(field+'_missing')
         # Capacity is not a photo eligibility criterion. The exact catalog
         # identity remains bound to the review; no product records are changed.
@@ -299,6 +338,8 @@ def prepare(rows, photos, candidates, approvals, policy=None, bundled=None, know
             'sameProduct': {'identity_changed','visual_identity_unverified','variantVerified_missing','approval_evidence_missing','binary_identity_unverified','duplicate_image'},
             'identifiable': {'visual_identity_unverified','singleProductVerified_missing','visualEvidence_missing','reviewedAt_missing','approval_evidence_missing','binary_identity_unverified','invalid_image','binaryHashVerified_missing','browser_unverified'},
         }
+        if thumbnails:
+            groups['cleanPhoto']={'clean_photo_unverified'}
         checks={name:not bool(set(bad)&group) for name,group in groups.items()}
         two_checks[key]={'checks':checks,'technicalPass':all(checks.values()),'sourceDisposition':disposition,
                           'otherBlocks':[reason for reason in bad if not any(reason in group for group in groups.values())]}
