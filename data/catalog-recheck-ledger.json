@@ -310,6 +310,71 @@
           "status": "공식 목록에서 발견, 상세 및 처방 후속 확인"
         }
       ]
+    },
+    {
+      "brand": "토코보",
+      "url": "https://tocobo.co.kr/category/skincare/50/",
+      "catalogUrls": [
+        "https://tocobo.co.kr/category/cleansing/47/",
+        "https://tocobo.co.kr/category/skincare/50/",
+        "https://tocobo.co.kr/category/sun/42/"
+      ],
+      "checkedAt": "2026-12-29",
+      "result": "priority_catalog_identity_checked",
+      "reason": "최신 성공 수집 52455846761의 토코보 25개와 공식 세안 5개 및 스킨케어 13개 목록 대조. 우선 4개 제품군의 국내 단품 11개가 기존 검색 ID에 연결됨. 파우더 워시 공식 SKU 85는 기존 listed ID를 보존한다. 나머지 목록의 세트·미니 증정/구성은 고유 단품으로 합산하지 않는다. 기존 수집기 24/43/61/64의 미지원 경로는 현재 공식 메뉴와 불일치하므로 세안 47·스킨케어 50·선케어 42 경로를 다음 파서 검증 후보로 남김.",
+      "coverage": {
+        "sourceRun": 52455846761,
+        "artifactId": 18116104358,
+        "officialPriorityLists": [
+          {
+            "kind": "cleanser",
+            "productsDisplayed": 5
+          },
+          {
+            "kind": "skincare",
+            "productsDisplayed": 13
+          }
+        ],
+        "existingSingleIds": [
+          "lookup:tocobo:28",
+          "lookup:tocobo:67",
+          "listed:98d83bcf0b767ec7de39a2ab",
+          "lookup:tocobo:84",
+          "lookup:tocobo:83",
+          "lookup:tocobo:81",
+          "lookup:tocobo:51",
+          "lookup:tocobo:36",
+          "lookup:tocobo:18",
+          "lookup:tocobo:17",
+          "lookup:tocobo:16"
+        ],
+        "netNew": 0,
+        "next": "선케어 공식 42 및 지원되지 않는 목록의 카드 파서 확인"
+      },
+      "platformChecks": {
+        "oliveyoung": {
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A006331",
+          "confirmedNew": 0,
+          "note": "브랜드 공개 목록 확인"
+        },
+        "hwahae": {
+          "url": "https://www.hwahae.co.kr/search?query=%ED%86%A0%EC%BD%94%EB%B3%B4",
+          "confirmedNew": 0,
+          "note": "해당 공개 검색에서 확인 가능한 동일 상품 결과 없음"
+        },
+        "glowpick": {
+          "url": "https://www.glowpick.com/brands/12332",
+          "confirmedNew": 0,
+          "note": "제품 식별 참고. 확인된 코코넛 폼·시카 세럼·시카 젤 크림·레몬 토너는 기존 ID 중복"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://tocobo.co.kr/product/detail.html?cate_no=47&display_group=1&product_no=85",
+          "checkedAt": "2026-12-29",
+          "status": "국내 공식 SKU 85 50g, 기존 검색 카드와 일치"
+        }
+      ]
     }
   ],
   "nextTargets": [
@@ -4294,6 +4359,109 @@
         }
       ],
       "reason": "국내 공식 200mL 단품 상품 페이지에 연결된 상세 이미지에서 제품명·얼굴에 사용하고 씻어내는 오일투폼 제형·용량·그린코스 제조·더로터스 책임판매 및 전성분 50개를 확인했다. 상세 이미지는 기능성 여부를 명시하지 않는다. 제품 적합도 및 추천 판단은 별도 검수다."
+    },
+    {
+      "id": "lookup:anua:622",
+      "name": "아누아 어성초 70 데일리 로션",
+      "checkedAt": "2026-12-29",
+      "result": "hold",
+      "version": {
+        "sku": "622",
+        "volume": "200ml",
+        "label": "어성초 70 구형 후보. 현행 공식 카탈로그 SKU 497 어성초 77의 리뉴얼 표기와 합산 금지."
+      },
+      "sources": [
+        {
+          "url": "https://anua.kr/product/detail.html?product_no=622",
+          "checkedAt": "2026-12-29",
+          "status": "수집 아티팩트 18116104358의 카드 문구에 이미지 설명이 섞임. 공식 상세 현행 상태 확인 안 됨"
+        },
+        {
+          "url": "https://m.anua.kr/product/detail.html?cate_no=84&display_group=1&product_no=497",
+          "checkedAt": "2026-12-29",
+          "status": "어성초 77 리뉴얼 200ml 공식 별도 SKU. 기존 등록"
+        },
+        {
+          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248426",
+          "checkedAt": "2026-12-29",
+          "status": "현행 SKU 497 확인. 622와 구분"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/products/2013944",
+          "checkedAt": "2026-12-29",
+          "status": "70 로션 구형 제품 식별 참고"
+        },
+        {
+          "url": "https://www.glowpick.com/products/160686",
+          "checkedAt": "2026-12-29",
+          "status": "70 로션 구형 제품 식별 참고"
+        },
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000534418904",
+          "checkedAt": "2026-12-29",
+          "status": "70 로션 단품 색인 확인, 공개 상세 현재 판매/단종 상태 미확인"
+        }
+      ],
+      "nextAction": "국내 현재 판매/일시품절과 상품명 원문을 확인한 뒤 622만 검색 등록 판단. 497과 병합하지 않음."
     }
-  ]
+  ],
+  "latestSearchPublicationVerification": {
+    "checkedAt": "2026-12-29T06:54:06Z",
+    "main": "77a160f8763f6b04f6e2459058f2748bef8187a4",
+    "publication": {
+      "run": 52427877617,
+      "attempt": 2,
+      "searchAdded": 156,
+      "formula": "separately held after six failures",
+      "repairPr": 1390,
+      "newScheduledAttemptObserved": false
+    },
+    "production": {
+      "sha": "94f395be86b0a599e57f98dc791d3cde201f7828",
+      "deploymentId": "dpl_9uhV1aa4ZkUApAtZqCegGVh3NzCX",
+      "lastRequestedAt": "2026-12-29T13:06:10.783+09:00",
+      "earliestSixHourRequest": "2026-12-29T19:06:11+09:00",
+      "actualRequestsTodayKst": 3,
+      "ready": true,
+      "alias": "dearsince.vercel.app",
+      "actualSearchCount": 9429,
+      "tocoboPowderWashShown": true,
+      "phytomer484Shown": false,
+      "savedRecordInteraction": false
+    },
+    "preservedEmployeeExclusion": {
+      "id": "lookup:wellage:1943",
+      "rawArtifactIncluded": true,
+      "actualLocalPublisherExcluded": true
+    },
+    "pendingSearchPrs": [
+      {
+        "pr": 1360,
+        "head": "63665e69d66e1f423f18518365e8fe2b0cae902c",
+        "locallyPassed": 2
+      },
+      {
+        "pr": 1366,
+        "head": "d71c148d66a9a192c867b0aace58ee168de16ee1",
+        "locallyPassed": 72,
+        "verifiedSku": "lookup:vt:1632",
+        "category": "sunscreen",
+        "otherSkuNote": "VT 1312 is separate; publisher replay left its category unchanged. Official listing 1312 needs separate category/size review."
+      }
+    ],
+    "handoff": {
+      "pr": 1386,
+      "items": 2,
+      "photoLedgerCommit": "1d1e8a9065832ba42c0ce996d4f59de7f2def51a",
+      "formulaLedgerCommit": "5b8937add47002c381954d4d7d8904f1249f29c2"
+    },
+    "qualification1372": {
+      "productionIncludes": true,
+      "workflowRun": 52466657386,
+      "handoffArtifact": 18121906778,
+      "eligible": 0,
+      "held": 15,
+      "noRecoveryReexecution": true
+    }
+  }
 }
