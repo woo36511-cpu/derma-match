@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:44:55Z",
+  "updatedAt": "2026-12-29T14:42:50Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -90559,6 +90559,26 @@
       "extraStructuredFieldsApproved": 0,
       "removedWellageStaff": 1,
       "newFormulaVerifiedFromCollectorDelta": 0
+    },
+    "latestActualPublicationFailure20261229_2220": {
+      "run": 52533993208,
+      "status": "failed_formula_full_regression",
+      "head": "bd157c8e453bfdd7c34d1632a6b138bb1283e33c",
+      "inputRun": 52522078183,
+      "formulaArtifact": 18145029447,
+      "discoveryArtifact": 18146295966,
+      "activeBefore": 637,
+      "staged": 532,
+      "formulaPreflightPassed": 52,
+      "testsFailed": 86,
+      "testsPassed": 3633,
+      "suitesFailed": 44,
+      "validatedSearchDelta": 0,
+      "photoDelta": 0,
+      "productionSha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+      "publicationCommit": null,
+      "reusedExistingRun": true,
+      "next": "Separate deterministic historical disclosure checks from live fixture, keep live approval absence and historic records testable. Check remaining original exact disclosure candidates individually."
     }
   },
   "pendingPublication": {
@@ -112202,11 +112222,116 @@
       "additionalDisclosureUrl": "https://www.kurly.com/goods/1002098582",
       "officialIdentityUrl": "https://full-y.co.kr/product/detail.html?cate_no=69&display_group=1&product_no=231",
       "observedAt": "2026-12-29T12:50:48Z",
-      "status": "search_merged_ready_for_formula_review",
+      "status": "formula_verified_pr_pending_ci",
       "officialProductInfoAvailable": true,
       "sourceObservation": "컬리 국내 단품 90ml 법정 전체 전성분 표시, 코스모코스 제조 및 어댑트 책임판매, 대한민국 제조. 공식 기본 SKU 231과 90ml 일치. 이벤트 SKU 356은 별도 제품으로 등록하지 않음. 원문 순서 및 표기 함량은 전성분 담당 검수.",
       "previousSearchPrHead": "a3686c7e2ad082e441e23efd5cf3ada9e2e37188",
-      "searchMergeSha": "bd157c8e453bfdd7c34d1632a6b138bb1283e33c"
+      "searchMergeSha": "bd157c8e453bfdd7c34d1632a6b138bb1283e33c",
+      "formulaPr": 1403,
+      "formulaPrHead": "6b3de1506f45076f46619b07bd5634c647ba2a37",
+      "ingredientHash": "79215ffb23e040edcb0c54ad5ccc8fe6c36bfdb799dbbc09ca6a853242347e7c",
+      "formulaHash": "4dd052d3dc1b814fefe98c126cd577c36d78d331cf93dc88c4800d209ae34162",
+      "verifiedFormula": {
+        "name": "풀리 율무 나이아신 푸딩 크림",
+        "category": "moisturizer",
+        "volume": "90ml",
+        "sourceUrl": "https://www.kurly.com/goods/1002098582",
+        "checkedAt": "2026-12-29T14:40:44Z",
+        "ingredients": [
+          "율무씨수(73%)",
+          "카프릴릭/카프릭트라이글리세라이드",
+          "나이아신아마이드(5%)",
+          "글리세린",
+          "펜틸렌글라이콜",
+          "부틸렌글라이콜",
+          "1,2-헥산다이올",
+          "피이지-240/에이치디아이코폴리머비스-데실테트라데세스-20에터",
+          "정제수",
+          "글라이콜스테아레이트에스이",
+          "하이드록시아세토페논",
+          "세테아릴알코올",
+          "스테아릭애씨드",
+          "하이드로제네이티드레시틴",
+          "알지닌",
+          "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+          "토코페릴아세테이트",
+          "폴리쿼터늄-51",
+          "아데노신",
+          "맥아추출물",
+          "잔탄검",
+          "다이소듐이디티에이",
+          "사과추출물",
+          "포타슘라우레이트",
+          "엑토인",
+          "니코틴아마이드모노뉴클레오타이드",
+          "비에이치티",
+          "글루코오스",
+          "브로멜라인",
+          "글라이신",
+          "세린",
+          "글루타믹애씨드",
+          "아스파틱애씨드",
+          "류신",
+          "알라닌",
+          "라이신",
+          "타이로신",
+          "페닐알라닌",
+          "프롤린",
+          "트레오닌",
+          "발린",
+          "아이소류신",
+          "히스티딘",
+          "아스파라진",
+          "시스테인",
+          "글루타민",
+          "트립토판",
+          "메티오닌"
+        ],
+        "hydrationSignal": false,
+        "evidenceUrl": "https://www.kurly.com/goods/1002098582"
+      },
+      "reviewedSource": {
+        "name": "풀리 율무 나이아신 푸딩 크림",
+        "brand": "풀리",
+        "category": "moisturizer",
+        "volume": "90ml",
+        "listingUrl": "https://www.kurly.com/goods/1002098582",
+        "officialUrl": "https://www.kurly.com/goods/1002098582",
+        "sourceProductId": "1002098582",
+        "sourceMarket": "KR",
+        "identityReference": "컬리 국내 단품 1002098582, 90mL, 대한민국, 코스모코스 제조/어댑트 책임판매 고시. 풀리 공식 231 동일 제품과 용량. 이벤트 SKU 356을 별도 처방으로 간주하지 않음."
+      },
+      "retailerDisclosureProof": {
+        "officialUrl": "https://www.kurly.com/goods/1002098582",
+        "volume": "90ml",
+        "evidenceUrl": "https://www.kurly.com/goods/1002098582",
+        "checkedAt": "2026-12-29T14:40:44Z",
+        "ingredientHash": "79215ffb23e040edcb0c54ad5ccc8fe6c36bfdb799dbbc09ca6a853242347e7c"
+      },
+      "verificationLevel": "exact_domestic_retailer_statutory_disclosure",
+      "localReplay": {
+        "officialRun": 52537550479,
+        "baseline": 533,
+        "withNew": 534,
+        "existingOutputChanged": 0,
+        "originalArchiveChanged": 0
+      },
+      "quantitativeLabelsInOriginal": [
+        {
+          "name": "율무씨수",
+          "value": 73,
+          "unit": "%",
+          "basis": "declared_raw_material"
+        },
+        {
+          "name": "나이아신아마이드",
+          "value": 5,
+          "unit": "%",
+          "basis": "declared_individual_ingredient"
+        }
+      ],
+      "recommendationApprovalModified": false,
+      "productionPublished": false
     },
     "listed:a6866237982765e0be93fbe6": {
       "id": "listed:a6866237982765e0be93fbe6",
@@ -117000,6 +117125,193 @@
       "anua117377": "current official terms remain unresolved; preserved holds",
       "productionChanged": false,
       "next": "Complete exact-head CI and latest main compatibility; serially merge #1392/#1400 and remaining proof PRs when all five publication states inactive; brand coordinator owns operational slot. Do not use local replay quantities as production counts."
+    },
+    "latestReplay20261229_2341": {
+      "checkedAt": "2026-12-29T14:42:50Z",
+      "main": "ab5dc3ddf124bc0616b6d5421dddd5b90fb23d77",
+      "inputs": {
+        "run": 52537550479,
+        "formula": 18152116801,
+        "discovery": 18150973912,
+        "quantitative": 18152666997,
+        "reviewRows": 9387
+      },
+      "currentReplay": {
+        "mainActiveBeforeCandidates": 637,
+        "stagedBaseline": 532,
+        "exactMainRetained": 527,
+        "collectorNewCandidates": 5,
+        "priorMainHeld": 110,
+        "priorArchiveOnly": 165,
+        "holdReasons": {
+          "identity_fields_missing_or_unparseable": 46,
+          "identity_fields_mismatch": 31,
+          "identity_fields_conflicting": 29,
+          "formula_hash_changed": 3,
+          "ingredient_text_rejected_by_parser": 1
+        }
+      },
+      "bioderma": {
+        "id": "lookup:bioderma:1437",
+        "pr": 1392,
+        "head": "aef54f56dda24a53f3ceee9f08e50739442cf0d0",
+        "merge": "ab5dc3ddf124bc0616b6d5421dddd5b90fb23d77",
+        "replayAfter": 533,
+        "priorOutputLost": 0,
+        "priorOutputChanged": 0,
+        "originalArchiveVersionsChanged": 0,
+        "ci": [
+          52533175309,
+          52533175512,
+          52533175260,
+          52533175236,
+          52533175252,
+          52533175551,
+          52533175412,
+          52533175550
+        ]
+      },
+      "newFormula": {
+        "id": "listed:b3361f590a4a3facf0caa3c7",
+        "pr": 1403,
+        "head": "6b3de1506f45076f46619b07bd5634c647ba2a37",
+        "replayAfter": 534
+      },
+      "quantitative": {
+        "previous": 108,
+        "current": 79,
+        "delta": 70,
+        "exact": [
+          {
+            "id": "listed:77ea9bfb9f41f9efec8b17a0",
+            "formulaHash": "b12283d9b29c3e36c405f0fc2cfbd8c8e3b2cd61b5efb8e56649ecfbd3b976d7",
+            "sourceUrl": "https://www.yuripibu.com/product/detail.html?product_no=67",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [],
+            "phHints": [
+              "약산성"
+            ],
+            "studyHints": []
+          },
+          {
+            "id": "listed:f2fc8c97cd861259235d4aeb",
+            "formulaHash": "b01a7f118e34338b9c068fbf9902213ff47b21af1d89e0494386d3493addeb55",
+            "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=88&display_group=1&product_no=134",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "유자추출물(300ppm)",
+              "홍차추출물(10ppm)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:etude:31527",
+            "formulaHash": "02ff9b1cb4f9d67ef27877b125aeb1a3d94e517679205946301bcbd996d2b5bc",
+            "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%eb%b2%a0%ec%9d%b4%ed%82%b9-%ed%8c%8c%ec%9a%b0%eb%8d%94-b-b-%eb%94%a5-%ed%81%b4%eb%a0%8c%ec%a7%95-%ed%8f%bc-160ml/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "소듐바이카보네이트(0.1%)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:etude:31573",
+            "formulaHash": "57076d651373e025a01e004b8950d093050c70009fbff582b82a721ff484eed5",
+            "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ec%97%90%ec%84%bc%ec%8a%a4-80ml/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "하이드롤라이즈드콜라겐(513,900ppm)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:etude:31584",
+            "formulaHash": "968e9a55f6f0c242262e2842b47bfc41e49c2852624ccc018ac323b4fa7f6824",
+            "sourceUrl": "https://www.etude.com/shop/category/skin-care/skin-care-all/%ec%88%98%eb%b6%84%ea%b0%80%eb%93%9d-%ec%bd%9c%eb%9d%bc%ea%b2%90-%ed%81%ac%eb%a6%bc-75ml/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "하이드롤라이즈드콜라겐(653,800ppm)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:etude:31625",
+            "formulaHash": "ec23e3281e12a122e528f5af8c7385046b9244f6826119c0fdb133200e38591f",
+            "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-%ed%81%b4%eb%a0%8c%ec%a7%95-%ec%9b%8c%ed%84%b0-320ml/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [],
+            "phHints": [
+              "약산성"
+            ],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:etude:42424",
+            "formulaHash": "3e1589509691f28ea4266c71a54dcdbdca3d0f05b1a0a7d39dd2c8bc31ddcc5c",
+            "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%88%98%eb%b6%84-%eb%b2%a0%eb%a6%ac%ec%96%b4-%ed%81%ac%eb%a6%bc-75ml-2/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [],
+            "phHints": [
+              "약산성",
+              "약산성 6.5",
+              "약산성 5.5"
+            ],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:mediheal:1726",
+            "formulaHash": "1c335febfd90e14c916335da81040a0e19b29f8984b5a8d26b9fab44d5b733ad",
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%8D%94%EB%A7%88-%ED%81%AC%EB%A6%BC-50ml/1726/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "소듐디엔에이(1 ppm)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:mediheal:1756",
+            "formulaHash": "4a81f3717b935775e43d3a0bdd06707a82346cc254df518c7b5ca4c087c2e92d",
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%8D%94%EB%A7%88-%ED%81%AC%EB%A6%BC-15ml/1756/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "소듐디엔에이(1 ppm)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          },
+          {
+            "id": "lookup:mediheal:957",
+            "formulaHash": "fe0d7506741e0f774689283dcbafc54279c9065b5903b2c9a698b04d3ce806a4",
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-%EC%84%B8%EB%9F%BC-40ml/957/",
+            "checkedAt": "2026-12-29T14:15:43.528Z",
+            "labels": [
+              "티트리잎수(19,400 ppm)",
+              "소듐하이알루로네이트(2,800 ppm)",
+              "티트리잎오일(300 ppm)",
+              "티트리추출물(100 ppm)",
+              "티트리잎추출물(100 ppm)"
+            ],
+            "phHints": [],
+            "studyHints": []
+          }
+        ],
+        "unlinked": 60,
+        "labelsAlreadyInFormula": 7,
+        "phHintsReviewed": 3,
+        "newNumericPhApproved": 0,
+        "heldPh": {
+          "id": "lookup:etude:42424",
+          "reason": "Neither 6.5 nor 5.5 occurs in the opened product disclosure. Search excerpts match other products in the same range. No identified measurement conditions.",
+          "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%EC%88%9C%EC%A0%95-%EC%88%98%EB%B6%84-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-75ml-2/"
+        }
+      },
+      "productionPublished": false,
+      "next": "Reuse the 86 failed initial run assertions when separating approved historical snapshots from live verification. Keep genuinely conflicting products out of new public formula and recommendations. #1403 checks running. #1400 and other proof PRs keep existing history, and await sequential latest main verification before merge."
     }
   }
 }
