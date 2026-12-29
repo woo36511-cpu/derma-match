@@ -52,6 +52,66 @@ const listings = [
     "listingUrl": "https://parnell.kr/products/133793019",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:0e2cde01c00204d38ae37632",
+    "name": "파넬 스쿠알란 15.13 미네랄 워터 모이스처 크림",
+    "brand": "파넬",
+    "brandAlias": "Parnell",
+    "category": "moisturizer",
+    "volume": "50ml",
+    "sourceProductId": "124157796",
+    "listingUrl": "https://parnell.kr/products/124157796",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:e73b9f51c2fae95ff1a23cd5",
+    "name": "파넬 바쿠치올 레티놀 참마 2.12 퍼밍 세럼",
+    "brand": "파넬",
+    "brandAlias": "Parnell",
+    "category": "serum",
+    "volume": "30ml",
+    "sourceProductId": "124157768",
+    "listingUrl": "https://parnell.kr/products/124157768",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:f2357f1a0abeac4c75d211c2",
+    "name": "파넬 바쿠치올 레티놀 참마 퍼밍 크림",
+    "brand": "파넬",
+    "brandAlias": "Parnell",
+    "category": "moisturizer",
+    "volume": "50ml",
+    "sourceProductId": "124157770",
+    "listingUrl": "https://parnell.kr/products/124157770",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:5834d0b2306b99040ddb3e83",
+    "name": "파넬 나이아신아마이드 라이스 브라이트닝 패드",
+    "brand": "파넬",
+    "brandAlias": "Parnell",
+    "category": "toner",
+    "volume": "160g",
+    "sourceProductId": "124157791",
+    "listingUrl": "https://parnell.kr/products/124157791",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:5544ee7182184c6f4ccef615",
+    "name": "파넬 판테놀 5.78 어성초 카밍 세럼",
+    "brand": "파넬",
+    "brandAlias": "Parnell",
+    "category": "serum",
+    "volume": "30ml",
+    "sourceProductId": "4846394",
+    "listingUrl": "https://www.musinsa.com/products/4846394",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 
