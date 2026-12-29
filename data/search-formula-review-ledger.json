@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T05:52:40Z",
+  "updatedAt": "2026-12-29T06:04:04Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -114858,10 +114858,50 @@
         ],
         "issue": "Historical approval cohort tests assume all exact records active, and Bioderma 1463 numeric saved identity has legitimate formula hold; do not reactivate. Separate immutable historic evidence and current safety exclusion.",
         "searchLane": "published independently",
-        "productionFormulaChanged": false
+        "productionFormulaChanged": false,
+        "repair": {
+          "pr": 1390,
+          "head": "3fa9bc9420346ca9682f03d70dd5e6f5eb09b7b6",
+          "basePr": 1355,
+          "baseHead": "f1df256f89d72038756f10aaa9fa8c7c9495a209",
+          "scope": "test-only three files; no active formula/approval/runtime/user changes",
+          "actualLatestReplay": {
+            "before": {
+              "failed": 6,
+              "passed": 46
+            },
+            "after": {
+              "passed": 52,
+              "failed": 0,
+              "qualificationAndOptions": 17,
+              "catalogExpansion": 35
+            },
+            "approvedHistorical222": 222,
+            "live222": 199,
+            "held222": 23,
+            "approvedHistorical15": 15,
+            "live15": 14,
+            "held15": 1,
+            "originalUnapproved": 7,
+            "archiveHashMatchedAll24": true,
+            "saved110": [
+              {
+                "id": 110,
+                "reaction": "comfortable",
+                "currentFormula": false,
+                "recommendation": false
+              }
+            ]
+          },
+          "normalCurrentData": {
+            "passed": 52,
+            "failed": 0
+          },
+          "workflow": "Retarget to latest main only after #1355 merges, complete latest full CI and actual replay; SHA pin and 5-state guard; no separate deploy."
+        }
       },
       "ci": "new #1355 head workflows pending; no duplicate rerun",
-      "nextAction": "Verify current SHA full CI and current gate before serial merge; hold-aware historical/live regression diagnostic and exact approved changes only."
+      "nextAction": "Pending #1355 latest head 8 full workflows (six success, two active last check); #1390 fixes six current actual formula-stage failures locally, stacked on #1355 and must retarget to main after parent merge. Then serial #1382/#1385/#1388. No duplicate CI or publication."
     }
   }
 }
