@@ -109717,6 +109717,62 @@
         "registered": 0,
         "next": "국내 단품의 현행 용량 표시와 판매 SKU 대조. 기존 검색과 일치하는 제품은 계속 재사용."
       }
+    },
+    "latestBrandAudit20261230_0646": {
+      "checkedAt": "2026-12-29T21:46:17Z",
+      "main": "c8a517e59eac3d7f4aa64674049855020231fb07",
+      "publication": {
+        "regular": 52610416759,
+        "status": "in_progress",
+        "recovery": 52603601146,
+        "recoveryStatus": "failed_without_publishing",
+        "searchPreflight": {
+          "failed": 3,
+          "passed": 69,
+          "reproducedKnownGraymelinAndAromatica": true,
+          "addOnlyFallbackPassed": 72,
+          "addOnlyEligible": 0,
+          "fixPr": 1409
+        },
+        "formulaPreflight": {
+          "passed": 52,
+          "stagedFormulaCount": 544,
+          "stagedReactFailed": 86,
+          "stagedReactPassed": 3633,
+          "stagedReactFailedSuites": 44,
+          "reviewOwnerLedger": "f912deb92f0157f45aa25b2fbb01fb6fd1f8723a"
+        },
+        "mainChangesByBrand": 0,
+        "productionRequests": 0,
+        "productionSha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "productionDeployment": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "productionAlias": "dearsince.vercel.app"
+      },
+      "ponds": {
+        "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000518627984",
+        "sourceProductId": "1000518627984",
+        "name": "폰즈 딥클렌징폼 피부진정(쑥)",
+        "category": "cleanser",
+        "domesticVolume": "200ml",
+        "manufacturer": "메가코스",
+        "responsibleSeller": "유니레버코리아",
+        "country": "KR",
+        "productIdentity": "domestic single item shown in retailer statutory declaration",
+        "offerStatus": "품절 및 옵션 없음, 점포 미취급. 브랜드 단종 확정 근거는 없음. 단순 일시 품절이라고 확인할 수 없음.",
+        "crossChecks": [
+          "https://www.hwahae.co.kr/products/1960564",
+          "https://www.glowpick.com/products/150605/details",
+          "https://price.enuri.com/catalog/72409666"
+        ],
+        "next": "다른 현행 국내 판매처 또는 유니레버코리아 재입고·현행 유통 근거 확인. 판매처 상세의 200ml를 우선 기록하고 단위 환산하지 않음.",
+        "registered": 0
+      },
+      "existingSearchPrs": {
+        "paula": 1402,
+        "arencia": 1404,
+        "publicationRepair": 1409,
+        "mainMutation": "deferred while actual scheduled publication active"
+      }
     }
   },
   "queueExclusions": {
