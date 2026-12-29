@@ -76,10 +76,7 @@ jobs:
         run: |
           set -euo pipefail
           git fetch --no-tags --depth=1 origin "$AUDIT_BASE"
-          if git diff --name-only "$AUDIT_BASE" HEAD | grep -Eq '^src/utils/(routineRecommendation|routineCombination|recommendationScoring|ingredientCompatibility|ingredientCombinationResearch|surveyCautionFit|basicCareApprovedOptions|cosmeticAddOnPlan)\.js        run: npx eslint src --max-warnings 0
-      - name: Build production bundle
-        run: npm run build
-; then
+          if git diff --name-only "$AUDIT_BASE" HEAD | grep -E '^src/utils/(routineRecommendation|routineCombination|recommendationScoring|ingredientCompatibility|ingredientCombinationResearch|surveyCautionFit|basicCareApprovedOptions|cosmeticAddOnPlan)\.js$' >/dev/null; then
             echo "ran=true" >> "$GITHUB_OUTPUT"
             node scripts/qualification/auditRoutineRuntimeComparison.cjs "$AUDIT_BASE" "$RUNNER_TEMP/routine-runtime-comparison.json"
           fi
