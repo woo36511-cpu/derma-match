@@ -1,3 +1,5 @@
+import catalogApprovals from "../data/catalogRecommendationApprovals.json";
+import { heldRoutineIds } from "./heldRoutineIdentity";
 import { classifyCleanser } from './cleanserTaxonomy';
 import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
@@ -137,6 +139,18 @@ const entries = [...base, ...officialEntries, ...retailEntries, {
   brandAlias: "IOPE", category: "moisturizer", volume: "120ml", listingOnly: true,
   officialUrl: "https://iope.com/product/detail.html?product_no=37",
 }].map(product => ({ ...product, image: product.image || officialProductPhotos[product.id], allInOne: /올인원|allinone/.test(normalize(product.name)), ...(product.category === 'cleanser' && { cleanserClassification: product.cleanserClassification ?? classifyCleanser(product) }) }));
+// Reuse only the public listing. A saved ID stays resolvable without making it a recommendation.
+const heldIds = heldRoutineIds(entries, catalogApprovals, verifiedFormulas,
+  // Keep the exact historical numeric identity for saved routines even when
+  // its confirmed balm is excluded from new search. All other identity gates remain.
+  p => isDiscontinued(p) || (p.id !== "lookup:bioderma:1463" && getAdultFacialScopeIssue(p)));
+for (const entry of entries) {
+  if (!heldIds.has(entry.id)) continue;
+  const id = heldIds.get(entry.id);
+  legacyIds.set(entry.id, id);
+  entry.id = id;
+  entry.image = officialProductPhotos[id] || entry.image;
+}
 const entriesById = new Map(entries.map(product => [product.id, product]));
 const searchableEntries = entries.filter(product => !getAdultFacialScopeIssue(product));
 
@@ -272,7 +286,14 @@ export function getSearchableCleanserEntries() {
 }
 
 export function getSearchableRoutinePhotoAuditEntries() {
-  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));
+  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => {
+    // Only expose the existing catalog resolver's unique lookup → listed binding.
+    const links = listedAliases.get(id);
+    const photoLookupId = links?.length === 1 && getRoutineLookupProduct(links[0])?.id === id
+      ? links[0] : null;
+    return {id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket,
+      ...(photoLookupId && { photoLookupId })};
+  });
 }
 
 // Read-only audit of excluded canonical entries. Never adds them back into search.
