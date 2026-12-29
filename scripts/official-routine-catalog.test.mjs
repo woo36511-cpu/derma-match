@@ -959,3 +959,26 @@ test("VT pharmacy RX 1632 is a sunscreen without reclassifying other essences", 
     ["lookup:vt:1730", "serum", "60ml"],
   ]);
 });
+
+test("Wellage catalog keeps the public 1942 cleanser and excludes the employee 1943 SKU", () => {
+  const title = "리얼 히알루로닉 크림 클렌징 폼 150ml";
+  const card = (id, label, slug) =>
+    `<a href="/product/${slug}/${id}/"><span class="prd-name">${label}</span></a>`;
+  const html = card(1942, title, "리얼-히알루로닉-크림-클렌징-폼") +
+    card(1943, title, "리얼-히알루로닉-크림-클렌징-폼") +
+    card(1944, title, encodeURIComponent("임직원-리얼-히알루로닉-크림-클렌징-폼")) +
+    card(1945, "임직원 전용 " + title, "리얼-히알루로닉-크림-클렌징-폼");
+  assert.deepEqual(extractOfficialListings(html, "wellage", stores.wellage).map(({ id, volume }) => [id, volume]),
+    [["lookup:wellage:1942", "150ml"]]);
+});
+
+test("Anua 622 search title strips the verified image-alt suffix without replacing the SKU", () => {
+  const row = (id, title) => `<div class="name"><a href="/product/detail.html?product_no=${id}">${title}</a></div>`;
+  const catalog = row(622, "어성초 70 데일리 로션 200mL - ANUA 보습 스킨케어 제품 이미지") +
+    row(497, "어성초 77 히알루론산 수분 진정 로션 200mL");
+  const results = extractOfficialListings(catalog, "anua", stores.anua);
+  assert.deepEqual(results.map(({ id, name, category, volume }) => [id, name, category, volume]), [
+    ["lookup:anua:622", "아누아 어성초 70 데일리 로션", "moisturizer", "200ml"],
+    ["lookup:anua:497", "아누아 어성초 77 히알루론산 수분 진정 로션", "moisturizer", "200ml"],
+  ]);
+});
