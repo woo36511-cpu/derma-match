@@ -1,0 +1,29 @@
+name: Verify production comparison for PR 1383
+on:
+  push:
+    branches: ['verify/1383-production-94f395b']
+    paths: ['.github/workflows/verify-1383-production.yml']
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: 94f395be86b0a599e57f98dc791d3cde201f7828
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify deployed guest recommendations, declared amounts, pH, study descriptions and reset
+        run: |
+          set -euo pipefail
+          python -m pip install playwright==1.56.0
+          python -m playwright install chromium
+          url=https://dearsince.vercel.app
+          js=$(curl -fsS --max-time 30 "$url/asset-manifest.json" | jq -er '.files["main.js"]')
+          [[ "$js" == "/static/js/main.34cd5bb7.js" ]]
+          python scripts/qualification/verifyQuantitativeUI.py --live | tee "$RUNNER_TEMP/comparison-ok" | tee -a "$GITHUB_STEP_SUMMARY"
+          jq -e --arg path "$js" '.script==$path and .url=="https://dearsince.vercel.app/" and .after < .before and .reset and .torriden and .phDescription and .manufacturerSummary and .consent==false' "$RUNNER_TEMP/comparison-ok"
