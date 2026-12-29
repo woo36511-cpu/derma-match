@@ -143,7 +143,21 @@ jobs:
           TARGET: refs/heads/dearsince/photo-collection-pilot-20261204
         run: |
           set -euo pipefail
-          test "$(git ls-remote origin "$TARGET" | cut -f1)" = "$EXPECTED"
+          # Pin the observed evidence head. If only unapproved search-intake
+          # references were appended, keep them and reuse the completed review-only
+          # artifact; never overwrite a changed checkpoint, policy or review ledger.
+          git fetch --no-tags origin "$TARGET"
+          observed="$(git rev-parse FETCH_HEAD)"
+          if test "$observed" != "$EXPECTED"; then
+            git merge-base --is-ancestor "$EXPECTED" "$observed"
+            test "$(git diff --name-only "$EXPECTED" "$observed")" = "docs/dearsince-photo-audit-state.json"
+            git show "$EXPECTED:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-intake-before.json"
+            git show "$observed:docs/dearsince-photo-audit-state.json" > "$RUNNER_TEMP/photo-intake-after.json"
+            git show "$GITHUB_SHA:scripts/product-photo-audit/checkpoint_persist_guard.py" > "$RUNNER_TEMP/checkpoint_persist_guard.py"
+            python "$RUNNER_TEMP/checkpoint_persist_guard.py" "$RUNNER_TEMP/photo-intake-before.json" "$RUNNER_TEMP/photo-intake-after.json"
+            git checkout --detach "$observed"
+          fi
+          test "$(git ls-remote origin "$TARGET" | cut -f1)" = "$observed"
           python - <<'PY'
           import json,os,pathlib
           src=pathlib.Path(os.environ['RUNNER_TEMP'])/'checkpoint'/'state.json'
@@ -163,4 +177,5 @@ jobs:
           git config user.name 'dearsince-photo-collector[bot]'
           git config user.email 'photo-collector@users.noreply.github.com'
           git commit -m 'Persist review-only photo collection checkpoint'
+          test "$(git ls-remote origin "$TARGET" | cut -f1)" = "$observed"
           git push origin HEAD:"$TARGET"
