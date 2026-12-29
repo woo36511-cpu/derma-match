@@ -982,3 +982,38 @@ test("Anua 622 search title strips the verified image-alt suffix without replaci
     ["lookup:anua:497", "아누아 어성초 77 히알루론산 수분 진정 로션", "moisturizer", "200ml"],
   ]);
 });
+
+test("publication preserves registered Graymelin search identities and defers the colliding Aromatica host", async () => {
+  const { mkdtemp, readFile, rm, writeFile } = await import("node:fs/promises");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const { execFileSync } = await import("node:child_process");
+  const dir = await mkdtemp(join(tmpdir(), "preserve-domestic-search-"));
+  try {
+    const ids = ["lookup:graymelin:136", "lookup:graymelin:541"];
+    const existing = JSON.parse(await readFile("src/data/routineLookupExpansion.json", "utf8"));
+    const saved = ids.map(id => existing.products.find(row => row.id === id));
+    assert.ok(saved.every(Boolean));
+    const pos = existing.products.find(row => row.id === "lookup:wellage:1942");
+    assert.ok(pos);
+    const output = join(dir, "published.json");
+    const input = join(dir, "discovery.json");
+    await writeFile(output, JSON.stringify({ ...existing, products: saved }));
+    await writeFile(input, JSON.stringify({
+      ...existing, products: [
+        ...saved.map(row => ({ ...row, name: row.name + " 신상", officialUrl: row.officialUrl.replace("/product/", "/product/11-") })),
+        { id: "lookup:aromatica:2477", brand: "아로마티카", name: "아로마티카 프랑킨센스 유스 리뉴얼 세럼",
+          category: "serum", volume: "50ml", officialUrl: "https://www.aromatica.co.kr/product/detail.html?product_no=2477" },
+        { ...pos, id: "lookup:wellage:1943" },
+        pos,
+      ],
+    }));
+    execFileSync(process.execPath, ["scripts/publish-brand-search-snapshot.mjs", input, output]);
+    const result = JSON.parse(await readFile(output, "utf8"));
+    assert.deepEqual(result.products.filter(row => ids.includes(row.id)), saved);
+    assert.ok(result.products.some(row => row.id === pos.id));
+    assert.ok(!result.products.some(row => ["lookup:aromatica:2477", "lookup:wellage:1943"].includes(row.id)));
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
