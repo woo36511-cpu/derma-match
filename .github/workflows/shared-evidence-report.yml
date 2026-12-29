@@ -49,3 +49,83 @@ jobs:
           path: ${{ runner.temp }}/shared-evidence-report.json
           if-no-files-found: error
           retention-days: 7
+  comparison:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      # On the hourly run check the deployed bundle once per release. Never
+      # store survey inputs, browser profiles, or credentials in the cache.
+      - name: Identify deployed bundle
+        id: release
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          url=https://dearsince.vercel.app
+          js=$(curl -fsS --max-time 30 "$url/asset-manifest.json" | jq -er '.files["main.js"]')
+          [[ "$js" =~ ^/static/js/main\.[0-9a-f]+\.js$ ]]
+          echo "id=$(basename "$js")" >> "$GITHUB_OUTPUT"
+      - name: Check verification receipt
+        if: github.event_name == 'schedule'
+        id: receipt
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/comparison-ok
+          key: comparison-v1-${{ steps.release.outputs.id }}-${{ hashFiles('scripts/qualification/verifyQuantitativeUI.py') }}
+          lookup-only: true
+      - name: Check rollout
+        id: check
+        if: steps.receipt.outputs.cache-hit != 'true'
+        env:
+          BUNDLE: ${{ steps.release.outputs.id }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$BUNDLE" ]]; then
+            curl -fsS --max-time 60 "https://dearsince.vercel.app/static/js/$BUNDLE" -o "$RUNNER_TEMP/deployed.js"
+            if ! grep -Fq 'quantitativePreferences' "$RUNNER_TEMP/deployed.js"; then
+              echo "Deployment pending ($BUNDLE), live comparison not verified" >> "$GITHUB_STEP_SUMMARY"
+              [[ "$GITHUB_EVENT_NAME" == schedule ]] && exit 0
+              exit 1
+            fi
+          fi
+          echo 'run=true' >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: github.event_name == 'pull_request'
+        with:
+          node-version: '22'
+          cache: npm
+      - if: github.event_name == 'pull_request'
+        run: npm ci && npm run build
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.run == 'true'
+        with:
+          python-version: '3.11'
+      - name: Verify guest comparison and reset in Chromium
+        if: steps.check.outputs.run == 'true'
+        env:
+          BUNDLE: ${{ steps.release.outputs.id }}
+        run: |
+          set -euo pipefail
+          python -m pip install playwright==1.56.0
+          python -m playwright install chromium
+          args=()
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python -m http.server 4081 --bind 127.0.0.1 --directory build > "$RUNNER_TEMP/http.log" 2>&1 &
+            pid=$!
+            trap 'kill "$pid" || true' EXIT
+            curl --retry 6 --retry-connrefused --fail --silent --output /dev/null http://127.0.0.1:4081/
+          else
+            args=(--live)
+          fi
+          python scripts/qualification/verifyQuantitativeUI.py "${args[@]}" | tee "$RUNNER_TEMP/comparison-ok" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [[ -n "$BUNDLE" ]]; then
+            jq -e --arg path "/static/js/$BUNDLE" '.script==$path' "$RUNNER_TEMP/comparison-ok"
+          fi
+      - uses: actions/cache/save@v4
+        if: github.event_name == 'schedule' && steps.check.outputs.run == 'true'
+        with:
+          path: ${{ runner.temp }}/comparison-ok
+          key: comparison-v1-${{ steps.release.outputs.id }}-${{ hashFiles('scripts/qualification/verifyQuantitativeUI.py') }}
