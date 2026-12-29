@@ -17406,6 +17406,29 @@
       "visualEvidence": "국내 공식 상품번호 104688·50ml·젤 크림 확인. 미국 공식몰 검색 미리보기에서 연녹색 단독 용기, GREEN TEA PANTHENOL GEL CREAM, innisfree, 50mL 표시 식별. 글로벌 아모레몰 미리보기와 유사하지만 국내 원본과 해외 원본 모두 웹 원본 열기 실패. 국내외 라벨 Oil-control/Oil-comfort 차이 및 처방 동일성 미확인. 국내 약관 페이지는 버전만 표시되어 본문 확인 불가. 캐시 미리보기는 게시 근거 아님.",
       "handoff": "국내 공식 고시에서 판테놀 5000ppm, 녹차수 46925ppm, 녹차추출물 0.511ppm, 녹차씨오일 0.1ppm 표시 확인. 제조사 표시값이며 실측값 아님. 전성분 및 추천 담당이 기존 검수와 중복 여부 대조 후 적용.",
       "nextAction": "접근 가능하고 게시 적합한 국내 원본 대체 탐색, 기존 자료 재사용. 검색/추천 차단 금지."
+    },
+    {
+      "id": "lookup:menokin:349",
+      "name": "메노킨 30초 퀵 글로우 버블 캡슐 미스트 리스토어",
+      "volume": null,
+      "checkedAt": "2026-12-29T19:21:34+09:00",
+      "sourceType": "public_search_reference",
+      "officialPage": "https://menokin.co.kr/product/detail.html?cate_no=66&display_group=1&product_no=349",
+      "sourcePage": "https://www.cosme.net/products/10301988/",
+      "comparisonPage": "https://beautyboxkorea.com/product/menokin-30seconds-quick-glow-bubble-capsule-mist-98mlset-2items/81116/",
+      "termsUrl": "https://www.menokin.co.kr/agreement/agreement-02.html",
+      "status": "hold_product_variant_mismatch",
+      "directImageReviewed": false,
+      "binaryHashVerified": false,
+      "productIdentityMatched": false,
+      "productIdentifiable": false,
+      "photoSuitabilityVerified": false,
+      "publicationAllowed": false,
+      "rightsConfirmed": false,
+      "reuseBasis": "unverified",
+      "restriction": "공식몰 현행 2025-11-21 약관 제22조는 몰 소유 자료의 무단 영리 재이용 제한. 외부 후보에 동일 권리 제한을 추정하지 않음.",
+      "visualEvidence": "공식 상품번호 349 리스토어 이름 확인. 일본 @cosme 리스토어 98mL 정보는 공식 확인 전 회원 등록 가능성이 표시되므로 국내 용량으로 확정하지 않음. 외부 검색 이미지에는 HYDRA LIFT 및 CALMING MOISTURE 라벨의 다른 두 제품만 확인되어 리스토어 게시 후보 제외. 원본 리스토어 이미지 미확보.",
+      "nextAction": "같은 리스토어 단독 원본을 확인할 수 있는 독립 출처 탐색. 상품 검색 및 추천 차단 금지."
     }
   ],
   "lastRun": {
@@ -17999,6 +18022,35 @@
     "newResearchRecords": 1,
     "newReady": 0,
     "newPublished": 0,
+    "productionBrowserRecheck": false,
+    "mainWrite": false
+  },
+  "photoCollectionCheck20261229_1921": {
+    "checkedAt": "2026-12-29T19:21:34+09:00",
+    "mainObserved": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+    "mainPhotoMapCount": 998,
+    "collectionRun": 52492727523,
+    "artifact": 18131264120,
+    "persist": "success on old main; not proof of race fix",
+    "searchable": 9430,
+    "missingImageReference": 4106,
+    "actualAttempts": 0,
+    "ready": 0,
+    "sourceDiscoveryPlanRows": 172,
+    "guardPR": 1389,
+    "guardHead": "fdc43083734d4f5f7f67bcd3f2c071ac9341cdc3",
+    "guardCiRuns": [
+      52500363868,
+      52500363905,
+      52500363804
+    ],
+    "checkpointGuardPR": 1396,
+    "checkpointGuardReplayFailureRun": 52490854589,
+    "checkpointGuardFailure": "formula lane 5 failed assertions in two test suites; photo verify passed and no photo delta",
+    "newResearchRecords": 1,
+    "newReady": 0,
+    "newPublished": 0,
+    "productionSha": "94f395be86b0a599e57f98dc791d3cde201f7828",
     "productionBrowserRecheck": false,
     "mainWrite": false
   }
