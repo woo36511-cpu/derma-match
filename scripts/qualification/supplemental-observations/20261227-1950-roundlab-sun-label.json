@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-27",
+  "baseSha": "9e779a6d83da8e85c08b4f3dd1eb3392aa3db054",
+  "scope": "Research only; source leads for unresolved official_spf_pa review, not verified evaluator facts. Do not import, merge or deploy.",
+  "records": [
+    {
+      "lookupId": "lookup:roundlab:196",
+      "formulaHash": "9eea17e6a2187a0d4b633b40162d17f859ed95e45c67d3bc11b25ac40be9d5e5",
+      "name": "라운드랩 1025 독도 선크림",
+      "volume": "50ml",
+      "category": "sunscreen",
+      "canonicalUrl": "https://m.roundlab.co.kr/product/1025-%EB%8F%85%EB%8F%84-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/196/",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://m.roundlab.co.kr/article/press/8/4135",
+          "type": "historical_official_brand_press_unlinked_formula",
+          "quote": "SPF 50+, PA++++",
+          "observation": "2022-02-11 리뉴얼 출시 공지에 한국피부과학연구원 차단지수 시험 결과로 표시. 2026-12-02 검수한 47개 성분의 국내 처방과 동일한 시험 로트/처방 버전인지 미확인. 현행 공식 SPF/PA 사실로 승격 금지."
+        }
+      ],
+      "remaining": "현재 국내 단품 고시의 SPF/PA 및 검수 처방 연결. 공식 상세 텍스트에는 지수 없음; 상세 GIF와 기존 고시 이미지 접근 실패. 2026-12-27 재시도 조건: 판독 가능한 현행 공식 라벨 또는 책임판매업자 답변.",
+      "approvalEffect": "none"
+    },
+    {
+      "lookupId": "lookup:roundlab:208",
+      "formulaHash": "626d27b46c98756764befbf95a08c05dd1b38efc2c59bc89a2e0cc715b3a6ebc",
+      "name": "라운드랩 자작나무 무기자차 선크림",
+      "volume": "50ml",
+      "category": "sunscreen",
+      "canonicalUrl": "https://m.roundlab.co.kr/product/%EC%9E%90%EC%9E%91%EB%82%98%EB%AC%B4-%EB%AC%B4%EA%B8%B0%EC%9E%90%EC%B0%A8-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/208/",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000647375546",
+          "type": "retailer_statutory_disclosure_unlinked_formula",
+          "quote": "해당사항 없음",
+          "observation": "50ml 동일 상품명 판매처 고시의 기능성 심사필여부 필드에 해당 문구 표시. 제품별 SPF/PA 및 전성분은 상세참조, 동일 처방 연결 불충분. 일반 SSG 선케어 안내는 개별 제품 근거 아님. 공식몰은 선크림으로 표시하나 공식 현행 차단지수 미확인. 판매처 입력 오류 가능성도 있으므로 기능성 없음이나 확정적인 출처 충돌로 판정하지 않음."
+        }
+      ],
+      "remaining": "공식 SPF/PA와 현행 국내 신고 표시 확인, 판매처 고시 불일치 가능성 개별 검토. 기존 공식 고시 이미지 및 GIF 접근 실패. 판독 가능한 공식 포장 또는 책임판매업자 답변 전에는 보류.",
+      "approvalEffect": "none"
+    }
+  ],
+  "accessDiagnostics": [
+    {
+      "lookupId": "lookup:roundlab:199",
+      "formulaHash": "793de6335f86a63d463aeb3a92da3259cd1928bf5adfb837c667b9a39c346075",
+      "url": "https://ai.esmplus.com/roundlab/LOCAL/B/LSTC_B/LSTC_B_03.jpg",
+      "checkedAt": "2026-12-27",
+      "result": "공식 연결 이미지 축소본은 읽을 수 있으나 고시의 차단지수 판독 불가; 원본 다운로드 실패. 현행 라벨 원본 확보 시 재검토."
+    },
+    {
+      "lookupId": "lookup:skin1004:289",
+      "formulaHash": "c144c99c79bd2cf40605b388ad3c74cb41745ca2e7d760c2f830499eb1be986b",
+      "url": "https://skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%97%90%EC%96%B4%ED%95%8F-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%8C%EB%9F%AC%EC%8A%A4-50ml/289/",
+      "checkedAt": "2026-12-27",
+      "result": "공식 국내 텍스트에 지수 없음. #428의 원본 고시 이미지 및 제품 이미지 접근 실패. 해외 공식 사이트 표기는 현행 국내 처방 동일성 미확인으로 채택하지 않음. 현행 국내 공식 라벨 확보 시 재검토."
+    }
+  ],
+  "priorChecks": {
+    "formulaBlob": "f79c6af5d838cf50dd1228f9373ccbf97abba6c4",
+    "evidenceBlob": "48b72960f39918f039b947337f973e3a9972b03e",
+    "basicApprovalBlob": "c439eb6483e67efabcb7988f703965134711e47d",
+    "actualPlanRun": 52096761353,
+    "planHead": "5bae005d234a4406e42a0a65f2b1410db2a944d4",
+    "note": "Plan artifact 17971206370: collect_basic 6건 모두 official_spf_pa_review. main과 계획의 전성분/공유 근거/기본 승인 원장 blob 일치, 전체 main 재평가 미완료. #407 #428 검수 재사용; 관련 PR 검색, main 근거 및 대체 근거, 관련 브랜드 브랜치 명칭과 Roundlab 이미지 보조 조사 기록 대조. 전 브랜치 항목별 중복 감사 미완료. 새 사실 승격 및 승인 0.",
+    "newEvaluatorFacts": 0,
+    "newApproval": 0,
+    "manufacturerRequestsSent": 0
+  }
+}
