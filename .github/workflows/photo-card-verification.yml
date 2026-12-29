@@ -1,0 +1,59 @@
+name: Verify product photos in search
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/data/officialProductPhotos.json'
+      - 'scripts/photo-review/check_cards.py'
+      - '.github/workflows/photo-card-verification.yml'
+  workflow_dispatch:
+    inputs:
+      baseline:
+        description: Full main SHA before the photo batch
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  cards:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CI: 'true'
+      PHOTO_BASE: ${{ github.event.pull_request.base.sha || inputs.baseline }}
+      PHOTO_LIVE: ${{ github.event_name == 'workflow_dispatch' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: npm ci
+      - run: PHOTO_AUDIT_EXPORT="$RUNNER_TEMP/photo-index.json" npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/routineLookup.photoAudit.test.js src/components/ProductPhotoSource.test.jsx
+      - if: github.event_name == 'pull_request'
+        run: npm run build
+      - name: Search every changed product in Chromium and verify its actual image
+        run: |
+          set -euo pipefail
+          python -m pip install playwright==1.56.0
+          python -m playwright install chromium
+          if [[ "$PHOTO_LIVE" != true ]]; then
+            python -m http.server 4081 --bind 127.0.0.1 --directory build > "$RUNNER_TEMP/http.log" 2>&1 &
+            pid=$!
+            trap 'kill "$pid" || true' EXIT
+            curl --retry 6 --retry-connrefused --fail --silent --output /dev/null http://127.0.0.1:4081/
+          fi
+          python scripts/photo-review/check_cards.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: photo-search-card-results
+          path: ${{ runner.temp }}/photo-card-results.json
+          retention-days: 14

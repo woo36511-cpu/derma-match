@@ -1,0 +1,39 @@
+name: Product photo visual review
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/photo-review-gallery.yml'
+      - 'scripts/photo-review/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gallery:
+    if: github.repository == 'woo36511-cpu/derma-match' && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: bash scripts/pin-publication-photo-evidence.sh
+      - run: npm ci
+      - run: bash scripts/stage-publication-photos.sh
+      - name: Render verified originals in a disconnected browser for visual inspection
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install chromium
+          python scripts/photo-review/gallery.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: photo-review-gallery
+          path: ${{ runner.temp }}/gallery
+          retention-days: 2
+          if-no-files-found: error
