@@ -15,7 +15,7 @@ jobs:
   discover:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 65
     env:
       GH_TOKEN: ${{ github.token }}
       CATALOG_WORKERS: "20"
@@ -29,7 +29,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/catalog-resilience.test.mjs scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs scripts/review-official-catalog-formulas.test.mjs
+      - run: node --test scripts/catalog-resilience.test.mjs
       - name: Load approved official brand directory
         env:
           DIRECTORY_URL: ${{ vars.ROUTINE_BRAND_DIRECTORY_URL }}
@@ -58,7 +58,12 @@ jobs:
             fi
           fi
       - name: Update official brand listing snapshot
+        id: discovery
+        timeout-minutes: 30
+        continue-on-error: true
         run: |
+          set -euo pipefail
+          node --test scripts/official-routine-catalog.test.mjs scripts/import-oliveyoung-feed.test.mjs scripts/roundlab-catalog-watch.test.mjs
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
           if [[ ! -s prior-discovery/official-brand-discovery.json && -n "$previous" ]]; then
             gh run download "$previous" --name official-brand-discovery --dir prior-discovery 2>/dev/null || true
@@ -70,14 +75,29 @@ jobs:
             export ROUTINE_CATALOG_PRIOR_FORMULA=prior-review/official-formula-review.json
           fi
           ROUTINE_CATALOG_OUTPUT=official-brand-discovery.json node scripts/sync-official-routine-catalog.mjs "${RUNNER_TEMP}/dearsince-brand-pages" --fetch --scheduled
-          node scripts/backfill-official-product-photos.mjs official-brand-discovery.json
-          node scripts/build-catalog-review-queue.mjs official-brand-discovery.json catalog-review-queue.json
+          test -s official-brand-discovery.json
+      - name: Collect extra image candidates without altering a valid snapshot on failure
+        if: steps.discovery.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          set -euo pipefail
+          cp official-brand-discovery.json photo-candidates.json
+          node scripts/backfill-official-product-photos.mjs photo-candidates.json
+          mv photo-candidates.json official-brand-discovery.json
+      - name: Build review queue from valid search inputs
+        if: steps.discovery.outcome == 'success'
+        continue-on-error: true
+        run: node scripts/build-catalog-review-queue.mjs official-brand-discovery.json catalog-review-queue.json
       - name: Import approved Olive Young listings
         continue-on-error: true
         env:
           OLIVEYOUNG_APPROVED_FEED_URL: ${{ secrets.OLIVEYOUNG_APPROVED_FEED_URL }}
         run: node scripts/import-oliveyoung-feed.mjs data/oliveyoung-discovery-seed.json oliveyoung-discovery.json
       - uses: actions/upload-artifact@v4
+        id: search_upload
+        if: steps.discovery.outcome == 'success'
+        continue-on-error: true
         with:
           name: official-brand-discovery
           path: |
@@ -87,7 +107,21 @@ jobs:
           if-no-files-found: error
           retention-days: 90
       - name: Review official formulas and ingredient signals
+        id: formulas
+        continue-on-error: true
+        env:
+          DISCOVERY_READY: ${{ steps.discovery.outcome == 'success' }}
         run: |
+          set -euo pipefail
+          node --test scripts/review-official-catalog-formulas.test.mjs
+          # Do not consume an incomplete listing crawl. The established domestic
+          # search catalog is independently reviewable, including its exclusions.
+          input=official-brand-discovery.json
+          if [[ "$DISCOVERY_READY" != true ]]; then
+            input=src/data/routineLookupExpansion.json
+            unset ROUTINE_BRAND_DIRECTORY
+            echo "::warning::Reviewing the committed catalog only"
+          fi
           previous=$(gh run list --workflow brand-discovery-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
           report=()
           if [[ ! -s prior-review/official-formula-review.json && -n "$previous" ]]; then
@@ -96,15 +130,30 @@ jobs:
           if [[ -s prior-review/official-formula-review.json ]]; then
             report=(prior-review/official-formula-review.json)
           fi
-          node scripts/review-official-catalog-formulas.mjs official-brand-discovery.json official-formula-review.json "${report[@]}"
+          node scripts/review-official-catalog-formulas.mjs "$input" official-formula-review.json "${report[@]}"
+          test -s official-formula-review.json
       - uses: actions/upload-artifact@v4
+        id: formula_upload
+        if: steps.formulas.outcome == 'success'
+        continue-on-error: true
         with:
           name: official-formula-review
           path: official-formula-review.json
           if-no-files-found: error
           retention-days: 90
-      - name: Audit the full catalog and this run's discoveries
-        run: node scripts/audit-product-catalog.cjs product-catalog-audit.json official-brand-discovery.json official-formula-review.json oliveyoung-discovery.json
+      - name: Audit independently completed outputs
+        env:
+          SEARCH_OK: ${{ steps.search_upload.outcome == 'success' }}
+          FORMULAS_OK: ${{ steps.formula_upload.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          discovery=''
+          review=''
+          if [[ "$SEARCH_OK" == true ]]; then discovery=official-brand-discovery.json; else echo '::warning::Search data unavailable'; fi
+          if [[ "$FORMULAS_OK" == true ]]; then review=official-formula-review.json; else echo '::warning::Formula data unavailable'; fi
+          if [[ -z "$discovery$review" ]]; then echo '::error::Neither output was published'; exit 1; fi
+          echo "Search=$SEARCH_OK Formulas=$FORMULAS_OK" >> "$GITHUB_STEP_SUMMARY"
+          node scripts/audit-product-catalog.cjs product-catalog-audit.json "$discovery" "$review" oliveyoung-discovery.json
       - uses: actions/upload-artifact@v4
         with:
           name: product-catalog-audit
