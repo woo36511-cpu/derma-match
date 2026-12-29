@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:58:02Z",
+  "updatedAt": "2026-12-29T12:52:23Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -92090,7 +92090,33 @@
           "status": "direct_detail_unconfirmed",
           "discontinuedStatus": "unconfirmed"
         }
-      ]
+      ],
+      "latestPuddingCream231": {
+        "id": "listed:b3361f590a4a3facf0caa3c7",
+        "name": "풀리 율무 나이아신 푸딩 크림",
+        "brand": "풀리",
+        "brandAlias": "FULLY",
+        "category": "moisturizer",
+        "volume": "90ml",
+        "sourceProductId": "1002098582",
+        "listingUrl": "https://www.kurly.com/goods/1002098582",
+        "listingOnly": true,
+        "formulaVerified": false,
+        "sourceSku": "231",
+        "sameOfferNotSeparateSku": "356",
+        "officialIdentityUrl": "https://full-y.co.kr/product/detail.html?cate_no=69&display_group=1&product_no=231",
+        "independentPublicSources": [
+          "https://www.kurly.com/goods/1002098582",
+          "https://www.gsshop.com/prd/prd.gs?prdid=1133269415",
+          "https://www.hwahae.co.kr/products/2174981"
+        ],
+        "observedAt": "2026-12-29T12:52:23Z",
+        "pr": 1401,
+        "sourceStatus": "domestic_single_item_and_full_disclosure_link_confirmed",
+        "status": "pending_ci",
+        "photoIntakeCommit": "bb1421ec2496907fa06231205782b67066eaa171",
+        "formulaIntakeCommit": "ac41bf59ac38104ef2cce3a3c321436c67d29375"
+      }
     },
     "퓨리토서울": {
       "brand": "퓨리토 서울",
@@ -109000,6 +109026,85 @@
       },
       "recommendation1372": "previous production includes merge; prior recovery outcomes reused",
       "integrationFixtures": "current production and scheduled validation remain separate"
+    },
+    "latestBrandAudit20261229_2151": {
+      "checkedAt": "2026-12-29T12:52:23Z",
+      "main": "f0363b46ad829aa59f5d6b55ddc8f8bebef4232f",
+      "priorScheduledPublication": {
+        "run": 52480537851,
+        "conclusion": "success",
+        "publishedSha": "540c799011bb897f8de8eba32a1161a6e0fbdf0c",
+        "validatedLane": "search",
+        "fullAppTestsPassed": 3674,
+        "formulaLane": "held after preflight regressions; latest #1390 fix merged after this run; next scheduled full publication outcome pending",
+        "photoDelta": 0
+      },
+      "collector": {
+        "run": 52522078183,
+        "artifact": 18146295966,
+        "priorSuccessfulRun": 52507461719,
+        "priorArtifact": 18139461521,
+        "officialRows": 4388,
+        "addedIds": 0,
+        "removedIds": 0,
+        "photoMetadataOnlyChanges": 5,
+        "staffWellage1943Excluded": true,
+        "publicWellage1942Present": true
+      },
+      "production": {
+        "alias": "dearsince.vercel.app",
+        "target": "production",
+        "readyState": "READY",
+        "deploymentId": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "createdAt": "2026-12-29T10:59:28.480Z",
+        "productionRequestsKstDay": 4,
+        "minimumSixHoursEndsAt": "2026-12-29T16:59:28.480Z",
+        "newRequest": false,
+        "actualSearchCount": 9441,
+        "parnellNewSearchExactVisibleIds": [
+          "listed:e855ce2631768d93348fb8b3",
+          "listed:3d1c52478e124bc79bfdaf29",
+          "listed:041c1fa9bbcfa48f0e1245f0",
+          "listed:b7d43288e02b9ea0ad92680b",
+          "listed:2df4966a3984a2a4b556b794",
+          "listed:c4cb1283c129c6a877c1dbdf"
+        ],
+        "parnellNewSearchWithAddButton": 6,
+        "pointAnd490ml": "main_only_not_in_current_deployment",
+        "routine1374Included": true,
+        "proposal1372Included": true,
+        "recommendationSmoke": "dry skin public quick browse, Torriden toner recommendation reason, full ingredient display and official source visible",
+        "accountWriteTest": "not_performed_no_authorized_test_record"
+      },
+      "newSearchCandidate": {
+        "id": "listed:b3361f590a4a3facf0caa3c7",
+        "name": "풀리 율무 나이아신 푸딩 크림",
+        "brand": "풀리",
+        "brandAlias": "FULLY",
+        "category": "moisturizer",
+        "volume": "90ml",
+        "sourceProductId": "1002098582",
+        "listingUrl": "https://www.kurly.com/goods/1002098582",
+        "listingOnly": true,
+        "formulaVerified": false,
+        "pr": 1401,
+        "head": "a3686c7e2ad082e441e23efd5cf3ada9e2e37188",
+        "status": "pending_ci",
+        "photoIntakeCommit": "bb1421ec2496907fa06231205782b67066eaa171",
+        "formulaIntakeCommit": "ac41bf59ac38104ef2cce3a3c321436c67d29375"
+      },
+      "ponds": {
+        "reviewedPublicLeads": [
+          "https://m.oliveyoung.co.kr/m/mtn/search/result?query=%ED%8F%B0%EC%A6%88",
+          "https://www.glowpick.com/brands/901?cate1Id=7&monthTerm=24",
+          "https://www.hwahae.co.kr/products/1960565"
+        ],
+        "completedBrands": 0,
+        "candidatesSubmitted": 0,
+        "reason": "기등록 150ml와 별개인 200 제품 후보를 확인. 홈플러스 라이스 제목 200ML/법정 고시 200g, 신세계몰 딥클렌징 200ml 옵션 없음 및 판매 상태 변경. 단위 동일성, 쑥·율무 개별 판매처와 현행 국내 판매 상태는 미확인. 콜드크림은 해외직구와 국내 정규 단품 구분 근거 미확인.",
+        "next": "국내 현행 단품의 정확한 후면 중량/유니레버코리아 표시 확인. 풀리 231 근거는 국내 컬리와 GS SHOP, 공식 및 화해 채널에서 확인 완료."
+      }
     }
   },
   "queueExclusions": {
