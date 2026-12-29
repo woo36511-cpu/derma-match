@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "파티온",
+  "nextBrandKey": "파파레서피",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -89530,17 +89530,18 @@
       "sources": [
         {
           "url": "https://www.fation.co.kr/category/all/101/",
-          "scope": "공식 전체 1~5페이지 실제 항목 비교, 6 조회 실패, 7~8 이전 색인 확인",
+          "scope": "기존 1~5페이지 검수 재사용, 6~7페이지 및 8페이지 빈 화면 확인",
           "pagesChecked": [
             1,
             2,
             3,
             4,
             5,
-            7,
-            8
+            6,
+            7
           ],
-          "lastPage": null
+          "lastPage": 7,
+          "latestCheck": "2026-12-29T10:46:31.180Z"
         },
         {
           "url": "https://www.fation.co.kr/category/cleanser/105/",
@@ -89608,8 +89609,8 @@
         }
       ],
       "unconfirmed": [
-        "공식 전체 101의 6페이지 도구 조회 실패, 7~8페이지는 이전 색인이라 전체 현재 마지막 페이지 확정 불가. 공개 사이트맵 및 독립 판매처 전수 미확인.",
-        "올리브영 300ml 토너 2개입·60ml 크림 기획은 공식 기존 500ml·90ml 옵션과 현행 본품 동일성 미확인. 중복 방지 대기."
+        "올리브영 300ml 토너 2개입·60ml 크림 기획은 공식 기존 500ml·90ml 옵션과 현행 본품 동일성 미확인. 중복 방지 대기.",
+        "공개 사이트맵 및 독립 판매처 전수 미확인."
       ],
       "latestVariantCrossCheck20261229": {
         "checkedAt": "2026-12-29T10:09:39.488Z",
@@ -89649,6 +89650,88 @@
         "newSearchRegistered": 0,
         "existingIdsChanged": 0,
         "next": "Continue from two exact size-specific variants only if a domestic single-item listing becomes available; official all page 6 remains outside the presently exhausted configured paths."
+      },
+      "latestOfficialTerminalPage20261229": {
+        "checkedAt": "2026-12-29T10:46:31.180Z",
+        "officialListingTotal": 61,
+        "continuation": [
+          {
+            "page": 6,
+            "url": "https://fation.co.kr/category/all/101/?page=6",
+            "observedCards": 9
+          },
+          {
+            "page": 7,
+            "url": "https://www.fation.co.kr/category/all/101/?page=7",
+            "observedCards": 7,
+            "showsLastPage": 7
+          },
+          {
+            "page": 8,
+            "url": "https://fation.co.kr/category/all/101/?page=8",
+            "observedCards": 0,
+            "showsLastPage": 7
+          }
+        ],
+        "catalogScope": "Earlier pages 1–5 reused. Pages 6–7 compared; page 8 is empty in current official result. No cross-channel completeness claim.",
+        "deduplicated": [
+          {
+            "sku": "857",
+            "existingId": "listed:b135e67488e399b15899c03c",
+            "reason": "공식 동일 30mL SKU에 붙은 5mL 증정품만 다름.",
+            "crossCheck": "https://www.hwahae.co.kr/goods/65117"
+          },
+          {
+            "sku": "858",
+            "existingId": "lookup:fation:858"
+          },
+          {
+            "sku": "977",
+            "existingId": "lookup:fation:977"
+          },
+          {
+            "sku": "1000",
+            "existingId": "lookup:fation:1000"
+          },
+          {
+            "sku": "996",
+            "existingId": "lookup:fation:996"
+          },
+          {
+            "sku": "997",
+            "existingId": "lookup:fation:997"
+          },
+          {
+            "sku": "1074",
+            "existingId": "lookup:fation:1074"
+          },
+          {
+            "sku": "999",
+            "existingId": "lookup:fation:999"
+          },
+          {
+            "sku": "891",
+            "existingId": "lookup:fation:891",
+            "reason": "기존 판매용 10mL 검색 ID 및 검수 자료 확인."
+          },
+          {
+            "sku": "1099",
+            "existingId": "lookup:fation:1099",
+            "reason": "제조사 공지에 얼굴·바디 겸용으로 명시. 기존 검색 상태 보존.",
+            "source": "https://www.dapharm.com/ko/newsroom/press/847"
+          }
+        ],
+        "holds": [
+          {
+            "sku": "1029",
+            "url": "https://m.fation.co.kr/product/detail.html?product_no=1029",
+            "reason": "60매 동일 라인의 7일용 2매 포장 7개 구성. 기존 본품 ID를 유지하며 새 고유 제품 수에 합산하지 않음."
+          }
+        ],
+        "excluded": "3종·2종 세트, 선패치, 마스크 등 기존 범위 밖 상품",
+        "newUniqueRegistered": 0,
+        "formulaHandoff": 0,
+        "photoHandoff": 0
       }
     },
     "파파레서피": {
