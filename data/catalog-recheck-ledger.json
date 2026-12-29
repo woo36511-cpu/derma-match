@@ -4781,7 +4781,13 @@
       "titleOrCategoryChanges": [
         "lookup:anua:622",
         "lookup:vt:1632"
-      ]
+      ],
+      "workflowConclusion": "success",
+      "productCatalogAuditArtifact": 18133997521,
+      "formulaReviewArtifact": 18135255653,
+      "quantitativeArtifact": 18134721195,
+      "catalogAuditBefore": 4732,
+      "catalogAuditAfter": 4732
     },
     "pendingProduction": {
       "baseProduction": "94f395be86b0a599e57f98dc791d3cde201f7828",
@@ -4793,7 +4799,8 @@
       "pendingBasicApprovalRecords": 11,
       "pendingSearchRawUniqueIds": 8,
       "pendingFormulaNew": 0,
-      "pendingPhotos": 0
+      "pendingPhotos": 0,
+      "gate": "Exact latest main full application regression required. Scheduled catalog workflow writes main and does not trigger Vercel because automatic Git deployment is disabled."
     }
   }
 }
