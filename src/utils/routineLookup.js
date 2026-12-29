@@ -284,7 +284,14 @@ export function getSearchableCleanserEntries() {
 }
 
 export function getSearchableRoutinePhotoAuditEntries() {
-  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => ({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}));
+  return searchableEntries.map(({id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket}) => {
+    // Only expose the existing catalog resolver's unique lookup → listed binding.
+    const links = listedAliases.get(id);
+    const photoLookupId = links?.length === 1 && getRoutineLookupProduct(links[0])?.id === id
+      ? links[0] : null;
+    return {id,name,brand,brandAlias,category,volume,aliases,officialUrl,listingUrl,image,sourceMarket,
+      ...(photoLookupId && { photoLookupId })};
+  });
 }
 
 // Read-only audit of excluded canonical entries. Never adds them back into search.
