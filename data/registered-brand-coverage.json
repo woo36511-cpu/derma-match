@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:58:20Z",
+  "updatedAt": "2026-12-29T13:44:55Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -91835,7 +91835,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-29T12:58:20Z",
-          "registration": "verified_new_size_sku_queued_after_current_search_pr",
+          "registration": "search_pr_ci_pending",
           "stockStatus": "domestic_single_item_order_controls_visible",
           "existingRelatedId": "listed:ac29555bda38b9da060fb69a",
           "officialIdentityUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/115-1150.html",
@@ -91846,7 +91846,9 @@
             "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144053",
             "https://www.hwahae.co.kr/goods/80570"
           ],
-          "notes": "국내 올리브영 473ml 단품 구매 버튼과 현재 표시 48,000원 확인. 기존 237ml ID와 별개 판매처 SKU. 처방 동일성 미추정. 공식 목록의 355ml 토너는 용량 옵션 신호이며 독립 국내 판매 SKU 미확인."
+          "notes": "국내 올리브영 473ml 단품 구매 버튼과 현재 표시 48,000원 확인. 기존 237ml ID와 별개 판매처 SKU. 처방 동일성 미추정. 공식 목록의 355ml 토너는 용량 옵션 신호이며 독립 국내 판매 SKU 미확인.",
+          "pr": 1402,
+          "prHead": "55aa62d8a2cc92972654b208c43cb3377d9c7613"
         }
       ],
       "unconfirmed": [
@@ -92150,10 +92152,11 @@
         "observedAt": "2026-12-29T12:52:23Z",
         "pr": 1401,
         "sourceStatus": "domestic_single_item_and_full_disclosure_link_confirmed",
-        "status": "latest_main_ci_pending",
+        "status": "merged_main_pending_production",
         "photoIntakeCommit": "bb1421ec2496907fa06231205782b67066eaa171",
         "formulaIntakeCommit": "ac41bf59ac38104ef2cce3a3c321436c67d29375",
-        "head": "e9fbddb57edf596a132fec345da02c8454064392"
+        "head": "e9fbddb57edf596a132fec345da02c8454064392",
+        "searchMergeCommit": "bd157c8e453bfdd7c34d1632a6b138bb1283e33c"
       }
     },
     "퓨리토서울": {
@@ -109169,6 +109172,52 @@
         "status": "verified_and_queued",
         "sourcePlatform": "oliveyoung",
         "crossReference": "https://www.hwahae.co.kr/goods/80570"
+      }
+    },
+    "latestBrandAudit20261229_2244": {
+      "checkedAt": "2026-12-29T13:44:55Z",
+      "searchRegisteredMain": [
+        {
+          "id": "listed:b3361f590a4a3facf0caa3c7",
+          "pr": 1401,
+          "merge": "bd157c8e453bfdd7c34d1632a6b138bb1283e33c",
+          "workflowChecks": [
+            52525258337,
+            52525259019,
+            52525258398,
+            52525258393
+          ]
+        }
+      ],
+      "searchPrPending": [
+        {
+          "id": "listed:a6866237982765e0be93fbe6",
+          "pr": 1402,
+          "head": "55aa62d8a2cc92972654b208c43cb3377d9c7613"
+        }
+      ],
+      "photoIntakeIds": [
+        "listed:b3361f590a4a3facf0caa3c7",
+        "listed:a6866237982765e0be93fbe6"
+      ],
+      "formulaIntakeIds": [
+        "listed:b3361f590a4a3facf0caa3c7",
+        "listed:a6866237982765e0be93fbe6"
+      ],
+      "production": {
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "id": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "ready": true,
+        "alias": "dearsince.vercel.app",
+        "newRequest": false,
+        "dailyRequests": 4
+      },
+      "scheduleObservation": {
+        "scheduledSlotKst": "2026-12-29 22:15",
+        "regularRunNotObserved": true,
+        "recoveryRun": 52530206250,
+        "recoveryOutcome": "outside_window_no_dispatch_at_22_25",
+        "requiresFollowup": true
       }
     }
   },
