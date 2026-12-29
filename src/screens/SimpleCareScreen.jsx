@@ -1,3 +1,4 @@
+import { BasicCareApprovalOptions } from "../components/BasicCareApprovalOptions";
 import { getRoutineCombinationRisk } from "../utils/routineCombination";
 import { useApprovedExperienceFit } from "../hooks/useApprovedExperienceFit";
 import { ProvisionalCareCandidates } from "../components/ProvisionalCareCandidates";
@@ -389,7 +390,7 @@ function updateCareAnswer(previous, id, value, options) {
   return cleanSimpleCareAnswers(next, options);
 }
 
-export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation, starterTrial }) {
+export function SimpleCareScreen({ comparisonFlow, routineReview, profile, surveyAnswers, reviseSurveyAnswer, skinPhotoFeatures, initialRecord, onSave, onBack, onHome, onRestart, onReviewRoutine, onRecheck, currentRoutineEntries, priorSerumPreference, personalProductFeedback, observation, starterTrial }) {
   const [legacyExtent, setLegacyExtent] = useState(() => Boolean(initialRecord &&
     initialRecord.symptomAssessment?.ruleVersion !== SIMPLE_CARE_VERSION && !initialRecord.additionalCare?.breakoutExtent));
   const priorReactionProduct = surveyAnswers?.reactionProduct ? getRoutineLookupProduct(surveyAnswers.reactionProductId) : null;
@@ -673,6 +674,14 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
         nextAction = <PrimaryButton onClick={onBack}>피부 상태 답변 확인하기</PrimaryButton>;
       }
     }
+    const canCompare=!!comparisonFlow && !saveError && !routineReview?.loading &&
+      routineReview?.safetyBlocked===false && !displayRoutine.isHistorical && allowNewBasics &&
+      plan.answers.concern==="none" && assessment?.status==="ready" && assessment.typeComplete===true &&
+      assessment.canRecommendBasics===true && assessment.currentIrritation===false && assessment.isSensitive===false &&
+      !recordedReactions.length && !reactionProduct && !currentRoutine.irritated?.length &&
+      !currentRoutine.currentFamilies?.some(f=>["acid","retinoid","medicine","benzoyl","unknown"].includes(f));
+    const checked=comparisonFlow?.assessment;
+    const comparedConcern=({none:"none",dry:"dehydration",oily:"oiliness"})[checked?.answers?.concern];
     const suggestedGoal = allowNewBasics ? getSuggestedCosmeticGoal(plan, assessment) : undefined;
     const cosmeticSection = allowNewBasics && <CosmeticAddOnSection context={cosmeticContext} initialAnswers={cosmeticAnswers} onApply={save} suggestedGoal={suggestedGoal} usageStart={usageStart} />;
     return <div className="space-y-6">
@@ -681,6 +690,13 @@ export function SimpleCareScreen({ profile, surveyAnswers, reviseSurveyAnswer, s
         {starterTrial}
       </section>}
       <SimpleCareResult usageStart={usageStart} cosmeticSection={cosmeticSection} cosmeticSuggestion={suggestedGoal} nextAction={nextAction} recovery={recovery} retainedCards={displayedRetainedCards} slotReviews={slotReviews} currentEntries={activeRoutineEntries} profile={profile} routine={displayRoutine} otherRetained={otherRetained} advice={advice} recommendationContext={recommendationContext} ownedIds={currentRoutine.ownedProductIds} plan={displayPlan} serumStatus={visibleSerumStatus} onReviewRoutine={saveError ? undefined : onReviewRoutine} notes={notes} replacement={replacement} tracking={openTracking} routineHasIrritation={reactionUnresolved} makeupCleansing={makeupCleansing} />
+    {canCompare && (!checked ?
+      <button type="button" className="care-secondary" onClick={comparisonFlow.begin}>현재 증상 확인 후 함량·pH·시험 근거 비교하기</button> :
+      checked.complete && checked.blockRoutine===false && comparedConcern && comparisonFlow.safety?.blocked===false &&
+      <BasicCareApprovalOptions safety={comparisonFlow.safety} routineReview={routineReview}
+        context={{...recommendationContext,level:profile.hydrationLevel,mainConcern:comparedConcern,
+          troubleScore:profile.scores?.acne??0}}
+        retained={displayedRetainedCards} slotReviews={slotReviews} onRegister={onReviewRoutine} routine={displayRoutine} />)}
     {(profile.surveyVersion !== ADAPTIVE_SURVEY_VERSION || displayRoutine.isHistorical) && onRestart && <button onClick={onRestart} className="rounded-xl border px-4 py-3">새 기준으로 다시 확인</button>}
     {allowNewBasics ? <RoutineRecheckNotice onRecheck={saveError ? undefined : onRecheck} />
       : !saveError && onRecheck && <button type="button" className="care-secondary" onClick={onRecheck}>현재 피부 상태 재검사</button>}
