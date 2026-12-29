@@ -4424,8 +4424,8 @@
     }
   ],
   "latestSearchPublicationVerification": {
-    "checkedAt": "2026-12-29T08:58:51.180Z",
-    "main": "97730cc5d957b8cf31ab178da506df3db3092968",
+    "checkedAt": "2026-12-29T09:47:21.179Z",
+    "main": "1ba90fbde1156cc89da13ea58e3358a6172e9910",
     "previousPublication": {
       "run": 52427877617,
       "attempt": 2,
@@ -4518,7 +4518,8 @@
         },
         "sourceImageArtifact": 18129451973,
         "referenceReviewPending": true
-      }
+      },
+      "mergeCommit": "0a44c218e5911b170d5bf0b5c3823e256793c9c5"
     },
     "qualifying1372": {
       "productionIncludes": true,
@@ -4537,9 +4538,9 @@
     "parnell1394": {
       "pr": 1394,
       "head": "be6a0bbef6b56d62bdb1267f49024554b556d2ec",
-      "mainAdded": 0,
+      "mainAdded": 5,
       "productionAdded": 0,
-      "localTests": "10/10",
+      "localTests": "14/14 on current main",
       "photoAndFormulaIntake": [
         {
           "added": 5,
@@ -4557,7 +4558,10 @@
       "registeredBrandEvidence": {
         "commit_sha": "b9f9e7d5cc53091f4fd4aa5b2f20a390fe2de1b9",
         "content_sha": "ffbc2d8426773157aa2c049cea9d221ef70a3b75"
-      }
+      },
+      "mergeCommit": "1ba90fbde1156cc89da13ea58e3358a6172e9910",
+      "confirmedImageReferences": 3,
+      "searchOnly": true
     },
     "workflowStatus": [
       [
@@ -4687,6 +4691,23 @@
         "newSearchRegistered": 0,
         "formulaChanges": 0
       }
+    },
+    "parnellCleanserHold": {
+      "checkedAt": "2026-12-29T09:47:21.179Z",
+      "sourceSku": "115928637",
+      "name": "파넬 애플 비니거 포어 딥 클렌저",
+      "category": "cleanser",
+      "volume": "150ml",
+      "officialSource": "https://parnell.kr/products/115928637",
+      "otherSources": [
+        "https://www.hwahae.co.kr/products/2002612",
+        "https://www.glowpick.com/products/156141",
+        "https://m.a-bly.com/goods/13840017/install"
+      ],
+      "verificationLevel": "exact_identity_confirmed_current_status_conflict",
+      "status": "search_hold_not_registered",
+      "holdReason": "공식 제품 상세에 품절 표시. 화해 공개 검색 인덱스에 공식 판매 중단 신호가 있으며 현재 공식 판매나 브랜드의 단종 공지는 확인되지 않음.",
+      "productionRegistered": 0
     }
   }
 }
