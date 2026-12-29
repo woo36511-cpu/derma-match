@@ -349,7 +349,25 @@
           "lookup:tocobo:16"
         ],
         "netNew": 0,
-        "next": "선케어 공식 42 및 지원되지 않는 목록의 카드 파서 확인"
+        "next": "공식 세안 47·스킨케어 50·선케어 42로 카드 파서 회귀 검증. 검색에 이미 남은 세트·핸드/색조 ID는 현행 동작 확인 후 정확 ID별 별도 범위 검토.",
+        "officialSunPage": {
+          "url": "https://tocobo.co.kr/category/sun/42/",
+          "displayed": 18,
+          "knownDomesticSingleIds": [
+            "lookup:tocobo:31",
+            "lookup:tocobo:32",
+            "lookup:tocobo:56",
+            "lookup:tocobo:76",
+            "lookup:tocobo:77",
+            "lookup:tocobo:116",
+            "lookup:tocobo:123",
+            "lookup:tocobo:129",
+            "lookup:tocobo:130",
+            "lookup:tocobo:131"
+          ],
+          "nonDomesticOrOutsideScope": "해외 전용 3개, 핸드 1개, 선쿠션 및 리필 기획 2개, 미니 세트 2개",
+          "newVerified": 0
+        }
       },
       "platformChecks": {
         "oliveyoung": {
@@ -4461,7 +4479,18 @@
       "handoffArtifact": 18121906778,
       "eligible": 0,
       "held": 15,
-      "noRecoveryReexecution": true
+      "noRecoveryReexecution": true,
+      "earlierDuplicateOpen": {
+        "workflowRun": 52424937592,
+        "artifact": 18104920795,
+        "matchedPr": 1371
+      },
+      "actualAction": "no_eligible"
+    },
+    "nextDiscovery": {
+      "run": 52467885047,
+      "status": "in_progress",
+      "newInputsUsed": false
     }
   }
 }
