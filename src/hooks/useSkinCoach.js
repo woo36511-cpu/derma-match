@@ -51,7 +51,7 @@ import { applyRoutineSafety, getRoutineSafety, getFeedbackRoutineSafety, feedbac
 import { useCurrentRoutine } from "../components/CurrentRoutineReview";
 import { getCurrentRoutineContext, getCurrentRoutineProduct } from "../utils/currentRoutineReview";
 import { getRoutineLookupProduct } from "../utils/routineLookup";
-import { reconcileRecheckEntries, recheckAdjustmentRows, recheckSlot } from "../utils/recheckRoutineAdjustment";
+import { reconcileRecheckEntries, recheckAdjustmentRows, recheckSlot, recheckSelectionPreferences } from "../utils/recheckRoutineAdjustment";
 import { readRoutineSurveyContext } from "../data/routineSurveyContext";
 import { getRoutinePreferences } from "../utils/routineAdvice";
 
@@ -319,16 +319,10 @@ export function useSkinCoach() {
   };
   const requestedSlots = activeJourneyId && activeJourneyId === (savedSurvey?.journeyId || savedSurvey?.id)
     ? readRoutineSurveyContext(savedSurvey.surveyAnswers?.routineIntake)?.requestedSlots : undefined;
-  // The first survey’s requested slots do not override confirmed comfortable products.
-  for (const slot of requestedSlots ?? []) {
-    if (!recheckContext.rowsBySlot[slot]?.length && !(slot === "sunscreen" && recheckContext.comfortableSunscreen))
-      feedbackRecommendationContext.suppressedSlots.delete(slot);
-  }
-  if (feedbackRecommendationContext.observedSkin?.surfaceObservation === "flakes") {
-    feedbackRecommendationContext.suppressedSlots.delete("cream");
-  }
+  const recheckSelection = recheckSelectionPreferences(requestedSlots, recheckContext, feedbackRecommendationContext, feedbackRecommendationContext.observedSkin);
+  Object.assign(feedbackRecommendationContext, recheckSelection);
   const nextRoutine = applyRoutineSafety(observationFeedbackHold ? { products: {} } : applyRequestedRoutine(
-    buildDynamicRoutine(nextLevel, feedbackRecommendationContext), requestedSlots, feedbackRecommendationContext), feedbackSafety);
+    buildDynamicRoutine(nextLevel, feedbackRecommendationContext), recheckSelection.requestedSlots, feedbackRecommendationContext), feedbackSafety);
   const quickSafety = getRoutineSafety(symptomCheck.assessment);
   const quickRecommendationContext = { ...routineFilter(), basicOnly: true, personalProductFeedback };
   const quickRoutine = applyRoutineSafety(applyRequestedRoutine(

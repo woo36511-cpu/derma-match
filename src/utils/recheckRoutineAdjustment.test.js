@@ -1,4 +1,7 @@
-import { reconcileRecheckEntries, readRecheckDetails, recheckAdjustmentRows, recheckSlot } from "./recheckRoutineAdjustment";
+import { buildDynamicRoutine } from "./routineRecommendation";
+import { applyRequestedRoutine } from "./requestedRoutine";
+import { getCurrentRoutineProduct, makeManualRoutineEntry } from "./currentRoutineReview";
+import { reconcileRecheckEntries, readRecheckDetails, recheckAdjustmentRows, recheckSlot, recheckSelectionPreferences, reconcileSavedRecheckEntries } from "./recheckRoutineAdjustment";
 const product = (id,category="cleanser") => ({id,name:id,category});
 const resolve = entry => entry.id !== "missing" ? entry : null;
 test("registered and confirmed products are retained; stopped and never used products are not active", () => {
@@ -29,4 +32,28 @@ test("actual cleanser problems guide adjustment, unknown never implies effective
     unused:{status:"never_used"},cream:{status:"consistent",routineReaction:"comfortable",perceivedChange:"same"}});
   expect(rows.map(row=>row.action)).toEqual(["세안 조정","세안 방법 확인","관찰 유지","현재 제품 유지"]);
   expect(rows[1].detail).toContain("이중 세안을 권하지 않아요");
+});
+
+test("recheck selector retains comfortable sunscreen and opens a newly uncomfortable slot even outside the initial request", () => {
+  const context = { rowsBySlot:{cream:[{reaction:"moisture_tight"}]}, slotReactions:{cream:"moisture_tight"},
+    comfortableSunscreen:true, hasSunscreen:true, basicOnly:true, mainConcern:"none", isSensitive:false };
+  const selection = recheckSelectionPreferences(["sunscreen"],context,{suppressedSlots:new Set()},null);
+  expect(selection.requestedSlots).toEqual(["sunscreen","cream"]);
+  expect(selection.suppressedSlots.has("sunscreen")).toBe(true);
+  const runtime = {...context,...selection};
+  const result = applyRequestedRoutine(buildDynamicRoutine(3,runtime),selection.requestedSlots,runtime);
+  expect(result.products.sunscreen).toBeNull();
+  expect(result.products.cream?.category).toBe("cream");
+  expect(Object.keys(result.products)).toEqual(["sunscreen","cream"]);
+});
+test("a saved manual product is recovered from its own snapshot, not the live routine", () => {
+  const manual = makeManualRoutineEntry("기록한 크림","moisturizer");
+  const saved = reconcileSavedRecheckEntries([{productId:manual.id,productNameSnapshot:manual.name,category:"cream",
+    actualUsage:{status:"consistent",routineReaction:"comfortable"}}],getCurrentRoutineProduct);
+  expect(saved.active).toEqual([{...manual,reaction:"comfortable"}]);
+});
+test("adjustment summary cannot present comfort over a known prior irritation", () => {
+  const rows = recheckAdjustmentRows([{product:product("wash"),currentEntry:{id:"wash",reaction:"irritation"}}],
+    {wash:{status:"consistent",routineReaction:"comfortable"}});
+  expect(rows[0].action).toBe("자극 우선 확인");
 });

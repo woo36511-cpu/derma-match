@@ -45,10 +45,10 @@ export function reconcileRecheckEntries(entries, targets, usage, resolve) {
   return {active:[...active.values()],review:[...active.values(),...stoppedIrritation]};
 }
 export function recheckAdjustmentRows(targets, usage) {
-  return targets.flatMap(({product}) => {
+  return targets.flatMap(({product, currentEntry}) => {
     const a=usage[product.id];
     if (!a?.status || a.status==="never_used") return [];
-    const reaction=recheckReaction(a);
+    const reaction=recheckReaction(a, currentEntry?.reaction);
     let action="관찰 유지", detail="사용 기간과 불편한 시점·부위를 더 확인해요. 피부 변화만으로 제품 효과를 단정하지 않아요.";
     if (reaction==="irritation") { action="자극 우선 확인"; detail="불편했던 제품은 쉬고, 증상이 지속되거나 악화되면 진료를 고려해요."; }
     else if (a.status==="stopped") { action="중단 기록"; detail="이미 중단한 제품이에요. 중단 이유를 확인한 뒤 필요한 대안만 비교해요."; }
@@ -60,4 +60,31 @@ export function recheckAdjustmentRows(targets, usage) {
     else if (reaction==="comfortable" && a.perceivedChange!=="worse") { action="현재 제품 유지"; detail="사용감이 편안하다고 답했어요. 다른 제품까지 한꺼번에 바꿀 필요는 없어요."; }
     return [{id:product.id,name:product.name,action,detail}];
   });
+}
+
+// The initial survey's requested slots are not a permanent limit on rechecks.
+export function recheckSelectionPreferences(requested, context, preferences, observedSkin) {
+  const suppressedSlots = new Set(preferences.suppressedSlots);
+  // Sunscreen is tracked separately from rowsBySlot in the current-routine context.
+  if (context.comfortableSunscreen) suppressedSlots.add("sunscreen");
+  for (const slot of requested ?? []) {
+    if (!context.rowsBySlot[slot]?.length && !(slot === "sunscreen" && context.comfortableSunscreen)) suppressedSlots.delete(slot);
+  }
+  if (observedSkin?.surfaceObservation === "flakes") suppressedSlots.delete("cream");
+  const requestedSlots = requested?.length ? [...new Set([...requested, ...Object.keys(context.slotReactions),
+    ...(observedSkin?.surfaceObservation === "flakes" ? ["cream"] : [])])] : requested;
+  return { requestedSlots, suppressedSlots };
+}
+
+// Reopening a historical result must not borrow unrelated products or reactions
+// from today's registered routine. Manual products retain their saved identity.
+export function reconcileSavedRecheckEntries(rows, resolve) {
+  const targets = rows.map(row => {
+    const id = row.productId;
+    const currentEntry = typeof id === "string" && id.startsWith("manual:")
+      ? {id, name: row.productNameSnapshot, category: id.split(":")[1], reaction: null}
+      : {id, reaction: null};
+    return {product: {id}, currentEntry};
+  });
+  return reconcileRecheckEntries([], targets, Object.fromEntries(rows.map(row => [row.productId, row.actualUsage])), resolve);
 }

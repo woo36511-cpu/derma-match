@@ -31,7 +31,7 @@ import { RoutineSafetyNotice } from "./components/RoutineSafetyNotice";
 import { requestedRoutineSlots } from "./data/routineSurveyContext";
 import { getRecheckExperienceProducts } from "./utils/recheckProductExperience";
 import { getCurrentRoutineProduct } from "./utils/currentRoutineReview";
-import { reconcileRecheckEntries } from "./utils/recheckRoutineAdjustment";
+import { reconcileSavedRecheckEntries } from "./utils/recheckRoutineAdjustment";
 
 export default function App() {
   const supportDialog = useRef(null);
@@ -184,8 +184,7 @@ export default function App() {
   const recheckSlotReviews = () => getRoutineSlotReviews(recheckEntries.review, nextPersonalProductFeedback);
   const savedRecheckEntries = () => {
     const rows = latestSavedRecheck?.actualProductUsage ?? [];
-    const targets = rows.map(row => ({ product: { id: row.productId }, currentEntry: currentRoutine.entries.find(entry => entry.id === row.productId || getCurrentRoutineProduct(entry)?.id === row.productId) }));
-    return reconcileRecheckEntries(currentRoutine.entries, targets, Object.fromEntries(rows.map(row => [row.productId, row.actualUsage])), getCurrentRoutineProduct);
+    return reconcileSavedRecheckEntries(rows, getCurrentRoutineProduct);
   };
   const routineSlotReviews = () => getRoutineSlotReviews(currentRoutine.entries, personalProductFeedback);
   const openProcedureGuide = () => {
