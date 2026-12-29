@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:53:14Z",
+  "updatedAt": "2026-12-29T10:57:02Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "포인트앤",
+  "nextBrandKey": "폰즈",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -91394,11 +91394,110 @@
           "photoStatus": "retail_image_source_observed_license_and_visual_review_pending",
           "mergeCommit": "0b8bc12ff84b7b773bd73f57cb984a5eb9b0e844",
           "workflowRunId": 51060758055
+        },
+        {
+          "id": "listed:0c236a4efe6a71f206af95ab",
+          "name": "포인트앤 딥 클린 포어 클렌징 오일 490ml",
+          "brand": "포인트앤",
+          "brandAlias": "POINTN",
+          "category": "cleanser",
+          "volume": "490ml",
+          "sourceProductId": "4114934",
+          "listingUrl": "https://www.musinsa.com/products/4114934",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-29T10:57:02Z",
+          "discontinuedStatus": "unconfirmed",
+          "stockStatus": "domestic_marketplace_in_stock",
+          "foundAt": "애경산업 공식 SKU 53의 공개 상품 자료와 무신사 4114934·G마켓 4842014032 동일 490ml 단품 대조",
+          "registration": "pending_pr_ci",
+          "pr": 1399,
+          "head": "4e8080cbff270aa0f8f38b01dbe1289a1a861716",
+          "formulaReviewStatus": "intake_recorded_pending_search_merge",
+          "formulaHandoffCommit": "00fb1ffa861411d9b7e74a041ec013fdf308e6e8",
+          "photoReviewStatus": "source_intake_reference_unconfirmed",
+          "photoIntakeCommit": "e16822e8e2c5e43ff7b503f053c16285138b0ebc",
+          "imageSource": "https://www.musinsa.com/products/4114934"
         }
       ],
       "unconfirmed": [
         "애경 공식 패밀리몰은 초대 전용. 올리브영 공개 브랜드관의 진열행과 전체상품 영역을 확인했으나 총량/끝 페이지 미확인.",
         "공개 사이트맵과 토너·세럼·크림에 해당하는 국내 정규 단품 미확인. 립앤아이 리무버 기획과 트래블 키트는 이번 신규 등록에서 제외."
+      ],
+      "sourceRechecks": {
+        "pointAnd490": {
+          "id": "listed:0c236a4efe6a71f206af95ab",
+          "checkedAt": "2026-12-29T10:57:02Z",
+          "officialProductId": "53",
+          "officialSourceUrl": "https://lnrfamily.co.kr/product/%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%95%A4-%EB%94%A5%ED%81%B4%EB%A6%B0-%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-490ml/53/category/55/display/1/",
+          "domesticSourceUrls": [
+            "https://www.musinsa.com/products/4114934",
+            "https://item.gmarket.co.kr/Item?goodsCode=4842014032"
+          ],
+          "sameLineExistingVolume": {
+            "id": "listed:cdb3b918d3bf107ca5cc11a1",
+            "volume": "200ml",
+            "platform": "Olive Young",
+            "productId": "A000000207746"
+          },
+          "publicInfo": {
+            "form": "클렌징 오일",
+            "usageArea": "얼굴",
+            "volume": "490ml",
+            "price": 20230,
+            "currency": "KRW",
+            "unitPriceKrwPerMl": 41.29,
+            "priceSource": "https://www.musinsa.com/products/4114934",
+            "manufacturer": "씨엔에프",
+            "responsibleSeller": "애경산업",
+            "country": null,
+            "expiry": "제조일로부터 36개월",
+            "pao": null,
+            "directions": null,
+            "precautions": null,
+            "renewal": null,
+            "functionalLabel": null,
+            "SPF": null,
+            "PA": null
+          },
+          "platformDiscovery": {
+            "OliveYoung": {
+              "confirmedExistingVolume": 1,
+              "newRegistrations": 0
+            },
+            "Hwahae": {
+              "alternateLineClues": 1,
+              "newRegistrations": 0,
+              "source": "https://www.hwahae.co.kr/products/1951732"
+            },
+            "Glowpick": {
+              "clues": 2,
+              "confirmedSame490ml": 1,
+              "newRegistrations": 0,
+              "source": "https://www.glowpick.com/brands/12042?skinType=12"
+            },
+            "independentOfficialAndDomesticRetail": {
+              "newVolumeSpecificListing": 1,
+              "newUniqueFormula": 0,
+              "downstreamHandoffs": 2
+            }
+          }
+        }
+      },
+      "identityReviewPending": [
+        {
+          "name": "포인트앤 베지 시카 말끔 클렌징 워터 티슈",
+          "sourceUrl": "https://www.aekyung.co.kr/news_detail?idx=66&submit_date=2024-11-04T00%3A00",
+          "reason": "제조사 출시 기록 확인. 현재 공개 국내 단품 판매 및 단종 여부 미확인.",
+          "checkedAt": "2026-12-29T10:57:02Z"
+        },
+        {
+          "name": "포인트앤 피지 쏙 베지 클렌징 오일",
+          "sourceUrl": "https://www.hwahae.co.kr/products/1951732",
+          "secondarySourceUrl": "https://www.glowpick.com/products/149595",
+          "reason": "공개 제품 식별 근거 확인. 현행 국내 독립 유통 및 기존 애경 SKU와 관계 미확인.",
+          "checkedAt": "2026-12-29T10:57:02Z"
+        }
       ]
     },
     "폰즈": {
