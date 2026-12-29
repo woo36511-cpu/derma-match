@@ -1,23 +1,110 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildProposalHandoff} from './proposalHandoff.mjs';
-const baseSha='a'.repeat(40),headSha='b'.repeat(40);
-const proposalText=JSON.stringify({added:[{lookupId:'fixture'}],registry:{records:[]}});
-const arg={target:'basic',baseSha,headSha,branch:'automation/qualification-basic-'+baseSha.slice(0,12),reason:'new_branch',runId:'1234',proposalText};
-test('new and existing proposal are explicit review-only handoffs',()=>{
- for(const reason of ['new_branch','existing_branch']){
-  const h=buildProposalHandoff({...arg,reason});
-  assert.equal(h.status,'review_required');assert.equal(h.approvalEffect,'none');assert.equal(h.productionEffect,'none');assert.equal(h.candidateCount,1);assert.match(h.proposalSha256,/^[a-f0-9]{64}$/);
- }
+import {readFileSync} from 'node:fs';
+import {digest,holds,selectProposal} from './proposalEligibility.mjs';
+import {repository,isolate} from './proposalHandoff.mjs';
+import {recover} from './recoverProposal.mjs';
+
+const f={name:'test',category:'toner',volume:'50ml',sourceUrl:'https://example.org',ingredients:['water']};
+const hash=digest(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients]));
+const row={lookupId:'eligible',formulaHash:hash,status:'reviewed_basic'};
+const held=Object.keys(holds).map(lookupId=>({...row,lookupId}));
+const base={records:[{lookupId:'prior'}],version:1};
+const proposal=added=>({added,registry:{...base,records:[...base.records,...added]}});
+const select=p=>selectProposal('basic',p,base,{eligible:f});
+test('the 15 unresolved rows stay held including changed fingerprints',()=>{
+  assert.equal(held.length,15);
+  assert.equal(Object.values(holds).filter(x=>x==='#1254').length,7);
+  const result=select(proposal(held));
+  assert.equal(result.held.length,15); assert.deepEqual(result.added,[]);assert.deepEqual(result.registry,base);
 });
-test('older identical output is a review pointer, not an approved or current branch',()=>{
- const h=buildProposalHandoff({...arg,reason:'identical_previous_output',branch:'automation/qualification-basic-'+'c'.repeat(12)});
- assert.equal(h.baseSha,baseSha);assert.equal(h.reason,'identical_previous_output');
+test('mixed 26 rows retain only 11 planner rows unchanged in order',()=>{
+  const rows=Array.from({length:11},(_,i)=>({...row,lookupId:'product:'+i}));
+  const input=proposal([...held.slice(0,14),...rows,held.at(-1)]);
+  const src=JSON.stringify(input);
+  const r=selectProposal('basic',input,base,Object.fromEntries(rows.map(r=>[r.lookupId,f])));
+  assert.deepEqual(r.added,rows); assert.deepEqual(r.registry,proposal(rows).registry);
+  assert.equal(JSON.stringify(input),src);
 });
-test('wrong branch, malformed hash, zero addition, wrong type fail closed',()=>{
- for(const change of [{branch:'main'},{branch:'automation/qualification-basic-'+'c'.repeat(12)},{headSha:'bad'},{target:'strict'},{reason:'approved'},{proposalText:'{"added":[],"registry":{}}'}])assert.throws(()=>buildProposalHandoff({...arg,...change}));
+test('unverified append, repeated IDs, stale formula or recheck hold cannot enter a proposal',()=>{
+  for(const p of [proposal([row,row]),{...proposal([row]),registry:base},
+    proposal([{...row,lookupId:'prior'}]),proposal([{...row,status:'recheck_hold'}]),
+    proposal([{...row,formulaHash:'a'.repeat(64)}]),proposal([{...row,lookupId:'unknown'}])]){
+    assert.throws(()=>select(p));
+  }
 });
-test('strict proposals use distinct branch and ledger contract',()=>{
- const h=buildProposalHandoff({...arg,target:'strict',branch:'automation/qualification-'+baseSha.slice(0,12),proposalText:JSON.stringify({added:[{}],approvals:[{}]})});
- assert.equal(h.target,'strict');
+test('strict uses its own audit fingerprint and the same hold list',()=>{
+  const strict={lookupId:row.lookupId,catalogAudit:{status:'reviewed',formulaHash:hash}};
+  const added=[held[0],strict];
+  const r=selectProposal('strict',{added,approvals:added},[],{eligible:f});
+  assert.deepEqual(r.approvals,[strict]); assert.equal(r.held.length,1);
+});
+test('same-file isolation still runs before recovery',()=>{
+  const actual=JSON.parse(readFileSync('src/data/basicCareRecommendationApprovals.json','utf8'));
+  const p={added:[row],registry:{...actual,records:[...actual.records,row]}};
+  const r=isolate('basic',p,[{number:1371,files:[{path:'src/data/basicCareRecommendationApprovals.json'}]}]);
+  assert.equal(r.blockers,'1371');
+});
+
+const baseSha='a'.repeat(40),headSha='b'.repeat(40),branch='automation/qualification-basic-aaaaaaaaaaaa';
+const init={target:'basic',baseSha,branch,blob:'c'.repeat(40),action:'rebuild_current',historical:['old'],
+  status:'review_required',preview:false,added:[row],candidateCount:1,proposalSha256:'f'.repeat(64)};
+const {historical,...common}=init;
+const retry={...common,action:'retry_pr',headSha};
+const dup={...retry,action:'duplicate_open',prs:[1371]};
+const result={state:'open',number:42,head:{sha:headSha,ref:branch,repo:{full_name:repository}},
+  base:{sha:baseSha,ref:'main',repo:{full_name:repository}}};
+const forbidden=()=>assert.fail('unexpected write');
+const options={handoff:init,refresh:()=>init,createBranch:forbidden,createPull:forbidden};
+test('dry run is the default and preview artifacts cannot be consumed',()=>{
+  assert.equal(recover(options).created,false);
+  const preview={...init,preview:true};
+  assert.throws(()=>recover({...options,handoff:preview,refresh:()=>preview,apply:true}),/Invalid/);
+});
+test('stale orphan is rebuilt once, permission failure resumes PR only, repeat is a no-op',()=>{
+  let state=init,refs=0,attempts=0;
+  const action={...options,apply:true,refresh:()=>state,createBranch:h=>{
+    assert.equal(h.branch,branch); refs++;state=retry;return headSha;
+  },createPull:h=>{
+    assert.equal(h.headSha,headSha);attempts++;
+    if(attempts===1)throw Error('createPullRequest denied');
+    state=dup;return result;
+  }};
+  assert.throws(()=>recover(action),/denied/);
+  assert.equal(recover(action).number,42);
+  assert.equal(recover(action).created,false);
+  assert.deepEqual([refs,attempts],[1,2]);
+});
+test('existing branch with no PR needs no push',()=>{
+  assert.equal(recover({...options,handoff:retry,refresh:()=>retry,apply:true,createPull:()=>result}).created,true);
+});
+test('no eligible rows, blocker, merged or closed histories and open duplicates never write',()=>{
+  for(const action of ['no_eligible','blocked','review_history','duplicate_open']){
+    const h={...init,action,candidateCount:0};
+    assert.equal(recover({...options,handoff:h,refresh:()=>h,apply:true}).created,false);
+  }
+});
+test('handoff tampering, changed main, changed candidate and moving head stop the PR',()=>{
+  for(const change of [{baseSha:headSha},{added:[]},{proposalSha256:'bad'},{branch:'main'}]){
+    assert.throws(()=>recover({...options,apply:true,refresh:()=>({...retry,...change})}),/Stale/);
+  }
+  for(const change of [{headSha:baseSha},{action:'blocked'},{blob:baseSha},{baseSha:headSha}]){
+    let i=0;
+    assert.throws(()=>recover({...options,handoff:retry,apply:true,refresh:()=>i++?{...retry,...change}:retry}),/changed/);
+  }
+});
+test('concurrent open stops POST; a mismatched response is an error',()=>{
+  let i=0;
+  assert.equal(recover({...options,handoff:retry,apply:true,refresh:()=>i++?dup:retry}).created,false);
+  assert.throws(()=>recover({...options,handoff:retry,apply:true,refresh:()=>retry,
+    createPull:()=>({...result,head:{...result.head,sha:baseSha}})}),/mismatch/);
+});
+test('both workflow lanes are read-only, preserve planning and require a handoff artifact',()=>{
+  const workflow=readFileSync('.github/workflows/qualification-approval-proposal.yml','utf8');
+  assert.doesNotMatch(workflow,/contents: write|pull-requests: write|gh pr create|git push|recoverProposal\.mjs --/);
+  for(const target of ['strict','basic']){
+    assert.ok(workflow.includes('proposalHandoff.mjs '+target+' '));
+    assert.ok(workflow.includes(target+'-proposal-handoff.json\n          if-no-files-found: error'));
+  }
+  assert.match(workflow,/npm ci/);assert.match(workflow,/legacyHoldRecheck.test.js/);
 });

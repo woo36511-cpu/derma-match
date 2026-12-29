@@ -1,3 +1,34 @@
-# Qualification proposal handoff
-The repository denies PR creation to the GitHub Actions token. The plan still runs all tests and validates append-only output. The strict/basic write jobs push only the isolated SHA-named proposal branch and upload a review-only handoff containing the base SHA, verified remote head, proposal SHA-256, count, run ID and reason. Existing and identical historical branches are pointers, not new approvals. A push/ref mismatch fails the job; missing/incomplete manifests do not authorize anything. The workflow uses pull-requests:read, not write.
-The existing recommendation automation, using its authorized GitHub connection, consumes the latest successful main plan and handoff: confirm exact current base/head, source/identity and individual safety/hold decisions, validate append-only subset and current approval registry, exclude conflicts, reuse an existing PR or branch without duplication. Only an authorized eligible subset may become a review PR. Full latest CI, publication gate and production verification are still required. Historical output must be re-evaluated against current main; never open stale material as current authority. No automatic approval, merge, main write or deployment by this workflow.
+# 추천 승인 제안 복구
+
+Actions는 원래 평가와 검증을 끝낸 후 같은 실행에서 받은 제안만 사용한다. 기본관리와 엄격 심사 각각에 대해 기존 원장 보존, 미해결 개별 보류, 처방 지문, 열린 PR 간 격리를 확인한다. 원본 평가 파일은 그대로 남기고, 필터를 통과한 행만 검토용 인계 파일에 넣는다. 보류 ID 목록은 #1371의 개별 판정을 반영한다. 변경 처방도 자동 해제하지 않는다. 개별 검토가 끝난 항목만 근거와 함께 목록을 갱신한다.
+
+## 처리 기준
+
+| action | 처리 |
+| --- | --- |
+| no_eligible | 추가 후보가 없다. 쓰기 없이 종료한다. |
+| blocked | 같은 원장의 PR이 있거나 후보가 전부 겹친다. 독립 검토 자료만 허용한다. |
+| duplicate_open | 전체 원장과 해당 브랜치의 열린 PR head가 일치한다. 기존 PR 번호를 반환한다. |
+| review_history | 닫힘 또는 병합 이력이 있다. 철회, 거절, 되돌리기를 확인하기 전 자동 재제안하지 않는다. |
+| retry_pr | 현재 기준 커밋의 직계 자식이고 원장 한 파일의 결과가 동일하다. 해당 브랜치에서 PR 생성만 재시도한다. |
+| rebuild_current | 같은 원장이 과거 브랜치에만 있다. 최신 재평가에 남은 행으로만 새 브랜치를 구성한다. |
+| new_proposal | 같은 결과가 없다. 현재 평가에서 통과한 행만 검토한다. |
+
+브랜치만 있고 PR이 없다는 사실로 이전 실패의 원인을 단정하지 않는다. API 오류, 목록 누락, 다른 저장소나 대상 브랜치, 동일 이름의 다른 원장, 잘못된 부모 커밋, 추가 파일, 기준 커밋 변경 시 중단한다. 현재 이름과 동일 원장이 남아 있는 과거 브랜치의 PR 이력을 조회한다. 이미 삭제된 다른 이름의 과거 브랜치 이력까지 전수 조사하지 않는다.
+
+## 권한이 있는 외부 실행 단계
+
+Actions의 두 작업은 읽기 전용이다. 검토용 인계 파일은 버전 2이며 이전 버전과 호환되지 않는다. 해당 단계의 소비자가 준비된 뒤 워크플로와 함께 전환한다. Actions에는 쓰기 토큰을 추가하지 않는다. 기존 자동화 설정 자체는 이 패치에 포함되지 않는다.
+
+깨끗한 최신 main 체크아웃에서 프로젝트 의존성을 설치하고 gh가 대상 저장소에 연결된 환경에서 실행한다. 성공한 같은 main 실행의 원본 파일과 인계 파일이 필요하다. PR 미리보기 자료는 사용할 수 없다. 아래 명령은 기본적으로 조회와 재평가만 한다.
+
+```sh
+node scripts/qualification/recoverProposal.mjs basic "$RUN_ID"
+node scripts/qualification/recoverProposal.mjs strict "$RUN_ID"
+```
+
+개별 검토 후 명시적으로 허용한 대상에만 마지막 인자 `--create-review-pr`를 붙인다. 이 옵션으로 가능한 쓰기는 제안용 Git 객체, 새 브랜치와 검토 PR 생성뿐이다. 승인, 기존 ref 갱신, 병합, 운영 배포 기능은 없다. 대상 작업이 0건이라 생략된 경우 인계 파일이 없으므로 해당 소비 단계를 실행하지 않는다.
+
+실제 플래너를 다시 실행해 같은 SHA에서도 기한 만료를 검사한다. 후보나 원장이 달라지면 새 평가를 기다린다. 현재 main과 head, 열린 PR, 충돌 여부를 다시 확인한다. 생성 실패 시 자동 반복하지 않는다. 같은 실행을 다시 확인할 때 이미 열린 PR은 건너뛰고 검증된 현재 브랜치만 재사용한다. 권한 부족은 권한 있는 기존 연결에서 해결한다. 응답이 불명확하면 PR과 ref를 재조회한다. GitHub의 상태 조회와 PR 생성은 단일 트랜잭션이 아니므로 생성 직전과 응답에서도 대조한다. 동시에 다른 변경이 생기면 생성된 PR도 재검토한다.
+
+개별 근거와 보류, 90일 조건, 사용 동의와 철회, 처방 해시, 집계 최소 20명, 사용자 기록, 최신 CI, 5개 배포 상태 및 6시간 간격을 그대로 유지한다. 운영 반영은 별도 절차를 따른다.

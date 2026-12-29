@@ -214,7 +214,7 @@ jobs:
         run: |
           set -euo pipefail
           gh pr view "$PR_NUMBER" --json files --jq '.files[].path' > "$RUNNER_TEMP/changed-paths"
-          if grep -Fxq '.github/workflows/qualification-approval-proposal.yml' "$RUNNER_TEMP/changed-paths" || grep -E '^scripts/qualification/(approvalIsolation|checkOpenApprovalPRs|approvalQueue)[.]mjs$' "$RUNNER_TEMP/changed-paths"; then
+          if grep -Fxq '.github/workflows/qualification-approval-proposal.yml' "$RUNNER_TEMP/changed-paths" || grep -E '^scripts/qualification/(approvalIsolation|checkOpenApprovalPRs|approvalQueue|identicalProposalOutput|proposalHandoff|proposalEligibility|recoverProposal)[.]mjs$' "$RUNNER_TEMP/changed-paths"; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/download-artifact@v4
@@ -233,7 +233,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
           for target in basic strict; do
             if [[ "$target" == basic ]]; then
               proposal="$RUNNER_TEMP/preview-basic/basic-care-proposal.json"
@@ -244,10 +243,7 @@ jobs:
               echo "$target: no actual candidates"
               continue
             fi
-            blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" "$target" "$proposal" "$RUNNER_TEMP/$target-preview-review.json")"
-            echo "$target: blockers=$blockers (review only)"
-            duplicate="$(node scripts/qualification/identicalProposalOutput.mjs "$target" "$proposal")"
-            echo "$target: identical previous ledger output=${duplicate:-none} (review only)"
+            node scripts/qualification/proposalHandoff.mjs "$target" "$proposal" "$RUNNER_TEMP/$target-preview-review.json" "$RUNNER_TEMP/$target-independent-preview-review.json"
           done
           git diff --exit-code
       - uses: actions/upload-artifact@v4
@@ -264,70 +260,30 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      contents: write
+      contents: read
       pull-requests: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: qualification-approval-proposal
           path: ${{ runner.temp }}
-      - name: Prepare verified proposal branch for authorized review, never merge or deploy
+      - name: Classify strict proposal for authorized review
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; retry on next run'
-            exit 0
-          fi
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" strict "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-independent-review.json")"
-          if [[ -n "$blockers" ]]; then
-            echo "Approval registry PR already open: $blockers"
-            exit 0
-          fi
-          branch="automation/qualification-${GITHUB_SHA:0:12}"
-          handoff() {
-            local ref="$1" reason="$2" remote_sha
-            remote_sha="$(git ls-remote --exit-code --heads origin "refs/heads/$ref" | cut -f1)"
-            if [[ "$reason" == new_branch && "$remote_sha" != "$(git rev-parse HEAD)" ]]; then
-              echo 'Pushed proposal head mismatch' >&2
-              return 1
-            fi
-            node scripts/qualification/proposalHandoff.mjs strict "$GITHUB_SHA" "$ref" "$remote_sha" "$reason" "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-proposal-handoff.json" | tee -a "$GITHUB_STEP_SUMMARY"
-          }
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            echo 'Proposal branch already exists; inspect before retry'
-            handoff "$branch" existing_branch
-            exit 0
-          fi
-          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/catalogRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.approvals)!==JSON.stringify([...current,...p.added]))throw Error("Non-append proposal");fs.writeFileSync(file,JSON.stringify(p.approvals,null,2)+"\n")' "$RUNNER_TEMP/qualification-proposal.json"
-          duplicate="$(node scripts/qualification/identicalProposalOutput.mjs strict "$RUNNER_TEMP/qualification-proposal.json")"
-          if [[ -n "$duplicate" ]]; then
-            echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
-            handoff "${duplicate#refs/heads/}" identical_previous_output
-            exit 0
-          fi
-          git switch -c "$branch"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/data/catalogRecommendationApprovals.json
-          git commit -m "Propose evidence-qualified recommendation profiles"
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; no push'
-            exit 0
-          fi
-          git push origin "$branch"
-          handoff "$branch" new_branch
+          node scripts/qualification/proposalHandoff.mjs strict "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-proposal-handoff.json" "$RUNNER_TEMP/strict-independent-review.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
 
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
           name: strict-proposal-handoff
           path: ${{ runner.temp }}/strict-proposal-handoff.json
-          if-no-files-found: ignore
+          if-no-files-found: error
           retention-days: 7
 
       - uses: actions/upload-artifact@v4
@@ -344,70 +300,30 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      contents: write
+      contents: read
       pull-requests: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: basic-care-approval-proposal
           path: ${{ runner.temp }}
-      - name: Prepare separate basic-care proposal branch for authorized review, never merge
+      - name: Classify basic proposal for authorized review
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; retry on next run'
-            exit 0
-          fi
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" basic "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-independent-review.json")"
-          if [[ -n "$blockers" ]]; then
-            echo "Approval registry PR already open: $blockers"
-            exit 0
-          fi
-          branch="automation/qualification-basic-${GITHUB_SHA:0:12}"
-          handoff() {
-            local ref="$1" reason="$2" remote_sha
-            remote_sha="$(git ls-remote --exit-code --heads origin "refs/heads/$ref" | cut -f1)"
-            if [[ "$reason" == new_branch && "$remote_sha" != "$(git rev-parse HEAD)" ]]; then
-              echo 'Pushed proposal head mismatch' >&2
-              return 1
-            fi
-            node scripts/qualification/proposalHandoff.mjs basic "$GITHUB_SHA" "$ref" "$remote_sha" "$reason" "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-proposal-handoff.json" | tee -a "$GITHUB_STEP_SUMMARY"
-          }
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            echo 'Proposal branch already exists; inspect before retry'
-            handoff "$branch" existing_branch
-            exit 0
-          fi
-          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/basicCareRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.registry)!==JSON.stringify({...current,records:[...current.records,...p.added]}))throw Error("Non-append basic proposal");fs.writeFileSync(file,JSON.stringify(p.registry,null,2)+"\n")' "$RUNNER_TEMP/basic-care-proposal.json"
-          duplicate="$(node scripts/qualification/identicalProposalOutput.mjs basic "$RUNNER_TEMP/basic-care-proposal.json")"
-          if [[ -n "$duplicate" ]]; then
-            echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
-            handoff "${duplicate#refs/heads/}" identical_previous_output
-            exit 0
-          fi
-          git switch -c "$branch"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/data/basicCareRecommendationApprovals.json
-          git commit -m "Propose reviewed basic-care recommendation records"
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; no push'
-            exit 0
-          fi
-          git push origin "$branch"
-          handoff "$branch" new_branch
+          node scripts/qualification/proposalHandoff.mjs basic "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-proposal-handoff.json" "$RUNNER_TEMP/basic-independent-review.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
 
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
           name: basic-proposal-handoff
           path: ${{ runner.temp }}/basic-proposal-handoff.json
-          if-no-files-found: ignore
+          if-no-files-found: error
           retention-days: 7
 
       - uses: actions/upload-artifact@v4
