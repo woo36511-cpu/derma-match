@@ -4424,8 +4424,8 @@
     }
   ],
   "latestSearchPublicationVerification": {
-    "checkedAt": "2026-12-29T09:56:18.219Z",
-    "main": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+    "checkedAt": "2026-12-29T11:00:15Z",
+    "main": "8dcf2f897d8cb82fc1e58c017da4cdc50f5a01cc",
     "previousPublication": {
       "run": 52427877617,
       "attempt": 2,
@@ -4794,31 +4794,15 @@
     "pendingProduction": {
       "baseProduction": "94f395be86b0a599e57f98dc791d3cde201f7828",
       "plannedReviewedMain": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
-      "ciRun": 52495699579,
-      "latestActualRequestKst": "2026-12-29T13:06:10.783+09:00",
-      "productionRequestsToday": 3,
+      "ciRun": 52499709435,
+      "latestActualRequestKst": "2026-12-29T19:59:28.480+09:00",
+      "productionRequestsToday": 4,
       "earliestKst": "2026-12-29T19:06:11+09:00",
       "pendingBasicApprovalRecords": 11,
       "pendingSearchRawUniqueIds": 14,
       "pendingFormulaNew": 0,
       "pendingPhotos": 0,
       "gate": "Latest main full app regression and five status publication gate. Six-hour timing and actual request cap must be refreshed before Vercel.",
-      "latestPrecheck": {
-        "checkedAt": "2026-12-29T10:17:59.080Z",
-        "testedMain": "bfccd6b3fd5969c854f4c9af7bbba6dd94f37d29",
-        "appRegressionRun": 52495699579,
-        "qualificationProposalRun": 52495699687,
-        "eligibleTimePassed": true,
-        "productionRequestsKst": 3,
-        "productionAlias": "dearsince.vercel.app",
-        "lastProductionSha": "94f395be86b0a599e57f98dc791d3cde201f7828",
-        "vercelRequested": false,
-        "independentInProgressPr": [
-          1397,
-          1398
-        ],
-        "reason": "Exact latest main app regression remains active. The validated app and adaptive survey shards passed, remaining shard and build gates still await completion."
-      },
       "exactMainRuntime": {
         "canonicalSearch": 9441,
         "rawRetail": 4996,
@@ -4839,6 +4823,59 @@
         "app": 52499709435,
         "approvalProposal": 52499709640,
         "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58"
+      },
+      "newRequestThisRun": true,
+      "requestedDeploymentId": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+      "fromRegularRun": 52480537851,
+      "status": "production_build_started",
+      "validatedJobs": 5,
+      "requestGuard": {
+        "ok": true,
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "last": "dpl_9uhV1aa4ZkUApAtZqCegGVh3NzCX",
+        "lastRequested": "2026-12-29T04:06:10.783Z",
+        "sameDay": 3,
+        "regular": 52480537851,
+        "ci": 52499709435,
+        "jobs": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ],
+        "gate": [
+          {
+            "s": "in_progress",
+            "expected": 4,
+            "observed": 4,
+            "publication": []
+          },
+          {
+            "s": "queued",
+            "expected": 5,
+            "observed": 5,
+            "publication": []
+          },
+          {
+            "s": "waiting",
+            "expected": 0,
+            "observed": 0,
+            "publication": []
+          },
+          {
+            "s": "requested",
+            "expected": 0,
+            "observed": 0,
+            "publication": []
+          },
+          {
+            "s": "pending",
+            "expected": 0,
+            "observed": 0,
+            "publication": []
+          }
+        ]
       }
     },
     "staffUpstreamFilter": {
@@ -4853,7 +4890,12 @@
       "localTests": "81/81",
       "rawCollectorAndCheckpoint": true,
       "searchPublicationGuardMaintained": true,
-      "productionApplied": false
+      "productionApplied": false,
+      "mergeCommit": "8dcf2f897d8cb82fc1e58c017da4cdc50f5a01cc",
+      "fullCi": 52498467522,
+      "fullCiConclusion": "success",
+      "status": "merged_upstream_filter",
+      "appCatalogOutputChanged": false
     },
     "productionLatestLiveSearchSample": {
       "checkedAt": "2026-12-29T10:19:30.513Z",
@@ -4879,6 +4921,17 @@
         "operatingSearchVerified": false
       },
       "fationCurrentSourceReview": "brand coverage ledger includes independent exact 300mL and 60mL holds"
+    },
+    "pointAnd1399": {
+      "id": "listed:0c236a4efe6a71f206af95ab",
+      "pr": 1399,
+      "head": "4e8080cbff270aa0f8f38b01dbe1289a1a861716",
+      "searchListingCandidates": 1,
+      "newUniqueFormulas": 0,
+      "status": "pending_exact_head_full_ci",
+      "imageHandoff": "e16822e8e2c5e43ff7b503f053c16285138b0ebc",
+      "formulaHandoff": "00fb1ffa861411d9b7e74a041ec013fdf308e6e8",
+      "brandLedger": "259bed7930df5d71529cadb1a422e4b9d9dad4fb"
     }
   }
 }
