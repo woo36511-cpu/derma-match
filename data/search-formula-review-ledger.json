@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:49:23.497Z",
+  "updatedAt": "2026-12-29T08:58:32.075Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -111801,6 +111801,24 @@
       "additionalDisclosureUrl": null,
       "disclosureLeadUrls": [],
       "sourceObservation": "국내 단품 검색 식별. 전체 고시 판독 및 현행 처방 검수는 전성분 담당 확인 필요. 묶음 페이지는 해당 구성품 고시 위치 확인용."
+    },
+    "lookup:anua:622": {
+      "id": "lookup:anua:622",
+      "name": "아누아 어성초 70 데일리 로션",
+      "brand": "아누아",
+      "category": "moisturizer",
+      "volume": "200ml",
+      "market": "KR",
+      "sourceProductId": "622",
+      "sourceUrl": "https://m.anua.kr/product/detail.html?cate_no=1&display_group=6&product_no=622",
+      "searchMergeCommit": "540c799011bb897f8de8eba32a1161a6e0fbdf0c",
+      "observedAt": "2026-12-29T08:58:32.075Z",
+      "status": "search_merged_pending_formula_review",
+      "officialProductInfoAvailable": true,
+      "additionalDisclosureUrl": null,
+      "sourceObservation": "공식 공개 특가의 리뉴얼 전 200mL 제품. 신제품 497과 전성분 혼용 금지. 최신 공식 아티팩트는 full_formula_or_identity_unconfirmed.",
+      "sourceAuditArtifact": 18129362513,
+      "searchTitleCorrectionPr": 1395
     }
   },
   "formulaRecoverySerialHandoff": {
@@ -116236,6 +116254,33 @@
         }
       ],
       "nextAction": "Check latest head CI #1390 first, then #1391/#1392/#1382 serially on latest main; actual combined replay, compatibility, original evidence preservation, mergeable and five-state publication gate before any SHA-pinned merge. Brand owner coordinates existing schedule; no separate production deployment."
+    },
+    "brandPublicationPreflightHandoff20261229_1758": {
+      "observedAt": "2026-12-29T08:58:32.075Z",
+      "run": 52480537851,
+      "checkout": "77a160f8763f6b04f6e2459058f2748bef8187a4",
+      "sourceRun": 52467885047,
+      "sourceOfficialFormulaArtifact": 18122229431,
+      "stagedFormulas": 532,
+      "formulaPreflight": {
+        "passed": 47,
+        "failed": 5,
+        "suites": [
+          "basicCareQualificationProposal.test.js",
+          "basicCareApprovedOptions.test.js"
+        ]
+      },
+      "searchCommit": "540c799011bb897f8de8eba32a1161a6e0fbdf0c",
+      "existingRepair": {
+        "pr": 1390,
+        "head": "67df1b0f90cd56ab6f58baedfc73b78e087f329d",
+        "latestObservedCI": [
+          52476291099,
+          52476291160
+        ],
+        "onActual532Focused": "52/52 previously verified",
+        "notes": "check compatibility against current main and merge single repair through formula owner; no CI or scheduled rerun by brand task"
+      }
     }
   }
 }
