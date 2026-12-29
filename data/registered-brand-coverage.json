@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:44:55Z",
+  "updatedAt": "2026-12-29T13:48:34Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -109217,7 +109217,39 @@
         "regularRunNotObserved": true,
         "recoveryRun": 52530206250,
         "recoveryOutcome": "outside_window_no_dispatch_at_22_25",
-        "requiresFollowup": true
+        "requiresFollowup": true,
+        "automaticRecoveryRun": 52533924619,
+        "recoveredPublicationRun": 52533993208,
+        "recoveredAt": "2026-12-29T13:46:53Z",
+        "recoveredHead": "bd157c8e453bfdd7c34d1632a6b138bb1283e33c",
+        "status": "in_progress"
+      },
+      "brandEvidenceBatch": {
+        "run": 52533228799,
+        "artifact": 18149613954,
+        "checks": 24,
+        "products": 4715,
+        "roughNewRawIdsAfterThreeIndexAndPriorDiscoveryComparison": 210,
+        "verifiedNewIds": 1,
+        "brandDirectoryCandidates": 5,
+        "duplicateMatches": [
+          {
+            "id": "lookup:fully:377",
+            "existing": "listed:9fb971251c375c5f637ccd3b"
+          },
+          {
+            "id": "lookup:arencia:207",
+            "existing": "listed:45fef64914f0b88e0b2f6718"
+          }
+        ],
+        "newExactCandidatePendingMergeGuard": {
+          "id": "lookup:arencia:182",
+          "category": "toner",
+          "volume": "90매",
+          "officialUrl": "https://www.arencia.com/product/detail.html?cate_no=86&display_group=1&product_no=182",
+          "source": "국내 공식 SKU 182 단품 90매 가격 및 발송 안내 확인. 실제 게시 중이므로 현행 아티팩트/최신 카탈로그와 중복 재확인 후 처리."
+        },
+        "next": "공식 후보 원장과 기존 국내 SKU 및 검색 aliases 대조. 풀리 377, 아렌시아 207 중복 재등록 금지. 아렌시아 182 우선. 국내 판별·단종·범위 미확인은 별도 확인."
       }
     }
   },
