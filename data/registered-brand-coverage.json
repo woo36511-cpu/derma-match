@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:56:55Z",
+  "updatedAt": "2026-12-29T12:58:20Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -91822,7 +91822,33 @@
         "serum": "집중케어 공개 색인 21행 표기; 세트/아이크림 포함, 실제 끝 및 상세 미확인",
         "moisturizer": "공식 색인 9개 열람, 기존 C5 제외한 상세 확인 대기"
       },
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "listed:a6866237982765e0be93fbe6",
+          "name": "폴라초이스 스킨 발란싱 클렌저 473ml",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "cleanser",
+          "volume": "473ml",
+          "sourceProductId": "A000000144053",
+          "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144053",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-29T12:58:20Z",
+          "registration": "verified_new_size_sku_queued_after_current_search_pr",
+          "stockStatus": "domestic_single_item_order_controls_visible",
+          "existingRelatedId": "listed:ac29555bda38b9da060fb69a",
+          "officialIdentityUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/115-1150.html",
+          "candidateImageUrl": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0014/A00000014405307ko.jpg?l=ko",
+          "photoSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144053",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "evidenceUrls": [
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144053",
+            "https://www.hwahae.co.kr/goods/80570"
+          ],
+          "notes": "국내 올리브영 473ml 단품 구매 버튼과 현재 표시 48,000원 확인. 기존 237ml ID와 별개 판매처 SKU. 처방 동일성 미추정. 공식 목록의 355ml 토너는 용량 옵션 신호이며 독립 국내 판매 SKU 미확인."
+        }
+      ],
       "unconfirmed": [
         "공식몰 목록 및 상세 직접 열기 결과 로고 1줄만 반환; 검색 인덱스는 후보 실마리로만 사용. 실제 페이지네이션 및 사이트맵 미확인.",
         "대체 29CM 상품번호 106635도 직접 본문 0줄. 독립 상세 직접 확인 전 검색 등록하지 않음.",
@@ -91929,7 +91955,18 @@
           "status": "index_hint_direct_detail_pending",
           "discontinuedStatus": "unconfirmed"
         }
-      ]
+      ],
+      "latestSizeOptionReview": {
+        "checkedAt": "2026-12-29T12:58:20Z",
+        "matchedExistingIds": [
+          "listed:ac29555bda38b9da060fb69a",
+          "listed:4b9c4c85d87b7dd312e81b5e"
+        ],
+        "newCandidateIds": [
+          "listed:a6866237982765e0be93fbe6"
+        ],
+        "next": "현재 retail 검색 등록 PR CI 이후 최신 main에서 중복 재대조하고 확정된 473ml SKU 검색 등록 및 사진·전성분 인계. 355ml 토너는 국내 해당 용량 개별 판매처 SKU 확인."
+      }
     },
     "풀리": {
       "brand": "풀리",
@@ -109125,6 +109162,13 @@
       "newlyMergedRecommendation1369": {
         "sha": "fe912558734adc221b0f3ae90621456e936bbc49",
         "productionIncluded": false
+      },
+      "additionalVerifiedCandidate": {
+        "id": "listed:a6866237982765e0be93fbe6",
+        "listingUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000144053",
+        "status": "verified_and_queued",
+        "sourcePlatform": "oliveyoung",
+        "crossReference": "https://www.hwahae.co.kr/goods/80570"
       }
     }
   },
