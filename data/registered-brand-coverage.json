@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:50:23.229Z",
+  "updatedAt": "2026-12-29T10:53:14Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "파파레서피",
+  "nextBrandKey": "포인트앤",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -90031,19 +90031,10 @@
           "mergeCommit": "ef7ae055fd83a9337fb4bc39f876f09aa0f0edda"
         }
       ],
-      "identityReviewPending": [
-        {
-          "sourceProductId": "1405",
-          "name": "블레미쉬 크림 50/100ml 옵션",
-          "existingId": "listed:c9d581f7469efe864d2b920d",
-          "sourceUrl": "https://paparecipe.com/product/%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%ED%81%AC%EB%A6%BC-50ml-100ml-%ED%83%9D1/1405/category/293/display/1/",
-          "reason": "블레미쉬 크림 공식 SKU 1405의 50/100ml 선택형과 기존 올리브영 100ml ID는 옵션/리뉴얼 동일성 및 50ml 단품을 분리 대조.",
-          "discontinuedStatus": "unconfirmed"
-        }
-      ],
+      "identityReviewPending": [],
       "unconfirmed": [
         "공개 사이트맵 조회 불가. 전체 4페이지가 목록에 표시된 마지막 페이지이며 날짜가 다른 공개 스냅샷의 전시 행이 달라 국내 판매처 전체는 미확인.",
-        "블레미쉬 크림 공식 SKU 1405의 50/100ml 선택형과 기존 올리브영 100ml ID는 옵션/리뉴얼 동일성 및 50ml 단품을 분리 대조.",
+        "블레미쉬 크림 SKU 1405의 50/100ml 옵션과 50ml 별도 판촉 SKU 1391을 대조. 100ml는 기존 검색 ID와 연결했고 국내 현행 처방 동일성은 전성분 검수로 인계.",
         "올리브영 브랜드관 상품 목록이 로드되지 않아 끝 페이지 미확인. G마켓 공식 스토어 상품 표본과 코스트코 묶음은 중복 제외."
       ],
       "latestBlemishCreamOptionVerification20261229": {
@@ -90067,6 +90058,20 @@
         "newUniqueRegistered": 0,
         "formulaVerifiedByBrand": false,
         "photosPublished": 0
+      },
+      "sourceRechecks": {
+        "blemishCream1405": {
+          "sourceProductId": "1405",
+          "name": "블레미쉬 크림 50/100ml 옵션",
+          "existingId": "listed:c9d581f7469efe864d2b920d",
+          "sourceUrl": "https://paparecipe.com/product/detail.html?product_no=1405",
+          "reason": "공식 1405의 50/100ml 옵션 및 공동 고시를 확인. 1391은 50ml 첫구매 옵션으로 중복 제외. 100ml 검색 ID는 보존하고 현행 처방 판정은 독립 검수 큐에 인계.",
+          "discontinuedStatus": "unconfirmed",
+          "checkedAt": "2026-12-29T10:53:14Z",
+          "retailSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000236828",
+          "status": "existing_100ml_source_handed_off",
+          "formulaHandoffCommit": "f6edac3b62c9de43626fdcaaefc6c546bb9c09a2"
+        }
       }
     },
     "퍼셀": {
@@ -90315,12 +90320,18 @@
           "sourceProductId": "49",
           "name": "픽셀바이옴 유산균 포어 리파이닝 페이셜 미스트 55ml",
           "sourceUrl": "https://www.purcell.kr/product/detail.html?cate_no=43&display_group=1&product_no=49",
-          "reason": "토너/미스트 묶음 공식 분류는 확인, 토너 단계 용도 추가 확인 대기"
+          "reason": "공식몰 및 올리브영 일반 단품에서 국내 페이셜 미스트 55ml 동일 제품 확인. 2·3개입과 호빵맨 기획은 묶음/부속품 변형. 공식 사용법·판매자 고시에서 토너 단계 사용 여부는 확인하지 못함. 화해·글로우픽 공개 검색에서 동일 제품의 사용법 근거 미확인.",
+          "checkedAt": "2026-12-29T10:53:14Z",
+          "retailSourceUrl": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200644",
+          "retailProductId": "A000000200644",
+          "volume": "55ml",
+          "verificationLevel": "domestic_product_identity_confirmed_routine_role_pending",
+          "nextStep": "동일 SKU의 공식 사용법 상세 또는 판매자 사용 고시에서 토너 단계 확인 후 검색 분류 재검토."
         }
       ],
       "unconfirmed": [
         "올리브영 브랜드관 본문 상품행·끝 페이지와 사이트맵 확인 불가. 전체 43의 실제 1~3은 확인했으나 독립 판매처 전체는 미확인.",
-        "공식 토너/미스트 분류의 페이셜 미스트 49는 상세 본문에서 토너 단계 사용을 확정하지 못해 보류.",
+        "퍼셀 49/A000000200644는 공식몰·올리브영에서 국내 얼굴용 55ml 단품을 확인. 토너 단계 사용법의 공식 또는 판매자 근거 미확인으로 검색 분류만 보류.",
         "유산균 원액 20/30/55ml, 글루타치온 20/30/55ml, 펩타이드 20/30ml, 토너 150/300ml: 별도 단품 용량으로 유지하며 국내 처방 동일성은 독립 검수로 인계. 인기 기존 크림 4종은 중복 제외.",
         "공식 라인 103의 부스터샷 1개입은 기존 5/10개입과 동일 소포장 수량 옵션으로 신규 제품 수 제외. 클렌저는 조회 범위에서 발견하지 못했으며 국내 전수 부재 확정 아님."
       ]
