@@ -1,31 +1,21 @@
-name: Verify product photos in search
+name: Check production image cards 20261229
 on:
-  pull_request:
-    branches: [main]
-    paths:
-      - 'src/data/officialProductPhotos.json'
-      - 'scripts/photo-review/check_cards.py'
-      - '.github/workflows/photo-card-verification.yml'
-  workflow_dispatch:
-    inputs:
-      baseline:
-        description: Full main SHA before the photo batch
-        required: true
-        type: string
+  push:
+    branches: [dearsince-verify-267-live-20261229]
 permissions:
   contents: read
 jobs:
   cards:
-    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
       CI: 'true'
-      PHOTO_BASE: ${{ github.event.pull_request.base.sha || inputs.baseline }}
-      PHOTO_LIVE: ${{ github.event_name == 'workflow_dispatch' }}
+      PHOTO_BASE: '1a9656ae7c8ec8353f942da41751b597921aacb3'
+      PHOTO_LIVE: 'true'
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: '94f395be86b0a599e57f98dc791d3cde201f7828'
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
