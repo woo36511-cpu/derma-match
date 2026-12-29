@@ -949,3 +949,24 @@ test("the new facial catalogues preserve verified uses and exclude misleading li
       assert.match(results[0].image, /\/web\/product\/\d+\.jpg$/);
   }
 });
+
+test("VT pharmacy RX 1632 is a sunscreen without reclassifying other essences", () => {
+  const row = (id, title) => `<a class="name" href="/product/detail.html?product_no=${id}">${title}</a>`;
+  const html = row(1632, "피디알엔 모이스트 톤업 선 에센스 RX 60ml") +
+    row(1730, "피디알엔 모이스트 에센스 60ml");
+  assert.deepEqual(extractOfficialListings(html, "vt", stores.vt).map(({ id, category, volume }) => [id, category, volume]), [
+    ["lookup:vt:1632", "sunscreen", "60ml"],
+    ["lookup:vt:1730", "serum", "60ml"],
+  ]);
+});
+
+test("Anua 622 search title strips the verified image-alt suffix without replacing the SKU", () => {
+  const row = (id, title) => `<div class="name"><a href="/product/detail.html?product_no=${id}">${title}</a></div>`;
+  const catalog = row(622, "어성초 70 데일리 로션 200mL - ANUA 보습 스킨케어 제품 이미지") +
+    row(497, "어성초 77 히알루론산 수분 진정 로션 200mL");
+  const results = extractOfficialListings(catalog, "anua", stores.anua);
+  assert.deepEqual(results.map(({ id, name, category, volume }) => [id, name, category, volume]), [
+    ["lookup:anua:622", "아누아 어성초 70 데일리 로션", "moisturizer", "200ml"],
+    ["lookup:anua:497", "아누아 어성초 77 히알루론산 수분 진정 로션", "moisturizer", "200ml"],
+  ]);
+});
