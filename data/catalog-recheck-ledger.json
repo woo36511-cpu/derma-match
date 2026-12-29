@@ -4424,7 +4424,7 @@
     }
   ],
   "latestSearchPublicationVerification": {
-    "checkedAt": "2026-12-29T08:57:28.826Z",
+    "checkedAt": "2026-12-29T08:58:51.180Z",
     "main": "97730cc5d957b8cf31ab178da506df3db3092968",
     "previousPublication": {
       "run": 52427877617,
@@ -4506,7 +4506,19 @@
       "keepFamilySaleSku": "lookup:anua:610",
       "fixPr": 1395,
       "fixHead": "ae207e0008279dff6a14be4ef7ce9999bafc7855",
-      "replayTotalUnchanged": 4511
+      "replayTotalUnchanged": 4511,
+      "handoff": {
+        "photo": {
+          "commit_sha": "79ea5153850963afbb73700b1c9978d76b452fda",
+          "content_sha": "e44f446cd67d2f87f7a1939cc4732b433ac3b09e"
+        },
+        "formula": {
+          "commit_sha": "24548a696159763bdd2dc9ce7c3710c9a39acfea",
+          "content_sha": "df228683fc1a4d889118ec41e1f5fbdb1190c9ca"
+        },
+        "sourceImageArtifact": 18129451973,
+        "referenceReviewPending": true
+      }
     },
     "qualifying1372": {
       "productionIncludes": true,
@@ -4644,6 +4656,29 @@
         ]
       ]
     ],
-    "next": "Existing production slot after latest required CI; verify alias and actual new search, photograph only with independent photo worker and approval status only with recommendation owner. Recheck Anua sale after dated offer ends and keep the renewal SKU separate."
+    "next": "Existing production slot after latest required CI; verify alias and actual new search, photograph only with independent photo worker and approval status only with recommendation owner. Recheck Anua sale after dated offer ends and keep the renewal SKU separate.",
+    "nextDiscovery": {
+      "run": 52480848048,
+      "status": "success",
+      "discoveryArtifact": 18129451973,
+      "auditArtifact": 18129362513,
+      "formulaArtifact": 18130082194,
+      "quantitativeArtifact": 18128289708,
+      "previousRun": 52467885047,
+      "officialRows": 4390,
+      "brands": 169,
+      "coverageEntries": 177,
+      "newIds": 0,
+      "missingIds": 0,
+      "changedRows": 31,
+      "imageOnly": 23,
+      "identityOrSourceChanged": 8,
+      "changedIdentityBrands": [
+        "시오리스"
+      ],
+      "parnellMatches": 0,
+      "anua622NewOfficialImageReference": 1,
+      "next": "Inspect Sioris shifted category URLs and SKU 41 visible name against its independently registered identity before promoting a change."
+    }
   }
 }
