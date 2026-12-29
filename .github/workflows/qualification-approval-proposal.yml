@@ -9,6 +9,14 @@ on:
       - 'src/utils/practicalBasicCareReview.js'
       - 'src/utils/dailyBasicCareReview.js'
       - 'src/utils/dailyFormulaFit.js'
+      - 'src/utils/quantitativeFacts.js'
+      - 'src/utils/publicQuantities.js'
+      - 'src/utils/quantitativeRanking.js'
+      - 'src/utils/quantitativeEvidence.test.js'
+      - 'src/data/quantitativeObservationReview.json'
+      - 'src/utils/publicProductComparison.js'
+      - 'src/utils/publicProductComparison.test.js'
+      - 'src/utils/basicCareSameFormulaRecheck.test.js'
       - 'src/utils/dailyFormulaFit.test.js'
       - 'src/utils/internalCompositionComparison.js'
       - 'src/utils/dailyBasicCareReview.test.js'
@@ -22,12 +30,27 @@ on:
       - 'src/utils/basicCareReviewEvidence.js'
       - 'src/utils/basicCareSlotPolicy.test.js'
       - 'src/components/BasicCareApprovalOptions.jsx'
+      - 'src/components/BasicCareApprovalOptions.test.jsx'
       - 'src/utils/basicCareEvidenceFacts.test.js'
       - 'src/data/basicCareAlternateEvidence.json'
       - 'src/utils/basicCareSlotPolicy.js'
       - 'src/utils/qualificationAvailabilityBlocked.js'
       - 'src/data/basicCareRecommendationApprovals.json'
       - 'src/data/verifiedRoutineFormulas.json'
+      - 'src/data/cleanserOfficialFormats.json'
+      - 'src/data/qualificationFunctionalReviewRecords.json'
+      - 'src/utils/discontinuedProducts.js'
+      - 'src/utils/productExperienceIdentity.js'
+      - 'src/utils/qualificationFunctionalReview.js'
+      - 'src/utils/fieldEvidenceTiers.js'
+      - 'src/data/catalogRecommendationApprovals.json'
+      - 'src/utils/getAdultFacialScopeIssue.js'
+      - 'src/utils/cleanserUsageEvidence.js'
+      - 'src/utils/provisionalCareCandidates.js'
+      - 'src/utils/routineLookup.js'
+      - 'src/utils/productCatalog.js'
+      - 'src/utils/relatedBasicCareApprovalConflict.js'
+      - 'src/utils/qualificationFunctionalReviewRecords.js'
       - 'src/utils/qualificationListings.js'
       - 'src/utils/listedFormulaBridge.js'
       - 'src/data/retailRoutineLookup.json'
@@ -46,6 +69,14 @@ on:
       - 'src/utils/practicalBasicCareReview.js'
       - 'src/utils/dailyBasicCareReview.js'
       - 'src/utils/dailyFormulaFit.js'
+      - 'src/utils/quantitativeFacts.js'
+      - 'src/utils/publicQuantities.js'
+      - 'src/utils/quantitativeRanking.js'
+      - 'src/utils/quantitativeEvidence.test.js'
+      - 'src/data/quantitativeObservationReview.json'
+      - 'src/utils/publicProductComparison.js'
+      - 'src/utils/publicProductComparison.test.js'
+      - 'src/utils/basicCareSameFormulaRecheck.test.js'
       - 'src/utils/dailyFormulaFit.test.js'
       - 'src/utils/internalCompositionComparison.js'
       - 'src/utils/dailyBasicCareReview.test.js'
@@ -59,12 +90,20 @@ on:
       - 'src/utils/basicCareReviewEvidence.js'
       - 'src/utils/basicCareSlotPolicy.test.js'
       - 'src/components/BasicCareApprovalOptions.jsx'
+      - 'src/components/BasicCareApprovalOptions.test.jsx'
       - 'src/utils/basicCareEvidenceFacts.test.js'
       - 'src/data/basicCareAlternateEvidence.json'
       - 'src/utils/basicCareSlotPolicy.js'
       - 'src/utils/qualificationAvailabilityBlocked.js'
       - 'src/data/basicCareRecommendationApprovals.json'
       - 'src/data/verifiedRoutineFormulas.json'
+      - 'src/data/cleanserOfficialFormats.json'
+      - 'src/data/qualificationFunctionalReviewRecords.json'
+      - 'src/utils/discontinuedProducts.js'
+      - 'src/utils/productExperienceIdentity.js'
+      - 'src/utils/fieldEvidenceTiers.js'
+      - 'src/utils/provisionalCareCandidates.js'
+      - 'src/utils/relatedBasicCareApprovalConflict.js'
       - 'src/utils/qualificationListings.js'
       - 'src/utils/listedFormulaBridge.js'
       - 'src/data/retailRoutineLookup.json'
@@ -113,7 +152,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs
+      - run: node --test scripts/qualification/evaluate.test.mjs scripts/qualification/approvalQueue.test.mjs scripts/qualification/unifiedReviewQueue.test.mjs scripts/qualification/dailyBasicCareReview.test.mjs scripts/qualification/identicalProposalOutput.test.mjs scripts/qualification/qualificationTriggerCoverage.test.mjs scripts/qualification/proposalHandoff.test.mjs
       - name: Build and check append-only proposal
         env:
           CI: 'true'
@@ -137,6 +176,9 @@ jobs:
           path: ${{ runner.temp }}/unified-review-queue.json
           if-no-files-found: error
           retention-days: 7
+      - run: node --test scripts/qualification/collectQuantitativeEvidence.test.mjs
+      - name: Check public quantities and comparable measurements
+        run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/quantitativeEvidence.test.js src/components/BasicCareApprovalOptions.test.jsx src/utils/publicProductComparison.test.js src/utils/fieldEvidenceTiers.test.js
       - name: Check daily minimum runtime regression
         run: npm test -- --watchAll=false --runInBand --runTestsByPath src/utils/dailyBasicCareReview.test.js src/utils/dailyFormulaFit.test.js
       - name: Check legacy restoration and restricted basic-care runtime
@@ -187,7 +229,7 @@ jobs:
         run: |
           set -euo pipefail
           gh pr view "$PR_NUMBER" --json files --jq '.files[].path' > "$RUNNER_TEMP/changed-paths"
-          if grep -Fxq '.github/workflows/qualification-approval-proposal.yml' "$RUNNER_TEMP/changed-paths" || grep -E '^scripts/qualification/(approvalIsolation|checkOpenApprovalPRs|approvalQueue)[.]mjs$' "$RUNNER_TEMP/changed-paths"; then
+          if grep -Fxq '.github/workflows/qualification-approval-proposal.yml' "$RUNNER_TEMP/changed-paths" || grep -E '^scripts/qualification/(approvalIsolation|checkOpenApprovalPRs|approvalQueue|identicalProposalOutput|proposalHandoff|proposalEligibility|recoverProposal)[.]mjs$' "$RUNNER_TEMP/changed-paths"; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/download-artifact@v4
@@ -206,7 +248,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
           for target in basic strict; do
             if [[ "$target" == basic ]]; then
               proposal="$RUNNER_TEMP/preview-basic/basic-care-proposal.json"
@@ -217,10 +258,7 @@ jobs:
               echo "$target: no actual candidates"
               continue
             fi
-            blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" "$target" "$proposal" "$RUNNER_TEMP/$target-preview-review.json")"
-            echo "$target: blockers=$blockers (review only)"
-            duplicate="$(node scripts/qualification/identicalProposalOutput.mjs "$target" "$proposal")"
-            echo "$target: identical previous ledger output=${duplicate:-none} (review only)"
+            node scripts/qualification/proposalHandoff.mjs "$target" "$proposal" "$RUNNER_TEMP/$target-preview-review.json" "$RUNNER_TEMP/$target-independent-preview-review.json"
           done
           git diff --exit-code
       - uses: actions/upload-artifact@v4
@@ -237,52 +275,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: qualification-approval-proposal
           path: ${{ runner.temp }}
-      - name: Open a review PR only, never merge or deploy
+      - name: Classify strict proposal for authorized review
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; retry on next run'
-            exit 0
-          fi
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" strict "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-independent-review.json")"
-          if [[ -n "$blockers" ]]; then
-            echo "Approval registry PR already open: $blockers"
-            exit 0
-          fi
-          branch="automation/qualification-${GITHUB_SHA:0:12}"
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            echo 'Proposal branch already exists; inspect before retry'
-            exit 0
-          fi
-          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/catalogRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.approvals)!==JSON.stringify([...current,...p.added]))throw Error("Non-append proposal");fs.writeFileSync(file,JSON.stringify(p.approvals,null,2)+"\n")' "$RUNNER_TEMP/qualification-proposal.json"
-          duplicate="$(node scripts/qualification/identicalProposalOutput.mjs strict "$RUNNER_TEMP/qualification-proposal.json")"
-          if [[ -n "$duplicate" ]]; then
-            echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
-            exit 0
-          fi
-          git switch -c "$branch"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/data/catalogRecommendationApprovals.json
-          git commit -m "Propose evidence-qualified recommendation profiles"
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; no push'
-            exit 0
-          fi
-          git push origin "$branch"
-          gh pr create --base main --head "$branch" --title "Evidence-qualified recommendation approval proposal" --body "Append-only approval proposals from the current verified formula and reviewed evidence inputs. Verify all repository checks and evidence before merging; no automatic merge or deployment."
+          node scripts/qualification/proposalHandoff.mjs strict "$RUNNER_TEMP/qualification-proposal.json" "$RUNNER_TEMP/strict-proposal-handoff.json" "$RUNNER_TEMP/strict-independent-review.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strict-proposal-handoff
+          path: ${{ runner.temp }}/strict-proposal-handoff.json
+          if-no-files-found: error
+          retention-days: 7
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -298,52 +315,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: basic-care-approval-proposal
           path: ${{ runner.temp }}
-      - name: Open separate basic-care approval review PR, never merge
+      - name: Classify basic proposal for authorized review
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; retry on next run'
-            exit 0
-          fi
-          gh pr list --base main --state open --limit 1000 --json number,files,baseRefOid,headRefOid > "$RUNNER_TEMP/open-approval-prs.json"
-          blockers="$(node scripts/qualification/checkOpenApprovalPRs.mjs "$RUNNER_TEMP/open-approval-prs.json" basic "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-independent-review.json")"
-          if [[ -n "$blockers" ]]; then
-            echo "Approval registry PR already open: $blockers"
-            exit 0
-          fi
-          branch="automation/qualification-basic-${GITHUB_SHA:0:12}"
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            echo 'Proposal branch already exists; inspect before retry'
-            exit 0
-          fi
-          node -e 'const fs=require("node:fs");const p=require(process.argv[1]);const file="src/data/basicCareRecommendationApprovals.json";const current=JSON.parse(fs.readFileSync(file,"utf8"));if(!p.added.length||JSON.stringify(p.registry)!==JSON.stringify({...current,records:[...current.records,...p.added]}))throw Error("Non-append basic proposal");fs.writeFileSync(file,JSON.stringify(p.registry,null,2)+"\n")' "$RUNNER_TEMP/basic-care-proposal.json"
-          duplicate="$(node scripts/qualification/identicalProposalOutput.mjs basic "$RUNNER_TEMP/basic-care-proposal.json")"
-          if [[ -n "$duplicate" ]]; then
-            echo "Identical proposal ledger already exists at $duplicate; current artifacts retained, no duplicate branch/PR"
-            exit 0
-          fi
-          git switch -c "$branch"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/data/basicCareRecommendationApprovals.json
-          git commit -m "Propose reviewed basic-care recommendation records"
-          if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]]; then
-            echo 'main changed; no push'
-            exit 0
-          fi
-          git push origin "$branch"
-          gh pr create --base main --head "$branch" --title "Reviewed basic-care recommendation approval proposal" --body "Append-only basic-care proposal; actual runtime and experience identity checked. Unknown measurements stay unknown. Verify source evidence, CI and obtain user approval before merging. No automatic merge or deployment."
+          node scripts/qualification/proposalHandoff.mjs basic "$RUNNER_TEMP/basic-care-proposal.json" "$RUNNER_TEMP/basic-proposal-handoff.json" "$RUNNER_TEMP/basic-independent-review.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: basic-proposal-handoff
+          path: ${{ runner.temp }}/basic-proposal-handoff.json
+          if-no-files-found: error
+          retention-days: 7
 
       - uses: actions/upload-artifact@v4
         if: always()

@@ -177,3 +177,52 @@ test("unconfirmed formula is archived losslessly but never becomes active from a
     assert.equal((await read(archive)).products[id].latestRecheck.failureReason,"formula_hash_changed");
   } finally { await rm(dir,{recursive:true,force:true}); }
 });
+
+test("retains a single previously verified direct source only on a non-contradictory parser miss", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "direct-formula-recheck-"));
+  try {
+    const id = "lookup:fixture:987654320";
+    const product = { id, name: "테스트 토너", category: "toner", volume: "100ml", officialUrl: "https://fixture.example/product/987654320" };
+    const saved = { name: product.name, category: product.category, volume: product.volume,
+      sourceUrl: product.officialUrl, evidenceUrl: product.officialUrl, checkedAt: "2026-12-01T00:00:00Z",
+      hydrationSignal: true, ingredients: ["정제수", "글리세린", "판테놀", "알란토인", "부틸렌글라이콜"] };
+    const review = { name: product.name, volume: product.volume, officialUrl: product.officialUrl,
+      attemptedAt: "2026-12-06T00:00:00Z", status: "full_formula_or_identity_unconfirmed",
+      failureReason: "complete_ingredient_text_missing", declarationState: "absent", formulaChanged: false };
+    const output = join(dir, "active.json"), report = join(dir, "report.json"), catalog = join(dir, "catalog.json"), archive = join(dir, "archive.json");
+    await writeFile(catalog, JSON.stringify({ products: [product] }));
+    const publish = async (active, latest, history) => {
+      await rm(archive, { force: true });
+      if (history) await writeFile(archive, JSON.stringify(history));
+      await writeFile(output, JSON.stringify(active));
+      await writeFile(report, JSON.stringify({ scope: "ingredient_signals_pending_product_fit_review", products: { [id]: latest } }));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+        { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive } });
+      return JSON.parse(await readFile(output, "utf8"))[id];
+    };
+    assert.deepEqual(await publish({ [id]: saved }, review), saved);
+    assert.deepEqual(await publish({ [id]: saved }, { ...review, failureReason: "identity_fields_missing_or_unparseable" }), saved);
+    for (const rejected of [
+      { ...review, declarationState: "unparseable" },
+      { ...review, declarationState: "conflicting" },
+      { ...review, failureReason: "identity_fields_mismatch" },
+      { ...review, formulaChanged: true },
+      { ...review, observedIngredientHash: "different" },
+      { ...review, lastAttemptFailureReason: "ingredient_declarations_conflicting" },
+      { ...review, attemptedAt: "2027-04-01T00:00:00Z" },
+    ]) assert.equal(await publish({ [id]: saved }, rejected), undefined);
+    for (const invalid of [
+      { ...saved, evidenceUrl: "https://other.example/product/1" },
+      { ...saved, evidenceUrl: undefined },
+      { ...saved, ingredients: ["정제수", "글리세린"] },
+      { ...saved, sourceUrl: "https://fixture.example/product/987654321" },
+    ]) assert.equal(await publish({ [id]: invalid }, review), undefined);
+    const history = { schemaVersion: 1, purpose: "review_only_not_recommendation", products: {
+      [id]: { eligibility: "review_only", versions: {}, latestRecheck: { attemptedAt: "2026-12-02T00:00:00Z" } },
+    } };
+    assert.equal(await publish({ [id]: saved }, review, history), undefined);
+    assert.equal(await publish({}, review, history), undefined);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});

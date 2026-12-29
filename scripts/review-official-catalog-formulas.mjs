@@ -909,7 +909,11 @@ async function main(source, output, previousPath) {
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
     "-A", "DearSinceCatalog/1.0", ...headers, "--", url,
   ], { encoding, maxBuffer: 3_000_000 }))).stdout;
+  const pendingQuantities=[], quantityPath=process.env.QUANTITATIVE_REVIEW_OUTPUT;
+  const collector=quantityPath?await import('./qualification/collectQuantitativeEvidence.mjs').catch(()=>null):null;
+  let quantityErrors=quantityPath&&!collector?1:0;
   async function review({ product, url }) {
+    let html;
     let result = { status: "official_source_unavailable", failureReason: "robots_unavailable_or_invalid", retryAction: "retry_official_source" };
     try {
       if (!allowed.has(url.origin)) allowed.set(url.origin, await readSource(new URL("/robots.txt", url).href).catch(() => ""));
@@ -919,7 +923,8 @@ async function main(source, output, previousPath) {
       }
       if (/^\s*(?:user-agent|sitemap)\s*:/im.test(robots) && allowsPublicCatalogPath(robots, url.pathname + url.search)) {
         await new Promise(resolve => setTimeout(resolve, 5000));
-        result = await reviewOfficialFormulaPage(await readSource(url.href), product, verified[product.id],
+        html = await readSource(url.href);
+        result = await reviewOfficialFormulaPage(html, product, verified[product.id],
           robots, imageUrl => readSource(imageUrl, "buffer"));
       }
     } catch { result = { status: "official_source_unavailable", failureReason: "official_page_request_or_processing_failed", retryAction: "retry_official_source" }; }
@@ -938,6 +943,12 @@ async function main(source, output, previousPath) {
     result = retainHardHold(prior, result, identity, checkedAt, saved);
     if (!(Date.parse(saved?.checkedAt) > Date.parse(prior?.unresolvedSince ?? prior?.attemptedAt)))
       result = retainUnresolvedHold(prior, result, identity, checkedAt);
+    if(collector&&html) {
+      try {
+        const pending=collector.collectQuantitativeEvidence({html,product,formula:saved,result,checkedAt});
+        if(pending)pendingQuantities.push(pending);
+      } catch {quantityErrors++;}
+    }
     reports.set(product.id, { ...result, ...identity, attemptedAt: checkedAt,
       formulaGuardVersion: sourceObserved ? 1 : prior?.formulaGuardVersion,
       lastFormulaHash: result.hash ?? oldHash,
@@ -963,6 +974,11 @@ async function main(source, output, previousPath) {
     }
   }));
   await checkpoint(snapshot());
+  if(quantityPath) {
+    const report={schema:1,checkedAt,quantityErrors,rows:pendingQuantities.sort((a,b)=>a.lookupId.localeCompare(b.lookupId))};
+    await writeFile(quantityPath,JSON.stringify(report,null,2)).catch(()=>console.warn('::warning::Quantity handoff unavailable'));
+    if(quantityErrors)console.warn('::warning::Optional quantity extraction errors '+quantityErrors);
+  }
   console.log(JSON.stringify({ formulaGuardVersion: 1, priorityRechecks: priorityRechecks.size,
     attempted: [...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion === 1).length,
     pendingIds: [...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion !== 1),

@@ -20,13 +20,13 @@ function summarize(before, after, archive, report) {
   return {before:Object.keys(before).length,after:Object.keys(after).length,added,changed,recheck};
 }
 if(require.main === module){
-  const [reportPath,outputPath] = process.argv.slice(2);
+  const [reportPath,outputPath,preflight] = process.argv.slice(2);
   if(!reportPath || !outputPath) throw Error('Expected report and output paths');
   const path = 'src/data/verifiedRoutineFormulas.json';
   const read = p => JSON.parse(fs.readFileSync(p,'utf8'));
   const before = JSON.parse(execFileSync('git',['show','HEAD:'+path],{encoding:'utf8',maxBuffer:64*1024*1024}));
   const result = summarize(before,read(path),read('src/data/formulaRecheckArchive.json'),read(reportPath));
-  fs.writeFileSync(outputPath,JSON.stringify({schemaVersion:1,purpose:'review_only_not_recommendation',head:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),discoveryRun:process.env.DISCOVERY_RUN || null,...result},null,2)+'\n');
+  fs.writeFileSync(outputPath,JSON.stringify({schemaVersion:1,purpose:'review_only_not_recommendation',head:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),discoveryRun:process.env.DISCOVERY_RUN || null,formulaRun:process.env.FORMULA_RUN || null,preflightPassed:preflight==='true',...result},null,2)+'\n');
   console.log(JSON.stringify({before:result.before,after:result.after,added:result.added.length,changed:result.changed.length,recheck:result.recheck.length,missingArchive:result.recheck.filter(x=>!x.archived).length}));
 }
 module.exports={summarize};

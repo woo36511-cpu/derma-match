@@ -17,9 +17,85 @@ class StageTests(unittest.TestCase):
         self.assertEqual(s['p']['sourcePage'],self.c['page'])
         self.assertEqual(p['old'],'https://old.example/a.jpg')
         self.assertFalse(r['publicationPerformed'])
-    def test_wrong_source_and_browser_still_block(self):
-        for a in ({**self.a,'sourcePage':'https://example.com/product/2'},{**self.a,'productionBrowserVerified':False}):
-            self.assertNotIn('p',self.run_stage({'p':a})[0])
+    def test_reviewed_search_source_survives_pinned_publication_handoff(self):
+        page='https://independent.example/product/1'
+        image='https://independent.example/p.jpg'
+        c={**self.c,'page':page,'image':image}
+        a={**self.a,'sourcePage':page,'image':image}
+        policy={'B':{'page_hosts':['example.com'],'rightsStatus':'prior_permission_needed_for_this_source'}}
+        e={'identity':checkpoint_identity(self.p),'page':page,'image_urls':[image],
+           'sourceType':'retailer','accessAllowed':True,'publicationAllowed':False,
+           'accessEvidence':'https://independent.example/terms','identityEvidence':page,
+           'checkedAt':'2026-12-28'}
+        rec={'id':'p','status':'collection_source_reviewed','page':page,'image':image,
+             'directImageReviewed':True,'productIdentityMatched':True,'productIdentifiable':True,
+             'publicationAllowed':False,'reviewedCollectionSource':e}
+        def staged(approval,records,base=policy):
+            return stage([self.p],{},{},{'p':c},{},approval,base,{},research={'records':records})
+        self.assertEqual(staged({'p':a},[])[2]['sourceWarnings']['p'],'source_origin_unresolved')
+        photos,sources,report=staged({'p':a},[rec])
+        self.assertEqual(photos['p'],image)
+        self.assertEqual(sources['p']['reuseBasis'],'license')
+        self.assertEqual(report['sourceRightsDisposition']['p'],'independent_source_permitted')
+        self.assertFalse(report['publicationPerformed'])
+        self.assertNotIn('p',staged({},[rec])[0])
+        self.assertEqual(staged({'p':a},[{**rec,'restriction':'explicit restriction'}])[2]['sourceWarnings']['p'],'source_origin_unresolved')
+        self.assertEqual(staged({'p':a},[{**rec,'reviewedCollectionSource':{**e,'accessAllowed':False}}])[2]['sourceWarnings']['p'],'source_origin_unresolved')
+        self.assertIn('p',staged({'p':a},[{**rec,'image':'https://independent.example/other.jpg'}])[2]['sourceWarnings'])
+        restricted_policy={**policy,'__retailer_products__':{'p':{**e,'reuseProhibited':True}}}
+        self.assertIn('p',staged({'p':a},[rec],restricted_policy)[2]['sourceWarnings'])
+
+    def test_direct_original_link_without_store_page_is_enough(self):
+        a={**self.a,'directImageReviewed':True}
+        a.pop('sourcePage'); a.pop('sourceName')
+        photos,sources,report=self.run_stage({'p':a},candidates={})
+        self.assertEqual(photos['p'],a['image'])
+        self.assertEqual(sources['p']['sourcePage'],a['image'])
+        self.assertEqual(sources['p']['sourceName'],'example.com')
+        self.assertFalse(report['publicationPerformed'])
+        self.assertIn('p',self.run_stage({'p':a})[0])
+        self.assertNotIn('p',self.run_stage({'p':{**a,'directImageReviewed':False}},candidates={})[0])
+        self.assertEqual(self.run_stage({'p':{**a,'reuseProhibited':True}},candidates={})[2]['sourceWarnings']['p'],'explicit_asset_restriction')
+
+    def test_research_direct_photo_review_flows_to_staging_without_collection(self):
+        rec={'id':'p','identity':checkpoint_identity(self.p),'status':'direct_photo_reviewed',
+             'image':'https://images.example.org/actual-photo.png','directImageReviewed':True,
+             'productIdentityMatched':True,'productIdentifiable':True,'photoSuitabilityVerified':True,
+             'visualEvidence':'fixture clean representative product photo rendered',
+             'reviewedAt':'2026-12-28'}
+        def staged(records,policy=None):
+            return stage([self.p],{},{},{},{},{},policy or {},{},research={'records':records})
+        photos,sources,report=staged([rec])
+        self.assertEqual(photos['p'],rec['image'])
+        self.assertEqual(sources['p']['sourcePage'],rec['image'])
+        self.assertEqual(sources['p']['reuseBasis'],'unverified')
+        self.assertFalse(report['publicationPerformed'])
+        for field in ('directImageReviewed','productIdentityMatched','productIdentifiable','photoSuitabilityVerified'):
+            self.assertNotIn('p',staged([{**rec,field:False}])[0])
+        self.assertNotIn('p',staged([{**rec,'identity':{**rec['identity'],'name':'Different'}}])[0])
+        self.assertNotIn('p',staged([{**rec,'status':'candidate_source_review'}])[0])
+        self.assertEqual(staged([rec,{**rec,'status':'explicit_source_restriction','image':rec['image']+'?new=1'}])[2]['sourceWarnings']['p'],'known_restricted_asset')
+        self.assertNotIn('p',staged([rec,{**rec,'status':'takedown','image':rec['image']+'?new=1'}])[0])
+        self.assertEqual(staged([rec],{'B':{'page_hosts':['images.example.org'],'rightsStatus':'prior_permission_needed_for_this_source'}})[2]['sourceWarnings']['p'],'restricted_mall_source')
+
+    def test_distinct_direct_photo_can_replace_held_source(self):
+        old={**self.c,'rightsStatus':'prior_permission_needed_for_this_source'}
+        rec={'id':'p','identity':checkpoint_identity(self.p),'status':'direct_photo_reviewed',
+             'image':'https://images.example.org/distinct-photo.png','directImageReviewed':True,
+             'productIdentityMatched':True,'productIdentifiable':True,'photoSuitabilityVerified':True,
+             'differentPhotoVerified':True,'visualEvidence':'fixture distinct representative photo rendered',
+             'reviewedAt':'2026-12-28'}
+        def staged(r,c=old):
+            return stage([self.p],{},{},{'p':c},{},{},{},{},research={'records':[r]})[0]
+        self.assertEqual(staged(rec)['p'],rec['image'])
+        self.assertIn('p',staged({**rec,'differentPhotoVerified':False}))
+        self.assertNotIn('p',staged({**rec,'sha256':old['sha256']}))
+        self.assertNotIn('p',staged(rec,{**old,'takedownRequested':True}))
+
+    def test_source_binding_and_verified_bytes(self):
+        self.assertNotIn('p',self.run_stage({'p':{**self.a,'sourcePage':'https://example.com/product/2'}})[0])
+        self.assertIn('p',self.run_stage({'p':{**self.a,'productionBrowserVerified':False}})[0])
+        self.assertNotIn('p',self.run_stage({'p':{**self.a,'productionBrowserVerified':False,'binaryHashVerified':False}})[0])
     def test_prior_ledger_does_not_autoapprove(self):
         old={**self.p,'page':self.c['page'],'image':self.c['image'],'sha256':self.c['sha256'],'binaryHashVerified':True,'visualEvidence':'fixture'}
         p,s,r=self.run_stage({}, {'records':{'p':old}}, {})
@@ -39,10 +115,11 @@ class StageTests(unittest.TestCase):
         p,s,r=self.run_stage({'p':self.a})
         self.assertEqual(r['readyCount'],1)
         self.assertEqual(r['reviewQueue'],[])
-    def test_restricted_source_requires_alternative_not_autoapproval(self):
+    def test_source_terms_reported_without_claiming_a_licence(self):
         p,s,r=stage([self.p],{}, {},{'p':self.c},{},{'p':self.a},{'B':{'rightsStatus':'prior_permission_needed'}},{})
-        self.assertNotIn('p',p)
-        self.assertIn('find_permitted_alternative_or_obtain_specific_permission',r['reviewQueue'][0]['tasks'])
+        self.assertEqual(p['p'],self.a['image'])
+        self.assertEqual(s['p']['reuseBasis'],'unverified')
+        self.assertEqual(r['sourceWarnings']['p'],'source_origin_unresolved')
 
     def test_no_duplicate_terms_document_when_reuse_basis_is_verified(self):
         a={**self.a,'sourceTermsEvidence':None,'productionBrowserVerified':False,'previewBrowserVerified':True}
@@ -53,13 +130,16 @@ class StageTests(unittest.TestCase):
         self.assertIn('p',p)
         self.assertEqual(s['p']['reuseBasis'],'unverified')
         self.assertEqual(r['reuseUnconfirmedReady'],['p'])
-        self.assertNotIn('p',self.run_stage({'p':{**a,'rightsStatus':'prior_permission_needed'}})[0])
+        self.assertEqual(self.run_stage({'p':{**a,'rightsStatus':'prior_permission_needed'}})[2]['sourceWarnings']['p'],'explicit_asset_restriction')
 
-    def test_advertising_not_a_gate_when_product_identifiable(self):
-        p,s,r=self.run_stage({'p':{**self.a,'advertisingTextFreeVerified':False}})
-        self.assertIn('p',p)
-        self.assertIn('p',s)
-        self.assertNotIn('p',r['holds'])
+    def test_exclude_models_and_advertising_even_when_identifiable(self):
+        for flag in ({'advertisingTextFreeVerified':False},{'modelFreeVerified':False},
+                     {'modelPresent':True},{'hasAdvertisingText':True},{'photoSuitabilityVerified':False},
+                     {'advertisingTextFreeVerified':None}):
+            p,s,r=self.run_stage({'p':{**self.a,**flag}})
+            self.assertNotIn('p',p)
+            self.assertNotIn('p',s)
+            self.assertIn('clean_photo_unverified',r['holds']['p'])
         self.assertNotIn('p',self.run_stage({'p':{**self.a,'productIdentifiable':False}})[0])
 
     def test_direct_review_stages_without_duplicate_collector_record(self):
@@ -68,7 +148,7 @@ class StageTests(unittest.TestCase):
         self.assertEqual(p['p'],a['image'])
         self.assertEqual(r['readyCount'],1)
         self.assertNotIn('p',self.run_stage({'p':{**a,'directImageReviewed':False}},candidates={})[0])
-        self.assertNotIn('p',self.run_stage({'p':{**a,'reuseProhibited':True}},candidates={})[0])
+        self.assertEqual(self.run_stage({'p':{**a,'reuseProhibited':True}},candidates={})[2]['sourceWarnings']['p'],'explicit_asset_restriction')
 
     def test_direct_review_same_sku_alternate_not_displaced_by_collector(self):
         a={**self.a,'directImageReviewed':True,'image':'https://example.com/alternate.jpg',
@@ -79,12 +159,12 @@ class StageTests(unittest.TestCase):
         self.assertEqual(s['p']['image'],a['image'])
         self.assertEqual(r['readyCount'],1)
         self.assertEqual(checkpoint['p'],self.c)
-        for old in ({**self.c,'reuseProhibited':True},{**self.c,'takedownRequested':True},
-                    {**self.c,'rightsStatus':'prior_permission_needed'}):
-            self.assertNotIn('p',self.run_stage({'p':a},candidates={'p':old})[0])
+        self.assertNotIn('p',self.run_stage({'p':a},candidates={'p':{**self.c,'takedownRequested':True}})[0])
+        for old in ({**self.c,'reuseProhibited':True},{**self.c,'rightsStatus':'prior_permission_needed'}):
+            self.assertEqual(self.run_stage({'p':a},candidates={'p':old})[0]['p'],a['image'])
         self.assertEqual(self.run_stage({'p':a},candidates={'p':{**self.c,'page':'https://example.com/product/2'}})[0]['p'],a['image'])
-        self.assertNotIn('p',self.run_stage({'p':{**a,'rightsStatus':'restricted_commercial_reuse'}})[0])
-        self.assertIn('p',self.run_stage({'p':{**a,'advertisingTextFreeVerified':False}})[0])
+        self.assertEqual(self.run_stage({'p':{**a,'rightsStatus':'restricted_commercial_reuse'}})[2]['sourceWarnings']['p'],'explicit_asset_restriction')
+        self.assertNotIn('p',self.run_stage({'p':{**a,'advertisingTextFreeVerified':False}})[0])
         self.assertNotIn('p',self.run_stage({'p':{**a,'image':self.c['image'],'sha256':'b'*64}})[0])
 
     def test_independent_source_replaces_restricted_candidate_only_with_exact_evidence(self):
@@ -99,10 +179,10 @@ class StageTests(unittest.TestCase):
         self.assertEqual(ready(),1)
         self.assertEqual(ready(a={**a,'sha256':old['sha256']}),0)
         self.assertEqual(ready(a={**a,'independentImageEvidence':None}),1)
-        self.assertEqual(ready(a={**a,'rightsStatus':'restricted_commercial_reuse'}),0)
-        self.assertEqual(ready(a={**a,'advertisingTextFreeVerified':False}),1)
+        self.assertEqual(ready(a={**a,'rightsStatus':'restricted_commercial_reuse'}),1)
+        self.assertEqual(ready(a={**a,'advertisingTextFreeVerified':False}),0)
         self.assertEqual(ready(old={**old,'takedownRequested':True}),0)
-        self.assertEqual(ready(policy={'B':policy['B']}),0)
+        self.assertEqual(ready(policy={'B':policy['B']}),1)
 
     def test_triage_prioritizes_actual_direct_review_and_routes_dispositions(self):
         p,s,r=self.run_stage({})
@@ -117,8 +197,8 @@ class StageTests(unittest.TestCase):
         self.assertIn('p',p)
         self.assertNotIn('p',r['holds'])
         p,s,r=stage([self.p],{}, {},{'p':self.c},{},{},{'B':{'rightsStatus':'prior_permission_needed'}},{})
-        self.assertEqual(r['reviewQueue'][0]['lane'],'permitted_source_alternative')
-        self.assertEqual(r['reviewTriage']['immediateReviewIds'],[])
+        self.assertEqual(r['reviewQueue'][0]['lane'],'review_image_once')
+        self.assertEqual(r['reviewTriage']['immediateReviewIds'],['p'])
         p,s,r=self.run_stage({'p':{**rejected,'image':'https://example.com/changed.jpg'}})
         self.assertNotEqual(r['reviewQueue'][0]['lane'],'catalog_scope_review')
         p,s,r=stage([],{}, {},{'p':self.c},{},{},{},{})
@@ -153,14 +233,13 @@ class StageTests(unittest.TestCase):
         self.assertEqual(moved['p'],image)
         self.assertEqual(diag['sourceRightsDisposition']['p'],'registered_source_reuse_unconfirmed')
         for bad in ({**record,'reuseProhibited':True},{**record,'assetOrigin':'copied'}):
-            self.assertNotIn('p',evaluate(record=bad)[0])
-        self.assertNotIn('p',evaluate(a={**a,'independentImageEvidence':None,'sha256':None})[0])
+            self.assertIn('p',evaluate(record=bad)[2]['sourceWarnings'])
+        self.assertEqual(evaluate(a={**a,'independentImageEvidence':None,'sha256':None})[0]['p'],image)
         self.assertNotIn('p',evaluate(a={**a,'independentImageEvidence':None,'directImageReviewed':False})[0])
         self.assertNotIn('p',evaluate(a={**a,'sha256':old['sha256']})[0])
-        # Same restricted path is still prohibited even with a different query
-        # and source storefront; a new URL alone does not establish independence.
+        # A new query cannot erase the known provenance of an asset.
         copied=oldimage+'?resize=200'
-        self.assertNotIn('p',evaluate(a={**a,'image':copied},record={**record,'image_urls':[copied]})[0])
+        self.assertIn('p',evaluate(a={**a,'image':copied},record={**record,'image_urls':[copied]})[2]['sourceWarnings'])
 
     def test_mall_scope_and_unresolved_distinguished(self):
         cfg={'rightsStatus':'prior_permission_needed','page_hosts':['example.com']}
@@ -170,7 +249,7 @@ class StageTests(unittest.TestCase):
         a={**self.a,'sourcePage':other['page'],'image':other['image']}
         _,_,r=stage([self.p],{}, {},{'p':other},{},{'p':a},{'B':cfg},{})
         self.assertEqual(r['sourceRightsDisposition']['p'],'source_origin_unresolved')
-        self.assertEqual(r['readyCount'],0)
+        self.assertEqual(r['readyCount'],1)
 
     def test_same_restricted_asset_across_source_ids(self):
         p2={**self.p,'id':'other','name':'Other cream','listingUrl':'https://othershop.example/2'}
@@ -187,5 +266,65 @@ class StageTests(unittest.TestCase):
         e={'identity':checkpoint_identity(p),'page':self.c['page'],'image_urls':[self.c['image']],
            'accessAllowed':False,'collectionAccessDenied':True,'sourceType':'retailer'}
         photos,_,r=stage([p],{}, {},{'p':self.c},{},{'p':self.a},{'__retailer_products__':{'p':e}},{})
-        self.assertNotIn('p',photos)
+        self.assertIn('p',photos)
         self.assertIn(r['sourceRightsDisposition']['p'],('known_restricted_asset','explicit_asset_restriction'))
+
+    def test_reviewed_candidate_needs_no_separate_approval_or_ingredient_data(self):
+        c={**self.c,'decodedFormat':'JPEG','productIdentityMatched':True,'productIdentifiable':True,
+           'visualEvidence':'one labelled product','noAddedAdvertisingVerified':True,'noModelVerified':True}
+        photos,sources,report=self.run_stage({},candidates={'p':c})
+        self.assertEqual(photos['p'],c['image'])
+        self.assertEqual(sources['p']['sourcePage'],c['page'])
+        self.assertEqual(report['ready'],['p'])
+        self.assertNotIn('sourceName',c)
+        for k in ('productIdentityMatched','productIdentifiable','visualEvidence','noAddedAdvertisingVerified',
+                  'noModelVerified','decodedFormat','sha256'):
+            self.assertNotIn('p',self.run_stage({},candidates={'p':{**c,k:None}})[0])
+
+    def test_direct_review_does_not_bypass_live_photo_takedown_conflict_or_overlay(self):
+        rec={'id':'p','identity':self.c['identity'],'status':'direct_photo_reviewed','image':self.c['image'],
+             'sourcePage':self.c['page'],'sourceName':'Example','visualEvidence':'label only',
+             'directImageReviewed':True,'productIdentityMatched':True,'productIdentifiable':True,
+             'photoSuitabilityVerified':True,'noModelVerified':True,'noAddedAdvertisingVerified':True}
+        prior={**self.a,'status':'source_review_only','rightsStatus':'prior_permission_needed',
+               'variantVerified':False,'singleProductVerified':False,'advertisingTextFreeVerified':False}
+        def evaluate(review=rec, old=self.c, photos=None, entries=None):
+            return stage([self.p],photos or {},{},{'p':old},{},{'p':prior},{},{},
+                         research={'records':entries or [review]})
+        m,s,r=evaluate()
+        self.assertEqual(m['p'],self.c['image'])
+        self.assertEqual(r['sourceWarnings']['p'],'known_restricted_asset')
+        self.assertEqual(s['p']['reuseBasis'],'unverified')
+        for bad in ({'noModelVerified':False},{'noAddedAdvertisingVerified':False},{'modelPresent':True},
+                    {'advertisingTextFreeVerified':False},{'productIdentityMatched':False},
+                    {'sha256':'b'*64},{'identity':{**self.c['identity'],'name':'Wrong'}}):
+            self.assertNotIn('p',evaluate(review={**rec,**bad})[0])
+        self.assertNotIn('p',evaluate(old={**self.c,'takedownRequested':True})[0])
+        self.assertNotIn('p',evaluate(entries=[rec,{**rec,'status':'takedown','image':rec['image']+'?x=2'}])[0])
+        overlay={'image':rec['image'],'status':'added_advertising_overlay'}
+        self.assertNotIn('p',evaluate(old={**self.c,'visualReview':overlay})[0])
+        live={'p':'https://example.com/current.jpg'}
+        self.assertEqual(evaluate(photos=live)[0],live)
+
+    def test_migrated_lookup_requires_unique_catalog_binding_and_exact_sku(self):
+        alias='lookup:example:1'
+        p={**self.p,'id':'listed:1234','officialUrl':'https://www.example.com/product/cream/1/',
+           'photoLookupId':alias,'sourceMarket':'KR'}
+        old={**checkpoint_identity(p),'id':alias,'listingUrl':None}
+        rec={'id':alias,'identity':old,'status':'direct_photo_reviewed','image':self.c['image'],
+             'sourcePage':p['officialUrl'],'sourceName':'Example','visualEvidence':'label only',
+             'directImageReviewed':True,'productIdentityMatched':True,'productIdentifiable':True,
+             'photoSuitabilityVerified':True}
+        def evaluate(rows,review=rec):
+            return stage(rows,{},{},{},{},{},{},{},research={'records':[review]})
+        m,s,r=evaluate([p])
+        self.assertEqual(m,{p['id']:rec['image']})
+        self.assertEqual(r['reviewedIdentitySources'],{p['id']:alias})
+        self.assertEqual(rec['identity'],old)
+        for changed in ({'photoLookupId':None},{'volume':'10ml'},{'brand':'Other'},{'name':'Other'},
+                        {'listingUrl':'https://example.com/product/2'},{'sourceMarket':'US'},
+                        {'officialUrl':'https://example.com/product/1'}):
+            self.assertEqual(evaluate([{**p,**changed}])[0],{})
+        self.assertEqual(evaluate([p,{**p,'id':'listed:5678'}])[0],{})
+        self.assertEqual(evaluate([p],{**rec,'sourcePage':'https://example.com/product/2'})[0],{})
+        self.assertEqual(evaluate([p],{**rec,'identity':{**old,'id':'lookup:other:1'}})[0],{})

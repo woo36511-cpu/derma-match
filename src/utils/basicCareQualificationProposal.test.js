@@ -78,7 +78,23 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  expect(dec22Ids.size).toBe(15);
  const preDec22={...registry,records:registry.records.filter(p=>!dec22Ids.has(p.lookupId))};
  const replayDec22=await proposeBasicCareApprovals({...proposalArgs,registry:preDec22,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
- expect(replayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22);
+ // The historical approval snapshot must remain immutable even after an
+ // exact same-formula recheck. Check both historical and live proposals.
+ const recheckedDec22={
+  "listed:26dcabf5db4dd8d196f5c1a5":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"388a16dcd3c9bfbf736a91ec11eff63b9d090cfbea658496c692ff64a2a977af"},
+  "listed:c5fbfbab9ee2b2819a452f7d":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"d28e946961918241625f31ef167bae0d89d90380818c5c191049f2847915e63a"}
+ };
+ const historicalFormulas={...formulas};
+ for(const [id,proof] of Object.entries(recheckedDec22)){
+  const recorded=dec22.find(record=>record.lookupId===id);
+  expect(recorded).toMatchObject({checkedAt:proof.checkedAt,formulaHash:proof.formulaHash});
+  expect(await fingerprint(formulas[id])).toBe(proof.formulaHash);
+  expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
+  historicalFormulas[id]={...formulas[id],checkedAt:proof.checkedAt};
+ }
+ const historicalReplayDec22=await proposeBasicCareApprovals({...proposalArgs,formulas:historicalFormulas,registry:preDec22,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
+ expect(historicalReplayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22);
+ expect(replayDec22.added.filter(p=>dec22Ids.has(p.lookupId))).toEqual(dec22.map(record=>recheckedDec22[record.lookupId]?{...record,checkedAt:formulas[record.lookupId].checkedAt}:record));
  for(const record of dec22){
   expect(record.formulaHash).toBe(await fingerprint(formulas[record.lookupId]));
   const actual=bands.filter(band=>byBand[band].some(p=>p.id===record.lookupId&&p.formulaHash===record.formulaHash));
@@ -153,6 +169,17 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  const gradeAudit={grades,gaps,existingEligible:old.map(x=>x.id),proposed:result.added.map(x=>x.lookupId),comparison:comparisons.map(x=>({id:x.id,slot:x.slot,comparison:x.comparison,evidenceGrades:x.evidenceGrades})),mainApprovalEffect:"none",productionEffect:"none"};
  console.log("FIELD_EVIDENCE_INTEGRATED_AUDIT "+JSON.stringify(gradeAudit));
  result.fieldEvidenceAudit=gradeAudit;
+ // Reuse actual selector runs already performed above: one census per band,
+ // no extra proposal runs, and no change to approved records or rank scores.
+ const policyAudit={formulaCount:Object.keys(formulas).length,registryCount:registry.records.length,
+  approvedOrProposedBands:Object.fromEntries(bands.map(band=>{
+   const existing=byBand[band], next=allAfter.filter(q=>q.formulaFit?.band===band);
+   const slotRanks=rows=>{const counters={};return rows.map(p=>({id:p.id,formulaHash:p.formulaHash,slot:p.slot,rank:counters[p.slot]=(counters[p.slot]??0)+1,confidence:p.publicEvidence?.confidence??null}));};
+   expect(existing.every(p=>next.some(q=>q.id===p.id&&q.formulaHash===p.formulaHash))).toBe(true);
+   return [band,{before:slotRanks(existing),after:slotRanks(next)}];
+  })),dailyReviewResults:result.dailyReviewResults,approvalEffect:"proposal_only",productionEffect:"none"};
+ result.publicMinimumConfidenceAudit=policyAudit;
+ console.log("PUBLIC_MINIMUM_CONFIDENCE_CENSUS "+JSON.stringify({formulaCount:policyAudit.formulaCount,registryCount:policyAudit.registryCount,proposed:result.added.length,bands:Object.fromEntries(bands.map(b=>[b,{before:policyAudit.approvedOrProposedBands[b].before.length,after:policyAudit.approvedOrProposedBands[b].after.length}]))}));
  const output=process.env.BASIC_CARE_PROPOSAL_PATH;
  console.log("BASIC_CARE_APPROVAL_PROPOSAL "+JSON.stringify({added:result.added.map(x=>({id:x.lookupId,name:x.name,formulaHash:x.formulaHash})),blocked:result.blocked.length,needsEvidence:result.needsEvidence.length,existing:old.length}));
  if(output){const resolved=path.resolve(output),relative=path.relative(process.cwd(),resolved);if(!relative.startsWith(".."+path.sep)||path.isAbsolute(relative))throw Error("Output must be outside checkout");fs.writeFileSync(resolved,JSON.stringify(result,null,2)+"\n",{flag:"wx"});}
