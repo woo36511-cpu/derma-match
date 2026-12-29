@@ -316,6 +316,69 @@ test("same current domestic Bioderma 1437 disclosure retains exact formula and h
   } finally { await rm(dir,{recursive:true,force:true}); }
 });
 
+
+test("two current NAOS Korean serum declarations retain exact ordered formulas and original evidence", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "bioderma-serum-retention-"));
+  try {
+    const ids = ["lookup:bioderma:1332", "lookup:bioderma:1439"];
+    const expected = [
+      [26, "967c0fd9b293e75f8a1d508c3b658fc65ff93bb05423e79a1545dff40f6ca46a"],
+      [33, "82e5a49f1c3ec7423903a254de9e606f05e17dcab9a52ffce492d0368e5cee82"],
+    ];
+    const active = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+    const history = JSON.parse(await readFile("src/data/formulaRecheckArchive.json", "utf8")).products;
+    const proof = JSON.parse(await readFile("data/reviewed-retailer-formula-disclosures.json", "utf8"));
+    const catalogSource = JSON.parse(await readFile("src/data/routineLookupExpansion.json", "utf8"));
+    const products = catalogSource.products.filter(p => ids.includes(p.id));
+    assert.equal(products.length, 2);
+    for (const [index, id] of ids.entries()) {
+      const saved = active[id], row = history[id], prior = row.versions[row.latestRecheck.previousEvidenceHash].previousVerified;
+      assert.equal(saved.ingredients.length, expected[index][0]);
+      assert.equal(formulaHash(saved.ingredients), expected[index][1]);
+      assert.deepEqual(saved.ingredients, prior.ingredients);
+      assert.equal(saved.sourceUrl, prior.sourceUrl);
+      assert.equal(saved.volume, prior.volume);
+      assert.equal(saved.hydrationSignal, prior.hydrationSignal);
+      assert.equal(saved.evidenceUrl, proof[id].evidenceUrl);
+      assert.equal(proof[id].ingredientHash, expected[index][1]);
+      assert.ok(Date.parse(saved.checkedAt) > Date.parse(prior.checkedAt));
+    }
+    const saved = Object.fromEntries(ids.map(id => [id, active[id]]));
+    const archived = Object.fromEntries(ids.map(id => [id, history[id]]));
+    const report = join(dir, "report.json"), catalog = join(dir, "catalog.json"),
+      output = join(dir, "active.json"), archive = join(dir, "archive.json");
+    await writeFile(catalog, JSON.stringify({ products }));
+    const reviews = Object.fromEntries(products.map(p => [p.id, {
+      name: p.name, volume: p.volume, officialUrl: p.officialUrl,
+      attemptedAt: new Date(Date.parse(active[p.id].checkedAt) + 1000).toISOString(),
+      status: "full_formula_or_identity_unconfirmed",
+      failureReason: "identity_fields_missing_or_unparseable", declarationState: "absent", formulaChanged: false
+    }]));
+    const publish = async (rows, observed, prior = archived) => {
+      await writeFile(output, JSON.stringify(rows));
+      await writeFile(archive, JSON.stringify({ schemaVersion: 1, purpose: "review_only_not_recommendation", products: prior }));
+      await writeFile(report, JSON.stringify({ scope: "ingredient_signals_pending_product_fit_review", products: observed }));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, catalog, output],
+        { env: { ...process.env, ROUTINE_FORMULA_RECHECK_ARCHIVE: archive } });
+      const after = JSON.parse(await readFile(archive, "utf8")).products;
+      for (const id of ids) for (const [hash, version] of Object.entries(archived[id].versions))
+        assert.deepEqual(after[id].versions[hash], version);
+      return JSON.parse(await readFile(output, "utf8"));
+    };
+    assert.deepEqual(await publish(saved, reviews), saved);
+    for (const change of [{ declarationState: "conflicting" }, { formulaChanged: true }, { failureReason: "identity_fields_mismatch" }]) {
+      const id = ids[0];
+      assert.deepEqual(await publish(saved, { ...reviews, [id]: { ...reviews[id], ...change } }), { [ids[1]]: saved[ids[1]] });
+    }
+    assert.deepEqual(await publish({}, reviews), {});
+    const id = ids[0];
+    const newerHold = { ...archived, [id]: { ...archived[id], latestRecheck: { ...archived[id].latestRecheck, attemptedAt: reviews[id].attemptedAt } } };
+    assert.deepEqual(await publish(saved, reviews, newerHold), { [ids[1]]: saved[ids[1]] });
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test("four current domestic Bioderma toner and cream disclosures preserve exact historical formula evidence and block later conflicting holds", async () => {
   const dir = await mkdtemp(join(tmpdir(), "bioderma-toner-cream-recheck-"));
   try {
