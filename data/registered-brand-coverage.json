@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T15:02:20Z",
+  "updatedAt": "2026-12-30T05:46:43Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -110168,6 +110168,63 @@
         "lastVerifiedSha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
         "nextEligibleAt": "2026-12-30T09:46:55.070Z"
       }
+    },
+    "latestBrandAudit20261230_1445": {
+      "checkedAt": "2026-12-30T05:46:43Z",
+      "main": "20f4fddc4fb0b42fddad8f08b64a582755194ecd",
+      "paula": {
+        "id": "listed:b8f77560d2abd8a00fb349e8",
+        "name": "폴라초이스 리지스트 항산화 토너-지복합성",
+        "brand": "폴라초이스",
+        "brandAlias": "Paula's Choice",
+        "category": "toner",
+        "volume": "118ml",
+        "sourceProductId": "1000564878653",
+        "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000564878653",
+        "listingOnly": true,
+        "formulaVerified": false,
+        "pr": 1413,
+        "head": "827d3e8a8678ea8bae9e693094fe00b125015992",
+        "merge": "20f4fddc4fb0b42fddad8f08b64a582755194ecd",
+        "currentCI": [
+          52680505672,
+          52680505673,
+          52680505685,
+          52680505764
+        ],
+        "existingRowsPreserved": 5002,
+        "registration": "merged_main_pending_production",
+        "publicationActiveFiveStates": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "formulaSourceHandoff": "existing source intake; no duplicate submission",
+        "photoSourceHandoff": "existing source intake; no duplicate submission"
+      },
+      "discovery": {
+        "latestRun": 52684130919,
+        "artifact": 18213217670,
+        "rows": 4387,
+        "brands": 169
+      },
+      "production": {
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "latestRequestAt": "2026-12-30T03:46:55.070Z",
+        "nextEligibleAt": "2026-12-30T09:46:55.070Z",
+        "requestsTodayKst": 1,
+        "requested": false,
+        "latestSixHourRun": 52659337751,
+        "conclusion": "success",
+        "latestRecoveryRun": 52685192611,
+        "recoveryConclusion": "success"
+      },
+      "next": "Continue missed Purito exact domestic individual item sourcing; no new discovery registration in this round beyond the approved pending toner."
     }
   },
   "queueExclusions": {
