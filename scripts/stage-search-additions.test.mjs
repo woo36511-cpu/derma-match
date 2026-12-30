@@ -62,3 +62,15 @@ test('add only metadata for a new brand whose approved domestic row survives',()
   const {result,added}=searchAdditions(args);
   assert.deepEqual(Object.keys(result.brands),['sample','next']);assert.equal(added.length,1);
 });
+test('public Wellage 1942 is retained independently of staff 1943 or staff-only aliases',()=>{
+  const name='웰라쥬 리얼 히알루로닉 크림 클렌징 폼';
+  const publicProduct={...product(1942),id:'lookup:wellage:1942',name,category:'cleanser',brand:'웰라쥬',
+    volume:'150ml',officialUrl:'https://www.wellage.co.kr/product/detail.html?product_no=1942'};
+  const staff={...publicProduct,id:'lookup:wellage:1943',officialUrl:'https://www.wellage.co.kr/product/detail.html?product_no=1943'};
+  const args=fixture(publicProduct,staff,{...product(7),name:'[임 직 원] 클렌징 폼'},
+    {...product(8),officialUrl:'https://sample.kr/product/'+encodeURIComponent('직원-전용')+'/8/'},
+    {...product(9),aliases:['staff only']});
+  const {added,deferred}=searchAdditions(args);
+  assert.deepEqual(added,[publicProduct]);
+  assert.deepEqual(deferred.map(x=>x.reason),Array(4).fill('staff_only_offer'));
+});

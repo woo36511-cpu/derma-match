@@ -1,3 +1,4 @@
+import { IngredientCombinationResearchDetails } from "./IngredientCombinationResearchDetails";
 import { CopyProductName } from "./CopyProductName";
 import { ProductPhoto } from "./ProductPhoto";
 import { getCategoryLabel } from "../utils/productCatalog";
@@ -77,6 +78,7 @@ export function ProductCard({ product, categoryKey, userContext, step = 0, optio
         <div className="space-y-2">
           {product.description && <p>{product.description}</p>}
           {reasons.length > 0 && <ul className="list-disc space-y-1 pl-4">{reasons.map((reason, index) => <li key={index}>{reason}</li>)}</ul>}
+          {userContext && <IngredientCombinationResearchDetails product={product} context={userContext} />}
           {detailTags.length > 0 && <div className="flex flex-wrap gap-1.5">
             {detailTags.map(tag => <span key={tag} className={tagsClass}>{tag}</span>)}
           </div>}

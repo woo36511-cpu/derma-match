@@ -23,7 +23,7 @@ test('missing formula or discontinued listing rejected',()=>{assert.throws(()=>m
 test('wrong official source or malformed fact rejected',()=>{let x=structuredClone(B);x[b].facts.facialUse.sourceUrl='https://other.example';assert.throws(()=>merge([x]),/invalid fact/);});
 test('PR delta extraction rejects deletion, edit and unexpected ID',()=>{assert.deepEqual(extractAdditions(main,{...main,...B},[b]),B);assert.throws(()=>extractAdditions(main,B,[b]),/deletes/);assert.throws(()=>extractAdditions(main,{...main,...B},[c]),/addition set/);assert.throws(()=>extractAdditions(main,{...main,[a]:rec(b),...B},[b]),/modifies/);});
 test('same formula hash across different IDs stays separate',()=>{let f={...formulas[b]};let e={...rec(b),lookupId:c};let r=merge([B,{[c]:e}],{formulas:{...formulas,[c]:f},listings:{products:[listings.products[0],listings.products[1],{...listings.products[1],id:c}]}});assert.equal(r.added.length,2);assert.deepEqual(r.sharedHashes[0].ids,[b,c]);});
-test('reviewed Bioderma snapshots preserve Abib and all sixteen holds with the real evaluator',()=>{
+test('reviewed Bioderma snapshots preserve Abib, historical holds and current exact balm exclusion',()=>{
   const fixture=JSON.parse(readFileSync(new URL('./fixtures/bioderma-evidence-20261204.json',import.meta.url),'utf8'));
   const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
   const input={...fixture,fingerprint};
@@ -38,9 +38,30 @@ test('reviewed Bioderma snapshots preserve Abib and all sixteen holds with the r
   const targets=new Set(result.added);
   const targetRows=after.filter(r=>targets.has(r.lookupId));
   assert.equal(targetRows.length,16);
-  assert.ok(targetRows.every(r=>r.status==='hold'));
+  // The exact 1463 balm is now out of scope; the other 15 must remain held.
+  const balmId='lookup:bioderma:1463';
+  const balmListing=fixture.listings.products.find(p=>p.id===balmId);
+  assert.equal(scopeCheck(balmListing),'클렌징밤 제외 범위');
+  const heldRows=targetRows.filter(r=>r.lookupId!==balmId);
+  assert.equal(heldRows.length,15);
+  assert.ok(heldRows.every(r=>r.status==='hold'));
+  const excluded=targetRows.find(r=>r.lookupId===balmId);
+  assert.equal(excluded.status,'excluded');
+  assert.deepEqual(excluded.gaps,['out_of_scope_or_discontinued']);
+  assert.equal(excluded.draft,undefined);
+  assert.deepEqual(excluded,before.find(r=>r.lookupId===balmId));
   assert.deepEqual(after.filter(r=>!targets.has(r.lookupId)),before.filter(r=>!targets.has(r.lookupId)));
-  assert.ok(targetRows.find(r=>r.lookupId==='lookup:bioderma:1463').gaps.includes('existing_recheck_hold_requires_explicit_resolution'));
+  // Replay the historical hold independently, only inside this fixture. Never
+  // disable the current scope gate in the production evaluator or mutate approvals.
+  const snapshot=structuredClone(fixture.approvals);
+  const historicalScope=p=>p?.id===balmId?null:scopeCheck(p);
+  const historical=evaluateBatch({...fixture,evidenceById:result.evidence,scopeCheck:historicalScope});
+  const historicalRows=historical.filter(r=>targets.has(r.lookupId));
+  assert.equal(historicalRows.length,16);
+  assert.ok(historicalRows.every(r=>r.status==='hold'));
+  assert.ok(historicalRows.find(r=>r.lookupId===balmId).gaps.includes('existing_recheck_hold_requires_explicit_resolution'));
+  assert.deepEqual(fixture.approvals,snapshot);
+  assert.equal(fixture.approvals.find(r=>r.lookupId===balmId).catalogAudit.status,'recheck_hold');
 });
 
 test('listed IDs obey bridge syntax without weakening existing evidence guards',()=>{

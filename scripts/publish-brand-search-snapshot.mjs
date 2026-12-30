@@ -1,9 +1,10 @@
+import { employeeOffer } from './search-audience.mjs';
 import bridge from "../src/utils/listedFormulaBridge.js";
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
 import { readFile, writeFile } from "node:fs/promises";
-import { stores } from "./sync-official-routine-catalog.mjs";
+import { normalizeOfficialListingTitle, officialCategoryOverride, stores } from "./sync-official-routine-catalog.mjs";
 
 const [source, destination = "src/data/routineLookupExpansion.json", formulaReportPath] = process.argv.slice(2);
 const formulaPath = process.env.ROUTINE_EXISTING_FORMULAS || new URL("../src/data/verifiedRoutineFormulas.json", import.meta.url);
@@ -27,6 +28,12 @@ const protectedKeys = bridge.protectedListedDiscoveryKeys(retail,
   [...existing.products, ...base.products],
   [...(existing.discontinued ?? []), ...(base.discontinued ?? [])],
   listedSources, verifiedFormulas, getAdultFacialScopeIssue);
+// These registered Graymelin rows carry exact search aliases for saved retail IDs.
+const graymelinSearchIdentities = new Set(["lookup:graymelin:136", "lookup:graymelin:541"]);
+// The alternate Aromatica hostname is not yet an approved identity binding for this saved retail ID.
+const aromaticaListedSerum = retail.find(row =>
+  row.id === "listed:a09e67190652c8efab5833b7" &&
+  row.listingUrl === "https://aromatica.co/product/detail.html?product_no=2477");
 const deferredListedOverlaps = [];
 const items = new Map(existing.products.map(item => [item.id, item]));
 const host = name => name.replace(/^(?:www|m)\./i, "");
@@ -43,7 +50,7 @@ for (const entry of fresh.discontinued ?? []) {
 for (const id of discontinued.keys()) items.delete(id);
 
 for (const candidate of fresh.products) {
-  if (discontinued.has(candidate?.id)) continue;
+  if (discontinued.has(candidate?.id) || employeeOffer(candidate)) continue;
   const match = /^lookup:([a-z0-9]+):([a-z0-9-]{1,120})$/.exec(candidate?.id);
   const store = match && Object.hasOwn(catalogStores, match[1]) && catalogStores[match[1]];
   if (!store || (!store.sourceMarket && !(store.type === "tonymoly" ? /^\d{12,24}$/ : /^\d{1,12}$/).test(match[2])) || candidate.brand !== store.brand || typeof candidate.name !== "string" || !candidate.name.trim() ||
@@ -54,8 +61,20 @@ for (const candidate of fresh.products) {
   let url;
   try { url = new URL(candidate.officialUrl); } catch { continue; }
   if (url.protocol !== "https:" || url.port || url.username || url.password || host(url.hostname) !== host(store.domain)) continue;
-  const { id, name, brand, category } = candidate;
+  const { id, brand } = candidate;
+  const name = normalizeOfficialListingTitle(id, candidate.name);
+  const category = officialCategoryOverride(id, name) ?? candidate.category;
   const old = items.get(id);
+  if (old && graymelinSearchIdentities.has(id) &&
+      (name !== old.name || url.href !== old.officialUrl)) continue;
+  if (!old && id === "lookup:aromatica:2477" && aromaticaListedSerum &&
+      url.href === "https://www.aromatica.co.kr/product/detail.html?product_no=2477" &&
+      name === aromaticaListedSerum.name && brand === aromaticaListedSerum.brand &&
+      category === aromaticaListedSerum.category && candidate.volume === aromaticaListedSerum.volume) {
+    deferredListedOverlaps.push(id);
+    continue;
+  }
+
   if (!old && bridge.shadowsVerifiedListed({id,name,brand,category,volume:candidate.volume,officialUrl:url.href}, protectedKeys)) {
     deferredListedOverlaps.push(id);
     continue;
@@ -90,7 +109,7 @@ for (const candidate of fresh.products) {
     ...(old?.aliases && old.name === name && old.volume === nextVolume && old.officialUrl === url.href ? { aliases: old.aliases } : {}),
     officialUrl: url.href, ...(store.sourceMarket && { sourceMarket: store.sourceMarket }), ...(image && { image }) });
 }
-if (deferredListedOverlaps.length) console.log("Deferred new discovery IDs that shadow verified listed products: "+deferredListedOverlaps.join(", "));
+if (deferredListedOverlaps.length) console.log("Deferred new discovery IDs that shadow protected listed products: "+deferredListedOverlaps.join(", "));
 const publishedKeys = new Set([...items.values()].filter(item => !getAdultFacialScopeIssue(item)).map(item => item.id.split(":")[1]));
 const newBrands = Object.fromEntries(Object.entries(fresh.brands ?? {}).filter(([key, metadata]) =>
   !Object.hasOwn(stores, key) && Object.hasOwn(catalogStores, key) && publishedKeys.has(key) &&
