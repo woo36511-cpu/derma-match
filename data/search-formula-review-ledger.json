@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:52:02Z",
+  "updatedAt": "2026-12-30T11:54:55Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -120481,7 +120481,8 @@
         "liveSearchCount": 9449,
         "searchSample": "Wellage exact public 1942 displayed with 150ml and routine-add control",
         "recommendationSample": "dry-skin routine and Torriden toner recommendation reasons + domestic ordered formula displayed",
-        "savedRoutineWrite": "left untouched, browser already contained existing saved record"
+        "savedRoutineWrite": "left untouched, browser already contained existing saved record",
+        "checkedInVerifiedFormulaRows": 641
       },
       "searchMainPendingProduction": [
         {
@@ -120527,7 +120528,55 @@
         "nextPosition": "Purito ShinsegaeV individual product pages for collagen EGF serum and confirmed 150 ml bamboo cleanser after exact retailer SKU confirmation."
       },
       "photoIntakeCommit": "a4d08f9b3c05827bd3cc2b203e32bfa16054867b",
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "latestFormulaLaneLocalReplay": {
+        "main": "7fa554209129a5ab907a20418d76b609b08b64b8",
+        "sourceRun": 52734708062,
+        "artifact": 18235410571,
+        "activeBefore": 649,
+        "stagedAfter": 565,
+        "removed": 89,
+        "added": [
+          "lookup:cellinshot:111",
+          "lookup:cellinshot:21",
+          "lookup:cellinshot:23",
+          "lookup:cellinshot:266",
+          "lookup:mediheal:1014"
+        ],
+        "changed": [],
+        "lostArchive": [],
+        "missingEvidence": [],
+        "reasons": {
+          "identity_fields_conflicting": 29,
+          "identity_fields_mismatch": 31,
+          "formula_hash_changed": 3,
+          "identity_fields_missing_or_unparseable": 25,
+          "ingredient_text_rejected_by_parser": 1
+        },
+        "known": [
+          [
+            1301,
+            true
+          ],
+          [
+            1391,
+            true
+          ],
+          [
+            1475,
+            true
+          ]
+        ],
+        "existingFormulaPr": 1330,
+        "existingFormulaPrMatchedIds": [
+          "lookup:cellinshot:111",
+          "lookup:cellinshot:21",
+          "lookup:cellinshot:23",
+          "lookup:cellinshot:266"
+        ],
+        "unassignedCandidate": "lookup:mediheal:1014",
+        "status": "local latest actual publisher, no production write; exclude conflicted archived records from any independent addition and require complete regression. Formula owner can reuse existing #1330, verify the same IDs against newest input and independently review the fifth."
+      }
     }
   }
 }
