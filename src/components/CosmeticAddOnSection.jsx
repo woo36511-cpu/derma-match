@@ -1,3 +1,4 @@
+import { IngredientCombinationResearchDetails } from "./IngredientCombinationResearchDetails";
 import { ProductUsageStart } from "./ProductCard";
 import { ProductPhoto } from "./ProductPhoto";
 import { useState } from "react";
@@ -28,7 +29,7 @@ export function CosmeticAddOnResult({ plan, usageStart }) {
       {plan.status === "candidate" && <ProductUsageStart product={plan.product} category={plan.product.category} usageStart={usageStart} />}
       {plan.suppressPharmacy && <p className="rounded-xl bg-amber-50 p-3 text-sm">이번 결과에서는 각질 관리 화장품 후보를 선택했어요. 약품 후보 표시는 보류하며, 약과 이 제품을 함께 새로 시작하지 않아요.</p>}
       <DetailDisclosure title="추천 이유·사용 순서·주의사항">
-        <div className="space-y-3"><p>{plan.placement}</p><p>{plan.product.description}</p><ul className="list-disc space-y-1 pl-5">{(plan.product.usage?.howToUse ?? []).map(text => <li key={text}>{text}</li>)}</ul><ul className="list-disc space-y-1 pl-5">{(plan.product.caution ?? []).map(text => <li key={text}>{text}</li>)}</ul><p>같은 목적의 기능성 제품은 한 가지만 먼저 확인해요. 낮에는 잘 맞는 자외선 차단제를 사용하고, 새 자극이 생기면 새로 추가한 제품을 중단해요.</p><p>답변한 성분군과 확인된 제품 정보로 조합을 점검했어요. 현재 제품의 전체 처방이나 알레르기를 모두 확인한 것은 아니므로 무자극·안전성을 보장하지 않아요.</p>{plan.source && <a href={plan.source} target="_blank" rel="noreferrer" className="inline-block underline">브랜드 공식 제품 정보</a>}</div>
+        <div className="space-y-3"><p>{plan.placement}</p><p>{plan.product.description}</p><ul className="list-disc space-y-1 pl-5">{(plan.product.usage?.howToUse ?? []).map(text => <li key={text}>{text}</li>)}</ul><ul className="list-disc space-y-1 pl-5">{(plan.product.caution ?? []).map(text => <li key={text}>{text}</li>)}</ul><p>같은 목적의 기능성 제품은 한 가지만 먼저 확인해요. 낮에는 잘 맞는 자외선 차단제를 사용하고, 새 자극이 생기면 새로 추가한 제품을 중단해요.</p><p>답변한 성분군과 확인된 제품 정보로 조합을 점검했어요. 현재 제품의 전체 처방이나 알레르기를 모두 확인한 것은 아니므로 무자극·안전성을 보장하지 않아요.</p><IngredientCombinationResearchDetails product={plan.product} />{plan.source && <a href={plan.source} target="_blank" rel="noreferrer" className="inline-block underline">브랜드 공식 제품 정보</a>}</div>
       </DetailDisclosure>
     </article>}
   </div>;
