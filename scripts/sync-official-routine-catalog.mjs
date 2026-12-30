@@ -2,6 +2,7 @@ import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-
 import { loadCatalogStores } from "./official-brand-directory.mjs";
 import isFragranceProduct from "../src/utils/isFragranceProduct.js";
 import getAdultFacialScopeIssue from "../src/utils/getAdultFacialScopeIssue.js";
+import { employeeOffer } from "./search-audience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -230,7 +231,10 @@ function classify(name) {
 }
 
 function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinued) {
+  const lookupId = `lookup:${storeKey}:${id}`;
   let name = nameInput.normalize("NFKC").replace(/\s+/g, " ").trim();
+  if (employeeOffer({ id: lookupId, name, officialUrl: url })) return null;
+  name = normalizeOfficialListingTitle(lookupId, name);
   if (/^\[(?:단종|판매\s*종료)\]|(?:\[(?:단종|판매\s*종료)\]|\((?:단종|판매\s*종료)\)|\s(?:단종|판매\s*종료))$/u.test(name)) {
     onDiscontinued?.({ id: `lookup:${storeKey}:${id}`, officialUrl: url });
     return null;
@@ -436,6 +440,7 @@ function makeCandidate(storeKey, store, nameInput, url, id, image, onDiscontinue
   name = name.replaceAll(volumePattern, " ").replace(/[ ]{2,}/g, " ").replace(/\(\s*\)|^\s*[:–-]\s*|\s*[:–-]\s*$/g, "").trim();
   if (name.length < 4 || !nameScript.test(name)) return null;
   let category = fraijourPowderWash ? "cleanser" : classify(name);
+  category = officialCategoryOverride(`lookup:${storeKey}:${id}`, name) ?? category;
   // These names are ambiguous on their own, but the Korean official catalog places them
   // in toner/serum and cream respectively.
   if (storeKey === "skinnlab") {
@@ -561,6 +566,18 @@ function extractInnisfree(source, storeKey, store, submit) {
       return candidate ? [candidate] : [];
     });
   } catch { return []; }
+}
+
+// ANUA's promotional card can fall back to the product image's alt text.
+export function normalizeOfficialListingTitle(id, name) {
+  if (id !== "lookup:anua:622") return name;
+  return name.replace(/\s*[-–]\s*ANUA 보습 스킨케어 제품 이미지$/iu, "").trim();
+}
+
+export function officialCategoryOverride(id, name) {
+  // Korean statutory disclosure for the pharmacy RX SKU identifies UV protection.
+  if (id === "lookup:vt:1632" && /피디알엔 모이스트 톤업 선 에센스 rx/iu.test(name)) return "sunscreen";
+  return null;
 }
 
 export function extractOfficialListings(source, storeKey, store, sitemap = false, onDiscontinued) {
@@ -1214,7 +1231,7 @@ async function main() {
   function snapshot(incomplete) {
   const canonical = new Map();
   for (const p of products.values()) {
-    if (discontinued.has(p.id) || getAdultFacialScopeIssue(p)) continue;
+    if (discontinued.has(p.id) || employeeOffer(p) || getAdultFacialScopeIssue(p)) continue;
     const key = entryKey(p);
     if (!knownIds.has(p.id) && !knownNames.has(key) && !canonical.has(key)) canonical.set(key, p);
   }

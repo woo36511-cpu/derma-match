@@ -1,3 +1,4 @@
+import { chooseCompatibleLeaveOn } from "../utils/routineCombination";
 import { changedProductOptions, productChangeQuestions } from "../data/productChangeSurvey";
 import { getRoutineLookupProduct } from "../utils/routineLookup";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
@@ -94,6 +95,12 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
   const suspects = Object.values(slotReviews).flatMap(review => review.items).filter(item => item.priority > 0);
   const highestPriority = Math.max(0, ...suspects.map(item => item.priority));
   const leading = suspects.filter(item => item.priority === highestPriority);
+  const proposedBySlot = Object.fromEntries(slots.map(([slot]) => {
+    const review = slotReviews[slot];
+    const p = review?.alternative ?? (blocked || review?.irritation ? null : products[slot]);
+    return [slot, p && !review?.items.some(item => item.id === p.id || item.name === p.name) ? p : null];
+  }));
+  const layers = chooseCompatibleLeaveOn(Object.fromEntries(["toner","serum","cream"].map(slot => [slot, proposedBySlot[slot] ? [proposedBySlot[slot]] : []])), userContext ?? {}, [proposedBySlot.cleanser]);
   return <>
     {leading.length > 0 && <section aria-label="불편의 원인 후보" className="space-y-2 rounded-xl bg-amber-50 p-4 text-sm text-amber-950">
       <h3 className="font-bold">{leading.length === 1 ? "가장 먼저 의심되는 제품" : "함께 확인할 원인 후보"}</h3>
@@ -109,8 +116,8 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
       {slots.map(([slot, label], index) => {
         const current = retained.filter(product => getRoutineSlot(product) === slot);
         const review = slotReviews[slot];
-        const proposed = review?.alternative ?? (blocked || review?.irritation ? null : products[slot]);
-        const candidate = proposed && !review?.items.some(item => item.id === proposed.id || item.name === proposed.name) ? proposed : null;
+        const proposed = proposedBySlot[slot];
+        const candidate = Object.hasOwn(layers, slot) ? layers[slot] : proposed;
         const sunscreenWithoutName = slot === "sunscreen" && declaredSunscreen && !current.length;
         return <section key={slot} aria-label={label + " 단계"} className="min-w-0 space-y-2 rounded-xl border border-line p-3">
           <h3 className="font-bold"><span aria-hidden="true" className="mr-2 text-xs text-forest-800">0{index + 1}</span>{label}</h3>
@@ -137,6 +144,7 @@ export function RoutinePlan({ products = {}, retained = [], slotReviews = {}, re
           {!candidate && (blocked || review || !current.length) && <>
             <p className="text-sm text-slate-700">{blocked || (review?.irritation && !review.checked) ? "보류 · 현재 자극이 가라앉았는지 먼저 확인해요."
               : review?.irritation ? "현재 확인된 조건에 맞는 대체 후보가 없어요."
+               : proposed && !candidate ? "다른 단계와 함께 사용하기 적합한 조합이 확인되지 않아 보류했어요."
               : requested?.length && !requested.includes(slot) ? "이 단계는 새 추천을 선택하지 않았어요."
               : "지금 조건에 맞는 새 제품 후보가 없어요."}</p>
           </>}
