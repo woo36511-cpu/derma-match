@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:50:20Z",
+  "updatedAt": "2026-12-30T07:58:54Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -110292,6 +110292,127 @@
         "recoveryResult": "outside recovery window, no dispatch",
         "deploymentsRequested": 0,
         "mainAlreadyIncludes": "PR #1382 formula handoff, PR #1413 search, pending regular slot"
+      }
+    },
+    "latestBrandAudit20261230_1658": {
+      "checkedAt": "2026-12-30T07:58:54Z",
+      "main": "d14a75831fd0ab9efdfe4f9cebe146b15f270265",
+      "lastSuccessfulDiscovery": {
+        "run": 52696074084,
+        "artifact": 18219000278,
+        "reused": true,
+        "newRun": 52707328596,
+        "newRunState": "in_progress"
+      },
+      "priorSearchPR": {
+        "number": 1420,
+        "oldHead": "2ab381dab61f9b8da2799b0595ddcacaab45723a",
+        "head": "cd23c39b55a04dcd68fd0d86973264c7a06c989e",
+        "oldCi": "4/4 success",
+        "newCi": [
+          {
+            "run": 52705490150,
+            "name": "Qualification evidence dry run",
+            "state": "completed",
+            "result": "success"
+          },
+          {
+            "run": 52705490125,
+            "name": "Product and app regression checks",
+            "state": "in_progress",
+            "result": null
+          },
+          {
+            "run": 52705490119,
+            "name": "Basic care approval contract review",
+            "state": "completed",
+            "result": "success"
+          },
+          {
+            "run": 52705490133,
+            "name": "Qualification approval proposal",
+            "state": "completed",
+            "result": "success"
+          }
+        ],
+        "latestMainDiff": "only original exact retail row (12 lines); main's 3 formula-path changes preserved",
+        "merge": "deferred until new whole-head CI and publication guard"
+      },
+      "newSearch": {
+        "id": "listed:8664c330f89ee9f6ac14078e",
+        "name": "퓨리토 서울 오트 피디알엔 젠틀 리파이닝 토너",
+        "brand": "퓨리토 서울",
+        "brandAlias": "PURITO SEOUL",
+        "category": "toner",
+        "volume": "200ml",
+        "sourceProductId": "5100002003610",
+        "listingUrl": "https://m.chicor.com/goods/5100002003610",
+        "listingOnly": true,
+        "formulaVerified": false,
+        "aliases": [
+          "퓨리토 서울 오트 PDRN 젠틀 리파이닝 토너"
+        ],
+        "pr": 1422,
+        "head": "63f5372a6d6de675f638ffd3430f6dd5408f5175",
+        "officialUrl": "https://purito.com/ko/product/오트-pdrn-젠틀-리파이닝-토너/?sort=toner-essence",
+        "retailGrid": "https://www.shinsegaev.com/dispctg/initBrandGoodsCtg.siv?disp_ctg_no=2512215251&lnb_disp_ctg_no=2512215251&page_gubun=normal",
+        "referenceImage": "https://cdn.chicor.com/images/product/20251117162418536.jpg?d=750x750",
+        "sourceProof": "Manufacturer current KR exact 200mL, CHICOR exact individual listing/200mL product image (June sale snapshot; not current price/stock), recently indexed ShinsegaeV domestic sale grid; no other Purito product or SKU duplicate in current retail/base/expansion and open PRs.",
+        "platformObservations": {
+          "oliveyoung": "no exact oat PDRN toner result; not the existing bamboo cream",
+          "hwahae": "no exact match",
+          "glowpick": "Oat In Silky Toner 171415 is distinct; no exact PDRN result"
+        },
+        "photoIntake": "d5884fc5ee1965cc92378d1a5acd68ab2c8ad018",
+        "formulaIntake": "5c2929e9330598f3cf211dc4a39be3be9ed5ec16",
+        "existingRowsPreserved": 5003,
+        "localRuntime": "independent and combined search/restore/no recommendation/no formula checks passed; remote CI pending",
+        "status": "search_pr_pending_ci"
+      },
+      "remainingProducts": [
+        {
+          "sku": "5100002008719",
+          "name": "퓨리토 마이티 밤부 판테놀 클렌저 150ml",
+          "status": "Current maker exact and retail grid; exact current individual sale source unresolved. CHICOR older index only; maker Naver direct link 2167487065 not accessible; exports not accepted as domestic version."
+        },
+        {
+          "sku": "5100002008720",
+          "name": "퓨리토 마이티 밤부 판테놀 세럼 30ml",
+          "status": "Official KR and recent ShinsegaeV current retail grid exact; CHICOR indexed only, actual direct body unavailable; maker Naver link 11328791220 not accessible; overseas export sources excluded."
+        },
+        {
+          "sku": "5100002008717",
+          "name": "퓨리토 원더 릴리프 센텔라 크림 언센티드 50ml",
+          "status": "Official KR 50/15ml, CHICOR indexed 50ml detail body unavailable; recent ShinsegaeV grid, Glowpick 171369 identity only; Gmarket exact 4945518804 new candidate with full tracking link result but direct clean PDP unavailable. Danawa temporary out of stock allowed but individual purchase source not established. Seek stable direct domestic listing; distinguish 15ml and scented variant."
+        }
+      ],
+      "next": "After publication, serially integrate #1420 then #1422; avoid duplicate PRs; recheck stable individual links for above three products only, then Purito oat cleanser and gel cream",
+      "production": {
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "status": "READY",
+        "alias": "dearsince.vercel.app",
+        "requestedAt": "2026-12-30T03:46:55.070Z",
+        "nextRequestNotBefore": "2026-12-30T09:46:55.070Z",
+        "recoveryRun": 52701437183,
+        "recoveryResult": "outside window no dispatch; scheduled run eventually began (not manually retriggered)",
+        "latestPublication": {
+          "id": 52706892532,
+          "state": "in_progress",
+          "event": "schedule",
+          "head": "d14a75831fd0ab9efdfe4f9cebe146b15f270265"
+        },
+        "deploymentsRequested": 0,
+        "operation": "No main merge while active; no extra deployment. Await actual publication outcome/production slot."
+      },
+      "counts": {
+        "newSearchPR": 1,
+        "newMainSearch": 0,
+        "newPhotoSourceIntake": 1,
+        "newFormulaSourceIntake": 1,
+        "newFormulaApproved": 0,
+        "newPhotoApproved": 0,
+        "productionNew": 0
       }
     }
   },
