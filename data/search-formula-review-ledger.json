@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T18:00:20Z",
+  "updatedAt": "2026-12-30T18:46:10Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -121841,6 +121841,199 @@
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
       "productionDeploymentRequested": false
+    },
+    "latestReplay20261231_0346": {
+      "checkedAt": "2026-12-30T18:46:10Z",
+      "currentMain": "787530a74db8cd1206094821065637b9889e6953",
+      "activeMainFormulaCount": 652,
+      "latestCollection": {
+        "run": 52804126875,
+        "formulaArtifact": 18262748211,
+        "formulaSha256": "8f690973a7d5f56a8eee09e780b921b042c22a68444e1bbfda082705ef25cf6a",
+        "discoveryArtifact": 18263782851,
+        "discoverySha256": "5fc6b5f5210b0853ea249da87ccc73b6579b58214ec2210830b402473a4f9eb2",
+        "quantitativeArtifact": 18264661055,
+        "quantitativeSha256": "9fa7d17a6e0452b8c68f89a84430f06a50a622f32061c5c9058177935830346f",
+        "checkedAt": "2026-12-30T17:46:12.164Z",
+        "reviewRows": 9396,
+        "changedRows": 389,
+        "readyChangedRows": 34,
+        "alreadyExisting": 33,
+        "excludedKnownMediheal1855": 1,
+        "unconfirmedChanged": 350,
+        "exactVolumeNeedsReview": 5,
+        "newCollectionIds": [
+          "lookup:huxley:233",
+          "lookup:huxley:234",
+          "lookup:kaine:23"
+        ],
+        "newCollectionFormulaReady": 0
+      },
+      "puritoRecovery": {
+        "pr": 1429,
+        "head": "9e201ac252cd8309847218fccf37cb9b34360a76",
+        "mergeCommit": "787530a74db8cd1206094821065637b9889e6953",
+        "base": "d9fce93e807d13551ece4a0a9d4a9959f745323e",
+        "allEightCi": [
+          {
+            "id": 52806505456,
+            "name": "Serial Bioderma evidence verification",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505275,
+            "name": "Serial evidence three batches verification",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505192,
+            "name": "Qualification evidence dry run",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505502,
+            "name": "Basic care approval contract review",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505262,
+            "name": "Qualification approval proposal",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505241,
+            "name": "Serial Manyo evidence verification",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505238,
+            "name": "Product and app regression checks",
+            "conclusion": "success"
+          },
+          {
+            "id": 52806505438,
+            "name": "Formula publication replay (read only)",
+            "conclusion": "success"
+          }
+        ],
+        "actualCombinedReplay": {
+          "run": 52806505438,
+          "sourceRun": 52804126875,
+          "artifact": 18266813377,
+          "before": 652,
+          "after": 566,
+          "missing": 90,
+          "archived": 306,
+          "affectedIdsRetained": [
+            "listed:086400a1745c1b1811423eeb",
+            "listed:8664c330f89ee9f6ac14078e"
+          ],
+          "suites": 436,
+          "tests": 3768
+        },
+        "guard": {
+          "statuses": [
+            {
+              "status": "in_progress",
+              "total": 3,
+              "returned": 3,
+              "active": []
+            },
+            {
+              "status": "queued",
+              "total": 5,
+              "returned": 5,
+              "active": []
+            },
+            {
+              "status": "waiting",
+              "total": 0,
+              "returned": 0,
+              "active": []
+            },
+            {
+              "status": "requested",
+              "total": 0,
+              "returned": 0,
+              "active": []
+            },
+            {
+              "status": "pending",
+              "total": 0,
+              "returned": 0,
+              "active": []
+            }
+          ],
+          "headPinned": true
+        },
+        "formulaHashPreserved": true,
+        "sourceTime": "2026-12-30T16:42:50Z",
+        "productionNewParserConfirmed": false,
+        "priorProductionExactFormulasConfirmed": true,
+        "publicationHandoff": "다음 허용 정기 운영 배포에 포함. 별도 배포 없음. 새 수집에서 2개 정확 SKU 고시 파싱 및 실제 운영 표시 확인 필요."
+      },
+      "serialSidmool": {
+        "pr": 1417,
+        "priorHead": "418ecba3b47f6a4a90c2825efb91d335bc3cf385",
+        "head": "bea5708d47318547371119408c825fd81d42758c",
+        "base": "787530a74db8cd1206094821065637b9889e6953",
+        "id": "lookup:sidmool:77122",
+        "formulaHash": "7f6de07ce8564db3a86768e29a6356e1dca2bd1c91d38e9a763b46585b1876a6",
+        "ingredientHash": "d41f9086457058d4d90478cee52c5f0fe65be6f5170364376186bf3ac5c17728",
+        "checkedAt": "2026-12-30T04:48:24Z",
+        "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77122",
+        "ingredientCount": 16,
+        "explicitAmountInRaw": "살리실릭애씨드(0.5%)",
+        "existingProofReused": true,
+        "actualReplay": {
+          "sourceRun": 52804126875,
+          "before": 566,
+          "after": 567,
+          "added": [
+            "lookup:sidmool:77122"
+          ],
+          "lost": 0,
+          "modifiedExisting": 0,
+          "archiveBefore": 306,
+          "archiveAfter": 306,
+          "archiveIdentical": true
+        },
+        "localRuntime": "정확 검색·저장 루틴·16개 고시·wrong volume/market/expired 차단 및 추천 제외 확인",
+        "diff": [
+          "src/data/verifiedRoutineFormulas.json",
+          "src/utils/sidmoolBhaDomesticFormula20261230.test.js"
+        ],
+        "status": "latest_head_full_ci_pending_no_merge"
+      },
+      "priorityRecheck": {
+        "zeroid325": "이미 국내 240mL 17성분 검수·운영 확인 완료, 현재 main 활성, 중복 조사 없음",
+        "anua117": {
+          "id": "listed:55e8b3b279679f46efbb9d05",
+          "status": "hold_unchanged",
+          "officialUrl": "https://www.anua.kr/product/detail.html?cate_no=24&display_group=1&product_no=117",
+          "sellerClue": "https://www.ssg.com/item/itemView.ssg?itemId=1000567489456",
+          "reason": "공식 법정 고시의 당느립나무뿌리추출물/대왕소나무잎추출물과 판매처 색인 당느릅나무뿌리추출물/대왕송잎추출물 차이 지속. 판매처 직접 열람 판독 불가. 정정/국내 후면 미확인. 추측하지 않음."
+        },
+        "anua377": {
+          "id": "listed:3174070f424efd63040c1b09",
+          "status": "hold_unchanged",
+          "officialUrl": "https://anua.kr/product/detail.html?cate_no=86&display_group=1&product_no=377",
+          "reason": "공식 고시 에틸엑실글리세린 그대로, 코스메카코리아 정정이나 현행 후면 미확인. 공개 검색 플랫폼 정확 증거 미확인. 기존 보류 유지."
+        },
+        "anua295": "이미 정정·활성, 조사하지 않음.",
+        "historicalPrs": {
+          "676": "merged",
+          "846": "merged"
+        }
+      },
+      "quantitative": "직전 최신 성공 52804126875와 동일, 92 후보 중 11 기존 원문 확인량 중복 입력하지 않음. 새로운 성공 배치 없음.",
+      "newUniqueFormulaVerified": 0,
+      "existingReviewedFormulaTimestampRecovery": 2,
+      "newlyStagedExistingEvidence": 1,
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "productionDeploymentRequested": false,
+      "next": "#1417 현재 head 8개 CI 및 실제 replay 후 5상태 가드 확인. #1419/기존 #1330 및 이미 원문 검수된 2개 퓨리토 검색 인계 순차 통합. 새 수집에서 파서 직접 증거 확인."
     }
   }
 }
