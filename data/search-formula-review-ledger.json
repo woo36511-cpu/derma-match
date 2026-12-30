@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:57:43Z",
+  "updatedAt": "2026-12-30T20:58:40Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -122319,6 +122319,216 @@
       "userRecordsModified": false,
       "productionDeploymentRequested": false,
       "next": "#1419 최신 head 전체 CI·실제 결합 replay·최신 main 및 게시 5상태 확인 후 SHA 고정 병합. 먼저 검수 완료된 #1423 2개와 신규 Purito 크림 50ml를 다음 직렬 배치로 연결. Huxley 233/234 공식 원문 링크(검색 미게시) 및 KAINE 23 검색 후 검토. 기존 아누아 보류 유지, Zeroid 중복 조사 금지. 배포 담당 정기 슬롯 인계."
+    },
+    "latestReplay20261231_0557": {
+      "checkedAt": "2026-12-30T20:58:40Z",
+      "currentMain": "dce3999c1c5fb0623abf3705c0eb863ecc769757",
+      "activeMainFormulaCount": 653,
+      "publication": {
+        "run": 52831354510,
+        "job": 163541616655,
+        "status": "in_progress",
+        "mergeBlocked": true,
+        "newMainWrites": 0,
+        "rerun": false
+      },
+      "latestCollection": {
+        "run": 52835193550,
+        "formulaArtifact": 18276777596,
+        "formulaSha256": "8584f9e1c4cb5e2d7e98127f7f8074163d6de6988b6b33f5cfd21a7d6ca4b467",
+        "quantitativeArtifact": 18276397031,
+        "quantitativeSha256": "eed08710076b6d87d8a5bcb8d95fd08a4ae50717db7dbdd0d9acb9ecdb923468",
+        "discoveryArtifact": 18274649024,
+        "reviewRows": 9399,
+        "changed": 381,
+        "alreadyActiveReady": 20,
+        "newFormulaReady": 0,
+        "fullFormulaOrIdentityUnconfirmed": 355,
+        "sourceUnavailable": 5,
+        "newManualReviewOnlyId": "listed:c7fa8bd286012d5700efd9a4"
+      },
+      "serialPropolis": {
+        "pr": 1419,
+        "head": "1fd9248e82db7e57283fa0fbca528fee4526159a",
+        "id": "lookup:sidmool:76900",
+        "ciSuccess": [
+          52827648382,
+          52827648351,
+          52827648695,
+          52827648369,
+          52827648326,
+          52827648482,
+          52827648503,
+          52827648500
+        ],
+        "remoteReplay": {
+          "job": 163528999203,
+          "artifact": 18275260250,
+          "suites": 439,
+          "tests": 3773,
+          "archived": 306
+        },
+        "localReplayLatest": {
+          "before": 567,
+          "after": 568,
+          "originalOutputChanged": 0,
+          "originalOutputLost": 0
+        },
+        "mergeable": true,
+        "status": "all_current_head_ci_success_wait_for_publication_guard"
+      },
+      "purito": {
+        "pr": 1431,
+        "head": "20ae0db20995a0ac25469494ab4d35c49935fff1",
+        "base": "dce3999c1c5fb0623abf3705c0eb863ecc769757",
+        "reviewedRows": [
+          {
+            "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+            "category": "cleanser",
+            "volume": "150ml",
+            "sourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%A0%A0%ED%8B%80-%EC%9D%B5%EC%8A%A4%ED%8F%B4%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/",
+            "checkedAt": "2026-12-30T17:56:00Z",
+            "ingredientCount": 50,
+            "formulaHash": "3ddf6492240ab17c6c8a7cb81ddd561bb74de0be516d7b4b749f3939ab0e91d5",
+            "ingredientHash": "4bae1c416e8baf8666dee0982c6e3a598c6f89091f7e64c5d4608f6d48566e03",
+            "existingEvidenceReused": true,
+            "canonicalId": null
+          },
+          {
+            "id": "listed:2b62882fc63c04dbcc79bd05",
+            "category": "moisturizer",
+            "volume": "100ml",
+            "sourceUrl": "https://purito.com/ko/product/new-%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%B9%B4%EB%B0%8D-%EC%A0%A4-%ED%81%AC%EB%A6%BC/",
+            "checkedAt": "2026-12-30T17:56:00Z",
+            "ingredientCount": 17,
+            "formulaHash": "dc0ef2c8b48c092099c5cdef04a1b0cfb55c4809bf8de9f970fcb53e906f0d47",
+            "ingredientHash": "050cbded62708c133342b1a836c39de74afa3ab7efb6c801d8fb85aab50ff4c5",
+            "existingEvidenceReused": true,
+            "canonicalId": 78
+          },
+          {
+            "id": "listed:c7fa8bd286012d5700efd9a4",
+            "category": "moisturizer",
+            "volume": "50ml",
+            "sourceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%81%AC%EB%A6%BC-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/?sort=centella-asiatica",
+            "checkedAt": "2026-12-30T19:56:42Z",
+            "ingredientCount": 38,
+            "formulaHash": "3a54ac98524affb030eda9f86e52c8029ca65876a717aee2dd93650bb1eabee6",
+            "ingredientHash": "9f97f0b51a5982c6dd08c507d9b633cd1c05d25d336095f01521d3cbb9db25d4",
+            "existingEvidenceReused": true,
+            "canonicalId": null
+          }
+        ],
+        "registryCandidates": 3,
+        "newUniqueRecount": 0,
+        "previouslyVerifiedUnique": 2,
+        "existingCuratedFormulaLinked": 1,
+        "existingActivePreserved": 653,
+        "existingBridgePreserved": 335,
+        "localReplayIndependent": {
+          "before": 567,
+          "after": 570,
+          "lost": 0,
+          "changed": 0,
+          "archiveIdentical": true
+        },
+        "localReplayCombinedWith1419": {
+          "before": 568,
+          "after": 571,
+          "lost": 0,
+          "changed": 0,
+          "archiveIdentical": true
+        },
+        "localRuntime": "all three exact ordered/hash/lookup/saved identity, wrong market/volume, future clock tolerance, recommendation exclusion, canonical ID 78 preserved",
+        "ci": [
+          52838439133,
+          52838439091,
+          52838439189,
+          52838439129,
+          52838439076,
+          52838439188,
+          52838439190,
+          52838439210
+        ],
+        "status": "open_current_head_ci_pending; no main write; nonoverlapping JSON prepend and prior #1419 unchanged"
+      },
+      "cellinshot1330": {
+        "records": [
+          {
+            "id": "lookup:cellinshot:266",
+            "checkedAt": "2026-12-27T13:50:40Z",
+            "ingredientHash": "7e653b43bf1cb6b90a84f73b1660c2f964b4e91bad7aa032d09d38c108fb8b68",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-egf-%EC%95%8C%EB%9E%80%ED%85%8C%EB%86%80-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-20ml-%ED%8A%B8%EB%9E%98%EB%B8%94-%EC%97%90%EB%94%94%EC%85%98/266/",
+            "priorProofExact": true,
+            "plannedReplayOnlyExistingCandidateNotNew": true
+          },
+          {
+            "id": "lookup:cellinshot:21",
+            "checkedAt": "2026-12-27T13:50:40Z",
+            "ingredientHash": "58a97a7ebb8a983cd50422bd0d9de8d90f86e27e8c54e7d50d6719ef52b2b9cf",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7100/21/category/24/display/1/",
+            "priorProofExact": true,
+            "plannedReplayOnlyExistingCandidateNotNew": true
+          },
+          {
+            "id": "lookup:cellinshot:23",
+            "checkedAt": "2026-12-27T13:50:40Z",
+            "ingredientHash": "91507e8dfe51ced115aebee75df94a7682f5281f2af649402d3adc7d3f594e7c",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7700/23/category/24/display/1/",
+            "priorProofExact": true,
+            "plannedReplayOnlyExistingCandidateNotNew": true
+          },
+          {
+            "id": "lookup:cellinshot:111",
+            "checkedAt": "2026-12-27T13:50:40Z",
+            "ingredientHash": "2942f70d4bb4122daabb75ab908802e99347b1160987d68e3e1c2dce32d9f69a",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%AC%B4%EB%A7%89%EC%8A%A4%ED%85%9C%EC%83%B7/111/category/24/display/1/",
+            "priorProofExact": true,
+            "plannedReplayOnlyExistingCandidateNotNew": true
+          }
+        ],
+        "sourceRun": 52835193550,
+        "latestExactOrderedHashMatches": 4,
+        "localReplay": {
+          "before": 571,
+          "after": 571,
+          "alreadyInPublisherOutput": 4,
+          "changedOnlyTargetMetadata": 4,
+          "archiveIdentical": true
+        },
+        "status": "prior verified direct proof reuse possible; do not create duplicate PR or downgrade reviewed times; latest normal publisher candidate already includes these four, old PR would change hydrationSignal from true to false and checkedAt, so reconcile actual publication and current approval/safety state first"
+      },
+      "quantitative": {
+        "rows": 98,
+        "errors": 0,
+        "exactFormulaHashMatches": 10,
+        "existingRawAmounts": 14,
+        "unlinked": 88,
+        "verifiedNewNumericPh": 0,
+        "duplicateRawInput": 0,
+        "sourceObservations": [
+          {
+            "id": "lookup:etude:31625",
+            "formulaHash": "ec23e3281e12a122e528f5af8c7385046b9244f6826119c0fdb133200e38591f",
+            "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-%ed%81%b4%eb%a0%8c%ec%a7%95-%ec%9b%8c%ed%84%b0-320ml/",
+            "knownValue": "약산성 제품명 및 설명, 실측 숫자·시험 조건 없음",
+            "scope": "exact current domestic 320ml, 11 raw label entries match",
+            "recommendationHandoff": "official claim only; no measurement inferred"
+          },
+          {
+            "id": "lookup:etude:42424",
+            "formulaHash": "3e1589509691f28ea4266c71a54dcdbdca3d0f05b1a0a7d39dd2c8bc31ddcc5c",
+            "sourceUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%88%98%eb%b6%84-%eb%b2%a0%eb%a6%ac%ec%96%b4-%ed%81%ac%eb%a6%bc-75ml-2/",
+            "secondarySource": "https://int.etude.com/%EC%A0%9C%ED%92%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%88%9C%EC%A0%95/",
+            "status": "hold supplementary quantitative field only",
+            "reason": "Exact 75ml official domestic page has matching 28-label formula; numeric pH 5.5/6.5 not attributed to cream, linked global line story references general mildly acidic products and percentages but does not show 75ml/current formula identity. No pH or concentration promoted."
+          }
+        ]
+      },
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "productionDeploymentRequested": false,
+      "next": "#1419 최신 CI 완료 상태는 5상태 가드 통과 후 SHA 고정 병합. #1431 CI 진행 독립 확인; #1419 병합 뒤 최신 main 트리의 비충돌 여부·전체 CI와 실제 최신 combined replay 확인. #1330 4건 기존 원문 검수는 반복하지 않고 정기 게시 실제 결과와 대상 필드 변경을 먼저 대조. 에뛰드 31625 약산성 표시만 추천 근거 담당 인계; 42424 보완 수치 보류."
     }
   }
 }
