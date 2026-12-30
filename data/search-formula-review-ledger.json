@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:49:43Z",
+  "updatedAt": "2026-12-30T15:54:17Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -112598,7 +112598,15 @@
         "changedExisting": 0,
         "unarchivedMissing": 0
       },
-      "readyForRecommendationReview": true
+      "readyForRecommendationReview": true,
+      "latestFormulaRecovery": {
+        "pr": 1429,
+        "head": "05ca4de570c97b3af0933afd593c25266b1028b2",
+        "checkedAt": "2026-12-30T15:49:41Z",
+        "previousHash": "0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38",
+        "conclusion": "identical_current_full_disclosure_pending_CI",
+        "sourceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/"
+      }
     },
     "listed:8664c330f89ee9f6ac14078e": {
       "id": "listed:8664c330f89ee9f6ac14078e",
@@ -112705,6 +112713,14 @@
         "archive": 305,
         "pendingAndArchiveIdsPreserved": true,
         "diffAgainstPrior": "Only collector/archive attempt timestamps changed."
+      },
+      "latestFormulaRecovery": {
+        "pr": 1429,
+        "head": "05ca4de570c97b3af0933afd593c25266b1028b2",
+        "checkedAt": "2026-12-30T15:49:41Z",
+        "previousHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
+        "conclusion": "identical_current_full_disclosure_pending_CI",
+        "sourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-pdrn-%EC%A0%A0%ED%8B%80-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%8B%9D-%ED%86%A0%EB%84%88/?sort=toner-essence"
       }
     },
     "listed:6ecd42abffa6a7ad7fc98a7d": {
@@ -112807,6 +112823,24 @@
         "currentRetailStock": null
       },
       "domesticListingCorroboration": "https://www.shinsegaev.com/dispctg/initBrandGoodsCtg.siv?disp_ctg_no=2510203634&lnb_disp_ctg_no=2512215251&page_gubun=normal"
+    },
+    "lookup:mediheal:1014": {
+      "id": "lookup:mediheal:1014",
+      "category": "serum",
+      "name": "메디힐 마데카소사이드 모공 리페어 세럼",
+      "volume": "40ml",
+      "sourceUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%AA%A8%EA%B3%B5-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-40ml/1014/",
+      "formulaHash": "5fca090947a5c9e5eaed215f52221c6522122f8c4d32d2b8290415c313c3dcca",
+      "ingredientHash": "3096cc6bdfc2172c1e4c66236b408b2ffb1359802829fd2f7d8eefce97074f0f",
+      "formulaCheckedAt": "2026-12-30T12:50:08Z",
+      "formulaPr": 1428,
+      "formulaPrHead": "9a9f23bc9cfaeafa18337c7afb5c19be4f7f918d",
+      "formulaMergeCommit": "e8c1560f0c995f047ee48758d21d76fdee041744",
+      "ingredientCount": 48,
+      "explicitAmount": "마데카소사이드(205 ppm)",
+      "status": "verified_main_formula_handoff",
+      "readyForRecommendationReview": true,
+      "productionConfirmed": false
     }
   },
   "formulaRecoverySerialHandoff": {
@@ -121007,6 +121041,106 @@
         "productionEffect": "none"
       },
       "nextAction": "Review #1429 exact targeted parser CI and current publisher result; coordinate serial #1428; if publication actually writes newer hold, preserve history and verify after newest hold, not force active. Other remaining archive candidates remain independent. No duplicate collection."
+    },
+    "latestReplay20261231_0052": {
+      "checkedAt": "2026-12-30T15:54:17Z",
+      "main": "e8c1560f0c995f047ee48758d21d76fdee041744",
+      "activeMainFormulaCount": 652,
+      "latestCollection": {
+        "run": 52779748884,
+        "formulaArtifact": 18252278551,
+        "formulaSha256": "84e29fb425b13eedbd27a5bb1e9e773a214733550d37fa9e52bf3af7d31e823f",
+        "discoveryArtifact": 18253212511,
+        "quantitativeArtifact": 18251984099,
+        "formulaReportCheckedAt": "2026-12-30T15:28:13.575Z"
+      },
+      "publication": {
+        "run": 52765158292,
+        "conclusion": "success",
+        "commit": "235e1052966e8b1e11f3f2fc4e5c84bb14625ddb",
+        "changedPaths": [
+          "src/data/routineLookupExpansion.json"
+        ],
+        "formulaRegistryChanged": false
+      },
+      "merged": {
+        "pr": 1428,
+        "head": "9a9f23bc9cfaeafa18337c7afb5c19be4f7f918d",
+        "mergeCommit": "e8c1560f0c995f047ee48758d21d76fdee041744",
+        "all8CI": [
+          52774826610,
+          52774826865,
+          52774826669,
+          52774826640,
+          52774826627,
+          52774826679,
+          52774826696,
+          52774826692
+        ],
+        "actualReplayArtifact": 18253594051,
+        "id": "lookup:mediheal:1014",
+        "formulaHash": "5fca090947a5c9e5eaed215f52221c6522122f8c4d32d2b8290415c313c3dcca",
+        "ingredientHash": "3096cc6bdfc2172c1e4c66236b408b2ffb1359802829fd2f7d8eefce97074f0f",
+        "ingredientCount": 48,
+        "checkedAt": "2026-12-30T12:50:08Z",
+        "sourceUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%AA%A8%EA%B3%B5-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-40ml/1014/",
+        "explicitAmount": "마데카소사이드(205 ppm)",
+        "recommendationHandoff": "verified_main_ready_for_independent_recommendation_review",
+        "productionConfirmed": false
+      },
+      "puritoRecovery": {
+        "pr": 1429,
+        "priorHead": "1d16cb3418ccae3471a00bbfa14fa120d8c5d59a",
+        "head": "05ca4de570c97b3af0933afd593c25266b1028b2",
+        "base": "e8c1560f0c995f047ee48758d21d76fdee041744",
+        "previousFailedCI": [
+          52776375976,
+          52776375932
+        ],
+        "actualFailure": "Archive safety pipeline generic three-row fixture was not the verified Purito statutory DOM; current record's actual review datetime was later than simulated runtime test date on 2 exact rows. Parser-specific tests passed, no safety relaxation.",
+        "freshRecheckAt": "2026-12-30T15:49:41Z",
+        "ids": [
+          "listed:086400a1745c1b1811423eeb",
+          "listed:8664c330f89ee9f6ac14078e"
+        ],
+        "sourceReview": "After newest 15:28:13Z collection hold, direct official KR legal table and accordion both contain identical ordered 19 ingredients for each SKU, including stated quantities; same legal name, actual 200 mL listing, country and manufacturer. No formula hash or ingredient change.",
+        "localRuntimeTests": 5,
+        "localSyntaxChecks": 3,
+        "actualFormulaOnlyReplay": {
+          "before": 565,
+          "after": 567,
+          "added": [
+            "listed:086400a1745c1b1811423eeb",
+            "listed:8664c330f89ee9f6ac14078e"
+          ],
+          "lost": 0,
+          "changedExisting": 0,
+          "archiveBefore": 307,
+          "archiveAfter": 305,
+          "preExistingArchiveRecordsUnchanged": 305,
+          "newErroneousArchiveRecordsPrevented": 2
+        },
+        "newCiRuns": [
+          52785049394,
+          52785049415,
+          52785049409,
+          52785049403,
+          52785049398,
+          52785049527,
+          52785049422,
+          52785049401
+        ],
+        "status": "pending_current_full_ci_actual_combined_replay"
+      },
+      "quantitative": {
+        "priorRows": 45,
+        "currentRows": 42,
+        "changedRows": 14,
+        "quantityErrors": 0,
+        "newVerifiedNumericRows": 0,
+        "reason": "Changed candidates lack current formula linkage; preserve checked raw declared amounts in source formula, do not infer."
+      },
+      "next": "Confirm exact #1429 head complete 8 CI, regression and combined replay, then check main and all five publication states before SHA-pinned merge. No separate production deploy. Maintain product-specific holds."
     }
   }
 }
