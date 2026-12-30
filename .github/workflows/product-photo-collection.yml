@@ -144,7 +144,7 @@ jobs:
         run: |
           set -euo pipefail
           # Pin the observed evidence head. If only unapproved search-intake
-          # references were appended, keep them and reuse the completed review-only
+          # references were appended or registration metadata advanced, reuse the completed review-only
           # artifact; never overwrite a changed checkpoint, policy or review ledger.
           git fetch --no-tags origin "$TARGET"
           observed="$(git rev-parse FETCH_HEAD)"
