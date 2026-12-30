@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:51:00Z",
+  "updatedAt": "2026-12-30T10:55:02Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -112495,11 +112495,17 @@
       "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=195",
       "additionalDisclosureUrl": "https://arencia.com/product/%ED%8F%AC%EC%96%B4-%EB%A9%9C%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%8C%A8%EB%93%9C-50%EB%A7%A4/195/",
       "observedAt": "2026-12-29T15:02:20Z",
-      "status": "search_registered_formula_review_pending",
+      "status": "formula_merged_production_unconfirmed",
       "officialProductInfoAvailable": true,
       "sourceObservation": "국내 동일 SKU 공식 상품 고시 위치 확인. 전성분 원문·처방 일치·함량은 검수 담당 확인. 배치 원본 18149613954의 검색 식별값을 재사용.",
       "registrationVerifiedAt": "2026-12-30T00:54:06Z",
-      "searchMergeCommit": "4b2ebace22571cda625b72479c8bae3bf720cb4e"
+      "searchMergeCommit": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
+      "formulaPr": 1415,
+      "formulaPrHead": "dcf51c01dd964a9bd99c56197fc7b607bf29faf9",
+      "formulaMergeCommit": "869e919f6d30318aa3b18fae5e127995e50dbdf6",
+      "formulaHash": "0b129508e5f15e38d128e6b8c82f486ac614cf7cb6c788e7255d713ddb843305",
+      "actualReplayArtifact": 18227413899,
+      "productionConfirmed": false
     },
     "listed:fbaee5ec8252f94c2c5617f4": {
       "id": "listed:fbaee5ec8252f94c2c5617f4",
@@ -112554,7 +112560,7 @@
       "searchMergedPr": 1420,
       "searchMergeCommit": "fb1d486e82d6326264160f72b02ad7762490cb30",
       "formulaPr": 1424,
-      "formulaPrHead": "abdd22832150e4741292ed4a190c49e431f1c1b6",
+      "formulaPrHead": "438bf2c36c55f00d36e97a478882a19beb2b1f60",
       "formulaHash": "0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38",
       "formulaCheckedAt": "2026-12-30T09:49:15Z",
       "formulaSourceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/",
@@ -112564,7 +112570,10 @@
       "crossCheck": "Glowpick product 171370 only identity clue, not copied; current official manufacturer source independently confirms full ordered declaration. Numeric pH not found; descriptive hydration not measured finished product testing.",
       "localTestsPassed": 2,
       "approvalModified": false,
-      "productionConfirmed": false
+      "productionConfirmed": false,
+      "previousFormulaPrHead": "abdd22832150e4741292ed4a190c49e431f1c1b6",
+      "previousCI": "8/8 successful; required new CI after exact additive main synchronization",
+      "previousActualReplayArtifact": 18232244098
     },
     "listed:8664c330f89ee9f6ac14078e": {
       "id": "listed:8664c330f89ee9f6ac14078e",
@@ -120206,6 +120215,123 @@
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
       "productionDeploymentRequested": false
+    },
+    "latestReplay20261230_1954": {
+      "checkedAt": "2026-12-30T10:55:02Z",
+      "currentMain": "8ec53603694491654a6aa9e3c9707c02f965e47c",
+      "bioderma1475": {
+        "pr": 1421,
+        "head": "f927f87cdc36babb70cb1f00fe9c9334a7203d04",
+        "merged": true,
+        "mergeCommit": "8ec53603694491654a6aa9e3c9707c02f965e47c",
+        "id": "lookup:bioderma:1475",
+        "formulaHash": "105be336eea4584a3e2d6a06dbe91dcc8b36af8d7c5b74da252850d2072920f2",
+        "ingredientHash": "026b9b7d98dd1dba430baa0cab7a4b4570ff2ec29e0c9099af2a6e0293680e60",
+        "checkedAt": "2026-12-30T06:46:16Z",
+        "source": "https://www.kurly.com/goods/1000488230",
+        "ci": [
+          52724141131,
+          52724141001,
+          52724141050,
+          52724140976,
+          52724140988,
+          52724141002,
+          52724140991,
+          52724141008
+        ],
+        "actualReplay": {
+          "artifact": 18233610865,
+          "before": 649,
+          "after": 563,
+          "pending": 91,
+          "archive": 307,
+          "idAbsentFromPendingAndArchive": true
+        },
+        "preservedExistingIngredientsAndSource": true,
+        "publicationFiveStatusesAbsentBeforeMerge": true,
+        "productionConfirmed": false
+      },
+      "purito": {
+        "pr": 1424,
+        "id": "listed:086400a1745c1b1811423eeb",
+        "previousHead": "abdd22832150e4741292ed4a190c49e431f1c1b6",
+        "previousCI": "8/8 successful",
+        "previousReplay": {
+          "artifact": 18232244098,
+          "before": 650,
+          "after": 563,
+          "pending": 92,
+          "archive": 308,
+          "idAbsentFromPendingAndArchive": true
+        },
+        "head": "438bf2c36c55f00d36e97a478882a19beb2b1f60",
+        "base": "8ec53603694491654a6aa9e3c9707c02f965e47c",
+        "localRuntimeTests": 2,
+        "exactThreeAdditivePaths": true,
+        "previousMain649And333Preserved": true,
+        "status": "new head CI pending"
+      },
+      "atoderm": {
+        "pr": 1425,
+        "head": "c5fec78914528ed67df3c1c62590a0ef05f3e774",
+        "checkedAt": "2026-12-30T10:52:59Z",
+        "status": "two existing formulas metadata-only rechecks pending full head CI and latest actual replay",
+        "records": [
+          {
+            "id": "lookup:bioderma:1301",
+            "volume": "500ml",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1301",
+            "evidenceUrl": "https://www.kurly.com/goods/5081981",
+            "ingredientCount": 24,
+            "ingredientHash": "e0fdfe52ebe83aceb5f8ac5d8a3d2506f69fb4e1ed51962b7d21a66729f5168e",
+            "formulaHash": "ace64745a0f655d90c6a8f580c6abcbd32e7a39c5d6a1f56710d879999b359bf",
+            "secondaryEvidence": "https://lottemartzetta.com/products/OS3701129805343/details"
+          },
+          {
+            "id": "lookup:bioderma:1391",
+            "volume": "200ml",
+            "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1391",
+            "evidenceUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000578874070&salestrNo=6005&siteNo=6001",
+            "ingredientCount": 24,
+            "ingredientHash": "e0fdfe52ebe83aceb5f8ac5d8a3d2506f69fb4e1ed51962b7d21a66729f5168e",
+            "formulaHash": "765e1a122398d5d5a5d0aa96629c970fbf1a9f73fe4e1b64dbd9cf1f98890ee0",
+            "secondaryEvidence": "https://lottemartzetta.com/products/OS8809371195061/details"
+          }
+        ],
+        "currentDomesticDisclosure": "Exact independent 500ml and 200ml statutory disclosures, NAOS/NAOS Korea, France, face and body; no new formula; separate IDs. Older 200ml SSG 1000036383967 29-ingredient listing has sale status 80 and displayed sale period ended 2025-11-20; preserve current separately evidenced 24, no guessed revision date.",
+        "platformCrossCheck": "Olive Young 500ml listing, Hwahae 2008563 and Glowpick 159685 identity clues only; retailer statutory disclosures independently confirm face use and full formula, no platform data copying.",
+        "localRuntimeTests": 3,
+        "activeRowsPreserved": 649,
+        "formulaHashChanged": 0,
+        "duplicateApprovalBlocked": true,
+        "numericId107Preserved": true
+      },
+      "remainingSourceHolds": [
+        {
+          "id": "lookup:bioderma:52",
+          "reason": "Hydrabio gel cream 40ml old official SKU index 30 ingredients, SKU1440 distinct 30 ingredient list; current direct full disclosure/version unavailable."
+        },
+        {
+          "id": "lookup:bioderma:1485",
+          "reason": "250ml cleanser legacy/alternate official SKU 1207 same 20 indexed; direct access unavailable and source identity/full current disclosure not confirmed."
+        }
+      ],
+      "collection": {
+        "latestSuccessfulRun": 52720289293,
+        "reusedPriorAnalysis": true,
+        "newArtifactCollection": false
+      },
+      "pendingSerial": [
+        1424,
+        1425,
+        1417,
+        1419,
+        1418
+      ],
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "productionDeploymentRequested": false,
+      "nextAction": "Finish #1424 new-head CI and replay then reconcile #1425, #1417, #1419 without duplicate CI. Recalculate current actual replay. Brand owner handles production."
     }
   }
 }
