@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:46:16Z",
+  "updatedAt": "2026-12-30T07:42:16Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -119789,6 +119789,62 @@
         1417,
         1419
       ]
+    },
+    "latestReplay20261230_1642": {
+      "checkedAt": "2026-12-30T07:42:16Z",
+      "main": "d14a75831fd0ab9efdfe4f9cebe146b15f270265",
+      "merged": {
+        "pr": 1385,
+        "head": "e1e0865f2d92374cb0e26401ff21ae2d76b29554",
+        "id": "lookup:abib:142",
+        "ci": 8,
+        "combinedReplay": 52697128328,
+        "artifact": 18220288810,
+        "activeOutput": 557,
+        "pending": 92,
+        "archive": 308,
+        "production": "pending coordinated deployment"
+      },
+      "nextAbib": {
+        "pr": 1388,
+        "head": "447d4432dedb23285c4e97ad838075db9159e876",
+        "ids": [
+          "lookup:abib:200",
+          "lookup:abib:306",
+          "lookup:abib:330",
+          "lookup:abib:366"
+        ],
+        "evidence": "previous reviewed exact rows/dates and archive versions reused",
+        "localReplay": {
+          "sourceArtifact": 18218681716,
+          "before": 557,
+          "after": 561,
+          "archiveCount": 308,
+          "otherRecordsChanged": 0
+        },
+        "mergeRequirement": "latest head checks, combined replay, publication gate"
+      },
+      "bioderma1475": {
+        "id": "lookup:bioderma:1475",
+        "pr": 1421,
+        "head": "b24dd5806e7fb3b0d8748d090702051a5eb9d633",
+        "checkedAt": "2026-12-30T06:46:16Z",
+        "source": "https://naosmall.kr/product/detail.html?product_no=1475",
+        "proof": "https://www.kurly.com/goods/1000488230",
+        "ingredientCount": 24,
+        "ingredientHash": "026b9b7d98dd1dba430baa0cab7a4b4570ff2ec29e0c9099af2a6e0293680e60",
+        "formulaHash": "105be336eea4584a3e2d6a06dbe91dcc8b36af8d7c5b74da252850d2072920f2",
+        "localReplay": {
+          "before": 557,
+          "after": 558,
+          "removedOtherRows": 0,
+          "changedOtherRows": 0,
+          "archiveDelta": "only new replay hold for same retained ID does not get generated"
+        },
+        "status": "PR pending current-head CI and combined replay"
+      },
+      "latestSuccessfulDiscoveryReused": 52696074084,
+      "noNewDeployment": true
     }
   }
 }
