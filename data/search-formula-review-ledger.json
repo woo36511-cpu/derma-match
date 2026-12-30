@@ -112538,6 +112538,159 @@
     }
   },
   "formulaRecoverySerialHandoff": {
+    "latestReplay20261230_1050": {
+      "checkedAt": "2026-12-30T01:50:00Z",
+      "main": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
+      "inputs": {
+        "run": 52648358235,
+        "discoveryArtifact": 18198726407,
+        "discoverySha256": "9f611ad7dd2684f14d556abe919858f646a7a87824e44122fafbba067ef22121",
+        "discoveryUnchanged": true,
+        "formulaArtifact": 18199146948,
+        "quantitativeArtifact": 18199031165,
+        "formulaRows": 9388
+      },
+      "snpAperire": {
+        "pr": 1382,
+        "oldHead": "42b88c11cf91a83478d6a2a53c1288e22e5b05fc",
+        "head": "428dc1a1247c5ebf2f13bd9d1645404f70c67424",
+        "base": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
+        "changedFiles": 6,
+        "records": [
+          {
+            "id": "listed:1ac9dab10af34061ab9ad184",
+            "count": 33,
+            "formulaHash": "4beec78029a5e1f2109e86f4711fcc04413e1bd6c6df1dc8057c4170276647cd",
+            "sourceUrl": "https://www.snpmall.net/product/%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-220ml/3456/category/562/display/1/",
+            "evidenceUrl": "https://www.snpmall.net/product/%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-220ml/3456/category/562/display/1/",
+            "checkedAt": "2026-12-29T00:50:21Z"
+          },
+          {
+            "id": "lookup:aperire:13",
+            "count": 39,
+            "formulaHash": "b8ac286f82571f3f8cf969531c0a7e0ef8f7d52c0734b7bd12311f4119be4eab",
+            "sourceUrl": "https://aperire.co.kr/product/%EB%B0%94%EC%9A%B4%EC%8B%B1-%EB%A3%A8%ED%8A%B8-%EC%98%A4%EB%A6%AC%EC%A7%84-%ED%81%AC%EB%A6%BC/13/",
+            "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000041815139",
+            "checkedAt": "2026-12-28T21:51:06.036Z"
+          }
+        ],
+        "latestActualReplay": {
+          "before": 554,
+          "after": 556,
+          "lost": 0,
+          "modified": 0,
+          "archiveRecords": 308,
+          "archiveChanges": [
+            "lookup:aperire:13 currentlyActive false→true only"
+          ],
+          "mainActive": 641,
+          "previousActiveHeld": 92,
+          "archiveOnlyBefore": 165
+        },
+        "fullCi": [
+          {
+            "id": 52657471915,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52657471853,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52657471896,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52657471908,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52657471907,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52657471841,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52657471903,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52657471867,
+            "name": "Serial Manyo evidence verification",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "status": "Existing PR updated non-force with exact current main tree plus six original targeted files; no merge until latest head full CI, remote replay, and five-state gate.",
+        "productionVerified": false
+      },
+      "quantitative": {
+        "priorRows": 44,
+        "currentRows": 39,
+        "changedContent": 11,
+        "existingInlineEvidenceReuse": [
+          "listed:2fb8110a7d98168e803597ee",
+          "listed:f62774af9a9c25e4b97cf307"
+        ],
+        "pendingFormulaIds": [
+          "lookup:skinfood:10321583",
+          "lookup:skinfood:10321606",
+          "lookup:skinfood:10321677",
+          "lookup:skinfood:10321822",
+          "lookup:skinfood:10321846",
+          "lookup:skinfood:10323038",
+          "lookup:skinfood:1526",
+          "lookup:skinfood:1527",
+          "lookup:skinfood:1528"
+        ],
+        "directOfficialIdentityChecks": [
+          {
+            "id": "lookup:skinfood:10321583",
+            "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10321583",
+            "outcome": "unreadable"
+          },
+          {
+            "id": "lookup:skinfood:10321606",
+            "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10321606",
+            "outcome": "wrong product: 라벤더 푸드 마스크 120g"
+          },
+          {
+            "id": "lookup:skinfood:1526",
+            "url": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1526",
+            "outcome": "wrong product: 캐롯 카로틴 카밍 워터 패드 60매"
+          }
+        ],
+        "alternateOfficialOutcome": "Search snippets suggested exact target names but direct pages returned red bean cleanser, carrot cleansing foam and banana cream; no assignment or proof. Olive Young carrot cream and Glowpick propolis essence confirm name/volume as identity clues only; Hwahae search did not yield an exact independent disclosure.",
+        "platformClues": [
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199203",
+          "https://www.glowpick.com/products/98815"
+        ],
+        "quantitativeRowsAdded": 0,
+        "explicitIngredientAmountDuplicated": 0
+      },
+      "nextSerial": [
+        1382,
+        1385,
+        1388
+      ],
+      "scope": "formula only; no search, photos, recommendation approvals, user records or independent deployment changed."
+    },
     "checkedAt": "2026-12-28T12:53:38Z",
     "currentMain": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
     "priorPr": 1353,
