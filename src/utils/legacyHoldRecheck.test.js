@@ -58,11 +58,10 @@ test("actual 1475 remains evidence-missing, synthetic face-use record can restor
  const formulaCheckedAt=Date.parse(formulas[id].checkedAt);
  expect(Number.isFinite(formulaCheckedAt)).toBe(true);
  const now=Math.max(historicalNow,formulaCheckedAt);
- if(formulaCheckedAt>historicalNow){
-  const future=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now:historicalNow});
-  expect(future.results.find(x=>x.lookupId===id)).toMatchObject({status:"needs_policy_review",gaps:["formula_or_category_invalid"]});
-  expect(future.basicRestorationReviews.some(x=>x.lookupId===id)).toBe(false);
- }
+ // Test future-dated evidence unconditionally at a timestamp strictly before its verification.
+ const future=recheckLegacyHolds({listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now:formulaCheckedAt-1});
+ expect(future.results.find(x=>x.lookupId===id)).toMatchObject({status:"needs_policy_review",gaps:["formula_or_category_invalid"]});
+ expect(future.basicRestorationReviews.some(x=>x.lookupId===id)).toBe(false);
  const args={listings,formulas,approvals,evidenceById,alternateEvidenceById,scopeCheck:getAdultFacialScopeIssue,eligibleCheck,now};
  const actual=recheckLegacyHolds(args);
  expect(actual.results.find(x=>x.lookupId===id)).toMatchObject({status:"needs_evidence",gaps:["official_face_use"],cautionIngredients:["향료"],functionalLabelStatus:"confirmed"});
