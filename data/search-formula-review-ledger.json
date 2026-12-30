@@ -121141,6 +121141,170 @@
         "reason": "Changed candidates lack current formula linkage; preserve checked raw declared amounts in source formula, do not infer."
       },
       "next": "Confirm exact #1429 head complete 8 CI, regression and combined replay, then check main and all five publication states before SHA-pinned merge. No separate production deploy. Maintain product-specific holds."
+    },
+    "latestReplay20261231_0152": {
+      "checkedAt": "2026-12-30T16:54:02Z",
+      "currentMain": "5f43f3609089ac1ec4a06663a2b7718aa358624a",
+      "activeMainFormulaCount": 652,
+      "mainChangeSinceReplay": {
+        "from": "e8c1560f0c995f047ee48758d21d76fdee041744",
+        "paths": [
+          "src/data/basicCareRecommendationApprovals.json"
+        ],
+        "formulaRegistryUnchanged": true
+      },
+      "latestCollection": {
+        "run": 52788805837,
+        "formulaArtifact": 18257411405,
+        "formulaSha256": "47a4fe779261f09843f3015087d429a11bb5e47b8354089acc8a5c25670245e5",
+        "discoveryArtifact": 18257511035,
+        "quantitativeArtifact": 18257078595,
+        "formulaReportCheckedAt": "2026-12-30T16:17:58.689Z"
+      },
+      "puritoRecovery": {
+        "pr": 1429,
+        "priorHead": "05ca4de570c97b3af0933afd593c25266b1028b2",
+        "head": "53b191ffd36d2624ec7196afe95a07b86b79c0c2",
+        "base": "e8c1560f0c995f047ee48758d21d76fdee041744",
+        "sourceRecheckAt": "2026-12-30T16:42:50Z",
+        "ids": [
+          "listed:086400a1745c1b1811423eeb",
+          "listed:8664c330f89ee9f6ac14078e"
+        ],
+        "reason": "New actual collector on old parser reports identity_fields_mismatch/absent after prior review. Direct Korean official statutory table and expanded ingredient accordion each still exactly match original 19 ingredient order and amounts; updated two checkedAt only and corresponding tests, no formula changes. Avoid repeat date churn; pending parser correction.",
+        "localRuntimeTests": 5,
+        "actualFormulaOnlyReplay": {
+          "before": 565,
+          "after": 567,
+          "added": [
+            "listed:086400a1745c1b1811423eeb",
+            "listed:8664c330f89ee9f6ac14078e"
+          ],
+          "lost": 0,
+          "modifiedExisting": 0,
+          "archiveBefore": 307,
+          "archiveAfter": 305,
+          "existingArchiveRecordsIdentical": 305
+        },
+        "ci": [
+          [
+            52794985524,
+            "Serial evidence three batches verification",
+            "completed",
+            "success"
+          ],
+          [
+            52794985573,
+            "Serial Manyo evidence verification",
+            "completed",
+            "success"
+          ],
+          [
+            52794985539,
+            "Qualification approval proposal",
+            "completed",
+            "success"
+          ],
+          [
+            52794985730,
+            "Basic care approval contract review",
+            "completed",
+            "success"
+          ],
+          [
+            52794985509,
+            "Formula publication replay (read only)",
+            "in_progress",
+            null
+          ],
+          [
+            52794985660,
+            "Serial Bioderma evidence verification",
+            "completed",
+            "success"
+          ],
+          [
+            52794985593,
+            "Product and app regression checks",
+            "in_progress",
+            null
+          ],
+          [
+            52794985491,
+            "Qualification evidence dry run",
+            "completed",
+            "success"
+          ]
+        ],
+        "status": "pending full head CI and actual combined replay; no merge"
+      },
+      "serialSidmool": {
+        "pr": 1417,
+        "head": "418ecba3b47f6a4a90c2825efb91d335bc3cf385",
+        "id": "lookup:sidmool:77122",
+        "formulaHash": "7f6de07ce8564db3a86768e29a6356e1dca2bd1c91d38e9a763b46585b1876a6",
+        "checkedAt": "2026-12-30T04:48:24Z",
+        "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77122",
+        "ingredients": 16,
+        "existingProofReused": true,
+        "localReplay": {
+          "before": 565,
+          "after": 566,
+          "onlyAddedId": "lookup:sidmool:77122",
+          "lost": 0,
+          "modifiedExisting": 0,
+          "archiveUnchanged": true
+        },
+        "status": "Old eight CI passed; latest local candidate preserves 652 main records, wait shared registry #1429 before serial branch synchronization; #1419 next; #1330 existing exact Cellinshot proofs remain next, excluded 1855 unchanged."
+      },
+      "quantitative": {
+        "priorRows": 42,
+        "currentRows": 58,
+        "changedExcludingCheckedAt": 29,
+        "extractionErrors": 0,
+        "exactCurrentFormulaHashLinks": 10,
+        "alreadyInRaw": 6,
+        "mixedCrossProductFooterPhHints": 4,
+        "unlinked": 48,
+        "newVerifiedNumericRows": 0,
+        "reason": "No duplicate ingredient quantities; no inferred pH or measurement conditions",
+        "recommendationEvidenceCandidate": {
+          "ids": [
+            "listed:086400a1745c1b1811423eeb",
+            "listed:8664c330f89ee9f6ac14078e"
+          ],
+          "source": "manufacturer Korean official product pages",
+          "checkedAt": "2026-12-30T16:42:50Z",
+          "fullReportOrLotConfirmed": false,
+          "details": "Manufacturer summary only: Centella toner P&K 2023-11-21–12-07 n22 physical irritation soothing 70% at 30 min, chemical 64%, UV 63%, redness 26% at 2w; primary irritation 2023-09-01–09-20 n35, HRIPT 2023-08-04–10-30 n53, sensitive suitability 2023-09-04–10-24 n21, subjective 4wk n21. Oat toner noncomedogenic 2025-06-04–07-25 n30; HRIPT/sensitive suitability 2025-06-05–07-03 n32. Oat 80% seed water, 130ppm extract, 40ppm beta-glucan, 5ppm sodium DNA and Centella 6000ppm extract already in raw. 99% raw-material purity not finished formula concentration. Do not count summary as full product trial/lot evidence."
+        }
+      },
+      "individualHolds": {
+        "ootd": [
+          "listed:ed7d8b756386194e62e30582",
+          "listed:2c8ed5ce958b42db0ad6c191",
+          "listed:24d2ca886cc938225b5f7b8c",
+          "listed:de41d7aab0552ac14e09757a"
+        ],
+        "reason": "Existing holds persist; fresh focused search found official identity but no domestic complete declaration. Overseas versions not approved."
+      },
+      "canonicalDuplicateCheck": {
+        "id": "lookup:etude:42402",
+        "canonicalId": 70,
+        "checkedAt": "2026-12-30T16:50:45.000Z",
+        "officialUrl": "https://www.etude.com/shop/category/cleanser/cleanser-all/%ec%88%9c%ec%a0%95-%ec%95%bd%ec%82%b0%ec%84%b1-6-5-%ed%9c%a9-%ed%81%b4%eb%a0%8c%ec%a0%80-150ml-2/",
+        "secondaryUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000883893268&salestrNo=6005&siteNo=6001",
+        "ingredientHash": "929f23b43302ab3f1e64ad7853f8b5035c3f9f5c08cf4ab327c9df09eec4cfbd",
+        "ingredientCount": 14,
+        "sourceIdentity": "Official statutory Korean product exact 150ml, Cosvision/Etude, Korean manufacture; retailer same 14 ingredients. Glowpick identity clue only.",
+        "existingCanonical": "ID 70 is actual search identity, catalogExpansion.fullIngredientsVerified=true, 2026-12-01, ordered ingredients exact. Local raw registry candidate replays +1 but readOfficialFormula on actual lookup maps to curated ID 70, no new unique formula or new PR; discard duplicate candidate.",
+        "recommendationHandoff": "Existing canonical proof unchanged; 6.5 is product name/marketing pH, no measured conditions."
+      },
+      "newUniqueFormulaVerified": 0,
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "productionDeploymentRequested": false,
+      "next": "Confirm #1429 exact head full 8 CI/actual combined replay, latest main compatibility and 5-status gate immediately before any SHA-fixed merge. Serial #1417/#1419; no duplicate CI or deployment."
     }
   }
 }
