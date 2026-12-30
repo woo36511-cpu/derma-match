@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T05:54:16Z",
+  "updatedAt": "2026-12-30T06:46:16Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -119667,6 +119667,112 @@
         "formulaPrOpened": 1,
         "formulaPrUpdated": 1
       }
+    },
+    "latestReplay20261230_1545": {
+      "checkedAt": "2026-12-30T06:46:16Z",
+      "main": "432a23cc94dc3185c03d516132e43ebe3054e640",
+      "merged": {
+        "pr": 1382,
+        "head": "7f2276becbbb4c0c580373440b6cfb61ca3996ba",
+        "ids": [
+          "listed:1ac9dab10af34061ab9ad184",
+          "lookup:aperire:13"
+        ],
+        "ci": 8,
+        "run": 52689579753,
+        "replayArtifact": 18217575358,
+        "actual": {
+          "inputActive": 643,
+          "outputActive": 556,
+          "pending": 92,
+          "archive": 308
+        },
+        "priorArchiveIdsPreserved": 308,
+        "preservation": "prior archive differences limited to recheck metadata; full remote safety and compatibility passed",
+        "deploymentHandoff": "merged, awaiting coordinated slot; no deployment requested by formula review"
+      },
+      "abib142": {
+        "pr": 1385,
+        "head": "e1e0865f2d92374cb0e26401ff21ae2d76b29554",
+        "existingEvidenceReused": true,
+        "localReplay": {
+          "before": 556,
+          "after": 557,
+          "added": [
+            "lookup:abib:142"
+          ],
+          "modified": 0,
+          "removed": 0,
+          "archiveOnlyChange": "existing currentlyActive flag for this ID"
+        },
+        "status": "wait for head CI and remote replay"
+      },
+      "latestAutomated": {
+        "run": 52696074084,
+        "formulaArtifact": 18218681716,
+        "quantitativeArtifact": 18218900944,
+        "discoveryArtifact": 18219000278,
+        "records": 9391,
+        "changed": 191,
+        "identityOrFullFormulaUnconfirmed": 152,
+        "unavailable": 36,
+        "sourceNeedsReview": 1,
+        "readyWithExistingMainEvidence": 2,
+        "newReady": 0,
+        "quantitative": {
+          "previous": 42,
+          "current": 28,
+          "new": 3,
+          "dropped": 17,
+          "sharedChanged": 0,
+          "existingDataReused": [
+            "listed:2fb8110a7d98168e803597ee",
+            "listed:f62774af9a9c25e4b97cf307",
+            "listed:d5f4582fb7a454fd9419efb3"
+          ]
+        }
+      },
+      "reviewNovelties": {
+        "currentExactBioderma1475": {
+          "id": "lookup:bioderma:1475",
+          "state": "main active; exact current domestic 24-label order matches historical record; next recover through reviewed alternate disclosure proposal",
+          "source": "https://www.kurly.com/goods/1000488230",
+          "official": "https://naosmall.kr/product/detail.html?cate_no=0&display_group=0&page_4=1&product_no=1475",
+          "oldArchivedEvidenceHash": "fb4a275e721a15281fe53319907b3a72d53ef4a77baedd692f9fd01c11a27ab0",
+          "proofLevel": "direct current Korean retailer legal declaration, responsible distributor NAOS Korea; official indexed order exact",
+          "complementary": [
+            "https://www.hwahae.co.kr/products/2083470",
+            "https://www.glowpick.com/products/170269",
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199206"
+          ]
+        },
+        "individualHold": {
+          "id": "lookup:bioderma:1330",
+          "reason": "Official NAOS indexed 16 and SSG 16 match historical, same size SSG/BYSUCO 18 attest two additional ingredients, Hwahae 18 entry discontinued. Current Olive Young product identity confirmed but complete disclosure unavailable. Direct SKU/lot label before restoration.",
+          "sources": [
+            "https://naosmall.kr/product/detail.html?cate_no=0&display_group=0&page_4=4&product_no=1330",
+            "https://www.ssg.com/item/itemView.ssg?itemId=1000019459960",
+            "https://www.bysuco.com/product/show/3407326",
+            "https://www.hwahae.co.kr/products/1768823",
+            "https://www.glowpick.com/products/81370",
+            "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247219"
+          ]
+        }
+      },
+      "pendingReasons": {
+        "identityMismatch": 31,
+        "conflicting": 29,
+        "parserIdentity": 28,
+        "hashChange": 3,
+        "parserRejected": 1
+      },
+      "next": [
+        1385,
+        1388,
+        1415,
+        1417,
+        1419
+      ]
     }
   }
 }
