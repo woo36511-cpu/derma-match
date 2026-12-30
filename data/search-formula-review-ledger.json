@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:50:08Z",
+  "updatedAt": "2026-12-30T13:46:40Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -112610,7 +112610,7 @@
       "sourceUrl": "https://purito.com/ko/product/오트-pdrn-젠틀-리파이닝-토너/?sort=toner-essence",
       "retailUrl": "https://m.chicor.com/goods/5100002003610",
       "observedAt": "2026-12-30T07:57:47Z",
-      "status": "formula_pr_pending_ci",
+      "status": "verified_main_formula_handoff",
       "sourcePr": 1422,
       "searchPrHead": "2169f4221e7f70448671bcea0acf4e3f1b87b3bd",
       "officialProductInfoAvailable": true,
@@ -112634,7 +112634,7 @@
       "formulaEvidenceHandoff": {
         "sourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-pdrn-%EC%A0%A0%ED%8B%80-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%8B%9D-%ED%86%A0%EB%84%88/?sort=toner-essence",
         "formulaHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
-        "state": "review_pending_formula_merge",
+        "state": "ready_for_recommendation_evidence_review",
         "measuredPh": null,
         "texture": "밀키 타입 토너 (제조사 설명)",
         "manufacturerFinishedProductClaims": [
@@ -112683,7 +112683,29 @@
         "unarchivedMissing": 0
       },
       "approvalModified": false,
-      "productionConfirmed": false
+      "productionConfirmed": false,
+      "formulaMergeCommit": "060703f4520c9e7ad9b6e3899fc376b3de485bf8",
+      "formulaMergedPr": 1427,
+      "latestCiRunIds": [
+        52752945058,
+        52752944979,
+        52752944976,
+        52752944908,
+        52752944857,
+        52752944850,
+        52752944816,
+        52752944796
+      ],
+      "formulaReplayArtifact": 18244013782,
+      "readyForRecommendationReview": true,
+      "actualReplay": {
+        "before": 651,
+        "after": 567,
+        "held": 89,
+        "archive": 305,
+        "pendingAndArchiveIdsPreserved": true,
+        "diffAgainstPrior": "Only collector/archive attempt timestamps changed."
+      }
     },
     "listed:6ecd42abffa6a7ad7fc98a7d": {
       "id": "listed:6ecd42abffa6a7ad7fc98a7d",
@@ -120711,7 +120733,7 @@
         "head": "a9efcab39b9ae83f5ea1acc2f5a77a4ea67ac8ac",
         "id": "listed:8664c330f89ee9f6ac14078e",
         "formulaHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
-        "fullCI": "pending",
+        "fullCI": "8 successful",
         "localRuntimeTests": 2,
         "localStage": {
           "before": 651,
@@ -120720,7 +120742,10 @@
           "archived": 305,
           "changedExisting": 0,
           "unarchivedMissing": 0
-        }
+        },
+        "status": "merged",
+        "mergeCommit": "060703f4520c9e7ad9b6e3899fc376b3de485bf8",
+        "productionConfirmed": false
       },
       "collection": {
         "sourceRun": 52748981444,
