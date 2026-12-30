@@ -112538,6 +112538,146 @@
     }
   },
   "formulaRecoverySerialHandoff": {
+    "latestReplay20261230_1244": {
+      "checkedAt": "2026-12-30T03:44:09Z",
+      "main": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+      "recovery": {
+        "pr": 1382,
+        "priorHead": "428dc1a1247c5ebf2f13bd9d1645404f70c67424",
+        "priorRemoteReplay": 52657471903,
+        "priorRemoteReplayArtifact": 18204440621,
+        "priorRemoteReplayResult": {
+          "after": 556,
+          "pending": 92,
+          "archive": 308
+        },
+        "head": "82ceb386da76050d4f0c0f238a6f935f5364e4a8",
+        "base": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "workflowRuns": [
+          {
+            "id": 52672923751,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52672923762,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52672923780,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52672923761,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52672923753,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52672923731,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52672923755,
+            "name": "Serial Manyo evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52672923791,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "status": "latest head CI and combined replay pending"
+      },
+      "publication": {
+        "run": 52659337751,
+        "conclusion": "success",
+        "changedPaths": [
+          "src/data/routineLookupExpansion.json"
+        ],
+        "formulaRegistryChanged": false,
+        "productionFormulaVerified": false
+      },
+      "arencia": {
+        "id": "listed:19d7b071641ec8f31f070ef9",
+        "pr": 1415,
+        "head": "074f7942d954d85f9cc58a2083f2a82d0dfe0362",
+        "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=195",
+        "checkedAt": "2026-12-30T03:42:00Z",
+        "market": "KR",
+        "sourceProductId": "195",
+        "volume": "50매",
+        "bodyWeight": "140g",
+        "manufacturer": "㈜나우코스",
+        "responsibleDistributor": "㈜아렌시아",
+        "originalText": "정제수,세틸에틸헥사노에이트,아이소도데케인,폴리글리세릴-6다이카프레이트,부틸렌글라이콜,글리세린,생강추출물,오미자추출물,녹차추출물,아크릴레이트/C10-30알킬아크릴레이트크로스폴리머,다이소듐이디티에이,카프릴릴글라이콜,판테놀,쌀겨수,동백나무꽃추출물,아시아티코사이드,동백나무씨오일,1,2-헥산다이올,카프릴릭/카프릭트라이글리세라이드,녹차수,에틸헥실글리세린,쌀겨오일,세라마이드엔피,펜틸렌글라이콜,하이드로제네이티드레시틴,칡뿌리추출물,달맞이꽃꽃추출물,대왕소나무잎추출물,당느릅나무뿌리추출물,폴리글리세릴-10미리스테이트,토코페롤",
+        "ingredientCount": 31,
+        "ingredientHash": "badcfeb18f531626524f4174a72b0a625b980c6c224e32e81101a09cf456f241",
+        "formulaHash": "0b129508e5f15e38d128e6b8c82f486ac614cf7cb6c788e7255d713ddb843305",
+        "publicMeasurement": {
+          "pH": null,
+          "concentrations": null,
+          "finishedProductStudy": null
+        },
+        "localReplay": {
+          "formulaArtifact": 18204140507,
+          "baseline": 554,
+          "after": 555,
+          "otherRowsChanged": 0,
+          "archiveRowsPreserved": 308
+        },
+        "recommendationHandoff": "공식 국내 고시 검수 완료. 동일 검색 ID와 처방 해시로 별도 추천 평가 인계. 현재 PR과 CI 상태를 참조.",
+        "productionVerified": false
+      },
+      "holds": [
+        {
+          "id": "listed:b7352ed56fdb0674a07f48a0",
+          "reason": "공식 검색 색인에 200ml 전체 고시가 보이지만 등록 URL과 공식 대체 148 상세의 원문 재열람 미확인.",
+          "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=148"
+        },
+        {
+          "id": "listed:fbaee5ec8252f94c2c5617f4",
+          "reason": "공식 182 국내 90매 상세와 공식 대체 상세의 원문 접근 미확인. 해외 판매처 표시는 연결하지 않음.",
+          "sourceUrl": "https://arencia.co.kr/product/detail.html?cate_no=72&display_group=1&product_no=182"
+        }
+      ],
+      "quantitative": {
+        "run": 52660102342,
+        "artifact": 18202842952,
+        "priorRows": 39,
+        "currentRows": 42,
+        "changedContentRows": 15,
+        "verifiedMeasurementsAdded": 0,
+        "mildlab": {
+          "id": "lookup:mildlab:961",
+          "status": "현행 국내 150ml 공식 SKU의 약산성 설명 확인. 원문 전체 전성분과 pH 숫자·측정 조건은 확인되지 않음.",
+          "official": "https://mildlab.co.kr/product/%EB%B2%A0%ED%83%80%ED%8A%B8%EB%A6%AC%EC%B9%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-150ml/961/",
+          "hwahae": "https://www.hwahae.co.kr/products/2139510",
+          "glowpick": "https://www.glowpick.com/products/185386/details"
+        }
+      },
+      "nextSerial": [
+        1382,
+        1385,
+        1388
+      ]
+    },
     "latestReplay20261230_1050": {
       "checkedAt": "2026-12-30T01:50:00Z",
       "main": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
