@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:48:54Z",
+  "updatedAt": "2026-12-30T11:52:02Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -120448,6 +120448,85 @@
       },
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
+      "productionDeploymentRequested": false
+    },
+    "brandPublicationReconciliation20261230_2052": {
+      "checkedAt": "2026-12-30T11:52:02Z",
+      "main": "7fa554209129a5ab907a20418d76b609b08b64b8",
+      "actualPublication": {
+        "run": 52706892532,
+        "result": "failed formulas lane",
+        "failedSuites": 44,
+        "failedTests": 86,
+        "passedTests": 3671,
+        "searchDelta": 0,
+        "photoDelta": 0,
+        "wellagePublic1942Kept": true,
+        "wellageEmployee1943Excluded": true,
+        "publicationCommit": null
+      },
+      "recoveryRun": {
+        "id": 52740371002,
+        "result": "outside recovery window, no dispatch"
+      },
+      "live": {
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "requestedAt": "2026-12-30T03:46:55.070Z",
+        "productionRequestsInKstDay": 1,
+        "homeHttp": 200,
+        "bundle": "main.773a55b4.js",
+        "liveSearchCount": 9449,
+        "searchSample": "Wellage exact public 1942 displayed with 150ml and routine-add control",
+        "recommendationSample": "dry-skin routine and Torriden toner recommendation reasons + domestic ordered formula displayed",
+        "savedRoutineWrite": "left untouched, browser already contained existing saved record"
+      },
+      "searchMainPendingProduction": [
+        {
+          "id": "listed:086400a1745c1b1811423eeb",
+          "pr": 1420,
+          "commit": "fb1d486e82d6326264160f72b02ad7762490cb30"
+        },
+        {
+          "id": "listed:b8f77560d2abd8a00fb349e8",
+          "pr": 1413,
+          "commit": "20f4fddc4fb0b42fddad8f08b64a582755194ecd"
+        }
+      ],
+      "newSearchProposals": [
+        {
+          "pr": 1422,
+          "head": "2169f4221e7f70448671bcea0acf4e3f1b87b3bd",
+          "id": "listed:8664c330f89ee9f6ac14078e",
+          "status": "app CI running"
+        },
+        {
+          "pr": 1423,
+          "status": "known overlapping append; reconcile after #1422 resolves rather than generating duplicate CI"
+        },
+        {
+          "pr": 1426,
+          "head": "77822347d4cb35e3e63bf9cd9357ecdbbfa28ef3",
+          "id": "listed:c7fa8bd286012d5700efd9a4",
+          "status": "exact current domestic 50ml verified for search; local search and saved-entry check passed, CI running"
+        }
+      ],
+      "collection": {
+        "run": 52734708062,
+        "artifact": 18234456318,
+        "officialListingIds": 4386,
+        "newIds": 0,
+        "removedIds": 0,
+        "changedExistingRows": 1,
+        "coverageRows": 177,
+        "exhaustedListedPaths": 12,
+        "robotsUnavailableOrUnrecognized": 154,
+        "platformObservations": "Olive Young checked brand assortment: two registered core products already present. Hwahae and Glowpick each corroborated the same 50ml candidate; one unique after deduplication and independently verified via manufacturer and domestic CHICOR/ShinsegaeV. No platform data replication.",
+        "nextPosition": "Purito ShinsegaeV individual product pages for collagen EGF serum and confirmed 150 ml bamboo cleanser after exact retailer SKU confirmation."
+      },
+      "photoIntakeCommit": "a4d08f9b3c05827bd3cc2b203e32bfa16054867b",
       "productionDeploymentRequested": false
     }
   }
