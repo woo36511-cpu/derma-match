@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:54:55Z",
+  "updatedAt": "2026-12-30T12:47:57Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -112552,7 +112552,7 @@
       "sourceUrl": "https://purito.com/ko/product/원더-릴리프-센텔라-토너-언센티드/",
       "retailUrl": "https://m.chicor.com/goods/5100002008716",
       "observedAt": "2026-12-30T06:49:47Z",
-      "status": "formula_pr_pending_ci",
+      "status": "verified_main_formula_handoff",
       "sourcePr": 1420,
       "searchPrHead": "2ab381dab61f9b8da2799b0595ddcacaab45723a",
       "officialProductInfoAvailable": true,
@@ -112573,7 +112573,32 @@
       "productionConfirmed": false,
       "previousFormulaPrHead": "abdd22832150e4741292ed4a190c49e431f1c1b6",
       "previousCI": "8/8 successful; required new CI after exact additive main synchronization",
-      "previousActualReplayArtifact": 18232244098
+      "previousActualReplayArtifact": 18232244098,
+      "formulaMergeCommit": "acf1f69ed052c7ea9fb44d3eee8d930c14c137f6",
+      "formulaMergedPr": 1424,
+      "latestCiRunIds": [
+        52742665378,
+        52742665305,
+        52742665300,
+        52742665250,
+        52742665240,
+        52742665235,
+        52742665233,
+        52742665226
+      ],
+      "formulaReplayArtifact": 18238944645,
+      "latestActualReplay": {
+        "sourceRun": 52748981444,
+        "officialFormulaArtifact": 18238889825,
+        "before": 650,
+        "after": 566,
+        "held": 89,
+        "archived": 305,
+        "newCandidates": 5,
+        "changedExisting": 0,
+        "unarchivedMissing": 0
+      },
+      "readyForRecommendationReview": true
     },
     "listed:8664c330f89ee9f6ac14078e": {
       "id": "listed:8664c330f89ee9f6ac14078e",
@@ -112585,11 +112610,80 @@
       "sourceUrl": "https://purito.com/ko/product/오트-pdrn-젠틀-리파이닝-토너/?sort=toner-essence",
       "retailUrl": "https://m.chicor.com/goods/5100002003610",
       "observedAt": "2026-12-30T07:57:47Z",
-      "status": "search_pr_pending_ci",
+      "status": "formula_pr_pending_ci",
       "sourcePr": 1422,
       "searchPrHead": "2169f4221e7f70448671bcea0acf4e3f1b87b3bd",
       "officialProductInfoAvailable": true,
-      "sourceObservation": "Korean manufacturer legal full-order declaration and explicit concentrations (source for independent formula verification), same exact 200 mL bottle as CHICOR PDP. Current ShinsegaeV household retail grid corroborates distribution; CHICOR snapshot is older so latest price/stock not claimed. Manufacturer product observations distinguish 99% raw material purity from finished formula sodium DNA 5 ppm; review only, no formula approval."
+      "sourceObservation": "Korean manufacturer legal full-order declaration and explicit concentrations (source for independent formula verification), same exact 200 mL bottle as CHICOR PDP. Current ShinsegaeV household retail grid corroborates distribution; CHICOR snapshot is older so latest price/stock not claimed. Manufacturer product observations distinguish 99% raw material purity from finished formula sodium DNA 5 ppm; review only, no formula approval.",
+      "searchMergedPr": 1422,
+      "searchMergeCommit": "79d4b9b3b68941a5975b80de92c3f48ddf57592b",
+      "formulaPr": 1427,
+      "formulaPrHead": "a9efcab39b9ae83f5ea1acc2f5a77a4ea67ac8ac",
+      "formulaHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
+      "formulaCheckedAt": "2026-12-30T12:45:24Z",
+      "formulaSourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-pdrn-%EC%A0%A0%ED%8B%80-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%8B%9D-%ED%86%A0%EB%84%88/?sort=toner-essence",
+      "ingredientCount": 19,
+      "quantityDeclaredInRaw": [
+        "귀리씨수(80%)",
+        "귀리추출물(130 ppm)",
+        "베타-글루칸(40 ppm)",
+        "소듐디엔에이(5 ppm)"
+      ],
+      "ingredientOrderVerified": true,
+      "legalDisclosure": "동일 공식 국내 200mL, 하이네이처/나우코스, 한국 제조 및 독립 두 공개 표기 일치. 원료 순도 99%는 완제품 함량으로 사용하지 않음.",
+      "formulaEvidenceHandoff": {
+        "sourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-pdrn-%EC%A0%A0%ED%8B%80-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%8B%9D-%ED%86%A0%EB%84%88/?sort=toner-essence",
+        "formulaHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
+        "state": "review_pending_formula_merge",
+        "measuredPh": null,
+        "texture": "밀키 타입 토너 (제조사 설명)",
+        "manufacturerFinishedProductClaims": [
+          {
+            "field": "nonComedogenic",
+            "period": [
+              "2025-06-04",
+              "2025-07-25"
+            ],
+            "adultParticipants": 30,
+            "organization": "한국피부과학연구원"
+          },
+          {
+            "field": "HRIPT",
+            "period": [
+              "2025-06-05",
+              "2025-07-03"
+            ],
+            "adultParticipants": 32,
+            "organization": "한국피부과학연구원"
+          },
+          {
+            "field": "sensitiveSkinSuitability",
+            "period": [
+              "2025-06-05",
+              "2025-07-03"
+            ],
+            "adultParticipants": 32,
+            "organization": "한국피부과학연구원"
+          }
+        ],
+        "reportFullTextVerified": false,
+        "lotLinkVerified": false,
+        "measuredHydration": null,
+        "measuredIrritation": null,
+        "approvalEffect": "none",
+        "rankingEffect": "none"
+      },
+      "localRuntimeTests": 2,
+      "localReplay": {
+        "before": 651,
+        "after": 567,
+        "held": 89,
+        "archived": 305,
+        "changedExisting": 0,
+        "unarchivedMissing": 0
+      },
+      "approvalModified": false,
+      "productionConfirmed": false
     },
     "listed:6ecd42abffa6a7ad7fc98a7d": {
       "id": "listed:6ecd42abffa6a7ad7fc98a7d",
@@ -120577,6 +120671,78 @@
         "unassignedCandidate": "lookup:mediheal:1014",
         "status": "local latest actual publisher, no production write; exclude conflicted archived records from any independent addition and require complete regression. Formula owner can reuse existing #1330, verify the same IDs against newest input and independently review the fifth."
       }
+    },
+    "latestReplay20261230_2148": {
+      "checkedAt": "2026-12-30T12:47:57Z",
+      "currentMain": "acf1f69ed052c7ea9fb44d3eee8d930c14c137f6",
+      "merged": {
+        "pr": 1424,
+        "head": "ec5a62ae4f8d4650c9493622903bab699854c558",
+        "id": "listed:086400a1745c1b1811423eeb",
+        "formulaHash": "0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38",
+        "mergeCommit": "acf1f69ed052c7ea9fb44d3eee8d930c14c137f6",
+        "replay": {
+          "sourceRun": 52748981444,
+          "officialFormulaArtifact": 18238889825,
+          "before": 650,
+          "after": 566,
+          "held": 89,
+          "archived": 305,
+          "newCandidates": 5,
+          "changedExisting": 0,
+          "unarchivedMissing": 0
+        },
+        "remoteReplay": {
+          "run": 52742665378,
+          "artifact": 18238944645,
+          "before": 650,
+          "after": 566,
+          "holds": 89,
+          "archived": 305,
+          "tests": "434 suites / 3765 tests success"
+        },
+        "fiveStatusesClear": true,
+        "nonOverlappingMainDelta": "search-only #1422 additive 15 lines",
+        "priorFormulasUnchanged": 649,
+        "productionConfirmed": false
+      },
+      "newFormula": {
+        "pr": 1427,
+        "head": "a9efcab39b9ae83f5ea1acc2f5a77a4ea67ac8ac",
+        "id": "listed:8664c330f89ee9f6ac14078e",
+        "formulaHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
+        "fullCI": "pending",
+        "localRuntimeTests": 2,
+        "localStage": {
+          "before": 651,
+          "after": 567,
+          "held": 89,
+          "archived": 305,
+          "changedExisting": 0,
+          "unarchivedMissing": 0
+        }
+      },
+      "collection": {
+        "sourceRun": 52748981444,
+        "officialFormulaArtifact": 18238889825,
+        "discoveryArtifact": 18239967578,
+        "quantitativeArtifact": 18240416856,
+        "formulaRowsChanged": 191,
+        "readyExisting": 2,
+        "quantitativeRows": 30,
+        "quantitativeChanged": 3,
+        "quantitativeAlreadyRaw": [
+          "listed:2fb8110a7d98168e803597ee",
+          "listed:664a5bbeb3648aa85508aa91",
+          "listed:f62774af9a9c25e4b97cf307"
+        ],
+        "newQuantitativeApprovals": 0,
+        "quantitativeErrors": 0
+      },
+      "nextAction": "Check #1427 latest full CI and replay; serially process existing verified formula PRs without duplicate CI. Formula candidate 5 already in prior queue. Brand publication owner receives only merged formulas.",
+      "recommendationApprovalModified": false,
+      "productionDeploymentRequested": false,
+      "userRecordsModified": false
     }
   }
 }
