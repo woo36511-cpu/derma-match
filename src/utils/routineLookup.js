@@ -141,7 +141,9 @@ const entries = [...base, ...officialEntries, ...retailEntries, {
 }].map(product => ({ ...product, image: product.image || officialProductPhotos[product.id], allInOne: /올인원|allinone/.test(normalize(product.name)), ...(product.category === 'cleanser' && { cleanserClassification: product.cleanserClassification ?? classifyCleanser(product) }) }));
 // Reuse only the public listing. A saved ID stays resolvable without making it a recommendation.
 const heldIds = heldRoutineIds(entries, catalogApprovals, verifiedFormulas,
-  p => isDiscontinued(p) || getAdultFacialScopeIssue(p));
+  // Keep the exact historical numeric identity for saved routines even when
+  // its confirmed balm is excluded from new search. All other identity gates remain.
+  p => isDiscontinued(p) || (p.id !== "lookup:bioderma:1463" && getAdultFacialScopeIssue(p)));
 for (const entry of entries) {
   if (!heldIds.has(entry.id)) continue;
   const id = heldIds.get(entry.id);

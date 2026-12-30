@@ -39,7 +39,9 @@ test.each([
     "피토메르 올리고포스 세럼 이드라땅 어드밴스드",
     "serum",
     "50ml"
-  ]
+  ],
+  ["listed:7631236b9286801a5ef960e4","피토메르 로제 글로우 비타민 레디언스 플럼핑 크림","moisturizer","50ml"],
+  ["listed:573ed9e991e40eddaafea92b","피토메르 펄스 드 메르 롱제비티 크림","moisturizer","50ml"]
 ])("retains verified Korean Phytomer search-only SKU %s", (id, name, category, volume) => {
   const row = getRoutineLookupProduct(id);
   expect(row).toMatchObject({ id, name, category, volume, listingOnly:true, formulaVerified:false });

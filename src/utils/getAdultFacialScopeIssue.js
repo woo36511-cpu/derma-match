@@ -31,6 +31,11 @@ module.exports = function getAdultFacialScopeIssue(product) {
   const scope = product?.usageArea;
   // The Korean importer lists Clubman SKU 31 as eau de toilette, not a facial toner.
   if (product?.id === "listed:712fd3285cc831717ef3ac05") return "향수 제외 범위";
+  // Exact Korean 200 ml SKU 1463 matches the manufacturer’s 23-ingredient
+  // Sébium Hydra cleansing balm (https://www.bioderma.fr/p/sebium-hydra-cleanser).
+  // Korean disclosure: https://naosmall.kr/product/detail.html?product_no=1463
+  // Reviewed 2026-12-29; numeric 110 is the historical held identity, not an approval.
+  if (product?.id === "lookup:bioderma:1463" || product?.id === 110) return "클렌징밤 제외 범위";
   // Exclude only explicit cleansing balms; retain saved IDs and original catalog records.
   // Dr.Ceuracle 1529 is explicitly described as melting balm-to-foam on its domestic product page:
   // https://www.lghmall.co.kr/goods/goods_view.php?goodsNo=1529
@@ -40,8 +45,13 @@ module.exports = function getAdultFacialScopeIssue(product) {
   // The Korean importer identifies Sothys SKU 182 as the 150 ml professional version.
   if (product?.id === "listed:fb9695bb6e69aadb438c8e86") return "전문가용 전용 제품";
   if (product?.category === "cleansing_balm" || product?.id === "lookup:drceuracle:1529" || /클렌징\s*밤|클렌저\s*밤|밤\s*(?:투|to)\s*폼|\b(?:cleansing|cleanser)[\s-]*balm\b|\bbalm[\s-]*to[\s-]*foam\b/iu.test(name)) return "클렌징밤 제외 범위";
+  // CeraVe identifies this exact US SKU as a psoriasis body wash.
+  // Keep the catalog identity available for previously saved routines.
+  if (product?.id === "lookup:ceraveus:psoriasis-cleanser") return "바디 전용 제품";
   if (regulatedListings.has(product?.id) || regulatedProductLabel.test(name))
     return "일반 화장품 범위 밖 의약품·의약외품·의료기기";
+  // TIAM SKU 195 is explicitly tagged [해외전용] by the brand; keep saved IDs intact.
+  if (product?.id === "lookup:tiam:195") return "국내 유통 범위 밖 제품";
   // The official detail for this listing identifies it as a North America-only SKU.
   if (product?.id === "lookup:medipeel:3218" || /북미\s*전용/u.test(name)) return "국내 유통 범위 밖 제품";
   // Mixsoon 615 is a dispenser for a separate essence bottle.

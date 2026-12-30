@@ -1,5 +1,7 @@
 import { openSkinCosmeticGuidance } from "../utils/analyzeObservationSurvey";
 import { RoutinePlan } from "../components/RoutinePlan";
+import { RecheckAdjustmentSummary } from "../components/RecheckAdjustmentFields";
+import { recheckAdjustmentRows } from "../utils/recheckRoutineAdjustment";
 import { RoutineRecheckNotice } from "../components/RoutineRecheckNotice";
 import { SectionTitle } from "../components/SectionTitle";
 import { FeedbackAdviceCard } from "../components/FeedbackAdviceCard";
@@ -25,7 +27,7 @@ export function ResultScreen({
   levelChangeMessage,
   feedbackAdvice,
   routineReason,
-  nextRoutine, retained, slotReviews, onRegister,
+  nextRoutine, retained, slotReviews, onRegister, adjustmentRows,
   userContext,
   ingredients,
   setStep,
@@ -34,6 +36,7 @@ export function ResultScreen({
   if (safety?.blocked) return <section className="max-w-3xl mx-auto space-y-6">
     <SymptomCareSummary assessment={symptomAssessment} />
     <RoutineSafetyNotice safety={safety} onRecheck={onSymptomRecheck} />
+    <RecheckAdjustmentSummary rows={adjustmentRows} />
     <RoutinePlan retained={retained} slotReviews={slotReviews} blocked onRegister={onRegister} />
     <PrimaryButton onClick={resetFlow}>처음부터 다시</PrimaryButton>
   </section>;
@@ -67,6 +70,7 @@ export function ResultScreen({
 
       <div className="max-w-3xl mx-auto mb-8 space-y-5"><SymptomCareSummary assessment={symptomAssessment} /><button onClick={onSymptomRecheck} className="underline text-sm">증상 변화·악화 재설문</button></div>
       <FeedbackAdviceCard advice={feedbackAdvice} />
+      <RecheckAdjustmentSummary rows={adjustmentRows} />
       <RoutineRecheckNotice />
 
       <div className="max-w-3xl mx-auto mb-8">
@@ -179,6 +183,8 @@ export function SavedRecheckResult({ record, retained, slotReviews, onRegister, 
   const removedProducts = (record.productUsagePlan ?? []).filter(item =>
     record.routine[item.category] === item.productId && !productsByCategory[item.category] && item.productNameSnapshot);
   const hasSavedProducts = Object.values(productsByCategory).some(Boolean) || removedProducts.length > 0;
+  const savedUsage=record.actualProductUsage ?? [];
+  const savedAdjustments=recheckAdjustmentRows(savedUsage.map(row=>({product:{id:row.productId,name:row.productNameSnapshot,category:row.category}})), Object.fromEntries(savedUsage.map(row=>[row.productId,row.actualUsage])));
   const openSkinAdvice = record.observationAssessment?.resolvedObservations?.surfaceObservation === "broken"
     ? openSkinCosmeticGuidance : null;
   const level = value => Number.isFinite(value) ? `${value}단계` : "판단 보류";
@@ -186,6 +192,7 @@ export function SavedRecheckResult({ record, retained, slotReviews, onRegister, 
     <SectionTitle title="최근 재검사 결과" desc="재검사 때 저장한 피부 변화와 제품 후보를 다시 확인해요." />
     <p className="care-panel">수분감 {level(record.previousState?.hydrationLevel)} → {level(record.nextState.hydrationLevel)}</p>
     <SymptomCareSummary assessment={record.symptomAssessment} />
+    <RecheckAdjustmentSummary rows={savedAdjustments} />
     {openSkinAdvice && <section className="care-panel space-y-2" aria-label="화장품 사용 안내">
       <h2 className="font-bold">화장품 사용 안내</h2>
       <p>{openSkinAdvice}</p>
