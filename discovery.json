@@ -848,15 +848,20 @@
     },
     "etude": {
       "name": "에뛰드",
-      "checkedPages": 4,
-      "usefulPages": 4,
+      "checkedPages": 0,
+      "usefulPages": 0,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/category/skin-care/",
+        "/product/category/skin-care/page/2/",
+        "/product/category/cleanser/",
+        "/product/category/cleanser/page/2/"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 23,
-      "listedPathsExhausted": true
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "faceshop": {
       "name": "더페이스샵",
@@ -1139,7 +1144,7 @@
         "/kr/ko/dp/product-list/cleansing?tp=1&pageNo=1"
       ],
       "deferredPaths": [],
-      "fetchedListings": 20,
+      "fetchedListings": 19,
       "listedPathsExhausted": false
     },
     "inyoe": {
@@ -2946,7 +2951,7 @@
       "name": "이니스프리",
       "checkedAt": "2026-12-31",
       "usefulPages": 5,
-      "fetchedListings": 20
+      "fetchedListings": 19
     },
     "inyoe": {
       "name": "인요에",
@@ -45591,7 +45596,8 @@
     "coupang.com": 1798704235044,
     "makeprem.com": 1798744055269,
     "oliveyoung.co.kr": 1798750052016,
-    "aestura.com": 1798755819848
+    "aestura.com": 1798755819848,
+    "etude.com": 1798755856401
   },
   "resume": {
     "incomplete": true,
@@ -45735,7 +45741,17 @@
       "goodal",
       "kioskin",
       "neogen",
-      "skinnlab"
+      "skinnlab",
+      "drdifferent",
+      "dermatory",
+      "tocobo",
+      "thera",
+      "innisfree",
+      "blancdoux",
+      "isntree",
+      "mediheal",
+      "swanicoco",
+      "etude"
     ]
   }
 }
