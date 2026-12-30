@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T05:46:43Z",
+  "updatedAt": "2026-12-30T06:50:20Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -92380,6 +92380,24 @@
           "photoStatus": "source_image_observed_license_and_visual_review_pending",
           "officialProductUrl": "https://purito.com/ko/product/%ED%8A%B8%EB%9D%BC%EB%84%A5%EC%82%AC%EB%AF%B9%EC%95%A0%EC%94%A8%EB%93%9C-6-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-10-%EB%A0%88%ED%8B%B0%EB%82%A0-%EC%84%B8%EB%9F%BC/",
           "mergeCommit": "bbf9d326847f4d1ace9ced6f496822015ed6e8ab"
+        },
+        {
+          "id": "listed:086400a1745c1b1811423eeb",
+          "name": "퓨리토 서울 원더 릴리프 센텔라 토너 언센티드",
+          "brand": "퓨리토 서울",
+          "brandAlias": "PURITO SEOUL",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceProductId": "5100002008716",
+          "listingUrl": "https://m.chicor.com/goods/5100002008716",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-30T06:50:20Z",
+          "registration": "search_pr_pending_ci",
+          "pr": 1420,
+          "prHead": "2ab381dab61f9b8da2799b0595ddcacaab45723a",
+          "officialProductUrl": "https://purito.com/ko/product/원더-릴리프-센텔라-토너-언센티드/",
+          "stockStatus": "public_domestic_sale_detail_observed"
         }
       ],
       "unconfirmed": [
@@ -110225,6 +110243,56 @@
         "recoveryConclusion": "success"
       },
       "next": "Continue missed Purito exact domestic individual item sourcing; no new discovery registration in this round beyond the approved pending toner."
+    },
+    "latestBrandAudit20261230_1554": {
+      "checkedAt": "2026-12-30T06:50:20Z",
+      "main": "432a23cc94dc3185c03d516132e43ebe3054e640",
+      "discovery": {
+        "run": 52696074084,
+        "artifact": 18219000278
+      },
+      "purito": {
+        "id": "listed:086400a1745c1b1811423eeb",
+        "name": "퓨리토 서울 원더 릴리프 센텔라 토너 언센티드",
+        "brand": "퓨리토 서울",
+        "brandAlias": "PURITO SEOUL",
+        "category": "toner",
+        "volume": "200ml",
+        "sourceProductId": "5100002008716",
+        "listingUrl": "https://m.chicor.com/goods/5100002008716",
+        "listingOnly": true,
+        "formulaVerified": false,
+        "pr": 1420,
+        "head": "2ab381dab61f9b8da2799b0595ddcacaab45723a",
+        "officialUrl": "https://purito.com/ko/product/원더-릴리프-센텔라-토너-언센티드/",
+        "referenceImage": "https://cdn.chicor.com/images/product/20261217100404416.jpg?d=750x750",
+        "sourceProof": "Current mobile CHICOR exact SKU direct body, December offer, ordering and Korean shipping. First PDP photo visibly reads unscented 200ml; maker Korea label confirms the product and separates 200ml and 30ml. Separate scented SKU excluded.",
+        "photoIntake": "d83442456c4595c58b291460ebd2fea10cbe518a",
+        "formulaIntake": "0eadf90e5d7d21bd01438084f48e546f47b11a31",
+        "existingRowsPreserved": 5003,
+        "status": "pending_full_ci_and_main_merge",
+        "localSearchAndRestore": "pass"
+      },
+      "remainingProducts": [
+        {
+          "sku": "5100002008719",
+          "name": "퓨리토 마이티 밤부 판테놀 클렌저",
+          "volume": "150ml",
+          "status": "pending current individual sale source; CHICOR older index only, current direct body unavailable; current ShinsegaeV brand-grid corroboration and manufacturer SKU exact",
+          "formulaHandoffNote": "Official page marketing ingredient list and regulatory table differ. Formula review must isolate once stable product identity is registered."
+        }
+      ],
+      "production": {
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "status": "READY",
+        "alias": "dearsince.vercel.app",
+        "latestEligibleAt": "2026-12-30T09:46:55.070Z",
+        "latestRecoveryRun": 52696655029,
+        "recoveryResult": "outside recovery window, no dispatch",
+        "deploymentsRequested": 0,
+        "mainAlreadyIncludes": "PR #1382 formula handoff, PR #1413 search, pending regular slot"
+      }
     }
   },
   "queueExclusions": {
