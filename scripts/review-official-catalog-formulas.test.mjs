@@ -653,3 +653,58 @@ test("Papa Recipe reconciles an exact official SKU sales title while preserving 
   assert.equal(analyzeOfficialFormula(conflicting, product).failureReason, "ingredient_declarations_conflicting");
   assert.equal(analyzeOfficialFormula(html, { ...product, officialUrl: product.officialUrl.replace("1117", "1916") }).failureReason, "identity_fields_conflicting");
 });
+
+test("Purito Korean 200ml statutory bullet/brand-label mapping retains exact public ingredient lists", () => {
+  const cases = [
+    {
+      product: { id: "listed:086400a1745c1b1811423eeb", sourceProductId: "5100002008716",
+        name: "퓨리토 서울 원더 릴리프 센텔라 토너 언센티드",
+        officialUrl: "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/" },
+      heading: "원더 릴리프 센텔라<br>\n토너 언센티드",
+      manufacturer: "옥시젠디벨롭먼트(주)", size: "200 mL / 30 mL",
+      formula: "정제수, 부틸렌글라이콜, 펜틸렌글라이콜, 다이프로필렌글라이콜, 1,2-헥산다이올, 병풀추출물(6,000 ppm), 소듐하이알루로네이트, 판테놀, 마데카소사이드, 아시아티코사이드, 마데카식애씨드, 아시아틱애씨드, 트레할로오스, 카보머, 알란토인, 알지닌, 에틸헥실글리세린, 다이소듐이디티에이, 쇠비름추출물",
+      hash: "281746ff464722f1e2193867a6855768cae8673762cb5a729901f602d1229acc",
+    },
+    {
+      product: { id: "listed:8664c330f89ee9f6ac14078e", sourceProductId: "5100002003610",
+        name: "퓨리토 서울 오트 피디알엔 젠틀 리파이닝 토너",
+        officialUrl: "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-pdrn-%EC%A0%A0%ED%8B%80-%EB%A6%AC%ED%8C%8C%EC%9D%B4%EB%8B%9D-%ED%86%A0%EB%84%88/?sort=toner-essence" },
+      heading: "오트 피디알엔<br>\n젠틀 리파이닝 토너",
+      manufacturer: "나우코스(주)", size: "200 mL",
+      formula: "귀리씨수(80%), 정제수, 메도우폼씨오일, 부틸렌글라이콜, 1,2-헥산다이올, 하이드록시아세토페논, 하이드로제네이티드레시틴, 폴리글리세릴-3메틸글루코오스다이스테아레이트, 폴리글리세릴-10올리에이트, 글리세린, 판테놀, 다이포타슘글리시리제이트, 귀리추출물(130 ppm), 베타-글루칸(40 ppm), 소듐파이테이트, 소듐디엔에이(5 ppm), 에틸헥실글리세린, 알지닌, 시트릭애씨드",
+      hash: "df198429b5d00488f7a8a75dea0bbeb0d35cef7369c981f3bcd0c1d467c4fac5",
+    },
+  ];
+  for (const c of cases) {
+    const p = { ...c.product, brand: "퓨리토 서울", brandAlias: "PURITO SEOUL", category: "toner",
+      sourceMarket: "KR", volume: "200ml", listingUrl: `https://m.chicor.com/goods/${c.product.sourceProductId}` };
+    const row = (k, v) => `<tr><th class="jt-typo--14">${k}</th><td class="jt-typo--14">${v}</td></tr>`;
+    const declaration = row("화장품법에 따라 기재•표시하여야 하는 모든 성분", c.formula);
+    const html = `<h1 class="jt-typo--05">${c.heading}</h1>
+      <ul><li class="product-single__extend-item--ingredient"><h3 class="jt-typo--14">Ingredients List</h3><p class="jt-typo--15">${c.formula}</p></li></ul>
+      <table class="product-single__abstract-data">${row("제품명", p.name.replace("퓨리토 서울", "퓨리토"))}
+      ${row("용량 및 중량", c.size)}${row("제조국", "대한민국")}${row("화장품책임판매업자 및 화장품제조업자", `하이네이처(주) / ${c.manufacturer}`)}
+      ${declaration}</table>`;
+    const result = analyzeOfficialFormula(html, p);
+    assert.equal(result.status, "formula_analysis_ready_for_review");
+    assert.equal(result.ingredients.length, 19);
+    assert.equal(result.hash, c.hash);
+    assert.equal(result.observedIngredientHash, c.hash);
+    const saved = { ingredients: result.ingredients };
+    assert.equal(analyzeOfficialFormula(html.replace(/<ul>.*?<\/ul>/su, ""), p).hash, c.hash);
+    for (const bad of [
+      html.replace("대한민국", "미국"),
+      html.replace(c.size, "30 mL"),
+      html.replace(c.manufacturer, "다른 제조사"),
+      html.replace(declaration, ""),
+      html.replace(c.heading, "다른 제품"),
+    ]) assert.equal(analyzeOfficialFormula(bad, p).ingredients, undefined);
+    for (const bad of [{ ...p, volume: "30ml" }, { ...p, sourceProductId: "other" },
+      { ...p, sourceMarket: "US" }, { ...p, officialUrl: p.officialUrl.replace("purito.com", "example.com") },
+      { ...p, id: "listed:unreviewed" }]) assert.equal(analyzeOfficialFormula(html, bad).ingredients, undefined);
+    assert.equal(analyzeOfficialFormula(html.replace(c.formula, c.formula.replace("정제수", "향료")), p).failureReason, "ingredient_declarations_conflicting");
+    assert.equal(analyzeOfficialFormula(html + "<table>" + row("전성분", c.formula.replace("정제수", "향료")) + "</table>", p).failureReason, "ingredient_declarations_conflicting");
+    const changed = analyzeOfficialFormula(html.replaceAll(c.formula, c.formula.replace("정제수", "향료")), p);
+    assert.equal(safetyReason(changed, saved), "formula_hash_changed");
+  }
+});
