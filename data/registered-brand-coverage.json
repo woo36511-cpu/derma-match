@@ -101737,6 +101737,69 @@
     }
   },
   "publication": {
+    "latestBrandAudit20261230_0954": {
+      "checkedAt": "2026-12-30T00:54:37Z",
+      "main": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
+      "discovery": {
+        "run": 52648358235,
+        "artifact": 18198726407,
+        "previousArtifact": 18193144915,
+        "products": 4388,
+        "changedProductRows": 0,
+        "newProductRows": 0,
+        "brands": 169,
+        "coverageEntries": 177,
+        "oliveYoungRows": 3
+      },
+      "search": {
+        "arencia": {
+          "pr": 1404,
+          "head": "42263b4d3a028046d3a2d3b3a40eac632314c891",
+          "merge": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
+          "retailBefore": 4999,
+          "retailAfter": 5002,
+          "newRegistrations": 3,
+          "priorRowsIdentical": true,
+          "latestBaseRuntimeChecksPassed": 4,
+          "headWorkflowSuccess": 4,
+          "prodChecked": false
+        },
+        "paula": {
+          "pr": 1413,
+          "head": "e07fedffbf3e002f6c7bfd751a606d334e3c6ee6",
+          "id": "listed:b8f77560d2abd8a00fb349e8",
+          "status": "search_pr_pending_ci",
+          "oldRowsPreserved": 5002,
+          "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000564878653",
+          "sourceEvidence": "Prior exact domestic SSG review in this ledger; current follow-up indexing returned inaccessible. Sole pending entry."
+        }
+      },
+      "intake": {
+        "photo": "4411074f9c6dbc18b9a2a55c95f3c9375cdd3538",
+        "formula": "db9632a08da3b007e1f915ecf68a023b2ed968a1",
+        "arenciaExistingIntakeUpdated": 3,
+        "paulaNewIntake": 1,
+        "paulaImageUnverified": true
+      },
+      "formula": {
+        "torridenPR": 1412,
+        "merge": "4b451a670810872b7a3a10b5a65a586c44ab8f9d",
+        "verifiedFormulasAdded": 1,
+        "productionVerified": false
+      },
+      "operating": {
+        "id": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "status": "READY",
+        "alias": "dearsince.vercel.app",
+        "requestsToday": 0,
+        "observedRecoveryRun": 52645571818,
+        "nextOrdinarySlotKst": "2026-12-30 10:15",
+        "newDeploymentRequested": false,
+        "mainTracking": "Next scheduled publication and latest main regression are the next deployment checks."
+      },
+      "next": "Continue Ponds domestic exact package verification and pending Paula CI. Preserve existing product identities, intake links, and schedule."
+    },
     "latestTissDomestic280AndPublication1945": {
       "checkedAt": "2026-12-28T10:52:34Z",
       "mainCommit": "1059923821038f6edd12918ad46b857e8f501b73",
