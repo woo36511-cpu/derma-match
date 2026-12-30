@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:51:48Z",
+  "updatedAt": "2026-12-30T05:54:16Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -119526,6 +119526,147 @@
         "formulaPrUpdated": 2
       },
       "remaining": "Latest-head full CI and actual remote combined replay, mergeable and five-status gate; no duplicate CI reruns or production deployment."
+    },
+    "latestReplay20261230_1454": {
+      "checkedAt": "2026-12-30T05:54:16Z",
+      "main": "20f4fddc4fb0b42fddad8f08b64a582755194ecd",
+      "latestReport": {
+        "run": 52684130919,
+        "artifact": 18214015528,
+        "discovery": 18213217670,
+        "quantitative": 18212997792,
+        "rows": 9390,
+        "changed": 190,
+        "unresolved": 152,
+        "unavailable": 37,
+        "sameFormulaHashOnly": 1,
+        "newReady": 0,
+        "quantitativeDelta": {
+          "previous": 40,
+          "current": 42,
+          "new": 17,
+          "dropped": 15,
+          "changedSharedExceptDate": 0
+        }
+      },
+      "serial": {
+        "pr1382": {
+          "previousHead": "7802f819f4f50ec76c4c23401eee7b97544b9eb6",
+          "previousCI": "8/8 success",
+          "actualRemoteReplay": 52680912886,
+          "artifact": 18213032762,
+          "actual": {
+            "before": 643,
+            "after": 556,
+            "pending": 92,
+            "archive": 308
+          },
+          "newHead": "7f2276becbbb4c0c580373440b6cfb61ca3996ba",
+          "reason": "Latest main added independent Paula toner search-only row; current head required. Six original files exactly preserved; no overlapping edits.",
+          "currentCI": "6 success; app/replay pending"
+        },
+        "pr1415": {
+          "head": "018ff833d88e5200722840b3c8fec18684aa091d",
+          "CI": "8/8 success",
+          "needsLatestMainIntegration": true
+        },
+        "pr1417": {
+          "head": "418ecba3b47f6a4a90c2825efb91d335bc3cf385",
+          "CI": "8/8 success",
+          "needsLatestMainIntegration": true
+        },
+        "next": [
+          1382,
+          1385,
+          1388,
+          1415,
+          1417,
+          1419
+        ]
+      },
+      "newReview": {
+        "id": "lookup:sidmool:76900",
+        "name": "시드물 아크바이TM 프로폴리스세럼",
+        "category": "serum",
+        "volume": "100ml",
+        "checkedAt": "2026-12-30T05:51:30Z",
+        "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76900",
+        "mobileSourceUrl": "https://sidmool.com/m/product.html?branduid=76900",
+        "ingredients": [
+          "프로폴리스추출물(85%,국내산)",
+          "소나무잎추출물",
+          "부틸렌글라이콜",
+          "글리세린",
+          "레몬밤잎추출물",
+          "폴스 애플민트잎추출물",
+          "바질잎추출물",
+          "타임추출물(구명칭:선백리향추출물)",
+          "스피어민트추출물",
+          "타라곤잎/줄기추출물",
+          "쑥국화추출물",
+          "오레가노꽃/잎/줄기추출물",
+          "라벤더추출물",
+          "로즈마리추출물",
+          "병풀추출물",
+          "호장근뿌리추출물",
+          "황금추출물",
+          "녹차추출물",
+          "스페인감초뿌리추출물",
+          "마트리카리아꽃추출물(구명칭:캐모마일꽃추출물)",
+          "로즈마리잎추출물",
+          "정제수",
+          "티트리잎추출물",
+          "에피갈로카테킨갈레이트",
+          "카보머",
+          "알지닌",
+          "펜틸렌글라이콜",
+          "1,2-헥산다이올",
+          "카프릴릴글라이콜"
+        ],
+        "ingredientCount": 29,
+        "orderedIngredientHash": "49ba743ea891cf50cb2c0d7466e6b622cfad451ad29896dd57af499ed668144d",
+        "formulaHash": "3c6dc6e19378c172b0c61c5d9885aa8d2ae2f2b46f6ddf30b28970a530b6422c",
+        "identityCrossCheck": [
+          "https://www.hwahae.co.kr/products/1956043",
+          "https://www.glowpick.com/products/25497"
+        ],
+        "oliveyoung": "No exact product found",
+        "verifiedAmount": "Raw propolis extract 85%, domestic origin as printed; not exact concentration of individual active compound. Already in ingredient declaration, no duplicate entry.",
+        "studyHandoff": {
+          "claim": "여드름성 피부 사용 적합 테스트 완료",
+          "source": "https://sidmool.com/m/product.html?branduid=76900",
+          "measurement": null,
+          "method": null,
+          "lot": null,
+          "classification": "manufacturer descriptive suitability claim only; no quantitative outcome, no approval"
+        },
+        "previousReport": {
+          "reason": "identity_fields_missing_or_unparseable",
+          "declarationState": "absent",
+          "changed": false
+        },
+        "pr": 1419,
+        "head": "92f20776d418ac1666a8e9c81b2c6f9a240ad67f",
+        "localPublisher": {
+          "before": 554,
+          "after": 555,
+          "added": 1,
+          "removed": 0,
+          "modified": 0,
+          "archiveIdentical": true
+        },
+        "localRuntime": "3/3 passes; exact identity and negative volume/market/source; existing 183 declaration retrieved without changing hash/date/approvals; strict live annotation/colon/markup rejection retained",
+        "finding": "Existing official formula lookup reader rejects manufacturer former-name colon. Exact published annotation syntax only; no unreviewed API allowance, no new approvals. #1419 pending full CI",
+        "production": false
+      },
+      "changes": {
+        "mainWrites": 0,
+        "recommendationApprovals": 0,
+        "photoWrites": 0,
+        "deploymentRequests": 0,
+        "formulaPrOpened": 1,
+        "formulaPrUpdated": 1
+      }
     }
   }
 }
