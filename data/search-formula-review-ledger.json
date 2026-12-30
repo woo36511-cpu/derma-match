@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T22:01:26Z",
+  "updatedAt": "2026-12-30T22:49:49Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -25928,7 +25928,51 @@
       "status": "verified_pending_ci_and_merge",
       "publication": "pr_722_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/722",
-      "prHead": "4e421ecd959ed6d57c563fa6002cb00447977e42"
+      "prHead": "4e421ecd959ed6d57c563fa6002cb00447977e42",
+      "publicFormulaInformation": {
+        "latestIncrementalQuantitativeHandoff": {
+          "checkedAt": "2026-12-30T22:49:49Z",
+          "formulaHash": "56cec59c79ff8528f72b6f0fdff4f2b0589bf4aeccc868ecf90bf7e010e8a56e",
+          "sourceUrl": "https://www.shaishaishai.kr/product/%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%83%B7-%EB%B9%84%ED%83%80-%EC%94%A8-%ED%86%A0%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/142/category/107/display/1/",
+          "alternateSameSkuUrl": "https://shaishaishai.kr/product/%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%83%B7-%EB%B9%84%ED%83%80-%EC%94%A8-%ED%86%A0%EB%8B%9D-%EC%84%B8%EB%9F%BC-30ml/142/category/124/display/1/",
+          "identity": "same Korean 30 ml SKU 142; 27 ordered ingredients exactly match current main and existing formulaHash; FAQ differentiates June 2025 renewed formula from old 5% caffeine",
+          "publicPH": {
+            "value": 6.08,
+            "unit": "pH",
+            "basis": "manufacturer FAQ stated, method/temperature/lot not disclosed",
+            "measuredIndependent": false
+          },
+          "publicAmounts": [
+            {
+              "ingredient": "나이아신아마이드",
+              "value": 10,
+              "unit": "%",
+              "basis": "manufacturer declared individual ingredient"
+            },
+            {
+              "ingredient": "글루타티온",
+              "value": 100,
+              "unit": "ppm",
+              "basis": "manufacturer declared individual ingredient, also stated 0.01%"
+            },
+            {
+              "ingredient": "아데노신",
+              "value": 0.04,
+              "unit": "%",
+              "basis": "manufacturer declared individual ingredient"
+            }
+          ],
+          "alreadyInIngredientLabel": [
+            "에칠아스코빌에텔(2%)",
+            "카페인(1.8%)"
+          ],
+          "existingStudyReused": "quantitativeObservationReview.json same formulaHash; 30 adult patch-test claim already recorded, no repeated entry; method/lot/source report incomplete",
+          "oldFormulaNotUsed": true,
+          "approvalEffect": "none",
+          "rankingEffect": "none",
+          "handoff": "추천 근거 담당: 공개 pH·3건 별도 함량만 증분 검토; 검수·추천·운영 반영과 분리."
+        }
+      }
     },
     {
       "id": "listed:f47e5f60905bd9aadf2dbd9e",
@@ -53297,7 +53341,25 @@
         }
       },
       "recheckStatus": "hold_current_single_product_order_conflict",
-      "nextAction": "현재 동일 국내 120ml 본품 단품/세트 고시 순서 일치하므로 기존 처방과 실제 개정 시점 또는 현행 라벨 근거 확인. 동일 집합이라고 동일 처방/농도 단정 금지. 검증된 새 해시 후보와 기존 사용자/추천 기록을 구분해 후속 PR 검증."
+      "nextAction": "현재 동일 국내 120ml 본품 단품/세트 고시 순서 일치하므로 기존 처방과 실제 개정 시점 또는 현행 라벨 근거 확인. 동일 집합이라고 동일 처방/농도 단정 금지. 검증된 새 해시 후보와 기존 사용자/추천 기록을 구분해 후속 PR 검증.",
+      "publicFormulaInformation": {
+        "latestIncrementalQuantitativeHandoff": {
+          "checkedAt": "2026-12-30T22:49:49Z",
+          "sourceUrl": "https://www.troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/32/category/42/display/1/",
+          "publicPH": {
+            "min": 4.5,
+            "max": 6.5,
+            "unit": "pH",
+            "basis": "제조사 공식 상품 설명 범위, 측정 조건/로트 미확인"
+          },
+          "formulaHash": null,
+          "status": "held_exact_current_label_order_differs_from_old_verified_formula",
+          "priorVerifiedRecheckReused": true,
+          "reason": "32개 현재 공식 본품 고시 순서와 기존 main 보존본의 순서가 이미 다름이 확인된 12/26 기존 보류. 현재 고시 및 pH 공개 범위는 현행 라벨 후보에만 기록, 과거 해시에 연결하지 않음. 새 충돌로 중복 집계하지 않음.",
+          "approvalEffect": "none",
+          "rankingEffect": "none"
+        }
+      }
     },
     {
       "id": "listed:e972964b67202a31dd74ff30",
@@ -72907,6 +72969,58 @@
         "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
       },
       "crossSourceUrl": "https://m.shilladfs.com/estore/kr/ko/p/5897903"
+    },
+    {
+      "id": "lookup:sidmool:76900",
+      "name": "시드물 아크바이TM 프로폴리스세럼",
+      "category": "serum",
+      "volume": "100ml",
+      "sourceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76900",
+      "checkedAt": "2026-12-30T05:51:30Z",
+      "ingredients": [
+        "프로폴리스추출물(85%,국내산)",
+        "소나무잎추출물",
+        "부틸렌글라이콜",
+        "글리세린",
+        "레몬밤잎추출물",
+        "폴스 애플민트잎추출물",
+        "바질잎추출물",
+        "타임추출물(구명칭:선백리향추출물)",
+        "스피어민트추출물",
+        "타라곤잎/줄기추출물",
+        "쑥국화추출물",
+        "오레가노꽃/잎/줄기추출물",
+        "라벤더추출물",
+        "로즈마리추출물",
+        "병풀추출물",
+        "호장근뿌리추출물",
+        "황금추출물",
+        "녹차추출물",
+        "스페인감초뿌리추출물",
+        "마트리카리아꽃추출물(구명칭:캐모마일꽃추출물)",
+        "로즈마리잎추출물",
+        "정제수",
+        "티트리잎추출물",
+        "에피갈로카테킨갈레이트",
+        "카보머",
+        "알지닌",
+        "펜틸렌글라이콜",
+        "1,2-헥산다이올",
+        "카프릴릴글라이콜"
+      ],
+      "hydrationSignal": true,
+      "evidenceUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76900",
+      "market": "KR",
+      "sourceProductId": "76900",
+      "status": "verified_domestic_formula_merged_main_ci_success",
+      "publication": "merged_main_ci_success_actual_replay_success_production_unverified",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1419",
+      "prHead": "1fd9248e82db7e57283fa0fbca528fee4526159a",
+      "mergeCommit": "10169b6de9ee8c36016a16c7efc93ff33f0cd2e1",
+      "ingredientCount": 29,
+      "ingredientHash": "49ba743ea891cf50cb2c0d7466e6b622cfad451ad29896dd57af499ed668144d",
+      "formulaHash": "3c6dc6e19378c172b0c61c5d9885aa8d2ae2f2b46f6ddf30b28970a530b6422c",
+      "recommendationHandoff": "전성분 검수 완료·기존 출처 재사용, 현행 해시 인계. 프로폴리스추출물 85%는 원료 추출물 함량 표시 그대로, 순수 프로폴리스 농도 추정 금지. 추천 승인 또는 운영 게시는 별도."
     }
   ],
   "counts": {
@@ -102358,7 +102472,7 @@
     {
       "pr": 1336,
       "head": "1dfe6a9682d51b82f24329d9f3f9a1b813fddf0d",
-      "status": "updated_main_existing_exact_evidence_ci_pending",
+      "status": "all_8_head_ci_success_wait_serial_current_main_sync",
       "base": "dce3999c1c5fb0623abf3705c0eb863ecc769757",
       "lookupIds": [
         "listed:3fd81a1b00153c952c2cbcdc"
@@ -102450,16 +102564,10 @@
           "conclusion": "success"
         },
         {
-          "id": 52847361946,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
           "id": 52847361923,
           "name": "Formula publication replay (read only)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 52847361917,
@@ -102484,6 +102592,12 @@
           "name": "Serial Manyo evidence verification",
           "status": "completed",
           "conclusion": "success"
+        },
+        {
+          "id": 52847361946,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "recoveryReplay20261231": {
@@ -102496,6 +102610,13 @@
         "oldLost": 0,
         "archiveUnchanged": 306,
         "existingEvidenceReused": 1
+      },
+      "remoteReplaySuccess": {
+        "runId": 52847361923,
+        "jobId": 163596023283,
+        "artifactId": 18283652887,
+        "conclusion": "success",
+        "note": "artifact output detailed comparison pending before serial sync"
       }
     },
     {
@@ -102725,22 +102846,10 @@
         "listed:f628d1866fdc62d7ce9d758f",
         "listed:9aef4f4ba8dace20dfb6d741"
       ],
-      "status": "verified_four_domestic_disclosures_current_head_ci_pending",
+      "status": "app_ci_failed_lint_conditional_expect_reproduced_local_repair_ready_serial_merge_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1432",
       "localTestsPassed": 51,
       "latestRemoteChecks": [
-        {
-          "id": 52848612790,
-          "name": "Serial evidence three batches verification",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 52848612778,
-          "name": "Qualification approval proposal",
-          "status": "in_progress",
-          "conclusion": null
-        },
         {
           "id": 52848612853,
           "name": "Serial Bioderma evidence verification",
@@ -102748,20 +102857,26 @@
           "conclusion": "success"
         },
         {
-          "id": 52848612857,
-          "name": "Serial Manyo evidence verification",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 52848612782,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
           "id": 52848612802,
           "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52848612774,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52848612857,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52848612790,
+          "name": "Serial evidence three batches verification",
           "status": "completed",
           "conclusion": "success"
         },
@@ -102772,10 +102887,16 @@
           "conclusion": null
         },
         {
-          "id": 52848612774,
-          "name": "Qualification evidence dry run",
-          "status": "queued",
-          "conclusion": null
+          "id": 52848612778,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52848612782,
+          "name": "Product and app regression checks",
+          "status": "completed",
+          "conclusion": "failure"
         }
       ],
       "mergeable": true,
@@ -102797,7 +102918,22 @@
         "archiveCount": 306,
         "archiveIdentical": true
       },
-      "nextAction": "다른 PR과 3개 공유 JSON 직렬 통합 필요. 최신 main 전체 CI/실제 결합 replay와 5개 publication 상태 확인 후 SHA 고정 병합. 독립 운영 배포 금지."
+      "nextAction": "다른 PR과 3개 공유 JSON 직렬 통합 필요. 최신 main 전체 CI/실제 결합 replay와 5개 publication 상태 확인 후 SHA 고정 병합. 독립 운영 배포 금지.",
+      "lintRepair": {
+        "runId": 52848612782,
+        "jobId": 163621125131,
+        "rule": "jest/no-conditional-expect",
+        "path": "src/utils/axisYDomesticSearchFollowUp.test.js",
+        "lines": [
+          71,
+          73
+        ],
+        "newTestAssertionBlock": "  const reviewedFormula = item.id === \"listed:3ece0d2bd67c03c9c2e2818a\";\n  const actualFormula = reviewedFormula\n    ? readOfficialFormula(null, item, Date.parse(\"2026-12-30T21:56:07Z\"))\n    : readOfficialFormula(null, item);\n  expect(actualFormula?.ingredients?.length ?? null).toBe(reviewedFormula ? 38 : null);\n  expect(actualFormula === null).toBe(!reviewedFormula);\n  expect(products.some(candidate => candidate.id === item.id)).toBe(false);",
+        "localChecks": 5,
+        "localExactFormulaChecks": 4,
+        "oldNumeric78Preserved": true,
+        "status": "local fix ready; preserve reviewed 38 ingredients vs exact null for all other listings; sync after #1431/#1336 serial integration, avoid duplicate in-flight replay/CI"
+      }
     }
   ],
   "nextBatchResearch": {
@@ -123270,6 +123406,141 @@
       "userRecordsModified": false,
       "productionDeploymentRequested": false,
       "next": "가드 비활성 후 #1419 우선, #1431/#1336/#1432 순차 호환성 및 실제 replay, 최신 CI로 병합. 새 자료 4건 다시 조사하지 않음."
+    },
+    "latestReplay20261231_0749": {
+      "checkedAt": "2026-12-30T22:49:49Z",
+      "mainBefore": "0a412aa6edbce93163711e06a1afba6310244616",
+      "mainAfter": "10169b6de9ee8c36016a16c7efc93ff33f0cd2e1",
+      "source": {
+        "runId": 52850253548,
+        "formulaArtifact": 18283402651,
+        "quantArtifact": 18284110043,
+        "formulaRows": 9399,
+        "changedWithoutAttemptedAt": 260
+      },
+      "publication": {
+        "runId": 52831354510,
+        "conclusion": "success",
+        "searchLaneTests": 3770,
+        "formulaLaneFailed": 84,
+        "formulaLanePublished": false,
+        "formulaRegistryChanged": false
+      },
+      "sidmool": {
+        "pr": 1419,
+        "head": "1fd9248e82db7e57283fa0fbca528fee4526159a",
+        "mergeCommit": "10169b6de9ee8c36016a16c7efc93ff33f0cd2e1",
+        "remoteCiSuccess": 8,
+        "gate": [
+          {
+            "state": "in_progress",
+            "total": 2,
+            "publication": []
+          },
+          {
+            "state": "queued",
+            "total": 5,
+            "publication": []
+          },
+          {
+            "state": "waiting",
+            "total": 0,
+            "publication": []
+          },
+          {
+            "state": "requested",
+            "total": 0,
+            "publication": []
+          },
+          {
+            "state": "pending",
+            "total": 0,
+            "publication": []
+          }
+        ],
+        "mainDelta": [
+          "src/data/routineLookupExpansion.json"
+        ],
+        "beforeMainRows": 653,
+        "afterMainRows": 654,
+        "latestActualReplay": {
+          "before": 567,
+          "after": 568,
+          "added": [
+            "lookup:sidmool:76900"
+          ],
+          "oldLost": 0,
+          "oldModified": 0,
+          "archiveCount": 306,
+          "archiveIdentical": true
+        },
+        "localRuntimeChecks": 3,
+        "productionVerified": false
+      },
+      "purito": {
+        "pr": 1431,
+        "priorHead": "20ae0db20995a0ac25469494ab4d35c49935fff1",
+        "head": "144529cdcd2bd5fea2d96751fd7642fd7b6ae6dd",
+        "base": "10169b6de9ee8c36016a16c7efc93ff33f0cd2e1",
+        "originalRecordsAdded": 3,
+        "branchUpdateNonForce": true,
+        "onlyChangedFiles": 3,
+        "latestActualReplay": {
+          "before": 568,
+          "after": 571,
+          "added": [
+            "listed:6ecd42abffa6a7ad7fc98a7d",
+            "listed:2b62882fc63c04dbcc79bd05",
+            "listed:c7fa8bd286012d5700efd9a4"
+          ],
+          "oldLost": 0,
+          "oldModified": 0,
+          "archiveCount": 306,
+          "archiveIdentical": true
+        },
+        "runtimeExactChecks": 3,
+        "numeric78Preserved": true,
+        "priorSidmoolChecks": 3,
+        "status": "latest synchronized head CI and remote replay pending; no merge"
+      },
+      "ooznary": {
+        "pr": 1336,
+        "head": "1dfe6a9682d51b82f24329d9f3f9a1b813fddf0d",
+        "allEightChecksSuccess": true,
+        "replayArtifact": 18283652887,
+        "next": "serial after Purito; no duplicate investigation"
+      },
+      "four": {
+        "pr": 1432,
+        "head": "87087a03a648afe3a3936a9148367fb53d2c845c",
+        "appCiFailed": true,
+        "cause": "lint only, jest/no-conditional-expect",
+        "localRepairTests": 5,
+        "formulaExactChecks": 4,
+        "remoteReplayPending": true,
+        "next": "reuse exact original four rows and test repair after earlier serial merges, new full CI once aligned"
+      },
+      "quantitative": {
+        "rows": 71,
+        "changedExcludingCheckedAt": 69,
+        "automaticHashLinks": 0,
+        "existingCurrentMainFormulaRows": 35,
+        "actualReplayActiveExistingRows": 29,
+        "verifiedNewPublicPH": 1,
+        "verifiedNewPublicAmounts": 3,
+        "alreadyInlineAmountsSkipped": 2,
+        "existingPatchTestClaimReused": 1,
+        "holdKnownConflict": 1,
+        "sourceArtifact": 18284110043
+      },
+      "existingPriority": {
+        "zeroid325": "verified production in ledger 2026-12-21; 17 exact ingredients already present. No duplicate",
+        "anua117": "actual ID listed:55e8b3b279679f46efbb9d05; official text still unresolved plant term and partial name, no manufacturer correction/label",
+        "anua377": "actual ID listed:3174070f424efd63040c1b09; unresolved official label spelling, no manufacturer correction/label",
+        "anua295": "merged prior, no repeat"
+      },
+      "scope": "formula only; recommendation handoff, no recommendation approval/user data/search/photos/deploy writes",
+      "next": "Complete latest #1431 full CI and actual replay, guard then merge; sync #1336 and #1432 sequentially. Brand operator to include 1419 in lawful main validated publication; no independent deploy."
     }
   }
 }
