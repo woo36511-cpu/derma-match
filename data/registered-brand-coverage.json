@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:43:13Z",
+  "updatedAt": "2026-12-30T19:45:46Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -82656,9 +82656,35 @@
           "reason": "바디/세트"
         }
       ],
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "lookup:kaine:23",
+          "name": "카이네 비타 드롭 세럼",
+          "brand": "카이네",
+          "brandAlias": "KAINE",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "23",
+          "sourceUrl": "https://kaine.co.kr/product/카이네-비타-드롭-세럼/23/",
+          "retailUrl": "https://www.ssfshop.com/KAINE/GRP226110377348/good?brandShopNo=BDMA28AYS&brndShopId=BETYAB2&dspCtgryNo=SFMA45A07A06",
+          "referenceImage": "https://ecimg.cafe24img.com/pg1203b21370950059/vegankaine/web/product/big/20260414/bb2550b00ccc1cca6520309a77dcb8e6.png",
+          "officialProductInfoAvailable": false,
+          "sourceObservation": "공식 발견 SKU 23; 공식 상세 직접 열람 실패. 국내 SSF 30mL 본품 상세 및 현행 12/21–1/4 행사, 헤메코랩 9085 확인. 글로우픽 173727 식별 참고. 전체 성분 및 처방 미확인.",
+          "market": "KR",
+          "observedAt": "2026-12-30T19:45:46Z",
+          "status": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "sourceRun": 52819895412,
+          "sourceArtifact": 18270066400,
+          "formulaVerified": false,
+          "registration": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "photoStatus": "reference_intake_persisted_pending_independent_review",
+          "photoIntakeCommit": "df3722551bf45378799efb13e01429c0245ff2b4",
+          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd"
+        }
+      ],
       "newCandidates": 0,
-      "notes": "ALL 24개를 2페이지 마지막까지 확인했고 대상 네 제품군의 개별 카테고리 마지막 페이지도 대조. 대상 현행 단품은 모두 최신 main의 공식 확장 ID와 일치."
+      "notes": "ALL 24개를 2페이지 마지막까지 확인했고 대상 네 제품군의 개별 카테고리 마지막 페이지도 대조. 대상 현행 단품은 모두 최신 main의 공식 확장 ID와 일치.",
+      "supplementalCheckAt": "2026-12-30T19:45:46Z"
     },
     "컴포트존": {
       "brand": "컴포트존",
@@ -97564,7 +97590,65 @@
         "serum": "공식 에센스 카테고리 6개 중 5개(257·12·59·318·249) 기존, 순수 페이스 오일 11 범위 대기",
         "moisturizer": "공식 크림 카테고리 7개(258·15·14·22·60·319·250) 기존"
       },
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "lookup:huxley:233",
+          "name": "헉슬리 스킨 글로우 크림 비타 래디언스",
+          "brand": "헉슬리",
+          "brandAlias": "Huxley",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "233",
+          "sourceUrl": "https://huxley.co.kr/product/스킨-글로우-크림-비타-래디언스/233/",
+          "retailUrl": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000649182616&salestrNo=6005&siteNo=6004",
+          "referenceImage": "https://cafe24img.poxo.com/huxley1/web/product/medium/202503/87ebe02afcb928eabd1259aa9a73060e.jpg",
+          "officialProductInfoAvailable": true,
+          "sourceObservation": "국내 공식 50mL 제품 상세의 전체 표시 원문 열람 가능. 공식 일시 품절, 국내 SSG/롯데온 본품 판매 확인. 화해 2105037은 제품 식별 참고. 처방 검수는 위임.",
+          "productDisclosure": {
+            "manufacturer": "엔코스",
+            "responsibleSeller": "노드메이슨",
+            "origin": "대한민국"
+          },
+          "market": "KR",
+          "observedAt": "2026-12-30T19:45:46Z",
+          "status": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "sourceRun": 52819895412,
+          "sourceArtifact": 18270066400,
+          "formulaVerified": false,
+          "registration": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "photoStatus": "reference_intake_persisted_pending_independent_review",
+          "photoIntakeCommit": "df3722551bf45378799efb13e01429c0245ff2b4",
+          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd"
+        },
+        {
+          "id": "lookup:huxley:234",
+          "name": "헉슬리 스킨 글로우 에센스 비타 래디언스",
+          "brand": "헉슬리",
+          "brandAlias": "Huxley",
+          "category": "serum",
+          "volume": "50ml",
+          "sourceProductId": "234",
+          "sourceUrl": "https://huxley.co.kr/product/스킨-글로우-에센스-비타-래디언스/234/category/42/display/1/",
+          "referenceImage": "https://cafe24img.poxo.com/huxley1/web/product/medium/202503/6224f9abd82df368ab704d494de926e6.jpg",
+          "officialProductInfoAvailable": true,
+          "sourceObservation": "공식 국내 상세 50mL 및 전체 표시 원문 열람 가능. 화해 2105040/글로우픽 189214 식별 참고. 처방 검수는 위임.",
+          "productDisclosure": {
+            "manufacturer": "엔코스",
+            "responsibleSeller": "노드메이슨",
+            "origin": "대한민국"
+          },
+          "market": "KR",
+          "observedAt": "2026-12-30T19:45:46Z",
+          "status": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "sourceRun": 52819895412,
+          "sourceArtifact": 18270066400,
+          "formulaVerified": false,
+          "registration": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "photoStatus": "reference_intake_persisted_pending_independent_review",
+          "photoIntakeCommit": "df3722551bf45378799efb13e01429c0245ff2b4",
+          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd"
+        }
+      ],
       "unconfirmed": [
         "공식 SKINCARE 전체 MORE 2·3쪽 미확인(네 제품군 자체 카테고리는 각각 끝 확인), 올리브영 등 외부 판매처 전체 및 사이트맵 남음."
       ],
@@ -97585,7 +97669,7 @@
           "discontinued": "unconfirmed_no_notice"
         }
       ],
-      "supplementalCheckAt": "2026-12-26T08:12:00.000Z"
+      "supplementalCheckAt": "2026-12-30T19:45:46Z"
     },
     "헤라": {
       "brand": "헤라",
@@ -110628,6 +110712,60 @@
       "newSearchMain": 1,
       "newPhotoIntake": 0,
       "newFormulaIntake": 0
+    },
+    "latestBrandAudit20261231_0446": {
+      "checkedAt": "2026-12-30T19:45:46Z",
+      "main": "a7bb805167c95308dc3670a75506ef4716074cf4",
+      "search": {
+        "merged": {
+          "pr": 1426,
+          "head": "0c4d2e6f18c953aaf86d04f6e486070fdfa6e61c",
+          "ci": 4,
+          "existingRowsPreserved": 5007,
+          "new": 1,
+          "merge": "a7bb805167c95308dc3670a75506ef4716074cf4",
+          "publicationStates": {
+            "in_progress": 0,
+            "queued": 0,
+            "waiting": 0,
+            "requested": 0,
+            "pending": 0
+          }
+        },
+        "runtimeCount": 9454,
+        "localExactSearchSavedIdentityNoFormulaApproval": true
+      },
+      "discovery": {
+        "run": 52819895412,
+        "artifact": 18270066400,
+        "identities": 4389,
+        "newSincePriorRun": 0,
+        "threePendingSearchPublication": [
+          "lookup:huxley:233",
+          "lookup:huxley:234",
+          "lookup:kaine:23"
+        ],
+        "newDomesticIdentityConfirmed": 3
+      },
+      "handoff": {
+        "formula": "c8cc478417dcdfb8424b025690f73546d53e29fd",
+        "photo": "df3722551bf45378799efb13e01429c0245ff2b4",
+        "newFormulaIntake": 3,
+        "newPhotoIntake": 3
+      },
+      "production": {
+        "id": "dpl_HasgG1wBsLyqF5MNKq4PXPRF6nw8",
+        "sha": "5f43f3609089ac1ec4a06663a2b7718aa358624a",
+        "lastCreated": "2026-12-30T17:43:02.608Z",
+        "notBefore": "2026-12-30T23:43:02.608Z",
+        "ready": true,
+        "alias": "dearsince.vercel.app",
+        "previousRuntimeCount": 9451,
+        "noNewDeploy": true
+      },
+      "newSearchMain": 1,
+      "newFormulaReviewed": 0,
+      "newPhotoApproved": 0
     }
   },
   "queueExclusions": {
