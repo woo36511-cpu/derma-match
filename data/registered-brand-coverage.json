@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:58:54Z",
+  "updatedAt": "2026-12-30T08:46:04Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -110410,6 +110410,140 @@
         "newMainSearch": 0,
         "newPhotoSourceIntake": 1,
         "newFormulaSourceIntake": 1,
+        "newFormulaApproved": 0,
+        "newPhotoApproved": 0,
+        "productionNew": 0
+      }
+    },
+    "latestBrandAudit20261230_1746": {
+      "checkedAt": "2026-12-30T08:46:04Z",
+      "main": "d14a75831fd0ab9efdfe4f9cebe146b15f270265",
+      "lastSuccessfulDiscovery": {
+        "run": 52707328596,
+        "artifact": 18222757532,
+        "reused": true,
+        "identities": 4387,
+        "delta": 0,
+        "wellageEmployeeOnlyAbsent": true
+      },
+      "priorSearchPRs": [
+        {
+          "number": 1420,
+          "head": "cd23c39b55a04dcd68fd0d86973264c7a06c989e",
+          "ci": "4/4 success"
+        },
+        {
+          "number": 1422,
+          "head": "63f5372a6d6de675f638ffd3430f6dd5408f5175",
+          "ci": "4/4 success"
+        }
+      ],
+      "newSearch": [
+        {
+          "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+          "name": "퓨리토 서울 오트 인 젠틀 익스폴레이팅 페이스 클렌저",
+          "brand": "퓨리토 서울",
+          "brandAlias": "PURITO SEOUL",
+          "category": "cleanser",
+          "volume": "150ml",
+          "sourceProductId": "F746151191",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F746151191",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "aliases": [
+            "퓨리토 서울 오트 인 젠틀 익스폴리에이팅 페이스 클렌저",
+            "퓨리토서울 오트 인 젠틀 익스폴리에이팅 페이스 클렌져"
+          ],
+          "officialUrl": "https://purito.com/ko/product/오트-인-젠틀-익스폴레이팅-페이스-클렌저/",
+          "sourceProof": "Manufacturer KR exact face cleanser 150 mL Product Information and full declaration available; actual current Shinsegae Mall Auction exact PDP 150 mL package label, no CHICOR duplicate. Recipe, concentration and claims not independently verified.",
+          "referenceImage": "https://image.auction.co.kr/itemimage/5b/a5/75/5ba5751886.jpg"
+        },
+        {
+          "id": "listed:2b62882fc63c04dbcc79bd05",
+          "name": "퓨리토 서울 오트 인 카밍 젤 크림",
+          "brand": "퓨리토 서울",
+          "brandAlias": "PURITO SEOUL",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceProductId": "5100002003611",
+          "listingUrl": "https://chicor.com/goods/5100002003611",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "officialUrl": "https://purito.com/ko/product/new-오트-인-카밍-젤-크림/?sort=best",
+          "sourceProof": "Current Korean manufacturer exact 100 mL Product Information, complete disclosed list and explicit 77% oat seed water. Manufacturer states packaging renewal only, NEW LOOK SAME FORMULA; exact Korean product shown recently by ShinsegaeV. CHICOR stable domestic SKU indexed with precise name but current direct PDP inaccessible; no current price or stock asserted. Glowpick older listing is identity hint only, no copying. Formula review only.",
+          "referenceImage": "https://purito.com/ko/wp-content/uploads/sites/5/2025/04/%EC%A0%9C%ED%92%88%EB%AA%85_new.png"
+        }
+      ],
+      "newSearchPR": {
+        "number": 1423,
+        "head": "bdb1f71e2569e9c3fd7e9499450af9af10e7d981",
+        "existingRowsPreserved": 5003,
+        "localRuntime": "Both exact search/saved routine restore/no formula/no recommendation/aliases passed",
+        "status": "search_pr_pending_ci"
+      },
+      "photoIntake": "c82e9952fed49175d6d447c0410dbdc02136b26c",
+      "formulaIntake": "01ccce43a12ac0a0fb86aa67d1730f788c390bed",
+      "production": {
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "status": "READY",
+        "alias": "dearsince.vercel.app",
+        "requestedAt": "2026-12-30T03:46:55.070Z",
+        "nextRequestNotBefore": "2026-12-30T09:46:55.070Z",
+        "publicationGuard": {
+          "in_progress": {
+            "total": 5,
+            "listed": 5,
+            "publication": [
+              52706892532
+            ]
+          },
+          "queued": {
+            "total": 5,
+            "listed": 5,
+            "publication": []
+          },
+          "waiting": {
+            "total": 0,
+            "listed": 0,
+            "publication": []
+          },
+          "requested": {
+            "total": 0,
+            "listed": 0,
+            "publication": []
+          },
+          "pending": {
+            "total": 0,
+            "listed": 0,
+            "publication": []
+          }
+        },
+        "deploymentsRequested": 0
+      },
+      "remainingProducts": [
+        {
+          "sku": "5100002008719",
+          "name": "퓨리토 마이티 밤부 판테놀 클렌저 150ml",
+          "status": "Current maker exact and retail grid; exact current individual sale source unresolved. CHICOR older index only; maker Naver direct link 2167487065 not accessible; exports not accepted as domestic version."
+        },
+        {
+          "sku": "5100002008720",
+          "name": "퓨리토 마이티 밤부 판테놀 세럼 30ml",
+          "status": "Official KR and recent ShinsegaeV current retail grid exact; CHICOR indexed only, actual direct body unavailable; maker Naver link 11328791220 not accessible; overseas export sources excluded."
+        },
+        {
+          "sku": "5100002008717",
+          "name": "퓨리토 원더 릴리프 센텔라 크림 언센티드 50ml",
+          "status": "Official KR 50/15ml, CHICOR indexed 50ml detail body unavailable; recent ShinsegaeV grid, Glowpick 171369 identity only; Gmarket exact 4945518804 new candidate with full tracking link result but direct clean PDP unavailable. Danawa temporary out of stock allowed but individual purchase source not established. Seek stable direct domestic listing; distinguish 15ml and scented variant."
+        }
+      ],
+      "next": "Serially reconcile #1420, #1422, #1423 onto fresh main after publication completes and each exact latest head passes full CI, guard. Continue remaining three held candidate source checks, not duplicate prior queries.",
+      "counts": {
+        "newSearchPR": 2,
+        "newMainSearch": 0,
+        "newPhotoSourceIntake": 2,
+        "newFormulaSourceIntake": 2,
         "newFormulaApproved": 0,
         "newPhotoApproved": 0,
         "productionNew": 0
