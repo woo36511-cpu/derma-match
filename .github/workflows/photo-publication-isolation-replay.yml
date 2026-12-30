@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/daily-catalog-publication.yml'
       - '.github/workflows/photo-publication-isolation-replay.yml'
-      - 'scripts/select-publication-lane*'
+      - 'scripts/select-publication*'
       - 'scripts/*publication*.sh'
       - 'scripts/product-photo-audit/**'
       - '.github/workflows/product-photo-collection.yml'
@@ -15,7 +15,8 @@ permissions:
 jobs:
   replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Full serial app regression exceeded 30 minutes on the actual photo candidate.
+    timeout-minutes: 115
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,7 +29,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: npm ci
-      - run: node --test scripts/select-publication-lane.test.cjs
+      - run: node --test scripts/select-publication*.test.cjs
       - run: bash scripts/pin-publication-photo-evidence.sh
       - name: Restage actual approved photos and run full regression on unchanged catalog
         env:

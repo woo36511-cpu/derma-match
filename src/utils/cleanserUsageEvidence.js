@@ -37,6 +37,29 @@ function readStageEvidence(fact,role,formula,current) {
   return out;
 }
 
+// Separate conditional use cases from unconditional stage labels and performance.
+// Only the exact reviewed manufacturer sentences are accepted; no inference from format.
+const conditionalKeys=['standaloneSunscreenOnly','secondCleanseAfterMakeup'];
+function conditionalLabel(value) {
+  const s=String(value??'').normalize('NFKC').trim().replace(/[.!。]+$/u,'').replace(/\s+/gu,' ');
+  if(s==='선크림만 바른 날이라면 1회 세안으로 쓰도록 만든 제품입니다')return conditionalKeys[0];
+  if(s==='메이크업을 한 날은 클렌징 밤·오일로 먼저 지우고 이 제품으로 마무리하세요')return conditionalKeys[1];
+  return null;
+}
+function readConditionalStage(fact,role,formula,current,stage) {
+  const out=Object.fromEntries(conditionalKeys.map(k=>[k,null]));
+  if(Object.values(stage).some(v=>v===true))return out;
+  const validRole=role?.value==='cleansing'&&role.verification==='reviewed'&&role.sourceType==='official_domestic_product_page'&&role.sourceUrl===formula.sourceUrl&&current(role.checkedAt);
+  const r=validRole?conditionalLabel(role.quote):null;
+  const q=conditionalLabel(fact.quote),v=conditionalLabel(fact.value);
+  // Unparsed stage/condition instructions, including negations, must remain unknown.
+  const mentions=/(?:[12]\s*(?:차|회)\s*세안|단독\s*세안|이중\s*세안|선크림만|메이크업을\s*한\s*날|first[- ]cleans|second[- ]cleans|standalone|double\s*cleans)/iu;
+  if((mentions.test(fact.quote)&&!q)||(mentions.test(fact.value)&&!v)||(validRole&&mentions.test(role.quote)&&!r))return out;
+  if((q||v)&&q!==v)return out;
+  for(const key of [r,q].filter(Boolean))out[key]=true;
+  return out;
+}
+
 // Only use directions attached to the exact current domestic formula. Missing signals are unknown, never false.
 function readUsageProfile({lookupId,formula,evidence,hash,now=Date.now()}) {
   if(formula?.category!=="cleanser"||!hash||evidence?.lookupId!==lookupId||evidence?.formulaHash!==hash)return null;
@@ -58,9 +81,10 @@ function readUsageProfile({lookupId,formula,evidence,hash,now=Date.now()}) {
   const noMakeup=/메이크업\s*(?:제거|클렌징)(?:용)?(?:이|가|에는)?\s*(?:아니|아닌|아닙|불가|금지|사용하지\s*(?:않|말|마(?:세|시|십|라|요)))|화장\s*제거(?:용)?(?:이|가|에는)?\s*(?:아니|아닌|아닙|불가|금지)/u;
   const noMorning=/아침\s*세안(?:용)?(?:이|가|에는)?\s*(?:아니|아닌|아닙|불가|금지|사용하지\s*(?:않|말|마(?:세|시|십|라|요)))/u;
   const yes=(re,negative)=>negative?.test(s)?null:re.test(s)?true:null;
+  const stage=readStageEvidence(fact,evidence.facts?.role,formula,current);
   return {lookupId,formulaHash:hash,sourceUrl:fact.sourceUrl,checkedAt:fact.checkedAt,basis:"reviewed_official_directions",
     application:{dryFace:yes(/마른 얼굴|건조한 얼굴/u,noDry),wetFace:yes(/얼굴(?:과 몸)?을 (?:물로 )?적시|(?:물로 )?얼굴과 몸을 적시|젖은 얼굴/u,noWet),rinse:yes(/헹[굼구궈]|씻어\s*[냄내]|\brinse\b/iu,noRinse),foam:yes(/거품(?:을| 내| 세안)/u,noFoam),emulsify:yes(/유화/u,noEmulsify),cottonPad:yes(/화장솜/u,noPad),maskMode:yes(/팩 사용|마스크 사용/u,noMask)},
-    stage:readStageEvidence(fact,evidence.facts?.role,formula,current),
+    stage,conditionalStage:readConditionalStage(fact,evidence.facts?.role,formula,current,stage),
     claimedPurpose:{makeup:yes(/메이크업 제거|메이크업 클렌징|화장 제거/u,noMakeup),morningWash:yes(/아침 세안|아침은/u,noMorning)},
     performance:{cleansingPower:null,moistureRetention:null,irritationRisk:null,sebumRemoval:null,sunscreenRemoval:null,waterproofRemoval:null,makeupRemoval:null,residue:null,friction:null,pH:null}};
 }

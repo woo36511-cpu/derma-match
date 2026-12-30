@@ -44,3 +44,17 @@ test("daily formula scope is eligible in ordinary adult bands, but an unknown pr
  expect(await selectBand({...options,records:[{...record,dailyReview:undefined}]},"oily")).toEqual([]);
  expect(await selectBand({...options,confirmation:{...confirmation,sensitive:true}},"oily")).toEqual([]);
 });
+
+test("optional skin target without verified texture does not delay safe daily eligibility",async()=>{
+ const e={lookupId:id,formulaHash:fingerprint(f),facts:{skinTarget:{value:"oily",quote:"지성 피부 권장",sourceUrl,sourceType:"official_domestic_product_page",checkedAt:"2026-12-20",verification:"reviewed"}}};
+ const proposed=daily.buildRecord({id,listing:p,formula:f,hash:fingerprint(f),evidence:e,now});
+ expect(proposed.scope).toBe(record.scope);
+ for(const band of ["dry","balanced","oily"]){
+  const rows=await selectBand({...options,records:[proposed],evidenceData:{[id]:e}},band);
+  expect(rows).toHaveLength(1);
+  expect(rows[0].publicEvidence.confidence.measuredPersonalFit).toBe(false);
+ }
+ const restricted={...e,facts:{skinTarget:{...e.facts.skinTarget,quote:"지성 피부 전용"}}};
+ expect(await selectBand({...options,records:[proposed],evidenceData:{[id]:restricted}},"dry")).toEqual([]);
+ expect(await selectBand({...options,records:[proposed],evidenceData:{[id]:{...e,confirmedAdverseReaction:true}}},"oily")).toEqual([]);
+});

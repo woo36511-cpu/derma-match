@@ -95,3 +95,23 @@ test('complete reviewed apply-then-second-cleanse instruction establishes first-
   assert.deepEqual(read(direction).stage,unknown,direction);
  }
 });
+
+test('conditional reviewed instructions remain distinct from unconditional stages and performance',()=>{
+ const one='선크림만 바른 날이라면 1회 세안으로 쓰도록 만든 제품입니다.';
+ const two='메이크업을 한 날은 클렌징 밤·오일로 먼저 지우고 이 제품으로 마무리하세요.';
+ const role={...sample.evidence.facts.useDirections,value:'cleansing',quote:one};
+ const unknown={standaloneSunscreenOnly:null,secondCleanseAfterMakeup:null};
+ const read=(r=role,quote='물로 헹굼',value=quote,extra={})=>readUsageProfile({...sample,evidence:{...sample.evidence,facts:{role:r,useDirections:{...sample.evidence.facts.useDirections,quote,value,...extra}}}});
+ const only=read();
+ assert.deepEqual(only.conditionalStage,{...unknown,standaloneSunscreenOnly:true});
+ assert.deepEqual(only.stage,{firstCleanse:null,secondCleanse:null,standalone:null});
+ assert.deepEqual(read(role,two).conditionalStage,{standaloneSunscreenOnly:true,secondCleanseAfterMakeup:true});
+ assert.deepEqual(read(role,two,'물로 헹굼').conditionalStage,unknown);
+ assert.deepEqual(read(role,'선크림만 바른 날이라도 1회 세안은 불가').conditionalStage,unknown);
+ assert.deepEqual(read({...role,checkedAt:'2026-01-01'}).conditionalStage,unknown);
+ assert.deepEqual(read({...role,sourceUrl:'https://other.example'}).conditionalStage,unknown);
+ assert.deepEqual(read({...role,verification:'candidate'}).conditionalStage,unknown);
+ assert.deepEqual(read({...role,quote:'밀크 폼'}).conditionalStage,unknown);
+ assert.equal(read(role,two,two,{verification:'candidate'}),null);
+ assert.ok(Object.values(only.performance).every(x=>x===null));
+});

@@ -55,3 +55,19 @@ test('independent approval ledgers isolate only overlapping identities while ser
  assert.deepEqual(changedIdentityRows({'lookup:x':{ingredients:['a']}},{'lookup:x':{ingredients:['b']}}).map(x=>[x.side,x.row.lookupId]),[['before','lookup:x'],['after','lookup:x']]);
  assert.throws(()=>changedRegistryRows([{lookupId:'dup'},{lookupId:'dup'}],[]));
 });
+
+
+test('same registry lock stages unrelated review candidates without releasing shared writes',()=>{
+ const basic='src/data/basicCareRecommendationApprovals.json',strict='src/data/catalogRecommendationApprovals.json';
+ const make=(lookupId,name,ingredients,formulaHash)=>({lookupId,name,ingredients,formulaHash});
+ const a=make('listed:a','Pending A',['water','glycerin'],'ha'),b=make('listed:b','Unrelated B',['water','urea'],'hb'),c=make('listed:c','Candidate C',['water','panthenol'],'hc');
+ const formulas=Object.fromEntries([a,b,c].map(x=>[x.lookupId,x]));
+ const prs=[{number:1246,files:[{path:basic}]},{number:123,files:[{path:strict}]},{number:9,files:[{path:'research.json'}]}];
+ const args={target:'basic',added:[a,b,c],formulas,readOpposite:(pr,kind)=>{
+  assert.equal(kind,pr.number===1246?'basic':'strict');
+  return pr.number===1246?[{row:a,formula:a}]:[{row:{lookupId:'lookup:alias:c',name:'Other C',formulaHash:'hc'}}];
+ }};
+ assert.deepEqual(isolateApprovalCandidates(prs,args),{blockers:[1246],eligible:[],excluded:[]});
+ assert.deepEqual(isolateApprovalCandidates(prs,{...args,stageWhenBlocked:true}),{blockers:[1246],eligible:[],excluded:[{lookupId:'listed:a',prs:[1246]},{lookupId:'listed:c',prs:[123]}],staged:[b]});
+ assert.throws(()=>isolateApprovalCandidates(prs,{...args,stageWhenBlocked:true,readOpposite:()=>null}));
+});

@@ -29,6 +29,23 @@ const clean=x=>String(x??'').normalize('NFKC').trim().replace(/^\*+\s*/u,'').rep
 const specialIngredient=/^(?:레티놀|레티날|레틴알|retinol|retinal|retinoid|하이드록시피나콜론레티노에이트|살리실릭애씨드|살리실산|salicylic acid|카프릴로일살리실릭애씨드|카프릴로일살리실산|베타인살리실레이트|글라이콜릭애씨드|glycolic acid|락틱애씨드|lactic acid|만델릭애씨드|mandelic acid|글루코노락톤|gluconolactone|벤조일퍼옥사이드|benzoyl peroxide|파파인|브로멜라인|4-터피네올|석시닉애씨드|하이드롤라이즈드해면|스피큘|spicule|t-부틸알코올|tert-butyl alcohol)$/iu;
 const additionalWarning=/^(?:fragrance\s*\(parfum\)|parfum\s*\(fragrance\)|벤질살리실레이트|benzyl salicylate|트라넥사믹애씨드|알파-알부틴|아스코빅애씨드|3-o-에틸아스코빅애씨드|멘톨|캄파|(?:티트리|라벤더|페퍼민트|베르가모트|로즈마리|레몬껍질|오렌지껍질|장미꽃|다마스크장미꽃|필리핀오렌지껍질).*(?:오일|oil))$/iu;
 const dailyCautions=ingredients=>[...new Set(ingredients.map(clean).filter(x=>caution.isOrdinaryCautionIngredient(x)||additionalWarning.test(x)))];
+// A skin-target marketing description is optional for the daily route. A
+// real restriction or unresolved conflict remains a veto; do not broaden
+// already reviewed target bands, or treat missing texture as measured fit.
+const targetValues=new Set(['dry','normal','combination','oily','normal_dry','normal_combination','combination_oily']);
+const targetRestriction=/전용|(?:만|에만)\s*(?:사용|권장|적합)|사용\s*(?:금지|하지|제한)|부적합|피할|피하|\b(?:only|avoid|contraindicated|not suitable|not for|do not use)\b/iu;
+function dailyTarget({id,formula,hash,evidence,now=Date.now()}){
+ const fact=evidence?.facts?.skinTarget;
+ const reviewed=reviewEvidence.targetReview({id,formula,hash,evidence,now});
+ if(reviewed?.bands.length)return {target:reviewed,hold:false};
+ if(!Object.hasOwn(evidence?.facts??{},'skinTarget'))return {target:null,hold:false};
+ if(!fact||!targetValues.has(fact.value)||!nonempty(fact.quote)||fact.unresolvedConflict===true||
+  fact.sourceType!=='official_domestic_product_page'||fact.sourceUrl!==formula?.sourceUrl||
+  targetRestriction.test(fact.quote))return {target:null,hold:true};
+ // Known descriptive value but missing current validation or a required
+ // texture for a stricter target profile: leave the optional fact unconfirmed.
+ return {target:null,hold:false};
+}
 function assess({id,listing:p,formula:f,hash,evidence:e,resolved,alternate,functionalReviewRecord,now=Date.now()}={}){
  const hold=reason=>({review:null,reason});
  if(!p||!f||!nonempty(id)||!nonempty(hash)||!nonempty(p.brand)||!nonempty(f.name)||p.id!==id||p.name!==f.name||p.category!==f.category||p.officialUrl!==f.sourceUrl||!isHttps(f.sourceUrl)||!volumeCompatible(p.volume,f.volume)||(p.sourceMarket&&p.sourceMarket!=='KR'))return hold('daily_identity_or_source_review');
@@ -60,9 +77,7 @@ function assess({id,listing:p,formula:f,hash,evidence:e,resolved,alternate,funct
   const use=[text(doc.useDirections?.value),text(doc.useDirections?.quote)].join(' ');
   if(cleanser?noRinse.test(use):rinse.test(use)&&!noRinse.test(use))return hold('daily_directions_conflict');
  }
- const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
- // Retain existing skin-target restrictions rather than invent suitability.
- if(Object.hasOwn(raw,'skinTarget')&&!target)return hold('target_fact_review');
+ if(dailyTarget({id,formula:f,hash,evidence:e,now}).hold)return hold('target_fact_review');
  return {reason:null,review:{version:VERSION,lookupId:id,formulaHash:hash,sourceUrl:f.sourceUrl,
   faceBasis:k.facialUse?.value==='face'?'reviewed_face':'verified_daily_category_inference',
   roleBasis:k.role?'reviewed_role':'verified_daily_category_inference',
@@ -79,9 +94,8 @@ function buildRecord(args){
  const resolved=args.resolved??facts.resolveBasicCareFacts({id,formula:f,hash,evidence:e,alternate,now});
  const {review}=assess({...args,resolved});
  if(!review)return null;
- const target=reviewEvidence.targetReview({id,formula:f,hash,evidence:e,now});
+ const {target}=dailyTarget({id,formula:f,hash,evidence:e,now});
  const expanded=target&&target.bands.some(b=>b!=='dry');
- if(target&&!target.bands.length)return null;
  return {lookupId:id,formulaHash:hash,status:'reviewed_basic',name:f.name,volume:nonempty(f.volume)?f.volume:nonempty(p.volume)?p.volume:null,sourceUrl:f.sourceUrl,
   checkedAt:f.checkedAt,sourceClass:resolved.alternateUsed?'reviewed_domestic_alternate_sources':'official_domestic_product_page',
   manufacturerPurpose:resolved.facts.role?.quote??'검수된 제품군에 따른 데일리 기본관리 분류 (효능 실측 아님)',
@@ -90,4 +104,4 @@ function buildRecord(args){
   scope:expanded?reviewEvidence.targetScopeBySlot[f.category==='moisturizer'?'cream':f.category]:target||args.legacyDryScope===true?scopes[f.category]:reviewEvidence.dailyScopeBySlot[f.category==='moisturizer'?'cream':f.category],
   ...(expanded?{skinTargetReview:target}:{}),limitations:review.limitations,dailyReview:review};
 }
-module.exports={VERSION,assess,buildRecord,volumeCompatible};
+module.exports={VERSION,assess,buildRecord,volumeCompatible,dailyTarget};

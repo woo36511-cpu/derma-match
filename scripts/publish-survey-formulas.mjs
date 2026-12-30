@@ -70,6 +70,28 @@ function hasReviewedRetailerDisclosure(product, saved, review, lastHold) {
     (!lastHold || checked > Date.parse(lastHold.attemptedAt));
 }
 
+// A retained, previously verified direct disclosure is already one reviewed
+// source. An absent automatic declaration is not evidence of a changed formula.
+// Only retain an active exact record, never extend its verification date or
+// restore from history; alternate evidence requires the existing reviewed map.
+function hasPreviouslyVerifiedDirectDisclosure(product, saved, review, lastHold) {
+  if (retailerDisclosures[product.id] ||
+      !["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(review.failureReason) ||
+      review.declarationState !== "absent" || review.formulaChanged !== false ||
+      review.observedIngredientHash != null || review.hash != null || review.ingredients != null ||
+      hardReasons.has(review.lastAttemptFailureReason) ||
+      saved.evidenceUrl !== product.officialUrl || saved.sourceUrl !== product.officialUrl ||
+      typeof saved.hydrationSignal !== "boolean" ||
+      saved.ingredients.length < 5 || saved.ingredients.length > 135 ||
+      !saved.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100)) return false;
+  const source = URL.canParse(saved.evidenceUrl) ? new URL(saved.evidenceUrl) : null;
+  if (!source || source.protocol !== "https:" || source.username || source.password || source.port || source.hash) return false;
+  const checked = Date.parse(saved.checkedAt), attempted = Date.parse(review.attemptedAt);
+  return Number.isFinite(checked) && Number.isFinite(attempted) &&
+    attempted >= checked && attempted - checked <= 90 * 24 * 60 * 60 * 1000 &&
+    (!lastHold || checked > Date.parse(lastHold.attemptedAt));
+}
+
 for (const product of products.values()) {
   const review = report.products?.[product.id];
   if (excluded.has(product.id) || (product.sourceMarket && product.sourceMarket !== "KR")) continue;
@@ -114,8 +136,12 @@ for (const product of products.values()) {
       wasAprilskinIdentityUnreadable(product, saved, review);
     const retainedRetailerDisclosure = unresolved && currentSaved &&
       hasReviewedRetailerDisclosure(product, saved, review, historicHold);
-    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin || retainedRetailerDisclosure))
+    const retainedPreviouslyVerified = unresolved && currentSaved &&
+      hasPreviouslyVerifiedDirectDisclosure(product, saved, review, historicHold);
+    if (currentSaved && (!unresolved || matchingDeclaration || safeAprilskin || retainedRetailerDisclosure || retainedPreviouslyVerified))
       formulas[product.id] = saved;
+    if (retainedPreviouslyVerified)
+      console.log(`Retained ${product.id} using its previously verified direct disclosure from ${saved.checkedAt}`);
     if (retainedRetailerDisclosure)
       console.log(`Retained ${product.id} using the reviewed retailer disclosure from ${retailerDisclosures[product.id].checkedAt}`);
     continue;
