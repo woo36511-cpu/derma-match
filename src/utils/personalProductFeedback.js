@@ -18,7 +18,7 @@ export function collectPersonalProductFeedback(records) {
       for (const usage of record.actualProductUsage) {
         const details = usage?.actualUsage;
         if (hasProductId(usage?.productId) && actualUseStatuses.includes(details?.status) &&
-            (details.irritationObserved === true || details.stopReason === "irritation")) avoided.add(usage.productId);
+            (details.irritationObserved === true || details.stopReason === "irritation" || details.routineReaction === "irritation")) avoided.add(usage.productId);
       }
       continue;
     }
