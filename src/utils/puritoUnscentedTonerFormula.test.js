@@ -9,7 +9,8 @@ import { getRankedProductCandidates } from "./routineRecommendation";
 
 const id = "listed:086400a1745c1b1811423eeb";
 const name = "퓨리토 서울 원더 릴리프 센텔라 토너 언센티드";
-const reviewedAt = Date.parse("2026-12-30T09:49:15Z");
+const originalReviewedAt = Date.parse("2026-12-30T09:49:15Z");
+const reviewedAt = Date.parse("2026-12-30T15:49:41Z");
 
 test("retains the exact domestic 200ml Purito search and routine identity independently of approval", () => {
   const product = getRoutineLookupProduct(id);
@@ -24,9 +25,12 @@ test("retains the exact domestic 200ml Purito search and routine identity indepe
 
 test("exposes the exact Korean legal disclosure with quantity annotation and rejects different size or market", () => {
   const product = getRoutineLookupProduct(id);
+  // The current record was actually rechecked after the original review.
+  // Do not allow future evidence to leak into an earlier simulated date.
+  expect(readOfficialFormula(null, product, originalReviewedAt)).toBeNull();
   const formula = readOfficialFormula(null, product, reviewedAt);
   expect(formula).toEqual(formulas[id]);
-  expect(formula).toMatchObject({name, category: "toner", volume: "200ml", sourceUrl: "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/", checkedAt: "2026-12-30T09:49:15Z"});
+  expect(formula).toMatchObject({name, category: "toner", volume: "200ml", sourceUrl: "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/", checkedAt: "2026-12-30T15:49:41Z"});
   expect(formula.ingredients).toHaveLength(19);
   expect(formula.ingredients[5]).toBe("병풀추출물(6,000 ppm)");
   expect(createHash("sha256").update(JSON.stringify([
