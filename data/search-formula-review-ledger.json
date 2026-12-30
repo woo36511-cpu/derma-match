@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:58:40Z",
+  "updatedAt": "2026-12-30T22:01:26Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -70057,7 +70057,7 @@
       "ingredientCount": 41,
       "domesticVersion": "공식 국내 SKU1000000000 300ml 단품, 제품필수정보와 대한민국 제조·(주)닷츠코퍼레이션 책임판매업자 확인. 법정 모든 성분은 상세페이지 참조, 같은 페이지 Ingredient 41개 표기 순서 직접 확인. 공개 함량 수치는 없음, 정정·동일 처방 추정 없음. 글로우픽 공개 색인 300ml 제품 식별만 보조.",
       "status": "verified_domestic_formula_pr_pending",
-      "publication": "pr_open_not_merged",
+      "publication": "existing_pr_recovered_current_head_ci_pending",
       "sourcePr": 1335,
       "formulaPr": 1336,
       "head": "1119193af80843745b547b8f735653b849e84265",
@@ -70080,7 +70080,8 @@
         "activeAmountsPublished": false
       },
       "catalogCommit": "1139df60016dbd72600e6048ea69dadeb010d856",
-      "localTest": "focused search/formula exact source and volume regression 1/1 passed, all unrelated records preserved in diff; supporting local code snapshot not full CI"
+      "localTest": "focused search/formula exact source and volume regression 1/1 passed, all unrelated records preserved in diff; supporting local code snapshot not full CI",
+      "publicationHead": "1dfe6a9682d51b82f24329d9f3f9a1b813fddf0d"
     },
     {
       "id": "listed:1553f4eb0c934e0d872fbc44",
@@ -72581,6 +72582,331 @@
         "checkedAt": "2026-12-29T22:50:00Z",
         "approvalEffect": "none; only eligible formula evidence after merge; no numerical pH or inferred result; 100ppm already inline; study claims descriptive."
       }
+    },
+    {
+      "id": "listed:6a730ba537ba459ea5bfd559",
+      "name": "티스 딥 오프 클렌징 오일 N",
+      "category": "cleanser",
+      "volume": "280ml",
+      "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+      "checkedAt": "2026-12-30T21:56:07Z",
+      "ingredients": [
+        "미네랄오일",
+        "에틸헥실팔미테이트",
+        "트라이에틸헥사노인",
+        "솔베스-30테트라아이소스테아레이트",
+        "아이소도데케인",
+        "피이지-20글리세릴트라이아이소스테아레이트",
+        "비에이치티",
+        "테트라하이드록시프로필에틸렌다이아민",
+        "정제수",
+        "토코페롤"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+      "brand": "티스",
+      "sourceProductId": "1128228843",
+      "market": "KR",
+      "listingUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+      "manufacturer": "대만시세이도",
+      "responsibleDistributor": "한국시세이도",
+      "manufacturingCountry": "대만",
+      "ingredientCount": 10,
+      "originalText": "미네랄오일, 에틸헥실팔미테이트 , 트라이에틸헥사노인 , 솔베스-30테트라아이소스테아레이트, 아이소도데케인, 피이지-20글리세릴트라이아이소스테아레이트 , 비에이치티 , 테트라하이드록시프로필에틸렌다이아민, 정제수 , 토코페롤",
+      "ingredientHash": "4ee0cfc602e9a8a7e83f5faf375090c4f97475601792860c9e4fcf263e724736",
+      "formulaHash": "ed4acc7f424abd9fc1bbd563e6a158fa554583254d828fcb366db6396da4efa3",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "open_pr_ci_pending_not_main",
+      "publicationPr": 1432,
+      "publicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "identityReference": "GS SHOP 국내 수입 280ml 단품, 한국시세이도 책임판매 고시의 전체 10개 순서. 320ml 기획 및 별도 파란색 제품에 처방 적용하지 않음.",
+      "referenceOnly": "Gmarket 280ml 동일 수입자 고시 교차 확인(일부 표기 공백 차이); 화해 280ml 상품 식별 참고; 올리브영 320ml 별도 상품.",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": "preserved inline in original ordered ingredients; no duplicated quantitative input",
+        "studyClaimLimit": "GS 판매페이지의 20명 기기 시험 및 33명 여성 일차자극시험 문구는 판매자 표시일 뿐, 원시험 보고서·측정값·현행 처방 로트 연결 미확인. 수치 효능이나 안전성 단정에 사용하지 않음."
+      },
+      "recommendationHandoff": {
+        "id": "listed:6a730ba537ba459ea5bfd559",
+        "formulaHash": "ed4acc7f424abd9fc1bbd563e6a158fa554583254d828fcb366db6396da4efa3",
+        "ingredientHash": "4ee0cfc602e9a8a7e83f5faf375090c4f97475601792860c9e4fcf263e724736",
+        "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
+    },
+    {
+      "id": "listed:3ece0d2bd67c03c9c2e2818a",
+      "name": "엑시스와이 데일리 퓨리파잉 트리트먼트 토너",
+      "category": "toner",
+      "volume": "200ml",
+      "sourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+      "checkedAt": "2026-12-30T21:56:07Z",
+      "ingredients": [
+        "정제수",
+        "부틸렌글라이콜",
+        "알로에베라잎수",
+        "글리세린",
+        "베타인",
+        "프로판다이올",
+        "솔비톨",
+        "1,2-헥산다이올",
+        "다이메틸설폰",
+        "클로페네신",
+        "잔탄검",
+        "에틸헥실글리세린",
+        "알지닌",
+        "소듐하이알루로네이트",
+        "병풀추출물",
+        "카보머",
+        "알란토인",
+        "아데노신",
+        "알로에베라잎즙",
+        "다이프로필렌글라이콜",
+        "꽃송이버섯추출물",
+        "감초뿌리추출물",
+        "알로에베라잎추출물",
+        "아티초크잎추출물(100ppm)",
+        "조밥나물추출물",
+        "다시마추출물",
+        "참마뿌리추출물",
+        "당느릅나무뿌리추출물",
+        "제비꽃꽃추출물",
+        "장엽대황뿌리추출물",
+        "접시꽃추출물",
+        "아마씨추출물",
+        "오크라열매추출물",
+        "우엉뿌리추출물",
+        "부용꽃추출물",
+        "몰로키아잎추출물",
+        "폴리글루타믹애씨드",
+        "베타-글루칸"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+      "brand": "엑시스와이",
+      "sourceProductId": "45",
+      "market": "KR",
+      "listingUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+      "manufacturer": "이스터너생명과학㈜",
+      "responsibleDistributor": "아시아마스터트레이드(주)",
+      "manufacturingCountry": "대한민국",
+      "ingredientCount": 38,
+      "originalText": "정제수, 부틸렌글라이콜, 알로에베라잎수, 글리세린, 베타인, 프로판다이올, 솔비톨, 1,2-헥산다이올, 다이메틸설폰, 클로페네신, 잔탄검, 에틸헥실글리세린, 알지닌, 소듐하이알루로네이트, 병풀추출물, 카보머, 알란토인, 아데노신, 알로에베라잎즙, 다이프로필렌글라이콜, 꽃송이버섯추출물, 감초뿌리추출물, 알로에베라잎추출물, 아티초크잎추출물(100ppm), 조밥나물추출물, 다시마추출물, 참마뿌리추출물, 당느릅나무뿌리추출물, 제비꽃꽃추출물, 장엽대황뿌리추출물, 접시꽃추출물, 아마씨추출물, 오크라열매추출물, 우엉뿌리추출물, 부용꽃추출물, 몰로키아잎추출물, 폴리글루타믹애씨드, 베타-글루칸",
+      "ingredientHash": "f9b04cfa8569fb17cf9db3b6f505a72d7e8dbbce4811dc4dcbdf76d00362db24",
+      "formulaHash": "74f586e301f09d1a56473fe5dbe1f1b2b405fc9e24502284dc3ca56ead3c6a42",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "open_pr_ci_pending_not_main",
+      "publicationPr": 1432,
+      "publicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "identityReference": "국내 공식몰 SKU 45 200ml 단품, 상품 정보고시 38개 전체 표시 순서. 동일 SKU 별도 공식 카테고리 페이지와 일치.",
+      "referenceOnly": "화해 공개 제품 1821040 및 글로우픽 공개 제품 118714는 식별 참고만, 공식 국내 전성분 자체를 근거로 사용.",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": "preserved inline in original ordered ingredients; no duplicated quantitative input"
+      },
+      "recommendationHandoff": {
+        "id": "listed:3ece0d2bd67c03c9c2e2818a",
+        "formulaHash": "74f586e301f09d1a56473fe5dbe1f1b2b405fc9e24502284dc3ca56ead3c6a42",
+        "ingredientHash": "f9b04cfa8569fb17cf9db3b6f505a72d7e8dbbce4811dc4dcbdf76d00362db24",
+        "sourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
+    },
+    {
+      "id": "listed:f628d1866fdc62d7ce9d758f",
+      "name": "SNP 히알루로닉 포어 리파인 코렉팅 세럼",
+      "category": "serum",
+      "volume": "50ml",
+      "sourceUrl": "https://www.snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/561/display/1/",
+      "checkedAt": "2026-12-30T21:56:07Z",
+      "ingredients": [
+        "정제수",
+        "부틸렌글라이콜",
+        "글리세린",
+        "다이프로필렌글라이콜",
+        "프로판다이올",
+        "나이아신아마이드",
+        "베타인",
+        "아이소펜틸다이올",
+        "무궁화나무껍질추출물",
+        "호호바씨오일",
+        "매듭풀추출물",
+        "달맞이꽃꽃추출물",
+        "대왕소나무잎추출물",
+        "칡뿌리추출물",
+        "당느릅나무뿌리추출물",
+        "레드신코나나무껍질추출물",
+        "감나무잎추출물",
+        "포도추출물",
+        "커피콩추출물",
+        "잇꽃꽃추출물",
+        "호장근뿌리추출물",
+        "녹차추출물",
+        "밤껍질추출물",
+        "초피나무열매추출물",
+        "마누카잎추출물",
+        "아이리쉬모스추출물",
+        "소듐하이알루로네이트",
+        "하이드롤라이즈드소듐하이알루로네이트",
+        "소듐디엔에이",
+        "하이드록시프로필트라이모늄하이알루로네이트",
+        "하이드롤라이즈드하이알루로닉애씨드",
+        "소듐아세틸레이티드하이알루로네이트",
+        "하이알루로닉애씨드",
+        "소듐하이알루로네이트크로스폴리머",
+        "포타슘하이알루로네이트",
+        "1,2-헥산다이올",
+        "하이드록시아세토페논",
+        "카보머",
+        "알지닌",
+        "잔탄검",
+        "폴리글리세릴-10라우레이트",
+        "에틸헥실글리세린",
+        "아데노신",
+        "소듐파이테이트",
+        "카프릴릴글라이콜",
+        "펜틸렌글라이콜",
+        "글루코오스"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://www.snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/561/display/1/",
+      "brand": "SNP",
+      "sourceProductId": "3792",
+      "market": "KR",
+      "listingUrl": "https://snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/565/display/1/",
+      "manufacturer": "(주)씨엔에프",
+      "responsibleDistributor": "(주)에스디생명공학",
+      "manufacturingCountry": "대한민국",
+      "ingredientCount": 47,
+      "originalText": "정제수, 부틸렌글라이콜, 글리세린, 다이프로필렌글라이콜, 프로판다이올, 나이아신아마이드, 베타인, 아이소펜틸다이올, 무궁화나무껍질추출물, 호호바씨오일, 매듭풀추출물, 달맞이꽃꽃추출물, 대왕소나무잎추출물, 칡뿌리추출물, 당느릅나무뿌리추출물, 레드신코나나무껍질추출물, 감나무잎추출물, 포도추출물, 커피콩추출물, 잇꽃꽃추출물, 호장근뿌리추출물, 녹차추출물, 밤껍질추출물, 초피나무열매추출물, 마누카잎추출물, 아이리쉬모스추출물, 소듐하이알루로네이트, 하이드롤라이즈드소듐하이알루로네이트, 소듐디엔에이, 하이드록시프로필트라이모늄하이알루로네이트, 하이드롤라이즈드하이알루로닉애씨드, 소듐아세틸레이티드하이알루로네이트, 하이알루로닉애씨드, 소듐하이알루로네이트크로스폴리머, 포타슘하이알루로네이트, 1,2-헥산다이올, 하이드록시아세토페논, 카보머, 알지닌, 잔탄검, 폴리글리세릴-10라우레이트, 에틸헥실글리세린, 아데노신, 소듐파이테이트, 카프릴릴글라이콜, 펜틸렌글라이콜, 글루코오스",
+      "ingredientHash": "45231b6573538e4af7c119f1bd21f5c3f7f517f2244c85a929bb8c2a3f430e9d",
+      "formulaHash": "e98889373d46fa152cfea9a27d443c9c7cbc93758ff9edb49b2b694ca027526f",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "open_pr_ci_pending_not_main",
+      "publicationPr": 1432,
+      "publicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "identityReference": "기존 검색 URL의 SKU 3792/50ml와 정확히 동일한 국내 공식몰 대체 카테고리 URL에서 전체 상품정보고시 확인. 검색 원본 링크 및 ID 그대로 보존. 리얼샷 SKU 3794 30ml는 별도 버전.",
+      "referenceOnly": "공식몰 동일 상품번호·용량·제품명·국내 책임판매업자 확인. 별도 리얼샷 제품과 처방 혼용하지 않음.",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": "preserved inline in original ordered ingredients; no duplicated quantitative input"
+      },
+      "recommendationHandoff": {
+        "id": "listed:f628d1866fdc62d7ce9d758f",
+        "formulaHash": "e98889373d46fa152cfea9a27d443c9c7cbc93758ff9edb49b2b694ca027526f",
+        "ingredientHash": "45231b6573538e4af7c119f1bd21f5c3f7f517f2244c85a929bb8c2a3f430e9d",
+        "sourceUrl": "https://www.snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/561/display/1/",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
+    },
+    {
+      "id": "listed:9aef4f4ba8dace20dfb6d741",
+      "name": "OOTD 다크 스팟 비타민씨 크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
+      "checkedAt": "2026-12-30T21:56:07Z",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "다이프로필렌글라이콜",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "부틸렌글라이콜",
+        "나이아신아마이드",
+        "세틸에틸헥사노에이트",
+        "1,2-헥산다이올",
+        "세테아릴올리베이트",
+        "세틸알코올",
+        "솔비탄올리베이트",
+        "글리세릴스테아레이트",
+        "아이소노닐아이소노나노에이트",
+        "시어버터",
+        "만니톨",
+        "비닐다이메티콘",
+        "팔미틱애씨드",
+        "폴리글리세릴-6스테아레이트",
+        "스테아릴알코올",
+        "마이크로크리스탈린셀룰로오스",
+        "카보머",
+        "다이아이소스테아릴말레이트",
+        "트로메타민",
+        "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
+        "미리스틸알코올",
+        "향료",
+        "베타인",
+        "잔탄검",
+        "판테놀",
+        "스쿠알란",
+        "아르간커넬오일",
+        "옥수수전분",
+        "에틸헥실글리세린",
+        "토코페릴아세테이트(500ppm)",
+        "합성플루오로플로고파이트",
+        "폴리글리세릴-6베헤네이트",
+        "아데노신",
+        "라우릴알코올",
+        "다이소듐이디티에이",
+        "아스코빅애씨드(110ppm)",
+        "글루타티온",
+        "솔비탄아이소스테아레이트",
+        "아스코빌팔미테이트(90ppm)",
+        "하이드로제네이티드레시틴",
+        "스테아릭애씨드",
+        "미리스틱애씨드",
+        "황색산화철",
+        "에틸셀룰로오스",
+        "소듐하이알루로네이트",
+        "세라마이드엔피",
+        "카프릴릴글라이콜",
+        "아세틸헥사펩타이드-8",
+        "헥사메틸인다노피란",
+        "리날룰",
+        "헥실신남알",
+        "리모넨"
+      ],
+      "hydrationSignal": false,
+      "evidenceUrl": "https://ootdbeauty.kr/detail/02_Face-Care/OS_CR008-OOTD-Dark-Spot-Vitamin-C-Cream-50ml/05.jpg",
+      "brand": "OOTD",
+      "sourceProductId": "269",
+      "market": "KR",
+      "listingUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
+      "manufacturer": "지디케이화장품(주)",
+      "responsibleDistributor": "(주)아트앤디자인인터내셔널",
+      "manufacturingCountry": "대한민국",
+      "ingredientCount": 56,
+      "originalText": "정제수, 글리세린, 다이프로필렌글라이콜, 카프릴릭/카프릭트라이글리세라이드, 부틸렌글라이콜, 나이아신아마이드, 세틸에틸헥사노에이트, 1,2-헥산다이올, 세테아릴올리베이트, 세틸알코올, 솔비탄올리베이트, 글리세릴스테아레이트, 아이소노닐아이소노나노에이트, 시어버터, 만니톨, 비닐다이메티콘, 팔미틱애씨드, 폴리글리세릴-6스테아레이트, 스테아릴알코올, 마이크로크리스탈린셀룰로오스, 카보머, 다이아이소스테아릴말레이트, 트로메타민, 하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머, 미리스틸알코올, 향료, 베타인, 잔탄검, 판테놀, 스쿠알란, 아르간커넬오일, 옥수수전분, 에틸헥실글리세린, 토코페릴아세테이트(500ppm), 합성플루오로플로고파이트, 폴리글리세릴-6베헤네이트, 아데노신, 라우릴알코올, 다이소듐이디티에이, 아스코빅애씨드(110ppm), 글루타티온, 솔비탄아이소스테아레이트, 아스코빌팔미테이트(90ppm), 하이드로제네이티드레시틴, 스테아릭애씨드, 미리스틱애씨드, 황색산화철, 에틸셀룰로오스, 소듐하이알루로네이트, 세라마이드엔피, 카프릴릴글라이콜, 아세틸헥사펩타이드-8, 헥사메틸인다노피란, 리날룰, 헥실신남알, 리모넨",
+      "ingredientHash": "721d02c8b5d64dc01836a4834124ffc7920c5d6459ebcf0b2ee95582abb36b5c",
+      "formulaHash": "50151aa63e3cce1d607e46b77a3b0bf23e297b539ab6cfcfed51082ee3cc536c",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "open_pr_ci_pending_not_main",
+      "publicationPr": 1432,
+      "publicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "identityReference": "국내 공식 SKU 269 50ml OS_CR008 상품정보고시 이미지 직접 렌더·판독 및 신라면세점 동일 50ml 제품 고시 전성분 순서 교차 대조.",
+      "referenceOnly": "공식 고시 이미지와 신라 국내 판매 고시 같은 제품 전체 순서 일치. 500/110/90ppm 표시는 원문 내 유지; 별도 중복 입력 없음.",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": "preserved inline in original ordered ingredients; no duplicated quantitative input"
+      },
+      "recommendationHandoff": {
+        "id": "listed:9aef4f4ba8dace20dfb6d741",
+        "formulaHash": "50151aa63e3cce1d607e46b77a3b0bf23e297b539ab6cfcfed51082ee3cc536c",
+        "ingredientHash": "721d02c8b5d64dc01836a4834124ffc7920c5d6459ebcf0b2ee95582abb36b5c",
+        "sourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      },
+      "crossSourceUrl": "https://m.shilladfs.com/estore/kr/ko/p/5897903"
     }
   ],
   "counts": {
@@ -102031,9 +102357,9 @@
     },
     {
       "pr": 1336,
-      "head": "1119193af80843745b547b8f735653b849e84265",
-      "status": "full_ci_success_replay_preservation_hold_new_goodal_shadow",
-      "base": "1139df60016dbd72600e6048ea69dadeb010d856",
+      "head": "1dfe6a9682d51b82f24329d9f3f9a1b813fddf0d",
+      "status": "updated_main_existing_exact_evidence_ci_pending",
+      "base": "dce3999c1c5fb0623abf3705c0eb863ecc769757",
       "lookupIds": [
         "listed:3fd81a1b00153c952c2cbcdc"
       ],
@@ -102108,7 +102434,69 @@
         ],
         "removedFromMissingIds": []
       },
-      "nextAction": "새 Goodal legacy ID 충돌은 #1333의 로컬 실제 최신 아티팩트 재현에서 복구; 다른 301 기존 보류 및 전체 보존 검증 해결 전 병합 금지."
+      "nextAction": "기존 증거 재조사 금지; 현재 head 전체 CI/실제 replay, 최신 main 및 정기 게시 5상태 게이트 확인 후 병합.",
+      "previousHead": "1119193af80843745b547b8f735653b849e84265",
+      "latestRemoteChecks": [
+        {
+          "id": 52847366389,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52847361939,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52847361946,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52847361923,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52847361917,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52847361956,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52847362053,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52847362323,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "recoveryReplay20261231": {
+        "checkedAt": "2026-12-30T22:01:26Z",
+        "sourceRun": 52835193550,
+        "sourceArtifact": 18276777596,
+        "before": 567,
+        "after": 568,
+        "oldChanged": 0,
+        "oldLost": 0,
+        "archiveUnchanged": 306,
+        "existingEvidenceReused": 1
+      }
     },
     {
       "pr": 1338,
@@ -102320,6 +102708,96 @@
         "mainDataLossObserved": 0
       },
       "nextAction": "공통 기존 정기 게시 실패 원인/보존 문제 해결 전 병합 금지. 새로운 원인으로 중복 집계/알림하지 않음."
+    },
+    {
+      "pr": 1432,
+      "head": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "base": "dce3999c1c5fb0623abf3705c0eb863ecc769757",
+      "lookupIds": [
+        "listed:6a730ba537ba459ea5bfd559",
+        "listed:3ece0d2bd67c03c9c2e2818a",
+        "listed:f628d1866fdc62d7ce9d758f",
+        "listed:9aef4f4ba8dace20dfb6d741"
+      ],
+      "formulaIds": [
+        "listed:6a730ba537ba459ea5bfd559",
+        "listed:3ece0d2bd67c03c9c2e2818a",
+        "listed:f628d1866fdc62d7ce9d758f",
+        "listed:9aef4f4ba8dace20dfb6d741"
+      ],
+      "status": "verified_four_domestic_disclosures_current_head_ci_pending",
+      "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1432",
+      "localTestsPassed": 51,
+      "latestRemoteChecks": [
+        {
+          "id": 52848612790,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52848612778,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52848612853,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52848612857,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52848612782,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52848612802,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52848612842,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52848612774,
+          "name": "Qualification evidence dry run",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "mergeable": true,
+      "merged": false,
+      "latestReplay": {
+        "checkedAt": "2026-12-30T22:01:26Z",
+        "sourceRun": 52835193550,
+        "artifactId": 18276777596,
+        "before": 567,
+        "after": 571,
+        "newIds": [
+          "listed:6a730ba537ba459ea5bfd559",
+          "listed:3ece0d2bd67c03c9c2e2818a",
+          "listed:f628d1866fdc62d7ce9d758f",
+          "listed:9aef4f4ba8dace20dfb6d741"
+        ],
+        "oldChanged": 0,
+        "oldLost": 0,
+        "archiveCount": 306,
+        "archiveIdentical": true
+      },
+      "nextAction": "다른 PR과 3개 공유 JSON 직렬 통합 필요. 최신 main 전체 CI/실제 결합 replay와 5개 publication 상태 확인 후 SHA 고정 병합. 독립 운영 배포 금지."
     }
   ],
   "nextBatchResearch": {
@@ -102774,12 +103252,28 @@
       "sourceProductId": "1128228843",
       "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
       "observedAt": "2026-12-28T10:49:39Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "verified_full_disclosure_open_pr_ci_pending",
       "sourcePr": 1356,
       "searchPrHead": "ab02052de7bf883542e9f9ebecd09cfe721716ac",
       "officialProductInfoAvailable": true,
       "sourceObservation": "한국시세이도 책임판매 GS 고시에서 국내 수입 280ml 단품 및 공개 전성분 표시 위치 확인. 320ml 기획 구성과 동일 처방 여부는 검수 담당 확인.",
-      "mainCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a"
+      "mainCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
+      "formulaReviewedAt": "2026-12-30T21:56:07Z",
+      "formulaSourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+      "evidenceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+      "formulaHash": "ed4acc7f424abd9fc1bbd563e6a158fa554583254d828fcb366db6396da4efa3",
+      "ingredientHash": "4ee0cfc602e9a8a7e83f5faf375090c4f97475601792860c9e4fcf263e724736",
+      "formulaPublicationPr": 1432,
+      "formulaPublicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "recommendationHandoff": {
+        "id": "listed:6a730ba537ba459ea5bfd559",
+        "formulaHash": "ed4acc7f424abd9fc1bbd563e6a158fa554583254d828fcb366db6396da4efa3",
+        "ingredientHash": "4ee0cfc602e9a8a7e83f5faf375090c4f97475601792860c9e4fcf263e724736",
+        "sourceUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1128228843",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
     },
     "listed:db1768a7188ef0f38e9b3f95": {
       "id": "listed:db1768a7188ef0f38e9b3f95",
@@ -110027,10 +110521,26 @@
       "sourceProductId": "269",
       "sourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
       "observedAt": "2026-12-26T23:49:58Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "verified_full_disclosure_open_pr_ci_pending",
       "sourcePr": 1299,
       "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-      "catalogCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+      "catalogCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "formulaReviewedAt": "2026-12-30T21:56:07Z",
+      "formulaSourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
+      "evidenceUrl": "https://ootdbeauty.kr/detail/02_Face-Care/OS_CR008-OOTD-Dark-Spot-Vitamin-C-Cream-50ml/05.jpg",
+      "formulaHash": "50151aa63e3cce1d607e46b77a3b0bf23e297b539ab6cfcfed51082ee3cc536c",
+      "ingredientHash": "721d02c8b5d64dc01836a4834124ffc7920c5d6459ebcf0b2ee95582abb36b5c",
+      "formulaPublicationPr": 1432,
+      "formulaPublicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "recommendationHandoff": {
+        "id": "listed:9aef4f4ba8dace20dfb6d741",
+        "formulaHash": "50151aa63e3cce1d607e46b77a3b0bf23e297b539ab6cfcfed51082ee3cc536c",
+        "ingredientHash": "721d02c8b5d64dc01836a4834124ffc7920c5d6459ebcf0b2ee95582abb36b5c",
+        "sourceUrl": "https://ootdbeauty.kr/product/new-%EB%8B%A4%ED%81%AC-%EC%8A%A4%ED%8C%9F-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%ED%81%AC%EB%A6%BC-50ml/269/category/56/display/1/",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
     },
     "listed:06dd82234aae4151446a4240": {
       "id": "listed:06dd82234aae4151446a4240",
@@ -110099,10 +110609,26 @@
       "sourceProductId": "3792",
       "sourceUrl": "https://snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/565/display/1/",
       "observedAt": "2026-12-26T23:49:58Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "verified_full_disclosure_open_pr_ci_pending",
       "sourcePr": 1299,
       "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-      "catalogCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+      "catalogCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "formulaReviewedAt": "2026-12-30T21:56:07Z",
+      "formulaSourceUrl": "https://www.snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/561/display/1/",
+      "evidenceUrl": "https://www.snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/561/display/1/",
+      "formulaHash": "e98889373d46fa152cfea9a27d443c9c7cbc93758ff9edb49b2b694ca027526f",
+      "ingredientHash": "45231b6573538e4af7c119f1bd21f5c3f7f517f2244c85a929bb8c2a3f430e9d",
+      "formulaPublicationPr": 1432,
+      "formulaPublicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "recommendationHandoff": {
+        "id": "listed:f628d1866fdc62d7ce9d758f",
+        "formulaHash": "e98889373d46fa152cfea9a27d443c9c7cbc93758ff9edb49b2b694ca027526f",
+        "ingredientHash": "45231b6573538e4af7c119f1bd21f5c3f7f517f2244c85a929bb8c2a3f430e9d",
+        "sourceUrl": "https://www.snpmall.net/product/%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%BD%94%EB%A0%89%ED%8C%85-%EC%84%B8%EB%9F%BC-50ml/3792/category/561/display/1/",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
     },
     "listed:4c845ff6c43b9bebf2cd4c99": {
       "id": "listed:4c845ff6c43b9bebf2cd4c99",
@@ -110127,10 +110653,13 @@
       "sourceProductId": "3460",
       "sourceUrl": "https://snpmall.net/product/%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-180ml/3460/category/569/display/1/",
       "observedAt": "2026-12-26T23:49:58Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "hold_exact_domestic_full_disclosure_unavailable",
       "sourcePr": 1299,
       "mainCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
-      "catalogCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb"
+      "catalogCommit": "0f04c662410e4ff643d70a6cb1413cc91d109abb",
+      "formulaReviewCheckedAt": "2026-12-30T21:56:07Z",
+      "holdReason": "국내 SKU 3460 180ml 공식 등록 페이지에서 전체 고시 확인 불가. 해외 YesStyle 및 별도 Cicaronic 제품은 현행 국내 처방 근거가 아니며 다른 SNP 제품 재사용 금지.",
+      "nextAction": "국내 SKU 3460 정확한 책임판매업자 고시·현행 포장 원문 또는 신뢰 가능한 국내 판매 고시 확보 시 재개."
     },
     "listed:290db25137caa0b971d390ab": {
       "id": "listed:290db25137caa0b971d390ab",
@@ -110281,10 +110810,26 @@
       "sourceProductId": "45",
       "sourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
       "observedAt": "2026-12-27T05:47:34Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "verified_full_disclosure_open_pr_ci_pending",
       "sourcePr": 1310,
       "mainCommit": "654889fd0228e06ca3c4b0935bf73b6ae774e75f",
-      "catalogCommit": "5756ad66eabf30f816e68ef293a787223a94d636"
+      "catalogCommit": "5756ad66eabf30f816e68ef293a787223a94d636",
+      "formulaReviewedAt": "2026-12-30T21:56:07Z",
+      "formulaSourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+      "evidenceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+      "formulaHash": "74f586e301f09d1a56473fe5dbe1f1b2b405fc9e24502284dc3ca56ead3c6a42",
+      "ingredientHash": "f9b04cfa8569fb17cf9db3b6f505a72d7e8dbbce4811dc4dcbdf76d00362db24",
+      "formulaPublicationPr": 1432,
+      "formulaPublicationHead": "87087a03a648afe3a3936a9148367fb53d2c845c",
+      "recommendationHandoff": {
+        "id": "listed:3ece0d2bd67c03c9c2e2818a",
+        "formulaHash": "74f586e301f09d1a56473fe5dbe1f1b2b405fc9e24502284dc3ca56ead3c6a42",
+        "ingredientHash": "f9b04cfa8569fb17cf9db3b6f505a72d7e8dbbce4811dc4dcbdf76d00362db24",
+        "sourceUrl": "https://www.axis-y.co.kr/product/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%86%A0%EB%84%88-200ml/45/category/24/display/1/",
+        "checkedAt": "2026-12-30T21:56:07Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; do not treat open PR as live formula or recommendation approval"
+      }
     },
     "listed:33e969d0fda1443c63b911eb": {
       "id": "listed:33e969d0fda1443c63b911eb",
@@ -122529,6 +123074,202 @@
       "userRecordsModified": false,
       "productionDeploymentRequested": false,
       "next": "#1419 최신 CI 완료 상태는 5상태 가드 통과 후 SHA 고정 병합. #1431 CI 진행 독립 확인; #1419 병합 뒤 최신 main 트리의 비충돌 여부·전체 CI와 실제 최신 combined replay 확인. #1330 4건 기존 원문 검수는 반복하지 않고 정기 게시 실제 결과와 대상 필드 변경을 먼저 대조. 에뛰드 31625 약산성 표시만 추천 근거 담당 인계; 42424 보완 수치 보류."
+    },
+    "latestReplay20261231_0700": {
+      "checkedAt": "2026-12-30T22:01:26Z",
+      "currentMain": "dce3999c1c5fb0623abf3705c0eb863ecc769757",
+      "publication": {
+        "run": 52831354510,
+        "status": "in_progress",
+        "mergeBlocked": true,
+        "newMainWrites": 0,
+        "rerun": false
+      },
+      "sourceArtifact": {
+        "run": 52835193550,
+        "artifact": 18276777596,
+        "reviewRows": 9399
+      },
+      "serialPropolis": {
+        "pr": 1419,
+        "head": "1fd9248e82db7e57283fa0fbca528fee4526159a",
+        "status": "8 CI success pending publication guard"
+      },
+      "purito": {
+        "pr": 1431,
+        "head": "20ae0db20995a0ac25469494ab4d35c49935fff1",
+        "ciSuccess": [
+          52838439133,
+          52838439091,
+          52838439189,
+          52838439129,
+          52838439076,
+          52838439188,
+          52838439190,
+          52838439210
+        ],
+        "remoteReplay": {
+          "job": 163565627122,
+          "artifact": 18278039445,
+          "before": 656,
+          "after": 570,
+          "exactHolds": 90,
+          "archiveCount": 306,
+          "suites": 439,
+          "tests": 3774
+        },
+        "status": "all current head CI successful, no merge until guard"
+      },
+      "ooznary": {
+        "pr": 1336,
+        "head": "1dfe6a9682d51b82f24329d9f3f9a1b813fddf0d",
+        "reusedExistingEvidence": 1,
+        "before": 567,
+        "after": 568,
+        "oldChanged": 0,
+        "oldLost": 0,
+        "archiveCount": 306,
+        "ci": [
+          {
+            "id": 52847366389,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52847361939,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52847361946,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52847361923,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52847361917,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52847361956,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52847362053,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52847362323,
+            "name": "Serial Manyo evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      "newVerification": {
+        "pr": 1432,
+        "head": "87087a03a648afe3a3936a9148367fb53d2c845c",
+        "ids": [
+          "listed:6a730ba537ba459ea5bfd559",
+          "listed:3ece0d2bd67c03c9c2e2818a",
+          "listed:f628d1866fdc62d7ce9d758f",
+          "listed:9aef4f4ba8dace20dfb6d741"
+        ],
+        "reviewed": 4,
+        "held": 1,
+        "holdId": "listed:9905ee41d2d0fe9ed0585e30",
+        "categoryCounts": {
+          "cleanser": 1,
+          "toner": 1,
+          "serum": 1,
+          "moisturizer": 1
+        },
+        "mainNew": 0,
+        "productionNew": 0,
+        "recommendationApproved": 0,
+        "localReplay": {
+          "before": 567,
+          "after": 571,
+          "oldChanged": 0,
+          "oldLost": 0,
+          "archiveIdentical": true,
+          "archiveCount": 306
+        },
+        "localTests": 51,
+        "ci": [
+          {
+            "id": 52848612790,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52848612778,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52848612853,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52848612857,
+            "name": "Serial Manyo evidence verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52848612782,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52848612802,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52848612842,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52848612774,
+            "name": "Qualification evidence dry run",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
+      },
+      "quantitative": {
+        "newArtifact": false,
+        "duplicateRawInput": 0,
+        "newNumericPH": 0
+      },
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "productionDeploymentRequested": false,
+      "next": "가드 비활성 후 #1419 우선, #1431/#1336/#1432 순차 호환성 및 실제 replay, 최신 CI로 병합. 새 자료 4건 다시 조사하지 않음."
     }
   }
 }
