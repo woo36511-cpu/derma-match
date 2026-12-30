@@ -101737,6 +101737,101 @@
     }
   },
   "publication": {
+    "latestBrandAudit20261230_1145": {
+      "checkedAt": "2026-12-30T02:45:18Z",
+      "main": "5c97a02da532a69ddcdc3ea8c7a7ab26c784fd73",
+      "discovery": {
+        "run": 52660102342,
+        "artifact": 18203941671,
+        "products": 4388,
+        "previousArtifact": 18198726407,
+        "changedProductRows": 0,
+        "employeeOnlyWellage1943Present": false
+      },
+      "publication": {
+        "run": 52659337751,
+        "startedAt": "2026-12-30T02:01:35Z",
+        "status": "in_progress",
+        "checkedCurrentStep": "Stage each lane independently and regress the exact publication",
+        "publicationStateCounts": {
+          "in_progress": 1,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "mainChangedByThisAudit": false
+      },
+      "production": {
+        "id": "dpl_58NFH9dFYDygKocscyXJU9r7Q1qs",
+        "sha": "df67e06cf83e2c3153cd6ec732d843a2d97fca58",
+        "readyState": "READY",
+        "alias": "dearsince.vercel.app",
+        "latestRequestAt": "2026-12-29T10:59:28.480Z",
+        "productionRequestsTodayKst": 0,
+        "newDeploymentRequested": false
+      },
+      "search": {
+        "newRegistrations": 0,
+        "paula": {
+          "pr": 1413,
+          "id": "listed:b8f77560d2abd8a00fb349e8",
+          "head": "e07fedffbf3e002f6c7bfd751a606d334e3c6ee6",
+          "checksPassed": 9,
+          "expectedSkipped": 2,
+          "mergeable": true,
+          "mergeTreeChangedFiles": [
+            "src/data/retailRoutineLookup.json"
+          ],
+          "additionRows": 1,
+          "state": "held_while_publication_runs"
+        }
+      },
+      "followUp": [
+        {
+          "brand": "폰즈",
+          "status": "pending_current_exact_domestic_package",
+          "observations": [
+            {
+              "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000518627975",
+              "reason": "쌀 200ml 국내 고시와 제조사·책임판매업자 확인. 매장 미취급·판매상태 변경 품절이며 현행 유통 상태 확정 불가."
+            },
+            {
+              "url": "https://mfront.homeplus.co.kr/item?itemNo=069266138&storeType=HYPER",
+              "reason": "라이스 200ML 제목과 200g 법정 고시가 다름. SSG 단품과 동일 규격으로 합치지 않음."
+            },
+            {
+              "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000518627984",
+              "reason": "쑥 200ml 기존 출처. 현재 직접 페이지 접근 불가. 가격 비교는 일시 품절 표기이나 단품 일치 미확정."
+            }
+          ]
+        },
+        {
+          "brand": "퐁당",
+          "sku": "131",
+          "status": "pending_current_domestic_listing",
+          "observations": [
+            {
+              "url": "https://www.pongdangshop.com/category/pro-care/25/",
+              "reason": "이전 공식 페이지에 사용기한 임박 상품으로 표시. 최신 공식 카테고리에는 131이 사라졌으며 단종 확정은 아님."
+            },
+            {
+              "url": "https://www.hwahae.co.kr/goods/59899",
+              "reason": "공개 검색에서 50g 단품 단서 확인. 현재 상세 접근 제한으로 판매 고시 확인 불가."
+            },
+            {
+              "url": "https://www.glowpick.com/products/170783",
+              "reason": "상품명 참고."
+            },
+            {
+              "url": "https://m.a-bly.com/goods/10845881/install",
+              "reason": "퐁당화장품 판매자명과 상품명은 확인되나 현재 정규 판매 상태와 정확 용량 미확인."
+            }
+          ]
+        }
+      ],
+      "next": "정기 게시 실행 결과와 main SHA부터 확인한 후 #1413의 병합 조건을 재확인. 폰즈 및 퐁당 보류를 유지하고 다음 미지원 브랜드 누락 대조."
+    },
     "latestBrandAudit20261230_0954": {
       "checkedAt": "2026-12-30T00:54:37Z",
       "main": "4b2ebace22571cda625b72479c8bae3bf720cb4e",
