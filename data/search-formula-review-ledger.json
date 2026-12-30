@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:56:46Z",
+  "updatedAt": "2026-12-30T09:51:00Z",
   "catalogCommit": "6c17469c61b3ecb96e662cd99f0eb6ce2784875a",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -112546,11 +112546,25 @@
       "sourceUrl": "https://purito.com/ko/product/원더-릴리프-센텔라-토너-언센티드/",
       "retailUrl": "https://m.chicor.com/goods/5100002008716",
       "observedAt": "2026-12-30T06:49:47Z",
-      "status": "search_pr_pending_ci",
+      "status": "formula_pr_pending_ci",
       "sourcePr": 1420,
       "searchPrHead": "2ab381dab61f9b8da2799b0595ddcacaab45723a",
       "officialProductInfoAvailable": true,
-      "sourceObservation": "Korean manufacturer legal declaration visible under Product Information; this search SKU is the CHICOR 200ml bottle, distinct from 30ml and the original scented version."
+      "sourceObservation": "Korean manufacturer legal declaration visible under Product Information; this search SKU is the CHICOR 200ml bottle, distinct from 30ml and the original scented version.",
+      "searchMergedPr": 1420,
+      "searchMergeCommit": "fb1d486e82d6326264160f72b02ad7762490cb30",
+      "formulaPr": 1424,
+      "formulaPrHead": "abdd22832150e4741292ed4a190c49e431f1c1b6",
+      "formulaHash": "0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38",
+      "formulaCheckedAt": "2026-12-30T09:49:15Z",
+      "formulaSourceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/",
+      "ingredientCount": 19,
+      "quantityDeclaredInRaw": "병풀추출물(6,000 ppm)",
+      "legalDisclosure": "Korean official legal product information lists 200mL / 30mL, manufacturer and responsible seller and Korean origin, all 19 ingredients in matching order. 200ml CHICOR identity already merged. Other variant and market not inferred.",
+      "crossCheck": "Glowpick product 171370 only identity clue, not copied; current official manufacturer source independently confirms full ordered declaration. Numeric pH not found; descriptive hydration not measured finished product testing.",
+      "localTestsPassed": 2,
+      "approvalModified": false,
+      "productionConfirmed": false
     },
     "listed:8664c330f89ee9f6ac14078e": {
       "id": "listed:8664c330f89ee9f6ac14078e",
@@ -120109,6 +120123,86 @@
       "newExternalConfirmedFormula": 0,
       "reusedReviewedFormulaCount": 4,
       "mainWritePerformedOnlyApprovedWithGuard": true,
+      "recommendationEligibilityModified": false,
+      "userRecordsModified": false,
+      "productionDeploymentRequested": false
+    },
+    "latestReplay20261230_1851": {
+      "checkedAt": "2026-12-30T09:51:00Z",
+      "currentMain": "869e919f6d30318aa3b18fae5e127995e50dbdf6",
+      "arencia195": {
+        "pr": 1415,
+        "head": "dcf51c01dd964a9bd99c56197fc7b607bf29faf9",
+        "merged": true,
+        "mergeCommit": "869e919f6d30318aa3b18fae5e127995e50dbdf6",
+        "id": "listed:19d7b071641ec8f31f070ef9",
+        "formulaHash": "0b129508e5f15e38d128e6b8c82f486ac614cf7cb6c788e7255d713ddb843305",
+        "ci": "8/8 successful",
+        "replayRun": 52716150507,
+        "replayArtifact": 18227413899,
+        "replayFormulaCount": 562,
+        "replayPending": 92,
+        "replayArchive": 308,
+        "currentMainActive": 649,
+        "existing648Preserved": true,
+        "latestRuntimeChecks": 7,
+        "publicationFiveStatusesAbsentBeforeMerge": true,
+        "productionConfirmed": false
+      },
+      "bioderma": {
+        "pr": 1421,
+        "priorHead": "1c837f098b35583707082f6568e10031688bdf11",
+        "priorCI": "6/8, two lint failures only; actual replay 432 suites/3757 tests passed",
+        "fix": "Remove conditional expect; future-date rejection tested unconditionally, preserve existing safety evaluations at max(historic time, verifiedAt). Reconciled current main and exact prior reviewed proof only.",
+        "head": "f927f87cdc36babb70cb1f00fe9c9334a7203d04",
+        "status": "new CI pending"
+      },
+      "collection": {
+        "latestSuccessfulRun": 52720289293,
+        "formulaArtifact": 18227123921,
+        "quantitativeArtifact": 18227223743,
+        "discoveryArtifact": 18228026652,
+        "reportedProducts": 9391,
+        "changedRows": 192,
+        "fullFormulaOrIdentityUnconfirmed": 153,
+        "sourceUnavailable": 36,
+        "alreadyVerifiedReady": 2,
+        "exactVolumeReview": 1,
+        "identityHold": "lookup:innisfree:104789 (same name as 106469 stopped official SKU; no reassignment)",
+        "newAutomaticVerified": 0,
+        "quantitative": {
+          "previous": 43,
+          "current": 29,
+          "added": 2,
+          "removed": 16,
+          "sameIdContentChangesExcludingTimestamp": 0,
+          "addedAlreadyInRaw": [
+            "listed:f62774af9a9c25e4b97cf307",
+            "listed:2fb8110a7d98168e803597ee"
+          ],
+          "noDuplicateInput": true,
+          "noInferredAmounts": true
+        }
+      },
+      "newManualReview": {
+        "id": "listed:086400a1745c1b1811423eeb",
+        "pr": 1424,
+        "head": "abdd22832150e4741292ed4a190c49e431f1c1b6",
+        "formulaHash": "0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38",
+        "ingredients": 19,
+        "localRuntimeTestsPassed": 2,
+        "mainActiveBefore": 649,
+        "proposalActive": 650,
+        "proposedSourceCount": 334,
+        "status": "PR pending full CI/replay; recommendation handoff only after validated merge",
+        "existingRowsPreserved": true
+      },
+      "pendingSerial": [
+        1417,
+        1419,
+        1421,
+        1424
+      ],
       "recommendationEligibilityModified": false,
       "userRecordsModified": false,
       "productionDeploymentRequested": false
