@@ -120822,7 +120822,7 @@
       "userRecordsModified": false,
       "nextUnassignedCurrentDisclosure": {
         "lookupId": "lookup:mediheal:1014",
-        "status": "verified_current_domestic_source_ready_for_serial_connection",
+        "status": "pr_open_full_ci_pending",
         "checkedAt": "2026-12-30T12:50:08Z",
         "sourceUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%AA%A8%EA%B3%B5-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%84%B8%EB%9F%BC-40ml/1014/",
         "sourceMarket": "KR",
@@ -120902,8 +120902,111 @@
         "otherVersion": "동일 브랜드 흔적 리페어 세럼 40ml는 다른 SKU/처방(마데카소사이드 540ppm 표시), 혼동 금지.",
         "approvalEffect": "none",
         "productionEffect": "none",
-        "nextAction": "#1427 CI 진행 중인 동일 검수 원장과 중복 CI/충돌을 피하도록 다음 직렬 배치에서 정확 1개 기존 ID append+실제 런타임/최신 replay 거친 후 병합."
+        "nextAction": "Exact latest head full CI and five publication states; reconcile if the in-progress regular publication independently adds 1014. No separate deployment.",
+        "pr": 1428,
+        "head": "9a9f23bc9cfaeafa18337c7afb5c19be4f7f918d",
+        "latestSourceArtifact": {
+          "run": 52763821151,
+          "artifact": 18246118473,
+          "orderedIngredientsHash": "3096cc6bdfc2172c1e4c66236b408b2ffb1359802829fd2f7d8eefce97074f0f"
+        },
+        "stage": {
+          "before": 565,
+          "after": 565,
+          "unchangedOtherRows": 564,
+          "checkedAtOnlyChangedFor1014": true,
+          "archiveUnchanged": 307
+        }
       }
+    },
+    "latestReplay20261231_0003": {
+      "checkedAt": "2026-12-30T15:03:36Z",
+      "main": "060703f4520c9e7ad9b6e3899fc376b3de485bf8",
+      "activeMainFormulaCount": 651,
+      "latestCollection": {
+        "run": 52763821151,
+        "formulaArtifact": 18246118473,
+        "discoveryArtifact": 18246713328,
+        "quantitativeArtifact": 18246613932
+      },
+      "stagedOnly": {
+        "existing": 651,
+        "staged": 565,
+        "priorActiveMissing": 91,
+        "historicalArchive": 307,
+        "newAutoCandidates": 5
+      },
+      "serial": {
+        "pr": 1428,
+        "head": "9a9f23bc9cfaeafa18337c7afb5c19be4f7f918d",
+        "lookupId": "lookup:mediheal:1014",
+        "status": "pr_open_full_ci_pending",
+        "checkedAt": "2026-12-30T12:50:08Z",
+        "replayNoDuplicateStage": true
+      },
+      "puritoCollectorRegression": {
+        "pr": 1429,
+        "head": "1d16cb3418ccae3471a00bbfa14fa120d8c5d59a",
+        "status": "opened_full_ci_pending",
+        "affected": [
+          {
+            "id": "listed:086400a1745c1b1811423eeb",
+            "hash": "281746ff464722f1e2193867a6855768cae8673762cb5a729901f602d1229acc",
+            "formulaHash": "0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38",
+            "volume": "200ml",
+            "declaredVolume": "200 mL / 30 mL",
+            "sourceProductId": "5100002008716"
+          },
+          {
+            "id": "listed:8664c330f89ee9f6ac14078e",
+            "hash": "df198429b5d00488f7a8a75dea0bbeb0d35cef7369c981f3bcd0c1d467c4fac5",
+            "formulaHash": "c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e",
+            "volume": "200ml",
+            "declaredVolume": "200 mL",
+            "sourceProductId": "5100002003610"
+          }
+        ],
+        "artifactHoldAt": "2026-12-30T13:58:09.635Z",
+        "actualPublicDomRecheckAt": "2026-12-30T14:57:47Z",
+        "sourceEvidence": "Actual Korean official statutory table and accordion both exactly match 19 ingredients for each SKU; legal product name 퓨리토 vs catalog 퓨리토 서울, unsupported bullet label, first size options. Actual no formula or hash change; two reviewed timestamps updated after hold. Strict exact SKU mapping; all other holds unchanged.",
+        "stageReplay": {
+          "before": 565,
+          "after": 567,
+          "otherOutputChanges": 0,
+          "archiveBefore": 307,
+          "archiveAfter": 305,
+          "preExisting305ArchiveUnchanged": true,
+          "newErroneousArchiveEntriesPrevented": 2
+        },
+        "localParser": "syntax checked only; parse5 dependency unavailable, remote full suite required"
+      },
+      "quantitative": {
+        "candidateRows": 45,
+        "parseErrors": 0,
+        "unlinked": 43,
+        "linked": 2,
+        "exactFormulaHashesMatched": 2,
+        "amountsAlreadyInOrderedRaw": 2,
+        "duplicateNewAmountRows": 0,
+        "heldPhHints": [
+          {
+            "id": "listed:d535a0e52a853fdd4622c8fe",
+            "reason": "formula hash changed, historical mismatch, pH 4~6 hint only"
+          },
+          {
+            "id": "listed:c81809de35ab23eca71327c7",
+            "reason": "identity unreadable, qualitative 약산성 only; raw ingredient quantity differs from active record, verify full disclosure before extending"
+          }
+        ],
+        "puritoAmountsAlreadyInRaw": 5
+      },
+      "publication": {
+        "run": 52765158292,
+        "lastObserved": "in_progress",
+        "mainWrite": false,
+        "productionEffect": "none"
+      },
+      "nextAction": "Review #1429 exact targeted parser CI and current publisher result; coordinate serial #1428; if publication actually writes newer hold, preserve history and verify after newest hold, not force active. Other remaining archive candidates remain independent. No duplicate collection."
     }
   }
 }
