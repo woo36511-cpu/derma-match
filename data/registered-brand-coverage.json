@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:46:04Z",
+  "updatedAt": "2026-12-30T09:43:13Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -110548,6 +110548,86 @@
         "newPhotoApproved": 0,
         "productionNew": 0
       }
+    },
+    "latestBrandAudit20261230_1842": {
+      "checkedAt": "2026-12-30T09:43:13Z",
+      "main": "fb1d486e82d6326264160f72b02ad7762490cb30",
+      "lastSuccessfulDiscovery": {
+        "run": 52720289293,
+        "artifact": 18228026652,
+        "identities": 4386,
+        "added": 0,
+        "removed": [
+          "lookup:innisfree:106469"
+        ],
+        "changedNameOnly": [
+          "lookup:innisfree:104789"
+        ],
+        "wellageEmployeeOnlyAbsent": true,
+        "coverage": 177,
+        "exhausted": 9,
+        "robotsUnavailableOrUnrecognized": 158
+      },
+      "search": {
+        "merged": {
+          "pr": 1420,
+          "head": "cd23c39b55a04dcd68fd0d86973264c7a06c989e",
+          "merge": "fb1d486e82d6326264160f72b02ad7762490cb30",
+          "ci": 4,
+          "existingRowsPreserved": 5003,
+          "new": 1,
+          "publicationStates": {
+            "in_progress": 0,
+            "queued": 0,
+            "waiting": 0,
+            "requested": 0,
+            "pending": 0
+          }
+        },
+        "next": {
+          "pr": 1422,
+          "head": "38c7ad7485de9452ab269e12e8e392037ee58d5e",
+          "before": 5004,
+          "after": 5005,
+          "removed": 0,
+          "modified": 0,
+          "ci": "pending current head"
+        },
+        "following": {
+          "pr": 1423,
+          "head": "bdb1f71e2569e9c3fd7e9499450af9af10e7d981",
+          "ci": "4/4 prior head; serial reconcile after 1422"
+        },
+        "localCombinedRuntime": "all four IDs exact search, restore saved routine, no formula/approval, alias tests passed with latest main code and active formula data"
+      },
+      "discoveryIdentityReview": {
+        "id": "lookup:innisfree:106469",
+        "officialUrl": "https://www.innisfree.com/kr/ko/dp/product/106469",
+        "status": "official Korean 200mL PDP explicitly 판매중지/구매불가, recent OY and Glowpick identify product. Do not infer product discontinuation from one seller SKU; do not add duplicate; current alternate 104789 direct page inaccessible, keep archive/identity until exact current listing is verified.",
+        "alternatives": [
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000249781",
+          "https://www.glowpick.com/products/187835/details"
+        ]
+      },
+      "puritoRemaining": "Prior three exact maker disclosures remain; new Hwahae cleanser 2127132 corroborates identity only, explicitly prohibits unauthorized commercial reuse, direct retail PDP unavailable. Recent ShinsegaeV exact name grid and manufacturer pages remain valid, no new source ID or stock claimed.",
+      "production": {
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "ready": true,
+        "alias": "dearsince.vercel.app",
+        "lastCreated": "2026-12-30T03:46:55.070Z",
+        "notBefore": "2026-12-30T09:46:55.070Z",
+        "mainCI": [
+          52723059325,
+          52723059297
+        ],
+        "noNewDeploy": true,
+        "reason": "6-hour window not yet reached; latest main app checks pending. Production must be coordinated independently after request interval/current CI/5-state guard."
+      },
+      "newExternalVerifiedSearch": 0,
+      "newSearchMain": 1,
+      "newPhotoIntake": 0,
+      "newFormulaIntake": 0
     }
   },
   "queueExclusions": {
