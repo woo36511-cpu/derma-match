@@ -67,11 +67,12 @@ test.each(listings)("searches, filters, and restores $name", listing => {
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(query, 20, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  if (item.id === "listed:3ece0d2bd67c03c9c2e2818a") {
-    expect(readOfficialFormula(null, item, Date.parse("2026-12-30T21:56:07Z")).ingredients).toHaveLength(38);
-  } else {
-    expect(readOfficialFormula(null, item)).toBeNull();
-  }
+  const reviewedFormula = item.id === "listed:3ece0d2bd67c03c9c2e2818a";
+  const actualFormula = reviewedFormula
+    ? readOfficialFormula(null, item, Date.parse("2026-12-30T21:56:07Z"))
+    : readOfficialFormula(null, item);
+  expect(actualFormula?.ingredients?.length ?? null).toBe(reviewedFormula ? 38 : null);
+  expect(actualFormula === null).toBe(!reviewedFormula);
   expect(products.some(candidate => candidate.id === item.id)).toBe(false);
   expect(getRankedProductCandidates(category, 30).map(candidate => candidate.id)).not.toContain(item.id);
 });

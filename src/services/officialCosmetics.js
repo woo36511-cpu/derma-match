@@ -3,6 +3,15 @@ import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 const hosts = { 아누아: "anua.kr", 마녀공장: "www.manyo.co.kr" };
 const types = ["cleanser", "toner", "serum", "moisturizer"];
 
+// A reviewed Korean label may include an explicitly declared former ingredient name.
+// Preserve the exact source text and hash; never allow arbitrary colon-delimited text or
+// this annotation in unreviewed live API input.
+function isIngredientDeclaration(value, fromCatalog) {
+  if (typeof value !== "string" || (value.length < 2 && value !== "금") || value.length >= 100) return false;
+  if (/^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(value)) return true;
+  return fromCatalog && /^[\p{L}\p{N}/+\-,. %·]+\(구명칭:[\p{L}\p{N}/+\-,. %·]+\)$/u.test(value);
+}
+
 export function supportsOfficialFormula(product) {
   return Boolean(product?.name && types.includes(product.category) && Object.keys(hosts).some(brand => product.name.startsWith(brand)));
 }
@@ -41,7 +50,7 @@ export function readOfficialFormula(evidence, product, now = Date.now()) {
         !publishedWithoutVolume) ||
       typeof evidence.hydrationSignal !== "boolean" ||
       !Array.isArray(evidence.ingredients) || evidence.ingredients.length < 1 || evidence.ingredients.length > 135 ||
-      !evidence.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100 && /^[*\p{L}\p{N}/+()\-,. %·]+$/u.test(i))) return null;
+      !evidence.ingredients.every(i => isIngredientDeclaration(i, fromCatalog))) return null;
   const knownSize = typeof product.volume === "string" ? product.volume.trim().match(/^(\d+(?:\.\d+)?)\s*(ml|g)$/i) : null;
   if (knownSize && `${Number(knownSize[1])}${knownSize[2].toLowerCase()}` !== evidence.volume) return null;
   const checked = Date.parse(evidence.checkedAt);
