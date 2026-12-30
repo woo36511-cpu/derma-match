@@ -79,11 +79,27 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
     const report=join(dir,'review.json'),out=join(dir,'verified.json'),archive=join(dir,'archive.json');
     const checkedAt='2026-12-05T12:00:00Z';
     const rows={};
+    // Reviewed Purito products require the actual Korean statutory identity
+    // fields; a generic three-row mock is deliberately insufficient.
+    const puritoFixtures = new Map([
+    ['listed:086400a1745c1b1811423eeb', { name: '퓨리토 원더 릴리프 센텔라 토너 언센티드', heading: '원더 릴리프 센텔라 토너 언센티드', volume: '200 mL / 30 mL', manufacturer: '옥시젠디벨롭먼트(주)', ingredients: ["정제수","부틸렌글라이콜","펜틸렌글라이콜","다이프로필렌글라이콜","1,2-헥산다이올","병풀추출물(6,000 ppm)","소듐하이알루로네이트","판테놀","마데카소사이드","아시아티코사이드","마데카식애씨드","아시아틱애씨드","트레할로오스","카보머","알란토인","알지닌","에틸헥실글리세린","다이소듐이디티에이","쇠비름추출물"] }],
+    ['listed:8664c330f89ee9f6ac14078e', { name: '퓨리토 오트 피디알엔 젠틀 리파이닝 토너', heading: '오트 피디알엔 젠틀 리파이닝 토너', volume: '200 mL', manufacturer: '나우코스(주)', ingredients: ["귀리씨수(80%)","정제수","메도우폼씨오일","부틸렌글라이콜","1,2-헥산다이올","하이드록시아세토페논","하이드로제네이티드레시틴","폴리글리세릴-3메틸글루코오스다이스테아레이트","폴리글리세릴-10올리에이트","글리세린","판테놀","다이포타슘글리시리제이트","귀리추출물(130 ppm)","베타-글루칸(40 ppm)","소듐파이테이트","소듐디엔에이(5 ppm)","에틸헥실글리세린","알지닌","시트릭애씨드"] }],
+    ]);
     for(const p of parserReady){
-      const html='<table><tr><th>제품명</th><td>'+p.name+'</td></tr><tr><th>용량</th><td>'+p.volume+'</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 베타인</td></tr></table>';
+      const generic='<table><tr><th>제품명</th><td>'+p.name+'</td></tr><tr><th>용량</th><td>'+p.volume+'</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 베타인</td></tr></table>';
+      const exact=puritoFixtures.get(p.id);
+      const row=(k,v)=>'<tr><th>'+k+'</th><td>'+v+'</td></tr>';
+      const label=exact?'화장품법에 따라 기재•표시하여야 하는 모든 성분':'전성분';
+      const declaredSize=exact?exact.volume:p.volume;
+      const html=exact?'<h1>'+exact.heading+'</h1><table class="product-single__abstract-data">'+
+        row('제품명',exact.name)+row('용량 및 중량',declaredSize)+row('제조국','대한민국')+
+        row('화장품책임판매업자 및 화장품제조업자','하이네이처(주) / '+exact.manufacturer)+
+        row(label,exact.ingredients.join(', '))+'</table>':generic;
+      if(exact) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
       const result=analyzeOfficialFormula(html,p);
-      assert.equal(result.status,'formula_analysis_ready_for_review');
-      for(const bad of [html.replace('<td>'+p.volume+'</td>','<td>999ml</td>'),html.replace('전성분','주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed');
+      assert.equal(result.status,'formula_analysis_ready_for_review',p.id);
+      if(exact) assert.deepEqual(result.ingredients,exact.ingredients,p.id);
+      for(const bad of [html.replace('<td>'+declaredSize+'</td>','<td>999ml</td>'),html.replace(label,'주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed',p.id);
       rows[p.id]={...result,name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:checkedAt};
     }
     assert.ok(parserReady.length>=7);
