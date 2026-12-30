@@ -101737,6 +101737,74 @@
     }
   },
   "publication": {
+    "latestBrandAudit20261230_1250": {
+      "checkedAt": "2026-12-30T03:49:47Z",
+      "main": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+      "regularPublication": {
+        "run": 52659337751,
+        "success": true,
+        "searchBefore": 4496,
+        "searchAfter": 4510,
+        "searchRowsAdded": 14,
+        "searchRowsRemoved": 0,
+        "knownOutOfScopeAdded": 1,
+        "formulaRegistryChanged": false,
+        "photoMapChanged": false,
+        "successfulBuild": true,
+        "reactPassed": 3732,
+        "reactSuitesPassed": 430,
+        "isolatedFormulaTestsFailed": 86
+      },
+      "production": {
+        "id": "dpl_8NWV8BkRj3FWYZiFFjd7Z2kYTHz3",
+        "sha": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "alias": "dearsince.vercel.app",
+        "state": "READY",
+        "requestAt": "2026-12-30T03:46:55.070Z",
+        "readyAt": "2026-12-30T03:47:31.214Z",
+        "todayKstRequests": 1,
+        "nextEligibleAt": "2026-12-30T09:46:55.070Z",
+        "realSearchSamples": [
+          {
+            "id": "lookup:mixsoon:581",
+            "volume": "50ml",
+            "found": true,
+            "addToRoutineButtonVisible": true
+          },
+          {
+            "id": "lookup:haedals:50",
+            "volume": "200ml",
+            "found": true,
+            "addToRoutineButtonVisible": true
+          }
+        ],
+        "savedRecordsTouched": 0,
+        "saveAndRecommendationRetestStatus": "pending"
+      },
+      "scopeIssue": {
+        "id": "lookup:ceraveus:psoriasis-cleanser",
+        "sourceMarket": "US",
+        "source": "https://www.cerave.com/skincare/cleansers/psoriasis-cleanser",
+        "observedInProductionSearch": true,
+        "fixPr": 1416,
+        "status": "full CI pending"
+      },
+      "paula": {
+        "pr": 1413,
+        "head": "ef9575288d325b521c42a1c6027e8c330406f82f",
+        "base": "84fd04638ffb85c5475e06e1264d131ff5e08f75",
+        "before": 5002,
+        "after": 5003,
+        "priorRowsPreserved": 5002,
+        "status": "new full CI pending"
+      },
+      "discovery": {
+        "run": 52672386359,
+        "artifact": 18207653858,
+        "rows": 4388,
+        "changedProductRows": 0
+      }
+    },
     "latestBrandAudit20261230_1145": {
       "checkedAt": "2026-12-30T02:45:18Z",
       "main": "5c97a02da532a69ddcdc3ea8c7a7ab26c784fd73",
