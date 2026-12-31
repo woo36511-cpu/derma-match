@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T06:44:00Z",
-  "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
+  "updatedAt": "2026-12-31T10:49:22Z",
+  "baseCommit": "0df59c01f7af3c0ec33a1ed80d539729491af7b4",
   "queue": [
     {
       "key": "비오투름",
@@ -91950,7 +91950,7 @@
         "Paula's Choice",
         "PAULAS CHOICE"
       ],
-      "checkedAt": "2026-12-22T13:52:18Z",
+      "checkedAt": "2026-12-31T10:49:22Z",
       "status": "partial",
       "sources": [
         {
@@ -92011,6 +92011,57 @@
           "notes": "국내 올리브영 473ml 단품 구매 버튼과 현재 표시 48,000원 확인. 기존 237ml ID와 별개 판매처 SKU. 처방 동일성 미추정. 공식 목록의 355ml 토너는 용량 옵션 신호이며 독립 국내 판매 SKU 미확인.",
           "pr": 1402,
           "prHead": "55aa62d8a2cc92972654b208c43cb3377d9c7613"
+        },
+        {
+          "id": "listed:f3b440b89d6a8ab2e9ed402b",
+          "name": "폴라초이스 리지스트 클렌저 - 중건성",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "cleanser",
+          "volume": "190ml",
+          "sourceProductId": "760-7600",
+          "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-31T10:49:22Z",
+          "stockStatus": "domestic_full_size_buy_control_observed",
+          "registration": "search_pr_ci_pending",
+          "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw6bc6d5f0/images/2026_renewal_thumbs/7600.png?sw=1000&sh=1000&sm=fit",
+          "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "pr": 1440,
+          "prHead": "7e867f6f7d1267881157352d89349503dff7da85",
+          "evidenceUrls": [
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
+            "https://www.glowpick.com/products/139735/details"
+          ],
+          "notes": "공식 한국어 상세에서 SKU별 190ml 기본 본품 판매 옵션 확인. 30ml 미니, 구명칭 및 기존 다른 제품 ID와 분리."
+        },
+        {
+          "id": "listed:ff08f9d403a183b451a201fe",
+          "name": "폴라초이스 리지스트 클렌저 - 지복합성",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "cleanser",
+          "volume": "190ml",
+          "sourceProductId": "783-7830",
+          "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-31T10:49:22Z",
+          "stockStatus": "domestic_full_size_buy_control_observed",
+          "registration": "search_pr_ci_pending",
+          "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw0182d7f8/images/2026_renewal_thumbs/7830.png?sw=1000&sh=1000&sm=fit",
+          "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "pr": 1440,
+          "prHead": "7e867f6f7d1267881157352d89349503dff7da85",
+          "evidenceUrls": [
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
+            "https://www.hwahae.co.kr/products/1839372",
+            "https://www.glowpick.com/products/139743/details"
+          ],
+          "notes": "공식 한국어 상세에서 SKU별 190ml 기본 본품 판매 옵션 확인. 30ml 미니, 구명칭 및 기존 다른 제품 ID와 분리."
         }
       ],
       "unconfirmed": [
@@ -111397,6 +111448,65 @@
         "nextEligibleAt": "2026-12-31T10:44:51.108Z"
       },
       "next": "Finish Paula’s Choice 190ml exact SKU and source/photo/formula handoff, continue other category rows. Confirm standard next publication."
+    },
+    "latestBrandAudit20261231_1949": {
+      "checkedAt": "2026-12-31T10:49:22Z",
+      "main": "0df59c01f7af3c0ec33a1ed80d539729491af7b4",
+      "watch": {
+        "run": 52947246449,
+        "artifact": 18323101145,
+        "ids": 4391,
+        "newIds": 0,
+        "removedIds": 0,
+        "changedImageOnly": 24
+      },
+      "publication": {
+        "run": 52927308306,
+        "conclusion": "success",
+        "publishedSearch": 1,
+        "publishedFormula": 0,
+        "publishedPhoto": 0,
+        "publishedLookupId": "lookup:biodance:836",
+        "appTests": 3785,
+        "appSuites": 444,
+        "build": "success",
+        "formulaLaneStagingFailures": 87
+      },
+      "production": {
+        "deployId": "dpl_HapPHsTproguw5jwpnwsyYANhzmQ",
+        "sha": "0df59c01f7af3c0ec33a1ed80d539729491af7b4",
+        "state": "READY",
+        "domain": "dearsince.vercel.app",
+        "requestedAt": "2026-12-31T10:45:52.107Z",
+        "readyAt": "2026-12-31T10:46:34.198Z",
+        "nextEligibleAt": "2026-12-31T16:45:52.107Z",
+        "verifiedSearchCount": 9462,
+        "verifiedLookupId": "lookup:biodance:836",
+        "routineAddReloadRestore": true,
+        "testEntryRemoved": true,
+        "existingRecommendationAndFormulaCardVerified": true
+      },
+      "search": {
+        "pr": 1440,
+        "head": "7e867f6f7d1267881157352d89349503dff7da85",
+        "newProposedIds": [
+          "listed:f3b440b89d6a8ab2e9ed402b",
+          "listed:ff08f9d403a183b451a201fe"
+        ],
+        "existingSizeCorrections": [
+          "lookup:huxley:233",
+          "lookup:huxley:234"
+        ],
+        "photoIntakeCommit": "eb28759ccdab8c4b397ea4f176f2689c37582c15",
+        "formulaIntakeCommit": "15c92c9be404c3d9a01731e7a55ffabae3a02a26",
+        "newMainRegistrations": 0
+      },
+      "supplementary": {
+        "hwahae": "1839372 지복합성 190ml 식별 일치",
+        "glowpick": "139735/139743은 구명칭과 용량의 보완 단서",
+        "oliveyoung": "리지스트 동일 SKU 확인 없음. 기존 스킨 발란싱 목록은 중복 제외."
+      },
+      "next": "폴라초이스 두 세안제 검색 PR CI, 기존 118ml 지복합성 토너 중복 제외, 767/923/125 토너 및 세럼·크림 미처리 국내 원출처 계속 검토."
     }
   },
   "queueExclusions": {
