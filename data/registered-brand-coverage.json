@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T12:43:29Z",
-  "baseCommit": "b2506674087351be326735cf40b46cead4dfc86b",
+  "updatedAt": "2026-12-31T13:42:40Z",
+  "baseCommit": "f4be79d7fcb9097b2c0ebeb197340e456eef98d1",
   "queue": [
     {
       "key": "비오투름",
@@ -91950,7 +91950,7 @@
         "Paula's Choice",
         "PAULAS CHOICE"
       ],
-      "checkedAt": "2026-12-31T12:43:29Z",
+      "checkedAt": "2026-12-31T13:42:40Z",
       "status": "partial",
       "sources": [
         {
@@ -91979,10 +91979,10 @@
         }
       ],
       "categories": {
-        "cleanser": "공식 색인 6행(클렌징밤 1 제외), 기존 2종 재확인, 직접 본문 미확인 신규 3종 및 대용량 옵션",
+        "cleanser": "CALM 919-9190 198ml 국내 확인 #1446, RESIST 2종 #1440 main 병합. 473ml 기존 ID 배포 SHA 포함. 공식 전체목록 추가 범위 대조 필요.",
         "toner": "국내 3종 추가 병합 #1441, 기존 지복합성 118ml 유지. 나머지 355ml 옵션 확인 대기.",
-        "serum": "캄 리페어링 30ml 본품 직접 확인, #1444 CI 대기. 리지스트 764/771 및 나머지 공식 집중케어 목록 확인 대기.",
-        "moisturizer": "캄 중건성/지복합성 60ml 본품 2종 확인, #1444 CI 대기. 기존 C5 및 나머지 공식 목록 대조 계속."
+        "serum": "CALM 372 #1444 main 병합, RESIST 764 30ml 본품 #1446 제안, 771 family URL 홈 리디렉트로 보류 (단종 확인 아님).",
+        "moisturizer": "CALM 925/922 #1444 main 병합. RESIST 2240 50ml 재입고 알림 #1446 제안. 공식 목록 나머지 본품 대조."
       },
       "candidates": [
         {
@@ -91997,7 +91997,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-29T12:58:20Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "production_sha_contains_search_row_ui_not_retested",
           "stockStatus": "domestic_single_item_order_controls_visible",
           "existingRelatedId": "listed:ac29555bda38b9da060fb69a",
           "officialIdentityUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/115-1150.html",
@@ -92010,7 +92010,9 @@
           ],
           "notes": "국내 올리브영 473ml 단품 구매 버튼과 현재 표시 48,000원 확인. 기존 237ml ID와 별개 판매처 SKU. 처방 동일성 미추정. 공식 목록의 355ml 토너는 용량 옵션 신호이며 독립 국내 판매 SKU 미확인.",
           "pr": 1402,
-          "prHead": "55aa62d8a2cc92972654b208c43cb3377d9c7613"
+          "prHead": "55aa62d8a2cc92972654b208c43cb3377d9c7613",
+          "mergeCommit": "f42cff8084a66eca5d61c2bf7c58453a93747a7b",
+          "productionSha": "0df59c01f7af3c0ec33a1ed80d539729491af7b4"
         },
         {
           "id": "listed:f3b440b89d6a8ab2e9ed402b",
@@ -92160,7 +92162,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T12:43:29Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "in_stock",
           "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw56d6f13e/images/2026_renewal_thumbs/9250.png?sw=1000&sh=1000&sm=fit",
           "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/925.html",
@@ -92171,9 +92173,10 @@
           ],
           "pr": 1444,
           "prHead": "a0962e38551c9d71a8b9fbcd73cf07b329fc630a",
-          "photoIntakeCommit": "00af84891d8dde04cc5092e17edcef3ea896e6a9",
-          "formulaIntakeCommit": "8768e8327bcecbe8ab677f32bb302a61fe5909e8",
-          "notes": "국내 공식 본품 기본 표시 용량 (60ml/30ml) 및 구매 또는 재입고 알림 확인. 미니 옵션과 처방 동일성은 추정하지 않음."
+          "photoIntakeCommit": "a54ea39e066704fbb90d5bfa8ec12edec424b6cf",
+          "formulaIntakeCommit": "e0992ddbe2c37bde3073b76b7b7d96e0c91d1fb4",
+          "notes": "국내 공식 본품 기본 표시 용량 (60ml/30ml) 및 구매 또는 재입고 알림 확인. 미니 옵션과 처방 동일성은 추정하지 않음.",
+          "mergeCommit": "f4be79d7fcb9097b2c0ebeb197340e456eef98d1"
         },
         {
           "id": "listed:76fe4d590a9e8e6eb61f5f60",
@@ -92187,7 +92190,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T12:43:29Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "restock_notice",
           "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw9ceb178e/images/2026_renewal_thumbs/9220.png?sw=1000&sh=1000&sm=fit",
           "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/922.html",
@@ -92198,9 +92201,10 @@
           ],
           "pr": 1444,
           "prHead": "a0962e38551c9d71a8b9fbcd73cf07b329fc630a",
-          "photoIntakeCommit": "00af84891d8dde04cc5092e17edcef3ea896e6a9",
-          "formulaIntakeCommit": "8768e8327bcecbe8ab677f32bb302a61fe5909e8",
-          "notes": "국내 공식 본품 기본 표시 용량 (60ml/30ml) 및 구매 또는 재입고 알림 확인. 미니 옵션과 처방 동일성은 추정하지 않음."
+          "photoIntakeCommit": "a54ea39e066704fbb90d5bfa8ec12edec424b6cf",
+          "formulaIntakeCommit": "e0992ddbe2c37bde3073b76b7b7d96e0c91d1fb4",
+          "notes": "국내 공식 본품 기본 표시 용량 (60ml/30ml) 및 구매 또는 재입고 알림 확인. 미니 옵션과 처방 동일성은 추정하지 않음.",
+          "mergeCommit": "f4be79d7fcb9097b2c0ebeb197340e456eef98d1"
         },
         {
           "id": "listed:372740c483915226c81fc5f2",
@@ -92214,7 +92218,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T12:43:29Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "in_stock",
           "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dwfcdb67f9/images/2026_renewal_thumbs/3720.png?sw=1000&sh=1000&sm=fit",
           "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/372.html",
@@ -92224,15 +92228,108 @@
           ],
           "pr": 1444,
           "prHead": "a0962e38551c9d71a8b9fbcd73cf07b329fc630a",
-          "photoIntakeCommit": "00af84891d8dde04cc5092e17edcef3ea896e6a9",
-          "formulaIntakeCommit": "8768e8327bcecbe8ab677f32bb302a61fe5909e8",
-          "notes": "국내 공식 본품 기본 표시 용량 (60ml/30ml) 및 구매 또는 재입고 알림 확인. 미니 옵션과 처방 동일성은 추정하지 않음."
+          "photoIntakeCommit": "a54ea39e066704fbb90d5bfa8ec12edec424b6cf",
+          "formulaIntakeCommit": "e0992ddbe2c37bde3073b76b7b7d96e0c91d1fb4",
+          "notes": "국내 공식 본품 기본 표시 용량 (60ml/30ml) 및 구매 또는 재입고 알림 확인. 미니 옵션과 처방 동일성은 추정하지 않음.",
+          "mergeCommit": "f4be79d7fcb9097b2c0ebeb197340e456eef98d1"
+        },
+        {
+          "id": "listed:a79a87d840fa03eba99a6073",
+          "name": "폴라초이스 리지스트 슈퍼 안티옥시던트 세럼",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "764",
+          "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/764.html",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-31T13:42:40Z",
+          "registration": "search_pr_ci_pending",
+          "stockStatus": "in_stock",
+          "officialPriceKRW": 79000,
+          "displayedPriceKRW": 63200,
+          "priceObservedAt": "2026-12-31T13:42:40Z",
+          "priceUse": "display_only_not_recommendation",
+          "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw521e0f05/images/2026_renewal_thumbs/7640.png?sw=1000&sh=1000&sm=fit",
+          "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/764.html",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "evidenceUrls": [
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/764.html"
+          ],
+          "pr": 1446,
+          "prHead": "6927b11214c56a374af807550730e1193121dc08",
+          "photoIntakeCommit": "d6f169ea8c38cb66f15bd6c3c4f62654e3fe94b6",
+          "formulaIntakeCommit": "bad6f4bf66a5d8f50108c2d0c7cdcb4217dd710f",
+          "notes": "공식 국내 본품 용량과 구매하기 직접 확인. 가격은 확인 시점만, 전성분·처방·사진 권리 미확인."
+        },
+        {
+          "id": "listed:1f5f4c1dfe1b43d1a9f4df5e",
+          "name": "폴라초이스 리지스트 베리어 리페어 장벽 크림",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceProductId": "2240",
+          "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/2240.html",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-31T13:42:40Z",
+          "registration": "search_pr_ci_pending",
+          "stockStatus": "restock_notice",
+          "officialPriceKRW": 69000,
+          "displayedPriceKRW": 69000,
+          "priceObservedAt": "2026-12-31T13:42:40Z",
+          "priceUse": "display_only_not_recommendation",
+          "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw6c73f68a/images/2026_renewal_thumbs/2240.png?sw=1000&sh=1000&sm=fit",
+          "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/2240.html",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "evidenceUrls": [
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/2240.html",
+            "https://www.glowpick.com/products/176138/details",
+            "https://www.29cm.co.kr/products/2717921"
+          ],
+          "pr": 1446,
+          "prHead": "6927b11214c56a374af807550730e1193121dc08",
+          "photoIntakeCommit": "d6f169ea8c38cb66f15bd6c3c4f62654e3fe94b6",
+          "formulaIntakeCommit": "bad6f4bf66a5d8f50108c2d0c7cdcb4217dd710f",
+          "notes": "공식 국내 본품 용량과 일시 품절·재입고 알림 직접 확인. 가격은 확인 시점만, 전성분·처방·사진 권리 미확인."
+        },
+        {
+          "id": "listed:7ba65e5973275463bb77dc0a",
+          "name": "폴라초이스 캄 울트라-젠틀 진정 클렌저",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "cleanser",
+          "volume": "198ml",
+          "sourceProductId": "919-9190",
+          "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/919-9190.html",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2026-12-31T13:42:40Z",
+          "registration": "search_pr_ci_pending",
+          "stockStatus": "in_stock",
+          "officialPriceKRW": 42000,
+          "displayedPriceKRW": 33600,
+          "priceObservedAt": "2026-12-31T13:42:40Z",
+          "priceUse": "display_only_not_recommendation",
+          "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw9f7888ae/images/2026_renewal_thumbs/9190.png?sw=1000&sh=1000&sm=fit",
+          "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/919-9190.html",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "evidenceUrls": [
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/919-9190.html"
+          ],
+          "pr": 1446,
+          "prHead": "6927b11214c56a374af807550730e1193121dc08",
+          "photoIntakeCommit": "d6f169ea8c38cb66f15bd6c3c4f62654e3fe94b6",
+          "formulaIntakeCommit": "bad6f4bf66a5d8f50108c2d0c7cdcb4217dd710f",
+          "notes": "공식 국내 본품 용량과 구매하기 직접 확인. 가격은 확인 시점만, 전성분·처방·사진 권리 미확인."
         }
       ],
       "unconfirmed": [
-        "공식몰 목록 및 상세 직접 열기 결과 로고 1줄만 반환; 검색 인덱스는 후보 실마리로만 사용. 실제 페이지네이션 및 사이트맵 미확인.",
         "대체 29CM 상품번호 106635도 직접 본문 0줄. 독립 상세 직접 확인 전 검색 등록하지 않음.",
-        "대용량 473ml 클렌저 및 355ml 토너는 기존 제품 옵션과 동일성 비교 대상으로 보존. 공식몰 집중케어 나머지 상품·크림 상세는 다음 재검토."
+        "대용량 473ml 클렌저 및 355ml 토너는 기존 제품 옵션과 동일성 비교 대상으로 보존. 공식몰 집중케어 나머지 상품·크림 상세는 다음 재검토.",
+        "공식 일부 상세 본품 직접 확인 성공. 전체 페이지 목록/페이지네이션 미완료. 771 30ml 기존 색인과 현재 홈 리디렉트 불일치; 독립 국내 현행 본품 출처 확인 대기."
       ],
       "unconfirmedCandidates": [
         {
@@ -92243,8 +92340,10 @@
           "sourceProductId": "783",
           "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783.html",
           "checkedAt": "2026-12-22T13:52:18Z",
-          "status": "index_hint_direct_detail_pending",
-          "discontinuedStatus": "unconfirmed"
+          "status": "merged_main_pending_production",
+          "discontinuedStatus": "unconfirmed",
+          "resolvedProductId": "listed:ff08f9d403a183b451a201fe",
+          "resolvedPr": 1440
         },
         {
           "brand": "폴라초이스",
@@ -92254,8 +92353,10 @@
           "sourceProductId": "760",
           "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760.html",
           "checkedAt": "2026-12-22T13:52:18Z",
-          "status": "index_hint_direct_detail_pending",
-          "discontinuedStatus": "unconfirmed"
+          "status": "merged_main_pending_production",
+          "discontinuedStatus": "unconfirmed",
+          "resolvedProductId": "listed:f3b440b89d6a8ab2e9ed402b",
+          "resolvedPr": 1440
         },
         {
           "brand": "폴라초이스",
@@ -92265,8 +92366,11 @@
           "sourceProductId": "919",
           "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/919.html",
           "checkedAt": "2026-12-22T13:52:18Z",
-          "status": "index_hint_direct_detail_pending",
-          "discontinuedStatus": "unconfirmed"
+          "status": "search_pr_ci_pending",
+          "discontinuedStatus": "unconfirmed",
+          "resolvedProductId": "listed:7ba65e5973275463bb77dc0a",
+          "resolvedPr": 1446,
+          "sourceDetailObserved": "https://www.paulaschoice.co.kr/paulas-choice-skincare/919-9190.html"
         },
         {
           "brand": "폴라초이스",
@@ -92276,8 +92380,9 @@
           "sourceProductId": "778",
           "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/778.html",
           "checkedAt": "2026-12-22T13:52:18Z",
-          "status": "index_hint_direct_detail_pending",
-          "discontinuedStatus": "unconfirmed"
+          "status": "already_listed_same_domestic_name_and_volume",
+          "discontinuedStatus": "unconfirmed",
+          "resolvedProductId": "listed:b8f77560d2abd8a00fb349e8"
         },
         {
           "brand": "폴라초이스",
@@ -92327,7 +92432,7 @@
           "sourceProductId": "925",
           "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/925.html",
           "checkedAt": "2026-12-22T13:52:18Z",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main_pending_production",
           "discontinuedStatus": "unconfirmed",
           "resolvedProductId": "listed:77aca3f5dcd4c3b580e24c8b",
           "resolvedPr": 1444
@@ -92340,7 +92445,7 @@
           "sourceProductId": "922",
           "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/922.html",
           "checkedAt": "2026-12-22T13:52:18Z",
-          "status": "search_pr_ci_pending",
+          "status": "merged_main_pending_production",
           "discontinuedStatus": "unconfirmed",
           "resolvedProductId": "listed:76fe4d590a9e8e6eb61f5f60",
           "resolvedPr": 1444
@@ -111789,6 +111894,95 @@
         "previousSuccess": 52953093139
       },
       "next": "Review remaining Paula's Choice indexed serum 764/771 and official moisturizer category; use latest discovery run when complete. Check #1444 exact head CI then merge only when cleared; no duplicate deploy."
+    },
+    "latestBrandAudit20261231_2237": {
+      "checkedAt": "2026-12-31T13:42:40Z",
+      "main": "f4be79d7fcb9097b2c0ebeb197340e456eef98d1",
+      "production": {
+        "id": "dpl_HapPHsTproguw5jwpnwsyYANhzmQ",
+        "readyState": "READY",
+        "target": "production",
+        "createdAt": 1798713952107,
+        "sha": "0df59c01f7af3c0ec33a1ed80d539729491af7b4",
+        "alias": [
+          "dearsince.vercel.app",
+          "derma-match-woominhyeok-s-projects.vercel.app",
+          "derma-match-git-main-woominhyeok-s-projects.vercel.app"
+        ],
+        "nextEarliestRequestKst": "2027-01-01T01:45:52.107+09:00"
+      },
+      "calmMerge": {
+        "pr": 1444,
+        "head": "a0962e38551c9d71a8b9fbcd73cf07b329fc630a",
+        "mergeCommit": "f4be79d7fcb9097b2c0ebeb197340e456eef98d1",
+        "successfulRuns": [
+          52966745679,
+          52966745895,
+          52966745722,
+          52966745763
+        ],
+        "existingRowsPreserved": 5016,
+        "newSearchIds": [
+          "listed:77aca3f5dcd4c3b580e24c8b",
+          "listed:76fe4d590a9e8e6eb61f5f60",
+          "listed:372740c483915226c81fc5f2"
+        ],
+        "gateAllFiveClear": true,
+        "photoIntakeCommit": "a54ea39e066704fbb90d5bfa8ec12edec424b6cf",
+        "formulaIntakeCommit": "e0992ddbe2c37bde3073b76b7b7d96e0c91d1fb4",
+        "searchPublishedCount": 0
+      },
+      "newSearch": {
+        "pr": 1446,
+        "head": "6927b11214c56a374af807550730e1193121dc08",
+        "proposedIds": [
+          "listed:a79a87d840fa03eba99a6073",
+          "listed:1f5f4c1dfe1b43d1a9f4df5e",
+          "listed:7ba65e5973275463bb77dc0a"
+        ],
+        "existingRowsPreserved": 5019,
+        "newRows": 3,
+        "photoIntakeCommit": "d6f169ea8c38cb66f15bd6c3c4f62654e3fe94b6",
+        "formulaIntakeCommit": "bad6f4bf66a5d8f50108c2d0c7cdcb4217dd710f",
+        "searchPublishedCount": 0
+      },
+      "watch": {
+        "run": 52965874014,
+        "status": "success",
+        "previousSuccess": 52953093139,
+        "artifact": 18329743475,
+        "coverageBrands": 177,
+        "products": 4391,
+        "newIds": 0,
+        "removedIds": 0,
+        "changedImageOnly": 11,
+        "employee1943Present": false
+      },
+      "sourceDiscovery": {
+        "oliveyoung": {
+          "searchPerformed": true,
+          "newVerifiedCandidates": 0
+        },
+        "hwahae": {
+          "searchPerformed": true,
+          "newVerifiedCandidates": 0
+        },
+        "glowpick": {
+          "searchPerformed": true,
+          "crossCheckIds": [
+            "listed:1f5f4c1dfe1b43d1a9f4df5e"
+          ],
+          "newVerifiedCandidates": 0
+        },
+        "official": {
+          "newVerifiedCandidates": 3,
+          "duplicateNewRows": 0,
+          "held": [
+            "771: family page redirected to homepage; no current full-size offer verified"
+          ]
+        }
+      },
+      "next": "Check #1446 exact head full CI; verify existing regular publication slot and production SHA before any deploy. Continue Paula official moisturizer/serum categories. No repeated image/formula inspection."
     }
   },
   "queueExclusions": {
