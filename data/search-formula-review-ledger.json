@@ -115568,7 +115568,8 @@
       "searchMergeCommit": "b2506674087351be326735cf40b46cead4dfc86b",
       "formulaCheckedAt": "2026-12-31T12:51:37Z",
       "formulaHoldReason": "국내 공식몰 190ml 전성분 모달 27개와 SSG 국내 190ml 법정 고시 28개가 상충. 토코페롤·아스코빌팔미테이트·프로필렌글라이콜 및 보존제 순서 차이. 해당 SKU의 현행 국내 후면 또는 책임판매업자의 적용일 정정 고시 확인 전 보류.",
-      "alternateDisclosureUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000602499830"
+      "alternateDisclosureUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000602499830",
+      "alternateVerificationLevel": "SSG public search index product information only; direct source text currently unreadable. Manufacturer page list observed directly. Neither version relationship nor lot applicability confirmed."
     },
     "listed:4a21f63da476ecfc6e94e8ec": {
       "id": "listed:4a21f63da476ecfc6e94e8ec",
@@ -128334,7 +128335,16 @@
         "formulaArtifact": 18329994093,
         "discoveryArtifact": 18329743475,
         "quantitativeArtifact": 18329839482,
-        "reportProducts": 9406
+        "reportProducts": 9406,
+        "deltaExcludingDateFields": {
+          "newIds": [
+            "listed:f3b440b89d6a8ab2e9ed402b",
+            "listed:ff08f9d403a183b451a201fe"
+          ],
+          "totalChangedIncludingNew": 4,
+          "activeAffected": 0,
+          "newReadyUnreviewed": 0
+        }
       },
       "vt": {
         "pr": 1433,
@@ -128414,13 +128424,15 @@
           "lookup:mediheal:1854"
         ],
         "exactOfficialReportAndRegistryOrderedIngredientsMatched": 6,
-        "standaloneApprovedAdded": 0
+        "standaloneApprovedAdded": 0,
+        "hashNotes": "The watch quantitative formulaHash uses a different representation on these rows. Exact product URL and ordered source arrays from the paired formula artifact match current registry byte-for-byte and every extracted amount chosen for the six rows is already inline. No new evidence or cross-hash remapping."
       },
       "newVerifiedRegistryEntries": 1,
       "newFormulaReviewPrEntries": 1,
       "newConflictHolds": 1,
       "zeroid325": "Existing verified domestic 240mL, 17 ingredients reused",
-      "anua117and377": "Prior exact listed identity holds preserved. No new manufacturer correction evidence."
+      "anua117and377": "Prior exact listed identity holds preserved. No new manufacturer correction evidence.",
+      "next": "Review officially registered Paula’s Choice Resist cleanser disclosures and remaining dry toner. Use cached formula evidence and preserve exact separate IDs. Track #1436 and #1445 current CI and replay before any additional main write."
     }
   }
 }
