@@ -18204,16 +18204,27 @@
       "sourceType": "official",
       "sourceName": "오가나셀 공식몰",
       "sourcePage": "https://oganacell.com/product/new-%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%ED%85%90%EC%85%98-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/767/",
-      "status": "direct_photo_reviewed",
+      "status": "explicit_source_restriction",
       "directImageReviewed": true,
       "productIdentityMatched": true,
       "productIdentifiable": true,
       "photoSuitabilityVerified": true,
       "reviewedAt": "2026-12-31T11:18:46+09:00",
       "visualEvidence": "Direct publicly indexed original rendered in web reader: single silver pump with red base, DERX REVITAL TENSION SKINBOOSTER 50ml, no person or added advertisement. Official indexed SKU 767 matches main/checkpoint. Previous HTTP 403 was for the separate listing page, not retried; no automated access authorization. Terms page inaccessible; current seed, approval and source map do not list known Oganacell restriction. No byte/hash or production browser check claimed.",
-      "sourceTermsUrl": "https://oganacell.com/member/agreement.html",
-      "sourceTermsStatus": "not_retrieved",
-      "nextAction": "Use existing guarded direct staging and actual browser/CI; no bypass of denied listing."
+      "sourceTermsUrl": "https://www.oganacell.com/member/agreement.html",
+      "sourceTermsStatus": "retrieved_article_22",
+      "nextAction": "Do not stage either visually matching restricted asset; find a genuinely distinct permitted photo or use brand-name fallback. Preserve prior visual review.",
+      "previousStatus": "direct_photo_reviewed",
+      "sourceRestriction": "Article 22(2): mall-owned assets cannot be commercially reused or provided to third parties without prior consent; existing policy.seed.json Oganacell scope corroborates. No consent asserted.",
+      "sourceRestrictionCheckedAt": "2026-12-31T12:21:47+09:00",
+      "alternativeSourceReview": {
+        "page": "https://www.theboiboy.com/product/new%EC%98%A4%EA%B0%80%EB%82%98%EC%85%80-%EB%8D%94%EB%A7%88%EC%95%8C%EC%97%91%EC%8A%A4-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%ED%85%90%EC%85%98-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-50ml/364/category/42/display/1/",
+        "image": "https://www.theboiboy.com/web/product/big/202605/42f527cf007e4e0ea802b76bb3bc934e.jpg",
+        "visualEvidence": "Original opened in web reader; same silver/red 50ml bottle, camera angle, label and composition as restricted official image. Not a verified distinct asset; no byte hash checked.",
+        "differentPhotoVerified": false,
+        "publicationAllowed": false,
+        "termsStatus": "not_retrieved"
+      }
     },
     {
       "checkedAt": "2026-12-31T11:18:46+09:00",
@@ -19017,5 +19028,28 @@
     "productionSha": "5f43f3609089ac1ec4a06663a2b7718aa358624a",
     "productionBrowserVerified": false,
     "mainWrite": false
+  },
+  "photoCollectionCheck20261231_1221": {
+    "checkedAt": "2026-12-31T12:21:47+09:00",
+    "mainObserved": "7fbc54ebbf70237711ab8651a828cc35bf2e614b",
+    "collectionRun": 52889192379,
+    "artifact": 18299195218,
+    "searchable": 9459,
+    "missingImageReference": 4135,
+    "sourceNotRegistered": 3896,
+    "actualAttempts": 0,
+    "reportedReady": 1,
+    "restrictedReadyIds": [
+      "listed:59b4e2153bad785b617a45d9"
+    ],
+    "eligibleNewReady": 0,
+    "published": 0,
+    "mainPhotoMapCount": 998,
+    "publicationRun": 52884428629,
+    "publicationStatus": "in_progress at check; earlier immutable snapshot",
+    "guardPR": 1389,
+    "sourceRestrictionCorrection": "Exact official terms retrieved; same-looking alternative rejected",
+    "mainWrite": false,
+    "productionBrowserRecheck": false
   }
 }
