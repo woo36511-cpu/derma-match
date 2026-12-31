@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:55:51Z",
+  "updatedAt": "2026-12-31T01:56:39Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -51995,6 +51995,51 @@
         },
         "retainedInMain": true,
         "reviewStatus": "requires_fresh_collector_recheck_no_automatic_hold_release"
+      },
+      "latestCurrentSourceRecheck": {
+        "checkedAt": "2026-12-31T01:56:39Z",
+        "sourceRun": 52875980399,
+        "formulaArtifact": 18293187700,
+        "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+        "alternateSourceUrl": "https://www.nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/category/57/display/1/",
+        "market": "KR",
+        "sku": "11",
+        "volume": "190ml",
+        "category": "cleanser",
+        "responsibleDistributor": "(주)탠덤스튜디오",
+        "ingredientCount": 46,
+        "orderedRawMatch": true,
+        "ingredientHash": "92f9e76e06704442bc60086a34a4c353dd085ea90e95ca9badda00f039fec6c8",
+        "formulaHash": "2c966589d2ed7a4782edcbfeee5eb6caa28fe7b975be97613c25fcc48556a9b5",
+        "priorRegistryCheckedAt": "2026-12-21T19:42:00.000Z",
+        "collectorObservation": {
+          "failureReason": "identity_fields_conflicting",
+          "declarationState": "absent",
+          "formulaChanged": false,
+          "attemptedAt": "2026-12-31T01:15:50.849Z"
+        },
+        "observation": "공식 SKU 11의 상품 제목 및 제품 추가설명 [제품명]/[전성분], 190mL, 국내 제조/책임판매업자 고시 확인. 원문을 쉼표+공백 경계로 나눈 46개 배열이 현재 main의 저장 배열과 주변 공백까지 완전히 일치하며 원료 순서, 판테놀 함량, 원본 해시는 동일. 상품 정보 고시 제품명 값이 비어 있으며 일반 자동 파서 충돌의 구체적인 DOM 원인은 미확인. 실제 새 처방 변경 근거 없음. 기검수 레코드 원본 보존, 공식 재검수 사실만 기록. 후속 신규 checkedAt 및 exact-source 정상 replay는 다른 공통 JSON PR들과 직렬 검증하고 기존 승인/보류를 임의 해제하지 않음.",
+        "recommendationHandoff": {
+          "existingTrial": {
+            "reusePr": 1228,
+            "formulaHash": "2c966589d2ed7a4782edcbfeee5eb6caa28fe7b975be97613c25fcc48556a9b5",
+            "status": "existing_review_only_source; same disclosed trial, no duplicate input; full report, test method and current lot match unconfirmed"
+          },
+          "newOptionalClaim": {
+            "ingredient": "호호바씨오일",
+            "manufacturerLabel": "호호바 오일 2%",
+            "value": 2,
+            "unit": "%",
+            "basis": "제조사 개별 원료 함유량 설명; 혼합물 환산 없음",
+            "source": "alternateSourceUrl",
+            "status": "manufacturer_public_claim_only; no ranking or approval effect"
+          },
+          "panthenol": "기존 전성분 원문의 10,000ppm 유지, 중복 입력 없음",
+          "pH": "약산성 설명; 수치·측정조건 미표시, 측정값 생성 금지"
+        },
+        "status": "same_formula_source_recheck_recorded_pending_serial_registry_and_actual_replay",
+        "approvedForRecommendation": false,
+        "productionChange": false
       }
     },
     {
@@ -103215,8 +103260,8 @@
     },
     {
       "pr": 1432,
-      "head": "9369a95bf1830a2b1519d017434f1d3a5e8b2606",
-      "base": "c41d44772525a7230339ee053a9e9bc448aeaf33",
+      "head": "fde790e18503f7a90e3b73717c3d08797f6c61bb",
+      "base": "7fbc54ebbf70237711ab8651a828cc35bf2e614b",
       "lookupIds": [
         "listed:6a730ba537ba459ea5bfd559",
         "listed:3ece0d2bd67c03c9c2e2818a",
@@ -103229,54 +103274,54 @@
         "listed:f628d1866fdc62d7ce9d758f",
         "listed:9aef4f4ba8dace20dfb6d741"
       ],
-      "status": "latest_main_synchronized_lint_repaired_full_ci_pending",
+      "status": "updated_existing_pr_latest_main_full_ci_pending",
       "prUrl": "https://github.com/woo36511-cpu/derma-match/pull/1432",
       "localTestsPassed": 51,
       "latestRemoteChecks": [
         {
-          "id": 52865339129,
+          "id": 52880716932,
           "name": "Formula publication replay (read only)",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 52865339222,
-          "name": "Product and app regression checks",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 52865339074,
-          "name": "Basic care approval contract review",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 52865339200,
-          "name": "Serial Bioderma evidence verification",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 52865339136,
+          "id": 52880716927,
           "name": "Qualification evidence dry run",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 52865339150,
-          "name": "Serial evidence three batches verification",
+          "id": 52880717270,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 52880716922,
+          "name": "Serial Bioderma evidence verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 52865339092,
+          "id": 52880717040,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52880716957,
           "name": "Serial Manyo evidence verification",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 52865339155,
+          "id": 52880716885,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52880716905,
           "name": "Qualification approval proposal",
           "status": "completed",
           "conclusion": "success"
@@ -103301,7 +103346,7 @@
         "archiveCount": 306,
         "archiveIdentical": true
       },
-      "nextAction": "현재 head 전체 CI 및 실제 원격 replay 검사 후 최신 main/5상태 확인·SHA 고정 병합. 과거 lint 실패 head 재실행 금지. #1433 공유 JSON 직렬 통합.",
+      "nextAction": "최신 head 6/8 성공, 실제 원격 replay 52880716932 및 앱 CI 52880717270 확인 후 최신 main과 보존 검증, 바로 직전 publication 5상태 가드 및 SHA 고정 병합. 이후 #1433과 #1336 직렬 통합. 신규 Nomadia 재검수는 현재 PR에 겹쳐 다시 CI 실행하지 않음.",
       "lintRepair": {
         "runId": 52848612782,
         "jobId": 163621125131,
@@ -103316,7 +103361,8 @@
         "localExactFormulaChecks": 4,
         "oldNumeric78Preserved": true,
         "status": "unconditional assertions locally validated, corrected head pushed nonforce; old replay 439/439 and app 3772/3772 passed tests then same lint error"
-      }
+      },
+      "previousHead": "9369a95bf1830a2b1519d017434f1d3a5e8b2606"
     },
     {
       "pr": 1433,
@@ -124201,6 +124247,400 @@
         "anua295": "merged prior, no repeat"
       },
       "next": "#1432 and #1433 currently in CI, no duplicate execution; #1336 old head all 8 passed but main advanced, serial synchronization needed. Preserve all proof and IDs."
+    },
+    "latestReplay20261231_1055": {
+      "checkedAt": "2026-12-31T01:56:39Z",
+      "currentMain": "7fbc54ebbf70237711ab8651a828cc35bf2e614b",
+      "registry": {
+        "active": 657,
+        "listedSources": 338,
+        "archiveOnly": 219,
+        "reviewedSourceProofs": 201
+      },
+      "source": {
+        "runId": 52875980399,
+        "formulaArtifact": 18293187700,
+        "priorFormulaArtifact": 18286973872,
+        "quantArtifact": 18294115789,
+        "priorQuantArtifact": 18288256046,
+        "checkedAt": "2026-12-31T01:15:50.849Z",
+        "formulaRows": 9400,
+        "semanticDiffExcludingAttemptedAt": 93,
+        "allChangedUnresolved": true,
+        "identityMismatch": 55,
+        "identityConflict": 34,
+        "identityUnreadable": 4,
+        "activeAffected": [
+          {
+            "id": "lookup:nomadia:11",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:cd405caeca03cffbd67fe2ce",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:ea5daaa1fd348fceae4779f8",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://m.graymelin.com/product/%EC%B9%B4%EB%86%80%EB%9D%BC-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-500ml-%EB%B8%94%EB%9E%99%ED%97%A4%EB%93%9C%EC%A0%9C%EA%B1%B0/234/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:770acc5977d3969eab1f6e7c",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.arocell.co.kr/product/detail.html?product_no=2186",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:3e939419099ca5435bc38420",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%A0%A0%ED%8B%80-%EC%9D%B5%EC%8A%A4%ED%8F%B4%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:2b62882fc63c04dbcc79bd05",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://purito.com/ko/product/new-%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%B9%B4%EB%B0%8D-%EC%A0%A4-%ED%81%AC%EB%A6%BC/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "listed:c7fa8bd286012d5700efd9a4",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%81%AC%EB%A6%BC-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/?sort=centella-asiatica",
+            "formulaChanged": false,
+            "declared": "absent"
+          }
+        ],
+        "archiveOnlyAffected": [
+          {
+            "id": "lookup:aplb:195",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%86%A0%EB%84%88/195/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:198",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%84%A0%EC%8A%A4%ED%81%AC%EB%A6%B0-spf50-pa/198/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:200",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/200/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:236",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%9A%B0%EB%A0%88%EC%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/236/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:237",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%ED%8C%90%ED%85%8C%EB%86%80-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/237/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:238",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%ED%8C%90%ED%85%8C%EB%86%80-%EB%A0%88%ED%8B%B0%EB%86%80-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/238/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:239",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%B9%84%ED%94%BC%EB%8B%A4-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/239/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:240",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EB%B9%84%ED%94%BC%EB%8B%A4-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/240/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:273",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%B9%B4%ED%8E%98%EC%9D%B8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/273/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:274",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%8A%A4%ED%94%BC%ED%81%98-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%83%B7-260-%EC%84%B8%EB%9F%BC/274/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:aplb:303",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%97%91%EC%86%8C%EC%A2%80-%EC%BD%9C%EB%9D%BC%EA%B2%90-ex-%ED%81%AC%EB%A6%BC/303/",
+            "formulaChanged": false,
+            "declared": "absent"
+          },
+          {
+            "id": "lookup:logicallyskin:48",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://logicallyskin.com/product/%ED%94%84%EB%A1%9C%ED%8E%98%EC%85%94%EB%84%90-%EC%84%A0%EB%B8%94%EB%A1%9D/48/",
+            "formulaChanged": false,
+            "declared": "single"
+          }
+        ],
+        "actualProductionChangeNotInferred": true
+      },
+      "four": {
+        "pr": 1432,
+        "priorHead": "9369a95bf1830a2b1519d017434f1d3a5e8b2606",
+        "head": "fde790e18503f7a90e3b73717c3d08797f6c61bb",
+        "base": "7fbc54ebbf70237711ab8651a828cc35bf2e614b",
+        "syncNonForce": true,
+        "mainChangedOnlyFiveSearchRelatedPaths": true,
+        "prSevenFormulaPathsBaseUnchanged": true,
+        "previousHeadChecks": 8,
+        "previousActualReplay": {
+          "before": 661,
+          "after": 575,
+          "reviewOnly": 86,
+          "archiveCount": 306
+        },
+        "latestChecks": [
+          {
+            "id": 52880716932,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52880716927,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52880717270,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 52880716922,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52880717040,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52880716957,
+            "name": "Serial Manyo evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52880716885,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52880716905,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "merged": false,
+        "status": "6/8; actual current replay and app CI pending"
+      },
+      "vt": {
+        "pr": 1433,
+        "head": "be39fc72511c338f4f8b45b0e0e0ce0c565c14b5",
+        "previousChecksSuccess": 8,
+        "sharedFilesRequireSerialIntegration": true,
+        "merged": false
+      },
+      "ooznary": {
+        "pr": 1336,
+        "head": "1dfe6a9682d51b82f24329d9f3f9a1b813fddf0d",
+        "previousChecksSuccess": 8,
+        "merged": false,
+        "requiresFreshMainSerialAppend": true
+      },
+      "rechecks": {
+        "lookup:nomadia:11": {
+          "recordRef": "records[].latestCurrentSourceRecheck",
+          "observedFullCount": 46,
+          "exactOrderedRawMatch": true,
+          "status": "same_formula_source_recheck_recorded_pending_serial_registry_and_actual_replay"
+        },
+        "lookup:aplb:195": {
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%86%A0%EB%84%88/195/",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 페이셜 토너",
+          "volume": "160ml",
+          "officialSkuIdentityMatched": true,
+          "fullIngredientTextReadable": false,
+          "publicRetailPlatformCrossCheck": "올리브영, 화해, 글로우픽 공개 검색 및 국내 공식몰 대조; 정확한 국내 현행 전체 표시 미확인. 플랫폼 정보 자동복제 없음.",
+          "alternativeSourceGap": "해외 판매처 기존 한국어 라벨 이미지의 책임판매업자/국내 버전 일치 미확인 및 전체 원문 미판독. 국내 원출처로 채택하지 않음.",
+          "status": "archive_only_hold_no_new_formula"
+        },
+        "lookup:aplb:200": {
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80/200/",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 페이셜 클렌저",
+          "volume": "80ml",
+          "officialSkuIdentityMatched": true,
+          "fullIngredientTextReadable": false,
+          "publicRetailPlatformCrossCheck": "올리브영, 화해, 글로우픽 공개 검색 및 국내 공식몰 대조; 정확한 국내 현행 전체 표시 미확인. 플랫폼 정보 자동복제 없음.",
+          "alternativeSourceGap": "국내 현행 제품 전체 고시/라벨 미확인",
+          "status": "archive_only_hold_no_new_formula"
+        },
+        "lookup:aplb:236": {
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%9A%B0%EB%A0%88%EC%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/236/",
+          "name": "에이피엘비 aplb 우레아 히알루론산 페이셜 크림",
+          "volume": "55ml",
+          "officialSkuIdentityMatched": true,
+          "fullIngredientTextReadable": false,
+          "publicRetailPlatformCrossCheck": "올리브영, 화해, 글로우픽 공개 검색 및 국내 공식몰 대조; 정확한 국내 현행 전체 표시 미확인. 플랫폼 정보 자동복제 없음.",
+          "alternativeSourceGap": "국내 현행 제품 전체 고시/라벨 미확인",
+          "status": "archive_only_hold_no_new_formula"
+        },
+        "lookup:aplb:237": {
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%ED%8C%90%ED%85%8C%EB%86%80-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/237/",
+          "name": "에이피엘비 aplb 판테놀 레티놀 앰플 세럼",
+          "volume": "40ml",
+          "officialSkuIdentityMatched": true,
+          "fullIngredientTextReadable": false,
+          "publicRetailPlatformCrossCheck": "올리브영, 화해, 글로우픽 공개 검색 및 국내 공식몰 대조; 정확한 국내 현행 전체 표시 미확인. 플랫폼 정보 자동복제 없음.",
+          "alternativeSourceGap": "국내 현행 제품 전체 고시/라벨 미확인",
+          "status": "archive_only_hold_no_new_formula"
+        }
+      },
+      "quantitative": {
+        "rows": 83,
+        "priorRows": 99,
+        "semanticChanged": 81,
+        "activeRegistered": 30,
+        "collectionErrors": 0,
+        "exactCurrentFullFormulaHashLinks": 8,
+        "inlineLabelCount": 29,
+        "links": [
+          {
+            "id": "lookup:mediheal:1861",
+            "formulaHash": "3163988dd63e89f618d76138467af47111e77468179fdc601630c4d9af1c688c",
+            "inlineLabels": 2,
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%A7%88%EB%8D%B0%EC%B9%B4%EC%86%8C%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%8D%94%EB%A7%88-%EC%84%B8%EB%9F%BC-50ml/1861/"
+          },
+          {
+            "id": "lookup:mediheal:1862",
+            "formulaHash": "409bb4fd7b8d3a395d3ce31f9ed5951c55ccdf5d602b3bdcf655cb647d8925cb",
+            "inlineLabels": 5,
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EB%8D%94%EB%A7%88-%EC%84%B8%EB%9F%BC-50ml/1862/"
+          },
+          {
+            "id": "lookup:mediheal:1863",
+            "formulaHash": "20bf2b69bf3cc24db638eba665b2a31649a9f0621700c264ebf26d999c2d92a4",
+            "inlineLabels": 1,
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%8D%94%EB%A7%88-%EC%84%B8%EB%9F%BC-50ml/1863/"
+          },
+          {
+            "id": "lookup:mediheal:502",
+            "formulaHash": "7244fbed3f1378334a9706fa14f0b7431a9fd9fb94658b2e6daf9fca51e7d598",
+            "inlineLabels": 4,
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%8D%94%EB%A7%88-%EC%95%B0%ED%94%8C-%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-50ml/502/"
+          },
+          {
+            "id": "lookup:mediheal:521",
+            "formulaHash": "76cddf400892fe00200d9838efa332ec8d46916a568810c68d1e882e41df5959",
+            "inlineLabels": 5,
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-40ml/521/"
+          },
+          {
+            "id": "lookup:mediheal:617",
+            "formulaHash": "2878ec80864714c0ef5a88f0f780d5d33db335f4dacf129c0d165b2af2bd7575",
+            "inlineLabels": 4,
+            "sourceUrl": "https://www.medihealshop.com/product/%ED%8B%B0%ED%8A%B8%EB%A6%AC-%EC%A7%84%EC%A0%95-%EC%9E%A5%EB%B2%BD-%EC%95%B0%ED%94%8C-50ml/617/"
+          },
+          {
+            "id": "lookup:mediheal:917",
+            "formulaHash": "c6d46b719de91f6b7af089c96b4c3ddce38ad65c4d54a23725e6476223dcbb9f",
+            "inlineLabels": 5,
+            "sourceUrl": "https://www.medihealshop.com/product/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%B9%84%ED%83%80%EB%AF%BC%EC%94%A8-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%84%B8%EB%9F%BC-100ml/917/"
+          },
+          {
+            "id": "lookup:numbuzin:59",
+            "formulaHash": "b178995628956c4859adde9b83b4a5b4327ec74e652b7161e502f08ea1585576",
+            "inlineLabels": 3,
+            "sourceUrl": "https://numbuzin.com/product/9%EB%B2%88-nad-bio-%EB%A6%AC%ED%94%84%ED%8C%85-%EC%9B%90%EC%95%A1-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/59/"
+          }
+        ],
+        "duplicateInputsCreated": 0,
+        "extraObservation": "Nomadia 11 jojoba oil 2% manufacturer claim in same formula source, qualitative 약산성; no new numerical pH; prior #1228 trial reused",
+        "automaticOtherHints": "75 rows lack exact current hash; no activation or ranking",
+        "scope": "no recommendation approval or formula duplication"
+      },
+      "pastChecks": {
+        "676": "merged",
+        "846": "merged",
+        "1352": "merged; integrated #1324 and #1333, no repeat",
+        "1353": "merged",
+        "1354": "merged",
+        "1355": "merged",
+        "1356": "merged search only, separate from formula"
+      },
+      "guardObservation": {
+        "in_progress": {
+          "count": 3,
+          "runs": []
+        },
+        "queued": {
+          "count": 5,
+          "runs": []
+        },
+        "waiting": {
+          "count": 0,
+          "runs": []
+        },
+        "requested": {
+          "count": 0,
+          "runs": []
+        },
+        "pending": {
+          "count": 0,
+          "runs": []
+        }
+      },
+      "next": "#1432 current full CI & replay, then #1433/#1336 serial; Nomadia same exact source fresh recertification and Purito parser identity issue individually, not force restoring. APLB remaining exact domestic label queue retained. No new recommendation approvals, search registrations, photos, user record changes, or deployment."
     }
   }
 }
