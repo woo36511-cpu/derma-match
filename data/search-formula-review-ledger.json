@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:50:50Z",
+  "updatedAt": "2026-12-31T09:50:14Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -73928,6 +73928,316 @@
         "approvalEffect": "none; ledger only not production"
       },
       "nextAction": "기존 listed 검수 소스 연결 및 직렬 PR에 기존 ACWELL 근거와 함께 반영; 안전/회귀/실제 replay/5상태 가드 통과 후 병합."
+    },
+    {
+      "id": "listed:c2ebf155cfa0c63265fbaa4e",
+      "name": "피토메르 로제비자쥐 젠틀 클렌징 폼",
+      "category": "cleanser",
+      "volume": "150ml",
+      "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+      "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+      "brand": "피토메르",
+      "sourceProductId": "499",
+      "originalText": "정제수, 글리세린, 코코-글루코사이드, 카프릴릴글루코사이드, 펜틸렌글라이콜, 폴리솔베이트20, 다마스크장미꽃수, 글리세릴올리에이트, 클로페네신, 향료, 시트릭애씨드, 씨솔트, 토코페롤, 하이드로제네이티드팜글리세라이즈시트레이트, 제라니올, 시트로넬올",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "코코-글루코사이드",
+        "카프릴릴글루코사이드",
+        "펜틸렌글라이콜",
+        "폴리솔베이트20",
+        "다마스크장미꽃수",
+        "글리세릴올리에이트",
+        "클로페네신",
+        "향료",
+        "시트릭애씨드",
+        "씨솔트",
+        "토코페롤",
+        "하이드로제네이티드팜글리세라이즈시트레이트",
+        "제라니올",
+        "시트로넬올"
+      ],
+      "listingUrl": "https://www.phytomerkorea.com/product/%EB%A1%9C%EC%A0%9C%EB%B9%84%EC%9E%90%EC%A5%90-%EC%A0%A0%ED%8B%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/499/category/159/display/1/",
+      "ingredientCount": 16,
+      "checkedAt": "2026-12-31T09:48:00Z",
+      "market": "KR",
+      "manufacturer": "CODIF INTERNATIONAL (피토메르 프랑스)",
+      "responsibleDistributor": "(주)비앤에스코스메틱",
+      "domesticOfficialSeller": "(주)비앤에스코스메틱",
+      "manufacturingCountry": "프랑스",
+      "identityReference": "공식 SKU499 국내 150ml 본품의 동일 상세에 연결된 1000×7786 원본 하단 법정 고시에서 제품명·용량·제조업자·책임판매업자·제조국 및 전체 성분 순서를 직접 판독. 공식 SKU387 클렌징 젤 150ml는 별개 (신세계면세점 110118000004 및 컬리 1000833358 고시를 폼에 전용하지 않음).",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "ledger_only_serial_publication_pending_not_main",
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": null,
+        "finishedProductTests": null,
+        "note": "공식 전성분 원문에 개별 함량 수치 없음. 확인되지 않은 pH 및 시험 결과 생성 금지."
+      },
+      "crossCheck": {
+        "oliveyoung": "공개 검색 250ml 로제비자쥐 토너는 별도 상품. 정확 본품 전체 고시 미발견.",
+        "hwahae": "정확 SKU 공개 검색에서는 다른 30ml 올리고포스 세럼만 확인; 해당 제품군 전체 고시는 미확인.",
+        "glowpick": "정확 SKU 전성분 공개 검색 근거 미확인."
+      },
+      "nextAction": "현재 기존 직렬 PR 이후 기존 listed 원장 연결, 전체 CI 및 실제 publication replay/5상태 가드 검증. 추천 승인 별도.",
+      "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+      "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+      "recommendationHandoff": {
+        "id": "listed:c2ebf155cfa0c63265fbaa4e",
+        "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+        "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+        "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+        "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
+    },
+    {
+      "id": "listed:500dda5982b7e6ee7871950a",
+      "name": "피토메르 올리고마린",
+      "category": "toner",
+      "volume": "250ml",
+      "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+      "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+      "brand": "피토메르",
+      "sourceProductId": "98",
+      "originalText": "정제수, 다이프로필렌글라이콜, 프로필렌글라이콜, 소듐클로라이드, 페녹시에탄올, 피이지-40하이드로제네이티드캐스터오일, 폴리솔베이트20, 클로페네신, 향료, 소듐시트레이트, 다이소듐이디티에이, 씨솔트, 나이아신아마이드, 징크설페이트, 소듐하이드록사이드, 버지니아풍년화추출물, 플랑크톤추출물, 시트릭애씨드",
+      "ingredients": [
+        "정제수",
+        "다이프로필렌글라이콜",
+        "프로필렌글라이콜",
+        "소듐클로라이드",
+        "페녹시에탄올",
+        "피이지-40하이드로제네이티드캐스터오일",
+        "폴리솔베이트20",
+        "클로페네신",
+        "향료",
+        "소듐시트레이트",
+        "다이소듐이디티에이",
+        "씨솔트",
+        "나이아신아마이드",
+        "징크설페이트",
+        "소듐하이드록사이드",
+        "버지니아풍년화추출물",
+        "플랑크톤추출물",
+        "시트릭애씨드"
+      ],
+      "listingUrl": "https://www.phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+      "ingredientCount": 18,
+      "checkedAt": "2026-12-31T09:48:00Z",
+      "market": "KR",
+      "manufacturer": null,
+      "responsibleDistributor": null,
+      "domesticOfficialSeller": "(주)비앤에스코스메틱",
+      "manufacturingCountry": null,
+      "identityReference": "공식 국내 토너 카테고리에서 SKU98 250ml 올리고마린 본품(OLIGOMARINE FLAWLESS-SKIN TONIC)으로 연결된 1000×8915 원본의 전성분 전체 표시 직접 확대 판독. 책임판매업자는 국내 공식몰 사업자 표기(법인명)와 동일하나 개별 제품 법정 제조업자/제조국은 미확인. 닥터스킨 1303179 및 스킨글로리 SKU12는 동일명 250ml 보완 식별만; 1000ml 타 SKU 및 부분 성분을 혼합하지 않음.",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "ledger_only_serial_publication_pending_not_main",
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": null,
+        "finishedProductTests": null,
+        "note": "공식 전성분 원문에 개별 함량 수치 없음. 확인되지 않은 pH 및 시험 결과 생성 금지."
+      },
+      "crossCheck": {
+        "oliveyoung": "공개 검색 250ml 로제비자쥐 토너는 별도 상품. 정확 본품 전체 고시 미발견.",
+        "hwahae": "정확 SKU 공개 검색에서는 다른 30ml 올리고포스 세럼만 확인; 해당 제품군 전체 고시는 미확인.",
+        "glowpick": "정확 SKU 전성분 공개 검색 근거 미확인."
+      },
+      "nextAction": "현재 기존 직렬 PR 이후 기존 listed 원장 연결, 전체 CI 및 실제 publication replay/5상태 가드 검증. 추천 승인 별도.",
+      "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+      "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+      "recommendationHandoff": {
+        "id": "listed:500dda5982b7e6ee7871950a",
+        "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+        "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+        "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+        "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
+    },
+    {
+      "id": "listed:771e2b39166b3ddb9d44f827",
+      "name": "피토메르 이드라 블루 워터세럼",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+      "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+      "brand": "피토메르",
+      "sourceProductId": "440",
+      "originalText": "정제수, 글리세린, 나이아신아마이드, 아이리쉬모스, 1,2-헥산다이올, 캐롭검, 셀룰로오스검, 펜틸렌글라이콜, 수크로오스, 포타슘클로라이드, 알란토인, 잔탄검, 부틸렌글라이콜, 에틸헥실글리세린, 아데노신, 소듐파이테이트, 칼슘락테이트, 소듐폴리아크릴로일다이메틸타우레이트, 소듐하이알루로네이트, 폴리글리세릴-4카프레이트, 폴리글리세릴-6카프릴레이트, 야니아 루벤스추출물, 미역추출물, 토코페롤, 아세틸헥사펩타이드-8",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "나이아신아마이드",
+        "아이리쉬모스",
+        "1,2-헥산다이올",
+        "캐롭검",
+        "셀룰로오스검",
+        "펜틸렌글라이콜",
+        "수크로오스",
+        "포타슘클로라이드",
+        "알란토인",
+        "잔탄검",
+        "부틸렌글라이콜",
+        "에틸헥실글리세린",
+        "아데노신",
+        "소듐파이테이트",
+        "칼슘락테이트",
+        "소듐폴리아크릴로일다이메틸타우레이트",
+        "소듐하이알루로네이트",
+        "폴리글리세릴-4카프레이트",
+        "폴리글리세릴-6카프릴레이트",
+        "야니아 루벤스추출물",
+        "미역추출물",
+        "토코페롤",
+        "아세틸헥사펩타이드-8"
+      ],
+      "listingUrl": "https://www.phytomerkorea.com/product/%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%B8%94%EB%A3%A8-%EC%9B%8C%ED%84%B0%EC%84%B8%EB%9F%BC-30ml/440/category/149/display/1/",
+      "ingredientCount": 25,
+      "checkedAt": "2026-12-31T09:48:00Z",
+      "market": "KR",
+      "manufacturer": null,
+      "responsibleDistributor": null,
+      "domesticOfficialSeller": "(주)비앤에스코스메틱",
+      "manufacturingCountry": null,
+      "identityReference": "공식 국내 SKU440 30ml 이드라 블루 워터세럼 본품 상세에 직접 연결된 1000×7480 원본의 전성분 전체란 직접 확대 판독. 기존 검색 ID/상품번호/용량 일치. 국내 공식몰 법인명 확인, 개별 제조업자/제조국 미확인. 올리고포스 이드라땅은 다른 제품으로 분리.",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "ledger_only_serial_publication_pending_not_main",
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": null,
+        "finishedProductTests": null,
+        "note": "공식 전성분 원문에 개별 함량 수치 없음. 확인되지 않은 pH 및 시험 결과 생성 금지."
+      },
+      "crossCheck": {
+        "oliveyoung": "공개 검색 250ml 로제비자쥐 토너는 별도 상품. 정확 본품 전체 고시 미발견.",
+        "hwahae": "정확 SKU 공개 검색에서는 다른 30ml 올리고포스 세럼만 확인; 해당 제품군 전체 고시는 미확인.",
+        "glowpick": "정확 SKU 전성분 공개 검색 근거 미확인."
+      },
+      "nextAction": "현재 기존 직렬 PR 이후 기존 listed 원장 연결, 전체 CI 및 실제 publication replay/5상태 가드 검증. 추천 승인 별도.",
+      "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+      "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+      "recommendationHandoff": {
+        "id": "listed:771e2b39166b3ddb9d44f827",
+        "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+        "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+        "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+        "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
+    },
+    {
+      "id": "listed:cff466d57bd5e5096b51697d",
+      "name": "피토메르 올리고퍼 유스크림",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+      "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+      "brand": "피토메르",
+      "sourceProductId": "481",
+      "originalText": "정제수, 글리세린, 카프릴릭/카프릭트라이글리세라이드, 세테아릴알코올, C10-18트라이글리세라이즈, 코코-카프릴레이트/카프레이트, 유럽개암씨오일, 마이크로크리스탈린셀룰로오스, 마카다미아씨오일폴리글리세릴-6에스터스베헤네이트, 글리세릴스테아레이트, 호호바에스터, 벤토나이트, 펜틸렌글라이콜, 다이메티콘, 해바라기씨왁스, 소듐스테아로일글루타메이트, 향료, 잔탄검, 클로페네신, 셀룰로오스검, 하이드록시아세토페논, 올리브오일데실에스터, 씨솔트, 토코페롤, 시트릭애씨드, 하이드롤라이즈드알진, 글리세릴라우레이트, 아데노신, 호스테일켈프추출물, 록샘파이어추출물, 폴리글리세린-3, 사카라이드아이소머레이트, 락틱애씨드, 해바라기씨오일, 스쿠알렌, 야니아 루벤스추출물, 페네틸알코올, 클로렐라 불가리스추출물, 하이드록시시트로넬알, 시트로넬올, 리날릴아세테이트, 테트라메틸아세틸옥타하이드로나프탈렌, 알파-아이소메틸아이오논, 레몬껍질오일, 터피네올, 리모넨, 트라이메틸사이클로펜테닐메틸아이소펜텐올, 리날룰, 센티드제라늄꽃오일, 피넨, 제라니올",
+      "ingredients": [
+        "정제수",
+        "글리세린",
+        "카프릴릭/카프릭트라이글리세라이드",
+        "세테아릴알코올",
+        "C10-18트라이글리세라이즈",
+        "코코-카프릴레이트/카프레이트",
+        "유럽개암씨오일",
+        "마이크로크리스탈린셀룰로오스",
+        "마카다미아씨오일폴리글리세릴-6에스터스베헤네이트",
+        "글리세릴스테아레이트",
+        "호호바에스터",
+        "벤토나이트",
+        "펜틸렌글라이콜",
+        "다이메티콘",
+        "해바라기씨왁스",
+        "소듐스테아로일글루타메이트",
+        "향료",
+        "잔탄검",
+        "클로페네신",
+        "셀룰로오스검",
+        "하이드록시아세토페논",
+        "올리브오일데실에스터",
+        "씨솔트",
+        "토코페롤",
+        "시트릭애씨드",
+        "하이드롤라이즈드알진",
+        "글리세릴라우레이트",
+        "아데노신",
+        "호스테일켈프추출물",
+        "록샘파이어추출물",
+        "폴리글리세린-3",
+        "사카라이드아이소머레이트",
+        "락틱애씨드",
+        "해바라기씨오일",
+        "스쿠알렌",
+        "야니아 루벤스추출물",
+        "페네틸알코올",
+        "클로렐라 불가리스추출물",
+        "하이드록시시트로넬알",
+        "시트로넬올",
+        "리날릴아세테이트",
+        "테트라메틸아세틸옥타하이드로나프탈렌",
+        "알파-아이소메틸아이오논",
+        "레몬껍질오일",
+        "터피네올",
+        "리모넨",
+        "트라이메틸사이클로펜테닐메틸아이소펜텐올",
+        "리날룰",
+        "센티드제라늄꽃오일",
+        "피넨",
+        "제라니올"
+      ],
+      "listingUrl": "https://www.phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%ED%8D%BC-%EC%9C%A0%EC%8A%A4%ED%81%AC%EB%A6%BC-50ml/481/category/153/display/1/",
+      "ingredientCount": 51,
+      "checkedAt": "2026-12-31T09:48:00Z",
+      "market": "KR",
+      "manufacturer": null,
+      "responsibleDistributor": null,
+      "domesticOfficialSeller": "(주)비앤에스코스메틱",
+      "manufacturingCountry": null,
+      "identityReference": "공식 국내 SKU481 50ml 올리고퍼 유스크림 본품 페이지 연결된 1000×10000 원본의 전체 전성분란 직접 확대 판독. 별도 올리고퍼 블래미쉬 30ml 해외 판매품 전성분 미사용. 국내 공식몰 법인명 확인, 개별 제조업자/제조국 미확인.",
+      "status": "verified_domestic_full_disclosure",
+      "publication": "ledger_only_serial_publication_pending_not_main",
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "publicFormulaInformation": {
+        "pH": null,
+        "pHConditions": null,
+        "explicitIngredientAmounts": null,
+        "finishedProductTests": null,
+        "note": "공식 전성분 원문에 개별 함량 수치 없음. 확인되지 않은 pH 및 시험 결과 생성 금지."
+      },
+      "crossCheck": {
+        "oliveyoung": "공개 검색 250ml 로제비자쥐 토너는 별도 상품. 정확 본품 전체 고시 미발견.",
+        "hwahae": "정확 SKU 공개 검색에서는 다른 30ml 올리고포스 세럼만 확인; 해당 제품군 전체 고시는 미확인.",
+        "glowpick": "정확 SKU 전성분 공개 검색 근거 미확인."
+      },
+      "nextAction": "현재 기존 직렬 PR 이후 기존 listed 원장 연결, 전체 CI 및 실제 publication replay/5상태 가드 검증. 추천 승인 별도.",
+      "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+      "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+      "recommendationHandoff": {
+        "id": "listed:cff466d57bd5e5096b51697d",
+        "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+        "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+        "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+        "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
     }
   ],
   "counts": {
@@ -113470,11 +113780,26 @@
       "searchPrHead": "67c21e01cfbe0a8d5f242f9b6b0375bac4bd4aa8",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EB%A1%9C%EC%A0%9C%EB%B9%84%EC%9E%90%EC%A5%90-%EC%A0%A0%ED%8B%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/499/category/159/display/1/",
       "observedAt": "2026-12-25T23:49:00Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "source_review_confirmed_pending_publication",
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": null,
       "sourceObservation": "국내 공식 본품 상세 근거 재사용. 전체 성분 고시 판독 및 처방 검수는 별도 담당 확인 필요.",
-      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7"
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "formulaReviewedAt": "2026-12-31T09:48:00Z",
+      "formulaSourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+      "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+      "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+      "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+      "recommendationHandoff": {
+        "id": "listed:c2ebf155cfa0c63265fbaa4e",
+        "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+        "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+        "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+        "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
     },
     "listed:3b59ff01b5989d3abb35b904": {
       "id": "listed:3b59ff01b5989d3abb35b904",
@@ -113506,11 +113831,26 @@
       "searchPrHead": "67c21e01cfbe0a8d5f242f9b6b0375bac4bd4aa8",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
       "observedAt": "2026-12-25T23:49:00Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "source_review_confirmed_pending_publication",
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": null,
       "sourceObservation": "국내 공식 본품 상세 근거 재사용. 전체 성분 고시 판독 및 처방 검수는 별도 담당 확인 필요.",
-      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7"
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "formulaReviewedAt": "2026-12-31T09:48:00Z",
+      "formulaSourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+      "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+      "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+      "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+      "recommendationHandoff": {
+        "id": "listed:500dda5982b7e6ee7871950a",
+        "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+        "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+        "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+        "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
     },
     "listed:771e2b39166b3ddb9d44f827": {
       "id": "listed:771e2b39166b3ddb9d44f827",
@@ -113524,11 +113864,26 @@
       "searchPrHead": "67c21e01cfbe0a8d5f242f9b6b0375bac4bd4aa8",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%B8%94%EB%A3%A8-%EC%9B%8C%ED%84%B0%EC%84%B8%EB%9F%BC-30ml/440/category/149/display/1/",
       "observedAt": "2026-12-25T23:49:00Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "source_review_confirmed_pending_publication",
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": null,
       "sourceObservation": "국내 공식 본품 상세 근거 재사용. 전체 성분 고시 판독 및 처방 검수는 별도 담당 확인 필요.",
-      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7"
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "formulaReviewedAt": "2026-12-31T09:48:00Z",
+      "formulaSourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+      "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+      "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+      "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+      "recommendationHandoff": {
+        "id": "listed:771e2b39166b3ddb9d44f827",
+        "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+        "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+        "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+        "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
     },
     "listed:cff466d57bd5e5096b51697d": {
       "id": "listed:cff466d57bd5e5096b51697d",
@@ -113542,11 +113897,26 @@
       "searchPrHead": "67c21e01cfbe0a8d5f242f9b6b0375bac4bd4aa8",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%ED%8D%BC-%EC%9C%A0%EC%8A%A4%ED%81%AC%EB%A6%BC-50ml/481/category/153/display/1/",
       "observedAt": "2026-12-25T23:49:00Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "source_review_confirmed_pending_publication",
       "officialProductInfoAvailable": true,
       "additionalDisclosureUrl": null,
       "sourceObservation": "국내 공식 본품 상세 근거 재사용. 전체 성분 고시 판독 및 처방 검수는 별도 담당 확인 필요.",
-      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7"
+      "searchMergeCommit": "e359b34d59e987a72d23396a7420a971163c9da7",
+      "formulaReviewedAt": "2026-12-31T09:48:00Z",
+      "formulaSourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+      "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+      "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+      "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+      "recommendationHandoff": {
+        "id": "listed:cff466d57bd5e5096b51697d",
+        "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+        "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+        "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+        "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+        "checkedAt": "2026-12-31T09:48:00Z",
+        "status": "verified_formula_ready_for_separate_assessment_pending_main",
+        "approvalEffect": "none; ledger only not production"
+      }
     },
     "listed:afc1509e360c4b67bd2e33ac": {
       "id": "listed:afc1509e360c4b67bd2e33ac",
@@ -127607,6 +127977,213 @@
       "productionDeploymentRequested": false,
       "recommendationApprovalModified": false,
       "next": "Check latest main and publication five states. #1433 exact head merge only once safe; #1436 serial; connect three existing listed verified (ACWELL and two Arencia) once preceding shared-file PR settled; Huxley two original IDs require existing search metadata bridge verification. Preserve original data; no duplicate source investigation or CI."
+    },
+    "latestReplay20261231_1850": {
+      "checkedAt": "2026-12-31T09:50:14Z",
+      "currentMain": "603ee355854b06f81796ea254fc3c4d48b5aab69",
+      "registry": {
+        "active": 661,
+        "listedSources": 342,
+        "scope": "main registry, not operation or recommendation approval"
+      },
+      "source": {
+        "runId": 52934686972,
+        "formulaArtifact": 18317701611,
+        "quantArtifact": 18316064833,
+        "discoveryArtifact": 18317302673,
+        "formulaSha256": "27e5798ce0221317870075deae8d7e92fae5b98b01ff6bca0f1173105aa9921e",
+        "quantSha256": "428ce859666e79bafb9bcd136874c543df8023b96ff6a3e55eba8d647c63a0b4",
+        "checkedAt": "2026-12-31T09:00:57.051Z",
+        "previousRunId": 52922833868,
+        "formulaRows": 9404,
+        "previousFormulaRows": 9404,
+        "semanticDeltaExcludingDateFields": 80,
+        "deltaFailureReasons": {
+          "identity_fields_mismatch": 51,
+          "identity_fields_missing_or_unparseable": 19,
+          "identity_fields_conflicting": 9,
+          "queued_for_formula_review": 1
+        },
+        "activeAffected": 16,
+        "newReadyUnreviewed": 0,
+        "activeAffectedIds": [
+          "lookup:beplain:43",
+          "listed:ab5cbe89e0d5832b5b4bc7ea",
+          "listed:32e407ede07ca376cd49260e",
+          "listed:cd405caeca03cffbd67fe2ce",
+          "listed:ea5daaa1fd348fceae4779f8",
+          "listed:3337e54aefb40d4316e58b80",
+          "listed:9f1c45cbbe49ffcb62284284",
+          "listed:bd9f7ed77d92959182ad41e3",
+          "listed:3e939419099ca5435bc38420",
+          "listed:9aef4f4ba8dace20dfb6d741",
+          "listed:f628d1866fdc62d7ce9d758f",
+          "listed:3ece0d2bd67c03c9c2e2818a",
+          "listed:6a730ba537ba459ea5bfd559",
+          "listed:6ecd42abffa6a7ad7fc98a7d",
+          "listed:2b62882fc63c04dbcc79bd05",
+          "listed:c7fa8bd286012d5700efd9a4"
+        ],
+        "note": "수집 결과만으로 기존 처방 삭제/활성 복구하지 않음. 기존 정확 근거 및 보류 원인 보존."
+      },
+      "quantitative": {
+        "rows": 77,
+        "priorRows": 103,
+        "newToCurrentBatch": 75,
+        "sameTwo": 2,
+        "quantityErrors": 0,
+        "identityOrFormulaRequired": 73,
+        "reviewRequired": 4,
+        "exactHashAndInlineLabelsAlreadyInMain": [
+          "lookup:mediheal:1726",
+          "lookup:mediheal:1756",
+          "lookup:mediheal:955",
+          "lookup:mediheal:957"
+        ],
+        "newStandaloneApprovedAmounts": 0,
+        "note": "4개 formulaHash 및 전성분 명시 함량 일치; 중복 저장하지 않음. 나머지 자동 추출 힌트는 미검수. pH·시험 수치와 제품 연결 확정하지 않음."
+      },
+      "serial": {
+        "pr1433": {
+          "head": "f58b0bf130e00f4c0a51f1a260d33ffe3670464a",
+          "base": "603ee355854b06f81796ea254fc3c4d48b5aab69",
+          "mergeable": true,
+          "previousCIAndReplayReused": 52925556933,
+          "disposition": "existing full CI/replay success retained; publication active, no merge"
+        },
+        "pr1436": {
+          "head": "0eccb60c06df3a3b017f2005f1f437029565f4fd",
+          "base": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+          "mergeable": true,
+          "disposition": "shared files serial after #1433; no repeat CI"
+        }
+      },
+      "publicationGuard": [
+        {
+          "status": "in_progress",
+          "total": 1,
+          "publication": [
+            52927308306
+          ]
+        },
+        {
+          "status": "queued",
+          "total": 5,
+          "publication": []
+        },
+        {
+          "status": "waiting",
+          "total": 0,
+          "publication": []
+        },
+        {
+          "status": "requested",
+          "total": 0,
+          "publication": []
+        },
+        {
+          "status": "pending",
+          "total": 0,
+          "publication": []
+        }
+      ],
+      "newSourceResearchVerified": 4,
+      "newRegistryEntries": 0,
+      "newHolds": 0,
+      "reviewSourceCountByCategory": {
+        "cleanser": 1,
+        "toner": 1,
+        "serum": 1,
+        "moisturizer": 1
+      },
+      "newlyVerifiedIds": [
+        {
+          "id": "listed:c2ebf155cfa0c63265fbaa4e",
+          "ingredientCount": 16,
+          "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+          "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+          "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+          "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "publication": "ledger_only_serial_publication_pending_not_main"
+        },
+        {
+          "id": "listed:500dda5982b7e6ee7871950a",
+          "ingredientCount": 18,
+          "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+          "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+          "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+          "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "publication": "ledger_only_serial_publication_pending_not_main"
+        },
+        {
+          "id": "listed:771e2b39166b3ddb9d44f827",
+          "ingredientCount": 25,
+          "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+          "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+          "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+          "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "publication": "ledger_only_serial_publication_pending_not_main"
+        },
+        {
+          "id": "listed:cff466d57bd5e5096b51697d",
+          "ingredientCount": 51,
+          "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+          "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+          "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+          "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "publication": "ledger_only_serial_publication_pending_not_main"
+        }
+      ],
+      "recommendationHandoff": [
+        {
+          "id": "listed:c2ebf155cfa0c63265fbaa4e",
+          "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+          "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+          "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+          "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "status": "verified_formula_ready_for_separate_assessment_pending_main",
+          "approvalEffect": "none; ledger only not production"
+        },
+        {
+          "id": "listed:500dda5982b7e6ee7871950a",
+          "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+          "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+          "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+          "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "status": "verified_formula_ready_for_separate_assessment_pending_main",
+          "approvalEffect": "none; ledger only not production"
+        },
+        {
+          "id": "listed:771e2b39166b3ddb9d44f827",
+          "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+          "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+          "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+          "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "status": "verified_formula_ready_for_separate_assessment_pending_main",
+          "approvalEffect": "none; ledger only not production"
+        },
+        {
+          "id": "listed:cff466d57bd5e5096b51697d",
+          "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+          "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+          "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+          "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+          "checkedAt": "2026-12-31T09:48:00Z",
+          "status": "verified_formula_ready_for_separate_assessment_pending_main",
+          "approvalEffect": "none; ledger only not production"
+        }
+      ],
+      "mainModified": false,
+      "productionDeploymentRequested": false,
+      "recommendationApprovalModified": false,
+      "next": "#1433·#1436 공유 원장 직렬 검증 후 기존 ACWELL·Arencia 2개 및 이번 Phytomer 4개 정확 근거를 연결. Huxley 2개 기존 ID 용량 메타데이터 인계는 앞선 원장에 유지. 기존 근거 재조사 금지. 다음 오래된 미검수 4분류 순환."
     }
   }
 }
