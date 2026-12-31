@@ -1,0 +1,46 @@
+{
+  "kind": "independent_approval_review_only",
+  "approvalEffect": "none",
+  "requiresIndividualApproval": true,
+  "baseSha": "d4fe5fe7c1a14c0d2c91df37feaf21a6c2a2af95",
+  "originalProposalHead": "076e03c5dcce714bbc77caed6f783d8fef4df51b",
+  "originalProposalPr": 1246,
+  "originalRuntimeTestPath": "src/utils/zeroid325BasicCareReview.test.js",
+  "originalCandidateDigest": "97d4daae060854495640f4a7796c3a6d710f1f3aa129c6c01836761d0b8b4f82",
+  "note": "Preserve the exact pending record, original review and test history; no registry write or approval. Re-evaluate against current main and obtain individual approval before integration. Do not restore historical ID 142 or old scores.",
+  "added": [
+    {
+      "lookupId": "lookup:zeroid:325",
+      "formulaHash": "1203c496c1a6af68b8e4af6161777edcaafa5950128ec50c90ff346861843979",
+      "status": "reviewed_basic",
+      "name": "제로이드 포밍 클렌저",
+      "volume": "240ml",
+      "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+      "checkedAt": "2026-12-21T21:42:17.000Z",
+      "sourceClass": "official_domestic_product_page",
+      "manufacturerPurpose": "검수된 제품군에 따른 데일리 기본관리 분류 (효능 실측 아님)",
+      "hydrationLevel": null,
+      "texture": null,
+      "tolerability": "unconfirmed",
+      "sensitivitySafe": false,
+      "scope": "general_adult_daily_formula_rinse_off",
+      "limitations": "검수된 국내 제품군·전성분 기준의 일반 성인 데일리 기본관리 후보. 실제 사용감, 세정력, 수분감, 개인 내약성 및 효능은 미확인.",
+      "dailyReview": {
+        "version": "daily_basic_minimum_v1",
+        "lookupId": "lookup:zeroid:325",
+        "formulaHash": "1203c496c1a6af68b8e4af6161777edcaafa5950128ec50c90ff346861843979",
+        "sourceUrl": "https://www.zeroid.co.kr/web/product/product_detail.asp?idx=325",
+        "faceBasis": "verified_daily_category_inference",
+        "roleBasis": "verified_daily_category_inference",
+        "format": "rinse_off_category_inference",
+        "directionsBasis": "not_required_for_daily_eligibility",
+        "volumeBasis": "verified_match",
+        "functionalLabelStatus": "unknown",
+        "cautionIngredients": [],
+        "measuredPerformance": false,
+        "measuredTolerability": false,
+        "limitations": "검수된 국내 제품군·전성분 기준의 일반 성인 데일리 기본관리 후보. 실제 사용감, 세정력, 수분감, 개인 내약성 및 효능은 미확인."
+      }
+    }
+  ]
+}
