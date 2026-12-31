@@ -117,6 +117,7 @@ jobs:
           gh workflow run qualification-approval-proposal.yml --repo "$GITHUB_REPOSITORY" --ref main
           echo "Qualification requested for $head; verify the actual run SHA and artifacts independently."
       - name: Recover missing current publication slot only
+        if: ${{ !cancelled() }}
         shell: bash
         run: |
           set -euo pipefail
