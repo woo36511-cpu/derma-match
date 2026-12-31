@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:46:18Z",
+  "updatedAt": "2026-12-31T04:51:09Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -111184,6 +111184,45 @@
         "additionalRequest": false
       },
       "next": "정기 게시 완료 및 정확 main 전체 CI 확인 후 허용 슬롯의 실제 운영 READY/alias/SHA를 비교. 공식 아크웰 2페이지와 헤브블루 미확정 용량 확인, 검색 PR 1435 검증 진행."
+    },
+    "latestBrandAudit20261231_1351": {
+      "checkedAt": "2026-12-31T04:51:09Z",
+      "main": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+      "watch": {
+        "runId": 52900695250,
+        "artifactId": 18302364634,
+        "scopedIDs": 4391,
+        "newCandidate": "lookup:biodance:836",
+        "candidateDisposition": "missing exact volume; not registered by this audit"
+      },
+      "publication": {
+        "runId": 52884428629,
+        "conclusion": "success",
+        "publishedSearchDelta": 1,
+        "searchId": "lookup:beautyofjoseon:257",
+        "searchRegressionSuites": 442,
+        "searchRegressionTests": 3782,
+        "build": "passed",
+        "formulaLaneFailedSuites": 44,
+        "formulaLaneFailedTests": 87,
+        "formulaLaneNotPublished": true,
+        "photoDelta": 0,
+        "mainGuardFiveStatuses": "clear before production request"
+      },
+      "production": {
+        "id": "dpl_7ghDxXB6jQQ2WnbyehxbMTs4aq6j",
+        "requestedAt": "2026-12-31T04:44:51.108Z",
+        "readyAt": "2026-12-31T04:45:31.471Z",
+        "state": "READY",
+        "sha": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+        "alias": "dearsince.vercel.app",
+        "aliasVerified": true,
+        "aliasVerifiedAt": "2026-12-31T04:48:00Z",
+        "productionRequestsOnKstDate": 2,
+        "nextEligibleAt": "2026-12-31T10:44:51.108Z",
+        "actualSearchUiVerification": "pending brand role; deployment is not counted as search UI verification"
+      },
+      "next": "No repeat deployment; brand role verify actual #1434 two cards and latest search ID, separately verify approved formula/photo/recommendation samples as applicable; #1435 current branch pending."
     }
   },
   "queueExclusions": {
