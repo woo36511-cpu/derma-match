@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:49:22Z",
-  "baseCommit": "0df59c01f7af3c0ec33a1ed80d539729491af7b4",
+  "updatedAt": "2026-12-31T11:48:08Z",
+  "baseCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
   "queue": [
     {
       "key": "비오투름",
@@ -92025,7 +92025,7 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-31T10:49:22Z",
           "stockStatus": "domestic_full_size_buy_control_observed",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw6bc6d5f0/images/2026_renewal_thumbs/7600.png?sw=1000&sh=1000&sm=fit",
           "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
           "photoStatus": "source_reference_only_reuse_unconfirmed",
@@ -92035,7 +92035,10 @@
             "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
             "https://www.glowpick.com/products/139735/details"
           ],
-          "notes": "공식 한국어 상세에서 SKU별 190ml 기본 본품 판매 옵션 확인. 30ml 미니, 구명칭 및 기존 다른 제품 ID와 분리."
+          "notes": "공식 한국어 상세에서 SKU별 190ml 기본 본품 판매 옵션 확인. 30ml 미니, 구명칭 및 기존 다른 제품 ID와 분리.",
+          "mergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
+          "photoIntakeCommit": "016c485b57d8e91891e64d1154f4430e7166be87",
+          "formulaIntakeCommit": "82939da7cbb9a4dafb64eff139338d913161046e"
         },
         {
           "id": "listed:ff08f9d403a183b451a201fe",
@@ -92050,7 +92053,7 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-31T10:49:22Z",
           "stockStatus": "domestic_full_size_buy_control_observed",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw0182d7f8/images/2026_renewal_thumbs/7830.png?sw=1000&sh=1000&sm=fit",
           "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
           "photoStatus": "source_reference_only_reuse_unconfirmed",
@@ -92061,7 +92064,10 @@
             "https://www.hwahae.co.kr/products/1839372",
             "https://www.glowpick.com/products/139743/details"
           ],
-          "notes": "공식 한국어 상세에서 SKU별 190ml 기본 본품 판매 옵션 확인. 30ml 미니, 구명칭 및 기존 다른 제품 ID와 분리."
+          "notes": "공식 한국어 상세에서 SKU별 190ml 기본 본품 판매 옵션 확인. 30ml 미니, 구명칭 및 기존 다른 제품 ID와 분리.",
+          "mergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
+          "photoIntakeCommit": "016c485b57d8e91891e64d1154f4430e7166be87",
+          "formulaIntakeCommit": "82939da7cbb9a4dafb64eff139338d913161046e"
         }
       ],
       "unconfirmed": [
@@ -97690,10 +97696,11 @@
           "sourceRun": 52819895412,
           "sourceArtifact": 18270066400,
           "formulaVerified": false,
-          "registration": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "registration": "existing_search_id_volume_confirmed_in_main_pending_production",
           "photoStatus": "reference_intake_persisted_pending_independent_review",
           "photoIntakeCommit": "df3722551bf45378799efb13e01429c0245ff2b4",
-          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd"
+          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd",
+          "searchMetadataMergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f"
         },
         {
           "id": "lookup:huxley:234",
@@ -97718,10 +97725,11 @@
           "sourceRun": 52819895412,
           "sourceArtifact": 18270066400,
           "formulaVerified": false,
-          "registration": "source_confirmed_in_successful_discovery_pending_search_publication",
+          "registration": "existing_search_id_volume_confirmed_in_main_pending_production",
           "photoStatus": "reference_intake_persisted_pending_independent_review",
           "photoIntakeCommit": "df3722551bf45378799efb13e01429c0245ff2b4",
-          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd"
+          "formulaIntakeCommit": "c8cc478417dcdfb8424b025690f73546d53e29fd",
+          "searchMetadataMergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f"
         }
       ],
       "unconfirmed": [
@@ -111507,6 +111515,36 @@
         "oliveyoung": "리지스트 동일 SKU 확인 없음. 기존 스킨 발란싱 목록은 중복 제외."
       },
       "next": "폴라초이스 두 세안제 검색 PR CI, 기존 118ml 지복합성 토너 중복 제외, 767/923/125 토너 및 세럼·크림 미처리 국내 원출처 계속 검토."
+    },
+    "latestBrandAudit20261231_2048": {
+      "checkedAt": "2026-12-31T11:48:08Z",
+      "main": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
+      "search": {
+        "pr": 1440,
+        "head": "7e867f6f7d1267881157352d89349503dff7da85",
+        "mergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
+        "ci": [
+          52950955785,
+          52950955800,
+          52950955691,
+          52950955669,
+          52950955707
+        ],
+        "newSearchRows": 2,
+        "mainRetailRows": 5013,
+        "existingSizeCorrections": 2,
+        "photoIntakeCommit": "016c485b57d8e91891e64d1154f4430e7166be87",
+        "formulaIntakeCommit": "82939da7cbb9a4dafb64eff139338d913161046e",
+        "productionVerified": false
+      },
+      "production": {
+        "deploymentId": "dpl_HapPHsTproguw5jwpnwsyYANhzmQ",
+        "sha": "0df59c01f7af3c0ec33a1ed80d539729491af7b4",
+        "requestedAt": "2026-12-31T10:45:52.107Z",
+        "nextEligibleAt": "2026-12-31T16:45:52.107Z",
+        "reason": "existing six-hour deployment slot"
+      },
+      "next": "Check Korean official current toner, serum and moisturizer offers; reuse existing confirmation and avoid duplicate 118ml oily toner."
     }
   },
   "queueExclusions": {
