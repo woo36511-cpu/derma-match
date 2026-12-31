@@ -8111,7 +8111,20 @@
       "unconfirmed": [
         "공식몰 전체와 관련 카테고리를 마지막 페이지까지 확인. 국내 추가 공식 판매처 전체의 마지막 페이지는 미확인."
       ],
-      "candidates": []
+      "candidates": [],
+      "latestAutomatedCatalogCrosscheck": {
+        "checkedAt": "2026-12-31T16:47:37Z",
+        "runId": 52992007605,
+        "artifactId": 18341014270,
+        "results": [
+          {
+            "id": "lookup:drmelaxin:2685",
+            "disposition": "hold_exact_page_unavailable_eye_care_or_offer_variant_unconfirmed",
+            "relatedReference": "https://m.melaxin.com/product/detail.html?product_no=1137",
+            "note": "관련 1137은 눈가 제품 복수 구성. 정확 2685 페이지 접근 불가로 동일 제품·단품 여부 추정 금지."
+          }
+        ]
+      }
     },
     "닥터벨머": {
       "brand": "닥터벨머",
@@ -19595,7 +19608,31 @@
           "workflowRunId": 47238884207,
           "mergeCommit": "dd876d516c36f258537a82b89fcec580a0260748"
         }
-      ]
+      ],
+      "latestAutomatedCatalogCrosscheck": {
+        "checkedAt": "2026-12-31T16:47:37Z",
+        "runId": 52992007605,
+        "artifactId": 18341014270,
+        "results": [
+          {
+            "id": "lookup:roundlab:36",
+            "officialUrl": "https://roundlab.co.kr/product/1025-%EB%8F%85%EB%8F%84-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/36/",
+            "disposition": "existing_numeric_id_59_not_new",
+            "existingId": 59,
+            "volume": "150ml",
+            "retailReference": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000151185"
+          },
+          {
+            "id": "lookup:roundlab:278",
+            "officialUrl": "https://roundlab.co.kr/product/%EC%86%8C%EB%82%98%EB%AC%B4-%EC%A7%84%EC%A0%95-%EC%8B%9C%EC%B9%B4-%EC%84%A0%ED%81%AC%EB%A6%BC-40ml/278/",
+            "volume": "40ml",
+            "disposition": "official_current_distinct_name_and_sku_pending_regular_publication",
+            "existingDifferentSku": "lookup:roundlab:281",
+            "reference": "https://www.glowpick.com/products/182530",
+            "note": "281 무기자차는 기존 별도 SKU; 278 공개 국내 페이지 직접 확인. 처방/사진 승인은 별도."
+          }
+        ]
+      }
     },
     "라타플랑": {
       "brand": "라타플랑",
@@ -91985,7 +92022,7 @@
         "cleanser": "CALM 919-9190 198ml 국내 확인 #1446, RESIST 2종 #1440 main 병합. 473ml 기존 ID 배포 SHA 포함. 공식 전체목록 추가 범위 대조 필요.",
         "toner": "국내 3종 추가 병합 #1441, 기존 지복합성 118ml 유지. 나머지 355ml 옵션 확인 대기.",
         "serum": "CALM 372 #1444 main 병합, RESIST 764 30ml 본품 #1446 제안, 771 family URL 홈 리디렉트로 보류 (단종 확인 아님).",
-        "moisturizer": "국내 공식 카테고리 렌더링 9종 전수 대조. main 기존 C5 및 캄 2종, #1446 장벽크림 1종 중복 제거. 나머지 5종 공식 SKU 본품 #1448 제안."
+        "moisturizer": "공식 국내 카테고리 9종 전수 대조. 4종 기존/다른 병합 검색 ID, 5종 #1448 main 병합. 신규 5개 운영 미확인."
       },
       "candidates": [
         {
@@ -92343,7 +92380,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T14:45:30Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "in_stock",
           "officialPriceKRW": 78000,
           "displayedPriceKRW": 62400,
@@ -92359,7 +92396,8 @@
           "photoIntakeCommit": "4be7875472950cb96d3653a5231ccf54034e0e8d",
           "formulaIntakeCommit": "a2c450b1a3c0d88e3bed59012b0928bb05e16671",
           "pr": 1448,
-          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49"
+          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
+          "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54"
         },
         {
           "id": "listed:adc0319db96345978d96be8b",
@@ -92373,7 +92411,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T14:45:30Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "in_stock",
           "officialPriceKRW": 65000,
           "displayedPriceKRW": 52000,
@@ -92389,7 +92427,8 @@
           "photoIntakeCommit": "4be7875472950cb96d3653a5231ccf54034e0e8d",
           "formulaIntakeCommit": "a2c450b1a3c0d88e3bed59012b0928bb05e16671",
           "pr": 1448,
-          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49"
+          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
+          "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54"
         },
         {
           "id": "listed:6f2763773eb3d933255ed3d0",
@@ -92403,7 +92442,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T14:45:30Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "in_stock",
           "officialPriceKRW": 65000,
           "displayedPriceKRW": 52000,
@@ -92419,7 +92458,8 @@
           "photoIntakeCommit": "4be7875472950cb96d3653a5231ccf54034e0e8d",
           "formulaIntakeCommit": "a2c450b1a3c0d88e3bed59012b0928bb05e16671",
           "pr": 1448,
-          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49"
+          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
+          "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54"
         },
         {
           "id": "listed:d1dd1f9dc0b488f1c4eaca61",
@@ -92433,7 +92473,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T14:45:30Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "temporarily_unavailable",
           "officialPriceKRW": 65000,
           "displayedPriceKRW": 52000,
@@ -92449,7 +92489,8 @@
           "photoIntakeCommit": "4be7875472950cb96d3653a5231ccf54034e0e8d",
           "formulaIntakeCommit": "a2c450b1a3c0d88e3bed59012b0928bb05e16671",
           "pr": 1448,
-          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49"
+          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
+          "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54"
         },
         {
           "id": "listed:12597ebfb39bbde23df2ac81",
@@ -92463,7 +92504,7 @@
           "listingOnly": true,
           "formulaVerified": false,
           "checkedAt": "2026-12-31T14:45:30Z",
-          "registration": "search_pr_ci_pending",
+          "registration": "merged_main_pending_production",
           "stockStatus": "in_stock",
           "officialPriceKRW": 65000,
           "displayedPriceKRW": 52000,
@@ -92480,7 +92521,8 @@
           "photoIntakeCommit": "4be7875472950cb96d3653a5231ccf54034e0e8d",
           "formulaIntakeCommit": "a2c450b1a3c0d88e3bed59012b0928bb05e16671",
           "pr": 1448,
-          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49"
+          "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
+          "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54"
         }
       ],
       "unconfirmed": [
@@ -112461,6 +112503,56 @@
         "employee1943Present": false
       },
       "next": "Track exact-head CI and the regular deployment guard. Continue watch ID eligibility, Phytomer remaining-delta dedup, and isolated formula regression follow-up."
+    },
+    "latestBrandAudit20270101_0140": {
+      "checkedAt": "2026-12-31T16:47:37Z",
+      "main": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54",
+      "searchMerge": {
+        "pr": 1448,
+        "head": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
+        "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54",
+        "newRows": 5,
+        "mainRetailRows": 5027,
+        "ids": [
+          "listed:7f40f00a8658146cec90831a",
+          "listed:adc0319db96345978d96be8b",
+          "listed:6f2763773eb3d933255ed3d0",
+          "listed:d1dd1f9dc0b488f1c4eaca61",
+          "listed:12597ebfb39bbde23df2ac81"
+        ],
+        "ci": [
+          52993558725,
+          52993557282,
+          52993557328,
+          52993557324
+        ],
+        "photoIntakeCommit": "c060f9cb24f44d384a5a06b1f54b18712e7af35c",
+        "formulaIntakeCommit": "4f507443be937989eccce9673fe61d18949ea82f",
+        "productionVerified": false
+      },
+      "phytomer": {
+        "pr": 1449,
+        "newHead": "9d7646de3ac6ab171761cafff2c1b7c3a18c70b8",
+        "preservedRetailRows": 5027,
+        "addedRows": 4,
+        "photoIntakeCommit": "d04e57759c1a41ef47d08f9bc3240d55952ebf50",
+        "formulaIntakeCommit": "b2b36aac89c52cedd8797212ee1df81bc9d180e4",
+        "ci": [
+          53001372622,
+          53001372598,
+          53001372657,
+          53001372624
+        ]
+      },
+      "watch": {
+        "run": 52992007605,
+        "artifact": 18341014270,
+        "reviewedNewIds": 3,
+        "existing": 1,
+        "eligiblePendingRegularPublication": 1,
+        "hold": 1
+      },
+      "next": "Recheck current main app regression and eligible production slot. Merge #1449 only with latest CI and exact main guard; carry eligible Round Lab 278 through regular publication, no duplicate 36."
     }
   },
   "queueExclusions": {
