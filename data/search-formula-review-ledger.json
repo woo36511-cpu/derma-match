@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:58:24Z",
+  "updatedAt": "2026-12-31T17:48:01Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -115877,11 +115877,13 @@
       "sourceProductId": "240",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EB%A7%88%EB%A6%B0-%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/240/",
       "observedAt": "2026-12-31T15:51:34Z",
-      "status": "search_pr_pending_merge_formula_review",
+      "status": "search_merged_pending_formula_review",
       "sourcePr": 1449,
       "searchPrHead": "9d7646de3ac6ab171761cafff2c1b7c3a18c70b8",
       "officialProductInfoAvailable": true,
-      "sourceObservation": "국내 공식 본품 상세, 품절 표시. 단종 근거 없음. 전성분 검수 별도 인계."
+      "sourceObservation": "국내 공식 본품 상세, 품절 표시. 단종 근거 없음. 전성분 검수 별도 인계.",
+      "searchMergeCommit": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+      "searchMergeCheckedAt": "2026-12-31T17:48:01Z"
     },
     "listed:7cfbe280c727564930d58daa": {
       "id": "listed:7cfbe280c727564930d58daa",
@@ -115893,11 +115895,13 @@
       "sourceProductId": "275",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EC%82%B0%EC%86%8C-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/275/",
       "observedAt": "2026-12-31T15:51:34Z",
-      "status": "search_pr_pending_merge_formula_review",
+      "status": "search_merged_pending_formula_review",
       "sourcePr": 1449,
       "searchPrHead": "9d7646de3ac6ab171761cafff2c1b7c3a18c70b8",
       "officialProductInfoAvailable": true,
-      "sourceObservation": "국내 공식 본품 상세와 컬리 5118636 동일 제품·용량. 공식 구매·품절 UI 신호 혼재. 전성분 검수 별도 인계."
+      "sourceObservation": "국내 공식 본품 상세와 컬리 5118636 동일 제품·용량. 공식 구매·품절 UI 신호 혼재. 전성분 검수 별도 인계.",
+      "searchMergeCommit": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+      "searchMergeCheckedAt": "2026-12-31T17:48:01Z"
     },
     "listed:cce746e7ca836089fc19f963": {
       "id": "listed:cce746e7ca836089fc19f963",
@@ -115909,11 +115913,13 @@
       "sourceProductId": "362",
       "sourceUrl": "https://www.phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%ED%8F%AC%EC%8A%A4-%EC%84%B8%EB%9F%BC-xmf-30ml/362/",
       "observedAt": "2026-12-31T15:51:34Z",
-      "status": "search_pr_pending_merge_formula_review",
+      "status": "search_merged_pending_formula_review",
       "sourcePr": 1449,
       "searchPrHead": "9d7646de3ac6ab171761cafff2c1b7c3a18c70b8",
       "officialProductInfoAvailable": true,
-      "sourceObservation": "국내 공식 본품 상세 및 구매 버튼 확인. 전성분 검수 별도 인계."
+      "sourceObservation": "국내 공식 본품 상세 및 구매 버튼 확인. 전성분 검수 별도 인계.",
+      "searchMergeCommit": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+      "searchMergeCheckedAt": "2026-12-31T17:48:01Z"
     },
     "listed:e1b58a4361cf4836c3c4b524": {
       "id": "listed:e1b58a4361cf4836c3c4b524",
@@ -115925,11 +115931,13 @@
       "sourceProductId": "363",
       "sourceUrl": "https://www.phytomerkorea.com/product/xmf-%EC%8A%88%ED%94%84%EB%A6%BC-%ED%81%AC%EB%A6%BC-50ml/363/",
       "observedAt": "2026-12-31T15:51:34Z",
-      "status": "search_pr_pending_merge_formula_review",
+      "status": "search_merged_pending_formula_review",
       "sourcePr": 1449,
       "searchPrHead": "9d7646de3ac6ab171761cafff2c1b7c3a18c70b8",
       "officialProductInfoAvailable": true,
-      "sourceObservation": "국내 공식 본품 상세 및 구매 버튼 확인. 전성분 검수 별도 인계."
+      "sourceObservation": "국내 공식 본품 상세 및 구매 버튼 확인. 전성분 검수 별도 인계.",
+      "searchMergeCommit": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+      "searchMergeCheckedAt": "2026-12-31T17:48:01Z"
     },
     "lookup:roundlab:278": {
       "id": "lookup:roundlab:278",
@@ -129086,6 +129094,311 @@
         "reason": "search volume now 50ml, latest actual report still records identity_fields_mismatch after prior label review. Exact identity requires reconciliation, no force override; preserve hard hold."
       },
       "next": "#1445 exact current head full CI + real replay, five-status guard, SHA-pinned merge; #1447 serial sync/CI; then existing 7 previously verified listed labels local replay-ready, append-only registry+tests and all checks. Do not repeat completed label research; revisit Huxley mismatch only with new concrete evidence. Formula role requests no separate deploy.",
+      "productionDeploymentRequested": false,
+      "recommendationApprovalModified": false,
+      "productionVerified": false
+    },
+    "latestReplay20270101_0247": {
+      "checkedAt": "2026-12-31T17:48:01Z",
+      "currentMain": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+      "registry": {
+        "verifiedRoutineFormulas": 662,
+        "listedFormulaSources": 342,
+        "reviewedProof": 206,
+        "retail": 5031,
+        "scope": "main registry only"
+      },
+      "source": {
+        "run": 53005344142,
+        "previousRun": 52992007605,
+        "formulaArtifact": 18346253056,
+        "discoveryArtifact": 18346887001,
+        "quantitativeArtifact": 18346427799,
+        "formulaReportSha256": "84c241dc7928ba92ef212c18a4fbfb6f38f11651fef37585bafa78ed6e865ff4",
+        "quantitativeSha256": "dc7a2966b6162412dfa1961fb6e1c7db49c78f38718f2082e0cfcbc5839cbf69",
+        "reportProducts": 9423,
+        "previousReportProducts": 9415,
+        "newReportIds": [
+          "listed:12597ebfb39bbde23df2ac81",
+          "listed:1f5f4c1dfe1b43d1a9f4df5e",
+          "listed:6f2763773eb3d933255ed3d0",
+          "listed:7ba65e5973275463bb77dc0a",
+          "listed:7f40f00a8658146cec90831a",
+          "listed:a79a87d840fa03eba99a6073",
+          "listed:adc0319db96345978d96be8b",
+          "listed:d1dd1f9dc0b488f1c4eaca61"
+        ],
+        "newReadyUnreviewed": 0,
+        "semanticChanges": {
+          "sidmool": 8,
+          "yonka": 3,
+          "purito": 3
+        },
+        "note": "All 8 new search IDs need source review; Purito lastAttemptStatus improved but hard holds retained. No automatic activation."
+      },
+      "quantitative": {
+        "rows": 83,
+        "previousRows": 80,
+        "commonExactIdUrl": 3,
+        "newToCurrentBatch": 80,
+        "absentFromCurrentBatch": 77,
+        "commonSemanticChanges": 0,
+        "identityOrFormulaRequired": 74,
+        "reviewRequired": 9,
+        "exactProductUrlAndOrderedFullIngredientArrayAndInlineAmountLabelsAlreadyInMain": [
+          "listed:05b42660e50eea108a2b61c7",
+          "listed:5946e5fedf8fa323239d16e0",
+          "listed:6360979ff31a485a3140337c",
+          "listed:ef30bf3596567d1f5c2109cf",
+          "listed:f2fc8c97cd861259235d4aeb",
+          "lookup:fation:1021",
+          "lookup:fation:1022",
+          "lookup:mediheal:1014",
+          "lookup:mediheal:1759"
+        ],
+        "newApprovedStandaloneAmounts": 0,
+        "hashNote": "Watch quantitative hash differs from report hash representation; exact source URL, ordered ingredient array, and inline labels match current registry; do not remap hashes or duplicate labels. Remaining hints (including study fragments without actual methods/results) are unreviewed, no approval/ranking effect."
+      },
+      "serial": {
+        "pr1445": {
+          "base": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+          "head": "efcafa586efba4f636044771215abfccd22cef40",
+          "id": "listed:d437fbab8067e29b9bedd98c",
+          "formulaHash": "d7f24bb53f1ff776bb04aed9d0d6c876676e52abadcd6fe6ecfabe62b2a310d3",
+          "previousHead": "c9740a690096fdc112aac2737f721a37ab215056",
+          "previousFullCiSuccess": true,
+          "previousActualReplay": {
+            "runId": 53002969398,
+            "jobId": 164113519498,
+            "artifactId": 18347762822,
+            "active": 574,
+            "archive": 309,
+            "suites": 451,
+            "tests": 3810
+          },
+          "newChecks": [
+            {
+              "id": 53010454812,
+              "name": "Basic care approval contract review",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 53010454818,
+              "name": "Serial Bioderma evidence verification",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 53010454775,
+              "name": "Product and app regression checks",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 53010454793,
+              "name": "Qualification evidence dry run",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 53010454779,
+              "name": "Formula publication replay (read only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 53010454800,
+              "name": "Serial Manyo evidence verification",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 53010454842,
+              "name": "Serial evidence three batches verification",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 53010454884,
+              "name": "Qualification approval proposal",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "status": "nonforce synchronized after independent #1449 4 appended search rows, 4 exact existing changed paths only; current head full app and replay pending; no merge"
+        },
+        "pr1447": {
+          "head": "10933266f99e67a034325881782762d877cfe67f",
+          "base": "07e9cc92836e48d4d381137fab60c1a5c5cd17e9",
+          "existingEvidenceIds": [
+            "listed:f3b440b89d6a8ab2e9ed402b",
+            "listed:ff08f9d403a183b451a201fe"
+          ],
+          "status": "previous full CI/replay succeeded; shared files serialize after #1445, do not merge stale base or rerun prematurely"
+        }
+      },
+      "reusedVerifiedLabelsConnectionReplay": {
+        "ids": [
+          {
+            "id": "listed:3ef28fb1bbab70b506c6b18c",
+            "formulaHash": "a989e09fa54b79b883d734f974ea0499d1cce80c02b734838cd473ba4f46e7ae",
+            "ingredientHash": "56736dd0d5073acb64316785d6f60e822b96701c5c1113c84384b851cb263871",
+            "sourceUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8/49/category/60/display/1/",
+            "evidenceUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8/49/category/60/display/1/",
+            "checkedAt": "2026-12-31T06:47:40Z",
+            "ingredientCount": 40
+          },
+          {
+            "id": "listed:b7352ed56fdb0674a07f48a0",
+            "formulaHash": "db7dbf208cb0399596165c6a8f9b3a79f86b170de1984ecdb4ef1ce73e4bf35b",
+            "ingredientHash": "50a505cc6e12553d4fdf43ebb96a48da21e888a48b03544577de6804e6c6afab",
+            "sourceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=78&display_group=1&product_no=148",
+            "evidenceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=78&display_group=1&product_no=148",
+            "checkedAt": "2026-12-31T08:50:50Z",
+            "ingredientCount": 30
+          },
+          {
+            "id": "listed:fbaee5ec8252f94c2c5617f4",
+            "formulaHash": "6636b6ea802993b8ef137ea857b2dadea28e3ba76676f79fd1589c1f7f2298a0",
+            "ingredientHash": "6b5cfa64f2c31abdf8f6888cb2da60cd6d7cef00f1498c0feedda8ba52d6e507",
+            "sourceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=79&display_group=1&product_no=182",
+            "evidenceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=79&display_group=1&product_no=182",
+            "checkedAt": "2026-12-31T08:50:50Z",
+            "ingredientCount": 48
+          },
+          {
+            "id": "listed:c2ebf155cfa0c63265fbaa4e",
+            "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+            "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+            "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+            "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+            "checkedAt": "2026-12-31T09:48:00Z",
+            "ingredientCount": 16
+          },
+          {
+            "id": "listed:500dda5982b7e6ee7871950a",
+            "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+            "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+            "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+            "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+            "checkedAt": "2026-12-31T09:48:00Z",
+            "ingredientCount": 18
+          },
+          {
+            "id": "listed:771e2b39166b3ddb9d44f827",
+            "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+            "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+            "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+            "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+            "checkedAt": "2026-12-31T09:48:00Z",
+            "ingredientCount": 25
+          },
+          {
+            "id": "listed:cff466d57bd5e5096b51697d",
+            "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+            "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+            "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+            "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+            "checkedAt": "2026-12-31T09:48:00Z",
+            "ingredientCount": 51
+          }
+        ],
+        "inputMain": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "actualSourceRun": 53005344142,
+        "baselineActive": 573,
+        "candidateActive": 580,
+        "otherFormulaChanged": 0,
+        "removed": 0,
+        "archiveUnchanged": 309,
+        "retailUnchanged": 5031,
+        "expansionUnchanged": 4518,
+        "scriptBlobsMatchedCurrentMain": 10,
+        "publication": "local actual combined replay only; 7 already verified source labels reused, not new source reviews or main entries, no recommendation approval. Prepare shared registry/test PR after existing #1445/#1447 serial commits; retain exact original evidence IDs and check dates."
+      },
+      "puritoHardHoldRechecks": [
+        {
+          "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+          "name": "퓨리토 서울 오트 인 젠틀 익스폴레이팅 페이스 클렌저",
+          "volume": "150ml",
+          "market": "KR",
+          "sourceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%A0%A0%ED%8B%80-%EC%9D%B5%EC%8A%A4%ED%8F%B4%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/",
+          "evidenceUrl": "https://purito.com/ko/product/%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%A0%A0%ED%8B%80-%EC%9D%B5%EC%8A%A4%ED%8F%B4%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%81%B4%EB%A0%8C%EC%A0%80/?sort=dryness",
+          "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F746151191",
+          "previousCheckedAt": "2026-12-30T17:56:00Z",
+          "observedAt": "2026-12-31T17:48:01Z",
+          "ingredientCount": 50,
+          "fullLabelRaw": "글리세린, 소듐코코일이세티오네이트, 귀리씨수(92,000 ppm), 정제수, 스위트아몬드씨드케이크, 하이드록시프로필스타치포스페이트, 소듐메틸코코일타우레이트, 1,2-헥산다이올, 귀리커넬가루(21,000 ppm), 옥수수전분, 카올린, 소듐클로라이드, 부틸렌글라이콜, 헥토라이트, 에틸헥실글리세린, 변성알코올, 셀룰로오스, 소듐코코일글라이시네이트, 소듐라우로일글루타메이트, 해바라기씨오일, 옥수수배아오일, 카프릴릭/카프릭트라이글리세라이드, 글리세릴베헤네이트/에이코사디오에이트, 글리세릴스테아레이트, 글리세릴스테아레이트에스이, 폴리글리세릴-10베헤네이트/에이코사디오에이트, 황벽나무껍질추출물, 덱스트린, 카카오씨추출물, 귀리커넬추출물(22 ppm), 다이포타슘글리시리제이트, 스쿠알란, 판테놀, 소듐하이알루로네이트크로스폴리머, 소듐벤조에이트, 락토바실러스발효물, 포타슘솔베이트, 소듐파이테이트, 다이프로필렌글라이콜, 시트릭애씨드, 펜틸렌글라이콜, 쌀전분, 귀리펩타이드(0.1 ppm), 밀펩타이드(0.1 ppm), 콩폴리펩타이드(0.1 ppm), 트라이프로필렌글라이콜, 다이메틸아이소소바이드, 소듐디엔에이, 베타-글루칸, 펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트",
+          "ingredientHash": "4bae1c416e8baf8666dee0982c6e3a598c6f89091f7e64c5d4608f6d48566e03",
+          "formulaHash": "3ddf6492240ab17c6c8a7cb81ddd561bb74de0be516d7b4b749f3939ab0e91d5",
+          "exactOrderedRawMatch": true,
+          "identity": "Official Korean product information confirms product, volume, domestic responsible seller and manufacturer; listed SKU and prior verified label reused, no ingredient edits.",
+          "previousAttemptAt": "2026-12-31T17:15:53.252Z",
+          "unresolvedSince": "2026-12-31T09:00:57Z",
+          "currentWatchReason": "identity_fields_mismatch",
+          "latestAttemptStatus": "formula_analysis_ready_for_review",
+          "status": "fresh_source_reverified_exact_pending_serial_checkedAt_and_next_actual_watch",
+          "approvalEffect": "none; held until explicit current validated evidence and subsequent real watch/replay; no forced clearance"
+        },
+        {
+          "id": "listed:2b62882fc63c04dbcc79bd05",
+          "name": "퓨리토 서울 오트 인 카밍 젤 크림",
+          "volume": "100ml",
+          "market": "KR",
+          "sourceUrl": "https://purito.com/ko/product/new-%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%B9%B4%EB%B0%8D-%EC%A0%A4-%ED%81%AC%EB%A6%BC/",
+          "evidenceUrl": "https://purito.com/ko/product/new-%EC%98%A4%ED%8A%B8-%EC%9D%B8-%EC%B9%B4%EB%B0%8D-%EC%A0%A4-%ED%81%AC%EB%A6%BC/",
+          "listingUrl": "https://chicor.com/goods/5100002003611",
+          "previousCheckedAt": "2026-12-30T17:56:00Z",
+          "observedAt": "2026-12-31T17:48:01Z",
+          "ingredientCount": 17,
+          "fullLabelRaw": "귀리씨수(77%), 부틸렌글라이콜, 글리세린, 2,3-부탄다이올, 1,2-헥산다이올, 정제수, 암모늄아크릴로일다이메틸타우레이트/브이피코폴리머, 스쿠알란, 하이드록시아세토페논, 카보머, 다이포타슘글리시리제이트, 판테놀, 트로메타민, 에틸헥실글리세린, 이눌린라우릴카바메이트, 소듐서팩틴, 베타-글루칸",
+          "ingredientHash": "050cbded62708c133342b1a836c39de74afa3ab7efb6c801d8fb85aab50ff4c5",
+          "formulaHash": "dc0ef2c8b48c092099c5cdef04a1b0cfb55c4809bf8de9f970fcb53e906f0d47",
+          "exactOrderedRawMatch": true,
+          "identity": "Official Korean product information confirms product, volume, domestic responsible seller and manufacturer; listed SKU and prior verified label reused, no ingredient edits.",
+          "previousAttemptAt": "2026-12-31T17:15:53.252Z",
+          "unresolvedSince": "2026-12-31T09:00:57Z",
+          "currentWatchReason": "identity_fields_mismatch",
+          "latestAttemptStatus": "formula_analysis_ready_for_review",
+          "status": "fresh_source_reverified_exact_pending_serial_checkedAt_and_next_actual_watch",
+          "approvalEffect": "none; held until explicit current validated evidence and subsequent real watch/replay; no forced clearance"
+        },
+        {
+          "id": "listed:c7fa8bd286012d5700efd9a4",
+          "name": "퓨리토 서울 원더 릴리프 센텔라 크림 언센티드",
+          "volume": "50ml",
+          "market": "KR",
+          "sourceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%81%AC%EB%A6%BC-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/?sort=centella-asiatica",
+          "evidenceUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%81%AC%EB%A6%BC-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/?sort=centella-asiatica",
+          "listingUrl": "https://chicor.com/goods/5100002008717",
+          "previousCheckedAt": "2026-12-30T19:56:42Z",
+          "observedAt": "2026-12-31T17:48:01Z",
+          "ingredientCount": 38,
+          "fullLabelRaw": "정제수, 카프릴릭/카프릭트라이글리세라이드, 마카다미아씨오일, 스쿠알란, 부틸렌글라이콜, 세테아릴알코올, 글리세린, 병풀추출물(29,891 ppm), 나이아신아마이드, 1,2-헥산다이올, 포타슘세틸포스페이트, 세라마이드엔피, 마데카식애씨드, 아시아티코사이드, 아시아틱애씨드, 베헤닉애씨드, 베타인, 트로메타민, 시어버터, 하이드로제네이티드레시틴, 팔미틱애씨드, 스테아릭애씨드, 카프릴릴글라이콜, 칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물, 카보머, 잔탄검, 하이드록시에틸셀룰로오스, 쌀배아오일, 코코넛야자오일, 소듐카보머, 아데노신, 피토스핑고신, 미리스틱애씨드, 아라키딕애씨드, 흰목이버섯추출물, 들깨추출물, 소듐하이알루로네이트, 베타-글루칸",
+          "ingredientHash": "9f97f0b51a5982c6dd08c507d9b633cd1c05d25d336095f01521d3cbb9db25d4",
+          "formulaHash": "3a54ac98524affb030eda9f86e52c8029ca65876a717aee2dd93650bb1eabee6",
+          "exactOrderedRawMatch": true,
+          "identity": "Official Korean product information confirms product, volume, domestic responsible seller and manufacturer; listed SKU and prior verified label reused, no ingredient edits.",
+          "previousAttemptAt": "2026-12-31T17:15:53.252Z",
+          "unresolvedSince": "2026-12-31T09:00:57Z",
+          "currentWatchReason": "identity_fields_mismatch",
+          "latestAttemptStatus": "formula_analysis_ready_for_review",
+          "status": "fresh_source_reverified_exact_pending_serial_checkedAt_and_next_actual_watch",
+          "approvalEffect": "none; held until explicit current validated evidence and subsequent real watch/replay; no forced clearance"
+        }
+      ],
+      "newSourceReviews": 0,
+      "existingSourceRechecks": 3,
+      "newMainFormulaEntries": 0,
+      "existingVerifiedSourcesReused": 7,
+      "heldHuxley": {
+        "ids": [
+          "lookup:huxley:233",
+          "lookup:huxley:234"
+        ],
+        "reason": "search volume now 50ml, latest actual report still records identity_fields_mismatch after prior label review. Exact identity requires reconciliation, no force override; preserve hard hold."
+      },
+      "next": "Complete current #1445 CI/replay + main/5-status guard; #1447 serial sync. Append seven reviewed labels with full checks, and separately reuse three fresh Purito exact label observations for controlled timestamp recheck only after current safety conditions, actual new watch and replay. No duplicate collection or force clearance.",
       "productionDeploymentRequested": false,
       "recommendationApprovalModified": false,
       "productionVerified": false
