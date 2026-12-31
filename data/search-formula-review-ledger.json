@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:51:26Z",
+  "updatedAt": "2026-12-31T04:53:18Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -125204,6 +125204,620 @@
       "productionDeploymentRequested": false,
       "newRegistryEntries": 0,
       "recommendationApprovalModified": false
+    },
+    "latestReplay20261231_1351": {
+      "checkedAt": "2026-12-31T04:53:18Z",
+      "currentMain": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+      "registry": {
+        "active": 657,
+        "listedSources": 338,
+        "archiveOnly": 219,
+        "reviewedSourceProofs": 201
+      },
+      "source": {
+        "runId": 52900695250,
+        "formulaArtifact": 18304450225,
+        "priorFormulaArtifact": 18297738400,
+        "quantArtifact": 18303377788,
+        "priorQuantArtifact": 18297927961,
+        "checkedAt": "2026-12-31T04:30:45.916Z",
+        "formulaRows": 9403,
+        "previousFormulaRows": 9402,
+        "deltaExcludingAttemptedAt": 124,
+        "reasonCounts": {
+          "identity_fields_mismatch": 59,
+          "identity_fields_conflicting": 33,
+          "identity_fields_missing_or_unparseable": 31,
+          "exact_volume_needs_review": 1
+        },
+        "activeAffected": [
+          {
+            "id": "lookup:aplb:259",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC/259/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "0bb35048582d53a9e7c8077a16ef40c19de226186fb700a0dd5234740f5960c8",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:261",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0/261/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "dfc07184cedef0d45f5fa411aa9f31ecf058244a88c69b69ec838cac1c85bf83",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:cc745f54161376ec7e4d8b8a",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "e0ee3be5d31a3628a6216a18d740ac2fb63de24d2edd55749a154903dd6107a5",
+            "observedIngredientHash": "e0ee3be5d31a3628a6216a18d740ac2fb63de24d2edd55749a154903dd6107a5"
+          },
+          {
+            "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://www.graymelin.com/product/%EA%B7%B8%EB%A6%B0%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-400ml-%EC%82%B0%EB%9C%BB%EC%A7%84%EC%A0%95/400/category/4/display/1/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "e321d8cc20d364470239fafbaf504ae1713212ee49981096ac6629c03f6ae18c",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:c1e54cca762389abef5fe1e7",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "a362b116d391191e6be778996d68ea25898b290785a9837810a28a83f2b96fba",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:894049aca7f92501fffa9e10",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "8e9a670951cb417f7114c17a93e49c8264e50786ed4ae045518ed2c399ef0216",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:0f1cfd6ebed9a5b4de9562a8",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%B8%EB%9F%BC-30ml/527/",
+            "formulaChanged": false,
+            "declared": "unparseable",
+            "lastFormulaHash": "8ec3733ffc0b16d84ccb50f82408ae8cb715a4d9cea4c5faf3e0d253582d3da0",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:d6a21a885bf1a5395139b818",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4",
+            "observedIngredientHash": "f4ab365a73ef66379781ce55538453fd0da83400e5c6d37ae07f915b39c933d4"
+          },
+          {
+            "id": "listed:ab7ff63cd86264a7901deee7",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://neogenlab.co.kr/product/%EC%B9%B4%EB%B0%8D-%EC%8B%9C%EC%B9%B4%ED%8A%B8%EB%A6%AC-%EB%AF%B8%EC%85%80%EB%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-200ml/848/",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "bc1e01de02582ab7594ba181197d21a37d86f94509fecda92a763616aa341534",
+            "observedIngredientHash": "bc1e01de02582ab7594ba181197d21a37d86f94509fecda92a763616aa341534"
+          },
+          {
+            "id": "listed:0a9391af33fdf048e5452860",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14789",
+            "formulaChanged": false,
+            "declared": "unparseable",
+            "lastFormulaHash": "9e606b7ca840b670b1012211c715eae47868ef92863ee83dc0a7602ba7ca8df5",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:0f1a9e7a250d849ada080372",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10554",
+            "formulaChanged": false,
+            "declared": "unparseable",
+            "lastFormulaHash": "64a532065cc08d5bdc24086cc0e437df79b3ef4d33c623431f09f6a367e1f8bb",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:2d1f8c45a44a9aea119fbd23",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13556",
+            "formulaChanged": false,
+            "declared": "unparseable",
+            "lastFormulaHash": "ee6877b1d80d3f8c89ddb998e380f6947dae32baf7f3201f228572e9f5bffd58",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:669e0a165326ad49e99ff7e1",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13545",
+            "formulaChanged": false,
+            "declared": "unparseable",
+            "lastFormulaHash": "a78da467dc7767fa4a0cfea13768ccb7c8b2b45842699ed7279e53f45650c123",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:20d005cb1e8a190fd238db7b",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "8d68a5ea50e80663e52bba87033a90d344488823b03b41e0ce2d30c61ad70b7b",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:55deeb13ce6014c6a5ad3443",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://athebeauty.com/product/detail.html?product_no=51",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "ba9be1d73ce3ab4abc2233365ee1c1adf946e1c97941202c954ccadbe8ebbb32",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:9c0206d2226002549ec42933",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://atrue.co.kr/product/detail.html?cate_no=63&display_group=1&product_no=66",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "4ee4b7bf88799dc82b4dbbc4062af1d182527522dbb2588a41a1daf792a7e175",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:8ce896215126c9495f2751ee",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.onul31.co.kr/product/new-%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%EB%A9%9C%ED%8A%B8-%EC%95%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/46/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "130c18967e3dcc818e7443ca2a63ab72289a5e024ec47c483e3fb09d258fc4f2",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:9de348ba55c90ee466d93f41",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5%EC%84%B8%EB%9F%BC/44/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "7a2a8c5debd1ac5242129a4766ec01a7ace9a00c940e84f292a21c06cfb5d8f5",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:e03084c1667ab31b2b32d5b6",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.yuripibu.com/product/detail.html?product_no=85",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "802eebc74b491da537ddcee3c02272593d74040aa55408f2bbb47a262922791f",
+            "observedIngredientHash": "802eebc74b491da537ddcee3c02272593d74040aa55408f2bbb47a262922791f"
+          },
+          {
+            "id": "listed:d21eb8d8b6b46cc9deaffa0c",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+            "observedIngredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795"
+          },
+          {
+            "id": "listed:bd2ef031a94051945279f3db",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "f7121b901428ab338f0c891f1538c04322dece780a521c23de3335a92286d670",
+            "observedIngredientHash": "f7121b901428ab338f0c891f1538c04322dece780a521c23de3335a92286d670"
+          },
+          {
+            "id": "listed:f43f0f24c13dc2fd3def5313",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/236/category/152/display/1/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "448b0e4c87f96de86ceee02b661f56ef42ed0966ab084a1063133be9b0453eaf",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "listed:5907dbd77f3cfe7dcc4c0d6f",
+            "reason": "identity_fields_conflicting",
+            "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+            "formulaChanged": false,
+            "declared": "single",
+            "lastFormulaHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+            "observedIngredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7"
+          }
+        ],
+        "archiveOnlyAffected": [
+          {
+            "id": "lookup:aromatica:2202",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://www.aromatica.co.kr/product/detail.html?product_no=2202",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "6568a515e676167279201ec58a44f1f751e07c554c4dad73dfa2fb97960dca5f",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:250",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%BD%94%EC%A7%81%EC%82%B0-%EB%B9%84%ED%83%80%EB%AF%BCc-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/250/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "19b1d11e51924cb54780ad2f9ca9c57baaa625e9a4b2402635f8f70a6238b836",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:251",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%95%84%EB%AF%B8%EB%85%B8%EC%82%B0-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/251/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "81f528b38600229e6b60fdd4d9d35465ac351b876da089cef7d02821e6250019",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:252",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%95%84%EB%AF%B8%EB%85%B8%EC%82%B0-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/252/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "5f7a26a915766528ae2ca7f28b8d6fb965c55ff610c577f1a00d608c45b58ded",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:253",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%BD%94%EC%97%94%EC%9E%90%EC%9E%84q10-%EB%A0%88%ED%8B%B0%EB%86%80-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/253/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "ccc437a332f5db6daa6556179d6525aa4913e1eab0a7dd372020e5952cf663b4",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:254",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%BD%94%EC%97%94%EC%9E%90%EC%9E%84q10-%EB%A0%88%ED%8B%B0%EB%86%80-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/254/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "f11c095b564021d104d5c4c115672c9cc8edd691f39d70352f71ef28820392d0",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:255",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%95%84%EC%8A%A4%EC%BD%94%EB%B9%8C%EA%B8%80%EB%A3%A8%EC%BD%94%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/255/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "939d097b8f17146b77557bc04edd4b4b6d206f57f4d672c14d62020cf0e353be",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:256",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%EC%95%84%EC%8A%A4%EC%BD%94%EB%B9%8C%EA%B8%80%EB%A3%A8%EC%BD%94%EC%82%AC%EC%9D%B4%EB%93%9C-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/256/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "43fd0379caaab7423ee6011bb730734f5c1efb3b487ecb444ebcc72c58b026b4",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:257",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%ED%8E%98%EB%A3%B0%EC%82%B0-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/257/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "7440e99e9df89ae1c32f6e121db82e2f8049c4363064ef9401179dac7da4ded9",
+            "observedIngredientHash": null
+          },
+          {
+            "id": "lookup:aplb:258",
+            "reason": "identity_fields_mismatch",
+            "sourceUrl": "https://aplb.co.kr/product/aplb-%ED%8E%98%EB%A3%B0%EC%82%B0-%EB%B9%84%ED%83%80%EB%AF%BCc-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%AC%EB%A6%BC/258/",
+            "formulaChanged": false,
+            "declared": "absent",
+            "lastFormulaHash": "14167dadaf636b0df5a84fa93b88cb4a910a68dc2c60d4efe32bf68009966baa",
+            "observedIngredientHash": null
+          }
+        ],
+        "newPending": [
+          {
+            "id": "lookup:biodance:836",
+            "reason": "exact_volume_needs_review",
+            "sourceUrl": "https://www.biodance.co.kr/product/new-%EC%BA%90%EB%B9%84%EC%96%B4-pdrn-%EC%84%B8%EB%9F%BC/836/",
+            "formulaChanged": null,
+            "declared": null,
+            "lastFormulaHash": null,
+            "observedIngredientHash": null
+          }
+        ],
+        "statusCounts": {
+          "full_formula_or_identity_unconfirmed": 3103,
+          "exact_volume_needs_review": 4526,
+          "formula_analysis_ready_for_review": 125,
+          "official_source_needs_review": 1490,
+          "domestic_market_unconfirmed": 22,
+          "official_source_unavailable": 89,
+          "verified_official_ingredient_image_unchanged": 2,
+          "identity_overlap_needs_review": 20,
+          "excluded": 22,
+          "queued_for_formula_review": 4
+        },
+        "disposition": "No new ready output among 124 changed rows; 23 active/10 archive affected records unchanged disposition; no automatic holds cleared. Search-only publication 52884428629 passed; formula lane failed 87 tests in 44 suites and did not publish."
+      },
+      "quantitative": {
+        "rows": 89,
+        "previousRows": 89,
+        "newBatchIds": 87,
+        "notInCurrentBatch": 87,
+        "overlap": 2,
+        "changedSharedExcludingCheckedAt": 0,
+        "statusCounts": {
+          "identity_or_formula_required": 89
+        },
+        "newIds": [
+          "listed:01fcd9b731680a78c1024194",
+          "listed:1d3c23a38861c3767aa97fa2",
+          "listed:2fb8110a7d98168e803597ee",
+          "listed:316f83acec575d8b20627c37",
+          "listed:421d73083e88512c33a7e4fd",
+          "listed:47ae9d8b79bf3f5a9d25ead2",
+          "listed:59a7a1adccda59f1647041c5",
+          "listed:70b05d484274b6a91e8a767e",
+          "listed:7665f0a43ad06779f3766393",
+          "listed:916e8fa329e24260b4132de0",
+          "listed:b22b5c20f383378c41fed991",
+          "listed:bcbf63e25ab14e1d458fa21a",
+          "listed:be4d8c3855e159c1e28c9cde",
+          "listed:bedeb0163b123493e0468052",
+          "listed:c594f1a43f619bb391feb1c4",
+          "listed:c97c4dc1ac4ece929f92c8b1",
+          "listed:c9d362e014700a38e8060556",
+          "listed:d21eb8d8b6b46cc9deaffa0c",
+          "listed:d301540819347c5d5c01b115",
+          "listed:e03084c1667ab31b2b32d5b6",
+          "listed:e17f1c37ffbf560824470d62",
+          "listed:f43f0f24c13dc2fd3def5313",
+          "listed:f62774af9a9c25e4b97cf307",
+          "listed:f77fdbe5f2196236c9e44332",
+          "listed:fe34e922b97fe18e61652e20",
+          "lookup:avca:144",
+          "lookup:avca:235",
+          "lookup:avca:237",
+          "lookup:avca:267",
+          "lookup:avca:279",
+          "lookup:avca:294",
+          "lookup:avca:298",
+          "lookup:avca:307",
+          "lookup:avca:308",
+          "lookup:avca:318",
+          "lookup:avca:329",
+          "lookup:avene:3282770138801",
+          "lookup:avene:3282770144130",
+          "lookup:avene:3282770148763",
+          "lookup:bonajour:160",
+          "lookup:bonajour:171",
+          "lookup:bonajour:211",
+          "lookup:bonajour:220",
+          "lookup:bonajour:235",
+          "lookup:bonajour:853",
+          "lookup:celimax:43",
+          "lookup:curealoe:200",
+          "lookup:dalba:1000000809",
+          "lookup:dalba:1000000811",
+          "lookup:dalba:1000000814",
+          "lookup:fation:1049",
+          "lookup:mildlab:961",
+          "lookup:onething:235",
+          "lookup:onething:298",
+          "lookup:onething:299",
+          "lookup:onething:404",
+          "lookup:physiogel:34",
+          "lookup:physiogel:374",
+          "lookup:realbarrier:134",
+          "lookup:realbarrier:143",
+          "lookup:realbarrier:145",
+          "lookup:realbarrier:215",
+          "lookup:realbarrier:233",
+          "lookup:realbarrier:235",
+          "lookup:realbarrier:251",
+          "lookup:realbarrier:369",
+          "lookup:realbarrier:382",
+          "lookup:rovectin:100",
+          "lookup:rovectin:99",
+          "lookup:sidmool:77364",
+          "lookup:sidmool:77367",
+          "lookup:skinfood:10321966",
+          "lookup:skinfood:10322036",
+          "lookup:skinfood:10322163",
+          "lookup:skinfood:10322169",
+          "lookup:skinfood:10322201",
+          "lookup:skinfood:10323362",
+          "lookup:skinfood:10323363",
+          "lookup:skinfood:676",
+          "lookup:somebymi:111",
+          "lookup:somebymi:698",
+          "lookup:somebymi:716",
+          "lookup:somebymi:78",
+          "lookup:somebymi:79",
+          "lookup:vt:1653",
+          "lookup:vt:1684",
+          "lookup:vt:1685"
+        ],
+        "quantityErrors": 0,
+        "disposition": "Rotating batch; 89 rows all require identity/formula, prior 4 exact inline Mediheal not in this batch but previous evidence preserved. Shai Shai Shai and UIQ previously reviewed, no duplicate entry or inferred amount."
+      },
+      "serial": {
+        "pr1432": {
+          "previousHead": "fde790e18503f7a90e3b73717c3d08797f6c61bb",
+          "priorCiPassed": 8,
+          "newHead": "9b179a18f3ca9401fa4f68df8d4ac61adac7768e",
+          "mainBase": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+          "treeDiffSameSevenFiles": true,
+          "workflowRuns": [
+            {
+              "name": "Product and app regression checks",
+              "id": 52903950895,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "name": "Basic care approval contract review",
+              "id": 52903950983,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Formula publication replay (read only)",
+              "id": 52903950922,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "name": "Serial Bioderma evidence verification",
+              "id": 52903951015,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Serial Manyo evidence verification",
+              "id": 52903950986,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Qualification approval proposal",
+              "id": 52903950920,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Qualification evidence dry run",
+              "id": 52903950988,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Serial evidence three batches verification",
+              "id": 52903950904,
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "disposition": "New independent search publication main advanced by one row; non-force sync and new full CI/replay; no merge pending results."
+        },
+        "pr1436": {
+          "previousHead": "234e43a4c920e7386506ff1dc5fa762eec041078",
+          "failedRuns": [
+            52896663890,
+            52896663880
+          ],
+          "failure": "existing integration pipeline generic mock did not contain required three scoped Purito statutory fields",
+          "repair": "same exact verified arrays/counts and statutory rows appended to existing fixture map; negative cases, publisher, qualification and original assertions unchanged",
+          "newHead": "0eccb60c06df3a3b017f2005f1f437029565f4fd",
+          "treeDiffThreeFiles": true,
+          "workflowRuns": [
+            {
+              "name": "Product and app regression checks",
+              "id": 52903903015,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "name": "Formula publication replay (read only)",
+              "id": 52903903016,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "disposition": "Await fresh CI and real replay; hard holds only through later explicit current exact evidence."
+        },
+        "pr1433": "after #1432; no duplicate CI",
+        "pr1336": "serial pending after predecessors"
+      },
+      "twoCurrentDisclosureRechecks": [
+        {
+          "id": "listed:9c0206d2226002549ec42933",
+          "name": "에이트루 오리진 카밍 릴리프 크림",
+          "category": "moisturizer",
+          "volume": "80g",
+          "originalOfficialUrl": "https://atrue.co.kr/product/detail.html?cate_no=63&display_group=1&product_no=66",
+          "alternateExactSkuOfficialUrl": "https://m.atrue.co.kr/product/detail.html?cate_no=1&display_group=4&product_no=66",
+          "currentRetailDisclosure": "https://onnuristore.com/goods/125790",
+          "market": "KR",
+          "manufacturer": "㈜코스메카코리아",
+          "responsibleSeller": "㈜더트루메틱",
+          "ingredientCount": 36,
+          "orderedArrayExact": true,
+          "ingredientHash": "4ee4b7bf88799dc82b4dbbc4062af1d182527522dbb2588a41a1daf792a7e175",
+          "checkedAt": "2026-12-31T04:53:18Z",
+          "collectorReason": "identity_fields_conflicting",
+          "collectorAt": "2026-12-31T04:30:45.916Z",
+          "identityNote": "Official SKU 66 product heading, country and manufacturer. Store summary says 80ml while legal declaration says 80g, and current same product retailer explicitly 80g. 36 official ordered ingredients exactly identical to existing active record. Do not equate g/ml; legal 80g is corroborated; preserve both raw units and original ID.",
+          "availability": "official shows sold out button; actual discontinuation not confirmed",
+          "publicCrossCheck": {
+            "glowpick": "https://www.glowpick.com/brands/404?genders=7&monthTerm=24",
+            "oliveyoung": "only different product found; no match counted"
+          },
+          "disposition": "current exact full disclosure verified; parser/legal identity conflict remains held until narrowly reviewed source evidence and serial replay; no recommendation approval or timestamp change"
+        },
+        {
+          "id": "listed:20d005cb1e8a190fd238db7b",
+          "name": "살사랑 라이스 토닝 앰플",
+          "category": "serum",
+          "volume": "50ml",
+          "originalOfficialUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+          "currentRetailDisclosure": "https://m.gsshop.com/prd/prd.gs?prdid=1089037911",
+          "manufacturer": "㈜해피엘앤비",
+          "responsibleSeller": "㈜제이메르",
+          "merchant": "주식회사 제이메르",
+          "market": "KR",
+          "ingredientCount": 37,
+          "orderedArrayExact": true,
+          "ingredientHash": "8d68a5ea50e80663e52bba87033a90d344488823b03b41e0ce2d30c61ad70b7b",
+          "checkedAt": "2026-12-31T04:53:18Z",
+          "collectorReason": "identity_fields_mismatch",
+          "collectorAt": "2026-12-31T02:58:09.446Z",
+          "publicCrossCheck": {
+            "hwahae": "https://www.hwahae.co.kr/products/2123887",
+            "verifiedScope": "product name, 50ml, 37 declared ingredients count only; no platform database copied",
+            "glowpick": "no exact ampoule result, different cream excluded"
+          },
+          "publicOptional": {
+            "declaredLabelAlreadyInFormula": "모나스커스/쌀발효물(735,000ppm)",
+            "phClaim": "약산성 포뮬라; numeric pH and method not stated",
+            "finishedProductClaim": "피부 저자극·민감성 피부 일차자극 시험 완료; no identifiable report/lot/method/numeric outcome",
+            "rankingEffect": "none"
+          },
+          "disposition": "Current Korean responsible-seller retail legal full declaration exact existing 37 arrays. Safe serial recheck pending, no recommendation reactivation."
+        }
+      ],
+      "newRegistryEntries": 0,
+      "newCurrentSameFormulaEvidence": 2,
+      "mainModified": false,
+      "productionDeploymentRequested": false,
+      "recommendationApprovalModified": false,
+      "productionHandoff": {
+        "sha": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+        "id": "dpl_7ghDxXB6jQQ2WnbyehxbMTs4aq6j",
+        "ready": true,
+        "aliasVerified": true,
+        "requestByBrandScopeBeforeThisRun": true,
+        "formulaLaneDelta": 0,
+        "brandLedgerCommit": "ce47440573f20489b59cbf5bd7937b00b1709c9b"
+      },
+      "next": "Wait #1432 and #1436 latest CI/replay, serially reconcile newer explicit holds with exact current evidence (Atrue/Salsarang), preserve original check date and all archived hashes. No separate deployment."
     }
   }
 }
