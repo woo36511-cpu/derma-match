@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T04:51:09Z",
+  "updatedAt": "2026-12-31T05:44:12Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -111223,6 +111223,123 @@
         "actualSearchUiVerification": "pending brand role; deployment is not counted as search UI verification"
       },
       "next": "No repeat deployment; brand role verify actual #1434 two cards and latest search ID, separately verify approved formula/photo/recommendation samples as applicable; #1435 current branch pending."
+    },
+    "latestBrandAudit20261231_1448": {
+      "checkedAt": "2026-12-31T05:44:12Z",
+      "production": {
+        "id": "dpl_7ghDxXB6jQQ2WnbyehxbMTs4aq6j",
+        "sha": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "visibleCatalogCount": 9460,
+        "searchCardCount": 3,
+        "ui": "Live browser",
+        "deploymentRequested": false,
+        "existingRequestCountKst": 2,
+        "nextRequestEligibleAt": "2026-12-31T10:44:51.108Z",
+        "testedCards": [
+          {
+            "id": "listed:e0ac3fb7e68ba8589f431f68",
+            "volume": "155ml",
+            "sourceSku": "10241",
+            "seen": true
+          },
+          {
+            "id": "listed:f10fff5b2a58d1c4894bfbbf",
+            "volume": "155ml",
+            "sourceSku": "38",
+            "seen": true,
+            "distinctFrom": [
+              "155ml 하이드레이션",
+              "100ml/30ml"
+            ]
+          },
+          {
+            "id": "lookup:beautyofjoseon:257",
+            "volume": "14g",
+            "sourceSku": "257",
+            "seen": true,
+            "distinctFrom": [
+              "산들쑥 선스틱"
+            ]
+          }
+        ],
+        "routine": "Add actions visible on all three cards. Browser had an existing saved session, so no changes to saved product or survey records.",
+        "recommendation": "Dry-skin quick recommendations rendered four slots. Expanded first cleanser showed the product photo, rationale and domestic full ingredients.",
+        "newFormulaLaneDelta": 0,
+        "newPhotoLaneDelta": 0
+      },
+      "pr1435": {
+        "oldHead": "8830834d81c6cb69ba71f4a634a7059b1e8c4e35",
+        "newHead": "f032957e7fe395b5adc187dc7acc4c2a453a0a66",
+        "base": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+        "verifiedOnlyTwoOriginalPaths": true,
+        "runs": [
+          [
+            52910423944,
+            "Product and app regression checks",
+            "in_progress",
+            null
+          ],
+          [
+            52910423941,
+            "Qualification approval proposal",
+            "in_progress",
+            null
+          ],
+          [
+            52910423938,
+            "Basic care approval contract review",
+            "completed",
+            "success"
+          ],
+          [
+            52910423905,
+            "Qualification evidence dry run",
+            "completed",
+            "success"
+          ]
+        ],
+        "photoIntakeCommit": "c32607a7ae1bd4e16e06310a3416ff40825c0f21",
+        "formulaIntakeCommit": "11925d0606c4ddaab8e3c1c00caa880e3472b1ce",
+        "merged": false
+      },
+      "biodance": {
+        "lookupId": "lookup:biodance:836",
+        "name": "바이오던스 캐비어 PDRN 세럼",
+        "category": "serum",
+        "brand": "바이오던스",
+        "sourceSku": "836",
+        "watch": 52900695250,
+        "artifact": 18302364634,
+        "market": "KR",
+        "officialCategory": "https://biodance.co.kr/category/all/28/?page=1",
+        "official": "https://www.biodance.co.kr/product/new-%EC%BA%90%EB%B9%84%EC%96%B4-pdrn-%EC%84%B8%EB%9F%BC/836/",
+        "priceKrwObserved": 25000,
+        "volume": null,
+        "existingImageRef": "https://www.biodance.co.kr/web/product/medium/202612/a0c1c83b420987419ee6957542319219.png",
+        "excludedReference": "Olive Young 50ml mist is a different product. Japan-market 15ml cannot establish domestic volume.",
+        "disposition": "Existing catalog watch already carries independent search candidate and representative photo reference. Let existing regular publication process the same ID with unknown volume where supported. Exact domestic detail not readable in current focused checks. No duplicate manual PR."
+      },
+      "ponds": {
+        "scope": "Partial. Olive Young mobile search returned 9 results, every visible eligible item already registered (4). Invalid configurations and dedicated lip/eye removed from new candidates. Domestic store shell still shows bundles. No independently established current domestic single-SKU leave-on.",
+        "publicUrls": [
+          "https://m.oliveyoung.co.kr/m/mtn/search/result?query=%ED%8F%B0%EC%A6%88",
+          "https://m.auction.co.kr/Shop/unilever",
+          "https://www.hwahae.co.kr/products/2008425",
+          "https://www.glowpick.com/products/150605/details",
+          "https://www.glowpick.com/products/79654/details"
+        ],
+        "duplicateEligibleIds": [
+          "listed:13831e2353bce64f9546c7b7",
+          "listed:59db6b02d749c1d3219fead7",
+          "listed:85309a7904c938ae55b918b0",
+          "listed:2b443a85e73e53930d01f3ed"
+        ],
+        "held": "Mugwort foam 200ml vs 200g and current authorized offer missing; dry skin cream 110g direct domestic source missing. Cold cream observed only as Japan direct purchase.",
+        "newSearch": 0
+      },
+      "next": "Check exact ACWELL head full CI and fresh publication gate; check standard next publication for Biodance 836, clarify exact domestic volume only when fresh evidence is available."
     }
   },
   "queueExclusions": {
