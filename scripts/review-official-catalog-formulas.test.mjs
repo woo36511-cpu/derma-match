@@ -708,3 +708,85 @@ test("Purito Korean 200ml statutory bullet/brand-label mapping retains exact pub
     assert.equal(safetyReason(changed, saved), "formula_hash_changed");
   }
 });
+
+test("Purito exact three reviewed Korean cleanser/cream IDs preserve hashes and reject conflicting identity or ingredients", () => {
+  const cases = [
+    {
+      "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+      "sku": "F746151191",
+      "name": "오트 인 젠틀 익스폴레이팅 페이스 클렌저",
+      "path": "/ko/product/오트-인-젠틀-익스폴레이팅-페이스-클렌저/",
+      "search": "",
+      "declaredVolume": "150 mL",
+      "manufacturer": "한국콜마(주)",
+      "category": "cleanser",
+      "volume": "150ml",
+      "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F746151191",
+      "hash": "4bae1c416e8baf8666dee0982c6e3a598c6f89091f7e64c5d4608f6d48566e03",
+      "count": 50,
+      "formula": "글리세린, 소듐코코일이세티오네이트, 귀리씨수(92,000 ppm), 정제수, 스위트아몬드씨드케이크, 하이드록시프로필스타치포스페이트, 소듐메틸코코일타우레이트, 1,2-헥산다이올, 귀리커넬가루(21,000 ppm), 옥수수전분, 카올린, 소듐클로라이드, 부틸렌글라이콜, 헥토라이트, 에틸헥실글리세린, 변성알코올, 셀룰로오스, 소듐코코일글라이시네이트, 소듐라우로일글루타메이트, 해바라기씨오일, 옥수수배아오일, 카프릴릭/카프릭트라이글리세라이드, 글리세릴베헤네이트/에이코사디오에이트, 글리세릴스테아레이트, 글리세릴스테아레이트에스이, 폴리글리세릴-10베헤네이트/에이코사디오에이트, 황벽나무껍질추출물, 덱스트린, 카카오씨추출물, 귀리커넬추출물(22 ppm), 다이포타슘글리시리제이트, 스쿠알란, 판테놀, 소듐하이알루로네이트크로스폴리머, 소듐벤조에이트, 락토바실러스발효물, 포타슘솔베이트, 소듐파이테이트, 다이프로필렌글라이콜, 시트릭애씨드, 펜틸렌글라이콜, 쌀전분, 귀리펩타이드(0.1 ppm), 밀펩타이드(0.1 ppm), 콩폴리펩타이드(0.1 ppm), 트라이프로필렌글라이콜, 다이메틸아이소소바이드, 소듐디엔에이, 베타-글루칸, 펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트"
+    },
+    {
+      "id": "listed:2b62882fc63c04dbcc79bd05",
+      "sku": "5100002003611",
+      "name": "오트 인 카밍 젤 크림",
+      "path": "/ko/product/new-오트-인-카밍-젤-크림/",
+      "search": "",
+      "declaredVolume": "100 mL",
+      "manufacturer": "(주)엠엘에스",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "listingUrl": "https://chicor.com/goods/5100002003611",
+      "hash": "050cbded62708c133342b1a836c39de74afa3ab7efb6c801d8fb85aab50ff4c5",
+      "count": 17,
+      "formula": "귀리씨수(77%), 부틸렌글라이콜, 글리세린, 2,3-부탄다이올, 1,2-헥산다이올, 정제수, 암모늄아크릴로일다이메틸타우레이트/브이피코폴리머, 스쿠알란, 하이드록시아세토페논, 카보머, 다이포타슘글리시리제이트, 판테놀, 트로메타민, 에틸헥실글리세린, 이눌린라우릴카바메이트, 소듐서팩틴, 베타-글루칸"
+    },
+    {
+      "id": "listed:c7fa8bd286012d5700efd9a4",
+      "sku": "5100002008717",
+      "name": "원더 릴리프 센텔라 크림 언센티드",
+      "path": "/ko/product/원더-릴리프-센텔라-크림-언센티드/",
+      "search": "?sort=centella-asiatica",
+      "declaredVolume": "50 mL / 15 mL",
+      "manufacturer": "옥시젠디벨롭먼트(주)",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "listingUrl": "https://chicor.com/goods/5100002008717",
+      "hash": "9f97f0b51a5982c6dd08c507d9b633cd1c05d25d336095f01521d3cbb9db25d4",
+      "count": 38,
+      "formula": "정제수, 카프릴릭/카프릭트라이글리세라이드, 마카다미아씨오일, 스쿠알란, 부틸렌글라이콜, 세테아릴알코올, 글리세린, 병풀추출물(29,891 ppm), 나이아신아마이드, 1,2-헥산다이올, 포타슘세틸포스페이트, 세라마이드엔피, 마데카식애씨드, 아시아티코사이드, 아시아틱애씨드, 베헤닉애씨드, 베타인, 트로메타민, 시어버터, 하이드로제네이티드레시틴, 팔미틱애씨드, 스테아릭애씨드, 카프릴릴글라이콜, 칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물, 카보머, 잔탄검, 하이드록시에틸셀룰로오스, 쌀배아오일, 코코넛야자오일, 소듐카보머, 아데노신, 피토스핑고신, 미리스틱애씨드, 아라키딕애씨드, 흰목이버섯추출물, 들깨추출물, 소듐하이알루로네이트, 베타-글루칸"
+    }
+  ];
+  for (const c of cases) {
+    const p = { id: c.id, sourceProductId: c.sku, brand: "퓨리토 서울", brandAlias: "PURITO SEOUL",
+      name: `퓨리토 서울 ${c.name}`, category: c.category, volume: c.volume, sourceMarket: "KR",
+      listingUrl: c.listingUrl, officialUrl: "https://purito.com" + encodeURI(c.path) + c.search };
+    const row = (k, v) => `<tr><th>${k}</th><td>${v}</td></tr>`;
+    const declaration = row("화장품법에 따라 기재•표시하여야 하는 모든 성분", c.formula);
+    const html = `<h1>${c.name}</h1>
+      <ul><li class="product-single__extend-item--ingredient"><h3>Ingredients List</h3><p>${c.formula}</p></li></ul>
+      <table class="product-single__abstract-data">${row("제품명", `퓨리토 ${c.name}`)}
+      ${row("용량 및 중량", c.declaredVolume)}${row("제조국", "대한민국")}
+      ${row("화장품책임판매업자 및 화장품제조업자", `하이네이처(주) / ${c.manufacturer}`)}
+      ${declaration}</table>`;
+    const result = analyzeOfficialFormula(html, p);
+    assert.equal(result.status, "formula_analysis_ready_for_review");
+    assert.equal(result.ingredients.length, c.count);
+    assert.equal(result.hash, c.hash);
+    assert.equal(result.observedIngredientHash, c.hash);
+    for (const bad of [{ ...p, sourceProductId: "other" }, { ...p, volume: "15ml" },
+      { ...p, category: "toner" }, { ...p, listingUrl: "https://example.com/" },
+      { ...p, sourceMarket: "US" }, { ...p, officialUrl: p.officialUrl.replace("purito.com", "example.com") },
+      { ...p, id: "listed:unreviewed" }]) assert.equal(analyzeOfficialFormula(html, bad).ingredients, undefined);
+    for (const bad of [
+      html.replace("대한민국", "미국"), html.replace(c.declaredVolume, "15 mL"),
+      html.replace(c.manufacturer, "다른 제조사"), html.replace(declaration, ""),
+      html.replace(`<h1>${c.name}</h1>`, "<h1>다른 제품</h1>"),
+      html.replace(`퓨리토 ${c.name}`, "다른 제품"),
+    ]) assert.equal(analyzeOfficialFormula(bad, p).ingredients, undefined);
+    const altered = c.formula.replace("정제수", "향료");
+    assert.equal(analyzeOfficialFormula(html.replace(c.formula, altered), p).failureReason, "ingredient_declarations_conflicting");
+    assert.equal(analyzeOfficialFormula(html + "<table>" + row("전성분", altered) + "</table>", p).failureReason, "ingredient_declarations_conflicting");
+    assert.equal(safetyReason(analyzeOfficialFormula(html.replaceAll(c.formula, altered), p), { ingredients: result.ingredients }), "formula_hash_changed");
+  }
+});
