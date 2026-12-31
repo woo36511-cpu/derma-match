@@ -151,3 +151,25 @@ test("panthenol niacinamide and exact ceramide NP study never implies efficacy o
  expect(getFormulaCombinationResearch(product("판테놀","나이아신아마이드","세라마이드")).some(x=>x.id===id)).toBe(false);
  expect(getCombinationRolePreference(product("판테놀","나이아신아마이드","세라마이드엔피"),dry,3)).toBe(0);
 });
+
+test("new medical-context active research remains non-transferable and does not change routine ranking or safety rules",()=>{
+ const ids=["niacinamide_beta_arbutin_hydroquinone_safety","multi_active_tone_proprietary_hq_comparison","niacinamide_panthenol_tocopheryl_acetate_tretinoin_adjunct"];
+ const gaps=COMBINATION_RESEARCH_GAPS.filter(x=>ids.includes(x.id));
+ expect(gaps.map(x=>x.id)).toEqual(ids);
+ for(const gap of gaps)expect(gap).toMatchObject({rankEffect:"none",eligibilityEffect:"none",checkedAt:"2026-12-30"});
+ const p=product("나이아신아마이드","알부틴","트라넥사믹애씨드","아스코빅애씨드","판테놀","토코페릴아세테이트");
+ expect(getFormulaCombinationResearch(p).some(x=>ids.includes(x.id))).toBe(false);
+ expect(getToneCombinationRolePreference(p,{goal:"tone",comfort:"comfortable",special:"none",isSensitive:false,experience:"tolerated"})).toBe(0);
+ expect(getLayerRiskResearch(["acid"],["retinoid"]).id).toBe("exfoliant_retinoid");
+});
+
+
+test("retinal and azelaic concentrate trial remains formula-specific and never overrides ranking or existing exfoliant risk",()=>{
+ const id="retinal_azelaic_anhydrous_concentrate";
+ expect(COMBINATION_RESEARCH_GAPS.find(x=>x.id===id)).toMatchObject({rankEffect:"none",eligibilityEffect:"none",scope:"specific_same_concentrate_mixed_with_moisturizer",checkedAt:"2026-12-31"});
+ const p=product("레티날","아젤라익애씨드");
+ expect(getFormulaCombinationResearch(p).some(x=>x.id===id)).toBe(false);
+ expect(getCombinationRolePreference(p,dry,3)).toBe(0);
+ expect(getToneCombinationRolePreference(p,{goal:"tone",comfort:"comfortable",special:"none",isSensitive:false})).toBe(0);
+ expect(getLayerRiskResearch(["acid"],["retinoid"]).id).toBe("exfoliant_retinoid");
+});
