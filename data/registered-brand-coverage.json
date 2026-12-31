@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:44:12Z",
+  "updatedAt": "2026-12-31T06:44:00Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "폰즈",
+  "nextBrandKey": "폴라초이스",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -111340,6 +111340,63 @@
         "newSearch": 0
       },
       "next": "Check exact ACWELL head full CI and fresh publication gate; check standard next publication for Biodance 836, clarify exact domestic volume only when fresh evidence is available."
+    },
+    "latestBrandAudit20261231_1544": {
+      "checkedAt": "2026-12-31T06:44:00Z",
+      "main": "3db42b8167614c08b593818ce8229a8abf584a2b",
+      "search": {
+        "pr": 1435,
+        "head": "f032957e7fe395b5adc187dc7acc4c2a453a0a66",
+        "mergeCommit": "3db42b8167614c08b593818ce8229a8abf584a2b",
+        "mergedAt": "2026-12-31T06:39:28Z",
+        "lookupId": "listed:3ef28fb1bbab70b506c6b18c",
+        "newSearchRows": 1,
+        "mainRetailRows": 5011,
+        "ci": [
+          52910423944,
+          52910423941,
+          52910423938,
+          52910423905
+        ],
+        "checks": "all success; head based on current main; exact two-file append and test; five publication statuses clear",
+        "productionVerified": false,
+        "photoIntakeExistingUpdated": "5a5536cc57bceb9f66ff63ef118e9c647e65052a",
+        "formulaIntakeExistingUpdated": "8643bbfe3e41aed1bb855eb3168f7f32dd24fafb"
+      },
+      "watch": {
+        "run": 52911549732,
+        "artifact": 18307959471,
+        "count": 4391,
+        "newIds": 0,
+        "removedIds": 0,
+        "changedIds": [
+          "lookup:easydew:2354",
+          "lookup:easydew:3253",
+          "lookup:easydew:3258",
+          "lookup:aromatica:2839"
+        ],
+        "biodance836": "Same standard publisher candidate; do not duplicate."
+      },
+      "paulasChoice": {
+        "source": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760.html",
+        "directBrowser": "Official Korean product loaded after initial shell; 190ml and 30ml options, 190ml offer 33600 KRW with purchase button, exact current domestic clinician not implied; pH range 4.5–7 and manufacturer test claim observed, no formula approval. This is a newly verified identity candidate, sku family 760, not registered yet. Check exact 190ml source SKU and avoid duplicate; prior 473ml cleanser and 118ml oily toner already on main.",
+        "otherLeadUrls": [
+          "https://www.paulaschoice.co.kr/paulas-choice-skincare/783.html",
+          "https://www.paulaschoice.co.kr/paulas-choice-skincare/767.html",
+          "https://www.paulaschoice.co.kr/paulas-choice-skincare/923.html",
+          "https://www.paulaschoice.co.kr/paulas-choice-skincare/372.html",
+          "https://www.paulaschoice.co.kr/paulas-choice-skincare/925.html",
+          "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html"
+        ],
+        "directDetailConfirmed": 1,
+        "unverifiedOtherLeadCount": 6
+      },
+      "production": {
+        "previousReadySha": "669f31789b010f9d23a2aa95d9de8e342daff2ec",
+        "newDeploymentRequested": false,
+        "nextEligibleAt": "2026-12-31T10:44:51.108Z"
+      },
+      "next": "Finish Paula’s Choice 190ml exact SKU and source/photo/formula handoff, continue other category rows. Confirm standard next publication."
     }
   },
   "queueExclusions": {
