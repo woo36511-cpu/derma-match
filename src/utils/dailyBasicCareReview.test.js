@@ -2,6 +2,8 @@ import {fingerprint} from "../../scripts/qualification/evaluate.mjs";
 import {proposeBasicCareApprovals} from "../../scripts/qualification/proposeBasicCareApprovals.mjs";
 import {selectReviewedBasicCare} from "./basicCareApprovedOptions";
 import daily from "./dailyBasicCareReview";
+import practical from "./practicalBasicCareReview";
+import verifiedFormulas from "../data/verifiedRoutineFormulas.json";
 const id="lookup:fixture:daily",sourceUrl="https://example.test/daily",now=Date.parse("2026-12-21T01:00:00+09:00");
 const f={name:"가상 데일리 토너",category:"toner",sourceUrl,checkedAt:"2026-12-20",ingredients:["정제수","향료"]};
 const p={id,name:f.name,brand:"가상",category:f.category,officialUrl:sourceUrl,sourceMarket:"KR"};
@@ -57,4 +59,21 @@ test("optional skin target without verified texture does not delay safe daily el
  const restricted={...e,facts:{skinTarget:{...e.facts.skinTarget,quote:"지성 피부 전용"}}};
  expect(await selectBand({...options,records:[proposed],evidenceData:{[id]:restricted}},"dry")).toEqual([]);
  expect(await selectBand({...options,records:[proposed],evidenceData:{[id]:{...e,confirmedAdverseReaction:true}}},"oily")).toEqual([]);
+});
+
+test("verified exfoliating cleanser requires special-use review rather than ordinary category inference",()=>{
+ const actualId="listed:6ecd42abffa6a7ad7fc98a7d";
+ const formula=verifiedFormulas[actualId];
+ const actualNow=Date.parse("2026-12-31T15:47:12+09:00");
+ const listing={id:actualId,name:formula.name,brand:"퓨리토 서울",category:formula.category,officialUrl:formula.sourceUrl,volume:formula.volume,sourceMarket:"KR"};
+ expect(fingerprint(formula)).toBe("3ddf6492240ab17c6c8a7cb81ddd561bb74de0be516d7b4b749f3939ab0e91d5");
+ expect(daily.assess({id:actualId,listing,formula,hash:fingerprint(formula),now:actualNow})).toMatchObject({review:null,reason:"special_use_outside_daily_scope"});
+ expect(practical.assess({id:actualId,formula,hash:fingerprint(formula),now:actualNow})).toMatchObject({review:null,reason:"special_use_review"});
+ const simple={...f,category:"cleanser",name:"Ordinary gel cleanser",ingredients:["정제수","글리세린","소듐코코일이세티오네이트"]};
+ const ordinary={...p,name:simple.name,category:simple.category};
+ expect(daily.assess({id,listing:ordinary,formula:simple,hash:fingerprint(simple),now}).review).not.toBeNull();
+ expect(practical.assess({id,formula:simple,hash:fingerprint(simple),now}).reason).not.toBe("special_use_review");
+ const english={...simple,name:"Gentle exfoliating gel cleanser"};
+ expect(daily.assess({id,listing:{...ordinary,name:english.name},formula:english,hash:fingerprint(english),now}).reason).toBe("special_use_outside_daily_scope");
+ expect(practical.assess({id,formula:english,hash:fingerprint(english),now}).reason).toBe("special_use_review");
 });

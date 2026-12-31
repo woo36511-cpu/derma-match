@@ -65,7 +65,7 @@ function assess({id,listing:p,formula:f,hash,evidence:e,resolved,alternate,funct
  if(sun&&(!protection||!/^(?:[1-9]|[1-4]\d|50\+?)$/.test(protection.spf??'')||!/^\+{1,4}$/.test(protection.pa??'')||protectionGrade?.tier!=='A'||protectionGrade.link!=='canonical_record'||r.graded.conflicts.includes('sunProtection')))return hold('official_spf_pa_review');
  const claims=[f.name,o.officialClaim,o.officialFormat,o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.ingredientCaution,o.existingFormulaCaution,...functional.functionalClaimText(o),raw.role?.quote,raw.useDirections?.quote,raw.useDirections?.value,k.role?.quote,k.useDirections?.quote,k.useDirections?.value].filter(nonempty).join(' ');
  if(/(?:몸|바디|보디|신체|전신|눈가|입술|두피|손|발|유아|영유아)\s*전용|\bbody[ _-]*only\b/iu.test(claims))return hold('facial_scope_conflict');
- if(special.test(claims)||(sun&&/선스틱|선스프레이|선쿠션|선파우더|선미스트|sunstick|sun spray|sun powder/iu.test(f.name)))return hold('special_use_outside_daily_scope');
+ if(special.test(claims)||(cleanser&&/익스폴(?:레|리)이팅|익스폴리에이팅|\bexfoliating\b/iu.test(f.name))||(sun&&/선스틱|선스프레이|선쿠션|선파우더|선미스트|sunstick|sun spray|sun powder/iu.test(f.name)))return hold('special_use_outside_daily_scope');
  if(cleanser&&separateCleanser.test(claims))return hold('cleanser_subtype_review');
  // Optional details never become mandatory merely because absent. Explicit
  // contradictory information, including an unverified value, isn't ignored.
