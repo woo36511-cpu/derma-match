@@ -1,0 +1,57 @@
+import { readOfficialFormula } from "../services/officialCosmetics";
+import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
+import { exactRoutineLookupProducts, getRoutineLookupProduct } from "./routineLookup";
+import { getRankedProductCandidates } from "./routineRecommendation";
+
+const reviewedOffers = [
+  {
+    "id": "listed:d437fbab8067e29b9bedd98c",
+    "name": "폴라초이스 캄 너리싱 밀키 진정 토너",
+    "brand": "폴라초이스",
+    "brandAlias": "Paula's Choice",
+    "category": "toner",
+    "volume": "118ml",
+    "sourceProductId": "923-9230",
+    "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/923-9230.html",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:2b284ea5085328917b1903a8",
+    "name": "폴라초이스 스킨 리커버리 토너",
+    "brand": "폴라초이스",
+    "brandAlias": "Paula's Choice",
+    "category": "toner",
+    "volume": "190ml",
+    "sourceProductId": "125-1250",
+    "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/125-1250.html",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:4a21f63da476ecfc6e94e8ec",
+    "name": "폴라초이스 리지스트 항산화 토너-중건성",
+    "brand": "폴라초이스",
+    "brandAlias": "Paula's Choice",
+    "category": "toner",
+    "volume": "118ml",
+    "sourceProductId": "767",
+    "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/767.html",
+    "listingOnly": true,
+    "formulaVerified": false
+  }
+];
+
+test.each(reviewedOffers)("searches and restores the distinct domestic toner $id", offer => {
+  const product = getRoutineLookupProduct(offer.id);
+  expect(product).toMatchObject(offer);
+  expect(exactRoutineLookupProducts(offer.name + " " + offer.volume, "toner")).toContain(product);
+  expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
+  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(getRankedProductCandidates("toner", 30).some(candidate => candidate.id === offer.id)).toBe(false);
+  expect(getRoutineLookupProduct("listed:b8f77560d2abd8a00fb349e8")).toMatchObject({
+    id: "listed:b8f77560d2abd8a00fb349e8",
+    name: "폴라초이스 리지스트 항산화 토너-지복합성",
+    volume: "118ml",
+  });
+});
