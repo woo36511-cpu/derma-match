@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:53:35Z",
+  "updatedAt": "2026-12-31T00:55:10Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -97999,7 +97999,44 @@
       ],
       "unconfirmed": [
         "공식 전체·4개 제품군 끝 페이지, 판매처 전체 및 블랙유자 2개 허용 경로 미확인."
-      ]
+      ],
+      "latestSourceCheck": {
+        "checkedAt": "2026-12-31T00:55:10Z",
+        "artifactId": 18288880890,
+        "configuredOfficialRows": 0,
+        "scopeCoverageComplete": false,
+        "findings": [
+          {
+            "name": "헤브블루 블랙 유자 빈 밀크 클렌져",
+            "officialSku": "52",
+            "retailerSku": "4079",
+            "observedVolumes": [
+              "150ml (기존 판매처 인계)",
+              "290ml (글로우픽 식별 참고)"
+            ],
+            "status": "current_domestic_volume_unresolved",
+            "references": [
+              "https://heveblue.co.kr/product/%EB%B8%94%EB%9E%99-%EC%9C%A0%EC%9E%90-%EB%B9%88-%EB%B0%80%ED%81%AC%ED%81%B4%EB%A0%8C%EC%A0%B8/52/",
+              "https://www.hemekolab.com/store/products/4079",
+              "https://www.glowpick.com/products/168454/details"
+            ],
+            "reason": "공식 SKU 52 공개 색인은 존재하나 현재 공개 상세 고시 본문에서 용량을 확인하지 못함. 기존 확인된 150ml 기록과 글로우픽 290ml를 동일 SKU로 연결하지 않음."
+          },
+          {
+            "name": "헤브블루 블랙 유자 빈 스킨 부스터 세럼",
+            "retailerSku": "5714",
+            "observedVolumes": [
+              "42ml"
+            ],
+            "status": "allowlisted_exact_source_unresolved",
+            "references": [
+              "https://www.hemekolab.com/store/products/5714",
+              "https://www.glowpick.com/products/174800"
+            ],
+            "reason": "공개 글로우픽과 기존 판매처에 제품명·42ml가 일치. 허용된 현행 상세에서 공식 SKU와 국내 판매 연결 근거 미확인."
+          }
+        ]
+      }
     },
     "헤이네이처": {
       "brand": "헤이네이처",
@@ -111022,9 +111059,21 @@
           "arencia195": "50-pad exact product card and add-to-routine control visible; changed classification pending newer deployment",
           "huxley234": "no exact result on current alias",
           "savedUserRecordsWritten": 0
-        }
+        },
+        "previouslyMergedChangesInAlias": [
+          1352,
+          1353,
+          1367,
+          1371,
+          1369,
+          1372,
+          1373,
+          1374,
+          1383,
+          1384
+        ]
       },
-      "next": "Verify regular publication and full main CI before any production request. Reconcile 1434 exact head, and continue ACWELL 49 current domestic detail/stock status and matched registered brand variants without redoing automated list scans."
+      "next": "Verify regular publication and full main CI before any production request. Reconcile 1434 exact head, continue ACWELL 49 current domestic detail and Heveblue exact domestic volume, and use 209 remaining unresolved automated SKU leads without repeating list scans."
     }
   },
   "queueExclusions": {
