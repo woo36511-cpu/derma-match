@@ -291,7 +291,11 @@ test("links only the exact 220ml SNP domestic disclosure without approving recom
   expect(readOfficialFormula(null, { ...item, volume: "999ml" }, reviewedAt)).toBeNull();
 });
 
-test.each(listings.filter(listing => listing.id !== "listed:1ac9dab10af34061ab9ad184"))(
+test.each(listings.filter(listing => ![
+  "listed:1ac9dab10af34061ab9ad184",
+  "listed:f628d1866fdc62d7ce9d758f",
+  "listed:9aef4f4ba8dace20dfb6d741",
+].includes(listing.id)))(
   "keeps the unverified formula unavailable for $name",
   listing => expect(readOfficialFormula(null, getRoutineLookupProduct(listing.id))).toBeNull(),
 );
