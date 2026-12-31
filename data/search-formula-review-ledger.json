@@ -115504,12 +115504,24 @@
       "sourceProductId": "760-7600",
       "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
       "observedAt": "2026-12-31T10:49:22Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "domestic_formula_source_verified_pr_ci_pending",
       "sourcePr": 1440,
       "searchPrHead": "7e867f6f7d1267881157352d89349503dff7da85",
       "officialProductInfoAvailable": true,
       "sourceObservation": "국내 공식 190ml 단품 확인. 전성분·현행 국내 처방 및 공식 표시 pH(4.5–7)와 측정 조건은 검수 담당 확인 필요. 수치는 공식 설명 후보이며 검수·추천 승인 효과 없음.",
-      "searchMergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f"
+      "searchMergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
+      "formulaPr": 1447,
+      "formulaPrHead": "10933266f99e67a034325881782762d877cfe67f",
+      "formulaHash": "b4487841600a433377354bf6fc45d9a91d4159086a673390a654c44c87dd099c",
+      "ingredientCount": 23,
+      "formulaSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
+      "formulaCheckedAt": "2026-12-31T13:48:30Z",
+      "publicPhRange": [
+        4.5,
+        7
+      ],
+      "phMeasurementConditions": null,
+      "recommendationHandoff": "공식 pH 범위의 측정 조건은 미공개. 원문 출처 및 제품 ID와 확인된 처방 해시로 검토 가능. 추천 승인·점수 변경 없음."
     },
     "listed:ff08f9d403a183b451a201fe": {
       "id": "listed:ff08f9d403a183b451a201fe",
@@ -115521,12 +115533,24 @@
       "sourceProductId": "783-7830",
       "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
       "observedAt": "2026-12-31T10:49:22Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "domestic_formula_source_verified_pr_ci_pending",
       "sourcePr": 1440,
       "searchPrHead": "7e867f6f7d1267881157352d89349503dff7da85",
       "officialProductInfoAvailable": true,
       "sourceObservation": "국내 공식 190ml 단품 확인. 전성분·현행 국내 처방 및 공식 표시 pH(6.5–7.5)와 측정 조건은 검수 담당 확인 필요. 수치는 공식 설명 후보이며 검수·추천 승인 효과 없음.",
-      "searchMergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f"
+      "searchMergeCommit": "9e0fbe060400dc6cc1337b8ceba2729ff53db35f",
+      "formulaPr": 1447,
+      "formulaPrHead": "10933266f99e67a034325881782762d877cfe67f",
+      "formulaHash": "b2fa2bf153b6ca8089b62aa8084f4c2de770b6a000f0f580cb4c27dd77666fc9",
+      "ingredientCount": 45,
+      "formulaSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
+      "formulaCheckedAt": "2026-12-31T13:48:30Z",
+      "publicPhRange": [
+        6.5,
+        7.5
+      ],
+      "phMeasurementConditions": null,
+      "recommendationHandoff": "공식 pH 범위의 측정 조건은 미공개. 원문 출처 및 제품 ID와 확인된 처방 해시로 검토 가능. 추천 승인·점수 변경 없음."
     },
     "listed:d437fbab8067e29b9bedd98c": {
       "id": "listed:d437fbab8067e29b9bedd98c",
@@ -128484,6 +128508,150 @@
       "zeroid325": "Existing verified domestic 240mL, 17 ingredients reused",
       "anua117and377": "Prior exact listed identity holds preserved. No new manufacturer correction evidence.",
       "next": "Review officially registered Paula’s Choice Resist cleanser disclosures and remaining dry toner. Use cached formula evidence and preserve exact separate IDs. Track #1436 and #1445 current CI and replay before any additional main write."
+    },
+    "latestReplay20261231_2245": {
+      "checkedAt": "2026-12-31T13:50:42Z",
+      "currentMain": "07e9cc92836e48d4d381137fab60c1a5c5cd17e9",
+      "registryCounts": {
+        "verified": 662,
+        "listedFormulaSources": 342
+      },
+      "purito": {
+        "pr": 1436,
+        "currentHead": "ae07bf8569c20c01c72d86751ca0df3c94c78941",
+        "mergeCommit": "07e9cc92836e48d4d381137fab60c1a5c5cd17e9",
+        "fullCi": 52967365793,
+        "replayRun": 52967365726,
+        "artifact": 18333423413,
+        "replayActive": 573,
+        "archiveCount": 309,
+        "guardStatesClear": [
+          "in_progress",
+          "queued",
+          "waiting",
+          "requested",
+          "pending"
+        ],
+        "existingFormulaIds": [
+          "listed:6ecd42abffa6a7ad7fc98a7d",
+          "listed:2b62882fc63c04dbcc79bd05",
+          "listed:c7fa8bd286012d5700efd9a4"
+        ],
+        "newFormulaCount": 0,
+        "productionVerified": false
+      },
+      "calm": {
+        "pr": 1445,
+        "id": "listed:d437fbab8067e29b9bedd98c",
+        "head": "f02f0729f8a8806793828623ab47ec1cf5e6e403",
+        "failedPriorReplay": 52967802867,
+        "failedPriorApp": 52967802888,
+        "cause": "jest/no-conditional-expect in verification test",
+        "repair": "Separate unconditional exact domestic/negative variant assertions from unaffected search and hold assertions. Three ingredient evidence blobs retained.",
+        "newApp": 52975784138,
+        "newReplay": 52975784191,
+        "productionVerified": false
+      },
+      "resist": {
+        "pr": 1447,
+        "head": "10933266f99e67a034325881782762d877cfe67f",
+        "evidence": [
+          {
+            "id": "listed:f3b440b89d6a8ab2e9ed402b",
+            "name": "폴라초이스 리지스트 클렌저 - 중건성",
+            "category": "cleanser",
+            "brand": "폴라초이스",
+            "sourceProductId": "760-7600",
+            "market": "KR",
+            "volume": "190ml",
+            "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
+            "checkedAt": "2026-12-31T13:48:30Z",
+            "formulaHash": "b4487841600a433377354bf6fc45d9a91d4159086a673390a654c44c87dd099c",
+            "originalText": "정제수,카프릴릭/카프릭트라이글리세라이드,글리세린,피이지-20메틸글루코오스세스퀴스테아레이트,메틸글루세스-20,피피지-20메틸글루코오스에터,글리세릴스테아레이트,스테아릴알코올,폴리아크릴아마이드,데실글루코사이드,메틸글루코오스세스퀴스테아레이트,유차나무잎추출물,마트리카리아꽃추출물,무환자나무껍질추출물,C13-14아이소파라핀,라우레스-7,잔탄검,다이소듐이디티에이,시트릭애씨드,카프릴릴글라이콜,헥실렌글라이콜,페녹시에탄올,에틸헥실글리세린",
+            "ingredientCount": 23,
+            "identityCrossCheckReferences": [
+              "https://www.glowpick.com/products/139735/details"
+            ],
+            "formulaEvidence": "한국 공식몰 SKU 상세의 전성분 보기 원문, 기존 190ml 검색 ID와 동일",
+            "ph": {
+              "range": [
+                4.5,
+                7
+              ],
+              "displayText": "pH 4.5~7 약산성",
+              "measurementConditions": null,
+              "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html",
+              "observedAt": "2026-12-31T13:48:30Z",
+              "formulaHash": "b4487841600a433377354bf6fc45d9a91d4159086a673390a654c44c87dd099c",
+              "scope": "manufacturer_public_range_for_exact_product",
+              "status": "recommended_evidence_review_only"
+            },
+            "publicConcentration": null
+          },
+          {
+            "id": "listed:ff08f9d403a183b451a201fe",
+            "name": "폴라초이스 리지스트 클렌저 - 지복합성",
+            "category": "cleanser",
+            "brand": "폴라초이스",
+            "sourceProductId": "783-7830",
+            "market": "KR",
+            "volume": "190ml",
+            "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
+            "checkedAt": "2026-12-31T13:48:30Z",
+            "formulaHash": "b2fa2bf153b6ca8089b62aa8084f4c2de770b6a000f0f580cb4c27dd77666fc9",
+            "originalText": "정제수,소듐코코일이세티오네이트,소듐라우로암포아세테이트,스테아릭애씨드,글리세린,글라이콜다이스테아레이트,해바라기씨오일,코코넛애씨드,아크릴레이트코폴리머,세틸알코올,스테아릴알코올,소듐하이알루로네이트,세라마이드엔피,세라마이드에이피,세라마이드이오피,피토스핑고신,포스포리피드,스핑고리피드,레시틴,알지닌,콜레스테롤,알로에베라잎추출물,소듐클로라이드,다이소듐이디티에이,소듐하이드록사이드,소듐라우로일락틸레이트,잔탄검,헥실렌글라이콜,카보머,펜틸렌글라이콜,소듐시트레이트,p-아니식애씨드,토코페롤,소듐이세티오네이트,소듐글라이콜레이트,아라키딜알코올,미리스틸알코올,베헤닐알코올,라우릴알코올,클로페네신,에틸헥실글리세린,카프릴릴글라이콜,벤조익애씨드,소르빅애씨드,페녹시에탄올",
+            "ingredientCount": 45,
+            "identityCrossCheckReferences": [
+              "https://www.hwahae.co.kr/products/1839372",
+              "https://www.glowpick.com/products/139743/details"
+            ],
+            "formulaEvidence": "한국 공식몰 SKU 상세의 전성분 보기 원문, 기존 190ml 검색 ID와 동일",
+            "ph": {
+              "range": [
+                6.5,
+                7.5
+              ],
+              "displayText": "pH 6.5 - 7.5",
+              "measurementConditions": null,
+              "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html",
+              "observedAt": "2026-12-31T13:48:30Z",
+              "formulaHash": "b2fa2bf153b6ca8089b62aa8084f4c2de770b6a000f0f580cb4c27dd77666fc9",
+              "scope": "manufacturer_public_range_for_exact_product",
+              "status": "recommended_evidence_review_only"
+            },
+            "publicConcentration": null
+          }
+        ],
+        "replay": {
+          "before": 573,
+          "after": 575,
+          "search": 4515,
+          "archive": 309,
+          "changes": [],
+          "added": [
+            "listed:f3b440b89d6a8ab2e9ed402b",
+            "listed:ff08f9d403a183b451a201fe"
+          ],
+          "sourceRun": 52965874014,
+          "discoveryArtifact": 18329743475,
+          "formulaArtifact": 18329994093
+        },
+        "newFormulaVerified": 2,
+        "existingFormulaReused": 0,
+        "mainConnections": 0,
+        "productionVerified": false,
+        "next": "Check #1445/#1447 full remote CI and replay. If a parallel PR merges, combine the same per-ID evidence serially without replacing preceding rows. Coordinate regular publication with brand owner."
+      },
+      "previousCheckOnly": {
+        "676": "merged",
+        "846": "merged",
+        "1355": "merged 77a160f8763f6b04f6e2459058f2748bef8187a4"
+      },
+      "insufficientEvidencePreviouslyHeldUnchanged": [
+        "lookup:anua:117",
+        "lookup:anua:377"
+      ],
+      "productionDeploymentRequested": false
     }
   }
 }
