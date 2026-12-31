@@ -3,7 +3,7 @@ import { CAUTION_FAMILIES, getSurveyCautionFit, reviewDeclaredCautions } from '.
 import { products } from '../data/products';
 
 test('current declared caution families are classified, not assigned clinical efficacy', () => {
- const examples=['향료','티트리잎오일','에탄올','레티놀','글라이콜릭애씨드','살리실릭애씨드','글루코노락톤','벤조일퍼옥사이드','트라넥사믹애씨드','알파-알부틴','코직애씨드','아스코빅애씨드','바쿠치올','멘톨','파파인','4-터피네올','석시닉애씨드','하이드롤라이즈드해면','t-부틸알코올'];
+ const examples=['향료','티트리잎오일','에탄올','레티놀','글라이콜릭애씨드','살리실릭애씨드','글루코노락톤','벤조일퍼옥사이드','트라넥사믹애씨드','알파-알부틴','코직애씨드','아스코빅애씨드','바쿠치올','멘톨','파파인','4-터피네올','석시닉애씨드','하이드롤라이즈드해면','프로폴리스추출물','t-부틸알코올'];
  const result=reviewDeclaredCautions(examples);
  expect(result.matches.map(m=>m.family)).toEqual(CAUTION_FAMILIES.map(f=>f.id));
  expect(result.eligibilityEffect).toBe('none');
@@ -66,4 +66,20 @@ test('ethanol evidence is formulation-specific context, not a new score or unive
  expect(result.fragrancePreference).toBe(false);
  expect(result.eligibilityEffect).toBe('none');
  expect(result.individualToleranceConfirmed).toBe(false);
+});
+
+test('propolis is a distinct declared contact-allergy clue, not an automatic preference or ban', () => {
+ const actual=verifiedFormulas['lookup:sidmool:76900'];
+ expect(actual.ingredients).toContain('프로폴리스추출물(85%,국내산)');
+ const formula=reviewDeclaredCautions(actual.ingredients,{isSensitive:true});
+ expect(formula.matches.find(m=>m.family==='propolis')).toMatchObject({declared:['프로폴리스추출물(85%,국내산)'],review:'individual_review_pending'});
+ expect(formula.fragrancePreference).toBe(false);
+ expect(formula.eligibilityEffect).toBe('none');
+ expect(formula.individualToleranceConfirmed).toBe(false);
+ const names=['프로폴리스추출물(8,767 ppm)','프로폴리스추출물(20ppm)','Propolis Extract','밀랍','꿀추출물','봉독','Beeswax','Honey Extract'];
+ const result=reviewDeclaredCautions(names,{isSensitive:true});
+ expect(result.matches).toHaveLength(1);
+ expect(result.matches[0]).toMatchObject({family:'propolis',declared:names.slice(0,3)});
+ expect(result.fragrancePreference).toBe(false);
+ expect(result.eligibilityEffect).toBe('none');
 });
