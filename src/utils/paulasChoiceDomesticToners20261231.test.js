@@ -1,3 +1,5 @@
+import { createHash } from "crypto";
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct } from "./routineLookup";
@@ -47,7 +49,18 @@ test.each(reviewedOffers)("searches and restores the distinct domestic toner $id
   expect(product).toMatchObject(offer);
   expect(exactRoutineLookupProducts(offer.name + " " + offer.volume, "toner")).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  const now = Date.parse("2026-12-31T12:49:29Z");
+  if (offer.id === "listed:d437fbab8067e29b9bedd98c") {
+    expect(product.officialUrl).toBe(offer.listingUrl);
+    const formula = readOfficialFormula(null, product, now);
+    expect(formula).toEqual(publishedFormulas[offer.id]);
+    expect(formula.ingredients).toHaveLength(21);
+    expect(createHash("sha256").update(JSON.stringify(formula.ingredients)).digest("hex")).toBe("d7f24bb53f1ff776bb04aed9d0d6c876676e52abadcd6fe6ecfabe62b2a310d3");
+    expect(readOfficialFormula(null, { ...product, volume: "30ml" }, now)).toBeNull();
+    expect(readOfficialFormula(null, { ...product, sourceMarket: "US" }, now)).toBeNull();
+  } else {
+    expect(readOfficialFormula(null, product, now)).toBeNull();
+  }
   expect(getRankedProductCandidates("toner", 30).some(candidate => candidate.id === offer.id)).toBe(false);
   expect(getRoutineLookupProduct("listed:b8f77560d2abd8a00fb349e8")).toMatchObject({
     id: "listed:b8f77560d2abd8a00fb349e8",
