@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:50:29Z",
+  "updatedAt": "2026-12-31T20:49:50.277Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -130001,6 +130001,210 @@
       "productionVerified": false,
       "latestObservedProduction": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc prior brand run, not proof of #1445 live",
       "next": "Complete #1447 current CI/replay and guard; then connect seven existing + one new verified source to main after independent checks. Separately resolve three exact source discrepancies only. Brand deployment owner coordinates existing slot; no separate deployment."
+    },
+    "latestReplay20270101_0549": {
+      "checkedAt": "2026-12-31T20:49:50.277Z",
+      "currentMain": "190d0f37e3fb5930576eb518edd61dc8c76d8c48",
+      "registry": {
+        "verifiedRoutineFormulas": 663,
+        "listedFormulaSources": 343,
+        "reviewedProof": 207,
+        "scope": "main data, not production or recommendation count"
+      },
+      "source": {
+        "run": 53032577269,
+        "previousRun": 53018308058,
+        "formulaArtifact": 18358088311,
+        "discoveryArtifact": 18358615925,
+        "quantitativeArtifact": 18358113198,
+        "formulaReportSha256": "550e5c5f04d749c398cea018836b97312ac472f2fca38522fa0fe1b85e2f0c39",
+        "discoveryReportSha256": "efe27185167640b50165517b5c549b6e7ffe58c1f9e16fd572c0133070980957",
+        "quantitativeSha256": "b7b480d0fcbf90e820f4304a9a897b9e7ff9f2d279a8e12a564eaf3e187c2172",
+        "reportProducts": 9427,
+        "newReportIds": 0,
+        "semanticReportChanges": 13,
+        "sidmoolAttemptStatusCleared": 12,
+        "calm118ml": "Report moved to identity/full formula unconfirmed, but no newer changed-formula signal; previously reviewed exact proof retained by actual replay; no forced reactivation."
+      },
+      "quantitative": {
+        "rows": 93,
+        "previousRows": 87,
+        "commonExactIdUrl": 3,
+        "newToCurrentBatch": 90,
+        "absentFromCurrentBatch": 84,
+        "identityOrFormulaRequired": 84,
+        "reviewRequired": 9,
+        "reviewRequiredIds": [
+          "lookup:leaders:851",
+          "lookup:mediheal:1861",
+          "lookup:mediheal:1862",
+          "lookup:mediheal:1863",
+          "lookup:mediheal:502",
+          "lookup:mediheal:521",
+          "lookup:mediheal:617",
+          "lookup:mediheal:917",
+          "lookup:numbuzin:59"
+        ],
+        "alreadyRecordedInExactOrderedFormula": 9,
+        "newStandaloneAmounts": 0,
+        "approvalEffect": "none",
+        "rankingEffect": "none"
+      },
+      "serial": {
+        "pr1447": {
+          "previousHead": "eaa214ce192d1858549d578404c4352169fb281e",
+          "head": "e5d5b99ace8dd10a69e57f2717e0c8e9a0c1d489",
+          "base": "190d0f37e3fb5930576eb518edd61dc8c76d8c48",
+          "previousFailedReplayRun": 53020482030,
+          "rootCause": "Two old cleanser taxonomy assertions still required null for the exact 190 ml two reviewed products. Updated only these to exact ordered disclosure/count/hash and maintained domestic identity, wrong size/market, existing classification and recommendation exclusions.",
+          "previousReplay451SuitesPassed": 451,
+          "previousReplayTestsPassed": 3812,
+          "previousReplayTestsFailed": 2,
+          "localNodeTestsPassed": 70,
+          "localRuntimeAssertionsPassed": 6,
+          "localActualCombinedReplay": {
+            "baselineActive": 574,
+            "candidateActive": 576,
+            "oldChanged": 0,
+            "removed": 0,
+            "archiveUnchanged": 309,
+            "expansionUnchanged": 4518,
+            "retailUnchanged": 5031
+          },
+          "newCiRuns": [
+            53035654366,
+            53035654348,
+            53035654383,
+            53035654406,
+            53035654354,
+            53035654458,
+            53035654362,
+            53035654377,
+            53035654390
+          ],
+          "status": "New exact head CI/replay running; merge blocked."
+        },
+        "nextEight": {
+          "branch": "formula/eight-reviewed-domestic-20270101",
+          "head": "37d967da17de31722d4b272f0311eae7cb66ef59",
+          "parent": "e5d5b99ace8dd10a69e57f2717e0c8e9a0c1d489",
+          "status": "Prepared non-main branch only; do not open overlapping PR until #1447 merged; compare with fresh main and only connect still unprocessed IDs, then new head full CI and actual combined replay.",
+          "recordReuse": 8,
+          "newSourceReviews": 0,
+          "registryCandidate": {
+            "verifiedRoutineFormulas": 673,
+            "listedFormulaSources": 353,
+            "reviewedProof": 217
+          },
+          "records": [
+            {
+              "id": "listed:3ef28fb1bbab70b506c6b18c",
+              "sourceUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8/49/category/60/display/1/",
+              "evidenceUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8/49/category/60/display/1/",
+              "checkedAt": "2026-12-31T06:47:40Z",
+              "ingredientHash": "56736dd0d5073acb64316785d6f60e822b96701c5c1113c84384b851cb263871",
+              "formulaHash": "a989e09fa54b79b883d734f974ea0499d1cce80c02b734838cd473ba4f46e7ae",
+              "ingredientCount": 40
+            },
+            {
+              "id": "listed:b7352ed56fdb0674a07f48a0",
+              "sourceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=78&display_group=1&product_no=148",
+              "evidenceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=78&display_group=1&product_no=148",
+              "checkedAt": "2026-12-31T08:50:50Z",
+              "ingredientHash": "50a505cc6e12553d4fdf43ebb96a48da21e888a48b03544577de6804e6c6afab",
+              "formulaHash": "db7dbf208cb0399596165c6a8f9b3a79f86b170de1984ecdb4ef1ce73e4bf35b",
+              "ingredientCount": 30
+            },
+            {
+              "id": "listed:fbaee5ec8252f94c2c5617f4",
+              "sourceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=79&display_group=1&product_no=182",
+              "evidenceUrl": "https://www.arencia.co.kr/product/detail.html?cate_no=79&display_group=1&product_no=182",
+              "checkedAt": "2026-12-31T08:50:50Z",
+              "ingredientHash": "6b5cfa64f2c31abdf8f6888cb2da60cd6d7cef00f1498c0feedda8ba52d6e507",
+              "formulaHash": "6636b6ea802993b8ef137ea857b2dadea28e3ba76676f79fd1589c1f7f2298a0",
+              "ingredientCount": 48
+            },
+            {
+              "id": "listed:c2ebf155cfa0c63265fbaa4e",
+              "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=1&display_group=21&product_no=499",
+              "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20260625/PFSVV12320-20EBA19CECA09CEBB984EC9E90ECA59020ECA0A0ED8B8020ED81B4EBA08CECA79520ED8FBC20150ml.jpg",
+              "checkedAt": "2026-12-31T09:48:00Z",
+              "ingredientHash": "121fd8586c6d1eb5ee195be589332e9756f86a432c75217da0fb13000fa96d8d",
+              "formulaHash": "be3f42ba8a198dc2064994de204c2981322ce0c635184cf97f56094d83dc72fc",
+              "ingredientCount": 16
+            },
+            {
+              "id": "listed:500dda5982b7e6ee7871950a",
+              "sourceUrl": "https://phytomerkorea.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0%EB%A7%88%EB%A6%B0-250ml/98/category/146/display/1/",
+              "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250218/copy-1739859467-EC98ACEBA6ACEAB3A0EBA788EBA6B0-250ml.jpg",
+              "checkedAt": "2026-12-31T09:48:00Z",
+              "ingredientHash": "cda66982118ee3b2d33a10e8c4cf8797b0c48e00ef4a9d01939256a745373fe4",
+              "formulaHash": "741c972a01fc667838fe8d3d5c8bbc1d1c9491d0b8c711822e5787201c925f17",
+              "ingredientCount": 18
+            },
+            {
+              "id": "listed:771e2b39166b3ddb9d44f827",
+              "sourceUrl": "https://phytomerkorea.com/product/detail.html?cate_no=170&display_group=1&product_no=440",
+              "evidenceUrl": "https://phytomerkorea.com/web/upload/NNEditor/20250317/EC9DB4EB939CEB9DBC-EBB894EBA3A8-EC9B8CED84B0-EC84B8EB9FBC_30ml28229.jpg",
+              "checkedAt": "2026-12-31T09:48:00Z",
+              "ingredientHash": "ba04acbfe618521f2a93b589af51a4d7b5845b9413238b5aad8cb16397556613",
+              "formulaHash": "9ef2062ec3db52bb33402df74a569fc65fd39f07363794369d4691d0635d92e0",
+              "ingredientCount": 25
+            },
+            {
+              "id": "listed:cff466d57bd5e5096b51697d",
+              "sourceUrl": "https://www.phytomerkorea.com/product/detail.html?cate_no=42&display_group=1&product_no=481",
+              "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20260109/EC98ACEBA6ACEAB3A0ED8DBC20EC9CA0EC8AA420ED81ACEBA6BC2050ml-2.jpg",
+              "checkedAt": "2026-12-31T09:48:00Z",
+              "ingredientHash": "98d701ccf32010bb0e426353ba99cafd5f841b380b3609fa07956bb51ebf3fd3",
+              "formulaHash": "4404e63754c4308cec354aaeb4cbb58f5f5e40fce7e7eeb7d7d54974042078f7",
+              "ingredientCount": 51
+            },
+            {
+              "id": "listed:e59f398c40c72c4acc28c5e3",
+              "sourceUrl": "https://www.phytomerkorea.com/product/%EB%A7%88%EB%A6%B0-%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/240/",
+              "evidenceUrl": "https://www.phytomerkorea.com/web/upload/NNEditor/20261020/copy-1792464150-28EC8381ED8E9829-EBA788EBA6B0-EBAFB8EC8AA4ED8AB8_100ml.png",
+              "checkedAt": "2026-12-31T18:54:00Z",
+              "ingredientHash": "0729f7157848e21f399225e7a11ed2c8860c926a534e088c4ae37d53e9845cf8",
+              "formulaHash": "0de61a8e682d8177aa10960a74b5f3a5c0ba0f185895e645e21ef337db428516",
+              "ingredientCount": 13
+            }
+          ],
+          "verifiedCompareFiles": 8,
+          "localRuntimeAssertionsPassed": 35,
+          "localActualCombinedReplay": {
+            "baselineActive": 576,
+            "candidateActive": 584,
+            "oldChanged": 0,
+            "removed": 0,
+            "archiveUnchanged": 309,
+            "expansionUnchanged": 4518,
+            "retailUnchanged": 5031
+          },
+          "mainMerged": false,
+          "productionVerified": false
+        }
+      },
+      "publicationGuard": {
+        "in_progress": 1,
+        "queued": 0,
+        "waiting": 0,
+        "requested": 0,
+        "pending": 1,
+        "activeRun": 53032546238,
+        "pendingRun": 53033870866
+      },
+      "newSourceReviews": 0,
+      "newVerifiedSources": 0,
+      "newMainFormulaEntries": 0,
+      "newProductionEntries": 0,
+      "priorHoldsUnchanged": true,
+      "priorZeroid325AndPr846676": "already verified/merged; do not repeat",
+      "recommendationApprovalModified": false,
+      "productionDeploymentRequested": false,
+      "productionVerified": false,
+      "latestObservedProduction": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc (does not prove #1445 or #1447 live)",
+      "next": "Wait existing exact-head checks without duplicate CI. Reconfirm latest main and five publication states immediately before SHA-pinned merge, and resume staged eight only after serial #1447 completes. No independent production deployment."
     }
   }
 }
