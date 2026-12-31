@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:56:13Z",
+  "updatedAt": "2026-12-31T02:46:18Z",
   "baseCommit": "9ae71d87134079ae969159ee5bcb97b8e1df5ac3",
   "queue": [
     {
@@ -65929,6 +65929,30 @@
           "mainCommit": "c8842fdd3c7d6320d2a7394c628d3c90d75cc53c",
           "productionCommit": "57796bd925d484d8272f5f4752b3f0f882e9f965",
           "productionDeploymentId": "dpl_97yQFRsmsy795RHpyJV8yxTP5B12"
+        },
+        {
+          "id": "listed:3ef28fb1bbab70b506c6b18c",
+          "name": "아크웰 감초수 pH 밸런싱 에센스 미스트",
+          "brand": "아크웰",
+          "brandAlias": "ACWELL",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "49",
+          "listingUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8/49/category/60/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "status": "search_pr_open_pending_ci",
+          "checkedAt": "2026-12-31T02:46:18Z",
+          "pr": 1435,
+          "prHead": "8830834d81c6cb69ba71f4a634a7059b1e8c4e35",
+          "referenceImage": "https://ecimg.cafe24img.com/pg3178b96998787081/bnh2026/web/product/medium/shop1_752e9a732115be725d63a1bc5a93a604.jpg",
+          "stockStatus": "공식몰 구매·품절 버튼 병기, 실재고 미확인",
+          "discontinuedStatus": "단종 근거 없음",
+          "sourceRun": 52864688403,
+          "sourceArtifact": 18288880890,
+          "photoIntakeCommit": "c32607a7ae1bd4e16e06310a3416ff40825c0f21",
+          "formulaIntakeCommit": "11925d0606c4ddaab8e3c1c00caa880e3472b1ce",
+          "publicRetailCorroboration": "https://www.hwahae.co.kr/goods/67961"
         }
       ],
       "comparisonPending": [
@@ -65990,7 +66014,7 @@
         "올리브영 브랜드관 마지막 페이지",
         "현행 목록에서 빠진 앰플 2종의 국내 단종 여부"
       ],
-      "nextAction": "병합된 두 상품은 다음 허용 운영 배포에서 확인. 공식 ALL 2페이지는 직접 확인할 수 있을 때 재검토."
+      "nextAction": "공식몰 2페이지는 직접 본문 확인 대기. 아크웰 49는 정확 CI 및 기존 정기 게시 가드 확인 후 검색 병합·운영 표본 검증. 잔여 두 앰플의 국내 현행 유통 확인 별도."
     },
     "아타가": {
       "brand": "아타가",
@@ -111089,6 +111113,77 @@
         ]
       },
       "next": "Verify regular publication and full main CI before any production request. Reconcile 1434 exact head, continue ACWELL 49 current domestic detail and Heveblue exact domestic volume, and use 209 remaining unresolved automated SKU leads without repeating list scans."
+    },
+    "latestBrandAudit20261231_1147": {
+      "checkedAt": "2026-12-31T02:46:18Z",
+      "main": "7fbc54ebbf70237711ab8651a828cc35bf2e614b",
+      "watch": {
+        "runId": 52875980399,
+        "artifactId": 18293880983,
+        "scopedIDs": 4390,
+        "brandCoverage": 177,
+        "exhaustedConfiguredPaths": 111,
+        "employeeOnlyWellage1943Present": false,
+        "lowPriorityNewCandidate": "lookup:beautyofjoseon:257"
+      },
+      "newSearch": {
+        "pr": 1435,
+        "head": "8830834d81c6cb69ba71f4a634a7059b1e8c4e35",
+        "domesticProduct": {
+          "id": "listed:3ef28fb1bbab70b506c6b18c",
+          "name": "아크웰 감초수 pH 밸런싱 에센스 미스트",
+          "brand": "아크웰",
+          "brandAlias": "ACWELL",
+          "category": "toner",
+          "volume": "100ml",
+          "sourceProductId": "49",
+          "listingUrl": "https://e-giverny.com/product/%EC%95%84%ED%81%AC%EC%9B%B0-%EA%B0%90%EC%B4%88%EC%88%98-ph-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%97%90%EC%84%BC%EC%8A%A4-%EB%AF%B8%EC%8A%A4%ED%8A%B8/49/category/60/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false
+        },
+        "priorRowsPreserved": 5010,
+        "proposedNewRows": 1,
+        "localRuntimePassed": 1,
+        "photoCommit": "c32607a7ae1bd4e16e06310a3416ff40825c0f21",
+        "formulaCommit": "11925d0606c4ddaab8e3c1c00caa880e3472b1ce",
+        "photoIntakeMatches": 1,
+        "formulaIntakeMatches": 1,
+        "merged": false
+      },
+      "operatingSearch": {
+        "pr": 1434,
+        "mergeSha": "7fbc54ebbf70237711ab8651a828cc35bf2e614b",
+        "mainSearchRegistered": 2,
+        "productionSearchVerified": 0
+      },
+      "platforms": {
+        "hwahae": {
+          "exactDomesticIdentityLead": 1,
+          "url": "https://www.hwahae.co.kr/goods/67961"
+        },
+        "oliveYoung": {
+          "exactAdditionalProduct": 0
+        },
+        "glowpick": {
+          "exactAdditionalProduct": 0
+        },
+        "official": {
+          "exactDomesticIdentityVerified": 1
+        }
+      },
+      "production": {
+        "id": "dpl_HasgG1wBsLyqF5MNKq4PXPRF6nw8",
+        "at": "2026-12-30T17:43:02.608Z",
+        "state": "READY",
+        "sha": "5f43f3609089ac1ec4a06663a2b7718aa358624a",
+        "alias": "dearsince.vercel.app",
+        "productionRequestsOnKstDate": 1,
+        "activeProductionRequests": 0,
+        "publicationRun": 52884428629,
+        "publicationStatus": "in_progress",
+        "additionalRequest": false
+      },
+      "next": "정기 게시 완료 및 정확 main 전체 CI 확인 후 허용 슬롯의 실제 운영 READY/alias/SHA를 비교. 공식 아크웰 2페이지와 헤브블루 미확정 용량 확인, 검색 PR 1435 검증 진행."
     }
   },
   "queueExclusions": {
