@@ -162,3 +162,14 @@ test("new medical-context active research remains non-transferable and does not 
  expect(getToneCombinationRolePreference(p,{goal:"tone",comfort:"comfortable",special:"none",isSensitive:false,experience:"tolerated"})).toBe(0);
  expect(getLayerRiskResearch(["acid"],["retinoid"]).id).toBe("exfoliant_retinoid");
 });
+
+
+test("retinal and azelaic concentrate trial remains formula-specific and never overrides ranking or existing exfoliant risk",()=>{
+ const id="retinal_azelaic_anhydrous_concentrate";
+ expect(COMBINATION_RESEARCH_GAPS.find(x=>x.id===id)).toMatchObject({rankEffect:"none",eligibilityEffect:"none",scope:"specific_same_concentrate_mixed_with_moisturizer",checkedAt:"2026-12-31"});
+ const p=product("레티날","아젤라익애씨드");
+ expect(getFormulaCombinationResearch(p).some(x=>x.id===id)).toBe(false);
+ expect(getCombinationRolePreference(p,dry,3)).toBe(0);
+ expect(getToneCombinationRolePreference(p,{goal:"tone",comfort:"comfortable",special:"none",isSensitive:false})).toBe(0);
+ expect(getLayerRiskResearch(["acid"],["retinoid"]).id).toBe("exfoliant_retinoid");
+});

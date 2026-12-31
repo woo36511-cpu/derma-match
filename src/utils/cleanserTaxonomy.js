@@ -50,6 +50,9 @@ export function classifyCleanser(product) {
      r.sourceType==='official_domestic_product_page'&&r.sourceUrl.startsWith('https://')&&product.listingUrl===r.sourceUrl)
   ));
   const formats=[...new Set(matches.map(r=>r.subCategory))];
+  // Exact reviewed oil-pad format: oil names the impregnating medium, not the physical format.
+  // Do not override a legacy category, balm exclusion, other name conflict, or unmatched identity.
+  if(formats.length===1&&formats[0]==="wipe"&&!legacy&&unique.length===1&&unique[0]==="oil"&&/클렌징\s*오일\s*패드/u.test(name))return {subCategory:"wipe",classificationBasis:"official_format_reviewed"};
   // A transition name used to return early, bypassing exact official evidence entirely.
   // Keep previous candidate behavior when evidence is absent; reject incompatible reviewed formats.
   if(transition.length===1){
