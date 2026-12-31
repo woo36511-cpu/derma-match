@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:50:14Z",
+  "updatedAt": "2026-12-31T12:51:37Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -115538,12 +115538,17 @@
       "sourceProductId": "923-9230",
       "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/923-9230.html",
       "observedAt": "2026-12-31T11:50:35Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "formula_reviewed_pr_pending_ci",
       "sourcePr": 1441,
       "searchPrHead": "641dc230acb8ee45a5f8bf3095f74390f25916c2",
       "officialProductInfoAvailable": true,
       "sourceObservation": "국내 공식 본품 옵션 및 구매 버튼 직접 확인. 전성분·정량 별도 검수.",
-      "searchMergeCommit": "b2506674087351be326735cf40b46cead4dfc86b"
+      "searchMergeCommit": "b2506674087351be326735cf40b46cead4dfc86b",
+      "formulaReviewPr": 1445,
+      "formulaReviewHead": "e1d637bae1560fee56d979a821c3af5280ee035a",
+      "formulaHash": "d7f24bb53f1ff776bb04aed9d0d6c876676e52abadcd6fe6ecfabe62b2a310d3",
+      "formulaCheckedAt": "2026-12-31T12:49:29Z",
+      "ingredientCount": 21
     },
     "listed:2b284ea5085328917b1903a8": {
       "id": "listed:2b284ea5085328917b1903a8",
@@ -115555,12 +115560,15 @@
       "sourceProductId": "125-1250",
       "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/125-1250.html",
       "observedAt": "2026-12-31T11:50:35Z",
-      "status": "search_merged_pending_formula_review",
+      "status": "formula_disclosure_conflict_hold",
       "sourcePr": 1441,
       "searchPrHead": "641dc230acb8ee45a5f8bf3095f74390f25916c2",
       "officialProductInfoAvailable": true,
       "sourceObservation": "국내 공식 본품 옵션 및 구매 버튼 직접 확인. 전성분·정량 별도 검수.",
-      "searchMergeCommit": "b2506674087351be326735cf40b46cead4dfc86b"
+      "searchMergeCommit": "b2506674087351be326735cf40b46cead4dfc86b",
+      "formulaCheckedAt": "2026-12-31T12:51:37Z",
+      "formulaHoldReason": "국내 공식몰 190ml 전성분 모달 27개와 SSG 국내 190ml 법정 고시 28개가 상충. 토코페롤·아스코빌팔미테이트·프로필렌글라이콜 및 보존제 순서 차이. 해당 SKU의 현행 국내 후면 또는 책임판매업자의 적용일 정정 고시 확인 전 보류.",
+      "alternateDisclosureUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000602499830"
     },
     "listed:4a21f63da476ecfc6e94e8ec": {
       "id": "listed:4a21f63da476ecfc6e94e8ec",
@@ -128317,6 +128325,102 @@
       "productionDeploymentRequested": false,
       "recommendationApprovalModified": false,
       "next": "#1433·#1436 공유 원장 직렬 검증 후 기존 ACWELL·Arencia 2개 및 이번 Phytomer 4개 정확 근거를 연결. Huxley 2개 기존 ID 용량 메타데이터 인계는 앞선 원장에 유지. 기존 근거 재조사 금지. 다음 오래된 미검수 4분류 순환."
+    },
+    "latestReplay20261231_2150": {
+      "checkedAt": "2026-12-31T12:51:37Z",
+      "currentMain": "8fd3b7a65f12b52b42bd013325976f4857325aef",
+      "source": {
+        "run": 52965874014,
+        "formulaArtifact": 18329994093,
+        "discoveryArtifact": 18329743475,
+        "quantitativeArtifact": 18329839482,
+        "reportProducts": 9406
+      },
+      "vt": {
+        "pr": 1433,
+        "id": "lookup:vt:2289",
+        "formulaHash": "85306cd6ad26de0a0e00e7fe5d57ad3e578fb3b827a0c338acdecf03c7dd1886",
+        "mergeCommit": "8fd3b7a65f12b52b42bd013325976f4857325aef",
+        "sourceUrl": "https://vt-cosmetics.com/product/detail.html?product_no=2289",
+        "ingredientCount": 39,
+        "ci": [
+          52949770307,
+          52949770348,
+          52949770364,
+          52949770368,
+          52949770391,
+          52949770359,
+          52949770333,
+          52949770362
+        ],
+        "verifiedReplay": {
+          "baseline": 572,
+          "after": 573,
+          "archiveUnchanged": 309,
+          "otherFormulaChanged": 0,
+          "searchChanged": 0,
+          "remoteArtifact": 18325591697
+        },
+        "recommendationHandoff": "Exact approved-scope formula review in main. Separate qualification and scheduled deployment; monitor actual production.",
+        "productionVerified": false
+      },
+      "purito": {
+        "pr": 1436,
+        "head": "ae07bf8569c20c01c72d86751ca0df3c94c78941",
+        "checks": [
+          52967365726,
+          52967365793
+        ],
+        "status": "latest head CI and replay running, existing hard holds retained"
+      },
+      "calm": {
+        "id": "listed:d437fbab8067e29b9bedd98c",
+        "pr": 1445,
+        "head": "e1d637bae1560fee56d979a821c3af5280ee035a",
+        "checkedAt": "2026-12-31T12:49:29Z",
+        "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/923-9230.html",
+        "verification": "official domestic full ingredient modal, 118ml, complete ordered list and exact option",
+        "originalText": "정제수,펜틸렌글라이콜,글리세린,프로판다이올,C13-15알케인,판테놀,폴리글리세릴-6올리에이트,세테스-20포스페이트,소듐피씨에이,소엽맥문동뿌리추출물,암모늄폴리아크릴로일다이메틸타우레이트,세테아릴알코올,알란토인,소듐하이알루로네이트,다이세틸포스페이트,말토덱스트린,마시멜로뿌리추출물,에틸헥실글리세린,소듐파이테이트,판토락톤,페녹시에탄올",
+        "ingredientCount": 21,
+        "formulaHash": "d7f24bb53f1ff776bb04aed9d0d6c876676e52abadcd6fe6ecfabe62b2a310d3",
+        "crossCheck": [
+          "https://www.glowpick.com/products/162833/details?tab=ingredients",
+          "https://www.hwahae.co.kr/products/2023357",
+          "https://www.powderroom.co.kr/product/88112267"
+        ],
+        "oliveYoung": "No exact full official disclosure found on this targeted public search.",
+        "localReplay": {
+          "before": 573,
+          "after": 574,
+          "otherFormulaChanged": 0,
+          "archiveUnchanged": 309,
+          "searchUnchanged": 4515
+        },
+        "pH": null,
+        "concentration": null,
+        "productionVerified": false
+      },
+      "quantitative": {
+        "currentRows": 84,
+        "semanticDelta": 82,
+        "identityOrFormulaRequired": 76,
+        "existingInlineLabels": 6,
+        "existingInlineIds": [
+          "lookup:mediheal:1031",
+          "lookup:mediheal:1032",
+          "lookup:mediheal:1157",
+          "lookup:mediheal:1496",
+          "lookup:mediheal:1765",
+          "lookup:mediheal:1854"
+        ],
+        "exactOfficialReportAndRegistryOrderedIngredientsMatched": 6,
+        "standaloneApprovedAdded": 0
+      },
+      "newVerifiedRegistryEntries": 1,
+      "newFormulaReviewPrEntries": 1,
+      "newConflictHolds": 1,
+      "zeroid325": "Existing verified domestic 240mL, 17 ingredients reused",
+      "anua117and377": "Prior exact listed identity holds preserved. No new manufacturer correction evidence."
     }
   }
 }
