@@ -2554,10 +2554,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "더랩바이블랑두 그린 플라보노이드 50 세럼",
       "volume": "30ml",
       "officialUrl": "https://blancdoux.com/product/%EA%B7%B8%EB%A6%B0-%ED%94%8C%EB%9D%BC%EB%B3%B4%EB%85%B8%EC%9D%B4%EB%93%9C-50-%EC%84%B8%EB%9F%BC-30ml/196/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -10851,10 +10865,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "EGF 베리어 리페어 미스트 60ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "이지듀 EGF 베리어 리페어 미스트",
       "volume": "60ml",
       "officialUrl": "https://www.easydew.co.kr/product/egf-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%AF%B8%EC%8A%A4%ED%8A%B8-60ml/2348/",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50859,7 +50889,7 @@
       "name": "케어놀로지 트라넥사믹애씨드 토닝 크림",
       "volume": "50ml",
       "officialUrl": "https://carenology95.com/product/%ED%8A%B8%EB%9D%BC%EB%84%A5%EC%82%AC%EB%AF%B9%EC%95%A0%EC%94%A8%EB%93%9C-%ED%86%A0%EB%8B%9D-%ED%81%AC%EB%A6%BC-50ml/358/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "baeacf1722bb780a02fdc96759284b23608843b393ba4f2e63ef6f7fc029ce0b",
       "formulaChanged": false
@@ -102659,7 +102689,7 @@
       "name": "이자녹스 에이지 포커스 바이탈 콜라겐 스킨",
       "volume": "160ml",
       "officialUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000594599214",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "lastFormulaHash": "9ae27ee7c5507035454b4b05ad6fbc3eedcd05f0a49004572ff474283fa830ed",
       "formulaChanged": false
     },
@@ -102677,7 +102707,7 @@
       "name": "이자녹스 녹스랩 비타맥스 트라마이드 7% 크림 50ml",
       "volume": "50ml",
       "officialUrl": "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56220250099101",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "lastFormulaHash": "96ae67c3715e02dcdb2d7401a7536a63905854c67ea78d7068c24a14cb6b67da",
       "formulaChanged": false
     },
@@ -104428,7 +104458,7 @@
       "name": "클랍 A 클래식 리바이탈 세럼",
       "volume": "30ml",
       "officialUrl": "https://klappkorea.com/product/%ED%81%B4%EB%9E%8D-a-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88-%EC%84%B8%EB%9F%BC-30ml/121/category/61/display/1/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "152b5fc533c656f995f7ca63db43916a0cf937f523f387134197751f992bfc5f",
       "formulaChanged": false
@@ -105130,11 +105160,30 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "하이드로 부스트 엔자임 파우더 워시",
+            "티르티르 하이드로 부스트 엔자임 파우더 워시"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "75g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T14:29:39.691Z",
       "name": "티르티르 하이드로 부스트 엔자임 파우더 워시",
       "volume": "75g",
       "officialUrl": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "923d8ee8d48ef3c60352a6a2132f4da1a5f73a3f0c2ba05aaed0c2373a754223",
       "formulaChanged": false
@@ -105304,10 +105353,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "187969e13d8198b08fa213e2191b2af126129239ae9b00804273b1ab350e1490",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "블랙 빈 세라마이드 세럼 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "티엘스 블랙 빈 세라마이드 세럼",
       "volume": "50ml",
       "officialUrl": "https://telse.co.kr/product/%EB%B8%94%EB%9E%99-%EB%B9%88-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%84%B8%EB%9F%BC-50ml/123/category/24/display/1/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "187969e13d8198b08fa213e2191b2af126129239ae9b00804273b1ab350e1490",
       "formulaChanged": false
@@ -110007,7 +110072,7 @@
       "name": "폴라초이스 리지스트 인텐시브 크림",
       "volume": "50ml",
       "officialUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/781-7810.html",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "8b1f6f90ed3e94db15fec09afffc31791686eee3c5f21e39d3e3b404d8e00632",
       "formulaChanged": false
@@ -110142,7 +110207,7 @@
       "name": "피토메르 마린 미스트",
       "volume": "100ml",
       "officialUrl": "https://www.phytomerkorea.com/product/%EB%A7%88%EB%A6%B0-%EB%AF%B8%EC%8A%A4%ED%8A%B8-100ml/240/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "0729f7157848e21f399225e7a11ed2c8860c926a534e088c4ae37d53e9845cf8",
       "formulaChanged": false
@@ -110402,13 +110467,11 @@
       "lookup:torriden:251",
       "lookup:torriden:252",
       "lookup:torriden:262",
-      "lookup:easydew:2348",
       "lookup:easydew:2462",
       "lookup:easydew:2657",
       "lookup:easydew:2770",
       "lookup:easydew:2843",
       "lookup:easydew:2877",
-      "lookup:blancdoux:196",
       "lookup:blancdoux:225",
       "lookup:blancdoux:234",
       "lookup:blancdoux:250",
@@ -110418,14 +110481,11 @@
       "lookup:blancdoux:41",
       "lookup:blancdoux:47",
       "lookup:curecode:41",
-      "listed:302aedba03a115ed2b23d617",
       "listed:ed135ebf4001a0c2321dc758",
       "listed:23950c7ee5affa8c72eb1875",
       "listed:ef724275c097013ff9dd05af",
       "listed:87509a2bbe515c1afc5ec6f1",
-      "listed:3e3468072936b47ba630ec70",
       "listed:a8a520b920a6fb8ec55c4eda",
-      "lookup:carenology:358",
       "lookup:carenology:446",
       "lookup:carenology:457",
       "lookup:carenology:470",
@@ -110440,16 +110500,12 @@
       "listed:ec9bd1abb64129783da015cc",
       "listed:ad6a9dc97bb5f6f6a1364c94",
       "listed:7dc0cac04711c06231fd0f74",
-      "listed:d1dd1f9dc0b488f1c4eaca61",
       "listed:12597ebfb39bbde23df2ac81",
-      "listed:e59f398c40c72c4acc28c5e3",
       "listed:57daec9546af07d9ff8a2ec3",
       "listed:95aa1206c43797bfb25cdf77",
       "listed:ad2c21b50aca72b095d2b402",
       "listed:96a74609f927382bc12610fc",
       "listed:53ee1b28a1d0d8c0d9adc864",
-      "listed:9c3f7ab3818bb0f10c0969ea",
-      "listed:75c8cd0ba596ef6af72ed554",
       "listed:69452e0d1efa0e8c7ce62cb1",
       "listed:e17f1c37ffbf560824470d62",
       "listed:2b74172f45bac1e023875d31",
@@ -110458,7 +110514,6 @@
       "listed:a371c9e2b34dc35107af0a61",
       "listed:f43f0f24c13dc2fd3def5313",
       "listed:448902b325999e9466252262",
-      "listed:5b6ec1f79a0bfefcede8c27c",
       "listed:f92be308990d0679829b53cb",
       "listed:c961cc1dbbecdf627795aeef",
       "listed:d5f4582fb7a454fd9419efb3",
