@@ -7967,10 +7967,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "더모라 더마 코어 크림",
       "volume": "50ml",
       "officialUrl": "https://www.dermora.co.kr/product/detail.html?product_no=29",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -9670,12 +9684,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T00:52:22.644Z",
+      "lastAttemptAt": "2027-01-01T11:29:17.017Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-17T07:30:53.177Z",
       "name": "닥터멜락신 비피 스피큘 대용량 앰플",
       "volume": "100ml",
       "officialUrl": "https://melaxin.com/product/%EB%B9%84%ED%94%BC-%EC%8A%A4%ED%94%BC%ED%81%98-%EB%8C%80%EC%9A%A9%EB%9F%89-%EC%95%B0%ED%94%8C-100ml/399/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1
     },
     "lookup:drmelaxin:40": {
@@ -13736,12 +13757,32 @@
       "name": "제이엠솔루션 더 이펙트 세라마이드 세럼",
       "volume": "30ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3257",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-01T11:29:17.017Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:jmsolution:3258": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -20533,10 +20574,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "미구하라 시카 바쿠치올 이레이징 크림",
       "volume": "50ml",
       "officialUrl": "https://www.miguhara.com/product/%EC%8B%9C%EC%B9%B4-%EB%B0%94%EC%BF%A0%EC%B9%98%EC%98%AC-%EC%9D%B4%EB%A0%88%EC%9D%B4%EC%A7%95-%ED%81%AC%EB%A6%BC-50ml/363/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -23444,7 +23499,7 @@
       "name": "나인위시스 하이드라 마일드 폼 클렌저",
       "volume": "200ml",
       "officialUrl": "https://www.9wishes.shop/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EB%A7%88%EC%9D%BC%EB%93%9C-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml/278/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaChanged": false
     },
     "lookup:ninewishes:281": {
@@ -28445,10 +28500,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "UV 프로텍션 크림 40mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "리쥬란 코스메틱 uv 프로텍션 크림",
       "volume": "40ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/uv-%ED%94%84%EB%A1%9C%ED%85%8D%EC%85%98-%ED%81%AC%EB%A6%BC-40ml/277/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -46433,10 +46504,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "하이퍼 비타민C 23 세럼 20ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "이즈앤트리 하이퍼 비타민c 23 세럼",
       "volume": "20ml",
       "officialUrl": "https://isntree.com/product/%ED%95%98%EC%9D%B4%ED%8D%BC-%EB%B9%84%ED%83%80%EB%AF%BCc-23-%EC%84%B8%EB%9F%BC-20ml/17/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50828,10 +50915,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "프레쥬 유주 허니 인리치드 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "프레쥬 유주 허니 인리치드 크림",
       "volume": "50ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%9C%A0%EC%A3%BC-%ED%97%88%EB%8B%88-%EC%9D%B8%EB%A6%AC%EC%B9%98%EB%93%9C-%ED%81%AC%EB%A6%BC-50ml/54/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -85932,10 +86035,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "71e35b498527ebbb62b274212c84302b6376f5529873f48ca32e01730ebc327e",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "바쿠치올 아이 세럼"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "스킨앤랩 바쿠치올 아이 세럼",
       "volume": "15ml",
       "officialUrl": "https://www.skinnlab.com/product/detail.html?product_no=145",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -86036,10 +86155,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "180ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "스킨푸드 블랙슈가 퍼펙트 에멀전 2X 포맨",
       "volume": "180ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1531",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "b11f92b89cb984e6b206dfa761e6df08d3df370af51f4e3dd99d8eaecfedfd0b",
       "formulaChanged": false
@@ -96486,7 +96621,6 @@
       "lookup:sidmool:77137",
       "lookup:sidmool:77138",
       "lookup:sidmool:77142",
-      "lookup:fraijour:54",
       "lookup:fraijour:60",
       "lookup:fraijour:62",
       "lookup:fraijour:67",
@@ -96494,14 +96628,12 @@
       "lookup:fraijour:76",
       "lookup:fraijour:77",
       "lookup:fraijour:82",
-      "lookup:isntree:17",
       "lookup:isntree:177",
       "lookup:isntree:600",
       "lookup:isntree:610",
       "lookup:isntree:178",
       "lookup:isntree:180",
       "lookup:isntree:207",
-      "lookup:jmsolution:3257",
       "lookup:jmsolution:3258",
       "lookup:jmsolution:3259",
       "lookup:jmsolution:3260",
@@ -96521,7 +96653,6 @@
       "lookup:neogen:76",
       "lookup:neogen:78",
       "lookup:neogen:83",
-      "lookup:ninewishes:278",
       "lookup:ninewishes:280",
       "lookup:ninewishes:281",
       "lookup:ninewishes:95",
@@ -96530,10 +96661,7 @@
       "lookup:ninewishes:98",
       "lookup:ninewishes:99",
       "lookup:blancdoux:91",
-      "lookup:dermora:29",
       "lookup:dermora:30",
-      "lookup:drmelaxin:399",
-      "lookup:miguhara:363",
       "lookup:onedaysyou:290",
       "lookup:onedaysyou:472",
       "lookup:onedaysyou:473",
@@ -96549,7 +96677,6 @@
       "lookup:pyunkangyul:720",
       "lookup:pyunkangyul:75",
       "lookup:pyunkangyul:757",
-      "lookup:rejuran:277",
       "lookup:rejuran:370",
       "lookup:rejuran:40",
       "lookup:rejuran:43",
@@ -96565,7 +96692,6 @@
       "lookup:skin1004:418",
       "lookup:skin1004:421",
       "lookup:skin1004:423",
-      "lookup:skinnlab:145",
       "lookup:skinnlab:186",
       "lookup:skinnlab:188",
       "lookup:skinnlab:189",
@@ -96688,7 +96814,6 @@
       "lookup:aprilskin:1034",
       "lookup:aprilskin:1057",
       "lookup:aprilskin:1316",
-      "listed:9f1c45cbbe49ffcb62284284",
       "lookup:carenology:446",
       "lookup:carenology:325",
       "lookup:carenology:326",
