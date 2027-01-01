@@ -12,14 +12,16 @@ const name = "퓨리토 서울 오트 피디알엔 젠틀 리파이닝 토너";
 const originalReviewedAt = Date.parse("2026-12-30T12:45:24Z");
 const reviewedAt = Date.parse("2026-12-30T16:42:50Z");
 
-test("preserves exact Korean 200ml Oat toner search and routine identity without approval", () => {
+test("preserves exact Korean 200ml Oat toner search and routine identity independently of strict approval", () => {
   const product = getRoutineLookupProduct(id);
   expect(product).toMatchObject({id, name, category: "toner", volume: "200ml", sourceProductId: "5100002003610", listingOnly: true, formulaVerified: false});
   expect(exactRoutineLookupProducts(name, "toner")).toEqual([product]);
   expect(searchRoutineProducts(name, 30, false, ["toner"]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates("toner", 5).some(p => p.id === id)).toBe(false);
-  expect(JSON.stringify(basicApprovals)).not.toContain(id);
+  expect(basicApprovals.records.filter(row => row.lookupId === id)).toEqual([
+    expect.objectContaining({lookupId:id, status:"reviewed_basic", formulaHash:"c67e2356e0538d1d4f6ceb1d308479ce60ef0589988beb45cb42a5d377f8e09e", name, volume:"200ml", scope:"general_adult_daily_formula_toner", hydrationLevel:null, texture:null, tolerability:"unconfirmed", sensitivitySafe:false}),
+  ]);
   expect(JSON.stringify(generalApprovals)).not.toContain(id);
 });
 

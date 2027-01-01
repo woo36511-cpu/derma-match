@@ -114,3 +114,26 @@ test('conditional usage counts are separate, versioned, exact-formula matched an
  assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[{...rows[0],conditionalStage:{...conditionalStage,standaloneSunscreenOnly:null}}]},ledger),/conditional stage evidence mismatch/);
  assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[{...rows[0],conditionalStage:undefined}]},ledger),/conditional stage evidence mismatch/);
 });
+
+test('ledger stage coverage partitions exact formula identities across both diagnostic paths without duplicate counts or promotion',()=>{
+ const stage={firstCleanse:true,secondCleanse:null,standalone:null};
+ const unknown={firstCleanse:null,secondCleanse:null,standalone:null};
+ const noConditional={standaloneSunscreenOnly:null,secondCleanseAfterMakeup:null};
+ const p={...profile,lookupId:'lookup:test:one',stage,conditionalStage:noConditional};
+ const q={...profile,lookupId:'lookup:test:two',stage:unknown,conditionalStage:{...noConditional,standaloneSunscreenOnly:true}};
+ const z={...profile,lookupId:'lookup:test:three',stage:unknown,conditionalStage:{...noConditional,secondCleanseAfterMakeup:true}};
+ const ledger={...u,profiles:[p,q,z],verifiedDirectionProfiles:3};
+ const basic=(v,productId=v.lookupId)=>({productId,lookupId:v.lookupId,formulaHash:v.formulaHash,subCategory:'gel',comparison:v,levels:[1]});
+ const snapshot={...s,runtimeComparisonStageVersion:1,runtimeComparisonConditionalStageVersion:1,runtimeReviewedComparisons:[{...p,productId:4},{...p,productId:5}],reviewedBasicCareCandidates:[basic(p),basic(q)]};
+ const r=summarizeCleanserAudit(snapshot,ledger).ledgerStageCoverage;
+ assert.equal(r.linked.formulas,2);
+ assert.equal(r.unlinked.formulas,1);
+ assert.deepEqual(r.linked.byStage,{firstCleanse:1,secondCleanse:0,standalone:0,unknown:1});
+ assert.deepEqual(r.unlinked.byConditionalStage,{standaloneSunscreenOnly:0,secondCleanseAfterMakeup:1});
+ assert.equal(r.linked.byConditionalStage.standaloneSunscreenOnly,1);
+ assert.equal(summarizeCleanserAudit(s,u).ledgerStageCoverage,null);
+ assert.equal(summarizeCleanserAudit({...snapshot,reviewedBasicCareCandidates:undefined},ledger).ledgerStageCoverage,null);
+ assert.throws(()=>summarizeCleanserAudit(snapshot,{...ledger,profiles:[p,q,{...z,stage:{...stage,standalone:true}}]}),/invalid reviewed ledger stage/);
+ assert.throws(()=>summarizeCleanserAudit(snapshot,{...ledger,profiles:[p,q,{...z,conditionalStage:undefined}]}),/invalid reviewed ledger conditional/);
+ assert.throws(()=>summarizeCleanserAudit({...snapshot,reviewedBasicCareCandidates:[basic({...q,formulaHash:'b'.repeat(64)})]},ledger));
+});
