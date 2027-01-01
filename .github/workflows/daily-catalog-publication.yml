@@ -76,9 +76,20 @@ jobs:
           SEARCH_READY: ${{ steps.restore_search.outcome == 'success' && steps.directory.outcome == 'success' }}
           FORMULAS_READY: ${{ steps.restore_formulas.outcome == 'success' }}
           PHOTOS_READY: ${{ steps.photos.outcome == 'success' }}
+          DISCOVERY_RUN: ${{ steps.restore_search.outputs.run }}
+          FORMULA_RUN: ${{ steps.restore_formulas.outputs.run }}
+          DIAGNOSTIC_OUTPUT: ${{ runner.temp }}/catalog-publication-diagnostics.json
         run: |
           node --test scripts/select-publication*.test.cjs scripts/stage-search-additions.test.mjs
           node scripts/select-publication-subset.cjs
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        with:
+          name: catalog-publication-diagnostics
+          path: ${{ runner.temp }}/catalog-publication-diagnostics.json
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Publish one validated catalog change to main
         if: steps.guard.outputs.skip != 'true'
         env:
