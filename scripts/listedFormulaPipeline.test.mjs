@@ -79,11 +79,30 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
     const report=join(dir,'review.json'),out=join(dir,'verified.json'),archive=join(dir,'archive.json');
     const checkedAt='2026-12-05T12:00:00Z';
     const rows={};
+    // Reviewed Purito products require the actual Korean statutory identity
+    // fields; a generic three-row mock is deliberately insufficient.
+    const puritoFixtures = new Map([
+    ['listed:086400a1745c1b1811423eeb', { name: '퓨리토 원더 릴리프 센텔라 토너 언센티드', heading: '원더 릴리프 센텔라 토너 언센티드', volume: '200 mL / 30 mL', manufacturer: '옥시젠디벨롭먼트(주)', ingredients: ["정제수","부틸렌글라이콜","펜틸렌글라이콜","다이프로필렌글라이콜","1,2-헥산다이올","병풀추출물(6,000 ppm)","소듐하이알루로네이트","판테놀","마데카소사이드","아시아티코사이드","마데카식애씨드","아시아틱애씨드","트레할로오스","카보머","알란토인","알지닌","에틸헥실글리세린","다이소듐이디티에이","쇠비름추출물"] }],
+    ['listed:8664c330f89ee9f6ac14078e', { name: '퓨리토 오트 피디알엔 젠틀 리파이닝 토너', heading: '오트 피디알엔 젠틀 리파이닝 토너', volume: '200 mL', manufacturer: '나우코스(주)', ingredients: ["귀리씨수(80%)","정제수","메도우폼씨오일","부틸렌글라이콜","1,2-헥산다이올","하이드록시아세토페논","하이드로제네이티드레시틴","폴리글리세릴-3메틸글루코오스다이스테아레이트","폴리글리세릴-10올리에이트","글리세린","판테놀","다이포타슘글리시리제이트","귀리추출물(130 ppm)","베타-글루칸(40 ppm)","소듐파이테이트","소듐디엔에이(5 ppm)","에틸헥실글리세린","알지닌","시트릭애씨드"] }],
+    ["listed:6ecd42abffa6a7ad7fc98a7d", {"name":"퓨리토 오트 인 젠틀 익스폴레이팅 페이스 클렌저","heading":"오트 인 젠틀 익스폴레이팅 페이스 클렌저","volume":"150 mL","manufacturer":"한국콜마(주)","ingredients":["글리세린","소듐코코일이세티오네이트","귀리씨수(92,000 ppm)","정제수","스위트아몬드씨드케이크","하이드록시프로필스타치포스페이트","소듐메틸코코일타우레이트","1,2-헥산다이올","귀리커넬가루(21,000 ppm)","옥수수전분","카올린","소듐클로라이드","부틸렌글라이콜","헥토라이트","에틸헥실글리세린","변성알코올","셀룰로오스","소듐코코일글라이시네이트","소듐라우로일글루타메이트","해바라기씨오일","옥수수배아오일","카프릴릭/카프릭트라이글리세라이드","글리세릴베헤네이트/에이코사디오에이트","글리세릴스테아레이트","글리세릴스테아레이트에스이","폴리글리세릴-10베헤네이트/에이코사디오에이트","황벽나무껍질추출물","덱스트린","카카오씨추출물","귀리커넬추출물(22 ppm)","다이포타슘글리시리제이트","스쿠알란","판테놀","소듐하이알루로네이트크로스폴리머","소듐벤조에이트","락토바실러스발효물","포타슘솔베이트","소듐파이테이트","다이프로필렌글라이콜","시트릭애씨드","펜틸렌글라이콜","쌀전분","귀리펩타이드(0.1 ppm)","밀펩타이드(0.1 ppm)","콩폴리펩타이드(0.1 ppm)","트라이프로필렌글라이콜","다이메틸아이소소바이드","소듐디엔에이","베타-글루칸","펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트"]}],
+    ["listed:2b62882fc63c04dbcc79bd05", {"name":"퓨리토 오트 인 카밍 젤 크림","heading":"오트 인 카밍 젤 크림","volume":"100 mL","manufacturer":"(주)엠엘에스","ingredients":["귀리씨수(77%)","부틸렌글라이콜","글리세린","2,3-부탄다이올","1,2-헥산다이올","정제수","암모늄아크릴로일다이메틸타우레이트/브이피코폴리머","스쿠알란","하이드록시아세토페논","카보머","다이포타슘글리시리제이트","판테놀","트로메타민","에틸헥실글리세린","이눌린라우릴카바메이트","소듐서팩틴","베타-글루칸"]}],
+    ["listed:c7fa8bd286012d5700efd9a4", {"name":"퓨리토 원더 릴리프 센텔라 크림 언센티드","heading":"원더 릴리프 센텔라 크림 언센티드","volume":"50 mL / 15 mL","manufacturer":"옥시젠디벨롭먼트(주)","ingredients":["정제수","카프릴릭/카프릭트라이글리세라이드","마카다미아씨오일","스쿠알란","부틸렌글라이콜","세테아릴알코올","글리세린","병풀추출물(29,891 ppm)","나이아신아마이드","1,2-헥산다이올","포타슘세틸포스페이트","세라마이드엔피","마데카식애씨드","아시아티코사이드","아시아틱애씨드","베헤닉애씨드","베타인","트로메타민","시어버터","하이드로제네이티드레시틴","팔미틱애씨드","스테아릭애씨드","카프릴릴글라이콜","칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물","카보머","잔탄검","하이드록시에틸셀룰로오스","쌀배아오일","코코넛야자오일","소듐카보머","아데노신","피토스핑고신","미리스틱애씨드","아라키딕애씨드","흰목이버섯추출물","들깨추출물","소듐하이알루로네이트","베타-글루칸"]}],
+    ]);
     for(const p of parserReady){
-      const html='<table><tr><th>제품명</th><td>'+p.name+'</td></tr><tr><th>용량</th><td>'+p.volume+'</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 베타인</td></tr></table>';
+      const generic='<table><tr><th>제품명</th><td>'+p.name+'</td></tr><tr><th>용량</th><td>'+p.volume+'</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 베타인</td></tr></table>';
+      const exact=puritoFixtures.get(p.id);
+      const row=(k,v)=>'<tr><th>'+k+'</th><td>'+v+'</td></tr>';
+      const label=exact?'화장품법에 따라 기재•표시하여야 하는 모든 성분':'전성분';
+      const declaredSize=exact?exact.volume:p.volume;
+      const html=exact?'<h1>'+exact.heading+'</h1><table class="product-single__abstract-data">'+
+        row('제품명',exact.name)+row('용량 및 중량',declaredSize)+row('제조국','대한민국')+
+        row('화장품책임판매업자 및 화장품제조업자','하이네이처(주) / '+exact.manufacturer)+
+        row(label,exact.ingredients.join(', '))+'</table>':generic;
+      if(exact) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
       const result=analyzeOfficialFormula(html,p);
-      assert.equal(result.status,'formula_analysis_ready_for_review');
-      for(const bad of [html.replace('<td>'+p.volume+'</td>','<td>999ml</td>'),html.replace('전성분','주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed');
+      assert.equal(result.status,'formula_analysis_ready_for_review',p.id);
+      if(exact) assert.deepEqual(result.ingredients,exact.ingredients,p.id);
+      for(const bad of [html.replace('<td>'+declaredSize+'</td>','<td>999ml</td>'),html.replace(label,'주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed',p.id);
       rows[p.id]={...result,name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:checkedAt};
     }
     assert.ok(parserReady.length>=7);

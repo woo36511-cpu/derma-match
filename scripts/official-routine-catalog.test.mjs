@@ -612,8 +612,18 @@ test("directory candidates are published only after their official catalog yield
     run("publish");
     const result = await readPublished();
     assert.deepEqual(result.products.map(product => product.category), ["toner", "serum"]);
-    assert.equal(result.products[0].image, officialPhoto);
+    // Archive the exact image as a candidate without granting visual approval.
+    const collected = JSON.parse(await readFile(snapshot, "utf8"));
+    assert.equal(collected.products.find(p => p.id === result.products[0].id).image, officialPhoto);
+    assert.equal(result.products[0].image, undefined);
     assert.equal(result.products[1].image, undefined);
+    // A later listing image cannot overwrite a reviewed one.
+    result.products[0].image = officialPhoto;
+    await writeFile(published, JSON.stringify(result));
+    collected.products.find(p => p.id === result.products[0].id).image = "https://fixturebrand.com/web/product/other.jpg";
+    await writeFile(snapshot, JSON.stringify(collected));
+    run("publish");
+    assert.equal((await readPublished()).products[0].image, officialPhoto);
     await rm(listPage);
     run("sync");
     run("publish");
@@ -937,5 +947,76 @@ test("the new facial catalogues preserve verified uses and exclude misleading li
     assert.deepEqual(results.map(({ id, category, volume }) => [id, category, volume]), expected, key);
     if (["ariul", "glowpool"].includes(key))
       assert.match(results[0].image, /\/web\/product\/\d+\.jpg$/);
+  }
+});
+
+test("VT pharmacy RX 1632 is a sunscreen without reclassifying other essences", () => {
+  const row = (id, title) => `<a class="name" href="/product/detail.html?product_no=${id}">${title}</a>`;
+  const html = row(1632, "피디알엔 모이스트 톤업 선 에센스 RX 60ml") +
+    row(1730, "피디알엔 모이스트 에센스 60ml");
+  assert.deepEqual(extractOfficialListings(html, "vt", stores.vt).map(({ id, category, volume }) => [id, category, volume]), [
+    ["lookup:vt:1632", "sunscreen", "60ml"],
+    ["lookup:vt:1730", "serum", "60ml"],
+  ]);
+});
+
+test("Wellage catalog keeps the public 1942 cleanser and excludes the employee 1943 SKU", () => {
+  const title = "리얼 히알루로닉 크림 클렌징 폼 150ml";
+  const card = (id, label, slug) =>
+    `<a href="/product/${slug}/${id}/"><span class="prd-name">${label}</span></a>`;
+  const html = card(1942, title, "리얼-히알루로닉-크림-클렌징-폼") +
+    card(1943, title, "리얼-히알루로닉-크림-클렌징-폼") +
+    card(1944, title, encodeURIComponent("임직원-리얼-히알루로닉-크림-클렌징-폼")) +
+    card(1945, "임직원 전용 " + title, "리얼-히알루로닉-크림-클렌징-폼");
+  assert.deepEqual(extractOfficialListings(html, "wellage", stores.wellage).map(({ id, volume }) => [id, volume]),
+    [["lookup:wellage:1942", "150ml"]]);
+});
+
+test("Anua 622 search title strips the verified image-alt suffix without replacing the SKU", () => {
+  const row = (id, title) => `<div class="name"><a href="/product/detail.html?product_no=${id}">${title}</a></div>`;
+  const catalog = row(622, "어성초 70 데일리 로션 200mL - ANUA 보습 스킨케어 제품 이미지") +
+    row(497, "어성초 77 히알루론산 수분 진정 로션 200mL");
+  const results = extractOfficialListings(catalog, "anua", stores.anua);
+  assert.deepEqual(results.map(({ id, name, category, volume }) => [id, name, category, volume]), [
+    ["lookup:anua:622", "아누아 어성초 70 데일리 로션", "moisturizer", "200ml"],
+    ["lookup:anua:497", "아누아 어성초 77 히알루론산 수분 진정 로션", "moisturizer", "200ml"],
+  ]);
+});
+
+test("publication preserves registered Graymelin search identities and defers the colliding Aromatica host", async () => {
+  const { mkdtemp, readFile, rm, writeFile } = await import("node:fs/promises");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const { execFileSync } = await import("node:child_process");
+  const dir = await mkdtemp(join(tmpdir(), "preserve-domestic-search-"));
+  try {
+    const ids = ["lookup:graymelin:136", "lookup:graymelin:541"];
+    const existing = JSON.parse(await readFile("src/data/routineLookupExpansion.json", "utf8"));
+    const saved = ids.map(id => existing.products.find(row => row.id === id));
+    assert.ok(saved.every(Boolean));
+    const pos = existing.products.find(row => row.id === "lookup:wellage:1942");
+    assert.ok(pos);
+    const output = join(dir, "published.json");
+    const input = join(dir, "discovery.json");
+    await writeFile(output, JSON.stringify({ ...existing, products: saved }));
+    await writeFile(input, JSON.stringify({
+      ...existing, products: [
+        ...saved.map(row => ({ ...row, name: row.name + " 신상", officialUrl: row.officialUrl.replace("/product/", "/product/11-") })),
+        { id: "lookup:aromatica:2477", brand: "아로마티카", name: "아로마티카 프랑킨센스 유스 리뉴얼 세럼",
+          category: "serum", volume: "50ml", officialUrl: "https://www.aromatica.co.kr/product/detail.html?product_no=2477" },
+        { ...pos, id: "lookup:wellage:1943" },
+        { id: "lookup:drmelaxin:2685", brand: "닥터멜락신",
+          name: "닥터멜락신 배스트셀러 22 아이팔트 레티놀 아이백 크림", category: "moisturizer",
+          officialUrl: "https://melaxin.com/product/detail.html?product_no=2685" },
+        pos,
+      ],
+    }));
+    execFileSync(process.execPath, ["scripts/publish-brand-search-snapshot.mjs", input, output]);
+    const result = JSON.parse(await readFile(output, "utf8"));
+    assert.deepEqual(result.products.filter(row => ids.includes(row.id)), saved);
+    assert.ok(result.products.some(row => row.id === pos.id));
+    assert.ok(!result.products.some(row => ["lookup:aromatica:2477", "lookup:wellage:1943", "lookup:drmelaxin:2685"].includes(row.id)));
+  } finally {
+    await rm(dir, { recursive: true, force: true });
   }
 });

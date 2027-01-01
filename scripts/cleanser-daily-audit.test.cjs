@@ -98,3 +98,42 @@ test('separate basic care scenarios count selected products and deduplicate exac
  assert.equal(summarizeCleanserAudit({...s,reviewedBasicCareCandidates:[]},u).reviewedBasicCareComparisons.selectedProducts,0);
  for(const bad of [[first,first],[{...first,formulaHash:'b'.repeat(64)}],[{...first,comparison:{...p,performance:{...performance,irritationRisk:2}}}],[{...first,subCategory:'excluded_balm'}],[{...first,productId:'b'}],[{...first,levels:[1,1]}]])assert.throws(()=>summarizeCleanserAudit({...snapshot,reviewedBasicCareCandidates:bad},ledger));
 });
+
+test('conditional usage counts are separate, versioned, exact-formula matched and may overlap',()=>{
+ const stage={firstCleanse:null,secondCleanse:null,standalone:null};
+ const conditionalStage={standaloneSunscreenOnly:true,secondCleanseAfterMakeup:true};
+ const p={...profile,stage,conditionalStage};
+ const ledger={...u,profiles:[p]};
+ const rows=[{...p,productId:4,subCategory:'gel'}];
+ const snapshot={...s,runtimeComparisonSubtypeVersion:1,runtimeComparisonStageVersion:1,runtimeComparisonConditionalStageVersion:1,runtimeReviewedComparisons:rows};
+ const r=summarizeCleanserAudit(snapshot,ledger).runtimeComparisons;
+ assert.deepEqual(r.byConditionalStage,{standaloneSunscreenOnly:1,secondCleanseAfterMakeup:1});
+ assert.deepEqual(r.byRuntimeSubtype.gel.byConditionalStage,r.byConditionalStage);
+ assert.equal(r.byStage.standalone,0);
+ assert.equal(summarizeCleanserAudit({...s,runtimeReviewedComparisons:[comparison]},usage).runtimeComparisons.byConditionalStage,null);
+ assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[{...rows[0],conditionalStage:{...conditionalStage,standaloneSunscreenOnly:null}}]},ledger),/conditional stage evidence mismatch/);
+ assert.throws(()=>summarizeCleanserAudit({...snapshot,runtimeReviewedComparisons:[{...rows[0],conditionalStage:undefined}]},ledger),/conditional stage evidence mismatch/);
+});
+
+test('ledger stage coverage partitions exact formula identities across both diagnostic paths without duplicate counts or promotion',()=>{
+ const stage={firstCleanse:true,secondCleanse:null,standalone:null};
+ const unknown={firstCleanse:null,secondCleanse:null,standalone:null};
+ const noConditional={standaloneSunscreenOnly:null,secondCleanseAfterMakeup:null};
+ const p={...profile,lookupId:'lookup:test:one',stage,conditionalStage:noConditional};
+ const q={...profile,lookupId:'lookup:test:two',stage:unknown,conditionalStage:{...noConditional,standaloneSunscreenOnly:true}};
+ const z={...profile,lookupId:'lookup:test:three',stage:unknown,conditionalStage:{...noConditional,secondCleanseAfterMakeup:true}};
+ const ledger={...u,profiles:[p,q,z],verifiedDirectionProfiles:3};
+ const basic=(v,productId=v.lookupId)=>({productId,lookupId:v.lookupId,formulaHash:v.formulaHash,subCategory:'gel',comparison:v,levels:[1]});
+ const snapshot={...s,runtimeComparisonStageVersion:1,runtimeComparisonConditionalStageVersion:1,runtimeReviewedComparisons:[{...p,productId:4},{...p,productId:5}],reviewedBasicCareCandidates:[basic(p),basic(q)]};
+ const r=summarizeCleanserAudit(snapshot,ledger).ledgerStageCoverage;
+ assert.equal(r.linked.formulas,2);
+ assert.equal(r.unlinked.formulas,1);
+ assert.deepEqual(r.linked.byStage,{firstCleanse:1,secondCleanse:0,standalone:0,unknown:1});
+ assert.deepEqual(r.unlinked.byConditionalStage,{standaloneSunscreenOnly:0,secondCleanseAfterMakeup:1});
+ assert.equal(r.linked.byConditionalStage.standaloneSunscreenOnly,1);
+ assert.equal(summarizeCleanserAudit(s,u).ledgerStageCoverage,null);
+ assert.equal(summarizeCleanserAudit({...snapshot,reviewedBasicCareCandidates:undefined},ledger).ledgerStageCoverage,null);
+ assert.throws(()=>summarizeCleanserAudit(snapshot,{...ledger,profiles:[p,q,{...z,stage:{...stage,standalone:true}}]}),/invalid reviewed ledger stage/);
+ assert.throws(()=>summarizeCleanserAudit(snapshot,{...ledger,profiles:[p,q,{...z,conditionalStage:undefined}]}),/invalid reviewed ledger conditional/);
+ assert.throws(()=>summarizeCleanserAudit({...snapshot,reviewedBasicCareCandidates:[basic({...q,formulaHash:'b'.repeat(64)})]},ledger));
+});

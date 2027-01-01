@@ -110,7 +110,7 @@ jobs:
       - name: Dry-run the same photo publication proposal; no live writes
         run: |
           set -euo pipefail
-          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-collection/state.json" --ledger docs/dearsince-photo-audit-state.json --approvals scripts/product-photo-audit/approved-thumbnail-evidence.json --policy scripts/product-photo-audit/policy.seed.json --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
+          python scripts/product-photo-audit/stage_thumbnail_batch.py --effective "$RUNNER_TEMP/photo-index.json" --photos src/data/officialProductPhotos.json --sources src/data/productPhotoSources.json --candidates "$RUNNER_TEMP/photo-collection/state.json" --ledger docs/dearsince-photo-audit-state.json --approvals scripts/product-photo-audit/approved-thumbnail-evidence.json --policy scripts/product-photo-audit/policy.seed.json --research docs/dearsince-google-image-research-20261222.json --bundled src/data/bundledProductPhotos.json --out "$RUNNER_TEMP/photo-proposal"
           cat "$RUNNER_TEMP/photo-proposal/publication-report.json"
           cp "$RUNNER_TEMP/photo-proposal/publication-report.json" "$RUNNER_TEMP/photo-collection/publication-report.json"
       - uses: actions/upload-artifact@v4

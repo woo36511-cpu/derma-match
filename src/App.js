@@ -1,7 +1,7 @@
 import { getRecordedRoutineCards, getRoutineSlotReviews } from "./components/RoutinePlan";
 import { useBasicRoutineTrial } from "./hooks/useBasicRoutineTrial";
 import { ProcedureGuide } from "./components/ProcedureOptions";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { SupportCenter } from "./components/SupportCenter";
 import { SkinPhotoStartScreen } from "./screens/SkinPhotoStartScreen";
 import { useSkinCoach } from "./hooks/useSkinCoach";
@@ -30,6 +30,8 @@ import { RoutineProductLookup } from "./components/RoutineProductLookup";
 import { RoutineSafetyNotice } from "./components/RoutineSafetyNotice";
 import { requestedRoutineSlots } from "./data/routineSurveyContext";
 import { getRecheckExperienceProducts } from "./utils/recheckProductExperience";
+import { getCurrentRoutineProduct } from "./utils/currentRoutineReview";
+import { reconcileSavedRecheckEntries } from "./utils/recheckRoutineAdjustment";
 
 export default function App() {
   const supportDialog = useRef(null);
@@ -117,6 +119,7 @@ export default function App() {
     starterLevel,
     setAnswers,
     feedbackTargetProducts,
+    recheckEntries, recheckAdjustments, nextPersonalProductFeedback,
     concernTracking,
     productUsageFeedback,
     handleProductUsageAnswer,
@@ -137,6 +140,16 @@ export default function App() {
     routineReason,
     ingredients,
   } = useSkinCoach();
+  // Bind this optional comparison to the current result and a fresh symptom check.
+  const [comparisonRecord,setComparisonRecord]=useState(null);
+  useEffect(()=>{
+    if(!["simpleCare","symptomCheck","symptomResult"].includes(step))setComparisonRecord(null);
+  },[step]);
+  const comparisonFlow=simpleRecord && {
+    begin:()=>{setComparisonRecord(simpleRecord);symptomCheck.begin("simpleCare");},
+    assessment:comparisonRecord===simpleRecord && !symptomCheck.historical && symptomCheck.saved ? symptomCheck.assessment : null,
+    safety:routineSafety,
+  };
   const { beginSurvey, markSurveyStage, markFeature } = useUsageFunnel(
     step, currentSurveyQuestion ? surveyIndex : null, currentIssueQuestion ? issueIndex : null
   );
@@ -167,6 +180,12 @@ export default function App() {
     setStep("routineReviewFromResult");
   };
   const retainedRoutineCards = () => getRecordedRoutineCards(currentRoutine.entries, personalProductFeedback);
+  const recheckRetainedCards = () => getRecordedRoutineCards(recheckEntries.active, nextPersonalProductFeedback);
+  const recheckSlotReviews = () => getRoutineSlotReviews(recheckEntries.review, nextPersonalProductFeedback);
+  const savedRecheckEntries = () => {
+    const rows = latestSavedRecheck?.actualProductUsage ?? [];
+    return reconcileSavedRecheckEntries(rows, getCurrentRoutineProduct);
+  };
   const routineSlotReviews = () => getRoutineSlotReviews(currentRoutine.entries, personalProductFeedback);
   const openProcedureGuide = () => {
     procedureReturn.current = step;
@@ -291,7 +310,7 @@ export default function App() {
           />
         )}
 
-        {step === "simpleCare" && <SimpleCareScreen key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
+        {step === "simpleCare" && <SimpleCareScreen comparisonFlow={comparisonFlow} routineReview={routineReview} key={account.user?.id ?? "guest"} profile={surveyResult} surveyAnswers={surveyAnswers} reviseSurveyAnswer={handleSurveyAnswer} skinPhotoFeatures={skinPhotoFeatures} initialRecord={simpleRecord} currentRoutineEntries={currentRoutine.entries} priorSerumPreference={savedSurvey?.routinePreferences?.serum} personalProductFeedback={personalProductFeedback} observation={moisturizerObservation} starterTrial={routineReview.safetyBlocked ? null : starterTrial} onRestart={startTrackedSurvey} onRecheck={startSavedFeedback} onReviewRoutine={openResultRoutineReview} onSave={saveSimpleSkinRecord} onBack={() => { setSurveyIndex(activeSurveyQuestions.length - 1); setStep("survey"); }} onHome={() => setStep("start")} />}
 
         {step === "issueSelect" && (
           <IssueSelectScreen
@@ -357,6 +376,7 @@ export default function App() {
 
         {step === "feedback" && (
           <FeedbackScreen
+            onRegister={openResultRoutineReview}
             continueFeedback={continueFeedback}
             onSymptomRecheck={startSymptomRecheck}
             safetyBlocked={feedbackSafety.blocked || routineReview.safetyBlocked}
@@ -389,7 +409,7 @@ export default function App() {
         )}
 
         {step === "savedRecheck" && latestSavedRecheck && (
-          <SavedRecheckResult onProcedureGuide={openProcedureGuide} record={latestSavedRecheck} retained={retainedRoutineCards()} slotReviews={routineSlotReviews()} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
+          <SavedRecheckResult onProcedureGuide={openProcedureGuide} record={latestSavedRecheck} retained={getRecordedRoutineCards(savedRecheckEntries().active, personalProductFeedback)} slotReviews={getRoutineSlotReviews(savedRecheckEntries().review, personalProductFeedback)} onRegister={openResultRoutineReview} onRecheck={startSavedFeedback} onHome={() => setStep("start")} />
         )}
         {step === "result" && nextRoutine && (
           <ResultScreen
@@ -404,7 +424,8 @@ export default function App() {
             feedbackAdvice={feedbackAdvice}
             routineReason={routineReason}
             nextRoutine={nextRoutine}
-            retained={retainedRoutineCards()} slotReviews={routineSlotReviews()}
+            adjustmentRows={recheckAdjustments}
+            retained={recheckRetainedCards()} slotReviews={recheckSlotReviews()}
             onRegister={openResultRoutineReview}
             userContext={userContext}
             ingredients={ingredients}

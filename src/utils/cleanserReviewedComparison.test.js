@@ -64,3 +64,15 @@ test('stage preference is explicit metadata for eligible exact formula only; no 
   expect(explicit.parts).toEqual(base.parts);
  }
 });
+
+test('conditional stage matches only an explicit use condition, not a general standalone request',()=>{
+ const role={...record.facts.useDirections,value:'cleansing',quote:'선크림만 바른 날이라면 1회 세안으로 쓰도록 만든 제품입니다.'};
+ const rr={...record,facts:{...record.facts,role}};
+ const run=condition=>read(p,{eligible:true},{cleanserStagePreference:'standalone',cleanserUseCondition:condition},f,rr);
+ expect(run('sunscreenOnly').conditionalStagePreferenceMatch).toBe(true);
+ expect(run('sunscreenOnly').stagePreferenceMatch).toBeNull();
+ expect(run(undefined).conditionalStagePreferenceMatch).toBeNull();
+ expect(run('waterproofSunscreen').conditionalStagePreferenceMatch).toBeNull();
+ expect(run('afterMakeupRemoval').conditionalStagePreferenceMatch).toBeNull();
+ expect(Object.values(run('sunscreenOnly').performance).every(x=>x===null)).toBe(true);
+});

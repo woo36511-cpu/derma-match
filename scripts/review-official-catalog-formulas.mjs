@@ -2,7 +2,7 @@ import bridge from "../src/utils/listedFormulaBridge.js";
 import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
-import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline } from "./formula-review-safety.mjs";
+import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline, identityFieldDiagnostics, latestAttemptEvidence } from "./formula-review-safety.mjs";
 import { reviewedFormulaOptionEvidence } from "./reviewed-formula-option-evidence.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
@@ -360,10 +360,11 @@ export function retainUnresolvedHold(previous, result, identity, attemptedAt) {
       previous.name === identity.name && previous.volume === identity.volume &&
       previous.officialUrl === identity.officialUrl) {
     return { status: previous.status, failureReason: previous.failureReason ?? "legacy_unresolved",
+      identityDiagnostic: previous.identityDiagnostic,
       declarationState: previous.declarationState, observedIngredientHash: previous.observedIngredientHash, formulaChanged: previous.formulaChanged,
       retryAction: previous.retryAction ?? "inspect_official_label_or_authorized_source",
       lastAttemptStatus: result.status, lastAttemptFailureReason: result.failureReason ?? "source_request_failed",
-      lastAttemptAt: attemptedAt, unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt };
+      lastAttemptAt: attemptedAt, ...latestAttemptEvidence(result), unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt };
   }
   return result;
 }
@@ -510,6 +511,107 @@ function papaRecipeReviewedFields(product, identity, fields) {
   return reconciled;
 }
 
+// Reviewed Korean Purito Seoul listings use a shorter legal brand name and
+// a bullet in the statutory declaration. Some pages list multiple sizes;
+// only the exact independently reviewed retailer ID/size is mapped.
+// Never generalize the option/name mapping to other IDs.
+const puritoReviewedProducts = new Map([
+  ["listed:086400a1745c1b1811423eeb", {
+    sku: "5100002008716", category: "toner", volume: "200ml", listingUrl: "https://m.chicor.com/goods/5100002008716", name: "원더 릴리프 센텔라 토너 언센티드",
+    path: "/ko/product/원더-릴리프-센텔라-토너-언센티드/", search: "",
+    declaredVolume: "200 mL / 30 mL", manufacturer: "옥시젠디벨롭먼트(주)",
+  }],
+  ["listed:8664c330f89ee9f6ac14078e", {
+    sku: "5100002003610", category: "toner", volume: "200ml", listingUrl: "https://m.chicor.com/goods/5100002003610", name: "오트 피디알엔 젠틀 리파이닝 토너",
+    path: "/ko/product/오트-pdrn-젠틀-리파이닝-토너/", search: "?sort=toner-essence",
+    declaredVolume: "200 mL", manufacturer: "나우코스(주)",
+  }],
+  ["listed:6ecd42abffa6a7ad7fc98a7d", {
+    sku: "F746151191", category: "cleanser", volume: "150ml",
+    listingUrl: "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F746151191",
+    name: "오트 인 젠틀 익스폴레이팅 페이스 클렌저",
+    path: "/ko/product/오트-인-젠틀-익스폴레이팅-페이스-클렌저/", search: "",
+    declaredVolume: "150 mL", manufacturer: "한국콜마(주)",
+  }],
+  ["listed:2b62882fc63c04dbcc79bd05", {
+    sku: "5100002003611", category: "moisturizer", volume: "100ml",
+    listingUrl: "https://chicor.com/goods/5100002003611",
+    name: "오트 인 카밍 젤 크림",
+    path: "/ko/product/new-오트-인-카밍-젤-크림/", search: "",
+    declaredVolume: "100 mL", manufacturer: "(주)엠엘에스",
+  }],
+  ["listed:c7fa8bd286012d5700efd9a4", {
+    sku: "5100002008717", category: "moisturizer", volume: "50ml",
+    listingUrl: "https://chicor.com/goods/5100002008717",
+    name: "원더 릴리프 센텔라 크림 언센티드",
+    path: "/ko/product/원더-릴리프-센텔라-크림-언센티드/", search: "?sort=centella-asiatica",
+    declaredVolume: "50 mL / 15 mL", manufacturer: "옥시젠디벨롭먼트(주)",
+  }],
+]);
+
+function puritoReviewedFields(html, product, standardFields) {
+  const item = puritoReviewedProducts.get(product.id);
+  if (!item) return null;
+  const url = URL.canParse(product.officialUrl) ? new URL(product.officialUrl) : null;
+  if (!url || url.origin !== "https://purito.com" || url.username || url.password || url.hash ||
+      url.pathname !== encodeURI(item.path) || url.search !== item.search ||
+      product.brand !== "퓨리토 서울" || product.name !== `퓨리토 서울 ${item.name}` ||
+      product.category !== item.category || product.volume !== item.volume ||
+      product.sourceProductId !== item.sku || product.sourceMarket !== "KR" ||
+      product.listingUrl !== item.listingUrl) return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const hasClass = (node, cls) => node.attrs?.find(a => a.name === "class")?.value.split(/\s+/u).includes(cls);
+  const txt = node => [...descendants(node)].map(n => n.nodeName === "#text" ? n.value : n.nodeName === "br" ? " " : "")
+    .join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const label = value => value.replace(/\s/gu, "");
+  const ingredientLabel = /^(?:전성분|화장품법에따라기재[·ㆍ•]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u;
+  const nameLabel = /^(?:제품명|상품명)$/u;
+  const sizeLabel = /^(?:내용물의)?(?:용량|중량|용량또는중량|용량및중량)$/u;
+  const title = nodes.filter(n => n.nodeName === "h1");
+  if (title.length !== 1 || txt(title[0]) !== item.name) return null;
+  const tables = nodes.filter(n => n.nodeName === "table" && hasClass(n, "product-single__abstract-data"));
+  if (tables.length !== 1) return null;
+  const rows = [...descendants(tables[0])].filter(n => n.nodeName === "tr").flatMap(n => {
+    const cells = n.childNodes?.filter(c => ["th", "td"].includes(c.nodeName)) ?? [];
+    return cells.length === 2 && cells[0].nodeName === "th" && cells[1].nodeName === "td" ?
+      [{ key: label(txt(cells[0])), value: txt(cells[1]) }] : [];
+  });
+  const unique = pattern => {
+    const matches = rows.filter(r => pattern.test(r.key));
+    return matches.length === 1 ? matches[0].value : null;
+  };
+  const legalName = `퓨리토 ${item.name}`;
+  if (unique(nameLabel) !== legalName || unique(sizeLabel) !== item.declaredVolume ||
+      unique(/^제조국$/u) !== "대한민국" ||
+      unique(/^화장품책임판매업자및화장품제조업자$/u) !== `하이네이처(주) / ${item.manufacturer}`) return null;
+  const declarationRows = rows.filter(r => ingredientLabel.test(r.key));
+  if (declarationRows.length > 1) return { conflict: true };
+  const full = unique(ingredientLabel);
+  if (!full) return null;
+  // Cross-check the actual separate ingredient accordion and every recognized
+  // statutory declaration. A different declaration remains a hard hold.
+  const headings = nodes.filter(n => n.nodeName === "h3" && txt(n) === "Ingredients List");
+  if (headings.length > 1) return { conflict: true };
+  if (headings.length === 1) {
+    const parent = headings[0].parentNode;
+    if (parent?.nodeName !== "li" || !hasClass(parent, "product-single__extend-item--ingredient")) return null;
+    const body = parent.childNodes?.filter(n => n.nodeName === "p") ?? [];
+    if (body.length !== 1) return null;
+    if (txt(body[0]) !== full) return { conflict: true };
+  }
+  for (const [key, vals] of standardFields) {
+    if (nameLabel.test(key) && [...vals].some(v => v !== legalName && v !== product.name)) return null;
+    if (sizeLabel.test(key) && [...vals].some(v => v !== item.declaredVolume && normalizeOfficialOfferVolume(v) !== item.volume)) return null;
+    if (ingredientLabel.test(key) && [...vals].some(v => v !== full)) return { conflict: true };
+  }
+  const fields = new Map(standardFields);
+  for (const key of fields.keys()) if (nameLabel.test(key) || sizeLabel.test(key) || ingredientLabel.test(key)) fields.delete(key);
+  fields.set("제품명", new Set([product.name]));
+  fields.set("용량", new Set([product.volume]));
+  fields.set("전성분", new Set([full]));
+  return { fields };
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -520,12 +622,17 @@ export function analyzeOfficialFormula(html, product) {
     return prefix ? name.slice(prefix.length) : name;
   };
   const standardFields = readOfficialProductFields(html);
+  const purito = puritoReviewedFields(html, product, standardFields);
+  if (purito?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
+  if (puritoReviewedProducts.has(product.id) && !purito?.fields)
+    return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields),
+      identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
   const toun28 = toun28ReviewedFields(html, product, standardFields);
   if (toun28?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
-  const standardEvidence = declarationEvidence(toun28?.fields ?? standardFields);
+  const standardEvidence = declarationEvidence(purito?.fields ?? toun28?.fields ?? standardFields);
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
-  let fields = toun28?.fields ?? standardFields;
+  let fields = purito?.fields ?? toun28?.fields ?? standardFields;
   if (product.brand === "파파레서피") fields = papaRecipeReviewedFields(product, identity, fields);
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
   if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
@@ -592,7 +699,8 @@ export function analyzeOfficialFormula(html, product) {
       observedIngredientHash: combinedEvidence.observedIngredientHash };
   }
   const formula = readOfficialFormula(html, product, identity, fields);
-  if (!formula) return { ...diagnoseFormulaFields(fields, product, identity), ...observed };
+  if (!formula) return { ...diagnoseFormulaFields(fields, product, identity), ...observed,
+    identityDiagnostic: identityFieldDiagnostics(fields, product, identity, normalizeOfficialOfferVolume) };
 
   const ingredientSignals = formula.ingredients.flatMap(ingredient => {
     const match = signals.find(([pattern]) => pattern.test(normalize(ingredient)));
@@ -909,7 +1017,11 @@ async function main(source, output, previousPath) {
     "-fsS", "--proto", "=https", "--max-time", "8", "--max-filesize", "3000000",
     "-A", "DearSinceCatalog/1.0", ...headers, "--", url,
   ], { encoding, maxBuffer: 3_000_000 }))).stdout;
+  const pendingQuantities=[], quantityPath=process.env.QUANTITATIVE_REVIEW_OUTPUT;
+  const collector=quantityPath?await import('./qualification/collectQuantitativeEvidence.mjs').catch(()=>null):null;
+  let quantityErrors=quantityPath&&!collector?1:0;
   async function review({ product, url }) {
+    let html;
     let result = { status: "official_source_unavailable", failureReason: "robots_unavailable_or_invalid", retryAction: "retry_official_source" };
     try {
       if (!allowed.has(url.origin)) allowed.set(url.origin, await readSource(new URL("/robots.txt", url).href).catch(() => ""));
@@ -919,7 +1031,8 @@ async function main(source, output, previousPath) {
       }
       if (/^\s*(?:user-agent|sitemap)\s*:/im.test(robots) && allowsPublicCatalogPath(robots, url.pathname + url.search)) {
         await new Promise(resolve => setTimeout(resolve, 5000));
-        result = await reviewOfficialFormulaPage(await readSource(url.href), product, verified[product.id],
+        html = await readSource(url.href);
+        result = await reviewOfficialFormulaPage(html, product, verified[product.id],
           robots, imageUrl => readSource(imageUrl, "buffer"));
       }
     } catch { result = { status: "official_source_unavailable", failureReason: "official_page_request_or_processing_failed", retryAction: "retry_official_source" }; }
@@ -938,6 +1051,12 @@ async function main(source, output, previousPath) {
     result = retainHardHold(prior, result, identity, checkedAt, saved);
     if (!(Date.parse(saved?.checkedAt) > Date.parse(prior?.unresolvedSince ?? prior?.attemptedAt)))
       result = retainUnresolvedHold(prior, result, identity, checkedAt);
+    if(collector&&html) {
+      try {
+        const pending=collector.collectQuantitativeEvidence({html,product,formula:saved,result,checkedAt});
+        if(pending)pendingQuantities.push(pending);
+      } catch {quantityErrors++;}
+    }
     reports.set(product.id, { ...result, ...identity, attemptedAt: checkedAt,
       formulaGuardVersion: sourceObserved ? 1 : prior?.formulaGuardVersion,
       lastFormulaHash: result.hash ?? oldHash,
@@ -963,6 +1082,11 @@ async function main(source, output, previousPath) {
     }
   }));
   await checkpoint(snapshot());
+  if(quantityPath) {
+    const report={schema:1,checkedAt,quantityErrors,rows:pendingQuantities.sort((a,b)=>a.lookupId.localeCompare(b.lookupId))};
+    await writeFile(quantityPath,JSON.stringify(report,null,2)).catch(()=>console.warn('::warning::Quantity handoff unavailable'));
+    if(quantityErrors)console.warn('::warning::Optional quantity extraction errors '+quantityErrors);
+  }
   console.log(JSON.stringify({ formulaGuardVersion: 1, priorityRechecks: priorityRechecks.size,
     attempted: [...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion === 1).length,
     pendingIds: [...priorityRechecks].filter(id => reports.get(id)?.formulaGuardVersion !== 1),

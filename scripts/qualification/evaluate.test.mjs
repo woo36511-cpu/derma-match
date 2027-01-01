@@ -481,20 +481,36 @@ test('serial Avene control hydration role integration preserves every other eval
  const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
  const [published,formulas,approvals,base,expansion,retail,sources]=await Promise.all(['catalogQualificationEvidence','verifiedRoutineFormulas','catalogRecommendationApprovals','routineLookupProducts','routineLookupExpansion','retailRoutineLookup','listedFormulaSources'].map(n=>read('../../src/data/'+n+'.json')));
  const name='avene-control-20261208-2150.json',batch=await read('./evidence-batches/'+name),id='lookup:avene:3282770138801',row=batch[id];
- assert.deepEqual(Object.keys(batch),[id]);assert.deepEqual(published[id],row);assert.deepEqual(Object.keys(row.facts),['role']);
+ assert.deepEqual(Object.keys(batch),[id]);assert.deepEqual(Object.keys(row.facts),['role']);
+ // Keep the 12/08 role replay exact. The independently reviewed 12/28
+ // texture is a later additive field, verified against its own batch.
+ const historical=structuredClone(published);
+ if(Object.hasOwn(historical[id].facts,'texture')){
+  const textureBatch=await read('./evidence-batches/avene-control-cream-texture-20261228.json');
+  assert.deepEqual(Object.keys(textureBatch),[id]);assert.equal(textureBatch[id].formulaHash,row.formulaHash);
+  assert.deepEqual(historical[id].facts.texture,textureBatch[id].facts.texture);
+  delete historical[id].facts.texture;
+ }
+ assert.deepEqual(historical[id],row);
  if(!formulas[id]||fingerprint(formulas[id])!==row.formulaHash)return;
  assert.equal(formulas[id].volume,'40ml');assert.equal(formulas[id].sourceUrl,row.facts.role.sourceUrl);
- const main=structuredClone(published);delete main[id];
+ const main=structuredClone(historical);delete main[id];
  const listings=qualificationListings(base,expansion,retail,sources);
  const scopeCheck=createRequire(import.meta.url)('../../src/utils/getAdultFacialScopeIssue.js');
  const run=evidenceById=>evaluateBatch({listings,formulas,approvals,evidenceById,scopeCheck});
  const args={main,formulas,listings,batches:[{name,rows:batch}]},snapshot=structuredClone({args,approvals,published});
  const result=reconcileBatches(args);
- assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.deepEqual(result.updated,[]);assert.deepEqual(result.evidence,published);
- const before=run(main),after=run(published),a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
+ assert.deepEqual(result.blocked,[]);assert.deepEqual(result.added,[id]);assert.deepEqual(result.updated,[]);assert.deepEqual(result.evidence,historical);
+ const before=run(main),after=run(historical),a=before.find(x=>x.lookupId===id),z=after.find(x=>x.lookupId===id);
  assert.deepEqual(before.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
  assert.equal(a.status,'hold');assert.equal(z.status,'hold');assert.ok(a.gaps.includes('official_basic_role_unconfirmed'));assert.ok(!z.gaps.includes('official_basic_role_unconfirmed'));
  assert.equal(z.draft,undefined);assert.equal(z.estimates.hydrationLevel,null);assert.equal(z.estimates.sensitivitySafe,false);
+ // Current ledger must retain the role and any independently verified texture
+ // without changing other products or authorizing a strict approval.
+ const live=run(published),current=live.find(x=>x.lookupId===id);
+ assert.deepEqual(live.filter(x=>x.lookupId!==id),after.filter(x=>x.lookupId!==id));
+ assert.equal(current.status,'hold');assert.equal(current.draft,undefined);
+ assert.equal(current.estimates.hydrationLevel,null);assert.equal(current.estimates.sensitivitySafe,false);
  const replay=reconcileBatches({...args,main:published});assert.deepEqual(replay.blocked,[]);assert.deepEqual(replay.added,[]);assert.deepEqual(replay.updated,[]);assert.deepEqual(replay.evidence,published);
  assert.deepEqual({args,approvals,published},snapshot);
  console.log('AVENE_CONTROL_SERIAL_INTEGRATION '+JSON.stringify({id,formulaHash:row.formulaHash,before:a.gaps,after:z.gaps,approvalEffect:'none'}));
