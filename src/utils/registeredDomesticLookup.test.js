@@ -1,3 +1,6 @@
+import { createHash } from "crypto";
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
+import recheckArchive from "../data/formulaRecheckArchive.json";
 import { products } from "../data/products";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
@@ -114,7 +117,46 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
+  // The exact old Salsarang declaration remains covered even when a newer
+  // identity mismatch moves it to the review-only archive. Never make an
+  // archived declaration visible merely to satisfy the historical search fixture.
+  if (id === "listed:20d005cb1e8a190fd238db7b" &&
+      recheckArchive.products[id]?.currentlyActive === false) {
+    const archived = recheckArchive.products[id];
+    const evidenceHash = "89f2d2af875d2a8815e1b5222988bc659b6d40537a0ada611ff345c3501babe4";
+    expect(PUBLISHED_FORMULA_LISTED_IDS.has(id)).toBe(true);
+    expect(archived).toMatchObject({ eligibility: "review_only", currentlyActive: false });
+    expect(archived.latestRecheck).toMatchObject({
+      reason: "full_formula_or_identity_unconfirmed",
+      failureReason: "identity_fields_mismatch",
+      retryAction: "reverify_current_label",
+      previousEvidenceHash: evidenceHash,
+      sourceUrl: listingUrl,
+    });
+    expect(Date.parse(archived.latestRecheck.attemptedAt)).toBeGreaterThanOrEqual(Date.parse("2027-01-01T00:52:22.644Z"));
+    const historical = archived.versions[evidenceHash].previousVerified;
+    expect(historical).toMatchObject({
+      name: product.name, category, volume, sourceUrl: listingUrl,
+      checkedAt: "2026-12-07T22:57:23.569Z",
+      evidenceUrl: "https://m.gsshop.com/prd/prd.gs?prdid=1089037911",
+      hydrationSignal: true,
+    });
+    expect(historical.ingredients).toHaveLength(37);
+    expect(createHash("sha256").update(JSON.stringify(historical)).digest("hex")).toBe(evidenceHash);
+    expect(Object.hasOwn(publishedFormulas, id)).toBe(false);
+    expect(readOfficialFormula(null, product)).toBeNull();
+    // Replay the original assertion with the exact historic record in memory
+    // only, and verify that the live hold is restored afterwards.
+    publishedFormulas[id] = historical;
+    try {
+      expect(readOfficialFormula(null, product, Date.parse(historical.checkedAt))).toBe(historical);
+    } finally {
+      delete publishedFormulas[id];
+    }
+    expect(readOfficialFormula(null, product)).toBeNull();
+  } else {
+    expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
+  }
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
