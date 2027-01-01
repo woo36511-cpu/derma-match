@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:45:10Z",
+  "updatedAt": "2027-01-01T21:13:42Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -95924,7 +95924,7 @@
         "pibumi"
       ],
       "status": "partial",
-      "checkedAt": "2026-12-22T21:45:21.000Z",
+      "checkedAt": "2027-01-01T21:13:42Z",
       "sources": [
         {
           "url": "https://pibumi.co.kr/category/%EC%A0%84%EC%B2%B4%EC%83%81%ED%92%88/82/",
@@ -95967,11 +95967,29 @@
           "pagesChecked": [],
           "lastPage": null,
           "status": "index_only"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/search?q=%ED%94%BC%EB%B6%80%EB%AF%B8&type=products",
+          "scope": "공개 제품명 식별 단서 (개별 상세 차단, 우회 없음)",
+          "pagesChecked": [
+            1
+          ],
+          "status": "three_exact_name_candidates_confirmed_on_official_pages"
+        },
+        {
+          "url": "https://www.glowpick.com/products/129756",
+          "scope": "단종된 다른 바다 토너패드 확인",
+          "status": "not_same_product_excluded"
+        },
+        {
+          "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A005512",
+          "scope": "공개 검색엔진 정확 대상 조사",
+          "status": "no_new_exact_candidate"
         }
       ],
       "categories": {
-        "cleanser": "블랙헤드 제로 라하 딥클렌징 오일 300ml 공식 품절, 단종 미확인 포함.",
-        "toner": "포어클린 라하 토너 300ml 신규; 카밍 토너패드/미스트 실사용 단계 추가 확인 대기.",
+        "cleanser": "129 기존 딥클렌징 오일 유지. 172 카밍 폼클렌저 200ml 공식 품절/재입고 알림, 단종 미확인 신규 검색 PR 1476.",
+        "toner": "기존 포어클린 라하 토너 유지. 181 카밍 토너패드 80매/170ml, 182 카밍 토너미스트 200ml 정확 공식 단품 신규 검색 PR 1476 (추천/전성분/사진 승인 없음).",
         "serum": "라하 앰플 50ml 신규; 나노시카 80ml 기존 쿠팡 3개묶음과 동일 가능성 보류.",
         "moisturizer": "시카 50ml, 카밍크림 70ml, 모이스처 100ml 신규. 쓰리엑스 100ml 건성/지복합 기존 ID 유지."
       },
@@ -96114,13 +96132,97 @@
           "mergeCommit": "01e9acd886ab3eb083935385119b28547e1cebb6",
           "mergedAt": "2026-12-22T22:43:45Z",
           "productionVerifiedAt": "2026-12-25T23:49:00Z"
+        },
+        {
+          "id": "listed:e1bb2bf5e95bfdc7703774ab",
+          "name": "피부미 센텔루션 나노시카 카밍 토너패드",
+          "brand": "피부미",
+          "brandAlias": "pibumi",
+          "category": "toner",
+          "volume": "170ml",
+          "sourceProductId": "181",
+          "listingUrl": "https://www.pibumi.com/product/detail.html?product_no=181",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T21:13:42Z",
+          "officialProductUrl": "https://www.pibumi.com/product/detail.html?product_no=181",
+          "discontinuedStatus": "not_confirmed_discontinued",
+          "stockStatus": "official_available",
+          "registration": "pr_open_pending_complete_ci",
+          "pr": 1476,
+          "prHead": "d019bcd70bde3cc3c3cb00fbcc22b70b3380ac5c",
+          "representativeImageCandidateUrl": "https://www.pibumi.com/web/product/big/202410/2e547b9c483126595f185699f72a94b7.jpg",
+          "photoStatus": "source_reference_only_pending_photo_review",
+          "photoSourceIntakeCommit": "12875135a0aaea8daa4bd929ecea24832abdce17",
+          "formulaIntakeCommit": "a1b06d5965781da2e356e6e6ea3ec4c022116abf",
+          "officialSourceSha256": "e9ee974e9a944621188c1048c55a3b74ebed7387bda99a75d2c6ffb9a58f83ba",
+          "publicCrossCheckReferences": [
+            "https://www.hwahae.co.kr/products/2120911"
+          ],
+          "stockAndVolumeNote": "80매/170ml"
+        },
+        {
+          "id": "listed:cef86f6d82570f97da5af713",
+          "name": "피부미 센텔루션 나노시카 카밍 토너미스트",
+          "brand": "피부미",
+          "brandAlias": "pibumi",
+          "category": "toner",
+          "volume": "200ml",
+          "sourceProductId": "182",
+          "listingUrl": "https://www.pibumi.com/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8-200ml/182/category/133/display/1/",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T21:13:42Z",
+          "officialProductUrl": "https://www.pibumi.com/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8-200ml/182/category/133/display/1/",
+          "discontinuedStatus": "not_confirmed_discontinued",
+          "stockStatus": "official_sold_out_not_confirmed_discontinued",
+          "registration": "pr_open_pending_complete_ci",
+          "pr": 1476,
+          "prHead": "d019bcd70bde3cc3c3cb00fbcc22b70b3380ac5c",
+          "representativeImageCandidateUrl": "https://www.pibumi.com/web/product/big/202410/753a39731e4594a5e17b92d7365d9712.jpg",
+          "photoStatus": "source_reference_only_pending_photo_review",
+          "photoSourceIntakeCommit": "12875135a0aaea8daa4bd929ecea24832abdce17",
+          "formulaIntakeCommit": "a1b06d5965781da2e356e6e6ea3ec4c022116abf",
+          "officialSourceSha256": "1141deb2186138587358cda96e4f81e7b5a8e0b019656625b7c09e87cf07e906",
+          "publicCrossCheckReferences": [
+            "https://www.hwahae.co.kr/products/2129901"
+          ],
+          "stockAndVolumeNote": null
+        },
+        {
+          "id": "listed:140eb662d3f503a0e18cd813",
+          "name": "피부미 센텔루션 나노시카 아크네 카밍 폼클렌저",
+          "brand": "피부미",
+          "brandAlias": "pibumi",
+          "category": "cleanser",
+          "volume": "200ml",
+          "sourceProductId": "172",
+          "listingUrl": "https://www.pibumi.com/product/detail.html?product_no=172",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T21:13:42Z",
+          "officialProductUrl": "https://www.pibumi.com/product/detail.html?product_no=172",
+          "discontinuedStatus": "not_confirmed_discontinued",
+          "stockStatus": "official_sold_out_not_confirmed_discontinued",
+          "registration": "pr_open_pending_complete_ci",
+          "pr": 1476,
+          "prHead": "d019bcd70bde3cc3c3cb00fbcc22b70b3380ac5c",
+          "representativeImageCandidateUrl": "https://www.pibumi.com/web/product/big/202410/e54663b674418f7ea046c2fc2c6ef234.jpg",
+          "photoStatus": "source_reference_only_pending_photo_review",
+          "photoSourceIntakeCommit": "12875135a0aaea8daa4bd929ecea24832abdce17",
+          "formulaIntakeCommit": "a1b06d5965781da2e356e6e6ea3ec4c022116abf",
+          "officialSourceSha256": "ddac364dd5fd0e39a086a8ebb91023d4984eb62ffbb0a100e65597cceb9a5e67",
+          "publicCrossCheckReferences": [
+            "https://www.hwahae.co.kr/products/2119648"
+          ],
+          "stockAndVolumeNote": null
         }
       ],
       "unconfirmed": [
         "공식몰 전체 및 관련 카테고리 마지막 페이지 확인; 사이트맵 및 올리브영 브랜드관 전체 상품 미확인.",
-        "토너패드 170ml https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-80%EB%A7%A4170ml/181/category/82/display/1/; 토너미스트 200ml https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8-200ml/182/category/133/display/1/ 공식 상세 이미지 기반 실제 얼굴 토너 용도 확인 필요.",
         "카밍 앰플 80ml https://pibumi.co.kr/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%EC%95%B0%ED%94%8C-80ml/171/category/82/display/1/ 기존 listed:226bde36d590c8246d04925b 동일/리뉴얼 여부 미확인. 기존 ID 유지.",
-        "대표 이미지 URL 직접 확인 불가; 독립 사진 담당 인계."
+        "대표 이미지 URL 직접 확인 불가; 독립 사진 담당 인계.",
+        "181·182·172 공식 상품 공개 페이지/이름·용량 및 대표 이미지 메타데이터 확인; PR 1476 전체 CI, 병합, 운영 확인 대기. 퓨어 버블 폼 클렌저 160ml 및 스팟크림 별도 단품 ID 확인 필요."
       ]
     },
     "피지오겔": {
@@ -115106,6 +115208,158 @@
         ]
       },
       "next": "#1468 and #1475 sequentially recheck latest main and actual five publication states with complete head CI. Follow normal publication and production timing. Next use known ISOI domestic cleanser and toner leaves as scoped discovery gaps."
+    },
+    "latestBrandAudit20270102_0613": {
+      "checkedAt": "2027-01-01T21:13:42Z",
+      "main": "b81674d0dea0072959b76cde7978a19068b364b5",
+      "discovery": {
+        "run": 53194384429,
+        "artifact": 18422994108,
+        "sha256": "d19f72e86e33822a1c26ad33146b69e997728819ef93919591f7690f1bcf9b92",
+        "totalUnique": 4393,
+        "added": 0,
+        "protectedListedShadows": [
+          "lookup:aromatica:2477",
+          "lookup:goodal:0000005076"
+        ],
+        "oliveYoungAutomaticNewCandidates": 0
+      },
+      "publication": {
+        "run": 53197937769,
+        "conclusion": "failure",
+        "firstFailure": "Known Aromatica powder wash staged active formula mismatch",
+        "preflightPass": 52,
+        "passedBeforeBail": 129,
+        "failedBeforeBail": 1,
+        "searchDelta": 0,
+        "photoDelta": 0,
+        "guardCounts": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "rerunRequested": false
+      },
+      "production": {
+        "id": "dpl_9MGT59FM37azauFp3oQDhyDSzz9v",
+        "sha": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "priorVerifiedCatalogCount": 9502,
+        "latestRequestAt": "2027-01-01T14:41:45.361Z",
+        "earliestNextByInterval": "2027-01-01T20:41:45.361Z",
+        "newDeploymentRequested": false,
+        "reason": "latest main app CI 53198918035 still running; regular publication attempted and formula lane failure not published"
+      },
+      "mergedSearch": {
+        "pr": 1475,
+        "head": "ec98cb2d12b824140b1f409b889e38535f7499ec",
+        "mergeCommit": "b81674d0dea0072959b76cde7978a19068b364b5",
+        "previousRetailRows": 5052,
+        "retailRows": 5057,
+        "rows": [
+          {
+            "id": "listed:b9e5196368671cb7224620c1",
+            "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6592",
+            "sourceProductId": "6592",
+            "photoSourceIntakeCommit": "c39b41199c4c727f78d790dfd30f395c158f9734"
+          },
+          {
+            "id": "listed:648dac299b46d4f7fad565b5",
+            "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6731",
+            "sourceProductId": "6731",
+            "photoSourceIntakeCommit": "c39b41199c4c727f78d790dfd30f395c158f9734"
+          },
+          {
+            "id": "listed:d2428a59867caa9eb7570762",
+            "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6732",
+            "sourceProductId": "6732",
+            "photoSourceIntakeCommit": "c39b41199c4c727f78d790dfd30f395c158f9734"
+          },
+          {
+            "id": "listed:7dad7b796897939810c53b02",
+            "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1323",
+            "sourceProductId": "1323",
+            "photoSourceIntakeCommit": "b73658592f34308d2a73d6559d053928e0f74f91"
+          },
+          {
+            "id": "listed:ddd1917b01490bf8cdd98229",
+            "sourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=505",
+            "sourceProductId": "505",
+            "photoSourceIntakeCommit": "b73658592f34308d2a73d6559d053928e0f74f91"
+          }
+        ],
+        "photoIntakeSnapshot": "9e093336a3c8f80c74a35876528c2a387a9ccc57",
+        "formulaIntakeSnapshot": "1621159cc145038615ca3f807128f01611a4d80b",
+        "photoIntakeConfirmed": 5,
+        "formulaIntakeConfirmed": 5,
+        "productionVerifiedCount": 0
+      },
+      "stagedSearch": {
+        "pr": 1476,
+        "head": "d019bcd70bde3cc3c3cb00fbcc22b70b3380ac5c",
+        "rows": [
+          {
+            "id": "listed:e1bb2bf5e95bfdc7703774ab",
+            "name": "피부미 센텔루션 나노시카 카밍 토너패드",
+            "brand": "피부미",
+            "brandAlias": "pibumi",
+            "category": "toner",
+            "volume": "170ml",
+            "sourceProductId": "181",
+            "listingUrl": "https://www.pibumi.com/product/detail.html?product_no=181",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:cef86f6d82570f97da5af713",
+            "name": "피부미 센텔루션 나노시카 카밍 토너미스트",
+            "brand": "피부미",
+            "brandAlias": "pibumi",
+            "category": "toner",
+            "volume": "200ml",
+            "sourceProductId": "182",
+            "listingUrl": "https://www.pibumi.com/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4%ED%8A%B8-200ml/182/category/133/display/1/",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:140eb662d3f503a0e18cd813",
+            "name": "피부미 센텔루션 나노시카 아크네 카밍 폼클렌저",
+            "brand": "피부미",
+            "brandAlias": "pibumi",
+            "category": "cleanser",
+            "volume": "200ml",
+            "sourceProductId": "172",
+            "listingUrl": "https://www.pibumi.com/product/detail.html?product_no=172",
+            "listingOnly": true,
+            "formulaVerified": false
+          }
+        ],
+        "localSearchTests": "3/3",
+        "photoIntake": "12875135a0aaea8daa4bd929ecea24832abdce17",
+        "formulaIntake": "a1b06d5965781da2e356e6e6ea3ec4c022116abf",
+        "photoIntakeCount": 3,
+        "formulaIntakeCount": 3,
+        "priorRowsPreserved": 5057,
+        "status": "open_ci_pending",
+        "publicSourceCounts": {
+          "hwahaeDistinctDiscoveryLeads": 3,
+          "officialVerified": 3,
+          "oliveYoungNew": 0,
+          "glowpickDifferentDiscontinuedExcluded": 1
+        }
+      },
+      "identityHold": {
+        "id": "listed:770acc5977d3969eab1f6e7c",
+        "sourceUrl": "https://www.arocell.co.kr/product/detail.html?product_no=2186",
+        "observed": "Official page title uses 173 essence; rendered order item name still 92% original essence one unit. Same URL/SKU but label generation/options conflict remains unresolved; prior direct 150ml label evidence from formula reviewer, do not infer same version or restore held formula.",
+        "sourceLabel": "https://ficc38.speedgabia.com/detail_page/103_sucol173_essence/sc173_11.jpg",
+        "next": "Formula reviewer to reconcile precise variant and version; retain ID and current hold."
+      },
+      "next": "Complete latest main CI and deployment guard before regular slot deployment; verify new search products on actual alias. PR 1476 complete head CI, compatibility and 5-status gate, then search-only merge. Pibumi next exact standalone pure bubble cleanser and spot cream; isolate 80ml ampoule duplicate."
     }
   },
   "queueExclusions": {
