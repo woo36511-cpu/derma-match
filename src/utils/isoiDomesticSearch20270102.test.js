@@ -40,6 +40,30 @@ const products = [
     "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=6732",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:7dad7b796897939810c53b02",
+    "name": "아이소이 네버드라잉 얼티미트 토닉",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "toner",
+    "volume": "120ml",
+    "sourceProductId": "1323",
+    "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1323",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:ddd1917b01490bf8cdd98229",
+    "name": "아이소이 인텐시브 멀티플 에센스",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "serum",
+    "volume": "50ml",
+    "sourceProductId": "505",
+    "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=505",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 
@@ -51,5 +75,5 @@ test.each(products)("registers the exact domestic ISOI product $sourceProductId 
   expect(searchRoutineProducts(product.name, 30, false, [product.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(readOfficialFormula(null, product)).toBeNull();
-  expect(getRankedProductCandidates(product.category, 5).some((candidate) => candidate.id === product.id)).toBe(false);
+  for (const level of [1, 5, 10]) expect(getRankedProductCandidates(product.category, level).some((candidate) => candidate.id === product.id)).toBe(false);
 });
