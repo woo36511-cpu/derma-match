@@ -52,7 +52,13 @@ jobs:
           from pathlib import Path
           commit=os.environ['PUBLISHED_PHOTO_COMMIT']
           paths=['src/data/officialProductPhotos.json','src/data/productPhotoSources.json']
+          # The historical batch includes one now explicitly restricted asset.
+          # A replay must prove the current gate rejects that exact asset, not
+          # force its re-publication to reproduce an obsolete policy decision.
+          restricted_id='listed:d74a54f36617e1dc41960103'
           delta={}
+          originals={}
+          fixture={}
           for path in paths:
               before=json.loads(subprocess.check_output(['git','show',commit+'^:'+path]))
               after=json.loads(subprocess.check_output(['git','show',commit+':'+path]))
@@ -62,22 +68,54 @@ jobs:
               assert changed, path
               assert all(current.get(k)==v for k,v in changed.items()), 'Published photo/source evidence changed: '+path
               delta[path]=changed
+              originals[path]=current
+              # Remove/revert only this historical delta in the local fixture,
+              # keeping every subsequent published photo and source intact.
+              prior=dict(current)
+              for key in changed:
+                  if key in before:
+                      prior[key]=before[key]
+                  else:
+                      prior.pop(key,None)
+              fixture[path]=prior
           assert len(delta[paths[0]])==24, 'Unexpected historical photo batch size'
-          (Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').write_text(json.dumps(delta))
+          assert restricted_id in delta[paths[0]] and restricted_id in delta[paths[1]]
+          assert delta[paths[0]][restricted_id]=='https://ecimg.cafe24img.com/pg1571b64001342033/nots2024/web/product/big/20250228/54296e138e476123691b286677583261.png'
+          (Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').write_text(json.dumps({'delta':delta,'originals':originals,'fixture':fixture,'restrictedId':restricted_id}))
           PY
             bash scripts/validate-publication.sh
             # Only reset the two photo maps in an ephemeral local test commit;
             # all current catalog/qualification code and records stay unchanged.
-            git restore --source="$PUBLISHED_PHOTO_COMMIT^" --staged --worktree -- src/data/officialProductPhotos.json src/data/productPhotoSources.json
+            python - <<'PY'
+          import json, os
+          from pathlib import Path
+          data=json.loads((Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').read_text())
+          for path,fixture in data['fixture'].items():
+              Path(path).write_text(json.dumps(fixture,ensure_ascii=False,indent=2)+'\n')
+          PY
+            git add -- src/data/officialProductPhotos.json src/data/productPhotoSources.json
             git -c user.name='photo replay fixture' -c user.email='photo-replay@example.invalid' commit -m 'Local read-only replay fixture'
             node scripts/select-publication-lane.cjs
             python - <<'PY'
           import json, os
           from pathlib import Path
-          delta=json.loads((Path(os.environ['RUNNER_TEMP'])/'historical-photo-delta.json').read_text())
-          for path,expected in delta.items():
+          temp=Path(os.environ['RUNNER_TEMP'])
+          data=json.loads((temp/'historical-photo-delta.json').read_text())
+          report=json.loads((temp/'photo-proposal/publication-report.json').read_text())
+          restricted=data['restrictedId']
+          assert restricted not in report['ready'], 'Restricted historical asset restaged'
+          assert 'source_reuse_restricted' in report['holds'].get(restricted,[]), 'Missing explicit restriction hold'
+          assert report['sourceRightsDisposition'].get(restricted) in ('explicit_asset_restriction','known_restricted_asset','restricted_mall_source')
+          for path,original in data['originals'].items():
               result=json.loads(Path(path).read_text())
-              assert all(result.get(k)==v for k,v in expected.items()), 'Historical approved photo delta not reproduced: '+path
+              expected=dict(original)
+              prior=data['fixture'][path]
+              if restricted in prior:
+                  expected[restricted]=prior[restricted]
+              else:
+                  expected.pop(restricted,None)
+              assert result==expected, 'Historical eligible delta or unrelated photo preservation failed: '+path
+          print('Historical replay: 23 eligible photos reproduced; exact restricted asset held; unrelated photos and sources preserved')
           PY
           fi
       - name: Verify no catalog changes and record exact photo-only diff
