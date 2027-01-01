@@ -1,3 +1,4 @@
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct } from "./routineLookup";
@@ -71,6 +72,6 @@ test.each(fullSizeOffers)("searches and restores the exact domestic moisturizer 
   expect(product).toMatchObject(offer);
   expect(exactRoutineLookupProducts(offer.name + " " + offer.volume, "moisturizer")).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  expect(readOfficialFormula(null, product, Date.parse("2026-12-31T23:45:50Z"))).toEqual(publishedFormulas[offer.id]);
   expect(getRankedProductCandidates("cream", 30).some(candidate => candidate.id === offer.id)).toBe(false);
 });

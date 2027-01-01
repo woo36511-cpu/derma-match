@@ -1,3 +1,4 @@
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct } from "./routineLookup";
@@ -59,7 +60,8 @@ test.each(offers)("finds and restores the exact Phytomer Korea offer $id", offer
   expect(product).toMatchObject(offer);
   expect(exactRoutineLookupProducts(offer.name + " " + offer.volume, offer.category)).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  const expectedFormula = offer.id === "listed:e59f398c40c72c4acc28c5e3" ? publishedFormulas[offer.id] : null;
+  expect(readOfficialFormula(null, product, Date.parse("2026-12-31T18:54:00Z"))).toEqual(expectedFormula);
   const slot = offer.category === "moisturizer" ? "cream" : offer.category;
   expect(getRankedProductCandidates(slot, 30).some(candidate => candidate.id === offer.id)).toBe(false);
 });
