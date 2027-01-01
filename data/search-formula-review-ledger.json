@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:44:41Z",
+  "updatedAt": "2027-01-01T14:50:08Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -143310,6 +143310,387 @@
         "actualFourKopherProductsFormulaBadgeVerified": true
       },
       "next": "정확 제품의 현재 report/원장/hold/replay 근거 대조. 조기 종료는 검증됐으나 기존 87개 테스트의 전체 성공 아님. 기존 안전/기록 유지, 테스트 생략 금지."
+    },
+    "latestReplay20270101_2349": {
+      "checkedAt": "2027-01-01T14:50:08Z",
+      "latestRun": 53151137579,
+      "latestArtifact": 18407260409,
+      "failedPublication": {
+        "id": 53150386366,
+        "artifact": 18405289447,
+        "before": 694,
+        "after": 638,
+        "added": 4,
+        "excluded": 60,
+        "changed": 0,
+        "firstFailure": "listed:bd9f7ed77d92959182ad41e3, aromaticaDomesticFormulas2.test.js:131"
+      },
+      "mergedPr1471": {
+        "head": "53e6c2bc577cfe8ff4ec8f608b632ed53f87e590",
+        "mergeCommit": "f9ef145a37247a5fb144c19e7cbe6a94c54cf212",
+        "ci": [
+          53146753405,
+          53146753320,
+          53146753559,
+          53146753324,
+          53146753335,
+          53146753365,
+          53146753355,
+          53146753329
+        ],
+        "fiveStateClear": true,
+        "officialReplayArtifact": 18407511365,
+        "oldReportAfter": 644,
+        "newRechecks": 6
+      },
+      "newPr1472": {
+        "head": "c50e61f6298f3f2bddad0d68ea31103b768900e1",
+        "base": "f9ef145a37247a5fb144c19e7cbe6a94c54cf212",
+        "verifiedIds": [
+          "listed:bd9f7ed77d92959182ad41e3",
+          "listed:d21eb8d8b6b46cc9deaffa0c",
+          "lookup:nomadia:11"
+        ],
+        "latestReportReplayBefore": 638,
+        "latestReportReplayAfter": 641,
+        "existingOutputLoss": 0,
+        "existingOutputChanged": 0,
+        "archiveOriginal": 220,
+        "archiveAfter": 274,
+        "notYetMerged": true
+      },
+      "observations": [
+        {
+          "id": "listed:bd9f7ed77d92959182ad41e3",
+          "name": "아로마티카 글로우 비타 파우더 워시 오렌지&네롤리",
+          "checkedAt": "2027-01-01T14:47:17Z",
+          "sourceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+          "ingredientCount": 20,
+          "ingredientHash": "caf9eb2609b3b7093fbd4d7c511fcea676ec19eecbfa323e04f2c7822bee53e4",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_mismatch",
+          "latestAttemptedAt": "2027-01-01T05:16:00.378Z",
+          "identityDiagnostic": null,
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": true
+        },
+        {
+          "id": "listed:ad2c21b50aca72b095d2b402",
+          "name": "울트라브이 리뉴덤 플러스 50ml",
+          "checkedAt": "2027-01-01T13:52:00Z",
+          "sourceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+          "ingredientCount": 44,
+          "ingredientHash": "ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "formula_hash_changed",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 0,
+              "values": [],
+              "truncated": false,
+              "allMatchExpected": false
+            },
+            "volumes": {
+              "count": 0,
+              "values": [],
+              "truncated": false,
+              "allMatchExpected": false
+            }
+          },
+          "formulaChanged": true,
+          "observedIngredientHash": "c77047a4a38c202ff054dcc288824a43b297d327471172609abb98a3d39dd64a",
+          "activeInLatestCandidate": false
+        },
+        {
+          "id": "listed:d21eb8d8b6b46cc9deaffa0c",
+          "name": "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+          "ingredientCount": 38,
+          "ingredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T12:58:56.057Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "유이크 리쥬바이옴 이엑스 리프팅 앰플",
+                "리쥬바이옴 이엑스 리프팅 앰플 30ml"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "30 mL / 1.01 fl.oz."
+              ],
+              "truncated": false,
+              "allMatchExpected": false
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+          "activeInLatestCandidate": true
+        },
+        {
+          "id": "lookup:nomadia:11",
+          "name": "노마디아 블루 순둥이 클렌징밀크 블루 진정 판테놀 1 클렌징밀크 약산성 무향",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+          "ingredientCount": 46,
+          "ingredientHash": "92f9e76e06704442bc60086a34a4c353dd085ea90e95ca9badda00f039fec6c8",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T12:58:56.057Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "[블루 순둥이 클렌징밀크] 블루 진정 판테놀 1% 클렌징밀크 190ml (약산성, 무향)",
+                ""
+              ],
+              "truncated": false,
+              "allMatchExpected": false
+            },
+            "volumes": {
+              "count": 0,
+              "values": [],
+              "truncated": false,
+              "allMatchExpected": false
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": true
+        },
+        {
+          "id": "listed:e972964b67202a31dd74ff30",
+          "name": "티르티르 밀크 크리미 폼 클렌저",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/",
+          "ingredientCount": 47,
+          "ingredientHash": "bc225aad641d491123efcd03cd7d108c8cadc77a4a4b840edc9430afd4c7725f",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "밀크 크리미 폼 클렌저",
+                "티르티르 밀크 크리미 폼 클렌저"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "90g"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": false
+        },
+        {
+          "id": "listed:302aedba03a115ed2b23d617",
+          "name": "티르티르 하이드로 부스트 엔자임 파우더 워시",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/",
+          "ingredientCount": 19,
+          "ingredientHash": "923d8ee8d48ef3c60352a6a2132f4da1a5f73a3f0c2ba05aaed0c2373a754223",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "하이드로 부스트 엔자임 파우더 워시",
+                "티르티르 하이드로 부스트 엔자임 파우더 워시"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "75g"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": false
+        },
+        {
+          "id": "listed:ed135ebf4001a0c2321dc758",
+          "name": "티르티르 비타 글루타치온 3X 토너",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/",
+          "ingredientCount": 91,
+          "ingredientHash": "9a2d3a0a6d7e6a5a3789c0bf2737b4d08008cd2cd5b26dce6cdcf275e0cc68fc",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "비타 글루타치온 3X 토너",
+                "티르티르 비타 글루타치온 3X 토너"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "150ml"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": false
+        },
+        {
+          "id": "listed:23950c7ee5affa8c72eb1875",
+          "name": "티르티르 비타 글루타치온 3X 크림",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/",
+          "ingredientCount": 103,
+          "ingredientHash": "ac05dfe24acec78cfb1426ff49cee08a0e0f1636cccbe9608818b9cc6b7a604d",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "비타 글루타치온 3X 크림",
+                "티르티르 비타 글루타치온 3X 크림"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "50ml"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": false
+        },
+        {
+          "id": "listed:ef724275c097013ff9dd05af",
+          "name": "티르티르 비타 글루타치온 3X 오일 투 폼",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/",
+          "ingredientCount": 51,
+          "ingredientHash": "cf6fd9bf0d8bed0919f1935a33e06370a4e4ea73a15c2afa292608ac1767a86c",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "비타 글루타치온 3X 클렌징 오일 투 폼",
+                "티르티르 비타 글루타치온 3X 오일 투 폼"
+              ],
+              "truncated": false,
+              "allMatchExpected": false
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "190ml"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": false
+        },
+        {
+          "id": "listed:87509a2bbe515c1afc5ec6f1",
+          "name": "티르티르 포렉셀 세범 컨트롤 머드 폼",
+          "checkedAt": "2027-01-01T13:45:04Z",
+          "sourceUrl": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/",
+          "ingredientCount": 56,
+          "ingredientHash": "eb240fb86d539656bb5d78a4daa3a2bab82153b024437f6eb08c3412e7a4e6fa",
+          "latestStatus": "full_formula_or_identity_unconfirmed",
+          "latestReason": "identity_fields_conflicting",
+          "latestAttemptedAt": "2027-01-01T14:29:39.691Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 2,
+              "values": [
+                "포렉셀 세범 컨트롤 머드 폼",
+                "티르티르 포렉셀 세범 컨트롤 머드 폼"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 1,
+              "values": [
+                "150ml"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            }
+          },
+          "formulaChanged": false,
+          "observedIngredientHash": null,
+          "activeInLatestCandidate": false
+        }
+      ],
+      "aromatica": {
+        "identity": "2371 60g exact domestic full statutory name/size, responsible seller ㈜아로마티카, Korea, expiration 2027-04-13",
+        "sourceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+        "fullIngredientsCount": 20,
+        "exactOrder": true,
+        "otherProductDisclosure": "Kakadu youth glow vita cream 100ml appears separately in legal disclosure region, likely parser mismatched mixed identity. Need exact scoped extraction; do not conflate declarations.",
+        "reviewDate": "2027-01-01T14:47:17Z"
+      },
+      "remaining": "57 existing records excluded from latest staged 641. Seven earlier staged records withheld due to newer holds, as described above; no refresh without current evidence.",
+      "production": {
+        "id": "dpl_9MGT59FM37azauFp3oQDhyDSzz9v",
+        "sha": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+        "kopher4PublicBadges": true,
+        "merged1471AfterProduction": true,
+        "doNotDeployOutsideBrandSlot": true
+      },
+      "recommendationApprovalChanges": 0,
+      "actualLatestCounts": {
+        "baselineAdded": 4,
+        "baselineExcluded": 60,
+        "candidateAdded": 4,
+        "candidateExcluded": 57,
+        "baselineCount": 694,
+        "archiveCount": 274
+      }
     }
   }
 }
