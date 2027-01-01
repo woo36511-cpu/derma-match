@@ -106,8 +106,10 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   expect(recorded).toMatchObject({checkedAt:proof.checkedAt,formulaHash:proof.formulaHash});
   expect(await fingerprint(originalFormulas[id])).toBe(proof.formulaHash);
   expect(Date.parse(originalFormulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.checkedAt));
-  if(formulas[id])expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
   historicalDec21Formulas[id]={...originalFormulas[id],checkedAt:proof.checkedAt};
+ }
+ for(const [id,proof] of Object.entries(recheckedDec21).filter(([id])=>formulas[id])){
+  expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
  }
  const historicalReplay=await proposeBasicCareApprovals({...historicalArgs(historicalDec21Formulas),registry:preCohort,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
  expect(historicalReplay.added.filter(p=>authorizedIds.has(p.lookupId))).toEqual(authorized);
