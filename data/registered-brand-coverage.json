@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:46:54Z",
+  "updatedAt": "2027-01-01T14:45:10Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -114812,6 +114812,119 @@
         "requested": false,
         "reason": "Latest main CI in progress, regular publication slot preferred."
       }
+    },
+    "latestBrandAudit20270101_2345": {
+      "checkedAt": "2027-01-01T14:45:10Z",
+      "main": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+      "publication": {
+        "run": 53150386366,
+        "status": "failed_staged_formula_rolled_back",
+        "firstFailure": "src/utils/aromaticaDomesticFormulas2.test.js:131",
+        "failedSuites": 1,
+        "failedTests": 1,
+        "passedSuites": 8,
+        "passedTests": 129,
+        "elapsedSeconds": 39.289,
+        "diagnosticArtifact": 18405289447,
+        "bareBailEffective": true,
+        "searchChanged": false,
+        "photoChanged": false
+      },
+      "watch": {
+        "run": 53151137579,
+        "artifact": 18405629408,
+        "currentIds": 4393,
+        "added": 0,
+        "removed": 0,
+        "productMetadataChanged": 3
+      },
+      "searchPr": {
+        "pr": 1468,
+        "head": "2ce37634230847f4d9638e72ebb60f6206e16eda",
+        "rows": [
+          {
+            "id": "listed:ac43649337ab789c0022e384",
+            "name": "피캄 액티브 레티노이드 3000 페이드 크림",
+            "brand": "피캄",
+            "brandAlias": "P.CALM",
+            "category": "moisturizer",
+            "volume": "20g",
+            "sourceProductId": "1498",
+            "listingUrl": "https://www.pcalm.co.kr/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EC%BA%84-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EB%A0%88%ED%8B%B0%EB%85%B8%EC%9D%B4%EB%93%9C-3000-%ED%8E%98%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC/1498/category/210/display/1/",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:77230f87b4c9fcca15bc0b66",
+            "name": "피캄 액티브 PDRN 50000 리쥬비네이팅 크림",
+            "brand": "피캄",
+            "brandAlias": "P.CALM",
+            "category": "moisturizer",
+            "volume": "20g",
+            "sourceProductId": "1501",
+            "listingUrl": "https://m.pcalm.co.kr/product/detail.html?product_no=1501",
+            "listingOnly": true,
+            "formulaVerified": false
+          }
+        ],
+        "previousRowsPreserved": 5050,
+        "awaitingCI": true
+      },
+      "production": {
+        "sha": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+        "id": "dpl_9MGT59FM37azauFp3oQDhyDSzz9v",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "requestedAt": "2027-01-01T23:41:45.361+09:00",
+        "requestsToday": 2,
+        "fullMainAppCI": 53146672405,
+        "qualificationCI": 53146672404,
+        "guard": [
+          {
+            "s": "in_progress",
+            "total": 4,
+            "publication": []
+          },
+          {
+            "s": "queued",
+            "total": 5,
+            "publication": []
+          },
+          {
+            "s": "waiting",
+            "total": 0,
+            "publication": []
+          },
+          {
+            "s": "requested",
+            "total": 0,
+            "publication": []
+          },
+          {
+            "s": "pending",
+            "total": 0,
+            "publication": []
+          }
+        ],
+        "searchCount": 9502,
+        "priorPublicSearchCount": 9482,
+        "actualNewSearchSamples": [
+          "포인트앤 수분 촉 베지 클렌징 폼 150g",
+          "퓨어그램 콜라겐 니들 부스터샷 100앰플 20ml",
+          "퓨어그램 콜라겐 니들 부스터샷 300앰플 20ml",
+          "프란츠 EGF 인텐시브 볼륨 앰플 1ml"
+        ],
+        "actualFormulaBadges": [
+          "코페르 글로우케어 B3 토너 200ml",
+          "코페르 루미너스 듀이 세럼 29g",
+          "코페르 큐리페어 밸런스 에멀젼 200ml",
+          "코페르 큐리페어 하이드레이팅 클렌징 밀크 200ml"
+        ],
+        "photoMapUnchanged": true,
+        "realUserRecordsNotModified": true,
+        "recommendationAndRetestNotVerifiedByBrand": true
+      },
+      "formulaHandoffCommit": "3a1fb59d77633ecba415383d2bbab44e5f2302ff"
     }
   },
   "queueExclusions": {
