@@ -447,7 +447,18 @@
           "listed:d2428a59867caa9eb7570762"
         ],
         "pr1468": "667993e136353d88d7ca5bc6aaf7e9d845b58431",
-        "pr1475": "a1c1014cf1018a3f44c44bb460809fd785e21ca7"
+        "pr1475": "a1c1014cf1018a3f44c44bb460809fd785e21ca7",
+        "latest1468CI": {
+          "passed": [
+            53182804138,
+            53182804250,
+            53182804127
+          ],
+          "pending": [
+            53182804114
+          ],
+          "head": "667993e136353d88d7ca5bc6aaf7e9d845b58431"
+        }
       },
       "photoReferences": {
         "handedOff": 5,
@@ -471,8 +482,56 @@
         "latestRequest": "2027-01-01T23:41:45.361+09:00",
         "nextEarliest": "2027-01-02T05:41:45.362+09:00",
         "scheduledLastFailed": 53150386366,
-        "newProductionRequest": false
-      }
+        "newProductionRequest": false,
+        "bundleExactNewIdsFound": 0,
+        "bundleExactExistingControlFound": "listed:279e4e9e61333c0ab741f6e3",
+        "uiTested": false
+      },
+      "nextExactSearchCandidates": [
+        {
+          "record": {
+            "id": "listed:7dad7b796897939810c53b02",
+            "name": "아이소이 네버드라잉 얼티미트 토닉",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "toner",
+            "volume": "120ml",
+            "sourceProductId": "1323",
+            "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1323",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          "checkedAt": "2027-01-02T03:51:30+09:00",
+          "stock": "InStock",
+          "listedInSitemap": true,
+          "exactSearchAndSavedRoutineTests": "2/2 local for the batch",
+          "imageReference": "https://cfront.isoi.co.kr/img_isoi/product/thumb/1323_20261001141145.png",
+          "formulaSourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1323",
+          "formulaIdentityCaveat": "Official 120ml; older public Glowpick product 15760 is 130ml."
+        },
+        {
+          "record": {
+            "id": "listed:ddd1917b01490bf8cdd98229",
+            "name": "아이소이 인텐시브 멀티플 에센스",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "serum",
+            "volume": "50ml",
+            "sourceProductId": "505",
+            "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=505",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          "checkedAt": "2027-01-02T03:51:30+09:00",
+          "stock": "InStock",
+          "listedInSitemap": true,
+          "exactSearchAndSavedRoutineTests": "2/2 local for the batch",
+          "imageReference": "https://cfront.isoi.co.kr/img_isoi/product/thumb/505_20261130140021.png",
+          "formulaSourceUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=505",
+          "formulaIdentityCaveat": "Glowpick product 155967 notes renewal; verify current official label and generation separately."
+        }
+      ],
+      "notes": "The two further exact records are prepared and tested locally for the existing serial ISOI work. They have no PR, intake, main registration or production status yet. Source references on the earlier five have been stored for the responsible reviewers."
     }
   ]
 }
