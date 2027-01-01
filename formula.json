@@ -110174,8 +110174,6 @@
     "listed:96a74609f927382bc12610fc": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -110190,19 +110188,30 @@
           "allMatchExpected": false
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T21:59:18.999Z",
       "name": "닥터 이아소 더마 액션 폼 클렌저 130ml",
       "volume": "130ml",
       "officialUrl": "https://www.iaso.co.kr/shop/shopdetail.html?GfDT=aWt3Ul0%3D&branduid=2558230&current_category=005&mcode=001&scode=&search=&sort=manual&type=Y&xcode=005",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "d787687ae98e53cccf49b548a7db73b12c714f1151a5ea98be08344dc006612b",
-      "formulaChanged": false
+      "lastFormulaHash": "d787687ae98e53cccf49b548a7db73b12c714f1151a5ea98be08344dc006612b"
     },
     "listed:53ee1b28a1d0d8c0d9adc864": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -110217,13 +110226,26 @@
           "allMatchExpected": false
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T21:59:18.999Z",
       "name": "이아소 아로마 클리어 클렌징 폼 150g",
       "volume": "150g",
       "officialUrl": "https://www.iaso.co.kr/shop/shopdetail.html?GfDT=bmt%2FW1w%3D&branduid=44&mcode=001&scode=&search=&special=5&xcode=002",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "a614efd1903014fab6577b8838bb4f26ec821ab2476f158021422793361808cf",
-      "formulaChanged": false
+      "lastFormulaHash": "a614efd1903014fab6577b8838bb4f26ec821ab2476f158021422793361808cf"
     },
     "listed:f70e1e15d20ef1f46ee85d13": {
       "status": "official_source_unavailable",
@@ -111193,7 +111215,7 @@
       "name": "차앤박 바이 오디-티디 비타 카밍 세럼",
       "volume": "50ml",
       "officialUrl": "https://www.cnpmall.com/product/%EB%B0%94%EC%9D%B4-%EC%98%A4%EB%94%94-%ED%8B%B0%EB%94%94%C2%A0%EB%B9%84%ED%83%80-%EC%B9%B4%EB%B0%8D-%EC%84%B8%EB%9F%BC-50ml/1221/category/24/display/1/",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "eddd6fdd80b9685b8695b4adc59a284f5ef6cb13ede8be3596c870bfdfbae53a",
       "formulaChanged": false
@@ -118006,7 +118028,7 @@
       "name": "폴라초이스 리지스트 인텐시브 크림",
       "volume": "50ml",
       "officialUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/781-7810.html",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "8b1f6f90ed3e94db15fec09afffc31791686eee3c5f21e39d3e3b404d8e00632",
       "formulaChanged": false
@@ -118444,11 +118466,6 @@
     "lottemartzetta.com": 1798933864119
   },
   "resume": {
-    "remaining": [
-      "listed:7dc0cac04711c06231fd0f74",
-      "listed:d1dd1f9dc0b488f1c4eaca61",
-      "listed:96a74609f927382bc12610fc",
-      "listed:53ee1b28a1d0d8c0d9adc864"
-    ]
+    "remaining": []
   }
 }
