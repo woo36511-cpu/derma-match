@@ -1168,10 +1168,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "비플레인 레몬씨 글루타치온 미백 앰플",
       "volume": "30ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739150",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -14523,10 +14537,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "초저분자 히아루론산 토너 300ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "이즈앤트리 초저분자 히아루론산 토너",
       "volume": "300ml",
       "officialUrl": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -15217,12 +15247,32 @@
       "name": "제이엠솔루션 시카 마데 카밍 톤업 선크림",
       "volume": "50ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3445",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T03:45:52.462Z"
+      "lastAttemptAt": "2027-01-01T14:29:39.691Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:jmsolution:3446": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -22185,10 +22235,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "미구하라 안티 링클 퍼펙트 앰플 오리진",
       "volume": "20ml",
       "officialUrl": "https://www.miguhara.com/product/%EC%95%88%ED%8B%B0-%EB%A7%81%ED%81%B4-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EC%95%B0%ED%94%8C-%EC%98%A4%EB%A6%AC%EC%A7%84-20ml/273/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -32114,11 +32178,30 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T06:45:57.093Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "듀얼 이펙트 앰플 30mL",
+            "리쥬란 힐러 턴오버 앰플 듀얼 이펙트"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "30mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T14:29:39.691Z",
       "name": "리쥬란 코스메틱 듀얼 이펙트 앰플",
       "volume": "30ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EB%93%80%EC%96%BC-%EC%9D%B4%ED%8E%99%ED%8A%B8-%EC%95%B0%ED%94%8C-30ml/105/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -37262,10 +37345,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "마다가스카르 센텔라 수딩크림 75ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "스킨1004 마다가스카르 센텔라 수딩크림",
       "volume": "75ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%88%98%EB%94%A9%ED%81%AC%EB%A6%BC-75ml/280/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -41951,10 +42050,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "백 투 퓨어 데일리 포밍 젤 클렌저 200ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "땡큐파머 백 투 퓨어 데일리 포밍 젤 클렌저",
       "volume": "200ml",
       "officialUrl": "https://tyfmall.co.kr/product/%EB%B0%B1-%ED%88%AC-%ED%93%A8%EC%96%B4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%8F%AC%EB%B0%8D-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml/16/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44839,10 +44954,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "마일드랩 딥 멜라케어 토닝 인핸서 토너",
       "volume": "200ml",
       "officialUrl": "https://mildlab.co.kr/product/%EB%94%A5-%EB%A9%9C%EB%9D%BC%EC%BC%80%EC%96%B4-%ED%86%A0%EB%8B%9D-%EC%9D%B8%ED%95%B8%EC%84%9C-%ED%86%A0%EB%84%88-200ml/883/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -56866,10 +56995,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "100ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "스킨푸드 파인애플 필링젤",
       "volume": "100ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=138",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -60630,10 +60775,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "더퓨어로터스 제주보태니컬 하이드로부스트 선스크린",
       "volume": "50ml",
       "officialUrl": "https://www.thepurelotus.com/goods/goods_view.php?goodsNo=1000000110",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T14:29:39.691Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -108566,8 +108725,6 @@
       "lookup:fraijour:195",
       "lookup:fraijour:198",
       "lookup:fraijour:200",
-      "lookup:isntree:56",
-      "lookup:jmsolution:3445",
       "lookup:jmsolution:3446",
       "lookup:jmsolution:3447",
       "lookup:neogen:1225",
@@ -108577,35 +108734,27 @@
       "lookup:pyunkangyul:381",
       "lookup:pyunkangyul:39",
       "lookup:isntree:594",
-      "lookup:miguhara:273",
       "lookup:miguhara:274",
       "lookup:miguhara:279",
       "lookup:miguhara:671",
       "lookup:neogen:123",
       "lookup:neogen:1234",
-      "lookup:tyf:16",
       "lookup:tyf:162",
       "lookup:tyf:89",
       "lookup:tyf:98",
-      "lookup:beplain:10739150",
       "lookup:beplain:10739398",
       "lookup:beplain:165",
       "lookup:beplain:34",
       "lookup:beplain:89",
-      "lookup:mildlab:883",
-      "lookup:rejuran:105",
       "lookup:rejuran:219",
       "lookup:rejuran:231",
       "lookup:rejuran:244",
-      "lookup:skin1004:280",
       "lookup:skin1004:286",
       "lookup:skin1004:287",
       "lookup:skin1004:376",
-      "lookup:skinfood:138",
       "lookup:skinfood:1464",
       "lookup:skinfood:1796",
       "lookup:skinfood:777",
-      "lookup:thepurelotus:1000000110",
       "lookup:thepurelotus:1000000111",
       "lookup:thepurelotus:1000000118",
       "lookup:thera:37",
