@@ -160,12 +160,13 @@
     },
     "beautyofjoseon": {
       "name": "조선미녀",
-      "checkedPages": 18,
-      "usefulPages": 18,
+      "checkedPages": 17,
+      "usefulPages": 17,
       "emptyPages": [],
       "blockedPaths": [],
       "unavailablePaths": [
-        "/sitemap.xml"
+        "/sitemap.xml",
+        "/product/list.html?cate_no=124&page=1"
       ],
       "unsupportedPaths": [],
       "deferredPaths": [],
@@ -1439,20 +1440,21 @@
     },
     "mamonde": {
       "name": "마몽드",
-      "checkedPages": 5,
-      "usefulPages": 5,
+      "checkedPages": 4,
+      "usefulPages": 4,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/list.html?cate_no=33"
+      ],
       "unsupportedPaths": [
         "/product/list.html?cate_no=28",
         "/product/list.html?cate_no=29",
         "/product/list.html?cate_no=30",
-        "/product/list.html?cate_no=32",
-        "/product/list.html?cate_no=33"
+        "/product/list.html?cate_no=32"
       ],
       "deferredPaths": [],
-      "fetchedListings": 24,
+      "fetchedListings": 21,
       "listedPathsExhausted": false
     },
     "manyo": {
@@ -1793,24 +1795,25 @@
     },
     "paparecipe": {
       "name": "파파레서피",
-      "checkedPages": 7,
-      "usefulPages": 6,
+      "checkedPages": 4,
+      "usefulPages": 3,
       "emptyPages": [
         "/product/list.html?cate_no=297"
       ],
       "blockedPaths": [],
-      "unavailablePaths": [],
-      "unsupportedPaths": [
-        "/product/list.html?cate_no=288",
-        "/product/list.html?cate_no=289",
-        "/product/list.html?cate_no=297",
-        "/product/list.html?cate_no=292",
+      "unavailablePaths": [
         "/product/list.html?cate_no=293",
         "/product/list.html?cate_no=346",
         "/product/list.html?cate_no=295"
       ],
+      "unsupportedPaths": [
+        "/product/list.html?cate_no=288",
+        "/product/list.html?cate_no=289",
+        "/product/list.html?cate_no=297",
+        "/product/list.html?cate_no=292"
+      ],
       "deferredPaths": [],
-      "fetchedListings": 36,
+      "fetchedListings": 24,
       "listedPathsExhausted": false
     },
     "pcalm": {
@@ -1857,15 +1860,22 @@
     },
     "physiogel": {
       "name": "피지오겔",
-      "checkedPages": 18,
-      "usefulPages": 18,
+      "checkedPages": 9,
+      "usefulPages": 9,
       "emptyPages": [],
       "blockedPaths": [],
-      "unavailablePaths": [],
+      "unavailablePaths": [
+        "/product/list.html?cate_no=27&page=4",
+        "/product/list.html?cate_no=27&page=5",
+        "/product/list.html?cate_no=27&page=9",
+        "/product/list.html?cate_no=26&page=6",
+        "/product/list.html?cate_no=26&page=8",
+        "/product/list.html?cate_no=26&page=7"
+      ],
       "unsupportedPaths": [],
       "deferredPaths": [],
-      "fetchedListings": 34,
-      "listedPathsExhausted": true
+      "fetchedListings": 21,
+      "listedPathsExhausted": false
     },
     "primera": {
       "name": "프리메라",
@@ -2558,7 +2568,7 @@
     "beautyofjoseon": {
       "name": "조선미녀",
       "checkedAt": "2027-01-01",
-      "usefulPages": 18,
+      "usefulPages": 17,
       "fetchedListings": 22
     },
     "belif": {
@@ -3088,8 +3098,8 @@
     "mamonde": {
       "name": "마몽드",
       "checkedAt": "2027-01-01",
-      "usefulPages": 5,
-      "fetchedListings": 24
+      "usefulPages": 4,
+      "fetchedListings": 21
     },
     "manyo": {
       "name": "마녀공장",
@@ -3232,8 +3242,8 @@
     "paparecipe": {
       "name": "파파레서피",
       "checkedAt": "2027-01-01",
-      "usefulPages": 6,
-      "fetchedListings": 36
+      "usefulPages": 3,
+      "fetchedListings": 24
     },
     "pcalm": {
       "name": "피캄",
@@ -3256,8 +3266,8 @@
     "physiogel": {
       "name": "피지오겔",
       "checkedAt": "2027-01-01",
-      "usefulPages": 18,
-      "fetchedListings": 34
+      "usefulPages": 9,
+      "fetchedListings": 21
     },
     "primera": {
       "name": "프리메라",
@@ -45678,10 +45688,14 @@
     "klairs.co.kr": 1798878736768,
     "onething.kr": 1798878737965,
     "imfrom.co.kr": 1798878738755,
-    "banobagicosmetic.com": 1798878744666
+    "banobagicosmetic.com": 1798878744666,
+    "paparecipe.com": 1798878747615,
+    "mamonde.com": 1798878748391,
+    "physiogel.co.kr": 1798878756926,
+    "beautyofjoseon.co.kr": 1798878765559
   },
   "resume": {
-    "incomplete": true,
+    "incomplete": false,
     "completed": [
       "makeprem",
       "dermafirm",
@@ -45852,7 +45866,14 @@
       "tirtir",
       "sioris",
       "hanyul",
-      "banobagi"
+      "banobagi",
+      "bioderma",
+      "paparecipe",
+      "mamonde",
+      "physiogel",
+      "sonatural",
+      "realbarrier",
+      "beautyofjoseon"
     ]
   }
 }
