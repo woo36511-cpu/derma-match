@@ -38,6 +38,41 @@ export function archivedBaseline(product, row) {
   const evidence = row?.versions?.[row.latestRecheck?.previousEvidenceHash]?.previousVerified;
   return exactSaved(product, evidence) ? evidence : null;
 }
+// Evidence for re-review only. Do not use these observations to clear a hold or publish a formula.
+export function identityFieldDiagnostics(fields, product, identity, normalizeVolume) {
+  const summarize = (pattern, expected, canonicalize) => {
+    const values = [...new Set([...fields].filter(([key]) => pattern.test(key)).flatMap(([, set]) => [...set]))];
+    return {
+      count: values.length,
+      values: values.slice(0, 8).map(value => String(value).slice(0, 180)),
+      truncated: values.length > 8 || values.some(value => String(value).length > 180),
+      allMatchExpected: values.length > 0 && Boolean(canonicalize(expected)) &&
+        values.every(value => canonicalize(value) === canonicalize(expected)),
+    };
+  };
+  return {
+    names: summarize(/^(제품명|상품명)$/u, product.name, identity),
+    volumes: summarize(/^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u, product.volume, normalizeVolume),
+  };
+}
+
+export function latestAttemptEvidence(result) {
+  const parsedHash = formulaHash(result.ingredients);
+  const validCandidate = result.status === "formula_analysis_ready_for_review" &&
+    parsedHash !== null && result.hash === parsedHash &&
+    result.declarationState === "single" && result.observedIngredientHash === parsedHash &&
+    result.formulaChanged !== true;
+  return {
+    lastAttemptEvidence: {
+      declarationState: result.declarationState ?? null,
+      observedIngredientHash: result.observedIngredientHash ?? null,
+      verifiedCandidateHash: validCandidate ? parsedHash : null,
+      formulaChanged: result.formulaChanged === true,
+      identityDiagnostic: result.identityDiagnostic ?? null,
+    },
+  };
+}
+
 export function retainHardHold(previous, result, identity, attemptedAt, saved) {
   const reason = safetyReason(previous, saved);
   const holdTime = Date.parse(previous?.unresolvedSince ?? previous?.attemptedAt);
@@ -48,5 +83,6 @@ export function retainHardHold(previous, result, identity, attemptedAt, saved) {
   return { ...previous, status: "full_formula_or_identity_unconfirmed", failureReason: reason,
     retryAction: "reverify_current_label", ingredients: undefined, hash: undefined,
     unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt,
-    lastAttemptStatus: result.status, lastAttemptFailureReason: result.failureReason ?? null, lastAttemptAt: attemptedAt };
+    lastAttemptStatus: result.status, lastAttemptFailureReason: result.failureReason ?? null, lastAttemptAt: attemptedAt,
+    ...latestAttemptEvidence(result) };
 }
