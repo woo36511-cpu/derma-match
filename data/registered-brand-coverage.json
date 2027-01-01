@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:42:15Z",
+  "updatedAt": "2027-01-01T05:52:04Z",
   "baseCommit": "c3c059247c643d321f8b95507e694b66abf20ecd",
   "queue": [
     {
@@ -92885,6 +92885,36 @@
         "old771Hold": "addressed by #1456 domestic retail evidence; pending CI",
         "duplicateExcluded": "existing 25% vitamin C and 10% niacinamide",
         "next": "공식 렌더 성공한 경로의 세안제·토너·집중케어 카테고리 전체 페이지/제품 ID 대조, 남은 미처리 본품만 검토. 모이스처라이저 9종 prior complete 재수집 금지."
+      },
+      "latestDomesticOfferCheck20270101_1452": {
+        "checkedAt": "2027-01-01T05:52:04Z",
+        "officialSku": "801-8010",
+        "sourceUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/801-8010.html",
+        "exactCurrent30mlId": "listed:e6841b1c0ca65e9e0f8ff017",
+        "liveEvidence": "국내 공식몰 30ml 선택 및 구매하기, 별도 5ml 선택지, 83,200원 표시 확인.",
+        "discoveryCounts": {
+          "officialNew": 1,
+          "glowpickIdentity": 2,
+          "hwahaeIdentity": 1,
+          "oliveYoungExisting": 1
+        },
+        "glowpickIdentity": [
+          "https://www.glowpick.com/products/16737",
+          "https://www.glowpick.com/products/132638/details"
+        ],
+        "hwahaeIdentity": [
+          "https://www.hwahae.co.kr/products/히알루로닉-부스터-앰플/1891541"
+        ],
+        "oliveYoungExisting": [
+          "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000155218"
+        ],
+        "remaining": [
+          "786 부스터 공식 일시품절/정확 현행 용량과 제품 코드 확인",
+          "1020 무신사 품번 30ml 단서의 현재 옵션 및 국내 공식 유통 확인",
+          "804/784/808/108 현행 본품/범위 확인"
+        ],
+        "photoIntakeCommit": "db9e191599f437fbabc8947104888d0cead5d66a",
+        "formulaIntakeCommit": "9ab5a7ac4ee852d25c14c19d2aae89ee580c6b2b"
       }
     },
     "풀리": {
@@ -113480,6 +113510,111 @@
         "productionVerifiedThisRun": 0
       },
       "next": "공식 렌더 성공한 경로의 세안제·토너·집중케어 카테고리 전체 페이지/제품 ID 대조, 남은 미처리 본품만 검토. 모이스처라이저 9종 prior complete 재수집 금지."
+    },
+    "latestBrandAudit20270101_1452": {
+      "checkedAt": "2027-01-01T05:52:04Z",
+      "main": "406525ab7b61938ecfb2d297bdbee8d74a5c32a3",
+      "mainAppCI": {
+        "run": 53096282439,
+        "status": "in_progress"
+      },
+      "regularPublication": {
+        "run": 53072758830,
+        "conclusion": "success",
+        "actualCommit": "7b0b7d50f40937c282b5d8571b584ba14a9ad245",
+        "searchDeltaRaw": 3,
+        "newCanonicalEligible": 1,
+        "aliasExisting": {
+          "lookupId": "lookup:roundlab:36",
+          "canonicalId": 59
+        },
+        "excludedAfterScopeFix": "lookup:drmelaxin:2685",
+        "photoDelta": 0,
+        "formulaDelta": 0,
+        "subsequentActualRunOf1455Observed": false
+      },
+      "scope": {
+        "pr": 1452,
+        "head": "199a8a84dda76405d74b3ed7c1b21dfd88fa63cd",
+        "mergeCommit": "406525ab7b61938ecfb2d297bdbee8d74a5c32a3",
+        "ci": [
+          53090255850,
+          53090255858,
+          53090255848,
+          53090255853
+        ],
+        "guard": {
+          "in_progress": [],
+          "queued": [],
+          "waiting": [],
+          "requested": [],
+          "pending": []
+        },
+        "savedIdResolvable": true,
+        "newSearchPhotoAndRecommendationExcluded": true
+      },
+      "priorSearch": {
+        "pr": 1451,
+        "mergeCommit": "b52ee76653a74f5d5bd7783d131dd5fb201db999",
+        "searchRegistered": 4
+      },
+      "watch": {
+        "run": 53092370580,
+        "artifact": 18382607684,
+        "auditArtifact": 18383690311,
+        "rows": 4394,
+        "coverage": 177,
+        "priorComparison": {
+          "new": 0,
+          "removed": 0,
+          "imageOnlyChanges": 41
+        }
+      },
+      "searchRegistration": {
+        "pr1456": {
+          "head": "9cc1ea69543322b4b53912befafe5543873157d2",
+          "ids": [
+            "listed:4eb34826d1396928dbc79907"
+          ],
+          "resolvedRetailConflict": true,
+          "localChecks": 6
+        },
+        "pr1457": {
+          "head": "ed22a4a0485d393761eb89e9cb7bae893b0709cd",
+          "ids": [
+            "listed:a5f32c6b4d14502fe3afa2dc",
+            "listed:e793f05f4c62476933f21d8c",
+            "listed:8cc4c7938d61b21d416e59b9",
+            "listed:e6841b1c0ca65e9e0f8ff017"
+          ],
+          "resolvedRetailConflict": true,
+          "localChecks": 9,
+          "newResearch": 1,
+          "photoIntake": "db9e191599f437fbabc8947104888d0cead5d66a",
+          "formulaIntake": "9ab5a7ac4ee852d25c14c19d2aae89ee580c6b2b"
+        },
+        "mergedPaulaCount": 0
+      },
+      "production": {
+        "alias": "dearsince.vercel.app",
+        "readyState": "READY",
+        "sha": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "deploymentId": "dpl_ou6GVsYYRMnniSHKMoQ6L2cZpaP1",
+        "lastRequestKst": "2027-01-01T03:43:17.946+09:00",
+        "requestsToday": 1,
+        "locallyCalculatedSearchCount": 9487,
+        "lastVerifiedProductionCount": 9482,
+        "requestedThisRun": false,
+        "newUiVerified": false,
+        "reason": "최신 main CI 진행 및 정기 슬롯 우선"
+      },
+      "qualification": {
+        "afterScopeMergeRun": 53096282381,
+        "success": true,
+        "basicHandoffArtifact": 18384306940,
+        "approvalWriteByBrand": false
+      },
+      "next": "최신 main 앱 CI 및 유효한 6시간 정기 게시/배포 기록을 확인. PR #1456 및 #1457 각각 최신 head 검증 및 저장 회귀, latest main retail 직렬 병합. 제품 786/1020 현행 국내 옵션 대조 이어감."
     }
   },
   "queueExclusions": {
@@ -119409,7 +119544,7 @@
       "observedAt": "2027-01-01T02:56:19Z",
       "status": "search_pr_pending_formula_review",
       "sourcePr": 1456,
-      "searchPrHead": "cdd145f54d93abcd73cd7405418242a54671c735",
+      "searchPrHead": "9cc1ea69543322b4b53912befafe5543873157d2",
       "formulaIntakeCommit": "31d645c7d09d41ffe0a10bfc44f749b3f491af7a",
       "photoHandoff": {
         "status": "reference_intake_persisted_pending_independent_review",
@@ -119430,7 +119565,7 @@
       "observedAt": "2027-01-01T03:42:15Z",
       "status": "search_pr_pending_formula_review",
       "sourcePr": 1457,
-      "searchPrHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+      "searchPrHead": "ed22a4a0485d393761eb89e9cb7bae893b0709cd",
       "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
       "photoHandoff": {
         "status": "reference_intake_persisted_pending_independent_review",
@@ -119451,7 +119586,7 @@
       "observedAt": "2027-01-01T03:42:15Z",
       "status": "search_pr_pending_formula_review",
       "sourcePr": 1457,
-      "searchPrHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+      "searchPrHead": "ed22a4a0485d393761eb89e9cb7bae893b0709cd",
       "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
       "photoHandoff": {
         "status": "reference_intake_persisted_pending_independent_review",
@@ -119472,7 +119607,7 @@
       "observedAt": "2027-01-01T03:42:15Z",
       "status": "search_pr_pending_formula_review",
       "sourcePr": 1457,
-      "searchPrHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+      "searchPrHead": "ed22a4a0485d393761eb89e9cb7bae893b0709cd",
       "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
       "photoHandoff": {
         "status": "reference_intake_persisted_pending_independent_review",
@@ -119480,6 +119615,32 @@
         "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
         "productId": "listed:8cc4c7938d61b21d416e59b9",
         "intakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884"
+      }
+    },
+    {
+      "id": "listed:e6841b1c0ca65e9e0f8ff017",
+      "name": "폴라초이스 클리니컬 1% 레티놀 트리트먼트",
+      "brand": "폴라초이스",
+      "brandAlias": "Paula's Choice",
+      "category": "serum",
+      "volume": "30ml",
+      "sourceProductId": "801-8010",
+      "listingUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/801-8010.html",
+      "listingOnly": true,
+      "formulaVerified": false,
+      "sourceUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/801-8010.html",
+      "observedAt": "2027-01-01T05:52:04Z",
+      "market": "KR",
+      "status": "search_pr_pending_formula_review",
+      "sourcePr": 1457,
+      "searchPrHead": "ed22a4a0485d393761eb89e9cb7bae893b0709cd",
+      "formulaIntakeCommit": "9ab5a7ac4ee852d25c14c19d2aae89ee580c6b2b",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "intakeCommit": "db9e191599f437fbabc8947104888d0cead5d66a",
+        "productId": "listed:e6841b1c0ca65e9e0f8ff017",
+        "sourceUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/801-8010.html",
+        "imageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dw36a2a936/images/2026_renewal_thumbs/8010.png?sw=1000&sh=1000&sm=fit"
       }
     }
   ],
