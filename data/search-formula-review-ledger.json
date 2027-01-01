@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:49:00Z",
+  "updatedAt": "2027-01-01T18:50:34Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -144454,6 +144454,173 @@
         "productionRequested": false
       },
       "next": "Check pending exact-head CI/latest main/5 publication states. Do not repeat the older input replay. Use the next successful collector artifact with #1474 to compare exact post-hold candidates and independently confirmed raw URLs/hashes. Nomadia needs a separate hash-preserving representation review. Keep all unresolved safety holds; actual combined staged regression and production observation remain incomplete."
+    },
+    "latestReplay20270102_0350": {
+      "checkedAt": "2027-01-01T18:50:34Z",
+      "main": "6aec6d04f7731007b7aa5f5d3cc1e155a9eecd2a",
+      "sourceRun": 53173441432,
+      "discoveryArtifact": 18415027447,
+      "formulaArtifact": 18416231407,
+      "pr1472": {
+        "previousHead": "0d42b4cc943ac7b475e4b2a6e590d47661b7a071",
+        "previousChecksPassed": 8,
+        "previousReadOnlyReplay": 53175025483,
+        "diagnosticArtifact": 18417472217,
+        "head": "f4129e40ab8d0a52ddb2658ffee743c2699c7980",
+        "ci": [
+          53182269275,
+          53182269305
+        ],
+        "dataBlobUnchanged": true
+      },
+      "pr1474": {
+        "badRuns": [
+          53176719668,
+          53176719647
+        ],
+        "cause": "Existing publisher integration used generic identity/formula HTML for an Ultra V now requiring actual split rows; update actual-layout integration for this exact SKU and six TIRTIR items, preserving rejection of generic HTML and approved rule checks.",
+        "head": "f17f87a3ed81e045279689815021a8fb8dc58b5a",
+        "localFocused": {
+          "passed": 36,
+          "failed": 0
+        },
+        "ci": [
+          53182370962,
+          53182370925
+        ]
+      },
+      "localCombined": {
+        "reportScope": "review only",
+        "before": 694,
+        "priorPR1472Replay": 639,
+        "rawRevalidated": 8,
+        "after": 647,
+        "held": 51,
+        "new": 4,
+        "changedPriorOutput": 0,
+        "archive": 268,
+        "archiveLoss": 0,
+        "react": {
+          "passed": 350,
+          "failed": 2,
+          "bail": true,
+          "suite": "src/utils/publishedRoutineFormula.test.js",
+          "failedIds": [
+            "listed:cc745f54161376ec7e4d8b8a",
+            "listed:55deeb13ce6014c6a5ad3443"
+          ]
+        },
+        "reviewed": [
+          {
+            "id": "listed:23950c7ee5affa8c72eb1875",
+            "name": "티르티르 비타 글루타치온 3X 크림",
+            "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/",
+            "formulaHash": "ac05dfe24acec78cfb1426ff49cee08a0e0f1636cccbe9608818b9cc6b7a604d",
+            "ingredientCount": 103,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "c2f432812231b716be81941cea2c2ce19532ad473648de8db66f79d63307f8d3",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z"
+          },
+          {
+            "id": "listed:302aedba03a115ed2b23d617",
+            "name": "티르티르 하이드로 부스트 엔자임 파우더 워시",
+            "url": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/",
+            "formulaHash": "923d8ee8d48ef3c60352a6a2132f4da1a5f73a3f0c2ba05aaed0c2373a754223",
+            "ingredientCount": 19,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "28d37528e99f396a0799c38cb5c201b155728f8776ba1f24a32a98da6beb2ce6",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z"
+          },
+          {
+            "id": "listed:87509a2bbe515c1afc5ec6f1",
+            "name": "티르티르 포렉셀 세범 컨트롤 머드 폼",
+            "url": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/",
+            "formulaHash": "eb240fb86d539656bb5d78a4daa3a2bab82153b024437f6eb08c3412e7a4e6fa",
+            "ingredientCount": 56,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "0116795e7fdb2e912b34d9389577d11533edfb76268b6b12acc4b45f66c543ea",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z"
+          },
+          {
+            "id": "listed:ad2c21b50aca72b095d2b402",
+            "name": "울트라브이 리뉴덤 플러스 50ml",
+            "url": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+            "formulaHash": "ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987",
+            "ingredientCount": 44,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "49f541756bcfc128148a5b36782752bec6cde40257b8e5803ee868fa5095a2d8",
+            "priorLatestHold": "2027-01-01T17:29:08.619Z"
+          },
+          {
+            "id": "listed:d21eb8d8b6b46cc9deaffa0c",
+            "name": "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml",
+            "url": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+            "formulaHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+            "ingredientCount": 38,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "dc853573df175f2161d7f0f7810b5619d5e1a93fd8928873c7031628524daa01",
+            "priorLatestHold": "2027-01-01T17:29:08.619Z"
+          },
+          {
+            "id": "listed:e972964b67202a31dd74ff30",
+            "name": "티르티르 밀크 크리미 폼 클렌저",
+            "url": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/",
+            "formulaHash": "bc225aad641d491123efcd03cd7d108c8cadc77a4a4b840edc9430afd4c7725f",
+            "ingredientCount": 47,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "68033ed6c43710ef14ea5476236333f5f82ffd689d762d789db0feff9770595c",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z"
+          },
+          {
+            "id": "listed:ed135ebf4001a0c2321dc758",
+            "name": "티르티르 비타 글루타치온 3X 토너",
+            "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/",
+            "formulaHash": "9a2d3a0a6d7e6a5a3789c0bf2737b4d08008cd2cd5b26dce6cdcf275e0cc68fc",
+            "ingredientCount": 91,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "85298cb982cdf335cd93f7da63f0caaf9a6bf57b22e623df1ab448591a690a78",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z"
+          },
+          {
+            "id": "listed:ef724275c097013ff9dd05af",
+            "name": "티르티르 비타 글루타치온 3X 오일 투 폼",
+            "url": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/",
+            "formulaHash": "cf6fd9bf0d8bed0919f1935a33e06370a4e4ea73a15c2afa292608ac1767a86c",
+            "ingredientCount": 51,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "0b57892a5eb4e98ce7f30ea61bb5a6c82abee5bd28b38ab307f7ab3d3e9eea5f",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z"
+          }
+        ]
+      },
+      "additionalSourceChecks": [
+        {
+          "id": "listed:cc745f54161376ec7e4d8b8a",
+          "checkedAt": "2027-01-01T18:44:08Z",
+          "count": 26,
+          "sha": "e0ee3be5d31a3628a6216a18d740ac2fb63de24d2edd55749a154903dd6107a5",
+          "source": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+          "retailCrosscheck": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000216254",
+          "note": "Domestic official single 200ml declaration and exact previous hash. Retail listing contains single and promotion options. Scope/formula lane owner to resolve exact offer binding."
+        },
+        {
+          "id": "listed:55deeb13ce6014c6a5ad3443",
+          "checkedAt": "2027-01-01T18:44:08Z",
+          "count": 53,
+          "sha": "ba9be1d73ce3ab4abc2233365ee1c1adf946e1c97941202c954ccadbe8ebbb32",
+          "source": "https://athebeauty.com/product/detail.html?product_no=51",
+          "crosscheck": "https://www.glowpick.com/products/155574",
+          "note": "HTTP 200 official canonical SKU 51, exact visible title, Korea, domestic responsible seller and 20ml statutory volume, ordered declaration equals saved hash. Generic field parser omits title and slash-delimited volume label. No active change."
+        }
+      ],
+      "zeroid325": {
+        "status": "already_active",
+        "size": "240ml",
+        "ingredientCount": 17
+      },
+      "fullStagedRegressionVerified": false,
+      "mainChanged": false,
+      "productionRequested": false
     }
   }
 }
