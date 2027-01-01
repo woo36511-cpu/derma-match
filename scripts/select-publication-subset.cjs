@@ -36,6 +36,11 @@ function selectSubset(available, io) {
       const ok = io.prepare(lane,variant);
       const paths = io.changed();
       check(paths, files[lane]);
+      // Preserve review-only evidence before any rollback, including failed preflight.
+      if (lane === 'formulas' && paths.length && io.diagnose) {
+        try { io.diagnose(ok); }
+        catch (error) { io.log('Formula diagnostic failed: '+error.message, true); }
+      }
       if (!ok) {
         warn(lane+' '+variant+' preparation or preflight failed');
         continue;
@@ -137,6 +142,11 @@ if (require.main===module) {
     read:path=>readFileSync(path,'utf8'),
     write:(path,data)=>writeFileSync(path,data),
     prepare,log,
+    diagnose:ok=>{
+      if (!process.env.DIAGNOSTIC_OUTPUT) return;
+      if (!run('node','scripts/catalog-publication-diagnostics.cjs',formulas,process.env.DIAGNOSTIC_OUTPUT,String(ok)))
+        throw new Error('review-only diagnostic was not written');
+    },
     validate:lanes=>{
       if (lanes.some(x=>x!=='photos') && !audit(lanes)) return false;
       if (lanes.length>1 && lanes.includes('photos') &&

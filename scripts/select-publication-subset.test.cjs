@@ -101,6 +101,17 @@ test('a late full-suite search failure still allows validated additions',()=>{
   assert.deepEqual(checks,['photos+search+formulas','photos+search+formulas']);
 });
 
+test('formula diagnostics capture failed staging before rollback without affecting isolation',()=>{
+  const {io,tree}=fixture();
+  const original=io.prepare;
+  io.prepare=(lane,variant)=>original(lane,variant) && lane!=='formulas';
+  const seen=[];
+  io.diagnose=ok=>{seen.push(ok); assert.deepEqual([...tree.keys()],files.formulas); throw Error('diagnostic unavailable');};
+  assert.equal(selectSubset(all,io),'photos+search');
+  assert.deepEqual(seen,[false]);
+  for(const p of files.formulas) assert.ok(!tree.has(p));
+});
+
 test('publication stops a rejected React candidate early but retains all gates for a passing candidate', () => {
   const { mkdtempSync, writeFileSync, chmodSync, readFileSync, rmSync } = require('node:fs');
   const { tmpdir } = require('node:os');
