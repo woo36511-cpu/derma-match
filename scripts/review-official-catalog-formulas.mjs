@@ -2,7 +2,7 @@ import bridge from "../src/utils/listedFormulaBridge.js";
 import { boundedInt, createCrawlGate, createCatalogCheckpoint } from "./catalog-resilience.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
-import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline } from "./formula-review-safety.mjs";
+import { declarationEvidence, formulaHash, safetyReason, exactSaved, retainHardHold, archivedBaseline, identityFieldDiagnostics, latestAttemptEvidence } from "./formula-review-safety.mjs";
 import { reviewedFormulaOptionEvidence } from "./reviewed-formula-option-evidence.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
@@ -360,10 +360,11 @@ export function retainUnresolvedHold(previous, result, identity, attemptedAt) {
       previous.name === identity.name && previous.volume === identity.volume &&
       previous.officialUrl === identity.officialUrl) {
     return { status: previous.status, failureReason: previous.failureReason ?? "legacy_unresolved",
+      identityDiagnostic: previous.identityDiagnostic,
       declarationState: previous.declarationState, observedIngredientHash: previous.observedIngredientHash, formulaChanged: previous.formulaChanged,
       retryAction: previous.retryAction ?? "inspect_official_label_or_authorized_source",
       lastAttemptStatus: result.status, lastAttemptFailureReason: result.failureReason ?? "source_request_failed",
-      lastAttemptAt: attemptedAt, unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt };
+      lastAttemptAt: attemptedAt, ...latestAttemptEvidence(result), unresolvedSince: previous.unresolvedSince ?? previous.attemptedAt };
   }
   return result;
 }
@@ -624,7 +625,8 @@ export function analyzeOfficialFormula(html, product) {
   const purito = puritoReviewedFields(html, product, standardFields);
   if (purito?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
   if (puritoReviewedProducts.has(product.id) && !purito?.fields)
-    return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields) };
+    return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields),
+      identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
   const toun28 = toun28ReviewedFields(html, product, standardFields);
   if (toun28?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
   const standardEvidence = declarationEvidence(purito?.fields ?? toun28?.fields ?? standardFields);
@@ -697,7 +699,8 @@ export function analyzeOfficialFormula(html, product) {
       observedIngredientHash: combinedEvidence.observedIngredientHash };
   }
   const formula = readOfficialFormula(html, product, identity, fields);
-  if (!formula) return { ...diagnoseFormulaFields(fields, product, identity), ...observed };
+  if (!formula) return { ...diagnoseFormulaFields(fields, product, identity), ...observed,
+    identityDiagnostic: identityFieldDiagnostics(fields, product, identity, normalizeOfficialOfferVolume) };
 
   const ingredientSignals = formula.ingredients.flatMap(ingredient => {
     const match = signals.find(([pattern]) => pattern.test(normalize(ingredient)));
