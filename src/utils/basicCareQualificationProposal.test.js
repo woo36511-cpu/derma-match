@@ -93,10 +93,11 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
    return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash;
   }
  });
- // Two exact domestic rechecks preserve the immutable authorized snapshot.
+ // Three exact domestic rechecks preserve the immutable authorized snapshot.
  // Verify the original fingerprint and date first; only the historical fixture
  // uses the approval-time checkedAt. Live proposals must carry the true new date.
  const recheckedDec21={
+  "listed:770acc5977d3969eab1f6e7c":{"checkedAt":"2026-12-14T11:48:00+09:00","recheckedAt":"2027-01-01T21:51:28Z","formulaHash":"a99093c1c2aa8f38a51e4f09db504d59ab6c5e63dc4b35892af7d6ea8764d0f5"},
   "listed:d21eb8d8b6b46cc9deaffa0c":{"checkedAt":"2026-12-17T09:49:00+09:00","recheckedAt":"2027-01-01T13:45:04Z","formulaHash":"c90edf91b6dcae7c89897a17078550d11e8c1e4d27a205f7f249d4990538b660"},
   "listed:ad2c21b50aca72b095d2b402":{"checkedAt":"2026-12-16T08:42:00Z","recheckedAt":"2027-01-01T14:55:41Z","formulaHash":"fa3b6d191ba5bfb58955e01c98d4726a2c01a472da555f77c5e3f56f2e5c9801"}
  };
