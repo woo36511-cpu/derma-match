@@ -13340,10 +13340,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "헤이미쉬 RX 아하 바하 필링 세럼",
       "volume": "35ml",
       "officialUrl": "https://eheimish.com/product/detail.html?product_no=44",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -13872,12 +13886,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-27T09:03:02.976Z",
       "name": "일리윤 울트라 리페어 로션",
       "volume": "350ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A1%9C%EC%85%98-350ml/167/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1
     },
     "lookup:illiyoon:168": {
@@ -16369,10 +16390,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "카이네 콤부 하이드레이팅 데일리 클렌져",
       "volume": "155g",
       "officialUrl": "https://kaine.co.kr/product/%EC%B9%B4%EC%9D%B4%EB%84%A4-%EC%BD%A4%EB%B6%80-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%81%B4%EB%A0%8C%EC%A0%B8/17/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -22495,10 +22530,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "미구하라 로즈 콜라겐 블루밍 미스트 세럼",
       "volume": "100ml",
       "officialUrl": "https://www.miguhara.com/product/%EB%A1%9C%EC%A6%88-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EB%B8%94%EB%A3%A8%EB%B0%8D-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EC%84%B8%EB%9F%BC-100ml/1067/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -24618,10 +24667,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "pH 밸런싱 리치 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "니들리 pH 밸런싱 리치 크림",
       "volume": "50ml",
       "officialUrl": "https://needly.co.kr/product/detail.html?product_no=139",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -25723,11 +25788,29 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "6447c908c25dc70f6220aad23d6f67ca6b55fb380eeaf7d93aacba99b435c91a",
-      "unresolvedSince": "2027-01-01T05:16:00.378Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "160ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "네오젠 히알글로우 로즈 에센스",
       "volume": "160ml",
       "officialUrl": "https://www.neogenlab.co.kr/product/%ED%9E%88%EC%95%8C%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%A1%9C%EC%A6%88-%EC%97%90%EC%84%BC%EC%8A%A4-160ml/26/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -26640,10 +26723,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "캄 앰플 세럼 25ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "나인위시스 캄 앰플 세럼",
       "volume": "25ml",
       "officialUrl": "https://www.9wishes.shop/product/%EC%BA%84-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC-25ml/105/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -32214,10 +32313,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "브라이트닝 잡티 세럼 30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "편강율 브라이트닝 잡티 세럼",
       "volume": "30ml",
       "officialUrl": "https://pyunkangyul.com/product/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%9E%A1%ED%8B%B0-%EC%84%B8%EB%9F%BC-30ml/482/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36269,10 +36384,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "60ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 민중기 EGF 리페어 크림",
       "volume": "60ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76980",
-      "attemptedAt": "2026-12-31T18:45:57.560Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -56330,10 +56461,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "큐어레스트 윤광미백 버블 에센스 토너 95ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "큐어레스트 윤광미백 버블 에센스 토너",
       "volume": "95ml",
       "officialUrl": "https://www.curest.co.kr/product/%ED%81%90%EC%96%B4%EB%A0%88%EC%8A%A4%ED%8A%B8-%EC%9C%A4%EA%B4%91%EB%AF%B8%EB%B0%B1-%EB%B2%84%EB%B8%94-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-95ml/76/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -113133,17 +113280,14 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76980",
       "lookup:sidmool:76988",
       "lookup:sidmool:77189",
       "lookup:sidmool:77190",
       "lookup:sidmool:77191",
       "lookup:jmsolution:2965",
       "lookup:jmsolution:3455",
-      "lookup:neogen:26",
       "lookup:neogen:262",
       "lookup:neogen:295",
-      "lookup:pyunkangyul:482",
       "lookup:pyunkangyul:483",
       "lookup:pyunkangyul:497",
       "lookup:pyunkangyul:498",
@@ -113160,7 +113304,6 @@
       "lookup:torriden:462",
       "lookup:torriden:463",
       "lookup:torriden:467",
-      "lookup:curest:76",
       "lookup:curest:86",
       "lookup:curest:87",
       "lookup:curest:89",
@@ -113169,7 +113312,6 @@
       "lookup:fraijour:40",
       "lookup:fraijour:42",
       "lookup:fraijour:43",
-      "lookup:heimish:44",
       "lookup:heimish:46",
       "lookup:heimish:47",
       "lookup:heimish:50",
@@ -113178,7 +113320,6 @@
       "lookup:heimish:72",
       "lookup:huxley:319",
       "lookup:huxley:337",
-      "lookup:illiyoon:167",
       "lookup:illiyoon:168",
       "lookup:illiyoon:169",
       "lookup:illiyoon:170",
@@ -113196,7 +113337,6 @@
       "lookup:isntree:582",
       "lookup:isntree:583",
       "lookup:jmsolution:1307",
-      "lookup:kaine:17",
       "lookup:kaine:18",
       "lookup:kaine:20",
       "lookup:kaine:21",
@@ -113211,7 +113351,6 @@
       "lookup:menokin:170",
       "lookup:menokin:174",
       "lookup:menokin:175",
-      "lookup:miguhara:1067",
       "lookup:miguhara:1122",
       "lookup:miguhara:1137",
       "lookup:miguhara:1147",
@@ -113223,7 +113362,6 @@
       "lookup:miguhara:313",
       "lookup:miguhara:314",
       "lookup:miguhara:319",
-      "lookup:needly:139",
       "lookup:needly:142",
       "lookup:needly:163",
       "lookup:needly:164",
@@ -113237,7 +113375,6 @@
       "lookup:needly:272",
       "lookup:neogen:319",
       "lookup:neogen:32",
-      "lookup:ninewishes:105",
       "lookup:ninewishes:110",
       "lookup:ninewishes:177",
       "lookup:ninewishes:192",
