@@ -406,6 +406,73 @@
         "https://github.com/woo36511-cpu/derma-match/blob/dearsince/evidence-product-media/data/catalog-evidence-handoff.json",
         "https://github.com/woo36511-cpu/derma-match/blob/89e22fe7bbeb40ebae9ee633afa8bdfebfeca4ea/data/catalog-evidence-handoff.json"
       ]
+    },
+    {
+      "candidateId": "isoi-pcalm-registered-brand-20270102",
+      "sourceKeys": [
+        "isoi:sitemap",
+        "pcalm:pharmacy",
+        "github:brand-watch:53173441432"
+      ],
+      "lookupId": null,
+      "status": "reviewing",
+      "checkedAt": "2027-01-01T18:51:46Z",
+      "reason": "ISOI category ct=118 public server HTML has no product listing. robots permits sitemap and excludes /api/. Sitemap has 245 distinct numeric product URLs, 3 exact official SKUs already present in main and 3 open #1475, leaving 239 URLs for scope and alias triage. This number includes sets, alternate offers and potentially out-of-scope items. P.CALM #1468 preserves all 5,050 prior rows and appends exact 1498/1501. P.CALM 1504 pending face scope because public related 1781 is for heel use. ISOI 6206 left pending only for existing 50ml offer alias identity. Official 3896 and 3309 overlap existing 75ml and 70ml marketplace search by exact size and product family, no additional search ID created.",
+      "nextAction": "Process #1468 first after latest CI and 5-state guard. Serially reconcile #1475 on the same index. Keep sitemap candidate URLs as review-only until individual public item titles, scope, and dedup match. Review 1323 (official 120ml, Glowpick 130ml historical) and 505 (50ml, Glowpick signals renewal) as next distinct candidate products. Do not use blocked catalog API. Verify production in the existing 6-hour deployment window.",
+      "evidenceUrls": [
+        "https://www.isoi.co.kr/robots.txt",
+        "https://www.isoi.co.kr/sitemap.xml",
+        "https://www.isoi.co.kr/product/goods_list?ct=118",
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=6206",
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=1323",
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=505",
+        "https://www.glowpick.com/products/15760/details",
+        "https://www.glowpick.com/products/155967/details",
+        "https://github.com/woo36511-cpu/derma-match/actions/runs/53173441432",
+        "https://github.com/woo36511-cpu/derma-match/actions/runs/53131834652",
+        "https://www.pcalm.co.kr/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EC%BA%84-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EB%A0%88%ED%8B%B0%EB%85%B8%EC%9D%B4%EB%93%9C-3000-%ED%8E%98%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC/1498/category/210/display/1/",
+        "https://m.pcalm.co.kr/product/detail.html?product_no=1501",
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=6592",
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=6731",
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=6732"
+      ],
+      "main": "6aec6d04f7731007b7aa5f5d3cc1e155a9eecd2a",
+      "search": {
+        "actualAdded": 0,
+        "pending": [
+          "listed:ac43649337ab789c0022e384",
+          "listed:77230f87b4c9fcca15bc0b66",
+          "listed:b9e5196368671cb7224620c1",
+          "listed:648dac299b46d4f7fad565b5",
+          "listed:d2428a59867caa9eb7570762"
+        ],
+        "pr1468": "667993e136353d88d7ca5bc6aaf7e9d845b58431",
+        "pr1475": "a1c1014cf1018a3f44c44bb460809fd785e21ca7"
+      },
+      "photoReferences": {
+        "handedOff": 5,
+        "commit": "c39b41199c4c727f78d790dfd30f395c158f9734"
+      },
+      "formulaHandoffs": {
+        "existing5Linked": 5,
+        "commit": "c827a748526b04bc4b88f5e5a25635d24ef02fa6"
+      },
+      "platformChecks": {
+        "oliveyoung": "ISOI 35ml promotion and existing 75ml/70ml product families; no independent new registration",
+        "hwahae": "ISOI 50ml 77134 identity reference; marketplace offer match unresolved",
+        "glowpick": "P.CALM pharmacy identity corroboration, ISOI 1323 size differs and 505 renewal noted; public reference only"
+      },
+      "production": {
+        "state": "READY",
+        "deployment": "dpl_9MGT59FM37azauFp3oQDhyDSzz9v",
+        "alias": "dearsince.vercel.app",
+        "sha": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+        "bundle": "main.5128bf34.js",
+        "latestRequest": "2027-01-01T23:41:45.361+09:00",
+        "nextEarliest": "2027-01-02T05:41:45.362+09:00",
+        "scheduledLastFailed": 53150386366,
+        "newProductionRequest": false
+      }
     }
   ]
 }
