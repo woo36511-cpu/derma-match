@@ -659,6 +659,132 @@ function reviewedDuplicateIdentityFields(product, fields, identity) {
   return reconciled;
 }
 
+
+// Six real Korean product pages put the statutory full list in a separate
+// ingredient accordion, outside the product information table. The exact
+// sales title, legal name, manufacturer, volume and canonical SKU must agree.
+const tirtirReviewedProducts = new Map([
+  ["listed:23950c7ee5affa8c72eb1875", {"sku": "2030", "name": "티르티르 비타 글루타치온 3X 크림", "sales": "비타 글루타치온 3X 크림", "volume": "50ml", "category": "moisturizer", "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/", "manufacturer": "(주)코스메카코리아"}],
+  ["listed:302aedba03a115ed2b23d617", {"sku": "1998", "name": "티르티르 하이드로 부스트 엔자임 파우더 워시", "sales": "하이드로 부스트 엔자임 파우더 워시", "volume": "75g", "category": "cleanser", "url": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/", "manufacturer": "한국콜마(주)"}],
+  ["listed:87509a2bbe515c1afc5ec6f1", {"sku": "2094", "name": "티르티르 포렉셀 세범 컨트롤 머드 폼", "sales": "포렉셀 세범 컨트롤 머드 폼", "volume": "150ml", "category": "cleanser", "url": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/", "manufacturer": "(주)나우코스"}],
+  ["listed:e972964b67202a31dd74ff30", {"sku": "1841", "name": "티르티르 밀크 크리미 폼 클렌저", "sales": "밀크 크리미 폼 클렌저", "volume": "90g", "category": "cleanser", "url": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/", "manufacturer": "한국콜마(주)"}],
+  ["listed:ed135ebf4001a0c2321dc758", {"sku": "2029", "name": "티르티르 비타 글루타치온 3X 토너", "sales": "비타 글루타치온 3X 토너", "volume": "150ml", "category": "toner", "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/", "manufacturer": "(주)코스메카코리아"}],
+  ["listed:ef724275c097013ff9dd05af", {"sku": "2032", "name": "티르티르 비타 글루타치온 3X 오일 투 폼", "sales": "비타 글루타치온 3X 클렌징 오일 투 폼", "volume": "190ml", "category": "cleanser", "url": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/", "manufacturer": "(주)에코먼트"}]
+]);
+
+function tirtirReviewedFields(html, product, standardFields) {
+  const rule = tirtirReviewedProducts.get(product.id);
+  if (!rule || product.brand !== "티르티르" || product.name !== rule.name ||
+      product.sourceProductId !== rule.sku || product.category !== rule.category ||
+      product.volume !== rule.volume || product.officialUrl !== rule.url) return null;
+  const exact = (key, value) => standardFields.get(key)?.size === 1 && standardFields.get(key).has(value);
+  if (!exact("상품명", rule.sales) || !exact("제품명", rule.name) ||
+      !exact("용량및중량", rule.volume) || !exact("제조국", "대한민국") ||
+      !exact("책임판매업자및제조자", "(주)티르티르 / " + rule.manufacturer)) return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(a => a.name === key)?.value;
+  const cls = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
+  const txt = node => [...descendants(node)].map(n => n.nodeName === "#text" ? n.value : n.nodeName === "br" ? " " : "")
+    .join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const normalizedUrl = new URL(rule.url);
+  const canonicals = nodes.filter(n => n.nodeName === "meta" && attr(n, "property") === "og:url");
+  const canonical = attr(canonicals[0] ?? {}, "content");
+  if (canonicals.length !== 1 || !URL.canParse(canonical)) return null;
+  const actualUrl = new URL(canonical);
+  if (actualUrl.origin !== "https://tirtir.co.kr" || actualUrl.username || actualUrl.password ||
+      actualUrl.search || actualUrl.hash ||
+      actualUrl.pathname !== normalizedUrl.pathname.replace(/category\/\d+\/display\/1\/$/u, "")) return null;
+  const panels = nodes.filter(n => attr(n, "id") === "info_accordion");
+  if (panels.length !== 1) return null;
+  const children = panels[0].childNodes?.filter(n => n.nodeName === "div") ?? [];
+  const headings = children.filter(n => cls(n, "accordion_title") &&
+    [...descendants(n)].some(c => cls(c, "accordion_title_text") && txt(c) === "전성분"));
+  if (headings.length > 1) return { conflict: true };
+  if (headings.length !== 1) return null;
+  const content = children[children.indexOf(headings[0]) + 1];
+  if (!content || !cls(content, "accordion_content")) return null;
+  const bodies = [...descendants(content)].filter(n => cls(n, "accordion_content_text"));
+  if (bodies.length !== 1 || [...descendants(bodies[0])].some(n =>
+      ["script", "style", "template", "noscript", "img", "iframe"].includes(n.nodeName))) return null;
+  const declaration = txt(bodies[0]);
+  const accordionEvidence = declarationEvidence(new Map([["전성분", new Set([declaration])]]));
+  if (accordionEvidence.declarationState !== "single") return null;
+  const standard = declarationEvidence(standardFields);
+  if (standard.declarationState !== "absent" &&
+      (standard.declarationState !== "single" || standard.observedIngredientHash !== accordionEvidence.observedIngredientHash))
+    return { conflict: true };
+  const nameLabel = /^(제품명|상품명)$/u;
+  const sizeLabel = /^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u;
+  const ingredientLabel = /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u;
+  for (const [key, vals] of standardFields) {
+    if (nameLabel.test(key) && [...vals].some(v => v !== rule.name && v !== rule.sales)) return null;
+    if (sizeLabel.test(key) && [...vals].some(v => normalizeOfficialOfferVolume(v) !== rule.volume)) return null;
+  }
+  const fields = new Map([...standardFields].filter(([key]) => !nameLabel.test(key) && !sizeLabel.test(key) && !ingredientLabel.test(key)));
+  fields.set("제품명", new Set([product.name]));
+  fields.set("용량", new Set([product.volume]));
+  fields.set("전성분", new Set([declaration]));
+  return { fields };
+}
+
+
+// Ultra V's exact 50 ml Korean disclosure has two adjacent continuation
+// rows in the same statutory table. The first row alone is not a formula.
+function ultraVRenewdermFields(html, product, standardFields) {
+  if (product.id !== "listed:ad2c21b50aca72b095d2b402" || product.brand !== "울트라브이" ||
+      product.name !== "울트라브이 리뉴덤 플러스 50ml" || product.category !== "moisturizer" ||
+      product.volume !== "50ml" || product.sourceProductId !== "1000000043" ||
+      product.officialUrl !== "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043") return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node,key) => node.attrs?.find(a=>a.name===key)?.value;
+  const cls = (node,name) => attr(node,"class")?.split(/\s+/u).includes(name);
+  const txt = node => [...descendants(node)].map(n=>n.nodeName==="#text"?n.value:n.nodeName==="br"?" ":"")
+    .join("").normalize("NFKC").replace(/\s+/gu," ").trim();
+  const canonicals=nodes.filter(n=>n.nodeName==="link"&&attr(n,"rel")==="canonical");
+  if (canonicals.length!==1 || attr(canonicals[0],"href")!=="https://uvdrk.co.kr/goods/goods_view.php?goodsNo=1000000043") return null;
+  const titles=nodes.filter(n=>n.nodeName==="h3"&&cls(n.parentNode,"item_detail_tit"));
+  if (titles.length!==1 || txt(titles[0])!=="리뉴덤 플러스 50ml") return null;
+  const tables=nodes.filter(n=>n.nodeName==="table"&&cls(n,"left_table_type"));
+  if (tables.length!==1) return null;
+  const rows=[...descendants(tables[0])].filter(n=>n.nodeName==="tr");
+  const cells=row=>row.childNodes?.filter(n=>["th","td"].includes(n.nodeName))??[];
+  const pairs=rows.flatMap(r=>{
+    const cs=cells(r);
+    return cs.length===4&&cs.every((n,i)=>n.nodeName===(i%2===0?"th":"td"))?
+      [[txt(cs[0]),txt(cs[1])],[txt(cs[2]),txt(cs[3])]]:[];
+  });
+  const exact=(key,value)=>pairs.filter(([k])=>k===key).length===1&&pairs.some(([k,v])=>k===key&&v===value);
+  if (!exact("용량 및 중량","50ml")||!exact("제조국","대한민국")||
+      !exact("제조업자 및 제조판매업자","제조업자:(주)뉴앤뉴 / 제조판매업자:(주)유브이디알케이")) return null;
+  const ingredientRows=rows.filter(r=>cells(r).some(c=>c.nodeName==="th"&&txt(c)==="전성분"));
+  if (ingredientRows.length>1) return { conflict:true };
+  if (ingredientRows.length!==1 || rows.indexOf(ingredientRows[0])!==rows.length-2 ||
+      rows.at(-1).parentNode!==ingredientRows[0].parentNode) return null;
+  const first=cells(ingredientRows[0]), second=cells(rows.at(-1));
+  if ([first,second].some(cs=>cs.length!==2||cs[0].nodeName!=="th"||
+      cs[1].nodeName!=="td"||attr(cs[1],"colspan")!=="3"||
+      [...descendants(cs[1])].some(n=>["script","style","template","noscript","img","iframe"].includes(n.nodeName)))||
+      txt(second[0])!=="") return null;
+  const firstPart=txt(first[1]), secondPart=txt(second[1]);
+  const firstEvidence=declarationEvidence(new Map([["전성분",new Set([firstPart])]]));
+  const standard=declarationEvidence(standardFields);
+  // The generic extractor must contain exactly the first label, not any additional declaration.
+  if(firstEvidence.declarationState!=="single"||standard.declarationState!=="single"||
+      firstEvidence.observedIngredientHash!==standard.observedIngredientHash) return { conflict:true };
+  const parts=s=>s.split(/(?:(?<!\d),|,(?!\d))(?![^()]*\))/u);
+  if(parts(firstPart).length!==29||parts(secondPart).length!==15) return null;
+  const full=firstPart+", "+secondPart;
+  if(declarationEvidence(new Map([["전성분",new Set([full])]])).declarationState!=="single") return null;
+  const nameLabel=/^(제품명|상품명)$/u, sizeLabel=/^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u;
+  for(const [key,vals] of standardFields){
+    if(nameLabel.test(key)&&[...vals].some(v=>v!==product.name&&v!=="리뉴덤 플러스 50ml"))return null;
+    if(sizeLabel.test(key)&&[...vals].some(v=>normalizeOfficialOfferVolume(v)!=="50ml"))return null;
+  }
+  const fields=new Map([...standardFields].filter(([key])=>!nameLabel.test(key)&&!sizeLabel.test(key)&&key!=="전성분"));
+  fields.set("제품명",new Set([product.name])); fields.set("용량",new Set([product.volume])); fields.set("전성분",new Set([full]));
+  return {fields};
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -676,10 +802,20 @@ export function analyzeOfficialFormula(html, product) {
       identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
   const toun28 = toun28ReviewedFields(html, product, standardFields);
   if (toun28?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
-  const standardEvidence = declarationEvidence(purito?.fields ?? toun28?.fields ?? standardFields);
+  const tirtir = tirtirReviewedFields(html, product, standardFields);
+  if (tirtir?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
+  if (tirtirReviewedProducts.has(product.id) && !tirtir?.fields && declarationEvidence(standardFields).declarationState !== "conflicting")
+    return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields),
+      identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
+  const ultraV = ultraVRenewdermFields(html, product, standardFields);
+  if (ultraV?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
+  if (product.id === "listed:ad2c21b50aca72b095d2b402" && !ultraV?.fields && declarationEvidence(standardFields).declarationState !== "conflicting")
+    return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields),
+      identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
+  const standardEvidence = declarationEvidence(purito?.fields ?? toun28?.fields ?? tirtir?.fields ?? ultraV?.fields ?? standardFields);
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
-  let fields = purito?.fields ?? toun28?.fields ?? standardFields;
+  let fields = purito?.fields ?? toun28?.fields ?? tirtir?.fields ?? ultraV?.fields ?? standardFields;
   fields = reviewedDuplicateIdentityFields(product, fields, identity);
   if (product.brand === "파파레서피") fields = papaRecipeReviewedFields(product, identity, fields);
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
