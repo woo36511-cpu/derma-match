@@ -595,3 +595,5 @@ test("does not restore the exact domestic Paula Skin Recovery 190ml conflict fro
     }
   } finally { await rm(dir, {recursive:true,force:true}); }
 });
+
+import "./legacy-direct-formula-publication.test.mjs";

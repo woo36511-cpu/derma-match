@@ -16,12 +16,13 @@ const archive = archivePath ? await read(archivePath).catch(error => {
   throw error;
 }) : null;
 if (archive && (archive.schemaVersion !== 1 || archive.purpose !== "review_only_not_recommendation" || !archive.products || Array.isArray(archive.products))) throw new Error("Unrecognized recheck archive");
-const [report, catalog, existing, base, retailerDisclosures] = await Promise.all([read(reportPath), read(catalogPath),
+const [report, catalog, existing, base, retailerDisclosures, legacyDirectDisclosures] = await Promise.all([read(reportPath), read(catalogPath),
   read(outputPath).catch(error => {
     if (error.code === "ENOENT") return {};
     throw error;
   }), read(new URL("../src/data/routineLookupProducts.json", import.meta.url)),
-  read(new URL("../data/reviewed-retailer-formula-disclosures.json", import.meta.url))]);
+  read(new URL("../data/reviewed-retailer-formula-disclosures.json", import.meta.url)),
+  read(new URL("../data/reviewed-legacy-direct-formula-disclosures.json", import.meta.url))]);
 if (report.scope !== "ingredient_signals_pending_product_fit_review") throw new Error("Unrecognized formula report");
 const excluded = new Set((catalog.discontinued ?? []).map(entry => entry.id));
 // The Korean 100 mL product page shows squalane on the bottle, but its ingredient table omits it.
@@ -75,16 +76,27 @@ function hasReviewedRetailerDisclosure(product, saved, review, lastHold) {
 // Only retain an active exact record, never extend its verification date or
 // restore from history; alternate evidence requires the existing reviewed map.
 function hasPreviouslyVerifiedDirectDisclosure(product, saved, review, lastHold) {
+  // Some older official publication records predate evidenceUrl. A separately
+  // reviewed exact historical publication fingerprint is required for those
+  // records; the current parser's lastFormulaHash alone is not proof.
+  const proof = legacyDirectDisclosures[product.id];
+  const legacyProof = saved.evidenceUrl === undefined && proof &&
+    /^[a-f0-9]{40}$/u.test(proof.historicalPublicationCommit) &&
+    proof.sourceUrl === product.officialUrl && proof.checkedAt === saved.checkedAt &&
+    proof.recordHash === createHash("sha256").update(JSON.stringify(saved)).digest("hex") &&
+    proof.formulaHash === formulaHash(saved.ingredients) &&
+    review.lastFormulaHash === proof.formulaHash;
   if (retailerDisclosures[product.id] ||
       !["identity_fields_missing_or_unparseable", "complete_ingredient_text_missing"].includes(review.failureReason) ||
       review.declarationState !== "absent" || review.formulaChanged !== false ||
       review.observedIngredientHash != null || review.hash != null || review.ingredients != null ||
       hardReasons.has(review.lastAttemptFailureReason) ||
-      saved.evidenceUrl !== product.officialUrl || saved.sourceUrl !== product.officialUrl ||
+      (saved.evidenceUrl !== product.officialUrl && !legacyProof) || saved.sourceUrl !== product.officialUrl ||
       typeof saved.hydrationSignal !== "boolean" ||
       saved.ingredients.length < 5 || saved.ingredients.length > 135 ||
       !saved.ingredients.every(i => typeof i === "string" && (i.length >= 2 || i === "금") && i.length < 100)) return false;
-  const source = URL.canParse(saved.evidenceUrl) ? new URL(saved.evidenceUrl) : null;
+  const evidenceUrl = legacyProof ? proof.sourceUrl : saved.evidenceUrl;
+  const source = URL.canParse(evidenceUrl) ? new URL(evidenceUrl) : null;
   if (!source || source.protocol !== "https:" || source.username || source.password || source.port || source.hash) return false;
   const checked = Date.parse(saved.checkedAt), attempted = Date.parse(review.attemptedAt);
   return Number.isFinite(checked) && Number.isFinite(attempted) &&
