@@ -19,7 +19,7 @@ jobs:
       - name: Check isolated publication decisions
         run: node --test scripts/select-publication*.test.cjs scripts/stage-search-additions.test.mjs
       - name: Check official and discovered product review inputs
-        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs scripts/catalog-resilience.test.mjs scripts/listedFormulaBridge.test.cjs
+        run: node --test scripts/build-catalog-review-queue.test.mjs scripts/build-catalog-recheck-queue.test.cjs scripts/catalog-resilience.test.mjs scripts/listedFormulaBridge.test.cjs scripts/catalog-publication-diagnostics.test.cjs
 
   react-regression:
     runs-on: ubuntu-latest
@@ -62,6 +62,8 @@ jobs:
           cache: npm
       - name: Install
         run: npm ci
+      - name: Verify installed CRA/Jest publication fail-fast flag
+        run: node scripts/check-publication-react-bail.cjs
       - name: Check listed formula review and publication
         run: node --test scripts/listedFormulaPipeline.test.mjs scripts/review-official-catalog-formulas.test.mjs scripts/publish-survey-formulas.test.mjs scripts/qualification/evaluate.test.mjs
       - name: Check database migration and account isolation

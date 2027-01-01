@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
-import { safetyReason } from "./formula-review-safety.mjs";
+import { safetyReason, formulaHash, retainHardHold, identityFieldDiagnostics, latestAttemptEvidence } from "./formula-review-safety.mjs";
 
 test("reads IOPE SKU 52 only for the matching official 150ml product and single declaration", () => {
   const product = {
@@ -707,4 +707,829 @@ test("Purito Korean 200ml statutory bullet/brand-label mapping retains exact pub
     const changed = analyzeOfficialFormula(html.replaceAll(c.formula, c.formula.replace("정제수", "향료")), p);
     assert.equal(safetyReason(changed, saved), "formula_hash_changed");
   }
+});
+
+test("Purito exact three reviewed Korean cleanser/cream IDs preserve hashes and reject conflicting identity or ingredients", () => {
+  const cases = [
+    {
+      "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+      "sku": "F746151191",
+      "name": "오트 인 젠틀 익스폴레이팅 페이스 클렌저",
+      "path": "/ko/product/오트-인-젠틀-익스폴레이팅-페이스-클렌저/",
+      "search": "",
+      "declaredVolume": "150 mL",
+      "manufacturer": "한국콜마(주)",
+      "category": "cleanser",
+      "volume": "150ml",
+      "listingUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F746151191",
+      "hash": "4bae1c416e8baf8666dee0982c6e3a598c6f89091f7e64c5d4608f6d48566e03",
+      "count": 50,
+      "formula": "글리세린, 소듐코코일이세티오네이트, 귀리씨수(92,000 ppm), 정제수, 스위트아몬드씨드케이크, 하이드록시프로필스타치포스페이트, 소듐메틸코코일타우레이트, 1,2-헥산다이올, 귀리커넬가루(21,000 ppm), 옥수수전분, 카올린, 소듐클로라이드, 부틸렌글라이콜, 헥토라이트, 에틸헥실글리세린, 변성알코올, 셀룰로오스, 소듐코코일글라이시네이트, 소듐라우로일글루타메이트, 해바라기씨오일, 옥수수배아오일, 카프릴릭/카프릭트라이글리세라이드, 글리세릴베헤네이트/에이코사디오에이트, 글리세릴스테아레이트, 글리세릴스테아레이트에스이, 폴리글리세릴-10베헤네이트/에이코사디오에이트, 황벽나무껍질추출물, 덱스트린, 카카오씨추출물, 귀리커넬추출물(22 ppm), 다이포타슘글리시리제이트, 스쿠알란, 판테놀, 소듐하이알루로네이트크로스폴리머, 소듐벤조에이트, 락토바실러스발효물, 포타슘솔베이트, 소듐파이테이트, 다이프로필렌글라이콜, 시트릭애씨드, 펜틸렌글라이콜, 쌀전분, 귀리펩타이드(0.1 ppm), 밀펩타이드(0.1 ppm), 콩폴리펩타이드(0.1 ppm), 트라이프로필렌글라이콜, 다이메틸아이소소바이드, 소듐디엔에이, 베타-글루칸, 펜타에리스리틸테트라-다이-t-부틸하이드록시하이드로신나메이트"
+    },
+    {
+      "id": "listed:2b62882fc63c04dbcc79bd05",
+      "sku": "5100002003611",
+      "name": "오트 인 카밍 젤 크림",
+      "path": "/ko/product/new-오트-인-카밍-젤-크림/",
+      "search": "",
+      "declaredVolume": "100 mL",
+      "manufacturer": "(주)엠엘에스",
+      "category": "moisturizer",
+      "volume": "100ml",
+      "listingUrl": "https://chicor.com/goods/5100002003611",
+      "hash": "050cbded62708c133342b1a836c39de74afa3ab7efb6c801d8fb85aab50ff4c5",
+      "count": 17,
+      "formula": "귀리씨수(77%), 부틸렌글라이콜, 글리세린, 2,3-부탄다이올, 1,2-헥산다이올, 정제수, 암모늄아크릴로일다이메틸타우레이트/브이피코폴리머, 스쿠알란, 하이드록시아세토페논, 카보머, 다이포타슘글리시리제이트, 판테놀, 트로메타민, 에틸헥실글리세린, 이눌린라우릴카바메이트, 소듐서팩틴, 베타-글루칸"
+    },
+    {
+      "id": "listed:c7fa8bd286012d5700efd9a4",
+      "sku": "5100002008717",
+      "name": "원더 릴리프 센텔라 크림 언센티드",
+      "path": "/ko/product/원더-릴리프-센텔라-크림-언센티드/",
+      "search": "?sort=centella-asiatica",
+      "declaredVolume": "50 mL / 15 mL",
+      "manufacturer": "옥시젠디벨롭먼트(주)",
+      "category": "moisturizer",
+      "volume": "50ml",
+      "listingUrl": "https://chicor.com/goods/5100002008717",
+      "hash": "9f97f0b51a5982c6dd08c507d9b633cd1c05d25d336095f01521d3cbb9db25d4",
+      "count": 38,
+      "formula": "정제수, 카프릴릭/카프릭트라이글리세라이드, 마카다미아씨오일, 스쿠알란, 부틸렌글라이콜, 세테아릴알코올, 글리세린, 병풀추출물(29,891 ppm), 나이아신아마이드, 1,2-헥산다이올, 포타슘세틸포스페이트, 세라마이드엔피, 마데카식애씨드, 아시아티코사이드, 아시아틱애씨드, 베헤닉애씨드, 베타인, 트로메타민, 시어버터, 하이드로제네이티드레시틴, 팔미틱애씨드, 스테아릭애씨드, 카프릴릴글라이콜, 칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물, 카보머, 잔탄검, 하이드록시에틸셀룰로오스, 쌀배아오일, 코코넛야자오일, 소듐카보머, 아데노신, 피토스핑고신, 미리스틱애씨드, 아라키딕애씨드, 흰목이버섯추출물, 들깨추출물, 소듐하이알루로네이트, 베타-글루칸"
+    }
+  ];
+  for (const c of cases) {
+    const p = { id: c.id, sourceProductId: c.sku, brand: "퓨리토 서울", brandAlias: "PURITO SEOUL",
+      name: `퓨리토 서울 ${c.name}`, category: c.category, volume: c.volume, sourceMarket: "KR",
+      listingUrl: c.listingUrl, officialUrl: "https://purito.com" + encodeURI(c.path) + c.search };
+    const row = (k, v) => `<tr><th>${k}</th><td>${v}</td></tr>`;
+    const declaration = row("화장품법에 따라 기재•표시하여야 하는 모든 성분", c.formula);
+    const html = `<h1>${c.name}</h1>
+      <ul><li class="product-single__extend-item--ingredient"><h3>Ingredients List</h3><p>${c.formula}</p></li></ul>
+      <table class="product-single__abstract-data">${row("제품명", `퓨리토 ${c.name}`)}
+      ${row("용량 및 중량", c.declaredVolume)}${row("제조국", "대한민국")}
+      ${row("화장품책임판매업자 및 화장품제조업자", `하이네이처(주) / ${c.manufacturer}`)}
+      ${declaration}</table>`;
+    const result = analyzeOfficialFormula(html, p);
+    assert.equal(result.status, "formula_analysis_ready_for_review");
+    assert.equal(result.ingredients.length, c.count);
+    assert.equal(result.hash, c.hash);
+    assert.equal(result.observedIngredientHash, c.hash);
+    for (const bad of [{ ...p, sourceProductId: "other" }, { ...p, volume: "15ml" },
+      { ...p, category: "toner" }, { ...p, listingUrl: "https://example.com/" },
+      { ...p, sourceMarket: "US" }, { ...p, officialUrl: p.officialUrl.replace("purito.com", "example.com") },
+      { ...p, id: "listed:unreviewed" }]) assert.equal(analyzeOfficialFormula(html, bad).ingredients, undefined);
+    for (const bad of [
+      html.replace("대한민국", "미국"), html.replace(c.declaredVolume, "15 mL"),
+      html.replace(c.manufacturer, "다른 제조사"), html.replace(declaration, ""),
+      html.replace(`<h1>${c.name}</h1>`, "<h1>다른 제품</h1>"),
+      html.replace(`퓨리토 ${c.name}`, "다른 제품"),
+    ]) assert.equal(analyzeOfficialFormula(bad, p).ingredients, undefined);
+    const altered = c.formula.replace("정제수", "향료");
+    assert.equal(analyzeOfficialFormula(html.replace(c.formula, altered), p).failureReason, "ingredient_declarations_conflicting");
+    assert.equal(analyzeOfficialFormula(html + "<table>" + row("전성분", altered) + "</table>", p).failureReason, "ingredient_declarations_conflicting");
+    assert.equal(safetyReason(analyzeOfficialFormula(html.replaceAll(c.formula, altered), p), { ingredients: result.ingredients }), "formula_hash_changed");
+  }
+});
+
+test("held formula records preserve latest independently verified candidate hash without clearing safety hold", () => {
+  const identity = { name: "테스트 크림", volume: "50ml", officialUrl: "https://example.com/50" };
+  const ingredients = ["정제수", "글리세린", "판테놀", "부틸렌글라이콜", "세라마이드엔피"];
+  const hash = formulaHash(ingredients);
+  const saved = { ingredients, checkedAt: "2026-12-01T00:00:00Z" };
+  const previous = { ...identity, status: "full_formula_or_identity_unconfirmed", failureReason: "identity_fields_mismatch", attemptedAt: "2026-12-02T00:00:00Z" };
+  const candidate = { status: "formula_analysis_ready_for_review", ingredients, hash, declarationState: "single", observedIngredientHash: hash };
+  const held = retainHardHold(previous, candidate, identity, "2026-12-03T00:00:00Z", saved);
+  assert.equal(held.failureReason, previous.failureReason);
+  assert.equal(held.ingredients, undefined);
+  assert.equal(held.hash, undefined);
+  assert.equal(held.lastAttemptEvidence.verifiedCandidateHash, hash);
+  assert.equal(held.lastAttemptEvidence.formulaChanged, false);
+  const unavailable = retainHardHold(held, {status:"official_source_unavailable"}, identity, "2026-12-04T00:00:00Z", saved);
+  assert.equal(unavailable.lastAttemptEvidence.verifiedCandidateHash, null);
+  assert.equal(unavailable.failureReason, previous.failureReason);
+});
+test("identity diagnostic distinguishes formatting duplicates and genuinely conflicting volume, without accepting either", () => {
+  const product = {name:"테스트 크림",volume:"50ml"};
+  const fields = new Map([["제품명",new Set(["테스트 크림","테스트크림"])],["용량",new Set(["50ml","100ml"])]]);
+  const diagnostic = identityFieldDiagnostics(fields,product,s=>s.replace(/\s+/gu,""),s=>s);
+  assert.equal(diagnostic.names.count,2);
+  assert.equal(diagnostic.names.allMatchExpected,true);
+  assert.equal(diagnostic.volumes.allMatchExpected,false);
+  assert.deepEqual(diagnostic.volumes.values,["50ml","100ml"]);
+});
+
+test("changed or conflicting declarations are never classified as verified review candidates", () => {
+  const ingredients = ["정제수", "글리세린", "판테놀", "부틸렌글라이콜", "세라마이드엔피"];
+  const hash = formulaHash(ingredients);
+  const candidate = { status: "formula_analysis_ready_for_review", ingredients, hash, declarationState:"single", observedIngredientHash:hash };
+  assert.equal(latestAttemptEvidence({...candidate,formulaChanged:true}).lastAttemptEvidence.verifiedCandidateHash,null);
+  assert.equal(latestAttemptEvidence({...candidate,observedIngredientHash:"different"}).lastAttemptEvidence.verifiedCandidateHash,null);
+  assert.equal(latestAttemptEvidence({...candidate,declarationState:"conflicting"}).lastAttemptEvidence.verifiedCandidateHash,null);
+});
+
+
+// Field-level regression based on observed identityDiagnostic and reviewed full
+// ordered declarations from real artifact 18407260409; not a raw HTML capture.
+test("exact COSNORI 518 and Theralogic 184 reconcile only observed duplicate identities", () => {
+  const cases = [
+  {
+    "product": {
+      "id": "listed:bd2ef031a94051945279f3db",
+      "name": "코스노리 피디알엔 리페어 에센셜 플루이드",
+      "brand": "코스노리",
+      "category": "moisturizer",
+      "sourceProductId": "518",
+      "volume": "120ml",
+      "officialUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518"
+    },
+    "salesName": "피디알엔 리페어 에센셜 플루이드",
+    "declaredSize": "120ml",
+    "ingredients": [
+      "정제수",
+      "글리세린",
+      "부틸렌글라이콜",
+      "메틸프로판다이올",
+      "나이아신아마이드",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "1,2-헥산다이올",
+      "폴리프로필실세스퀴옥세인",
+      "C14-22알코올",
+      "글리세릴스테아레이트",
+      "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+      "알지닌",
+      "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+      "알란토인",
+      "라우릴글루코사이드",
+      "폴리글리세릴-6라우레이트",
+      "C12-20알킬글루코사이드",
+      "에틸헥실글리세린",
+      "잔탄검",
+      "아데노신",
+      "미리스틸글루코사이드",
+      "다이소듐이디티에이",
+      "소듐디엔에이",
+      "동백나무꽃추출물",
+      "효모/쌀발효여과물",
+      "글리세릴아크릴레이트/아크릴릭애씨드코폴리머",
+      "피브이엠/엠에이코폴리머",
+      "센티드제라늄꽃오일",
+      "시트로넬올",
+      "제라니올",
+      "사이아노코발아민",
+      "흰목이버섯추출물",
+      "트라이펩타이드-1",
+      "팔미토일트라이펩타이드-1",
+      "노나펩타이드-1",
+      "헥사펩타이드-9",
+      "다이펩타이드-2",
+      "카퍼트라이펩타이드-1",
+      "아세틸테트라펩타이드-5",
+      "아세틸헥사펩타이드-8",
+      "팔미토일펜타펩타이드-4"
+    ]
+  },
+  {
+    "product": {
+      "id": "listed:f92be308990d0679829b53cb",
+      "name": "테라로직 히알시카 토탈 모이스처 10D 토너",
+      "brand": "테라로직",
+      "category": "toner",
+      "sourceProductId": "184",
+      "volume": "500ml",
+      "officialUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/"
+    },
+    "salesName": "히알시카 토탈 모이스처 10D 토너",
+    "declaredSize": "500ml (16.9 fl.oz.)",
+    "ingredients": [
+      "정제수",
+      "부틸렌글라이콜",
+      "글리세린",
+      "다이프로필렌글라이콜",
+      "1,2-헥산다이올",
+      "베타인",
+      "판테놀",
+      "하이드록시아세토페논",
+      "C12-14알케스-12",
+      "알란토인",
+      "자일리톨",
+      "트로메타민",
+      "소듐하이알루로네이트",
+      "시트릭애씨드",
+      "아데노신",
+      "다이소듐이디티에이",
+      "마데카소사이드",
+      "하이드록시프로필트라이모늄하이알루로네이트",
+      "마데카식애씨드",
+      "아시아티코사이드",
+      "아시아틱애씨드",
+      "소듐아세틸레이티드하이알루로네이트",
+      "하이드롤라이즈드하이알루로닉애씨드",
+      "에델바이스캘러스배양추출물",
+      "하이알루로닉애씨드(1.25 ppm)",
+      "소듐하이알루로네이트크로스폴리머",
+      "하이드롤라이즈드소듐하이알루로네이트",
+      "병풀추출물(0.4 ppm)",
+      "에틸헥실글리세린",
+      "포타슘하이알루로네이트",
+      "향료"
+    ]
+  }
+];
+  const row=(key,value)=>`<tr><th>${key}</th><td>${value}</td></tr>`;
+  for(const {product,salesName,declaredSize,ingredients} of cases){
+    const name=product.name, formula=ingredients.join(", ");
+    const html=`<table>${row("상품명",salesName)}${row("제품명",name)}${row("용량",declaredSize)}${row("전성분",formula)}</table>`;
+    const exact=analyzeOfficialFormula(html,product);
+    assert.equal(exact.status,"formula_analysis_ready_for_review");
+    assert.deepEqual(exact.ingredients,ingredients);
+    assert.equal(exact.hash,formulaHash(ingredients));
+    assert.equal(exact.observedIngredientHash,exact.hash);
+    for(const bad of [
+      {...product, id:"listed:other"},
+      {...product, sourceProductId:"999"},
+      {...product, officialUrl:"https://example.com/product/518"},
+      {...product, volume:"50ml"},
+      {...product, category:"serum"}
+    ]) assert.equal(analyzeOfficialFormula(html,bad).ingredients,undefined);
+    for(const altered of [
+      html.replace(salesName,"다른 세럼"),
+      html.replace(declaredSize,"50ml"),
+      html.replace(declaredSize,"500ml / 50ml"),
+      html.replace(declaredSize,"500g"),
+      html.replace(declaredSize,"500ml (1 fl.oz.)"),
+      html+ `<table>${row("용량","50ml")}</table>`,
+      html.replace(formula,"주요성분 정제수")
+    ]) assert.equal(analyzeOfficialFormula(altered,product).ingredients,undefined);
+    const conflicting=analyzeOfficialFormula(html+`<table>${row("전성분",formula.replace("정제수","스쿠알란"))}</table>`,product);
+    assert.equal(conflicting.failureReason,"ingredient_declarations_conflicting");
+    const changed=analyzeOfficialFormula(html.replace(formula,formula.replace("정제수","스쿠알란")),product);
+    assert.equal(safetyReason(changed,{ingredients}),"formula_hash_changed");
+    const saved={name,volume:product.volume,category:product.category,sourceUrl:product.officialUrl,checkedAt:"2027-01-01T11:54:53Z",ingredients};
+    const prior={status:"full_formula_or_identity_unconfirmed",failureReason:"identity_fields_conflicting",name,volume:product.volume,officialUrl:product.officialUrl,attemptedAt:"2027-01-01T14:29:39.691Z"};
+    const result=retainHardHold(prior,exact,{name,volume:product.volume,officialUrl:product.officialUrl},"2027-01-01T16:00:00Z",saved);
+    assert.equal(result.failureReason,"identity_fields_conflicting");
+    assert.equal(result.ingredients,undefined);
+    assert.equal(result.lastAttemptEvidence.verifiedCandidateHash,exact.hash);
+  }
+});
+
+
+// Field-level replay of the real 18414966945 report: exact UIQ SKU 834
+// legal name/sales title and volume, same complete ordered manufacturer label.
+// This is not a remote HTML capture, and must not resolve a historical hold.
+test("UIQ 834 reconciles only the observed dual-unit exact Korean 30ml identity", () => {
+  const product = {"id": "listed:d21eb8d8b6b46cc9deaffa0c", "name": "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml", "brand": "유이크", "category": "serum", "sourceProductId": "834", "volume": "30ml", "officialUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834"};
+  const ingredients = ["정제수", "글리세린", "세틸에틸헥사노에이트", "카프릴릭/카프릭트라이글리세라이드", "다이프로필렌글라이콜", "부틸렌글라이콜", "나이아신아마이드", "1,2-헥산다이올", "펜타에리스리틸테트라에틸헥사노에이트", "에틸헥실팔미테이트", "스핑고모나스발효추출물 (500ppm)", "우유엑소좀", "폴리글리세릴-3다이스테아레이트", "옥틸도데칸올", "다이아이소스테아릴말레이트", "C12-14알케스-12", "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머", "트로메타민", "에틸헥실글리세린", "글리세릴스테아레이트시트레이트", "글리세릴스테아레이트", "아데노신", "다이소듐이디티에이", "락토바실러스/레몬껍질발효추출물", "센티드제라늄추출물", "바닐라열매추출물", "커먼자스민꽃수", "살구추출물", "다마스크장미꽃수", "에스에이치-올리고펩타이드-1", "펜틸렌글라이콜", "잔탄검", "구아검", "프룩토올리고사카라이드", "파이틱애씨드", "바이오플라보노이드", "글라이코프로테인", "카퍼트라이펩타이드-1"];
+  const hash = "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795";
+  const formula = ingredients.join(", ");
+  const row = (key,value) => `<tr><th>${key}</th><td>${value}</td></tr>`;
+  const sales = "리쥬바이옴 이엑스 리프팅 앰플 30ml";
+  const legal = "유이크 리쥬바이옴 이엑스 리프팅 앰플";
+  const size = "30 mL / 1.01 fl.oz.";
+  const html = `<table>${row("상품명",legal)}${row("제품명",sales)}${row("용량 또는 중량",size)}${row("전성분",formula)}</table>`;
+  const exact = analyzeOfficialFormula(html,product);
+  assert.equal(formulaHash(ingredients),hash);
+  assert.deepEqual(exact.ingredients,ingredients);
+  assert.equal(exact.hash,hash);
+  for (const wrong of [
+    {...product,id:"listed:other"}, {...product,sourceProductId:"835"},
+    {...product,officialUrl:"https://theuiq.com/product/detail.html?product_no=835"},
+    {...product,volume:"50ml"}, {...product,name:"유이크 리쥬바이옴 이엑스 리프팅 앰플 50ml"},
+    {...product,category:"moisturizer"}
+  ]) assert.equal(analyzeOfficialFormula(html,wrong).ingredients,undefined);
+  for (const changed of [
+    html.replace(size,"30 mL / 2.01 fl.oz."),
+    html.replace(size,"30 mL / 10 mL"),
+    html.replace(sales,"리쥬바이옴 이엑스 크림 30ml"),
+    html + `<table>${row("용량","50ml")}</table>`,
+    html.replace(formula,"주요성분 정제수")
+  ]) assert.equal(analyzeOfficialFormula(changed,product).ingredients,undefined);
+  assert.equal(analyzeOfficialFormula(html + `<table>${row("전성분",formula.replace("정제수","스쿠알란"))}</table>`,product).failureReason,"ingredient_declarations_conflicting");
+  const changed = analyzeOfficialFormula(html.replace(formula,formula.replace("정제수","스쿠알란")),product);
+  assert.equal(safetyReason(changed,{ingredients}),"formula_hash_changed");
+  const saved={name:product.name,volume:product.volume,category:product.category,sourceUrl:product.officialUrl,checkedAt:"2027-01-01T13:45:04Z",ingredients};
+  const prior={status:"full_formula_or_identity_unconfirmed",failureReason:"identity_fields_conflicting",name:product.name,volume:product.volume,officialUrl:product.officialUrl,attemptedAt:"2027-01-01T17:29:08.619Z"};
+  const held=retainHardHold(prior,exact,{name:product.name,volume:product.volume,officialUrl:product.officialUrl},"2027-01-02T00:00:00Z",saved);
+  assert.equal(held.failureReason,"identity_fields_conflicting");
+  assert.equal(held.ingredients,undefined);
+  assert.equal(held.lastAttemptEvidence.verifiedCandidateHash,hash);
+});
+
+// Compact fixtures for six actual public Korean HTML ingredient accordions
+// retrieved 2027-01-01T17:48Z. Full ordered declarations match the saved
+// verified hashes exactly. No active or archived record is rewritten here.
+test("TIRTIR six exact SKUs parse complete separate ingredient accordions without clearing hard holds", () => {
+  const cases = [
+  {
+    "id": "listed:23950c7ee5affa8c72eb1875",
+    "sku": "2030",
+    "name": "티르티르 비타 글루타치온 3X 크림",
+    "sales": "비타 글루타치온 3X 크림",
+    "volume": "50ml",
+    "category": "moisturizer",
+    "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/",
+    "manufacturer": "(주)코스메카코리아",
+    "ingredients": [
+      "정제수",
+      "부틸렌글라이콜",
+      "글리세린",
+      "1,2-헥산다이올",
+      "나이아신아마이드",
+      "스쿠알란",
+      "비닐다이메티콘",
+      "세테아릴알코올",
+      "피토스테롤",
+      "다이메티콘",
+      "프로판다이올",
+      "아라키딜알코올",
+      "암모늄아크릴로일다이메틸타우레이트/베헤네스-25메타크라일레이트크로스폴리머",
+      "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+      "소듐아크릴레이트크로스폴리머-2",
+      "다이메티콘/비닐다이메티콘크로스폴리머",
+      "스테아릭애씨드",
+      "베헤닐알코올",
+      "세테아릴글루코사이드",
+      "아라키딜글루코사이드",
+      "하이드로제네이티드레시틴",
+      "향료",
+      "잔탄검",
+      "에틸헥실글리세린",
+      "아데노신",
+      "다이프로필렌글라이콜",
+      "세라마이드엔피",
+      "다이소듐이디티에이",
+      "하이드롤라이즈드치자추출물",
+      "하이드롤라이즈드맥아추출물",
+      "하이드롤라이즈드삼색제비꽃추출물",
+      "엑토인",
+      "락토바실러스발효용해물",
+      "콜라겐수",
+      "칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물",
+      "실리카",
+      "소듐하이알루로네이트",
+      "하이알루로닉애씨드",
+      "하이드롤라이즈드하이알루로닉애씨드",
+      "판테놀",
+      "폴리글리세릴-10라우레이트",
+      "포스파티딜콜린",
+      "아스코빅애씨드(13501ppb)",
+      "세틸에틸헥사노에이트",
+      "글루타티온(2000ppb)",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "3-O-에틸아스코빅애씨드",
+      "알부틴",
+      "아스코빌글루코사이드",
+      "비사보롤",
+      "소듐아스코빌포스페이트",
+      "에틸헥실팔미테이트",
+      "에틸헥실스테아레이트",
+      "하이드로제네이티드올리브오일불검화물",
+      "돌콩오일",
+      "돌콩스테롤",
+      "시어버터",
+      "헥실라우레이트",
+      "솔비탄올리베이트",
+      "해바라기씨오일",
+      "피리독신",
+      "레스베라트롤",
+      "티아민에이치씨엘",
+      "아보카도오일",
+      "하이드롤라이즈드콜라겐",
+      "폴리글리세릴-10다이아이소스테아레이트",
+      "토코페롤",
+      "하이드롤라이즈드소듐하이알루로네이트",
+      "하이드록시프로필트라이모늄하이알루로네이트",
+      "포타슘하이알루로네이트",
+      "소듐하이알루로네이트크로스폴리머",
+      "아세틸헥사펩타이드-8",
+      "알란토인",
+      "카퍼트라이펩타이드-1",
+      "다이펩타이드다이아미노부티로일벤질아마이드다이아세테이트",
+      "헥사펩타이드-9",
+      "메나다이온",
+      "노나펩타이드-1",
+      "팔미토일헥사펩타이드-12",
+      "팔미토일펜타펩타이드-4",
+      "팔미토일테트라펩타이드-7",
+      "팔미토일트라이펩타이드-1",
+      "팔미토일트라이펩타이드-5",
+      "펜타펩타이드-3",
+      "트라이펩타이드-1",
+      "아스코빌팔미테이트",
+      "하이드로제네이티드팜글리세라이즈시트레이트",
+      "펜틸렌글라이콜",
+      "베타-시토스테롤",
+      "바이오플라보노이드",
+      "바이오틴",
+      "카르니틴",
+      "폴릭애씨드",
+      "나이아신",
+      "리보플라빈",
+      "소듐레티노일하이알루로네이트",
+      "토코페릴아세테이트",
+      "징크하이드롤라이즈드하이알루로네이트",
+      "소듐아세틸레이티드하이알루로네이트",
+      "다이메틸실란올하이알루로네이트",
+      "소듐벤조에이트",
+      "아스코빌프로필하이알루로네이트",
+      "아스코빌프로필하이드롤라이즈드하이알루로네이트"
+    ],
+    "expectedHash": "ac05dfe24acec78cfb1426ff49cee08a0e0f1636cccbe9608818b9cc6b7a604d"
+  },
+  {
+    "id": "listed:302aedba03a115ed2b23d617",
+    "sku": "1998",
+    "name": "티르티르 하이드로 부스트 엔자임 파우더 워시",
+    "sales": "하이드로 부스트 엔자임 파우더 워시",
+    "volume": "75g",
+    "category": "cleanser",
+    "url": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/",
+    "manufacturer": "한국콜마(주)",
+    "ingredients": [
+      "옥수수전분",
+      "포타슘미리스테이트",
+      "소듐코코일글라이시네이트",
+      "쌀추출물",
+      "만니톨",
+      "파파인",
+      "알란토인",
+      "다이포타슘글리시리제이트",
+      "브로멜라인",
+      "글루코노락톤",
+      "녹두가루",
+      "정제수",
+      "락토바실러스발효용해물",
+      "락토코쿠스발효용해물",
+      "비피다발효여과물",
+      "비피다발효용해물",
+      "효모발효여과물",
+      "1,2-헥산다이올",
+      "프로테아제"
+    ],
+    "expectedHash": "923d8ee8d48ef3c60352a6a2132f4da1a5f73a3f0c2ba05aaed0c2373a754223"
+  },
+  {
+    "id": "listed:87509a2bbe515c1afc5ec6f1",
+    "sku": "2094",
+    "name": "티르티르 포렉셀 세범 컨트롤 머드 폼",
+    "sales": "포렉셀 세범 컨트롤 머드 폼",
+    "volume": "150ml",
+    "category": "cleanser",
+    "url": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/",
+    "manufacturer": "(주)나우코스",
+    "ingredients": [
+      "정제수",
+      "글리세린",
+      "팔미틱애씨드",
+      "스테아릭애씨드",
+      "카올린",
+      "라우릭애씨드",
+      "미리스틱애씨드",
+      "벤토나이트",
+      "소듐메틸코코일타우레이트",
+      "포타슘하이드록사이드",
+      "글리세릴스테아레이트",
+      "솔비탄올리베이트",
+      "하이드록시프로필스타치포스페이트",
+      "라우릴베타인",
+      "부틸렌글라이콜",
+      "다이프로필렌글라이콜",
+      "규조토",
+      "소듐클로라이드",
+      "하이드록시아세토페논",
+      "적색산화철",
+      "티타늄디옥사이드",
+      "카프릴릴글라이콜",
+      "황색산화철",
+      "헥토라이트",
+      "소듐파이테이트",
+      "니코틴아마이드아데닌다이뉴클레오타이드",
+      "니코틴아마이드모노뉴클레오타이드",
+      "마니쿠아강클레이",
+      "1,2-헥산다이올",
+      "흰버드나무껍질추출물",
+      "시트릭애씨드",
+      "히비스커스꽃추출물",
+      "가지열매추출물",
+      "말릭애씨드",
+      "타타릭애씨드",
+      "커먼자스민추출물",
+      "글라이콜릭애씨드",
+      "다이포타슘글리시리제이트",
+      "락틱애씨드",
+      "소듐하이알루로네이트",
+      "에틸헥실글리세린",
+      "베타-글루칸",
+      "레스베라트롤",
+      "모과추출물",
+      "포타슘하이알루로네이트",
+      "석류추출물",
+      "하이드록시프로필트라이모늄하이알루로네이트",
+      "하이드롤라이즈드소듐하이알루로네이트",
+      "하이드롤라이즈드하이알루로닉애씨드",
+      "산수유열매추출물",
+      "하이알루로닉애씨드",
+      "사과추출물",
+      "매실추출물",
+      "펜틸렌글라이콜",
+      "소듐하이알루로네이트크로스폴리머",
+      "소듐아세틸레이티드하이알루로네이트"
+    ],
+    "expectedHash": "eb240fb86d539656bb5d78a4daa3a2bab82153b024437f6eb08c3412e7a4e6fa"
+  },
+  {
+    "id": "listed:e972964b67202a31dd74ff30",
+    "sku": "1841",
+    "name": "티르티르 밀크 크리미 폼 클렌저",
+    "sales": "밀크 크리미 폼 클렌저",
+    "volume": "90g",
+    "category": "cleanser",
+    "url": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/",
+    "manufacturer": "한국콜마(주)",
+    "ingredients": [
+      "글리세린",
+      "정제수",
+      "셀룰로오스",
+      "소듐코코일글라이시네이트",
+      "소듐라우로일글루타메이트",
+      "카올린",
+      "다이소듐코코암포다이아세테이트",
+      "1,2-헥산다이올",
+      "실리카",
+      "라우릴베타인",
+      "소듐클로라이드",
+      "코코-글루코사이드",
+      "폴리쿼터늄-22",
+      "소듐메틸코코일타우레이트",
+      "향료",
+      "에틸헥실글리세린",
+      "하이드록시아세토페논",
+      "소듐라우릴글라이콜카복실레이트",
+      "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+      "시트릭애씨드",
+      "폴리글리세린-3",
+      "부틸렌글라이콜",
+      "황련뿌리추출물",
+      "맥아추출물",
+      "피피지-10솔비톨",
+      "헥실렌글라이콜",
+      "베타-글루칸",
+      "락토바실러스/우유발효여과물(10.001ppm)",
+      "베타인",
+      "우유단백질추출물(0.1ppm)",
+      "캐모마일꽃추출물",
+      "버지니아풍년화추출물",
+      "락토바실러스발효물",
+      "락틱애씨드",
+      "숯가루",
+      "카보머",
+      "하이드록시프로필스타치포스페이트",
+      "사라수씨버터",
+      "쿠푸아수씨버터",
+      "야자씨버터",
+      "바실러스발효물",
+      "쌀추출물",
+      "귀리가루추출물",
+      "콩추출물",
+      "마이크로코쿠스용해물",
+      "토코페롤",
+      "락토바이오닉애씨드"
+    ],
+    "expectedHash": "bc225aad641d491123efcd03cd7d108c8cadc77a4a4b840edc9430afd4c7725f"
+  },
+  {
+    "id": "listed:ed135ebf4001a0c2321dc758",
+    "sku": "2029",
+    "name": "티르티르 비타 글루타치온 3X 토너",
+    "sales": "비타 글루타치온 3X 토너",
+    "volume": "150ml",
+    "category": "toner",
+    "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/",
+    "manufacturer": "(주)코스메카코리아",
+    "ingredients": [
+      "정제수",
+      "부틸렌글라이콜",
+      "프로판다이올",
+      "나이아신아마이드",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "1,2-헥산다이올",
+      "글리세린",
+      "하이드록시아세토페논",
+      "알지닌",
+      "카보머",
+      "글리세레스-25피씨에이아이소스테아레이트",
+      "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+      "다이에톡시에틸석시네이트",
+      "에틸헥실글리세린",
+      "아데노신",
+      "다이소듐이디티에이",
+      "향료",
+      "하이드롤라이즈드치자추출물",
+      "하이드롤라이즈드맥아추출물",
+      "하이드롤라이즈드삼색제비꽃추출물",
+      "유비퀴논",
+      "소듐하이알루로네이트",
+      "하이알루로닉애씨드",
+      "하이드롤라이즈드하이알루로닉애씨드",
+      "락토바실러스발효용해물",
+      "판테놀",
+      "다이프로필렌글라이콜",
+      "하이드로제네이티드레시틴",
+      "폴리글리세릴-10올리에이트",
+      "아시아티코사이드",
+      "마데카식애씨드",
+      "아스코빅애씨드(196ppb)",
+      "3-O-에틸아스코빅애씨드",
+      "알부틴",
+      "아스코빌글루코사이드",
+      "아시아틱애씨드",
+      "비사보롤",
+      "피리독신",
+      "소듐아스코빌포스페이트",
+      "티아민에이치씨엘",
+      "세틸에틸헥사노에이트",
+      "돌콩오일",
+      "돌콩스테롤",
+      "글루타티온(30ppb)",
+      "하이드롤라이즈드소듐하이알루로네이트",
+      "하이드록시프로필트라이모늄하이알루로네이트",
+      "포타슘하이알루로네이트",
+      "소듐하이알루로네이트크로스폴리머",
+      "헥실라우레이트",
+      "아보카도오일",
+      "에틸헥실팔미테이트",
+      "에틸헥실스테아레이트",
+      "하이드로제네이티드올리브오일불검화물",
+      "폴리글리세릴-10다이아이소스테아레이트",
+      "시어버터",
+      "세테아릴알코올",
+      "솔비탄올리베이트",
+      "펜틸렌글라이콜",
+      "아세틸헥사펩타이드-8",
+      "바이오플라보노이드",
+      "바이오틴",
+      "카르니틴",
+      "병풀추출물",
+      "카퍼트라이펩타이드-1",
+      "다이펩타이드다이아미노부티로일벤질아마이드다이아세테이트",
+      "폴릭애씨드",
+      "헥사펩타이드-9",
+      "메나다이온",
+      "나이아신",
+      "노나펩타이드-1",
+      "팔미토일헥사펩타이드-12",
+      "팔미토일펜타펩타이드-4",
+      "팔미토일테트라펩타이드-7",
+      "팔미토일트라이펩타이드-1",
+      "팔미토일트라이펩타이드-5",
+      "펜타펩타이드-3",
+      "리보플라빈",
+      "소듐레티노일하이알루로네이트",
+      "토코페릴아세테이트",
+      "트라이펩타이드-1",
+      "징크하이드롤라이즈드하이알루로네이트",
+      "토코페롤",
+      "소듐아세틸레이티드하이알루로네이트",
+      "아스코빌팔미테이트",
+      "하이드로제네이티드팜글리세라이즈시트레이트",
+      "다이메틸실란올하이알루로네이트",
+      "소듐벤조에이트",
+      "아스코빌프로필하이알루로네이트",
+      "아스코빌프로필하이드롤라이즈드하이알루로네이트",
+      "리날룰",
+      "리모넨"
+    ],
+    "expectedHash": "9a2d3a0a6d7e6a5a3789c0bf2737b4d08008cd2cd5b26dce6cdcf275e0cc68fc"
+  },
+  {
+    "id": "listed:ef724275c097013ff9dd05af",
+    "sku": "2032",
+    "name": "티르티르 비타 글루타치온 3X 오일 투 폼",
+    "sales": "비타 글루타치온 3X 클렌징 오일 투 폼",
+    "volume": "190ml",
+    "category": "cleanser",
+    "url": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/",
+    "manufacturer": "(주)에코먼트",
+    "ingredients": [
+      "정제수",
+      "코코-베타인",
+      "데실글루코사이드",
+      "글리세린",
+      "올리브오일",
+      "1,2-헥산다이올",
+      "폴리글리세릴-4카프레이트",
+      "소듐클로라이드",
+      "소듐하이드록사이드",
+      "시트릭애씨드",
+      "향료",
+      "부틸렌글라이콜",
+      "인도멀구슬나무잎추출물",
+      "인도멀구슬나무꽃추출물",
+      "울금뿌리추출물",
+      "소듐파이테이트",
+      "홀리바질잎추출물",
+      "호호바씨오일",
+      "해바라기씨오일",
+      "포도씨오일",
+      "토마토씨오일",
+      "코코넛야자오일",
+      "잉카피넛씨오일",
+      "유자껍질오일",
+      "아스코빅애씨드",
+      "아보카도오일",
+      "아르간커넬오일",
+      "호동씨오일",
+      "스쿠알란",
+      "삼씨오일",
+      "비타민나무열매오일",
+      "브로콜리씨오일",
+      "보검선인장씨오일",
+      "로즈힙열매오일",
+      "동백나무씨오일",
+      "달맞이꽃오일",
+      "녹차씨오일",
+      "글루코노락톤",
+      "3-O-에틸아스코빅애씨드",
+      "비타민나무열매추출물",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "참산호말추출물",
+      "매듭풀추출물",
+      "레드신코나나무껍질추출물",
+      "병풀추출물",
+      "글루타티온",
+      "마누카잎추출물",
+      "하이드로제네이티드레시틴",
+      "폴리글리세릴-10스테아레이트",
+      "로즈마리잎추출물",
+      "리날룰"
+    ],
+    "expectedHash": "cf6fd9bf0d8bed0919f1935a33e06370a4e4ea73a15c2afa292608ac1767a86c"
+  }
+];
+  const row=(key,value)=>`<tr><th>${key}</th><td>${value}</td></tr>`;
+  const accordion=(full)=>`<div class="accordion_title"><p class="accordion_title_text"><strong>전성분</strong></p><p class="accordion_indicator">+</p></div><div class="accordion_content"><div class="accordion_content_placeholder"></div><div class="accordion_content_text"><br>${full}<br></div></div>`;
+  for (const r of cases) {
+    const product={id:r.id,name:r.name,brand:"티르티르",sourceProductId:r.sku,category:r.category,volume:r.volume,officialUrl:r.url};
+    const full=r.ingredients.join(", ");
+    const canonical="https://tirtir.co.kr"+new URL(r.url).pathname.replace(/category\/\d+\/display\/1\/$/u,"");
+    const html=`<meta property="og:url" content="${canonical}"><table>${row("상품명",r.sales)}${row("제품명",r.name)}${row("용량 및 중량",r.volume)}${row("제조국","대한민국")}${row("책임판매업자 및 제조자","(주)티르티르 / "+r.manufacturer)}</table><div id="info_accordion">${accordion(full)}<div class="accordion_title"><p class="accordion_title_text">사용할 때 주의사항</p></div><div class="accordion_content"><div class="accordion_content_text">주의사항</div></div></div>`;
+    const exact=analyzeOfficialFormula(html,product);
+    assert.equal(exact.status,"formula_analysis_ready_for_review");
+    assert.deepEqual(exact.ingredients,r.ingredients);
+    assert.equal(exact.hash,r.expectedHash);
+    assert.equal(exact.observedIngredientHash,r.expectedHash);
+    for(const bad of [
+      {...product,id:"listed:unrelated"}, {...product,sourceProductId:"999"}, {...product,officialUrl:"https://example.com/"},
+      {...product,category:"serum"}, {...product,volume:"5ml"}, {...product,name:"다른 제품"}
+    ]) assert.equal(analyzeOfficialFormula(html,bad).ingredients,undefined);
+    for(const bad of [
+      html.replace(canonical,canonical.replace("/"+r.sku+"/","/999/")),
+      html.replace(row("제품명",r.name),row("제품명","다른 제품")),
+      html.replace(row("용량 및 중량",r.volume),row("용량 및 중량","5ml")),
+      html.replace("대한민국","해외"),html.replace(r.manufacturer,"다른 제조사"),
+      html.replace(full,"주요성분 정제수"),html.replace(full,full+"<img src='missing.jpg'>"),
+      html.replace("id=\"info_accordion\"","id=\"different\"")
+    ]) assert.equal(analyzeOfficialFormula(bad,product).ingredients,undefined);
+    const different=["다른성분",...r.ingredients.slice(1)].join(", ");
+    assert.equal(analyzeOfficialFormula(html+`<table>${row("전성분",different)}</table>`,product).failureReason,"ingredient_declarations_conflicting");
+    assert.equal(analyzeOfficialFormula(html.replace(accordion(full),accordion(full)+accordion(different)),product).failureReason,"ingredient_declarations_conflicting");
+    assert.equal(safetyReason(analyzeOfficialFormula(html.replace(full,different),product),{ingredients:r.ingredients}),"formula_hash_changed");
+    const prior={status:"full_formula_or_identity_unconfirmed",failureReason:"identity_fields_conflicting",
+      name:r.name,volume:r.volume,officialUrl:r.url,attemptedAt:"2027-01-01T17:39:17.772Z"};
+    const saved={name:r.name,volume:r.volume,category:r.category,sourceUrl:r.url,checkedAt:"2026-12-22T02:54:15Z",ingredients:r.ingredients};
+    const held=retainHardHold(prior,exact,{name:r.name,volume:r.volume,officialUrl:r.url},"2027-01-01T17:48:00Z",saved);
+    assert.equal(held.failureReason,"identity_fields_conflicting");
+    assert.equal(held.ingredients,undefined);
+    assert.equal(held.lastAttemptEvidence.verifiedCandidateHash,r.expectedHash);
+  }
+});
+
+// Actual Korean 50ml source layout (2027-01-01T17:48Z): 29+15 rows,
+// not the first row alone. Preserve the reviewed 44-ingredient exact hash.
+test("Ultra V exact 1000000043 reads both adjacent statutory rows and keeps changes held", () => {
+  const ingredients = ["정제수", "글리세린", "사이클로펜타실록세인", "부틸렌글라이콜", "다이메티콘", "알부틴", "사이클로헥사실록세인", "에탄올", "피이지/피피지-19/19다이메티콘", "다이메티콘/비닐다이메티콘크로스폴리머", "페녹시에탄올", "다이포타슘글리시리제이트", "메틸파라벤", "베타인", "병풀추출물", "소듐메타바이설파이트", "글리세릴아크릴레이트/아크릴릭애씨드코폴리머", "향료", "다이소듐이디티에이", "프로필렌글라이콜", "부테스-3", "바이오사카라이드검-1", "1,2-헥산다이올", "카바카바잎/뿌리/줄기추출물", "베타-글루칸", "소듐벤조트라이아졸릴부틸페놀설포네이트", "소듐하이알루로네이트", "카프릴릴글라이콜", "트리스(테트라메틸하이드록시피페리딘올)시트레이트", "진흙버섯추출물", "감초뿌리추출물", "토코페롤", "트라이부틸시트레이트", "프로필파라벤", "카퍼트라이펩타이드-1", "피이지-40하이드로제네이티드캐스터오일", "피피지-26-부테스-26", "에틸헥실글리세린", "하이드로제네이티드레시틴", "소듐포스페이트", "팔미토일테트라펩타이드-7", "아세틸헥사펩타이드-8", "팔미토일트라이펩타이드-1", "에스에이치-올리고펩타이드-1(0.01ppm)"];
+  const product={id:"listed:ad2c21b50aca72b095d2b402",brand:"울트라브이",name:"울트라브이 리뉴덤 플러스 50ml",category:"moisturizer",volume:"50ml",sourceProductId:"1000000043",officialUrl:"https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043"};
+  const first=ingredients.slice(0,29).join(", "),second=ingredients.slice(29).join(", ");
+  const row=(label,value)=>`<th>${label}</th><td>${value}</td>`;
+  const fullRow=(label,value)=>`<tr><th>${label}</th><td colspan="3">${value}</td></tr>`;
+  const html=`<link rel="canonical" href="https://uvdrk.co.kr/goods/goods_view.php?goodsNo=1000000043"><div class="item_detail_tit"><h3>리뉴덤 플러스 50ml</h3></div><table class="left_table_type"><tr>${row("용량 및 중량","50ml")}${row("제품 주요 사양","모든 피부타입")}</tr><tr>${row("제조업자 및 제조판매업자","제조업자:(주)뉴앤뉴 / 제조판매업자:(주)유브이디알케이")}${row("제조국","대한민국")}</tr>${fullRow("전성분",first)}${fullRow("",second)}</table>`;
+  const exact=analyzeOfficialFormula(html,product);
+  assert.equal(exact.status,"formula_analysis_ready_for_review");
+  assert.deepEqual(exact.ingredients,ingredients);
+  assert.equal(exact.hash,"ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987");
+  for(const bad of [html.replace(fullRow("",second),""),html.replace(second,second.split(", ").slice(1).join(", ")),
+    html.replace("goodsNo=1000000043","goodsNo=1000000044"),html.replace("리뉴덤 플러스 50ml</h3>","리뉴덤 플러스 30ml</h3>"),
+    html.replace(row("용량 및 중량","50ml"),row("용량 및 중량","30ml")),html.replace(second,second+"<img src='formula.jpg'>"),
+    html.replace(fullRow("",second),fullRow("공개 주요 성분",second))
+  ]) assert.equal(analyzeOfficialFormula(bad,product).ingredients,undefined);
+  for(const wrong of [{...product,id:"listed:other"},{...product,sourceProductId:"1000000044"},{...product,officialUrl:"https://example.com"},{...product,volume:"30ml"},{...product,category:"serum"}])
+    assert.equal(analyzeOfficialFormula(html,wrong).ingredients,undefined);
+  const changed=analyzeOfficialFormula(html.replace(second,second.replace(ingredients[29],"다른성분")),product);
+  assert.equal(safetyReason(changed,{ingredients}),"formula_hash_changed");
+  assert.equal(analyzeOfficialFormula(html+`<table>${fullRow("전성분",ingredients.join(", "))}</table>`,product).failureReason,"ingredient_declarations_conflicting");
+  const saved={name:product.name,volume:product.volume,category:product.category,sourceUrl:product.officialUrl,checkedAt:"2026-12-16T08:42:00Z",ingredients};
+  const prior={status:"full_formula_or_identity_unconfirmed",failureReason:"formula_hash_changed",name:product.name,volume:product.volume,officialUrl:product.officialUrl,attemptedAt:"2027-01-01T17:39:17.772Z"};
+  const held=retainHardHold(prior,exact,{name:product.name,volume:product.volume,officialUrl:product.officialUrl},"2027-01-01T17:48:00Z",saved);
+  assert.equal(held.failureReason,"formula_hash_changed");assert.equal(held.ingredients,undefined);
+  assert.equal(held.lastAttemptEvidence.verifiedCandidateHash,exact.hash);
 });

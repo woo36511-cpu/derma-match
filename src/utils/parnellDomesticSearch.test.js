@@ -1,3 +1,4 @@
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { createHash } from "crypto";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
@@ -193,7 +194,9 @@ test.each(listings)("exact domestic Parnell search-only identity: $sourceProduct
   expect(product.id).toBe("listed:" + createHash("sha256").update(listing.listingUrl).digest("hex").slice(0, 24));
   expect(searchRoutineProducts(listing.name, 30, false, [listing.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  const reviewedAt = ({"listed:2df4966a3984a2a4b556b794": "2027-01-01T00:48:02Z", "listed:60d4d58633fd1b1dd2a6131e": "2027-01-01T00:48:02Z", "listed:7b046cc3c37aa490872b5e64": "2027-01-01T00:48:02Z", "listed:0e2cde01c00204d38ae37632": "2027-01-01T00:48:02Z", "listed:e73b9f51c2fae95ff1a23cd5": "2027-01-01T01:50:42Z", "listed:f2357f1a0abeac4c75d211c2": "2027-01-01T01:50:42Z", "listed:5834d0b2306b99040ddb3e83": "2027-01-01T01:50:42Z", "listed:246760a97ab37487667bd360": "2027-01-01T01:50:42Z"})[listing.id];
+  const actualFormula = reviewedAt ? readOfficialFormula(null, product, Date.parse(reviewedAt)) : readOfficialFormula(null, product);
+  expect(actualFormula).toEqual(reviewedAt ? publishedFormulas[listing.id] : null);
   expect(getRankedProductCandidates(listing.category, 100).some(x => x.id === listing.id)).toBe(false);
 });
 
