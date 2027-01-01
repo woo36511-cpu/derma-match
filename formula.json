@@ -15265,10 +15265,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "리바이탈라이징 페이셜 클렌징 폼 150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "클라뷰 리바이탈라이징 페이셜 클렌징 폼",
       "volume": "150ml",
       "officialUrl": "https://www.klavuu.com/product/%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/706/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -88341,7 +88357,7 @@
       "name": "셀인샷 보툴샷700",
       "volume": "30ml",
       "officialUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7700/23/category/24/display/1/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "91507e8dfe51ced115aebee75df94a7682f5281f2af649402d3adc7d3f594e7c",
       "formulaChanged": false
@@ -92636,12 +92652,26 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "c77047a4a38c202ff054dcc288824a43b297d327471172609abb98a3d39dd64a",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "formulaChanged": true,
-      "unresolvedSince": "2027-01-01T08:15:45.215Z",
+      "unresolvedSince": "2027-01-01T11:29:17.017Z",
       "name": "울트라브이 리뉴덤 플러스 50ml",
       "volume": "50ml",
       "officialUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987"
     },
@@ -93255,19 +93285,29 @@
     "listed:96a74609f927382bc12610fc": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:15:45.215Z",
-      "unresolvedSince": "2026-12-31T23:31:06.741Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "닥터 이아소 더마 액션 폼 클렌저 130ml",
       "volume": "130ml",
       "officialUrl": "https://www.iaso.co.kr/shop/shopdetail.html?GfDT=aWt3Ul0%3D&branduid=2558230&current_category=005&mcode=001&scode=&search=&sort=manual&type=Y&xcode=005",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "d787687ae98e53cccf49b548a7db73b12c714f1151a5ea98be08344dc006612b"
+      "lastFormulaHash": "d787687ae98e53cccf49b548a7db73b12c714f1151a5ea98be08344dc006612b",
+      "formulaChanged": false
     },
     "listed:53ee1b28a1d0d8c0d9adc864": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -93964,10 +94004,28 @@
       "failureReason": "complete_ingredient_text_missing",
       "retryAction": "inspect_official_label_or_authorized_source",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "CNP 딥 클렌징 퍼펙타 150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "150 ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "차앤박 딥 클렌징 퍼펙타",
       "volume": "150ml",
       "officialUrl": "https://www.cnpmall.com/product/cnp-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8D%BC%ED%8E%99%ED%83%80-150ml/917/category/60/display/1/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "998f14aff264b108db100446217efe4f26b56e72db28b5618f94db1f34282b29",
       "formulaChanged": false
@@ -95030,7 +95088,7 @@
       "name": "토니모리 그린티 수분 크림",
       "volume": "60ml",
       "officialUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "d3a0419f4fc079793a1054fdbf70fefb42bf053bfb9ae3ec6d4a2207b8a84e24",
       "formulaChanged": false
@@ -95191,12 +95249,19 @@
       "name": "톤28 시카 PDRN 미셀라 클렌징 워터",
       "volume": "300ml",
       "officialUrl": "https://www.toun28.com/renew/product/1499",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "b00fe765eb469096a31fb1d3087e39e0853e3c0db86816dd19f1070c0e0f20ad",
       "lastAttemptStatus": "formula_analysis_ready_for_review",
       "lastAttemptFailureReason": null,
-      "lastAttemptAt": "2027-01-01T08:15:45.215Z"
+      "lastAttemptAt": "2027-01-01T11:29:17.017Z",
+      "lastAttemptEvidence": {
+        "declarationState": "single",
+        "observedIngredientHash": "b00fe765eb469096a31fb1d3087e39e0853e3c0db86816dd19f1070c0e0f20ad",
+        "verifiedCandidateHash": "b00fe765eb469096a31fb1d3087e39e0853e3c0db86816dd19f1070c0e0f20ad",
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      }
     },
     "listed:f468f4efc2fa24627c330286": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -95499,10 +95564,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "23838968064263753777803867d428bbbe8e1f833754b8518ffb7520cb506406",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "콤부차 하이드로 글로우 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "티엘스 콤부차 하이드로 글로우 크림",
       "volume": "50ml",
       "officialUrl": "https://telse.co.kr/product/%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EA%B8%80%EB%A1%9C%EC%9A%B0-%ED%81%AC%EB%A6%BC-50ml/114/category/24/display/1/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "23838968064263753777803867d428bbbe8e1f833754b8518ffb7520cb506406",
       "formulaChanged": false
@@ -96555,10 +96636,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "멜리시카 트러블 컨트롤 토너 150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "프란츠 멜리시카 트러블 컨트롤 토너",
       "volume": "150ml",
       "officialUrl": "https://www.franzskincare.com/product/%EB%A9%9C%EB%A6%AC%EC%8B%9C%EC%B9%B4-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%ED%86%A0%EB%84%88-150ml/919/category/365/display/1/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "a9e3223ba850c41924c0a2c9cdeda53fab25027a2e28fd371bc70ccd8bae4ab9",
       "formulaChanged": false
@@ -99513,10 +99610,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "폴라초이스 프로콜라겐 펩타이드 수분 플럼핑 크림",
       "volume": "50ml",
       "officialUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/1510-1510.html",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "7d57140ffa37262389f9c2a94736e891b05983698203ac0f777ee6c4a5c8c390",
       "formulaChanged": false
@@ -99861,7 +99972,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:klavuu:706",
       "lookup:klavuu:707",
       "lookup:klavuu:784",
       "lookup:klavuu:785",
@@ -99882,30 +99992,21 @@
       "lookup:carenology:457",
       "lookup:carenology:470",
       "lookup:aprilskin:1531",
-      "lookup:cellinshot:23",
       "lookup:cellinshot:266",
-      "listed:04e414bd4bd8cd3eb1e85eb2",
       "listed:4b7ca304747c3c17d2b95a9f",
       "listed:c6a1ebe0d2d371d742e35bed",
       "listed:8cf76bf9dc99c1bb74ebeef9",
       "listed:ec9bd1abb64129783da015cc",
       "listed:ad6a9dc97bb5f6f6a1364c94",
       "listed:7dc0cac04711c06231fd0f74",
-      "listed:1a9fb476853f6f9991255a05",
-      "listed:3191805423f4918f76813c1b",
       "listed:1c018ea0abcc29a014de0233",
       "listed:df805afc6b4097e389cdd187",
-      "listed:7f40f00a8658146cec90831a",
       "listed:adc0319db96345978d96be8b",
       "listed:6f2763773eb3d933255ed3d0",
       "listed:d1dd1f9dc0b488f1c4eaca61",
       "listed:12597ebfb39bbde23df2ac81",
-      "listed:ad2c21b50aca72b095d2b402",
-      "listed:96a74609f927382bc12610fc",
       "listed:53ee1b28a1d0d8c0d9adc864",
-      "listed:c961cc1dbbecdf627795aeef",
       "listed:d5f4582fb7a454fd9419efb3",
-      "listed:d535a0e52a853fdd4622c8fe",
       "listed:f468f4efc2fa24627c330286",
       "listed:036844a126de0025d97b2625",
       "listed:2b2df789210f0bd5c2bc3c6c",
