@@ -412,13 +412,14 @@
       "sourceKeys": [
         "isoi:sitemap",
         "pcalm:pharmacy",
-        "github:brand-watch:53173441432"
+        "github:brand-watch:53173441432",
+        "github:brand-watch:53183524152"
       ],
       "lookupId": null,
       "status": "reviewing",
-      "checkedAt": "2027-01-01T18:51:46Z",
-      "reason": "ISOI category ct=118 public server HTML has no product listing. robots permits sitemap and excludes /api/. Sitemap has 245 distinct numeric product URLs, 3 exact official SKUs already present in main and 3 open #1475, leaving 239 URLs for scope and alias triage. This number includes sets, alternate offers and potentially out-of-scope items. P.CALM #1468 preserves all 5,050 prior rows and appends exact 1498/1501. P.CALM 1504 pending face scope because public related 1781 is for heel use. ISOI 6206 left pending only for existing 50ml offer alias identity. Official 3896 and 3309 overlap existing 75ml and 70ml marketplace search by exact size and product family, no additional search ID created.",
-      "nextAction": "Process #1468 first after latest CI and 5-state guard. Serially reconcile #1475 on the same index. Keep sitemap candidate URLs as review-only until individual public item titles, scope, and dedup match. Review 1323 (official 120ml, Glowpick 130ml historical) and 505 (50ml, Glowpick signals renewal) as next distinct candidate products. Do not use blocked catalog API. Verify production in the existing 6-hour deployment window.",
+      "checkedAt": "2027-01-01T19:47:25Z",
+      "reason": "P.CALM #1468 latest four CI successful, five publication states empty, merged exact head. 5,050 existing retail rows preserved plus two. ISOI #1475 reconciled serially and extended with two separately confirmed exact SKUs (1323/505) to five. The latest successful discovery artifact still shows ISOI 0 / P.CALM 21 and 4393 total unchanged. No scope assumptions for remaining sitemap URLs, 6206 unresolved marketplace aliases, 3896/3309 duplicates, P.CALM 1504 scope held.",
+      "nextAction": "Check existing #1475 latest four CI and guard; do not repeat CI. Continue official ISOI sitemap scope/alias queue (237 not yet registered/PR, including exclusions/duplicates). Existing publication recovery after 04:45 KST; no extra deploy before 05:41:45.362 KST and recheck history.",
       "evidenceUrls": [
         "https://www.isoi.co.kr/robots.txt",
         "https://www.isoi.co.kr/sitemap.xml",
@@ -434,39 +435,51 @@
         "https://m.pcalm.co.kr/product/detail.html?product_no=1501",
         "https://www.isoi.co.kr/product/goods_detail?goods_no=6592",
         "https://www.isoi.co.kr/product/goods_detail?goods_no=6731",
-        "https://www.isoi.co.kr/product/goods_detail?goods_no=6732"
+        "https://www.isoi.co.kr/product/goods_detail?goods_no=6732",
+        "https://github.com/woo36511-cpu/derma-match/actions/runs/53183524152"
       ],
-      "main": "6aec6d04f7731007b7aa5f5d3cc1e155a9eecd2a",
+      "main": "d29d2fefcd394996306d822952b23e2753c51867",
       "search": {
-        "actualAdded": 0,
+        "actualAdded": 2,
+        "mergedCommit": "d29d2fefcd394996306d822952b23e2753c51867",
         "pending": [
-          "listed:ac43649337ab789c0022e384",
-          "listed:77230f87b4c9fcca15bc0b66",
           "listed:b9e5196368671cb7224620c1",
           "listed:648dac299b46d4f7fad565b5",
-          "listed:d2428a59867caa9eb7570762"
+          "listed:d2428a59867caa9eb7570762",
+          "listed:7dad7b796897939810c53b02",
+          "listed:ddd1917b01490bf8cdd98229"
         ],
         "pr1468": "667993e136353d88d7ca5bc6aaf7e9d845b58431",
-        "pr1475": "a1c1014cf1018a3f44c44bb460809fd785e21ca7",
+        "pr1475": "ec98cb2d12b824140b1f409b889e38535f7499ec",
         "latest1468CI": {
           "passed": [
             53182804138,
             53182804250,
-            53182804127
-          ],
-          "pending": [
+            53182804127,
             53182804114
           ],
-          "head": "667993e136353d88d7ca5bc6aaf7e9d845b58431"
-        }
+          "pending": []
+        },
+        "latest1475CI": {
+          "passed": [
+            53189931636,
+            53189931688
+          ],
+          "pending": [
+            53189931782,
+            53189931639
+          ]
+        },
+        "localExactSearchPreservation": "7/7; 5052 prior rows + 5 ISOI only"
       },
       "photoReferences": {
-        "handedOff": 5,
-        "commit": "c39b41199c4c727f78d790dfd30f395c158f9734"
+        "handedOff": 7,
+        "previousCommit": "c39b41199c4c727f78d790dfd30f395c158f9734",
+        "commit": "b73658592f34308d2a73d6559d053928e0f74f91"
       },
       "formulaHandoffs": {
-        "existing5Linked": 5,
-        "commit": "c827a748526b04bc4b88f5e5a25635d24ef02fa6"
+        "linked": 7,
+        "commit": "fd2c5ee60683ef90efe0cddf62312b0da4a80bea"
       },
       "platformChecks": {
         "oliveyoung": "ISOI 35ml promotion and existing 75ml/70ml product families; no independent new registration",
@@ -531,7 +544,7 @@
           "formulaIdentityCaveat": "Glowpick product 155967 notes renewal; verify current official label and generation separately."
         }
       ],
-      "notes": "The two further exact records are prepared and tested locally for the existing serial ISOI work. They have no PR, intake, main registration or production status yet. Source references on the earlier five have been stored for the responsible reviewers."
+      "notes": "Both extra ISOI products are now PR #1475 and source intake only; no formula review/photo approval. Production alias unchanged and no deployment requested."
     }
   ]
 }
