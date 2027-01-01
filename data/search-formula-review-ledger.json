@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:06:50Z",
+  "updatedAt": "2027-01-01T07:26:48Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -119077,7 +119077,11 @@
         "pendingPublication": true
       },
       "candidateFormulaHash": "bba90d3814d9eb69b52c6a4e28e89ee438cdd1451b09e11c92015ee09498ecea",
-      "candidateIngredientHash": "cbf415e9a34427faf829052f7a5993d6e8660ca3effe279402cb5f717476d405"
+      "candidateIngredientHash": "cbf415e9a34427faf829052f7a5993d6e8660ca3effe279402cb5f717476d405",
+      "stagedFormulaBranch": "formula/phytomer-four-followup-20270101",
+      "stagedFormulaHead": "9e360168c399180336b9e0b2d55cff1aac61b39f",
+      "formulaStagePredecessor": 1459,
+      "formulaStageObservedAt": "2027-01-01T07:26:48Z"
     },
     "listed:c97cb3a6b6e72f9761e10a64": {
       "id": "listed:c97cb3a6b6e72f9761e10a64",
@@ -119133,7 +119137,11 @@
         "pendingPublication": true
       },
       "candidateFormulaHash": "23a144d8539bcf5b7088fb61a1744ad1f051d796079a367fa0f3df913b380a50",
-      "candidateIngredientHash": "b8605bad09fd9b018c7973334f9fa8673d9890417947044b278dd230380ea56f"
+      "candidateIngredientHash": "b8605bad09fd9b018c7973334f9fa8673d9890417947044b278dd230380ea56f",
+      "stagedFormulaBranch": "formula/phytomer-four-followup-20270101",
+      "stagedFormulaHead": "9e360168c399180336b9e0b2d55cff1aac61b39f",
+      "formulaStagePredecessor": 1459,
+      "formulaStageObservedAt": "2027-01-01T07:26:48Z"
     },
     "listed:158b7dca28624aae42f760e2": {
       "id": "listed:158b7dca28624aae42f760e2",
@@ -119198,7 +119206,11 @@
         "pendingPublication": true
       },
       "candidateFormulaHash": "e80bba423daec476dcbe12867ca0c428693ce30d6aab1403e78fbf5149def700",
-      "candidateIngredientHash": "1547c757975941fc63c404cf924f2d143b123b3bc01963a8744e19db13ce6130"
+      "candidateIngredientHash": "1547c757975941fc63c404cf924f2d143b123b3bc01963a8744e19db13ce6130",
+      "stagedFormulaBranch": "formula/phytomer-four-followup-20270101",
+      "stagedFormulaHead": "9e360168c399180336b9e0b2d55cff1aac61b39f",
+      "formulaStagePredecessor": 1459,
+      "formulaStageObservedAt": "2027-01-01T07:26:48Z"
     },
     "listed:06923a37be6e7b8985413728": {
       "id": "listed:06923a37be6e7b8985413728",
@@ -119268,7 +119280,11 @@
         "pendingPublication": true
       },
       "candidateFormulaHash": "ed49ee5555a6bdd56f1f1400025894deb0195f8fb86b81f4e01e13a8bf336f44",
-      "candidateIngredientHash": "0f72ccb3b7bc561516b763e3b7fff74ed4b7689cff3b0b17203c3d79b55272f3"
+      "candidateIngredientHash": "0f72ccb3b7bc561516b763e3b7fff74ed4b7689cff3b0b17203c3d79b55272f3",
+      "stagedFormulaBranch": "formula/phytomer-four-followup-20270101",
+      "stagedFormulaHead": "9e360168c399180336b9e0b2d55cff1aac61b39f",
+      "formulaStagePredecessor": 1459,
+      "formulaStageObservedAt": "2027-01-01T07:26:48Z"
     },
     "lookup:roundlab:36": {
       "id": "lookup:roundlab:36",
@@ -136748,6 +136764,95 @@
         },
         "nextAction": "Serially append exact four records after #1459 safety correction reaches main and no other source/identity overlap. No duplicate PR for same IDs, no qualification or production success asserted."
       }
+    },
+    "latestReplay20270101_1627": {
+      "checkedAt": "2027-01-01T07:26:48Z",
+      "main": "2708a06a045cc520b3ac1828aeec3c2db11926a9",
+      "quarantine": {
+        "pr": 1459,
+        "head": "6a2e4ce14f25bb207e0768a58876ecdf1a3f7d7f",
+        "completedSuccess": 6,
+        "remaining": [
+          53103310321,
+          53103310369
+        ],
+        "actualReplayCoreStepSuccess": true,
+        "allFivePublicationStatusesClear": true,
+        "mergePerformed": false,
+        "approvalAllowed": false,
+        "liveProductionChange": false
+      },
+      "phytomerStaged": {
+        "branch": "formula/phytomer-four-followup-20270101",
+        "head": "9e360168c399180336b9e0b2d55cff1aac61b39f",
+        "parent": "6a2e4ce14f25bb207e0768a58876ecdf1a3f7d7f",
+        "ids": [
+          "listed:afd041766cf533131b5897f7",
+          "listed:c97cb3a6b6e72f9761e10a64",
+          "listed:158b7dca28624aae42f760e2",
+          "listed:06923a37be6e7b8985413728"
+        ],
+        "files": [
+          "src/data/verifiedRoutineFormulas.json",
+          "src/data/listedFormulaSources.json",
+          "data/reviewed-retailer-formula-disclosures.json",
+          "src/utils/phytomerDomesticFourFollowup20270101.test.js"
+        ],
+        "priorActiveUnchanged": 694,
+        "newReviewed": 4,
+        "newExistingBridge": 4,
+        "sourceMapBefore": 375,
+        "sourceMapAfter": 379,
+        "proofBefore": 239,
+        "proofAfter": 243,
+        "archiveUnchanged": 220,
+        "localRuntimeAssertions": 100,
+        "localBridgePublisherTests": 42,
+        "localBridgeRecheck": 30,
+        "actualSnapshotReplay": {
+          "run": 53101594822,
+          "formulaArtifact": 18386557766,
+          "discoveryArtifact": 18387116773,
+          "before": 698,
+          "after": 609,
+          "allNewRetained": 4,
+          "existingChanged": 0,
+          "missing": 93,
+          "archived": 93,
+          "disputedNotActive": true,
+          "disputedArchiveUnchanged": true,
+          "production": false
+        },
+        "noOpenDuplicatePR": true,
+        "qualificationHandoffPending": true,
+        "next": "After quarantine merge and latest main reconciliation, open one exact four-record PR; don't approve or deploy on this stage."
+      },
+      "existingCellinshotReuse": {
+        "pr": 1330,
+        "head": "e005995a96db2078e18a33e84e611693a5278f10",
+        "ids": [
+          "lookup:cellinshot:266",
+          "lookup:cellinshot:21",
+          "lookup:cellinshot:23",
+          "lookup:cellinshot:111"
+        ],
+        "actualArtifact": 18386557766,
+        "noNewScraping": true,
+        "priorReviewPreserved": true,
+        "next": "Use existing PR/official publication; no duplicate registration or review."
+      },
+      "priorPriority": {
+        "zeroid325": "verified and production display already recorded, no recollection",
+        "anua117and377": "same existing unresolved terms reconfirmed earlier today; no correction or repeat search without new domestic label",
+        "anua295": "verified, no recollection",
+        "pr846and676": "merged"
+      },
+      "productionDeploymentRequested": false,
+      "newProductionFormulaCount": 0,
+      "userRecordsModified": false,
+      "approvalModified": false,
+      "photoModified": false,
+      "searchModified": false
     }
   }
 }
