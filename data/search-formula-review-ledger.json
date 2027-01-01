@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:58:31.954Z",
+  "updatedAt": "2027-01-01T22:00:06.209Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -145180,7 +145180,7 @@
         "actualNewCollectionPending": true
       },
       "pr1472": {
-        "head": "dfa3040079a5b6c378be02016e427076e421807a",
+        "head": "05b17529d0dffb710c1a3c78c754b5560f9d0c29",
         "previousHead": "4ba2fe4e4eaf52f26e414cdf2ee2d9a3127e5fe9",
         "priorFailureRuns": [
           53198488423,
@@ -145360,7 +145360,11 @@
           "identity": "Same official product no.2186 sale name 92% and page title 173; embedded 150ml KR label 12 ordered identical ingredients including 920,321ppm."
         },
         "fullCI": "pending",
-        "stagedFullRegression": "not confirmed"
+        "stagedFullRegression": "not confirmed",
+        "intermediateHead": "dfa3040079a5b6c378be02016e427076e421807a",
+        "intermediateQualificationRun": 53205643075,
+        "intermediateFailure": "One additional immutable Arocell qualification checkedAt vs verified live checkedAt; exact old/new dates and unchanged actual fingerprint added to existing historical replay map, no approval mutation.",
+        "followupComment": 8291935266
       },
       "actualReplay": {
         "mainActive": 698,
@@ -145809,7 +145813,7 @@
       "latestObservedProduction": {
         "sha": "b81674d0dea0072959b76cde7978a19068b364b5",
         "deploymentId": "dpl_3HDxRnCiWGWVPZLBGKnC7MnkM2dA",
-        "note": "brand role reported READY before #1330/#1474; no separate deployment requested, actual formula UI not verified"
+        "note": "Vercel alias independently resolved dearsince.vercel.app to READY deployment dpl_3HDxRnCiWGWVPZLBGKnC7MnkM2dA SHA b81674d0; excludes #1330 and #1474 merges. Formula UI not verified; brand coordinator handoff."
       },
       "next": "Wait for latest full CI; continue 47 held by exact ID, no stale evidence/date advancement. #1474 next successful collector report, 87/87 full staged success not yet verified. Brand coordinator includes validated main at next authorized slot."
     }
