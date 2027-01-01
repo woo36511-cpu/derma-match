@@ -45,11 +45,10 @@ test("preserves both the historical and current domestic name of Arencia SKU 182
   expect(exactRoutineLookupProducts("아렌시아 PDRN 히알루로닉 수분 패드", "toner")).toEqual([getRoutineLookupProduct("listed:fbaee5ec8252f94c2c5617f4")]);
 });
 
-// Only the explicitly reviewed SKU 195 disclosure changes formula availability.
-// The remaining two original search-only products must still have no formula.
+// The independently reviewed exact SKU 148 and 182 disclosures do not approve recommendations.
 test.each(["listed:b7352ed56fdb0674a07f48a0", "listed:fbaee5ec8252f94c2c5617f4"])(
-  "keeps the unverified formula unavailable for %s",
-  id => expect(readOfficialFormula(null, getRoutineLookupProduct(id))).toBeNull()
+  "reads only the reviewed exact domestic formula for %s",
+  id => { expect(formulas[id]).toBeTruthy(); expect(readOfficialFormula(null, getRoutineLookupProduct(id), Date.parse("2026-12-31T08:50:50Z"))).toEqual(formulas[id]); }
 );
 
 test("exposes only the reviewed 50-sheet domestic SKU 195 formula, without recommendation approval", () => {
