@@ -19,7 +19,9 @@ test("retains the exact domestic 200ml Purito search and routine identity indepe
   expect(searchRoutineProducts(name, 30, false, ["toner"]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
   expect(getRankedProductCandidates("toner", 5).some(p => p.id === id)).toBe(false);
-  expect(JSON.stringify(basicApprovals)).not.toContain(id);
+  expect(basicApprovals.records.filter(row => row.lookupId === id)).toEqual([
+    expect.objectContaining({lookupId:id, status:"reviewed_basic", formulaHash:"0a32aeeadd019d582e9fcd595f5b6a631de0879a50713f364e2014ed73a69f38", name, volume:"200ml", scope:"general_adult_daily_formula_toner", hydrationLevel:null, texture:null, tolerability:"unconfirmed", sensitivitySafe:false}),
+  ]);
   expect(JSON.stringify(generalApprovals)).not.toContain(id);
 });
 

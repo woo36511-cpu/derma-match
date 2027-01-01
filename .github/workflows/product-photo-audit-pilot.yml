@@ -94,7 +94,9 @@ jobs:
     # Reproduce the existing production preparation and full regression in a disposable checkout.
     # No commit, push, deployment, or extra publication window.
     runs-on: ubuntu-latest
-    timeout-minutes: 145
+    # Each exact subset can require a full serial app regression (~50 min).
+    # Permit fallback subsets to finish; keep the production slot and all tests unchanged.
+    timeout-minutes: 300
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
