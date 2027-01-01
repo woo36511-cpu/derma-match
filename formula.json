@@ -13659,11 +13659,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "헉슬리 리바운싱 세럼 하이드로 쉐이드",
       "volume": "50ml",
       "officialUrl": "https://huxley.co.kr/product/%EB%A6%AC%EB%B0%94%EC%9A%B4%EC%8B%B1-%EC%84%B8%EB%9F%BC-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%89%90%EC%9D%B4%EB%93%9C-50ml/318/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -13833,12 +13849,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-27T09:03:02.976Z",
       "name": "일리윤 세라마이드 아토 수딩 젤",
       "volume": "175ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%88%98%EB%94%A9-%EC%A0%A4-175ml/165/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1
     },
     "lookup:illiyoon:167": {
@@ -34996,10 +35019,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "로벡틴 강력레티놀 레티노신 딥 인텐스 세럼",
       "volume": "20ml",
       "officialUrl": "https://rovectin.co.kr/product/%EA%B0%95%EB%A0%A5%EB%A0%88%ED%8B%B0%EB%86%80-%EB%A0%88%ED%8B%B0%EB%85%B8%EC%8B%A0-%EB%94%A5-%EC%9D%B8%ED%85%90%EC%8A%A4-%EC%84%B8%EB%9F%BC-20ml/744/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -40347,18 +40384,30 @@
     "lookup:skinfood:10323342": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:15:45.215Z",
-      "unresolvedSince": "2026-12-31T18:45:57.560Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "70ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "스킨푸드 바나나 피디알엔 글로우 크림",
       "volume": "70ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323342",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:skinfood:10323362": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -43792,10 +43841,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "상세페이지 참조"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "토리든 다이브인 저분자 히알루론산 글로우 미스트",
       "volume": "120ml",
       "officialUrl": "https://torriden.com/goods/goods_view.php?goodsNo=416",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44334,11 +44399,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T06:45:57.093Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[NEW] 강화 교동쌀 맑음 나이아신아마이드 캡슐 세럼 30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "땡큐파머 강화 교동쌀 맑음 나이아신아마이드 캡슐 세럼",
       "volume": "30ml",
       "officialUrl": "https://tyfmall.co.kr/product/new-%EA%B0%95%ED%99%94-%EA%B5%90%EB%8F%99%EC%8C%80-%EB%A7%91%EC%9D%8C-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%BA%A1%EC%8A%90-%EC%84%B8%EB%9F%BC-30ml/210/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -47019,10 +47100,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "인요에 페누그릭 피디알엔 컴플렉스 텐시 크림 50ML"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "인요에 페누그릭 피디알엔 컴플렉스 텐시 크림",
       "volume": "50ml",
       "officialUrl": "https://inyoe.co.kr/product/%EC%9D%B8%EC%9A%94%EC%97%90-%ED%8E%98%EB%88%84%EA%B7%B8%EB%A6%AD-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EC%BB%B4%ED%94%8C%EB%A0%89%EC%8A%A4-%ED%85%90%EC%8B%9C-%ED%81%AC%EB%A6%BC-50ml/14/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -49276,10 +49373,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "메노킨 30초 버블 클렌저 포어 클리어",
       "volume": "150ml",
       "officialUrl": "https://menokin.co.kr/product/%EB%A9%94%EB%85%B8%ED%82%A8-30%EC%B4%88-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80-%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A6%AC%EC%96%B4150ml/158/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -56744,12 +56855,34 @@
       "name": "이즈앤트리 히아루론산 약산성 클렌징 폼",
       "volume": "150ml",
       "officialUrl": "https://isntree.com/product/%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/144/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z"
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 1,
+            "values": [
+              "히아루론산 약산성 클렌징 폼 150ml"
+            ],
+            "truncated": false,
+            "allMatchExpected": true
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:isntree:146": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -62591,10 +62724,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "프레쥬 나드 피디알엔 리뉴 앰플 인캡슐 로즈 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "프레쥬 나드 피디알엔 리뉴 앰플 인캡슐 로즈",
       "volume": "50ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EB%82%98%EB%93%9C-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EB%A6%AC%EB%89%B4-%EC%95%B0%ED%94%8C-%EC%9D%B8%EC%BA%A1%EC%8A%90-%EB%A1%9C%EC%A6%88-50ml/225/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -112999,17 +113148,14 @@
       "lookup:pyunkangyul:497",
       "lookup:pyunkangyul:498",
       "lookup:pyunkangyul:499",
-      "lookup:tyf:210",
       "lookup:tyf:211",
       "lookup:tyf:212",
       "lookup:tyf:27",
       "lookup:tyf:28",
-      "lookup:skinfood:10323342",
       "lookup:skinfood:10323362",
       "lookup:skinfood:10323363",
       "lookup:skinfood:1982",
       "lookup:skinfood:676",
-      "lookup:torriden:416",
       "lookup:torriden:449",
       "lookup:torriden:462",
       "lookup:torriden:463",
@@ -113019,7 +113165,6 @@
       "lookup:curest:87",
       "lookup:curest:89",
       "lookup:curest:90",
-      "lookup:fraijour:225",
       "lookup:fraijour:226",
       "lookup:fraijour:40",
       "lookup:fraijour:42",
@@ -113031,10 +113176,8 @@
       "lookup:heimish:70",
       "lookup:heimish:71",
       "lookup:heimish:72",
-      "lookup:huxley:318",
       "lookup:huxley:319",
       "lookup:huxley:337",
-      "lookup:illiyoon:165",
       "lookup:illiyoon:167",
       "lookup:illiyoon:168",
       "lookup:illiyoon:169",
@@ -113042,10 +113185,8 @@
       "lookup:illiyoon:171",
       "lookup:illiyoon:174",
       "lookup:illiyoon:175",
-      "lookup:inyoe:14",
       "lookup:inyoe:15",
       "lookup:inyoe:16",
-      "lookup:isntree:144",
       "lookup:isntree:146",
       "lookup:isntree:148",
       "lookup:isntree:152",
@@ -113065,7 +113206,6 @@
       "lookup:kaine:26",
       "lookup:kaine:30",
       "lookup:kaine:36",
-      "lookup:menokin:158",
       "lookup:menokin:159",
       "lookup:menokin:160",
       "lookup:menokin:170",
@@ -113138,7 +113278,6 @@
       "lookup:pcalm:116",
       "lookup:pcalm:1499",
       "lookup:pcalm:1579",
-      "lookup:rovectin:744",
       "listed:14cfa7f7ccc430692b6f411f",
       "listed:3191805423f4918f76813c1b",
       "listed:d6f295ffa5ce24f2e37cee9f",
