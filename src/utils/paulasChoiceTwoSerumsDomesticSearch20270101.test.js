@@ -42,6 +42,18 @@ const products = [
     "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:e6841b1c0ca65e9e0f8ff017",
+    "name": "폴라초이스 클리니컬 1% 레티놀 트리트먼트",
+    "brand": "폴라초이스",
+    "brandAlias": "Paula's Choice",
+    "category": "serum",
+    "volume": "30ml",
+    "sourceProductId": "801-8010",
+    "listingUrl": "https://www.paulaschoice.co.kr/s/paulaschoice_kr/paulas-choice-skincare/801-8010.html",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 test.each(products)("registers exact domestic full-size Paula's Choice offer $id without approval", (row) => {
