@@ -30343,10 +30343,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "unparseable",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "시카밍 토너"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "원데이즈유 시카밍 토너",
       "volume": "200ml",
       "officialUrl": "https://onedaysyou.com/product/detail.html?product_no=894",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -31240,11 +31256,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[수분세안]온그리디언츠 제주 그린티 클렌징 볼 110g"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "온그리디언츠 제주 그린티 클렌징 볼",
       "volume": "110g",
       "officialUrl": "https://www.ongredients.co.kr/product/detail.html?product_no=90",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -54543,7 +54575,7 @@
       "name": "케어놀로지 베타시토스테롤 카밍 크림",
       "volume": "50ml",
       "officialUrl": "https://carenology95.com/product/%EB%B2%A0%ED%83%80%EC%8B%9C%ED%86%A0%EC%8A%A4%ED%85%8C%EB%A1%A4-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/365/",
-      "attemptedAt": "2027-01-01T12:58:56.057Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ddfec05a93ed0273adab3e43c7c38f00ba0c73938346ff2766b65496b339237e",
       "formulaChanged": false
@@ -54665,7 +54697,7 @@
       "name": "케어놀로지 리블루 부스팅 멀티 토너",
       "volume": "400ml",
       "officialUrl": "https://carenology95.com/product/new%EB%8C%80%EC%9A%A9%EB%9F%89%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B6%80%EC%8A%A4%ED%8C%85-%EB%A9%80%ED%8B%B0-%ED%86%A0%EB%84%88-400ml/431/",
-      "attemptedAt": "2027-01-01T12:58:56.057Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "a4b46876c1631600b7d52ea2bb0b8546dc0cd449df32c700b73217e939ada287",
       "formulaChanged": false
@@ -115285,11 +115317,6 @@
     "coupang.com": 1798883904259
   },
   "resume": {
-    "remaining": [
-      "lookup:onedaysyou:894",
-      "lookup:ongredients:90",
-      "lookup:carenology:365",
-      "lookup:carenology:431"
-    ]
+    "remaining": []
   }
 }
