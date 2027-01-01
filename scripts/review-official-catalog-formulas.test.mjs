@@ -826,3 +826,149 @@ test("changed or conflicting declarations are never classified as verified revie
   assert.equal(latestAttemptEvidence({...candidate,observedIngredientHash:"different"}).lastAttemptEvidence.verifiedCandidateHash,null);
   assert.equal(latestAttemptEvidence({...candidate,declarationState:"conflicting"}).lastAttemptEvidence.verifiedCandidateHash,null);
 });
+
+
+// Field-level regression based on observed identityDiagnostic and reviewed full
+// ordered declarations from real artifact 18407260409; not a raw HTML capture.
+test("exact COSNORI 518 and Theralogic 184 reconcile only observed duplicate identities", () => {
+  const cases = [
+  {
+    "product": {
+      "id": "listed:bd2ef031a94051945279f3db",
+      "name": "코스노리 피디알엔 리페어 에센셜 플루이드",
+      "brand": "코스노리",
+      "category": "moisturizer",
+      "sourceProductId": "518",
+      "volume": "120ml",
+      "officialUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518"
+    },
+    "salesName": "피디알엔 리페어 에센셜 플루이드",
+    "declaredSize": "120ml",
+    "ingredients": [
+      "정제수",
+      "글리세린",
+      "부틸렌글라이콜",
+      "메틸프로판다이올",
+      "나이아신아마이드",
+      "카프릴릭/카프릭트라이글리세라이드",
+      "1,2-헥산다이올",
+      "폴리프로필실세스퀴옥세인",
+      "C14-22알코올",
+      "글리세릴스테아레이트",
+      "암모늄아크릴로일다이메틸타우레이트/브이피코폴리머",
+      "알지닌",
+      "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+      "알란토인",
+      "라우릴글루코사이드",
+      "폴리글리세릴-6라우레이트",
+      "C12-20알킬글루코사이드",
+      "에틸헥실글리세린",
+      "잔탄검",
+      "아데노신",
+      "미리스틸글루코사이드",
+      "다이소듐이디티에이",
+      "소듐디엔에이",
+      "동백나무꽃추출물",
+      "효모/쌀발효여과물",
+      "글리세릴아크릴레이트/아크릴릭애씨드코폴리머",
+      "피브이엠/엠에이코폴리머",
+      "센티드제라늄꽃오일",
+      "시트로넬올",
+      "제라니올",
+      "사이아노코발아민",
+      "흰목이버섯추출물",
+      "트라이펩타이드-1",
+      "팔미토일트라이펩타이드-1",
+      "노나펩타이드-1",
+      "헥사펩타이드-9",
+      "다이펩타이드-2",
+      "카퍼트라이펩타이드-1",
+      "아세틸테트라펩타이드-5",
+      "아세틸헥사펩타이드-8",
+      "팔미토일펜타펩타이드-4"
+    ]
+  },
+  {
+    "product": {
+      "id": "listed:f92be308990d0679829b53cb",
+      "name": "테라로직 히알시카 토탈 모이스처 10D 토너",
+      "brand": "테라로직",
+      "category": "toner",
+      "sourceProductId": "184",
+      "volume": "500ml",
+      "officialUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/"
+    },
+    "salesName": "히알시카 토탈 모이스처 10D 토너",
+    "declaredSize": "500ml (16.9 fl.oz.)",
+    "ingredients": [
+      "정제수",
+      "부틸렌글라이콜",
+      "글리세린",
+      "다이프로필렌글라이콜",
+      "1,2-헥산다이올",
+      "베타인",
+      "판테놀",
+      "하이드록시아세토페논",
+      "C12-14알케스-12",
+      "알란토인",
+      "자일리톨",
+      "트로메타민",
+      "소듐하이알루로네이트",
+      "시트릭애씨드",
+      "아데노신",
+      "다이소듐이디티에이",
+      "마데카소사이드",
+      "하이드록시프로필트라이모늄하이알루로네이트",
+      "마데카식애씨드",
+      "아시아티코사이드",
+      "아시아틱애씨드",
+      "소듐아세틸레이티드하이알루로네이트",
+      "하이드롤라이즈드하이알루로닉애씨드",
+      "에델바이스캘러스배양추출물",
+      "하이알루로닉애씨드(1.25 ppm)",
+      "소듐하이알루로네이트크로스폴리머",
+      "하이드롤라이즈드소듐하이알루로네이트",
+      "병풀추출물(0.4 ppm)",
+      "에틸헥실글리세린",
+      "포타슘하이알루로네이트",
+      "향료"
+    ]
+  }
+];
+  const row=(key,value)=>`<tr><th>${key}</th><td>${value}</td></tr>`;
+  for(const {product,salesName,declaredSize,ingredients} of cases){
+    const name=product.name, formula=ingredients.join(", ");
+    const html=`<table>${row("상품명",salesName)}${row("제품명",name)}${row("용량",declaredSize)}${row("전성분",formula)}</table>`;
+    const exact=analyzeOfficialFormula(html,product);
+    assert.equal(exact.status,"formula_analysis_ready_for_review");
+    assert.deepEqual(exact.ingredients,ingredients);
+    assert.equal(exact.hash,formulaHash(ingredients));
+    assert.equal(exact.observedIngredientHash,exact.hash);
+    for(const bad of [
+      {...product, id:"listed:other"},
+      {...product, sourceProductId:"999"},
+      {...product, officialUrl:"https://example.com/product/518"},
+      {...product, volume:"50ml"},
+      {...product, category:"serum"}
+    ]) assert.equal(analyzeOfficialFormula(html,bad).ingredients,undefined);
+    for(const altered of [
+      html.replace(salesName,"다른 세럼"),
+      html.replace(declaredSize,"50ml"),
+      html.replace(declaredSize,"500ml / 50ml"),
+      html.replace(declaredSize,"500g"),
+      html.replace(declaredSize,"500ml (1 fl.oz.)"),
+      html+ `<table>${row("용량","50ml")}</table>`,
+      html.replace(formula,"주요성분 정제수")
+    ]) assert.equal(analyzeOfficialFormula(altered,product).ingredients,undefined);
+    const conflicting=analyzeOfficialFormula(html+`<table>${row("전성분",formula.replace("정제수","스쿠알란"))}</table>`,product);
+    assert.equal(conflicting.failureReason,"ingredient_declarations_conflicting");
+    const changed=analyzeOfficialFormula(html.replace(formula,formula.replace("정제수","스쿠알란")),product);
+    assert.equal(safetyReason(changed,{ingredients}),"formula_hash_changed");
+    const saved={name,volume:product.volume,category:product.category,sourceUrl:product.officialUrl,checkedAt:"2027-01-01T11:54:53Z",ingredients};
+    const prior={status:"full_formula_or_identity_unconfirmed",failureReason:"identity_fields_conflicting",name,volume:product.volume,officialUrl:product.officialUrl,attemptedAt:"2027-01-01T14:29:39.691Z"};
+    const result=retainHardHold(prior,exact,{name,volume:product.volume,officialUrl:product.officialUrl},"2027-01-01T16:00:00Z",saved);
+    assert.equal(result.failureReason,"identity_fields_conflicting");
+    assert.equal(result.ingredients,undefined);
+    assert.equal(result.lastAttemptEvidence.verifiedCandidateHash,exact.hash);
+  }
+});

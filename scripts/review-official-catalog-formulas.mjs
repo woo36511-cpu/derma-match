@@ -612,6 +612,46 @@ function puritoReviewedFields(html, product, standardFields) {
   return { fields };
 }
 
+// The latest real Korean collector report contains two exact previously reviewed
+// SKUs whose sales title and legal product name differ only by the brand prefix.
+// Theralogic also prints its same 500ml volume with a secondary fl.oz. label.
+// Reconcile only these observed representations; other names, packs, metric
+// sizes, declaration conflicts and formula changes must retain their guards.
+const reviewedDuplicateIdentity = new Map([
+  ["listed:bd2ef031a94051945279f3db", {
+    brand: "코스노리", sku: "518", category: "moisturizer", volume: "120ml",
+    url: "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
+    names: ["피디알엔 리페어 에센셜 플루이드", "코스노리 피디알엔 리페어 에센셜 플루이드"],
+    sizes: ["120ml"]
+  }],
+  ["listed:f92be308990d0679829b53cb", {
+    brand: "테라로직", sku: "184", category: "toner", volume: "500ml",
+    url: "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
+    names: ["히알시카 토탈 모이스처 10D 토너", "테라로직 히알시카 토탈 모이스처 10D 토너"],
+    sizes: ["500ml", "500ml (16.9 fl.oz.)"]
+  }]
+]);
+function reviewedDuplicateIdentityFields(product, fields, identity) {
+  const rule = reviewedDuplicateIdentity.get(product.id);
+  if (!rule || product.brand !== rule.brand || product.sourceProductId !== rule.sku ||
+      product.category !== rule.category || product.volume !== rule.volume ||
+      product.officialUrl !== rule.url || product.name !== rule.names[1] ||
+      declarationEvidence(fields).declarationState !== "single") return fields;
+  const nameLabel = /^(제품명|상품명)$/u;
+  const sizeLabel = /^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u;
+  const values = pattern => [...new Set([...fields].filter(([key]) => pattern.test(key)).flatMap(([, set]) => [...set]))];
+  const names = values(nameLabel), sizes = values(sizeLabel);
+  const sizeText = s => String(s).normalize("NFKC").toLowerCase().replace(/\s+/gu, "");
+  const allowedSizes = new Set(rule.sizes.map(sizeText));
+  if (!names.length || !sizes.length ||
+      names.some(name => !rule.names.includes(name) || identity(name) !== identity(product.name)) ||
+      sizes.some(size => !allowedSizes.has(sizeText(size)))) return fields;
+  const reconciled = new Map([...fields].filter(([key]) => !nameLabel.test(key) && !sizeLabel.test(key)));
+  reconciled.set("제품명", new Set([product.name]));
+  reconciled.set("용량", new Set([product.volume]));
+  return reconciled;
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -633,6 +673,7 @@ export function analyzeOfficialFormula(html, product) {
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
   let fields = purito?.fields ?? toun28?.fields ?? standardFields;
+  fields = reviewedDuplicateIdentityFields(product, fields, identity);
   if (product.brand === "파파레서피") fields = papaRecipeReviewedFields(product, identity, fields);
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);
   if (product.brand === "아이오페") fields = iopeReviewedListedFields(html, product, standardFields);
@@ -1100,3 +1141,4 @@ async function main(source, output, previousPath) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main(...process.argv.slice(2));
+
