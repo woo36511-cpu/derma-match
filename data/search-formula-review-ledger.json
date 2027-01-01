@@ -137619,11 +137619,31 @@
           "previousOutputChanged": 0,
           "allMissingArchived": true,
           "paulaAbsent": true,
-          "fullCombinedReplayNotYetConfirmed": true
+          "fullCombinedReplayNotYetConfirmed": false
         },
         "newTest": "src/utils/ootdFullyDomesticFourFollowup20270101.test.js",
         "fullCIRequired": true,
-        "mainMerged": false
+        "mainMerged": false,
+        "latestActualCombinedLocalReplay": {
+          "discoveryArtifact": 18391054286,
+          "formulaArtifact": 18391032693,
+          "searchCatalogBefore": 4518,
+          "searchCatalogBaseline": 4518,
+          "searchCatalogCandidate": 4518,
+          "searchCatalogOutputsIdentical": true,
+          "baselineBefore": 694,
+          "baselineAfter": 605,
+          "candidateBefore": 702,
+          "candidateAfter": 613,
+          "retainedNewExact": 8,
+          "priorActiveOutputChanges": 0,
+          "baselineArchive": 310,
+          "candidateArchive": 310,
+          "priorArchiveChanges": 0,
+          "paulaAbsent": true,
+          "allRemovedArchived": true,
+          "scope": "local actual combined search + formula publisher; remote full CI and actual scheduled publication still required"
+        }
       },
       "holds": [
         {
