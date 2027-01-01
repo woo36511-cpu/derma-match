@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:47:56Z",
+  "updatedAt": "2027-01-01T14:44:41Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -120266,6 +120266,38 @@
       ],
       "sourceObservation": "지마켓 정확 국내배송 150g 단품·구매 버튼 확인. 무신사 브랜드 2개 구성은 동일 150g 상품명 확인용이며 신규 항목으로 세지 않음. 글로우픽 공개 제품 식별만 보완. 책임판매업자·현행 처방·전체 고시는 미확인.",
       "formulaVerified": false
+    },
+    "listed:ac43649337ab789c0022e384": {
+      "id": "listed:ac43649337ab789c0022e384",
+      "name": "피캄 액티브 레티노이드 3000 페이드 크림",
+      "brand": "피캄",
+      "category": "moisturizer",
+      "volume": "20g",
+      "market": "KR",
+      "sourceProductId": "1498",
+      "sourceUrl": "https://www.pcalm.co.kr/product/%EC%95%BD%EA%B5%AD-%EC%9E%85%EC%A0%90-%ED%94%BC%EC%BA%84-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EB%A0%88%ED%8B%B0%EB%85%B8%EC%9D%B4%EB%93%9C-3000-%ED%8E%98%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A6%BC/1498/category/210/display/1/",
+      "observedAt": "2027-01-01T14:44:41Z",
+      "status": "search_pr_pending_formula_review",
+      "searchPr": 1468,
+      "searchPrHead": "2ce37634230847f4d9638e72ebb60f6206e16eda",
+      "formulaVerified": false,
+      "sourceObservation": "공식 국내 약국 입점 정확 20g 단품 URL 기반 검색 후보. 전성분·처방 버전 미확인; 별도 검수."
+    },
+    "listed:77230f87b4c9fcca15bc0b66": {
+      "id": "listed:77230f87b4c9fcca15bc0b66",
+      "name": "피캄 액티브 PDRN 50000 리쥬비네이팅 크림",
+      "brand": "피캄",
+      "category": "moisturizer",
+      "volume": "20g",
+      "market": "KR",
+      "sourceProductId": "1501",
+      "sourceUrl": "https://m.pcalm.co.kr/product/detail.html?product_no=1501",
+      "observedAt": "2027-01-01T14:44:41Z",
+      "status": "search_pr_pending_formula_review",
+      "searchPr": 1468,
+      "searchPrHead": "2ce37634230847f4d9638e72ebb60f6206e16eda",
+      "formulaVerified": false,
+      "sourceObservation": "공식 국내 약국 입점 정확 20g 단품 URL 기반 검색 후보. 전성분·처방 버전 미확인; 별도 검수."
     }
   },
   "formulaRecoverySerialHandoff": {
@@ -143251,6 +143283,33 @@
         }
       ],
       "notes": "No new recommendation approval or production deployment. Staged nine rechecks serially queued behind #1471; do not open overlapping PR; only full CI/replay/mergeable and five-status guard. Other five examined IDs remain held. Cached older sources cannot resolve genuinely newer conflicting observations."
+    },
+    "latestPublicationCoordination20270101_2344": {
+      "checkedAt": "2027-01-01T14:44:41Z",
+      "runId": 53150386366,
+      "checkout": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+      "diagnosticArtifact": 18405289447,
+      "failedSuite": "src/utils/aromaticaDomesticFormulas2.test.js",
+      "firstFailure": "line 131, 아로마티카 글로우 비타 파우더 워시 오렌지&네롤리 resolver null",
+      "actualFailedSuites": 1,
+      "actualFailedTests": 1,
+      "passedSuites": 8,
+      "passedTests": 129,
+      "totalSuites": 466,
+      "elapsedSeconds": 39.289,
+      "formulaCandidatePublished": false,
+      "publicationStatus": "failed_staged_candidate_rolled_back",
+      "latestOfficialReview": {
+        "runId": 53151137579,
+        "artifactId": 18407260409
+      },
+      "production": {
+        "sha": "12b422f55fd56226bce549afee8ef30cb1dfe206",
+        "id": "dpl_9MGT59FM37azauFp3oQDhyDSzz9v",
+        "state": "READY",
+        "actualFourKopherProductsFormulaBadgeVerified": true
+      },
+      "next": "정확 제품의 현재 report/원장/hold/replay 근거 대조. 조기 종료는 검증됐으나 기존 87개 테스트의 전체 성공 아님. 기존 안전/기록 유지, 테스트 생략 금지."
     }
   }
 }
