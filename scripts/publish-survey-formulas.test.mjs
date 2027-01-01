@@ -564,3 +564,34 @@ test("eight current domestic Bioderma cleanser toner serum and cream disclosures
     assert.deepEqual(await publish({},reviews),{});
   } finally { await rm(dir,{recursive:true,force:true}); }
 });
+
+test("does not restore the exact domestic Paula Skin Recovery 190ml conflict from a later automated same-formula result", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "paulas-skin-recovery-1250-hold-"));
+  try {
+    const id = "listed:2b284ea5085328917b1903a8";
+    const unrelated = "listed:4a21f63da476ecfc6e94e8ec";
+    const active = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+    const history = JSON.parse(await readFile("src/data/formulaRecheckArchive.json", "utf8"));
+    const hold = history.products[id];
+    const saved = hold.versions[hold.latestRecheck.previousEvidenceHash].previousVerified;
+    assert.equal(hold.currentlyActive, false);
+    assert.equal(hold.latestRecheck.failureReason, "ingredient_declarations_conflicting");
+    assert.equal(Object.hasOwn(active, id), false);
+    assert.equal(formulaHash(saved.ingredients), "64e1e7d75bcc3e43780c2f2a3920b2628ddfec1c0815032f6e9c1dbe7f49c7c0");
+    const output = join(dir, "active.json"), report = join(dir, "report.json"), archive = join(dir, "archive.json");
+    const sameDisclosure = {
+      name: saved.name, volume: saved.volume, officialUrl: saved.sourceUrl,
+      attemptedAt: "2027-01-02T00:00:00Z", status: "formula_analysis_ready_for_review",
+      ingredients: saved.ingredients, hash: formulaHash(saved.ingredients), declarationState: "single",
+      observedIngredientHash: formulaHash(saved.ingredients), formulaChanged: false,
+    };
+    for (const review of [sameDisclosure, {...sameDisclosure, attemptedAt:"2026-12-31T23:45:50Z"}, {...sameDisclosure, declarationState:"absent", status:"full_formula_or_identity_unconfirmed", failureReason:"complete_ingredient_text_missing", ingredients:undefined, hash:undefined, observedIngredientHash:undefined}]) {
+      await writeFile(output, JSON.stringify({ [unrelated]: active[unrelated] }));
+      await writeFile(archive, JSON.stringify(history));
+      await writeFile(report, JSON.stringify({scope:"ingredient_signals_pending_product_fit_review", products:{[id]:review}}));
+      execFileSync(process.execPath, ["scripts/publish-survey-formulas.mjs", report, "src/data/routineLookupExpansion.json", output], {env:{...process.env,ROUTINE_FORMULA_RECHECK_ARCHIVE:archive}});
+      assert.deepEqual(JSON.parse(await readFile(output,"utf8")), {[unrelated]:active[unrelated]});
+      assert.deepEqual(JSON.parse(await readFile(archive,"utf8")).products[id], hold);
+    }
+  } finally { await rm(dir, {recursive:true,force:true}); }
+});
