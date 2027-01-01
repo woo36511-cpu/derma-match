@@ -5666,10 +5666,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아벤느 시칼파트 플러스 하이드레이팅 에멀전",
       "volume": "40ml",
       "officialUrl": "https://www.eau-thermale-avene.co.kr/p/244590sikalpateu-peulreoseu-ripeeoring-moiseuceoraijeo-3282770148763-dc3af3fd",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "70b8ec1d988fbcffcc441c243c4579e681d67f43091da56229e82ba945449a01",
       "formulaChanged": false
@@ -14592,12 +14606,32 @@
       "name": "제이엠솔루션 콜라겐 피디알엔 퍼밍 선 스틱",
       "volume": "20g",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3339",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T02:16:07.753Z"
+      "lastAttemptAt": "2027-01-01T12:58:56.057Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:jmsolution:3340": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -24806,11 +24840,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T02:16:07.753Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "더마틱 시카 앰플 30ml [사용기한:27.08.04]"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T12:58:56.057Z",
       "name": "나인위시스 더마틱 시카 앰플",
       "volume": "30ml",
       "officialUrl": "https://www.9wishes.shop/product/%EB%8D%94%EB%A7%88%ED%8B%B1-%EC%8B%9C%EC%B9%B4-%EC%95%B0%ED%94%8C-30ml-%EC%82%AC%EC%9A%A9%EA%B8%B0%ED%95%9C270804/163/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -29281,10 +29331,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "진정 수분 장벽 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "편강율 진정 수분 장벽 크림",
       "volume": "50ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%88%98%EB%B6%84-%EC%9E%A5%EB%B2%BD-%ED%81%AC%EB%A6%BC-50ml/195/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -30987,11 +31053,30 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T03:45:52.462Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "턴오버 크림 인핸스드 50mL",
+            "리쥬란 턴오버 크림 인핸스드"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "50mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T12:58:56.057Z",
       "name": "리쥬란 코스메틱 턴오버 크림 인핸스드",
       "volume": "50ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%ED%84%B4%EC%98%A4%EB%B2%84-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C-50ml/688/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35551,10 +35636,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "마다가스카르 센텔라 히알루-시카 클라우디 미스트 120ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "스킨1004 마다가스카르 센텔라 히알루 시카 클라우디 미스트",
       "volume": "120ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%9E%88%EC%95%8C%EB%A3%A8-%EC%8B%9C%EC%B9%B4-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%94%94-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/346/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -39248,10 +39349,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "피토 릴리풀TM 시카 앰플 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "땡큐파머 피토 릴리풀TM 시카 앰플",
       "volume": "50ml",
       "officialUrl": "https://tyfmall.co.kr/product/%ED%94%BC%ED%86%A0-%EB%A6%B4%EB%A6%AC%ED%92%80-%EC%8B%9C%EC%B9%B4-%EC%95%B0%ED%94%8C-50ml/63/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50419,10 +50536,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "어니언 프레쉬 라이트 선 스틱 22g SPF50+ PA++++"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "이즈앤트리 어니언 프레쉬 라이트 선 스틱 spf50 pa",
       "volume": "22g",
       "officialUrl": "https://isntree.com/product/%EC%96%B4%EB%8B%88%EC%96%B8-%ED%94%84%EB%A0%88%EC%89%AC-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%84%A0-%EC%8A%A4%ED%8B%B1-22g-spf50-pa/208/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -55802,10 +55935,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "콤부차 퍼밍 앰플 50 ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아리얼 콤부차 퍼밍 앰플",
       "volume": "50ml",
       "officialUrl": "https://ariul.co.kr/product/%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%8D%BC%EB%B0%8D-%EC%95%B0%ED%94%8C-50-ml/525/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ebd04fec9f11bd7ab537a82aac79e1a80ee299051c240423e7613bc0d0542a18",
       "formulaChanged": false
@@ -56379,10 +56528,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "우레아 5% 릴리프 페이스 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "세바메드 우레아 5 릴리프 페이스 크림",
       "volume": "50ml",
       "officialUrl": "https://www.isebamed.com/product/%EC%9A%B0%EB%A0%88%EC%95%84-5-%EB%A6%B4%EB%A6%AC%ED%94%84-%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%BC-50ml/405/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -102656,11 +102821,9 @@
       "lookup:fraijour:143",
       "lookup:fraijour:97",
       "lookup:fraijour:98",
-      "lookup:isntree:208",
       "lookup:isntree:324",
       "lookup:isntree:415",
       "lookup:isntree:424",
-      "lookup:jmsolution:3339",
       "lookup:jmsolution:3340",
       "lookup:jmsolution:3422",
       "lookup:jmsolution:3444",
@@ -102668,10 +102831,8 @@
       "lookup:neogen:1090",
       "lookup:neogen:1099",
       "lookup:neogen:1100",
-      "lookup:ninewishes:163",
       "lookup:ninewishes:164",
       "lookup:ninewishes:172",
-      "lookup:pyunkangyul:195",
       "lookup:pyunkangyul:203",
       "lookup:pyunkangyul:204",
       "lookup:pyunkangyul:260",
@@ -102689,19 +102850,15 @@
       "lookup:primera:77",
       "lookup:primera:79",
       "lookup:primera:80",
-      "lookup:rejuran:688",
       "lookup:rejuran:721",
       "lookup:rejuran:742",
       "lookup:rejuran:763",
       "lookup:rejuran:954",
       "lookup:rejuran:997",
       "lookup:rejuran:999",
-      "lookup:sebamed:405",
       "lookup:sebamed:406",
       "lookup:sebamed:410",
-      "lookup:skin1004:346",
       "lookup:skin1004:349",
-      "lookup:tyf:63",
       "lookup:tyf:64",
       "lookup:tyf:65",
       "lookup:tyf:70",
@@ -102709,7 +102866,6 @@
       "lookup:tyf:75",
       "lookup:tyf:84",
       "lookup:tyf:85",
-      "lookup:ariul:525",
       "lookup:ariul:579",
       "lookup:ariul:586",
       "lookup:beplain:10739377",
@@ -102806,7 +102962,6 @@
       "listed:76fe4d590a9e8e6eb61f5f60",
       "listed:372740c483915226c81fc5f2",
       "listed:a79a87d840fa03eba99a6073",
-      "lookup:avene:3282770148763",
       "lookup:avene:3282779003131",
       "listed:24b8ad8eb05d84963ede4719",
       "listed:f62774af9a9c25e4b97cf307",
