@@ -1,7 +1,7 @@
 import { createHash } from "crypto";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import sources from "../data/listedFormulaSources.json";
-import basicApprovals from "../data/basicCareRecommendationApprovals.json";
+import { expectExactBasicCareTransition } from "./domesticFormulaApprovalTransitionTestHelper";
 import generalApprovals from "../data/catalogRecommendationApprovals.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getRoutineLookupProduct, exactRoutineLookupProducts, searchRoutineProducts } from "./routineLookup";
@@ -57,7 +57,7 @@ const reviewed = [
 ];
 const hash = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
 
-test.each(reviewed)("preserves the exact domestic ordered formula and lookup identity for $id", ({id, category, volume, count, formulaHash, ingredientHash, checkedAt}) => {
+test.each(reviewed)("preserves the exact domestic ordered formula and lookup identity for $id", async ({id, category, volume, count, formulaHash, ingredientHash, checkedAt}) => {
   const product = getRoutineLookupProduct(id);
   const formula = formulas[id];
   const source = sources[id];
@@ -76,7 +76,45 @@ test.each(reviewed)("preserves the exact domestic ordered formula and lookup ide
   expect(readOfficialFormula(null, {...product, sourceMarket: "US"}, now)).toBeNull();
   const slot = category === "moisturizer" ? "cream" : category;
   for (const level of [1, 5, 10]) expect(getRankedProductCandidates(slot, level).some(p => p.id === id)).toBe(false);
-  expect(JSON.stringify(basicApprovals)).not.toContain(id);
+  await expectExactBasicCareTransition(id, slot, formula);
   expect(JSON.stringify(generalApprovals)).not.toContain(id);
 });
 
+
+// Replay one exact real proposal row without changing the live approval ledger.
+test("an independently approved exact formula can enter only the limited basic-care path", async () => {
+  const record = {
+  "lookupId": "listed:4a21f63da476ecfc6e94e8ec",
+  "formulaHash": "586854a4143f32a7ce0aebc4b4139d4ef34eaefcd093d29edb5331dca84b51a1",
+  "status": "reviewed_basic",
+  "name": "폴라초이스 리지스트 항산화 토너-중건성",
+  "volume": "118ml",
+  "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/767.html",
+  "checkedAt": "2026-12-31T21:50:36Z",
+  "sourceClass": "official_domestic_product_page",
+  "manufacturerPurpose": "검수된 제품군에 따른 데일리 기본관리 분류 (효능 실측 아님)",
+  "hydrationLevel": null,
+  "texture": null,
+  "tolerability": "unconfirmed",
+  "sensitivitySafe": false,
+  "scope": "general_adult_daily_formula_toner",
+  "limitations": "검수된 국내 제품군·전성분 기준의 일반 성인 데일리 기본관리 후보. 실제 사용감, 세정력, 수분감, 개인 내약성 및 효능은 미확인.",
+  "dailyReview": {
+    "version": "daily_basic_minimum_v1",
+    "lookupId": "listed:4a21f63da476ecfc6e94e8ec",
+    "formulaHash": "586854a4143f32a7ce0aebc4b4139d4ef34eaefcd093d29edb5331dca84b51a1",
+    "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/767.html",
+    "faceBasis": "verified_daily_category_inference",
+    "roleBasis": "verified_daily_category_inference",
+    "format": "leave_on_category_inference",
+    "directionsBasis": "not_required_for_daily_eligibility",
+    "volumeBasis": "verified_match",
+    "functionalLabelStatus": "unknown",
+    "cautionIngredients": [],
+    "measuredPerformance": false,
+    "measuredTolerability": false,
+    "limitations": "검수된 국내 제품군·전성분 기준의 일반 성인 데일리 기본관리 후보. 실제 사용감, 세정력, 수분감, 개인 내약성 및 효능은 미확인."
+  }
+};
+  await expectExactBasicCareTransition(record.lookupId, "toner", formulas[record.lookupId], [record]);
+});
