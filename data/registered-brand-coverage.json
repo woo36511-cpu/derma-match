@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:56:19Z",
+  "updatedAt": "2027-01-01T03:42:15Z",
   "baseCommit": "c3c059247c643d321f8b95507e694b66abf20ecd",
   "queue": [
     {
@@ -2390,9 +2390,9 @@
     "queue": 476,
     "brandsChecked": 476,
     "brandsFullyCovered": 35,
-    "newCandidates": 822,
-    "pendingPublication": 437,
-    "pendingPublicationCountBasis": "prior count plus exact new unique search candidate PR #1456; not a full recalculation"
+    "newCandidates": 825,
+    "pendingPublication": 440,
+    "pendingPublicationCountBasis": "prior count plus exact new unique search candidate PR #1457; not full recalculation"
   },
   "brands": {
     "스콧해미쉬": {
@@ -91987,7 +91987,7 @@
         "Paula's Choice",
         "PAULAS CHOICE"
       ],
-      "checkedAt": "2027-01-01T02:56:19Z",
+      "checkedAt": "2027-01-01T03:42:15Z",
       "status": "partial",
       "sources": [
         {
@@ -92020,8 +92020,8 @@
       ],
       "categories": {
         "cleanser": "CALM 919-9190 198ml 국내 확인 #1446, RESIST 2종 #1440 main 병합. 473ml 기존 ID 배포 SHA 포함. 공식 전체목록 추가 범위 대조 필요.",
-        "toner": "국내 3종 추가 병합 #1441, 기존 지복합성 118ml 유지. 나머지 355ml 옵션 확인 대기.",
-        "serum": "CALM 372 및 RESIST 764 병합; 771 30ml는 국내 컬리 기존 미등록 확인 후 #1456 검색 PR. 공식 집중케어 전체 페이지는 미확인.",
+        "toner": "국내 3종 추가 병합 #1441, 기존 지복합성 118ml 유지. 공식몰 355ml 본품 직접 확인 #1457(190ml 기존 유지), 전체 카테고리 추가 대조 필요.",
+        "serum": "CALM 372 및 RESIST 764 병합, 771은 #1456. 신규 국내 정식 유통 레티날 30ml·롱제비티 세럼 30ml #1457. 25% 비타민 C 및 10% 나이아신아마이드 기존 검색 중복 제외. 공식 전체 집중케어 페이지 추가 대조 필요.",
         "moisturizer": "공식 국내 카테고리 9종 전수 대조. 4종 기존/다른 병합 검색 ID, 5종 #1448 main 병합. 신규 5개 운영 미확인."
       },
       "candidates": [
@@ -92566,6 +92566,129 @@
             "https://www.glowpick.com/products/27443"
           ],
           "notes": "컬리 5063580 본품 한 병 30ml 국내 배송/장바구니 확인; 증정 트래블은 제외. 공식 SKU 771은 색인과 상세 셸 불일치 때문에 공식 직접 등록하지 않고 국내 판매처 동일 본품으로 등록. 전성분/추천 미검수."
+        },
+        {
+          "id": "listed:a5f32c6b4d14502fe3afa2dc",
+          "name": "폴라초이스 클리니컬 프로 레티날 트리트먼트",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1000684563624",
+          "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000684563624",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T03:42:15Z",
+          "registration": "search_pr_ci_pending",
+          "stockStatus": "domestic_single_full_size_order_controls_visible",
+          "pr": 1457,
+          "prHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+          "officialIdentityUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/1501-1501.html",
+          "candidateImageUrl": "https://sitem.ssgcdn.com/24/36/56/item/1000684563624_i1_500.jpg",
+          "photoSourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000684563624",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "photoIntakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884",
+          "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+          "publicProductInfo": {
+            "manufacturer": "Paulas Choice",
+            "responsibleDistributor": "폴라스초이스코리아(유)",
+            "manufacturingCountry": "US",
+            "priceObservedKRW": 96900,
+            "priceUse": "display_only_not_recommendation",
+            "functionalLabel": "해당 없음",
+            "volume": "30ml"
+          },
+          "evidenceUrls": [
+            "https://www.ssg.com/item/itemView.ssg?itemId=1000684563624",
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/1501-1501.html",
+            "https://www.hwahae.co.kr/goods/80573",
+            "https://www.glowpick.com/products/183867"
+          ],
+          "notes": "SSG 신세계몰 국내 배송, 표시 30ml, 모델 1501 및 국내 책임판매업자, 전성분 고시 존재. 원문 레틴알(0.105%) 표기 확인 단서; 별도 검수 전 수치/처방 승인 없음."
+        },
+        {
+          "id": "listed:e793f05f4c62476933f21d8c",
+          "name": "폴라초이스 셀룰러유스 롱제비티 세럼",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "1002712372",
+          "listingUrl": "https://www.kurly.com/goods/1002712372?collectionCode=beautyfull2",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T03:42:15Z",
+          "registration": "search_pr_ci_pending",
+          "stockStatus": "domestic_single_full_size_order_controls_visible",
+          "pr": 1457,
+          "prHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+          "officialIdentityUrl": "https://www.paulaschoice.co.kr/campaigns/202609-longevity?prefn1=skincareCategory&prefv1=%EC%84%B8%EB%9F%BC%26%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8",
+          "candidateImageUrl": "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/53be7ac4-aa7e-45fd-9f3e-f4beaa2c11f0.png",
+          "photoSourceUrl": "https://www.kurly.com/goods/1002712372?collectionCode=beautyfull2",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "photoIntakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884",
+          "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+          "publicProductInfo": {
+            "manufacturerLabel": "Paula's Choice Skincare",
+            "responsibleDistributor": null,
+            "manufacturingCountry": "US",
+            "functionalLabel": null,
+            "usagePeriodLabel": "제조일로부터 34개월 (고시)",
+            "priceObservedKRW": null,
+            "volume": "30ml"
+          },
+          "evidenceUrls": [
+            "https://www.kurly.com/goods/1002712372?collectionCode=beautyfull2",
+            "https://www.paulaschoice.co.kr/campaigns/202609-longevity?prefn1=skincareCategory&prefv1=%EC%84%B8%EB%9F%BC%26%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8",
+            "https://v3.glowpick.com/products/191340"
+          ],
+          "notes": "컬리 국내 본품 한 병(30ml)·구매버튼 및 전체 고시, 미국 제조 표기. 증정 미니/키트 별도 제외. 공식 캠페인 본품 명칭 교차 단서. 현행 고시 전성분은 전성분 담당 확인 대상."
+        },
+        {
+          "id": "listed:8cc4c7938d61b21d416e59b9",
+          "name": "폴라초이스 스킨 발란싱 포어-리듀싱 토너",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "toner",
+          "volume": "355ml",
+          "sourceProductId": "135",
+          "listingUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T03:42:15Z",
+          "registration": "search_pr_ci_pending",
+          "stockStatus": "domestic_single_full_size_order_controls_visible",
+          "pr": 1457,
+          "prHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+          "officialIdentityUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
+          "candidateImageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dwae06345d/images/2026_renewal_thumbs/1351.png?sw=1000&sh=1000&sm=fit",
+          "photoSourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "photoIntakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884",
+          "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+          "publicProductInfo": {
+            "officialForm": "액상",
+            "priceObservedKRW": 55200,
+            "regularPriceKRW": 69000,
+            "priceUse": "display_only_not_recommendation",
+            "officialSiteOperator": "폴라스초이스코리아 유한회사",
+            "optionalTestLead": {
+              "source": "official page",
+              "testProvider": "Consumer Product Testing Co.",
+              "start": "2005-07-11",
+              "end": "2005-08-18",
+              "participants": 51,
+              "verification": "claim only; report, protocol, current formulation and lot not confirmed"
+            },
+            "volume": "355ml"
+          },
+          "evidenceUrls": [
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
+            "https://www.hwahae.co.kr/goods/80571",
+            "https://www.11st.co.kr/products/8869688927"
+          ],
+          "notes": "공식몰 실제 Chromium 렌더의 대용량 본품명, 355ml 기본 선택/하단 구매 표시, 구매하기 확인. 기존 190ml listed:4b9c4c85d87b7dd312e81b5e 유지. URL family 135, 선택 이미지 1351은 참고만; 내부 SKU/처방 동일성 미추정. 화해 355ml 상품 색인 및 11번가 색인 참고만. 51명 저자극 시험은 공식 설명 단서, 현재 처방/시험 원문 확인 전 추천에 사용하지 않음.",
+          "existingRelatedId": "listed:4b9c4c85d87b7dd312e81b5e"
         }
       ],
       "unconfirmed": [
@@ -92732,6 +92855,36 @@
         },
         "registration": 1,
         "scope": "355ml toner remains pending independent domestic offer or directly viewable official exact SKU. No product data or image copied from restricted source."
+      },
+      "latestDomesticOfferCheck20270101_1242": {
+        "checkedAt": "2027-01-01T03:42:15Z",
+        "confirmedIds": [
+          "listed:a5f32c6b4d14502fe3afa2dc",
+          "listed:e793f05f4c62476933f21d8c",
+          "listed:8cc4c7938d61b21d416e59b9"
+        ],
+        "officialRendered355ml": true,
+        "relatedExisting190ml": "listed:4b9c4c85d87b7dd312e81b5e",
+        "ssg": "1000684563624, domestic full-size 30ml and responsible distributor",
+        "kurly": "1002712372, exact readable URL, single 30ml full-size; gifts excluded",
+        "crossSources": {
+          "hwahae": {
+            "identityClues": 2,
+            "level": "identity only"
+          },
+          "glowpick": {
+            "identityClues": 2,
+            "level": "identity only"
+          },
+          "oliveYoung": {
+            "new": 0,
+            "reusedExisting190ml": true
+          }
+        },
+        "old355mlHold": "resolved by live domestic official exact size and buy control; previous historic evidence retained",
+        "old771Hold": "addressed by #1456 domestic retail evidence; pending CI",
+        "duplicateExcluded": "existing 25% vitamin C and 10% niacinamide",
+        "next": "공식 렌더 성공한 경로의 세안제·토너·집중케어 카테고리 전체 페이지/제품 ID 대조, 남은 미처리 본품만 검토. 모이스처라이저 9종 prior complete 재수집 금지."
       }
     },
     "풀리": {
@@ -113227,6 +113380,106 @@
         "noRerun": true
       },
       "next": "After current six-hour publication finishes, verify five status guard and exact latest heads; merge existing clean PRs serially with compatibility checks. For Paula's Choice 355ml exact domestic offer and remaining category listings, continue via directly viewable paths; no duplicate collection."
+    },
+    "latestBrandAudit20270101_1243": {
+      "checkedAt": "2027-01-01T03:42:15Z",
+      "main": "c3c059247c643d321f8b95507e694b66abf20ecd",
+      "regularPublication": {
+        "runId": 53072758830,
+        "status": "in_progress",
+        "step": "Stage each lane independently and regress the exact publication",
+        "noDuplicateRerun": true,
+        "guard": "active; no main write, auto-merge, or deployment requested"
+      },
+      "production": {
+        "sha": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "deploymentId": "dpl_ou6GVsYYRMnniSHKMoQ6L2cZpaP1",
+        "alias": "dearsince.vercel.app",
+        "readyState": "READY",
+        "requestedAt": "2027-01-01T03:43:17.946+09:00",
+        "productionCatalogCountLastUI": 9482,
+        "newProductionRows": 0,
+        "newProductionRequested": false,
+        "uiRetested": false
+      },
+      "publicationRecovery": {
+        "pr": 1455,
+        "head": "f5fe83c30c2459c12251478f95a482e1b4750436",
+        "ci": [
+          {
+            "id": 53071196547,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53071196542,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "merged": false,
+        "reason": "active publication"
+      },
+      "searchRegistration": {
+        "priorPr1451": {
+          "allFourCi": "success",
+          "merged": false
+        },
+        "priorPr1452": {
+          "allFourCi": "success",
+          "merged": false
+        },
+        "priorPr1456": {
+          "appCI": "in_progress",
+          "otherThree": "success",
+          "merged": false
+        },
+        "newPr": 1457,
+        "head": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+        "newIds": [
+          "listed:a5f32c6b4d14502fe3afa2dc",
+          "listed:e793f05f4c62476933f21d8c",
+          "listed:8cc4c7938d61b21d416e59b9"
+        ],
+        "newCandidateCount": 3,
+        "retailBefore": 5031,
+        "retailAfterPR": 5034,
+        "priorRowsPreserved": 5031,
+        "localRuntimeChecksPassed": 3,
+        "ci": [
+          {
+            "id": 53083723982,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53083723999,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53083723987,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53083723994,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+        "photoIntakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884",
+        "formulaReferences": 3,
+        "photoReferences": 3,
+        "mainRegisteredThisRun": 0,
+        "productionVerifiedThisRun": 0
+      },
+      "next": "공식 렌더 성공한 경로의 세안제·토너·집중케어 카테고리 전체 페이지/제품 ID 대조, 남은 미처리 본품만 검토. 모이스처라이저 9종 prior complete 재수집 금지."
     }
   },
   "queueExclusions": {
@@ -119164,6 +119417,69 @@
         "sourceUrl": "https://www.kurly.com/goods/5063580",
         "productId": "listed:4eb34826d1396928dbc79907",
         "intakeCommit": "fab7da3dd58178fe94a820975bca552ea135dec7"
+      }
+    },
+    {
+      "id": "listed:a5f32c6b4d14502fe3afa2dc",
+      "name": "폴라초이스 클리니컬 프로 레티날 트리트먼트",
+      "brand": "폴라초이스",
+      "volume": "30ml",
+      "category": "serum",
+      "sourceProductId": "1000684563624",
+      "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000684563624",
+      "observedAt": "2027-01-01T03:42:15Z",
+      "status": "search_pr_pending_formula_review",
+      "sourcePr": 1457,
+      "searchPrHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+      "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "imageUrl": "https://sitem.ssgcdn.com/24/36/56/item/1000684563624_i1_500.jpg",
+        "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000684563624",
+        "productId": "listed:a5f32c6b4d14502fe3afa2dc",
+        "intakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884"
+      }
+    },
+    {
+      "id": "listed:e793f05f4c62476933f21d8c",
+      "name": "폴라초이스 셀룰러유스 롱제비티 세럼",
+      "brand": "폴라초이스",
+      "volume": "30ml",
+      "category": "serum",
+      "sourceProductId": "1002712372",
+      "sourceUrl": "https://www.kurly.com/goods/1002712372?collectionCode=beautyfull2",
+      "observedAt": "2027-01-01T03:42:15Z",
+      "status": "search_pr_pending_formula_review",
+      "sourcePr": 1457,
+      "searchPrHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+      "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "imageUrl": "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/53be7ac4-aa7e-45fd-9f3e-f4beaa2c11f0.png",
+        "sourceUrl": "https://www.kurly.com/goods/1002712372?collectionCode=beautyfull2",
+        "productId": "listed:e793f05f4c62476933f21d8c",
+        "intakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884"
+      }
+    },
+    {
+      "id": "listed:8cc4c7938d61b21d416e59b9",
+      "name": "폴라초이스 스킨 발란싱 포어-리듀싱 토너",
+      "brand": "폴라초이스",
+      "volume": "355ml",
+      "category": "toner",
+      "sourceProductId": "135",
+      "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
+      "observedAt": "2027-01-01T03:42:15Z",
+      "status": "search_pr_pending_formula_review",
+      "sourcePr": 1457,
+      "searchPrHead": "be99b7bf0f2a0f457e9b245c6fd3cd0383f6138a",
+      "formulaIntakeCommit": "a490707a797980cfa19d8bfac808a90f639e2171",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "imageUrl": "https://www.paulaschoice.co.kr/dw/image/v2/BFGS_PRD/on/demandware.static/-/Sites-pc-catalog/ko_KR/dwae06345d/images/2026_renewal_thumbs/1351.png?sw=1000&sh=1000&sm=fit",
+        "sourceUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/135.html",
+        "productId": "listed:8cc4c7938d61b21d416e59b9",
+        "intakeCommit": "a29815bcb255f61e2ef64d38cb6ac3878301b884"
       }
     }
   ],
