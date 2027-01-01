@@ -1,3 +1,6 @@
+import { createHash } from "crypto";
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
+import recheckArchive from "../data/formulaRecheckArchive.json";
 import { products } from "../data/products";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
@@ -27,6 +30,49 @@ const PUBLISHED_FORMULA_LISTED_IDS = new Set([
   "listed:52c5bda333f7f620d79b0e29",
   "listed:538695825259ff2e4cbf7e84",
 ]);
+
+// Keep all historical hold assertions unconditional inside this helper; the
+// exact active path below continues to assert ordinary publication visibility.
+function assertSalsarangHistoricalHold(id, product, category, volume, listingUrl) {
+  const archived = recheckArchive.products[id];
+  const evidenceHash = "89f2d2af875d2a8815e1b5222988bc659b6d40537a0ada611ff345c3501babe4";
+  expect(PUBLISHED_FORMULA_LISTED_IDS.has(id)).toBe(true);
+  expect(archived).toMatchObject({ eligibility: "review_only", currentlyActive: false });
+  expect(archived.latestRecheck).toMatchObject({
+    reason: "full_formula_or_identity_unconfirmed",
+    failureReason: "identity_fields_mismatch",
+    retryAction: "reverify_current_label",
+    previousEvidenceHash: evidenceHash,
+    sourceUrl: listingUrl,
+  });
+  expect(Date.parse(archived.latestRecheck.attemptedAt)).toBeGreaterThanOrEqual(Date.parse("2027-01-01T00:52:22.644Z"));
+  const historical = archived.versions[evidenceHash].previousVerified;
+  expect(historical).toMatchObject({
+    name: product.name, category, volume, sourceUrl: listingUrl,
+    checkedAt: "2026-12-07T22:57:23.569Z",
+    evidenceUrl: "https://m.gsshop.com/prd/prd.gs?prdid=1089037911",
+    hydrationSignal: true,
+  });
+  expect(historical.ingredients).toHaveLength(37);
+  expect(createHash("sha256").update(JSON.stringify(historical)).digest("hex")).toBe(evidenceHash);
+  expect(Object.hasOwn(publishedFormulas, id)).toBe(false);
+  expect(readOfficialFormula(null, product)).toBeNull();
+  // Replay the original assertion with the exact historic record in memory
+  // only, and verify that the live hold is restored afterwards.
+  publishedFormulas[id] = historical;
+  let replayed;
+  try {
+    replayed = readOfficialFormula(null, product, Date.parse(historical.checkedAt));
+  } finally {
+    delete publishedFormulas[id];
+  }
+  expect(replayed).toBe(historical);
+  expect(readOfficialFormula(null, product)).toBeNull();
+}
+
+function assertListedPublicationVisibility(id, product) {
+  expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
+}
 
 test.each([
   ["listed:3c72e396ec81a9fbfafb317c", "cleanser", "200ml", "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248603"],
@@ -114,7 +160,10 @@ test.each([
   expect(searchRoutineProducts(query, 12, false, [category]).matches).toContain(product);
   expect(searchRoutineProducts(query, 12, false, [category === "serum" ? "toner" : "serum"]).matches).not.toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(Boolean(readOfficialFormula(null, product))).toBe(PUBLISHED_FORMULA_LISTED_IDS.has(id));
+  const assertVisibility = id === "listed:20d005cb1e8a190fd238db7b" &&
+    recheckArchive.products[id]?.currentlyActive === false
+    ? assertSalsarangHistoricalHold : assertListedPublicationVisibility;
+  assertVisibility(id, product, category, volume, listingUrl);
   expect(products.some(candidate => candidate.id === id)).toBe(false);
 });
 
