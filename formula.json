@@ -1010,8 +1010,6 @@
     "lookup:beplain:1": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1026,18 +1024,29 @@
           "allMatchExpected": false
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 시카풀 앰플",
       "volume": "30ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=1",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "formulaGuardVersion": 1
     },
     "lookup:beplain:10738943": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1052,18 +1061,29 @@
           "allMatchExpected": false
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 녹두 모공 타이트업 세럼",
       "volume": "30ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10738943",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "formulaGuardVersion": 1
     },
     "lookup:beplain:10738967": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1078,12 +1098,25 @@
           "allMatchExpected": false
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 선뮤즈 톤업&코렉팅 매트 선크림",
       "volume": "50ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10738967",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "formulaGuardVersion": 1
     },
     "lookup:beplain:10738991": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -1691,11 +1724,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-01T18:59:20.447Z",
+      "unresolvedSince": "2027-01-01T23:49:59.994Z",
       "name": "바이오던스 캐비어 피디알엔 젤리 세럼 미스트",
       "volume": "50ml",
       "officialUrl": "https://www.biodance.co.kr/product/%EB%BF%8C%EB%A6%AC%EB%8A%94-%EA%B2%94%EB%A7%88%EC%8A%A4%ED%81%AC-%EC%BA%90%EB%B9%84%EC%96%B4-%ED%94%BC%EB%94%94%EC%95%8C%EC%97%94-%EC%A0%A4%EB%A6%AC-%EC%84%B8%EB%9F%BC-%EB%AF%B8%EC%8A%A4%ED%8A%B8-50ml/570/",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -8618,7 +8651,7 @@
       "name": "달바 시그니처 안티에이징 탄력 스프레이 앰플 12%",
       "volume": "60ml",
       "officialUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000814",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -27125,11 +27158,11 @@
           "allMatchExpected": true
         }
       },
-      "unresolvedSince": "2027-01-01T17:39:17.772Z",
+      "unresolvedSince": "2027-01-01T23:49:59.994Z",
       "name": "네오젠 리얼 바쿠치올 퍼밍 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%EB%B0%94%EC%BF%A0%EC%B9%98%EC%98%AC-%ED%8D%BC%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/720/",
-      "attemptedAt": "2027-01-01T17:39:17.772Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -33115,7 +33148,7 @@
       "name": "편강율 약산성 클렌징 워터",
       "volume": "290ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%95%BD%EC%82%B0%EC%84%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-290ml/187/",
-      "attemptedAt": "2027-01-01T17:39:17.772Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44928,7 +44961,7 @@
       "name": "에스네이처 아쿠아 365 유브이 글로우 핏 톤업선",
       "volume": "40ml",
       "officialUrl": "https://www.snature.co.kr/product/detail.html?product_no=225",
-      "attemptedAt": "2027-01-01T17:39:17.772Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -71439,7 +71472,7 @@
       "name": "엠브리올리스 미셀라 로션",
       "volume": "250ml",
       "officialUrl": "https://embryolissekorea.com/product/%EB%AF%B8%EC%85%80%EB%9D%BC-%EB%A1%9C%EC%85%98-250ml/15/",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -110892,7 +110925,7 @@
       "name": "이지듀 EGF 베리어 리페어 클렌저",
       "volume": "150ml",
       "officialUrl": "https://www.easydew.co.kr/product/egf-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/2283/",
-      "attemptedAt": "2027-01-01T18:59:20.447Z",
+      "attemptedAt": "2027-01-01T23:49:59.994Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -117935,12 +117968,10 @@
       "lookup:jmsolution:3262",
       "lookup:jmsolution:3263",
       "lookup:jmsolution:3264",
-      "lookup:neogen:720",
       "lookup:neogen:75",
       "lookup:neogen:76",
       "lookup:neogen:78",
       "lookup:neogen:83",
-      "lookup:pyunkangyul:187",
       "lookup:pyunkangyul:189",
       "lookup:pyunkangyul:195",
       "lookup:pyunkangyul:712",
@@ -117964,13 +117995,9 @@
       "lookup:skinnlab:66",
       "lookup:skinnlab:67",
       "lookup:skinnlab:84",
-      "lookup:snature:225",
       "lookup:snature:227",
       "lookup:snature:229",
       "lookup:swanicoco:270",
-      "lookup:beplain:1",
-      "lookup:beplain:10738943",
-      "lookup:beplain:10738967",
       "lookup:beplain:10738991",
       "lookup:beplain:10738992",
       "lookup:beplain:10739022",
@@ -117980,7 +118007,6 @@
       "lookup:beplain:165",
       "lookup:beplain:34",
       "lookup:beplain:89",
-      "lookup:biodance:570",
       "lookup:blancdoux:234",
       "lookup:blancdoux:250",
       "lookup:blancdoux:29",
@@ -117993,9 +118019,7 @@
       "lookup:christina:67",
       "lookup:christina:79",
       "lookup:curecode:41",
-      "lookup:dalba:1000000814",
       "lookup:dalba:1000000859",
-      "lookup:easydew:2283",
       "lookup:easydew:2285",
       "lookup:easydew:2347",
       "lookup:easydew:2348",
@@ -118004,7 +118028,6 @@
       "lookup:easydew:2770",
       "lookup:easydew:2843",
       "lookup:easydew:2877",
-      "lookup:embryolisse:15",
       "lookup:embryolisse:30",
       "lookup:fraijour:179",
       "lookup:fraijour:180",
