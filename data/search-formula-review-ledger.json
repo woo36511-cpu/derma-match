@@ -143086,6 +143086,171 @@
         "productionVerified": false
       },
       "next": "No re-research 18 reviewed entries. Check #1471 and stage eight after prerequisites; investigate actual 46 individually, and distinguish historical 217 archive-only. Do not release hard holds without exact independent evidence. No deployment or recommendation approval by formula role."
+    },
+    "latestChangeSignalReview20270101_2253": {
+      "checkedAt": "2027-01-01T13:53:00Z",
+      "artifactId": 18401649053,
+      "priorStagedHead": "8dcea7d1c5b2766fb2ea13c6c5ed85336421407c",
+      "newStagedHead": "8fdf5650d038b7463120cc3435172e48414046e0",
+      "stagedCandidateBefore": 652,
+      "stagedCandidateAfter": 653,
+      "stagedAdded": 1,
+      "priorLiveOutputLost": 0,
+      "priorLiveOutputChanged": 0,
+      "archiveBaselineIds": 220,
+      "archiveCandidateIds": 262,
+      "archiveBaselineIdLoss": 0,
+      "remainingActiveHolds": 45,
+      "observations": [
+        {
+          "id": "lookup:bioderma:1237",
+          "name": "바이오더마 세비엄 포어 리파이너",
+          "category": "moisturizer",
+          "volume": "30ml",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1237",
+          "ingredientHash": "4d354f9ceae9c75bffeb95a88418c6a9a559d12e2dbf304ffec2f7a26f0d6b30",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-01T02:16:07.753Z",
+          "identityDiagnostic": null,
+          "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
+          "observedIngredientHash": "ccec1c2f6ac13f1afd6e283b2cede5c33fbda2bee5aa6bbaf72f0a6df4aed11d",
+          "formulaChanged": true,
+          "status": "hold_pending_fresh_current_label",
+          "ingredientCount": 33,
+          "sourceMatch": "NAOS Korea official alternate exact product_no URL and SSG statutory NAOS Korea 30ml all 33 exact ordered old hash, but official cache 4 months old and SSG cache 2 months old. Collector newer observed squalane signal not in old disclosure; no current full conflicting raw declaration; no refresh.",
+          "additionalSources": [
+            "https://naosmall.kr/product/detail.html?cate_no=0&display_group=0&product_no=1237",
+            "https://www.ssg.com/item/itemView.ssg?itemId=1000578875010"
+          ]
+        },
+        {
+          "id": "lookup:carenology:193",
+          "name": "케어놀로지 리블루 밸런싱 크림 인 미스트",
+          "category": "toner",
+          "volume": "120ml",
+          "sourceUrl": "https://carenology95.com/product/%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%AC%EB%A6%BC-%EC%9D%B8-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/193/",
+          "ingredientHash": "59b7a80125980c582c8425f6001bc315b05ae4519347d71065cfa2ee5511c0bf",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-01T12:58:56.057Z",
+          "identityDiagnostic": null,
+          "lastAttemptStatus": null,
+          "observedIngredientHash": "b1521b1f6397577b58a65864b0edddda858245886e6baa25e150b3f8d7937120",
+          "formulaChanged": true,
+          "status": "hold_pending_fresh_current_label",
+          "ingredientCount": 22,
+          "sourceMatch": "full 22 exact ordered old hash on official page (indexed 2-3 months ago); newer collector reports additional niacinamide and ceramide NP signals absent from old page. No post-hold current conflicting declaration raw text, do not refresh timestamp.",
+          "additionalSource": "https://carenology95.com/product/detail.html?cate_no=42&display_group=1&product_no=193"
+        },
+        {
+          "id": "listed:ad2c21b50aca72b095d2b402",
+          "name": "울트라브이 리뉴덤 플러스 50ml",
+          "category": "moisturizer",
+          "volume": "50ml",
+          "sourceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+          "ingredientHash": "ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-01T11:29:17.017Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 0,
+              "values": [],
+              "truncated": false,
+              "allMatchExpected": false
+            },
+            "volumes": {
+              "count": 0,
+              "values": [],
+              "truncated": false,
+              "allMatchExpected": false
+            }
+          },
+          "lastAttemptStatus": null,
+          "observedIngredientHash": "c77047a4a38c202ff054dcc288824a43b297d327471172609abb98a3d39dd64a",
+          "formulaChanged": true,
+          "status": "exact_domestic_full_disclosure_rechecked_staged",
+          "pageRetrieved": "2027-01-01T13:52:00Z",
+          "pageRecency": "web tool reported crawled 4 days ago; full statutory declaration directly inspected today",
+          "ingredientCount": 44,
+          "parsedFullHash": "ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987",
+          "parsedFirst29Hash": "c77047a4a38c202ff054dcc288824a43b297d327471172609abb98a3d39dd64a",
+          "cause": "The observed hash equals precisely the first 29 of the complete 44-ingredient legal table; second continuation row has 15 entries. Concatenated exact ordered full list equals historical hash, same domestic product/50 mL, New&New and UVDRK. No ingredient change. Need narrow continuation-row extractor fixture with exact product identity and conflict negatives, no broad parser relaxation.",
+          "stagedBranch": "formula/tirtir-uiq-nomadia-eight-rechecks-20270101",
+          "stagedHead": "8fdf5650d038b7463120cc3435172e48414046e0"
+        },
+        {
+          "id": "listed:6f51763e793703577259a336",
+          "name": "유리피부 라이스 크리미 수분 로션 210ml",
+          "category": "moisturizer",
+          "volume": "210ml",
+          "sourceUrl": "https://www.yuripibu.com/product/2ea-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%AC%EB%AF%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98-210ml/119/category/92/display/1/",
+          "ingredientHash": "207a2cf0909a921b110e33d7f70fc984b1f4d5649292a455da4f3fb95e80c3c2",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T08:33:01.282Z",
+          "identityDiagnostic": null,
+          "lastAttemptStatus": "official_source_unavailable",
+          "observedIngredientHash": "3a3af230038b715432052eb1e9fe02698fb0804dcf89b27e0deea03f497d05d4",
+          "formulaChanged": true,
+          "status": "hold_exact_current_210ml_declaration_unconfirmed",
+          "sourceMatch": "source URL explicitly 2EA, observed formula change and identity mismatch. Search exact 210ml with ingredient disclosure returned no independent usable source in this round; do not infer same formulation."
+        },
+        {
+          "id": "listed:2b2df789210f0bd5c2bc3c6c",
+          "name": "톤28 히알시카 크림",
+          "category": "moisturizer",
+          "volume": "50g",
+          "sourceUrl": "https://www.toun28.com/renew/product/1271",
+          "ingredientHash": "4354ef3e660f856caba500d493a86ed22f3a9e603c827586fed651a9973fba39",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T11:29:17.017Z",
+          "identityDiagnostic": null,
+          "lastAttemptStatus": "official_source_unavailable",
+          "observedIngredientHash": "ab447c04404c94f19319b0d1c4e38710e44f96148482be69925614fa647a92fe",
+          "formulaChanged": true,
+          "status": "hold_exact_SKU_equivalence_unconfirmed",
+          "ingredientCount": 51,
+          "sourceMatch": "alternate official 1571 yesterday-crawled 50g exact 51 including listed amounts and same declared Haenam404 name; sets 2404/2108 also show same declaration. Original SKU1271 inaccessible. Cannot infer same current SKU or dismiss contradictory observed hash; preserve hold absent explicit same-version SKU evidence.",
+          "additionalSources": [
+            "https://www.toun28.com/renew/product/1571",
+            "https://www.toun28.com/renew/product/2404",
+            "https://www.toun28.com/renew/product/2108"
+          ]
+        },
+        {
+          "id": "listed:b51be60b5e4adce3143e95f0",
+          "name": "트러블레스 마일드 젤 클렌저",
+          "category": "cleanser",
+          "volume": "120ml",
+          "sourceUrl": "https://www.troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/32/category/42/display/1/",
+          "ingredientHash": "bff1f6b419324e2e798115c4ac18b869860c88300b1f46067e9a7a1e502f05f9",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-01T11:29:17.017Z",
+          "identityDiagnostic": {
+            "names": {
+              "count": 1,
+              "values": [
+                "트러블레스 마일드 젤 클렌저 120ml"
+              ],
+              "truncated": false,
+              "allMatchExpected": true
+            },
+            "volumes": {
+              "count": 0,
+              "values": [],
+              "truncated": false,
+              "allMatchExpected": false
+            }
+          },
+          "lastAttemptStatus": null,
+          "observedIngredientHash": "8b771fab9fbd8b46d2744d1eaa8bf0002e535018b9e201e3c116146e34124475",
+          "formulaChanged": true,
+          "status": "hold_confirmed_order_change",
+          "ingredientCountOld": 32,
+          "ingredientCountNew": 32,
+          "newObservedHash": "8b771fab9fbd8b46d2744d1eaa8bf0002e535018b9e201e3c116146e34124475",
+          "sourceMatch": "today-crawled same exact 120ml lawful Korean declaration, NOWCOS / STRONGPLUS; salicylic acid position 5→11 and 27 positions differ; observed hash matches full current ordered list. Keep old hash/approval history intact, do not carry approval to new hash. Need current formula version as separate reviewed record with existing archive and recommendation evaluation."
+        }
+      ],
+      "notes": "No new recommendation approval or production deployment. Staged nine rechecks serially queued behind #1471; do not open overlapping PR; only full CI/replay/mergeable and five-status guard. Other five examined IDs remain held. Cached older sources cannot resolve genuinely newer conflicting observations."
     }
   }
 }
