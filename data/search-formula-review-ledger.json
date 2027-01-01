@@ -139117,7 +139117,177 @@
             "checkedAt": "2027-01-01T09:54:42Z"
           }
         ],
-        "approvalEffect": "none"
+        "approvalEffect": "none",
+        "qualificationPreview": {
+          "head": "3b8faf5b091687958b8988d53cda5b4eb0a5a1f0",
+          "reportArtifact": 18394776121,
+          "unifiedQueueArtifact": 18394527861,
+          "basicProposalArtifact": 18394107410,
+          "actualRuntimeCheckForChangedHeadRows": 6,
+          "matchingHash": 9,
+          "strictHolding": 9,
+          "newBasicProposals": 3,
+          "existingBasicApprovalRows": 4,
+          "policyReviewRows": 2,
+          "reason": "9개 해시 모두 평가 입력에 존재. 퓨리토 3개 실제 기본관리 제안에 포함됐으나 main 승인 원장에 없음. 네이처리퍼블릭 3개의 해시는 같은 PR에 이미 입력돼 있었으며 새 확인일 변경은 후속 브랜치에만 있음.",
+          "pHObservation": {
+            "id": "listed:d535a0e52a853fdd4622c8fe",
+            "sourceUrl": "https://www.toun28.com/renew/product/1499",
+            "manufacturerClaim": {
+              "min": 4,
+              "max": 6,
+              "method": null
+            },
+            "status": "optional_evidence_pending_measured_method",
+            "rankingEffect": "none"
+          },
+          "rows": [
+            {
+              "id": "listed:6ecd42abffa6a7ad7fc98a7d",
+              "stagedNatureRepublicNotIncludedInHead": false,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "3ddf6492240ab17c6c8a7cb81ddd561bb74de0be516d7b4b749f3939ab0e91d5",
+                "lane": "ready_basic",
+                "reason": "runtime_validated_proposal",
+                "proposed": true,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": false,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:2b62882fc63c04dbcc79bd05",
+              "stagedNatureRepublicNotIncludedInHead": false,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "dc0ef2c8b48c092099c5cdef04a1b0cfb55c4809bf8de9f970fcb53e906f0d47",
+                "lane": "ready_basic",
+                "reason": "runtime_validated_proposal",
+                "proposed": true,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": false,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:c7fa8bd286012d5700efd9a4",
+              "stagedNatureRepublicNotIncludedInHead": false,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "3a54ac98524affb030eda9f86e52c8029ca65876a717aee2dd93650bb1eabee6",
+                "lane": "ready_basic",
+                "reason": "runtime_validated_proposal",
+                "proposed": true,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": false,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:d535a0e52a853fdd4622c8fe",
+              "stagedNatureRepublicNotIncludedInHead": false,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "069e325643a31360ba141f6655b72c2593517c1d6a76b4bf56f867211af11581",
+                "lane": "policy_review",
+                "reason": "active_or_ingredient_review",
+                "proposed": false,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": false,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:f468f4efc2fa24627c330286",
+              "stagedNatureRepublicNotIncludedInHead": false,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "2afc9363b34f1dafdf3966de134938da3c26a639cda273a33e789dd252f20e42",
+                "lane": "existing_basic_registry",
+                "reason": "reviewed_basic",
+                "proposed": false,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": true,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:036844a126de0025d97b2625",
+              "stagedNatureRepublicNotIncludedInHead": false,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "0e817c6bd1de5acef37cab5bbec4107dc507c86126e7a4afc6addcc00ec94c66",
+                "lane": "existing_basic_registry",
+                "reason": "reviewed_basic",
+                "proposed": false,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": true,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:26dcabf5db4dd8d196f5c1a5",
+              "stagedNatureRepublicNotIncludedInHead": true,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "388a16dcd3c9bfbf736a91ec11eff63b9d090cfbea658496c692ff64a2a977af",
+                "lane": "existing_basic_registry",
+                "reason": "reviewed_basic",
+                "proposed": false,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": true,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:362e13595101911d2e2eb6e0",
+              "stagedNatureRepublicNotIncludedInHead": true,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "d5be88e9791833318793f1905f50607ec8dd8437506deb2d4edf24c4d55e8bbd",
+                "lane": "policy_review",
+                "reason": "active_or_ingredient_review",
+                "proposed": false,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": false,
+                "catalogRecommendationApprovals.json": false
+              }
+            },
+            {
+              "id": "listed:c5fbfbab9ee2b2819a452f7d",
+              "stagedNatureRepublicNotIncludedInHead": true,
+              "matchesEvaluationFormulaHash": true,
+              "qualificationPreview": {
+                "formulaHash": "d28e946961918241625f31ef167bae0d89d90380818c5c191049f2847915e63a",
+                "lane": "existing_basic_registry",
+                "reason": "reviewed_basic",
+                "proposed": false,
+                "status": "hold"
+              },
+              "registryMain": {
+                "basicCareRecommendationApprovals.json": true,
+                "catalogRecommendationApprovals.json": false
+              }
+            }
+          ]
+        }
       }
     }
   }
