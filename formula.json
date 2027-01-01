@@ -14209,7 +14209,7 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T11:29:17.017Z",
+      "lastAttemptAt": "2027-01-01T17:29:08.619Z",
       "lastAttemptEvidence": {
         "declarationState": null,
         "observedIngredientHash": null,
@@ -14221,7 +14221,7 @@
       "name": "일리윤 세라마이드 아토 젠틀 스킨 클렌져",
       "volume": "400ml",
       "officialUrl": "https://www.illiyoon.com/product/detail.html?product_no=224",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1
     },
     "lookup:illiyoon:90": {
@@ -16893,7 +16893,7 @@
       "name": "카이네 라벤더 PDRN 리바이탈라이징 토너",
       "volume": "300ml",
       "officialUrl": "https://kaine.co.kr/product/%EC%B9%B4%EC%9D%B4%EB%84%A4-%EB%9D%BC%EB%B2%A4%EB%8D%94-pdrn-%EB%A6%AC%EB%B0%94%EC%9D%B4%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95-%ED%86%A0%EB%84%88/38/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -17701,7 +17701,7 @@
       "name": "랩클 휴대하기 좋은 대용량 랩클 에어 펜스 선스틱 SPF50+",
       "volume": "22g",
       "officialUrl": "https://thelabcle.com/product/%EB%9E%A9%ED%81%B4-%ED%9C%B4%EB%8C%80%ED%95%98%EA%B8%B0-%EC%A2%8B%EC%9D%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%9E%A9%ED%81%B4-%EC%97%90%EC%96%B4-%ED%8E%9C%EC%8A%A4-%EC%84%A0%EC%8A%A4%ED%8B%B1-22g-spf50/101/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -26796,11 +26796,29 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "7ffb2f4a3b2e92bb22cee11b139a024558444441a04c9f5944e8a263fbb71455",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T17:29:08.619Z",
       "name": "네오젠 에이클리어 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.neogenlab.co.kr/product/%EC%97%90%EC%9D%B4%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%84%B8%EB%9F%BC-30ml/489/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -32868,7 +32886,7 @@
       "name": "편강율 약산성 모공 딥 클렌징폼",
       "volume": "100ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AA%A8%EA%B3%B5-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-100ml/134/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38154,10 +38172,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "80g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 사카로 광채 탄력 크림",
       "volume": "80g",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76999",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -61077,12 +61111,32 @@
       "name": "제이엠솔루션 더마 케어 세라마이드 클렌징 워터 클리어",
       "volume": "500ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3003",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z"
+      "lastAttemptAt": "2027-01-01T17:29:08.619Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:jmsolution:997": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -65853,7 +65907,7 @@
       "name": "프레쥬 유주 허니 인리치드 크림",
       "volume": "50ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%9C%A0%EC%A3%BC-%ED%97%88%EB%8B%88-%EC%9D%B8%EB%A6%AC%EC%B9%98%EB%93%9C-%ED%81%AC%EB%A6%BC-50ml/54/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -66588,7 +66642,7 @@
       "name": "아리얼 콤부차 너리싱 크림",
       "volume": "60ml",
       "officialUrl": "https://ariul.co.kr/product/%EC%BD%A4%EB%B6%80%EC%B0%A8-%EB%84%88%EB%A6%AC%EC%8B%B1-%ED%81%AC%EB%A6%BC-60-ml/527/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "0b104d766a4d059bcbf1dbc6c6a33a2d81bb70381015dd150eef71d857d0dc53",
       "formulaChanged": false
@@ -67570,7 +67624,7 @@
       "name": "코이 솔리드 플래티넘 nmn 유쓰 리뉴얼 크림",
       "volume": "10g",
       "officialUrl": "https://koybeauty.kr/product/%EC%86%94%EB%A6%AC%EB%93%9C-%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98-nmn-%EC%9C%A0%EC%93%B0-%EB%A6%AC%EB%89%B4%EC%96%BC-%ED%81%AC%EB%A6%BC-10g/1219/",
-      "attemptedAt": "2027-01-01T11:29:17.017Z",
+      "attemptedAt": "2027-01-01T17:29:08.619Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -116252,7 +116306,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76999",
       "lookup:sidmool:77006",
       "lookup:sidmool:77007",
       "lookup:sidmool:77215",
@@ -116268,11 +116321,9 @@
       "lookup:torriden:2461",
       "lookup:torriden:2468",
       "lookup:torriden:2469",
-      "lookup:jmsolution:3003",
       "lookup:jmsolution:3518",
       "lookup:jmsolution:3712",
       "lookup:jmsolution:997",
-      "lookup:neogen:489",
       "lookup:neogen:490",
       "lookup:neogen:494",
       "lookup:neogen:528",
@@ -116280,14 +116331,11 @@
       "lookup:zipiderm:54",
       "lookup:zipiderm:55",
       "lookup:zipiderm:56",
-      "lookup:ariul:527",
-      "lookup:fraijour:54",
       "lookup:fraijour:60",
       "lookup:fraijour:62",
       "lookup:fraijour:67",
       "lookup:fraijour:70",
       "lookup:fraijour:76",
-      "lookup:illiyoon:224",
       "lookup:illiyoon:90",
       "lookup:illiyoon:96",
       "lookup:illiyoon:98",
@@ -116303,7 +116351,6 @@
       "lookup:isntree:600",
       "lookup:isntree:610",
       "lookup:jmsolution:1309",
-      "lookup:kaine:38",
       "lookup:kaine:42",
       "lookup:kaine:44",
       "lookup:klavuu:447",
@@ -116317,10 +116364,8 @@
       "lookup:klavuu:806",
       "lookup:klavuu:807",
       "lookup:klavuu:888",
-      "lookup:koy:1219",
       "lookup:koy:352",
       "lookup:koy:392",
-      "lookup:labcle:101",
       "lookup:labcle:165",
       "lookup:labcle:51",
       "lookup:logicallyskin:11",
@@ -116396,7 +116441,6 @@
       "lookup:primera:90",
       "lookup:primera:93",
       "lookup:primera:98",
-      "lookup:pyunkangyul:134",
       "lookup:pyunkangyul:658",
       "lookup:pyunkangyul:659",
       "lookup:pyunkangyul:699",
