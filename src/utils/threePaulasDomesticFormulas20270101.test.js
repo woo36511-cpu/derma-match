@@ -1,7 +1,7 @@
 import { createHash } from "crypto";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import sources from "../data/listedFormulaSources.json";
-import basicApprovals from "../data/basicCareRecommendationApprovals.json";
+import { expectExactBasicCareTransition } from "./domesticFormulaApprovalTransitionTestHelper";
 import generalApprovals from "../data/catalogRecommendationApprovals.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getRoutineLookupProduct, exactRoutineLookupProducts, searchRoutineProducts } from "./routineLookup";
@@ -39,7 +39,7 @@ const reviewed = [
 ];
 const hash = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
 
-test.each(reviewed)("preserves the exact domestic ordered formula and lookup identity for $id", ({id, category, volume, count, formulaHash, ingredientHash, checkedAt}) => {
+test.each(reviewed)("preserves the exact domestic ordered formula and lookup identity for $id", async ({id, category, volume, count, formulaHash, ingredientHash, checkedAt}) => {
   const product = getRoutineLookupProduct(id);
   const formula = formulas[id];
   const source = sources[id];
@@ -58,7 +58,7 @@ test.each(reviewed)("preserves the exact domestic ordered formula and lookup ide
   expect(readOfficialFormula(null, {...product, sourceMarket: "US"}, now)).toBeNull();
   const slot = category === "moisturizer" ? "cream" : category;
   for (const level of [1, 5, 10]) expect(getRankedProductCandidates(slot, level).some(p => p.id === id)).toBe(false);
-  expect(JSON.stringify(basicApprovals)).not.toContain(id);
+  await expectExactBasicCareTransition(id, slot, formula);
   expect(JSON.stringify(generalApprovals)).not.toContain(id);
 });
 
