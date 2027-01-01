@@ -13392,10 +13392,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "헤이미쉬 RX 히알루론산 리치 휩드 크림",
       "volume": "50ml",
       "officialUrl": "https://eheimish.com/product/detail.html?product_no=47",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -13978,12 +13992,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-27T09:03:02.976Z",
       "name": "일리윤 울트라 리페어 인텐시브 케어 크림",
       "volume": "200ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%EC%BC%80%EC%96%B4-%ED%81%AC%EB%A6%BC-200ml/169/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1
     },
     "lookup:illiyoon:170": {
@@ -16515,10 +16536,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "카이네 그린 핏 프로 선 (혼합자차 선크림 SPF50+ PA++++)",
       "volume": "55ml",
       "officialUrl": "https://kaine.co.kr/product/%EC%B9%B4%EC%9D%B4%EB%84%A4-%EA%B7%B8%EB%A6%B0-%ED%95%8F-%ED%94%84%EB%A1%9C-%EC%84%A0-%ED%98%BC%ED%95%A9%EC%9E%90%EC%B0%A8-%EC%84%A0%ED%81%AC%EB%A6%BC-spf50-pa/20/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -22669,10 +22704,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "미구하라 바이탈 샤인 인텐시브 크림",
       "volume": "30ml",
       "officialUrl": "https://www.miguhara.com/product/%EB%B0%94%EC%9D%B4%ED%83%88-%EC%83%A4%EC%9D%B8-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%ED%81%AC%EB%A6%BC-30ml/1137/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -24824,10 +24873,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "시카치드 릴리프 크림 48ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "니들리 시카치드 릴리프 크림",
       "volume": "48ml",
       "officialUrl": "https://needly.co.kr/product/detail.html?product_no=163",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -25969,11 +26034,29 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "c5f0e0ed9cd08b2d262816bb9ddc49e6ff75e85c11ded2ae94f4b6e97cce21ac",
-      "unresolvedSince": "2027-01-01T05:16:00.378Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "260ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "네오젠 콜라제니끄 콜라겐 앰플",
       "volume": "260ml",
       "officialUrl": "https://www.neogenlab.co.kr/product/%EC%BD%9C%EB%9D%BC%EC%A0%9C%EB%8B%88%EB%81%84-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%95%B0%ED%94%8C-260ml/295/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -32520,10 +32603,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "얼티밋 진정 솔루션 토너 110ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "편강율 얼티밋 진정 솔루션 토너",
       "volume": "110ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%96%BC%ED%8B%B0%EB%B0%8B-%EC%A7%84%EC%A0%95-%EC%86%94%EB%A3%A8%EC%85%98-%ED%86%A0%EB%84%88-110ml/497/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -37912,10 +38011,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "80ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 카렌듈라 앰플 수분크림",
       "volume": "80ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77189",
-      "attemptedAt": "2026-12-31T18:45:57.560Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -47558,10 +47673,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "인요에 아미노산 쌀 도우 클렌징 폼 120ML"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "인요에 아미노산 쌀 도우 클렌징 폼",
       "volume": "120ml",
       "officialUrl": "https://inyoe.co.kr/product/%EC%9D%B8%EC%9A%94%EC%97%90-%EC%95%84%EB%AF%B8%EB%85%B8%EC%82%B0-%EC%8C%80-%EB%8F%84%EC%9A%B0-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/16/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -57459,12 +57590,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-22T15:01:22.031Z",
       "name": "이즈앤트리 머그워트 카밍 크림",
       "volume": "50ml",
       "officialUrl": "https://isntree.com/product/%EB%A8%B8%EA%B7%B8%EC%9B%8C%ED%8A%B8-%EC%B9%B4%EB%B0%8D-%ED%81%AC%EB%A6%BC-50ml/152/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1
     },
     "lookup:isntree:154": {
@@ -113722,11 +113860,8 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:77189",
       "lookup:sidmool:77190",
       "lookup:sidmool:77191",
-      "lookup:neogen:295",
-      "lookup:pyunkangyul:497",
       "lookup:pyunkangyul:498",
       "lookup:pyunkangyul:499",
       "lookup:tyf:27",
@@ -113739,25 +113874,20 @@
       "lookup:curest:90",
       "lookup:fraijour:42",
       "lookup:fraijour:43",
-      "lookup:heimish:47",
       "lookup:heimish:50",
       "lookup:heimish:70",
       "lookup:heimish:71",
       "lookup:heimish:72",
-      "lookup:illiyoon:169",
       "lookup:illiyoon:170",
       "lookup:illiyoon:171",
       "lookup:illiyoon:174",
       "lookup:illiyoon:175",
-      "lookup:inyoe:16",
-      "lookup:isntree:152",
       "lookup:isntree:154",
       "lookup:isntree:16",
       "lookup:isntree:572",
       "lookup:isntree:582",
       "lookup:isntree:583",
       "lookup:jmsolution:1307",
-      "lookup:kaine:20",
       "lookup:kaine:21",
       "lookup:kaine:22",
       "lookup:kaine:24",
@@ -113768,7 +113898,6 @@
       "lookup:menokin:170",
       "lookup:menokin:174",
       "lookup:menokin:175",
-      "lookup:miguhara:1137",
       "lookup:miguhara:1147",
       "lookup:miguhara:1299",
       "lookup:miguhara:219",
@@ -113778,7 +113907,6 @@
       "lookup:miguhara:313",
       "lookup:miguhara:314",
       "lookup:miguhara:319",
-      "lookup:needly:163",
       "lookup:needly:164",
       "lookup:needly:197",
       "lookup:needly:205",
