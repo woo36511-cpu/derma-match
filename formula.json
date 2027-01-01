@@ -14015,12 +14015,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-27T09:03:02.976Z",
       "name": "일리윤md 레드이치 케어크림",
       "volume": "330ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4md-%EB%A0%88%EB%93%9C%EC%9D%B4%EC%B9%98-%EC%BC%80%EC%96%B4%ED%81%AC%EB%A6%BC-330ml/170/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1
     },
     "lookup:illiyoon:171": {
@@ -29181,10 +29188,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "원데이즈유 센테놀 EX 크림 365",
       "volume": "80ml",
       "officialUrl": "https://onedaysyou.com/product/detail.html?product_no=1068",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -29819,11 +29840,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[항산화세안]온그리디언츠 버터플라이피 클렌징 볼 110g"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "온그리디언츠 버터플라이피 클렌징 볼",
       "volume": "110g",
       "officialUrl": "https://www.ongredients.co.kr/product/detail.html?product_no=108",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44378,10 +44415,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "상세페이지 참조"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "토리든 다이브인 프로 저분자 히알루론산 글로우 세럼",
       "volume": "120ml",
       "officialUrl": "https://torriden.com/goods/goods_view.php?goodsNo=463",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44971,10 +45024,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "백 투 아이슬란드 클렌징 폼 120ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "땡큐파머 백 투 아이슬란드 클렌징 폼",
       "volume": "120ml",
       "officialUrl": "https://tyfmall.co.kr/product/%EB%B0%B1-%ED%88%AC-%EC%95%84%EC%9D%B4%EC%8A%AC%EB%9E%80%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-120ml/27/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50000,10 +50069,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "메노킨 30초 글로우 앤 클리어 젤 선크림 모이스트",
       "volume": "50ml",
       "officialUrl": "https://menokin.co.kr/product/%EB%A9%94%EB%85%B8%ED%82%A8-30%EC%B4%88-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%95%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%A0%A4-%EC%84%A0%ED%81%AC%EB%A6%BC-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B850ml/170/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50076,12 +50159,32 @@
       "name": "제이엠솔루션 재팬 H9 히아루로닉 앰플 클렌징 워터 아쿠아",
       "volume": "500ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=1307",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z"
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:nomadia:11": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -60990,18 +61093,30 @@
     "lookup:skinfood:1982": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:15:45.215Z",
-      "unresolvedSince": "2026-12-31T18:45:57.560Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "200ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "스킨푸드 블랙슈가 퍼펙트 클렌징 오일",
       "volume": "200ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=1982",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:skinfood:817": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -63503,10 +63618,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "프레쥬 프로 모이스처 인텐시브 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "프레쥬 프로 모이스처 인텐시브 크림",
       "volume": "50ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%ED%94%84%EB%A1%9C-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EC%9D%B8%ED%85%90%EC%8B%9C%EB%B8%8C-%ED%81%AC%EB%A6%BC-50ml/42/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -68708,12 +68839,34 @@
       "name": "나인위시스 비건 화이트 톤업 크림 SPF21",
       "volume": "50ml",
       "officialUrl": "https://www.9wishes.shop/product/%EB%B9%84%EA%B1%B4-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%86%A4%EC%97%85-%ED%81%AC%EB%A6%BC-spf21-50ml/177/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z"
+      "lastAttemptAt": "2027-01-01T15:59:31.038Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 1,
+            "values": [
+              "비건 화이트 톤업 크림 SPF21 50ml"
+            ],
+            "truncated": false,
+            "allMatchExpected": true
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:ninewishes:280": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -113864,21 +114017,16 @@
       "lookup:sidmool:77191",
       "lookup:pyunkangyul:498",
       "lookup:pyunkangyul:499",
-      "lookup:tyf:27",
       "lookup:tyf:28",
-      "lookup:skinfood:1982",
       "lookup:skinfood:676",
-      "lookup:torriden:463",
       "lookup:torriden:467",
       "lookup:curest:89",
       "lookup:curest:90",
-      "lookup:fraijour:42",
       "lookup:fraijour:43",
       "lookup:heimish:50",
       "lookup:heimish:70",
       "lookup:heimish:71",
       "lookup:heimish:72",
-      "lookup:illiyoon:170",
       "lookup:illiyoon:171",
       "lookup:illiyoon:174",
       "lookup:illiyoon:175",
@@ -113887,7 +114035,6 @@
       "lookup:isntree:572",
       "lookup:isntree:582",
       "lookup:isntree:583",
-      "lookup:jmsolution:1307",
       "lookup:kaine:21",
       "lookup:kaine:22",
       "lookup:kaine:24",
@@ -113895,7 +114042,6 @@
       "lookup:kaine:26",
       "lookup:kaine:30",
       "lookup:kaine:36",
-      "lookup:menokin:170",
       "lookup:menokin:174",
       "lookup:menokin:175",
       "lookup:miguhara:1147",
@@ -113918,7 +114064,6 @@
       "lookup:needly:272",
       "lookup:neogen:319",
       "lookup:neogen:32",
-      "lookup:ninewishes:177",
       "lookup:ninewishes:192",
       "lookup:ninewishes:216",
       "lookup:ninewishes:217",
@@ -113928,7 +114073,6 @@
       "lookup:ninewishes:256",
       "lookup:ninewishes:257",
       "lookup:ninewishes:262",
-      "lookup:onedaysyou:1068",
       "lookup:onedaysyou:165",
       "lookup:onedaysyou:169",
       "lookup:onedaysyou:174",
@@ -113940,7 +114084,6 @@
       "lookup:onedaysyou:815",
       "lookup:onedaysyou:884",
       "lookup:onedaysyou:894",
-      "lookup:ongredients:108",
       "lookup:ongredients:109",
       "lookup:ongredients:168",
       "lookup:ongredients:169",
