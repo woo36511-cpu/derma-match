@@ -144665,6 +144665,378 @@
       "fullStagedRegressionVerified": false,
       "mainChanged": false,
       "productionRequested": false
+    },
+    "latestReplay20270102_0504": {
+      "checkedAt": "2027-01-01T20:04:00Z",
+      "main": "d29d2fefcd394996306d822952b23e2753c51867",
+      "source": {
+        "run": 53183524152,
+        "artifact": 18419416866,
+        "zipSha256": "0aba3613d20cefd589a4d7ad2e2a5bb56d2fafad38760a0b2bf1df38d879e9b0",
+        "reportCheckedAt": "2027-01-01T18:59:20.447Z",
+        "products": 9445
+      },
+      "pr1472": {
+        "head": "c62cd5e150a3490f9cf7b80ee1152ec0cc4a5b0c",
+        "priorHead": "f4129e40ab8d0a52ddb2658ffee743c2699c7980",
+        "comment": 8289645691,
+        "ci": [
+          {
+            "id": 53191294754,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53191294716,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53191294693,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53191294740,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53191294706,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53191294690,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53191294733,
+            "name": "Serial Manyo evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53191294798,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "checkedAtOnly": 12,
+        "rechecks": [
+          {
+            "formulaHash": "e0ee3be5d31a3628a6216a18d740ac2fb63de24d2edd55749a154903dd6107a5",
+            "ingredientCount": 26,
+            "htmlSha256": "78421beb8332e800d2cf0ea34ce60cf45df78796915db4c43cfffa122bf3a4f6",
+            "url": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "id": "listed:cc745f54161376ec7e4d8b8a",
+            "name": "[1+1/블랙헤드제거] VDL 퓨어스테인 포어 컨트롤 클렌징오일 200ml (단품/기획)",
+            "checkedAt": "2027-01-01T18:44:08.228Z",
+            "capturedAt": "2027-01-01T18:44:08.228Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+            "evidenceUrl": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302"
+          },
+          {
+            "formulaHash": "ba9be1d73ce3ab4abc2233365ee1c1adf946e1c97941202c954ccadbe8ebbb32",
+            "ingredientCount": 53,
+            "htmlSha256": "3ad3770b0dd04707d455c377a13dbb7837136b9d882cd6d42f9061601e9d4a2b",
+            "url": "https://athebeauty.com/product/detail.html?product_no=51",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "id": "listed:55deeb13ce6014c6a5ad3443",
+            "name": "아떼 바이탈 C 좀 토닝 컨센트레이트",
+            "checkedAt": "2027-01-01T18:44:08.178Z",
+            "capturedAt": "2027-01-01T18:44:08.178Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://athebeauty.com/product/detail.html?product_no=51",
+            "evidenceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000428894770"
+          },
+          {
+            "formulaHash": "01de8fd0f2c7e29afa95522f94a5a899ebbe640edf8a4f1c834ba1a0bff735e5",
+            "ingredientCount": 20,
+            "priorLatestHold": "2027-01-01T05:16:00.378Z",
+            "url": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+            "evidenceRef": "latestReplay20270101_2349",
+            "id": "listed:bd9f7ed77d92959182ad41e3",
+            "name": "아로마티카 글로우 비타 파우더 워시 오렌지&네롤리",
+            "checkedAt": "2027-01-01T14:47:17Z",
+            "capturedAt": "2027-01-01T14:47:17Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+            "evidenceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371"
+          },
+          {
+            "id": "listed:ad2c21b50aca72b095d2b402",
+            "name": "울트라브이 리뉴덤 플러스 50ml",
+            "url": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+            "formulaHash": "ebd80365407cd5bf78555cb37cc82184d7a7e313f4fea4bb896ae7daa9eb4987",
+            "ingredientCount": 44,
+            "capturedAt": "2027-01-01T19:50:59.343Z",
+            "htmlSha256": "ae6ffb7c2735b3720b96a79f5ac9246ec7f15ecc65de26c877cf7b55e3ca0126",
+            "priorLatestHold": "2027-01-01T18:59:20.447Z",
+            "checkedAt": "2027-01-01T19:50:59.343Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043",
+            "evidenceUrl": "https://ultravcosmetic.com/goods/goods_view.php?goodsNo=1000000043"
+          },
+          {
+            "id": "listed:d21eb8d8b6b46cc9deaffa0c",
+            "name": "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml",
+            "url": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+            "formulaHash": "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795",
+            "ingredientCount": 38,
+            "capturedAt": "2027-01-01T19:50:59.974Z",
+            "htmlSha256": "e891b40d1374dce8dd4fb20e5327b824a7aadb2e16f6d5691dbf843510ec6846",
+            "priorLatestHold": "2027-01-01T18:59:20.447Z",
+            "checkedAt": "2027-01-01T19:50:59.974Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+            "evidenceUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834"
+          },
+          {
+            "formulaHash": "92f9e76e06704442bc60086a34a4c353dd085ea90e95ca9badda00f039fec6c8",
+            "ingredientCount": 46,
+            "htmlSha256": "cc094afa6c91f454762d2bd484d0fe0dbe9492130e611db9651d23d3a1acada6",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "id": "lookup:nomadia:11",
+            "name": "노마디아 블루 순둥이 클렌징밀크 블루 진정 판테놀 1 클렌징밀크 약산성 무향",
+            "url": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+            "checkedAt": "2027-01-01T19:51:01.319Z",
+            "capturedAt": "2027-01-01T19:51:01.319Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+            "evidenceUrl": "https://nomadiaskin.kr/product/detail.html?product_no=11"
+          },
+          {
+            "id": "listed:e972964b67202a31dd74ff30",
+            "name": "티르티르 밀크 크리미 폼 클렌저",
+            "url": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/",
+            "formulaHash": "bc225aad641d491123efcd03cd7d108c8cadc77a4a4b840edc9430afd4c7725f",
+            "ingredientCount": 47,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "68033ed6c43710ef14ea5476236333f5f82ffd689d762d789db0feff9770595c",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "checkedAt": "2027-01-01T17:48:00Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/",
+            "evidenceUrl": "https://www.tirtir.co.kr/product/%EB%B0%80%ED%81%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80/1841/category/204/display/1/"
+          },
+          {
+            "id": "listed:302aedba03a115ed2b23d617",
+            "name": "티르티르 하이드로 부스트 엔자임 파우더 워시",
+            "url": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/",
+            "formulaHash": "923d8ee8d48ef3c60352a6a2132f4da1a5f73a3f0c2ba05aaed0c2373a754223",
+            "ingredientCount": 19,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "28d37528e99f396a0799c38cb5c201b155728f8776ba1f24a32a98da6beb2ce6",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "checkedAt": "2027-01-01T17:48:00Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/",
+            "evidenceUrl": "https://www.tirtir.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EB%B6%80%EC%8A%A4%ED%8A%B8-%EC%97%94%EC%9E%90%EC%9E%84-%ED%8C%8C%EC%9A%B0%EB%8D%94-%EC%9B%8C%EC%8B%9C/1998/category/204/display/1/"
+          },
+          {
+            "id": "listed:ed135ebf4001a0c2321dc758",
+            "name": "티르티르 비타 글루타치온 3X 토너",
+            "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/",
+            "formulaHash": "9a2d3a0a6d7e6a5a3789c0bf2737b4d08008cd2cd5b26dce6cdcf275e0cc68fc",
+            "ingredientCount": 91,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "85298cb982cdf335cd93f7da63f0caaf9a6bf57b22e623df1ab448591a690a78",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "checkedAt": "2027-01-01T17:48:00Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/",
+            "evidenceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%86%A0%EB%84%88/2029/category/203/display/1/"
+          },
+          {
+            "id": "listed:23950c7ee5affa8c72eb1875",
+            "name": "티르티르 비타 글루타치온 3X 크림",
+            "url": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/",
+            "formulaHash": "ac05dfe24acec78cfb1426ff49cee08a0e0f1636cccbe9608818b9cc6b7a604d",
+            "ingredientCount": 103,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "c2f432812231b716be81941cea2c2ce19532ad473648de8db66f79d63307f8d3",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "checkedAt": "2027-01-01T17:48:00Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/",
+            "evidenceUrl": "https://tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%AC%EB%A6%BC/2030/category/203/display/1/"
+          },
+          {
+            "id": "listed:ef724275c097013ff9dd05af",
+            "name": "티르티르 비타 글루타치온 3X 오일 투 폼",
+            "url": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/",
+            "formulaHash": "cf6fd9bf0d8bed0919f1935a33e06370a4e4ea73a15c2afa292608ac1767a86c",
+            "ingredientCount": 51,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "0b57892a5eb4e98ce7f30ea61bb5a6c82abee5bd28b38ab307f7ab3d3e9eea5f",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "checkedAt": "2027-01-01T17:48:00Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/",
+            "evidenceUrl": "https://www.tirtir.co.kr/product/%EB%B9%84%ED%83%80-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-3x-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-%ED%88%AC-%ED%8F%BC/2032/category/204/display/1/"
+          },
+          {
+            "id": "listed:87509a2bbe515c1afc5ec6f1",
+            "name": "티르티르 포렉셀 세범 컨트롤 머드 폼",
+            "url": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/",
+            "formulaHash": "eb240fb86d539656bb5d78a4daa3a2bab82153b024437f6eb08c3412e7a4e6fa",
+            "ingredientCount": 56,
+            "capturedAt": "2027-01-01T17:48:00Z",
+            "htmlSha256": "0116795e7fdb2e912b34d9389577d11533edfb76268b6b12acc4b45f66c543ea",
+            "priorLatestHold": "2027-01-01T17:39:17.772Z",
+            "checkedAt": "2027-01-01T17:48:00Z",
+            "formulaStatus": "exact_full_order_same_saved",
+            "sourceUrl": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/",
+            "evidenceUrl": "https://www.tirtir.co.kr/product/%ED%8F%AC%EB%A0%89%EC%85%80-%EC%84%B8%EB%B2%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%A8%B8%EB%93%9C-%ED%8F%BC/2094/category/204/display/1/"
+          }
+        ]
+      },
+      "pr1474": {
+        "head": "e3dcab3dfaa19f548bb5fa4a2cef0cb3a293c73b",
+        "comment": 8289645885,
+        "priorHead": "f17f87a3ed81e045279689815021a8fb8dc58b5a",
+        "ci": [
+          {
+            "id": 53191334812,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53191334746,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "dataChange": false
+      },
+      "actualIsolatedFormulaReplay": {
+        "committedSearchIndex": true,
+        "mainActive": 694,
+        "baseline": 638,
+        "after": 650,
+        "new": 4,
+        "recovered": 12,
+        "priorCandidateLost": 0,
+        "priorCandidateModified": 0,
+        "archiveBefore": 220,
+        "archiveAfter": 265,
+        "archiveIdLoss": 0,
+        "held": 48,
+        "reasons": {
+          "identityMismatch": 25,
+          "identityConflict": 15,
+          "unreadable": 4,
+          "hashChanged": 3,
+          "parserRejected": 1
+        },
+        "candidateInputFocused": "359/359",
+        "stagedPreflight": "52/52",
+        "stagedReact": {
+          "passed": 148,
+          "failed": 4,
+          "passedSuites": 1,
+          "failedSuites": 1,
+          "totalSuites": 468,
+          "firstFailure": "registeredDomesticLookup.test.js",
+          "actualIds": [
+            "listed:20d005cb1e8a190fd238db7b",
+            "lookup:cellinshot:21",
+            "lookup:cellinshot:23",
+            "lookup:cellinshot:111"
+          ],
+          "bail": true
+        },
+        "published": false
+      },
+      "cellinshotExistingPr1330": {
+        "head": "0c8e9618bf3d7e4bdedc680e6f0b07e3a1fc09e9",
+        "priorHead": "e005995a96db2078e18a33e84e611693a5278f10",
+        "comment": 8289761127,
+        "proofReuse": "original December 27 official review exact original ordered ingredient hashes and proof, fresh capture and actual timestamp; original field values retained",
+        "newCheckedInCandidate": 4,
+        "localFocused": "106/106",
+        "isolatedReplay": {
+          "before": 698,
+          "after": 638,
+          "exactFourPreserved": true,
+          "otherCandidateChanges": 0
+        },
+        "rows": [
+          {
+            "id": "lookup:cellinshot:266",
+            "name": "셀인샷 egf 알란테놀 리페어 크림 트래블 에디션",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-egf-%EC%95%8C%EB%9E%80%ED%85%8C%EB%86%80-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-20ml-%ED%8A%B8%EB%9E%98%EB%B8%94-%EC%97%90%EB%94%94%EC%85%98/266/",
+            "volume": "20ml",
+            "ingredientCount": 53,
+            "ingredientHash": "7e653b43bf1cb6b90a84f73b1660c2f964b4e91bad7aa032d09d38c108fb8b68",
+            "formulaHash": "8da737841e0655d619f6351105fdd35658acdc9aaaadacb59a2d6785c7f8c2aa",
+            "checkedAt": "2027-01-01T19:59:13.670Z",
+            "htmlSha256": "82abd7c954ad0803275ca49cba5a460862d6f01ea15bfb77fc0cb4117519291f",
+            "status": "verified_pending_latest_CI_and_merge"
+          },
+          {
+            "id": "lookup:cellinshot:21",
+            "name": "셀인샷 보툴샷100",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7100/21/category/24/display/1/",
+            "volume": "50ml",
+            "ingredientCount": 52,
+            "ingredientHash": "58a97a7ebb8a983cd50422bd0d9de8d90f86e27e8c54e7d50d6719ef52b2b9cf",
+            "formulaHash": "3be922ee4b6c930057952b4e56cd7ebe1df606f28d9d2e8a5ce18c4c873380f7",
+            "checkedAt": "2027-01-01T19:59:09.591Z",
+            "htmlSha256": "d5352183afe97d2233f9bd5c490f49a655d41e87e5f3460a5c37ce3bce828a81",
+            "status": "verified_pending_latest_CI_and_merge"
+          },
+          {
+            "id": "lookup:cellinshot:23",
+            "name": "셀인샷 보툴샷700",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%B3%B4%ED%88%B4%EC%83%B7700/23/category/24/display/1/",
+            "volume": "30ml",
+            "ingredientCount": 52,
+            "ingredientHash": "91507e8dfe51ced115aebee75df94a7682f5281f2af649402d3adc7d3f594e7c",
+            "formulaHash": "7a9e91d3618518dc93a8b7ed3a7da94c94b608ff5a4dd847f35ab03bf3602e64",
+            "checkedAt": "2027-01-01T19:59:10.277Z",
+            "htmlSha256": "e3900360c9aa7a941ba7d67ff4dc6f85245b602f5481e6cbdd636974226662cc",
+            "status": "verified_pending_latest_CI_and_merge"
+          },
+          {
+            "id": "lookup:cellinshot:111",
+            "name": "셀인샷 무막스템샷",
+            "sourceUrl": "https://cellinshot.com/product/%EC%85%80%EC%9D%B8%EC%83%B7-%EB%AC%B4%EB%A7%89%EC%8A%A4%ED%85%9C%EC%83%B7/111/category/24/display/1/",
+            "volume": "30ml",
+            "ingredientCount": 53,
+            "ingredientHash": "2942f70d4bb4122daabb75ab908802e99347b1160987d68e3e1c2dce32d9f69a",
+            "formulaHash": "3751aa15b6fa331882b84ab3788f202e0b233b6caa230f8818ff0229432a2ca3",
+            "checkedAt": "2027-01-01T19:59:10.196Z",
+            "htmlSha256": "39e42253bf98668379fa11e20b833e32a4a9d756f48bfdaeab92a6c5951da844",
+            "status": "verified_pending_latest_CI_and_merge"
+          }
+        ]
+      },
+      "salsarang": {
+        "id": "listed:20d005cb1e8a190fd238db7b",
+        "reason": "Current official 50ml 1+1 page and old GS 50ml single direct HTML both HTTP 200 but no readable full ingredients; indexed past GS full 37 same order (2-month-old) cannot overrule latest 2027-01-01 identity hold. Keep held; fresh current manufacturer label needed.",
+        "official": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+        "retail": "https://m.gsshop.com/prd/prd.gs?prdid=1089037911",
+        "officialHtmlSha256": "22a29da9f0ab3c3ea91f6c20ac1a09ba376f5ce64aed32f54ea0362306e6eaa1",
+        "retailHtmlSha256": "c6fbe456ca7fa5b115e5273858c7442ad72e1974e0b7b48389c80694be0a84d5"
+      },
+      "allStagedRegressionPassed": false,
+      "mainChanged": false,
+      "productionRequested": false,
+      "next": "Latest head CI and serial integration; preserve hard holds, no skips, review exact Salsarang current disclosure; independent Cellinshot already-existing PR to resolve stale search-only fixtures. No merge until latest five-state gate and required actual safety/compatibility."
     }
   }
 }
