@@ -1374,18 +1374,28 @@
     "lookup:beplain:10739476": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:15:45.215Z",
-      "unresolvedSince": "2026-12-31T18:45:57.560Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "비플레인 시카 PDRN 액티베이팅 에센스 토너",
       "volume": "155ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739476",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:139": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -11096,11 +11106,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[설 얼리버드] 볼릭서 볼륨 앰플 크림 30g 특가!"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "이지듀 볼릭서 볼륨 앰플 크림",
       "volume": "30g",
       "officialUrl": "https://www.easydew.co.kr/product/%EC%84%A4-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C-%EB%B3%BC%EB%A6%AD%EC%84%9C-%EB%B3%BC%EB%A5%A8-%EC%95%B0%ED%94%8C-%ED%81%AC%EB%A6%BC-30g-%ED%8A%B9%EA%B0%80/3258/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -25347,11 +25373,29 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "78ae4e91fde3ef4fe738626b762e08e38b63e81ca450a1fa532ba8f58e22baaf",
-      "unresolvedSince": "2027-01-01T05:16:00.378Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "31g"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "네오젠 리얼 히알 판테놀 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C-%ED%8C%90%ED%85%8C%EB%86%80-%EC%84%B8%EB%9F%BC-30ml/1314/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -45604,10 +45648,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "판테놀 풀업 크림 80ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "닥터플리너스 판테놀 풀업 크림",
       "volume": "80ml",
       "officialUrl": "https://drplinus.com/product/%ED%8C%90%ED%85%8C%EB%86%80-%ED%92%80%EC%97%85-%ED%81%AC%EB%A6%BC-80ml/114/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -45836,11 +45896,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[04. RADIANCE] 큐어코드 멜라캄 세럼 30ml | 저자극 | 광채 | 피부 리밸런싱"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "큐어코드 멜라캄 세럼 저자극 광채 피부 리밸런싱",
       "volume": "30ml",
       "officialUrl": "https://curecode.co.kr/product/code-04-%ED%81%90%EC%96%B4%EC%BD%94%EB%93%9C-%EB%A9%9C%EB%9D%BC%EC%BA%84-%EC%84%B8%EB%9F%BC-30ml-%EC%A0%80%EC%9E%90%EA%B7%B9-%EA%B4%91%EC%B1%84-%ED%94%BC%EB%B6%80-%EB%A6%AC%EB%B0%B8%EB%9F%B0%EC%8B%B1/81/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -53648,10 +53724,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "큐어레스트 수딩 앰플 30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "큐어레스트 수딩 앰플",
       "volume": "30ml",
       "officialUrl": "https://www.curest.co.kr/product/%ED%81%90%EC%96%B4%EB%A0%88%EC%8A%A4%ED%8A%B8-%EC%88%98%EB%94%A9-%EC%95%B0%ED%94%8C-30ml/31/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -60229,10 +60321,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "200 ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "토리든 다이브인 포맨 저분자 히알루론산 젤 로션",
       "volume": "200ml",
       "officialUrl": "https://torriden.com/goods/goods_view.php?goodsNo=2272",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -63426,10 +63534,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "5287ed6d0045c989dc6f45a542c3b71ced5441a59832467abc39dae119a9f408",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "차가버섯 바이옴 모공 앰플 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "에필로우 차가버섯 바이옴 모공 앰플",
       "volume": "50ml",
       "officialUrl": "https://efilow.com/product/%EC%B0%A8%EA%B0%80%EB%B2%84%EC%84%AF-%EB%B0%94%EC%9D%B4%EC%98%B4-%EB%AA%A8%EA%B3%B5-%EC%95%B0%ED%94%8C-50ml/34/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -64424,10 +64548,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "비건 EGF 시카 워터 선앰플 56ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "프롬리에 비건 egf 시카 워터 선앰플",
       "volume": "56ml",
       "officialUrl": "https://fromrier.com/product/%EB%B9%84%EA%B1%B4-egf-%EC%8B%9C%EC%B9%B4-%EC%9B%8C%ED%84%B0-%EC%84%A0%EC%95%B0%ED%94%8C-56ml/22/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -66571,7 +66711,7 @@
       "name": "구달 청귤 비타C 토닝 세럼클렌저",
       "volume": "160ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000007152",
-      "attemptedAt": "2027-01-01T12:58:56.057Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "db1f6447dde6db040368aefcb1656117a2068c32fff19f802eedf0833cba6a65",
       "formulaChanged": false
@@ -111424,7 +111564,6 @@
       "lookup:jmsolution:2964",
       "lookup:jmsolution:2965",
       "lookup:jmsolution:3455",
-      "lookup:neogen:1314",
       "lookup:neogen:1326",
       "lookup:neogen:1332",
       "lookup:neogen:134",
@@ -111454,7 +111593,6 @@
       "lookup:tyf:212",
       "lookup:tyf:27",
       "lookup:tyf:28",
-      "lookup:beplain:10739476",
       "lookup:beplain:139",
       "lookup:skinfood:10322163",
       "lookup:skinfood:10322169",
@@ -111466,7 +111604,6 @@
       "lookup:skinfood:10323363",
       "lookup:skinfood:1982",
       "lookup:skinfood:676",
-      "lookup:torriden:2272",
       "lookup:torriden:2293",
       "lookup:torriden:2295",
       "lookup:torriden:230",
@@ -111477,9 +111614,7 @@
       "lookup:torriden:462",
       "lookup:torriden:463",
       "lookup:torriden:467",
-      "lookup:curecode:81",
       "lookup:curecode:82",
-      "lookup:curest:31",
       "lookup:curest:32",
       "lookup:curest:33",
       "lookup:curest:34",
@@ -111490,7 +111625,6 @@
       "lookup:curest:87",
       "lookup:curest:89",
       "lookup:curest:90",
-      "lookup:drplinus:114",
       "lookup:drplinus:35",
       "lookup:drplinus:38",
       "lookup:drplinus:68",
@@ -111498,8 +111632,6 @@
       "lookup:drplinus:98",
       "lookup:dweather:28",
       "lookup:dweather:31",
-      "lookup:easydew:3258",
-      "lookup:efilow:34",
       "lookup:efilow:35",
       "lookup:efilow:36",
       "lookup:efilow:40",
@@ -111513,7 +111645,6 @@
       "lookup:fraijour:40",
       "lookup:fraijour:42",
       "lookup:fraijour:43",
-      "lookup:fromrier:22",
       "lookup:haedals:35",
       "lookup:haedals:36",
       "lookup:haedals:37",
@@ -111706,7 +111837,6 @@
       "lookup:carenology:365",
       "lookup:carenology:431",
       "lookup:nomadia:11",
-      "listed:2fb8110a7d98168e803597ee",
       "listed:24b8ad8eb05d84963ede4719",
       "listed:f62774af9a9c25e4b97cf307",
       "listed:96eed3b55a31a67bba645dc3",
