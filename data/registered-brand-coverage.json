@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T01:47:02Z",
-  "baseCommit": "b665fb2f2e1f1f79c60696c5739ae4bda7720a15",
+  "updatedAt": "2027-01-01T02:56:19Z",
+  "baseCommit": "c3c059247c643d321f8b95507e694b66abf20ecd",
   "queue": [
     {
       "key": "비오투름",
@@ -2390,9 +2390,9 @@
     "queue": 476,
     "brandsChecked": 476,
     "brandsFullyCovered": 35,
-    "newCandidates": 821,
-    "pendingPublication": 436,
-    "pendingPublicationCountBasis": "직전 통계 − #1350 검색 main 병합 5. 이전 회차 집계 방식 유지; 전체 재계산 아님."
+    "newCandidates": 822,
+    "pendingPublication": 437,
+    "pendingPublicationCountBasis": "prior count plus exact new unique search candidate PR #1456; not a full recalculation"
   },
   "brands": {
     "스콧해미쉬": {
@@ -91987,7 +91987,7 @@
         "Paula's Choice",
         "PAULAS CHOICE"
       ],
-      "checkedAt": "2026-12-31T14:45:30Z",
+      "checkedAt": "2027-01-01T02:56:19Z",
       "status": "partial",
       "sources": [
         {
@@ -92021,7 +92021,7 @@
       "categories": {
         "cleanser": "CALM 919-9190 198ml 국내 확인 #1446, RESIST 2종 #1440 main 병합. 473ml 기존 ID 배포 SHA 포함. 공식 전체목록 추가 범위 대조 필요.",
         "toner": "국내 3종 추가 병합 #1441, 기존 지복합성 118ml 유지. 나머지 355ml 옵션 확인 대기.",
-        "serum": "CALM 372 #1444 main 병합, RESIST 764 30ml 본품 #1446 제안, 771 family URL 홈 리디렉트로 보류 (단종 확인 아님).",
+        "serum": "CALM 372 및 RESIST 764 병합; 771 30ml는 국내 컬리 기존 미등록 확인 후 #1456 검색 PR. 공식 집중케어 전체 페이지는 미확인.",
         "moisturizer": "공식 국내 카테고리 9종 전수 대조. 4종 기존/다른 병합 검색 ID, 5종 #1448 main 병합. 신규 5개 운영 미확인."
       },
       "candidates": [
@@ -92523,6 +92523,49 @@
           "pr": 1448,
           "prHead": "1bfaedf951a87aca06d3d944567e8f24c6efcb49",
           "mergeCommit": "e3938dc81e3b9f7af955cb6123d9ff2cdf70ad54"
+        },
+        {
+          "id": "listed:4eb34826d1396928dbc79907",
+          "name": "폴라초이스 리지스트 인텐시브 링클 리페어 레티놀 세럼",
+          "brand": "폴라초이스",
+          "brandAlias": "Paula's Choice",
+          "category": "serum",
+          "volume": "30ml",
+          "sourceProductId": "5063580",
+          "listingUrl": "https://www.kurly.com/goods/5063580",
+          "listingOnly": true,
+          "formulaVerified": false,
+          "checkedAt": "2027-01-01T02:56:19Z",
+          "registration": "search_pr_ci_pending",
+          "pr": 1456,
+          "prHead": "cdd145f54d93abcd73cd7405418242a54671c735",
+          "stockStatus": "domestic_single_full_size_order_controls_visible",
+          "officialIdentityUrl": "https://www.paulaschoice.co.kr/paulas-choice-skincare/771.html",
+          "candidateImageUrl": "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/553913ff-b52a-47cc-b0ce-38db53d33c52.jpg",
+          "photoSourceUrl": "https://www.kurly.com/goods/5063580",
+          "photoStatus": "source_reference_only_reuse_unconfirmed",
+          "photoIntakeCommit": "fab7da3dd58178fe94a820975bca552ea135dec7",
+          "formulaIntakeCommit": "31d645c7d09d41ffe0a10bfc44f749b3f491af7a",
+          "publicProductInfo": {
+            "volume": "30ml",
+            "priceObservedKRW": 68816,
+            "priceSource": "https://www.kurly.com/goods/5063580",
+            "priceUse": "display_only_not_recommendation",
+            "form": "serum",
+            "publicIngredientAmountCandidate": {
+              "ingredient": "레티놀",
+              "value": 0.1,
+              "unit": "%",
+              "status": "pending_formula_review"
+            }
+          },
+          "evidenceUrls": [
+            "https://www.kurly.com/goods/5063580",
+            "https://www.paulaschoice.co.kr/paulas-choice-skincare/771.html",
+            "https://www.hwahae.co.kr/products/168",
+            "https://www.glowpick.com/products/27443"
+          ],
+          "notes": "컬리 5063580 본품 한 병 30ml 국내 배송/장바구니 확인; 증정 트래블은 제외. 공식 SKU 771은 색인과 상세 셸 불일치 때문에 공식 직접 등록하지 않고 국내 판매처 동일 본품으로 등록. 전성분/추천 미검수."
         }
       ],
       "unconfirmed": [
@@ -92660,6 +92703,35 @@
           "listed:a6866237982765e0be93fbe6"
         ],
         "next": "현재 retail 검색 등록 PR CI 이후 최신 main에서 중복 재대조하고 확정된 473ml SKU 검색 등록 및 사진·전성분 인계. 355ml 토너는 국내 해당 용량 개별 판매처 SKU 확인."
+      },
+      "latestDomesticOfferCheck20270101": {
+        "checkedAt": "2027-01-01T02:56:19Z",
+        "official": {
+          "cleanserCategory": "indexed six, direct shell",
+          "tonerCategory": "indexed five, direct shell",
+          "sku771": "indexed 30ml, direct shell",
+          "sku135": "indexed 355ml with domestic distribution label, direct shell"
+        },
+        "retail": {
+          "kurly5063580": "direct exact 30ml single full-size with add-to-cart, gift excluded",
+          "koreadepart1766715219": "355ml exact item but export-oriented shipment and explicit reuse restriction; clue only, no copied material or source image",
+          "oliveYoung": "190ml toner matched existing A000000144052"
+        },
+        "hwahae": {
+          "distinctClues": 1,
+          "id": "168",
+          "level": "identity only"
+        },
+        "glowpick": {
+          "distinctClues": 2,
+          "ids": [
+            "27443",
+            "18874"
+          ],
+          "level": "identity only; toner 190ml already registered"
+        },
+        "registration": 1,
+        "scope": "355ml toner remains pending independent domestic offer or directly viewable official exact SKU. No product data or image copied from restricted source."
       }
     },
     "풀리": {
@@ -96040,7 +96112,7 @@
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
           "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
-          "registration": "search_pr_ci_pending",
+          "registration": "search_pr_full_ci_success_publication_guard_active",
           "stockStatus": "sold_out_no_discontinuation_signal",
           "officialPriceKRW": 56000,
           "priceUse": "display_only_not_recommendation",
@@ -96057,7 +96129,8 @@
           "formulaIntakeCommit": "fcc035955e7c76725578d32840c91d2f4a50f790",
           "discoveryId": "lookup:phytomer:387",
           "discoveryRun": 52990679632,
-          "discoveryArtifact": 18339693604
+          "discoveryArtifact": 18339693604,
+          "searchPrValidatedAt": "2027-01-01T02:56:19Z"
         },
         {
           "id": "listed:c97cb3a6b6e72f9761e10a64",
@@ -96073,7 +96146,7 @@
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
           "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
-          "registration": "search_pr_ci_pending",
+          "registration": "search_pr_full_ci_success_publication_guard_active",
           "stockStatus": "in_stock_controls_visible",
           "officialPriceKRW": 70000,
           "priceUse": "display_only_not_recommendation",
@@ -96087,7 +96160,8 @@
             "https://www.phytomerkorea.com/web/upload/NNEditor/20230830/06-EC98A4ECA09CEB8298ECA09C20EC9790EBAEACECA780EC98B9ED86A0EB8B89250NEW.jpg"
           ],
           "photoIntakeCommit": "db729c86ae4121bbef8d4fb765effc8487e8d1f0",
-          "formulaIntakeCommit": "fcc035955e7c76725578d32840c91d2f4a50f790"
+          "formulaIntakeCommit": "fcc035955e7c76725578d32840c91d2f4a50f790",
+          "searchPrValidatedAt": "2027-01-01T02:56:19Z"
         },
         {
           "id": "listed:158b7dca28624aae42f760e2",
@@ -96103,7 +96177,7 @@
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
           "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
-          "registration": "search_pr_ci_pending",
+          "registration": "search_pr_full_ci_success_publication_guard_active",
           "stockStatus": "in_stock_controls_visible",
           "officialPriceKRW": 198000,
           "priceUse": "display_only_not_recommendation",
@@ -96120,7 +96194,8 @@
           "formulaIntakeCommit": "fcc035955e7c76725578d32840c91d2f4a50f790",
           "discoveryId": "lookup:phytomer:492",
           "discoveryRun": 52990679632,
-          "discoveryArtifact": 18339693604
+          "discoveryArtifact": 18339693604,
+          "searchPrValidatedAt": "2027-01-01T02:56:19Z"
         },
         {
           "id": "listed:06923a37be6e7b8985413728",
@@ -96136,7 +96211,7 @@
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
           "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
-          "registration": "search_pr_ci_pending",
+          "registration": "search_pr_full_ci_success_publication_guard_active",
           "stockStatus": "in_stock_controls_visible",
           "officialPriceKRW": 138000,
           "priceUse": "display_only_not_recommendation",
@@ -96153,7 +96228,8 @@
           "formulaIntakeCommit": "fcc035955e7c76725578d32840c91d2f4a50f790",
           "discoveryId": "lookup:phytomer:105",
           "discoveryRun": 52990679632,
-          "discoveryArtifact": 18339693604
+          "discoveryArtifact": 18339693604,
+          "searchPrValidatedAt": "2027-01-01T02:56:19Z"
         }
       ],
       "unconfirmed": [
@@ -113008,6 +113084,149 @@
         "status": "latest head CI pending; not merged or deployed"
       },
       "next": "Check latest main CI and current scheduled publication; verify no duplicate deployment, then continue verified PRs and existing slot with 5-state guard."
+    },
+    "latestBrandAudit20270101_1159": {
+      "checkedAt": "2027-01-01T02:56:19Z",
+      "main": "c3c059247c643d321f8b95507e694b66abf20ecd",
+      "mainAppCI": {
+        "run": 53068761721,
+        "result": "success"
+      },
+      "guard": [
+        {
+          "status": "in_progress",
+          "count": 6,
+          "complete": true,
+          "publication": [
+            53072758830
+          ]
+        },
+        {
+          "status": "queued",
+          "count": 5,
+          "complete": true,
+          "publication": []
+        },
+        {
+          "status": "waiting",
+          "count": 0,
+          "complete": true,
+          "publication": []
+        },
+        {
+          "status": "requested",
+          "count": 0,
+          "complete": true,
+          "publication": []
+        },
+        {
+          "status": "pending",
+          "count": 0,
+          "complete": true,
+          "publication": []
+        }
+      ],
+      "production": {
+        "sha": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "deploymentId": "dpl_ou6GVsYYRMnniSHKMoQ6L2cZpaP1",
+        "alias": "dearsince.vercel.app",
+        "readyState": "READY",
+        "requestedAt": "2027-01-01T03:43:17.946+09:00",
+        "readyAt": "2027-01-01T03:43:55.974+09:00",
+        "nextEarliestKST": "2027-01-01T09:43:17.946+09:00",
+        "requestsTodayKST": 1,
+        "httpBundle": "main.831f348b.js",
+        "newProductionRequested": false,
+        "productionCatalogCountLastUI": 9482,
+        "newProductionRows": 0,
+        "pendingMainMergePr": 1389,
+        "newSaveOrRecommendationUiVerified": false,
+        "mainFormulaCount": 663,
+        "productionFormulaCount": 662,
+        "photoMapCount": 998,
+        "mainExpansionCount": 4515,
+        "mainRetailCount": 5031,
+        "reason": "same READY production alias and active regular publication; do not request parallel deployment"
+      },
+      "regularPublication": {
+        "slotKST": "2027-01-01 10:15",
+        "runId": 53072758830,
+        "status": "in_progress",
+        "noDuplicateRerun": true
+      },
+      "watch": {
+        "run": 53073572486,
+        "artifact": 18373674657,
+        "rows": 4394,
+        "brandsWithCoverage": 177,
+        "materialDeltaAgainstPrevious": 0,
+        "reuse": "latest independent completed artifact; earlier brand data reused"
+      },
+      "searchRegistration": {
+        "priorPr1451": {
+          "head": "653901069dfc94d8e9c8590bdcb8e932b714de61",
+          "allFourCi": "success",
+          "mergeable": true,
+          "merged": false,
+          "reason": "publication guard"
+        },
+        "priorPr1452": {
+          "head": "c000f4382a5232b361d26e097a143bf4b53e7db5",
+          "allFourCi": "success",
+          "mergeable": true,
+          "merged": false,
+          "reason": "publication guard"
+        },
+        "newPr": 1456,
+        "head": "cdd145f54d93abcd73cd7405418242a54671c735",
+        "newId": "listed:4eb34826d1396928dbc79907",
+        "localRuntimeChecks": 1,
+        "ci": [
+          {
+            "id": 53078720271,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "Qualification approval proposal"
+          },
+          {
+            "id": 53078720191,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "Product and app regression checks"
+          },
+          {
+            "id": 53078720174,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Qualification evidence dry run"
+          },
+          {
+            "id": 53078720171,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Basic care approval contract review"
+          }
+        ],
+        "formulaIntakeCommit": "31d645c7d09d41ffe0a10bfc44f749b3f491af7a",
+        "photoIntakeCommit": "fab7da3dd58178fe94a820975bca552ea135dec7",
+        "intakeVerified": {
+          "formula": true,
+          "photo": true
+        },
+        "pendingAdditional355ml": 1,
+        "mainRegisteredThisRun": 0,
+        "productionVerifiedThisRun": 0
+      },
+      "publicationRecovery": {
+        "pr": 1455,
+        "head": "f5fe83c30c2459c12251478f95a482e1b4750436",
+        "appCI": 53071196547,
+        "appResult": "success",
+        "readOnlyReplayCI": 53071196542,
+        "readOnlyReplayStatus": "in_progress",
+        "noRerun": true
+      },
+      "next": "After current six-hour publication finishes, verify five status guard and exact latest heads; merge existing clean PRs serially with compatibility checks. For Paula's Choice 355ml exact domestic offer and remaining category listings, continue via directly viewable paths; no duplicate collection."
     }
   },
   "queueExclusions": {
@@ -118924,6 +119143,27 @@
         "sourceUrl": "https://www.telse.co.kr/product/%EB%B8%94%EB%A3%A8-%EC%95%84%EA%B0%80%EB%B2%A0-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%81%AC%EB%A6%BC-50ml/108/category/24/display/1/",
         "productId": "listed:e5d39e9a4176c17b106c71ae",
         "intakeCommit": "093e320bb8360733f62219ca298bb714c80b71a7"
+      }
+    },
+    {
+      "id": "listed:4eb34826d1396928dbc79907",
+      "name": "폴라초이스 리지스트 인텐시브 링클 리페어 레티놀 세럼",
+      "brand": "폴라초이스",
+      "volume": "30ml",
+      "category": "serum",
+      "sourceProductId": "5063580",
+      "sourceUrl": "https://www.kurly.com/goods/5063580",
+      "observedAt": "2027-01-01T02:56:19Z",
+      "status": "search_pr_pending_formula_review",
+      "sourcePr": 1456,
+      "searchPrHead": "cdd145f54d93abcd73cd7405418242a54671c735",
+      "formulaIntakeCommit": "31d645c7d09d41ffe0a10bfc44f749b3f491af7a",
+      "photoHandoff": {
+        "status": "reference_intake_persisted_pending_independent_review",
+        "imageUrl": "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/553913ff-b52a-47cc-b0ce-38db53d33c52.jpg",
+        "sourceUrl": "https://www.kurly.com/goods/5063580",
+        "productId": "listed:4eb34826d1396928dbc79907",
+        "intakeCommit": "fab7da3dd58178fe94a820975bca552ea135dec7"
       }
     }
   ],
