@@ -93,7 +93,26 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
    return used.length===1&&used[0].id===p.id&&used[0].volume===f.volume&&!!used[0].catalogFormula&&await fingerprint(used[0].catalogFormula)===p.formulaHash;
   }
  });
- const historicalReplay=held.size?await proposeBasicCareApprovals({...historicalArgs(originalFormulas),registry:preCohort,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck}):replay;
+ // Three exact domestic rechecks preserve the immutable authorized snapshot.
+ // Verify the original fingerprint and date first; only the historical fixture
+ // uses the approval-time checkedAt. Live proposals must carry the true new date.
+ const recheckedDec21={
+  "listed:770acc5977d3969eab1f6e7c":{"checkedAt":"2026-12-14T11:48:00+09:00","recheckedAt":"2027-01-01T21:51:28Z","formulaHash":"a99093c1c2aa8f38a51e4f09db504d59ab6c5e63dc4b35892af7d6ea8764d0f5"},
+  "listed:d21eb8d8b6b46cc9deaffa0c":{"checkedAt":"2026-12-17T09:49:00+09:00","recheckedAt":"2027-01-01T13:45:04Z","formulaHash":"c90edf91b6dcae7c89897a17078550d11e8c1e4d27a205f7f249d4990538b660"},
+  "listed:ad2c21b50aca72b095d2b402":{"checkedAt":"2026-12-16T08:42:00Z","recheckedAt":"2027-01-01T14:55:41Z","formulaHash":"fa3b6d191ba5bfb58955e01c98d4726a2c01a472da555f77c5e3f56f2e5c9801"}
+ };
+ const historicalDec21Formulas={...originalFormulas};
+ for(const [id,proof] of Object.entries(recheckedDec21)){
+  const recorded=authorized.find(record=>record.lookupId===id);
+  expect(recorded).toMatchObject({checkedAt:proof.checkedAt,formulaHash:proof.formulaHash});
+  expect(await fingerprint(originalFormulas[id])).toBe(proof.formulaHash);
+  expect(Date.parse(originalFormulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.checkedAt));
+  historicalDec21Formulas[id]={...originalFormulas[id],checkedAt:proof.checkedAt};
+ }
+ for(const [id,proof] of Object.entries(recheckedDec21).filter(([id])=>formulas[id])){
+  expect(Date.parse(formulas[id].checkedAt)).toBeGreaterThanOrEqual(Date.parse(proof.recheckedAt));
+ }
+ const historicalReplay=await proposeBasicCareApprovals({...historicalArgs(historicalDec21Formulas),registry:preCohort,allowPractical:true,allowDailyMinimum:true,listings:qualificationListings(baseListings,expansion,retail,listedSources),occupiedProducts:products,experienceUnavailableCheck});
  expect(historicalReplay.added.filter(p=>authorizedIds.has(p.lookupId))).toEqual(authorized);
  const assertHeld=async record=>{
   const id=record.lookupId;
@@ -106,7 +125,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
   expect(getRecheckExperienceProducts([{id}],[],{[id]:{status:"never_used"}})).toEqual([]);
  };
  const byBand=Object.fromEntries(await Promise.all(bands.map(async band=>[band,await selectTarget(registry.records,band)])));
- expect(replay.added.filter(p=>authorizedIds.has(p.lookupId))).toEqual(authorized.filter(r=>!held.has(r.lookupId)));
+ expect(replay.added.filter(p=>authorizedIds.has(p.lookupId))).toEqual(authorized.filter(r=>!held.has(r.lookupId)).map(record=>recheckedDec21[record.lookupId]?{...record,checkedAt:formulas[record.lookupId].checkedAt}:record));
  for(const record of authorized.filter(r=>held.has(r.lookupId))){
   await assertHeld(record);
   expect(bands.every(band=>!byBand[band].some(p=>p.id===record.lookupId))).toBe(true);
@@ -136,6 +155,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  // The historical approval snapshot must remain immutable even after an
  // exact same-formula recheck. Check both historical and live proposals.
  const recheckedDec22={
+  "listed:bd2ef031a94051945279f3db":{checkedAt:"2026-12-21T03:43:20Z",recheckedAt:"2027-01-01T11:54:53Z",formulaHash:"49ed1b69b5f48a500813a27922195829ddb9b6779edafe54a2769783fbc55bbb"},
   "listed:26dcabf5db4dd8d196f5c1a5":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"388a16dcd3c9bfbf736a91ec11eff63b9d090cfbea658496c692ff64a2a977af"},
   "listed:c5fbfbab9ee2b2819a452f7d":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"d28e946961918241625f31ef167bae0d89d90380818c5c191049f2847915e63a"}
  };
