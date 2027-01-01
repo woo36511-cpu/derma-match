@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:54:28Z",
+  "updatedAt": "2027-01-01T04:54:00Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -134800,6 +134800,179 @@
       "newMainFormulaEntries": 0,
       "newProductionFormulaEntries": 0,
       "productionDeploymentRequested": false
+    },
+    "latestReplay20270101_1354": {
+      "checkedAt": "2027-01-01T04:54:00Z",
+      "main": "17085604b5f616f9d247eecffa25f493670a5df4",
+      "registry": {
+        "verifiedRoutineFormulas": 665,
+        "listedFormulaSources": 345,
+        "reviewedProof": 209,
+        "scope": "main, not production"
+      },
+      "pr1447": {
+        "head": "97eed4ffa54936a903b88a21de6d19211bb48352",
+        "merged": true,
+        "mergeCommit": "17085604b5f616f9d247eecffa25f493670a5df4",
+        "preMergeMain": "b52ee76653a74f5d5bd7783d131dd5fb201db999",
+        "ci": [
+          53084665723,
+          53084665679,
+          53084665678,
+          53084665673,
+          53084665696,
+          53084665669,
+          53084665771,
+          53084665814,
+          53084665674
+        ],
+        "replay": {
+          "artifact": 18381171799,
+          "before": 665,
+          "after": 576,
+          "pending": 93,
+          "archive": 309
+        },
+        "localCombinedAssertions": 11,
+        "priorRecordsChanged": 0,
+        "priorRecordsRemoved": 0,
+        "approvalSearchUnchanged": true,
+        "guard": {
+          "in_progress": [],
+          "queued": [],
+          "waiting": [],
+          "requested": [],
+          "pending": []
+        },
+        "formulaIds": [
+          {
+            "id": "listed:f3b440b89d6a8ab2e9ed402b",
+            "ingredientCount": 23,
+            "ingredientHash": "b4487841600a433377354bf6fc45d9a91d4159086a673390a654c44c87dd099c",
+            "formulaHash": "eab7a93890ae90bc59991323d430a50d22dac739c43ecc43bf993c1e9a3edb65",
+            "source": "https://www.paulaschoice.co.kr/paulas-choice-skincare/760-7600.html"
+          },
+          {
+            "id": "listed:ff08f9d403a183b451a201fe",
+            "ingredientCount": 45,
+            "ingredientHash": "b2fa2bf153b6ca8089b62aa8084f4c2de770b6a000f0f580cb4c27dd77666fc9",
+            "formulaHash": "2025345f9deecf1698a73434a14b936b6174c5d8dd69d8350299fb1c72feb7c7",
+            "source": "https://www.paulaschoice.co.kr/paulas-choice-skincare/783-7830.html"
+          }
+        ],
+        "checkedAtEvidence": "2026-12-31T13:48:30Z"
+      },
+      "qualificationActual": {
+        "run": 53090646885,
+        "head": "17085604b5f616f9d247eecffa25f493670a5df4",
+        "conclusion": "success",
+        "unifiedArtifact": 18382365671,
+        "basicHandoffArtifact": 18381747294,
+        "verified": 665,
+        "candidateCount": 9,
+        "preview": false,
+        "strictHoldBoth": true,
+        "readyBasicBoth": true,
+        "approvedNew": 0,
+        "knownAxisYConflictStillInProposal": true,
+        "axisFollowupPr": 1453,
+        "expectedUnrelatedCandidates": 8,
+        "notes": "Actual automatically triggered main run. Exact hash matching for both newly connected ids. No approval yet. AXIS-Y isolated independently after #1453. Recommendation handoff comments #1437 8273377611 and #1453 8273410774."
+      },
+      "pr1458": {
+        "head": "29d35e5ae708cb598db664d9cd40640e9a5d53cf",
+        "base": "17085604b5f616f9d247eecffa25f493670a5df4",
+        "priorSerialHead": "bb399e52848942793dddf4cd592fc465fd25ffed",
+        "ids": [
+          "listed:3ef28fb1bbab70b506c6b18c",
+          "listed:b7352ed56fdb0674a07f48a0",
+          "listed:fbaee5ec8252f94c2c5617f4",
+          "listed:c2ebf155cfa0c63265fbaa4e",
+          "listed:500dda5982b7e6ee7871950a",
+          "listed:771e2b39166b3ddb9d44f827",
+          "listed:cff466d57bd5e5096b51697d",
+          "listed:e59f398c40c72c4acc28c5e3",
+          "listed:372740c483915226c81fc5f2",
+          "listed:77aca3f5dcd4c3b580e24c8b",
+          "listed:76fe4d590a9e8e6eb61f5f60",
+          "listed:4a21f63da476ecfc6e94e8ec",
+          "listed:b8f77560d2abd8a00fb349e8",
+          "listed:a79a87d840fa03eba99a6073",
+          "listed:1f5f4c1dfe1b43d1a9f4df5e",
+          "listed:7ba65e5973275463bb77dc0a",
+          "listed:7f40f00a8658146cec90831a",
+          "listed:2b284ea5085328917b1903a8",
+          "listed:d1dd1f9dc0b488f1c4eaca61",
+          "listed:adc0319db96345978d96be8b",
+          "listed:6f2763773eb3d933255ed3d0",
+          "listed:12597ebfb39bbde23df2ac81",
+          "listed:2df4966a3984a2a4b556b794",
+          "listed:60d4d58633fd1b1dd2a6131e",
+          "listed:7b046cc3c37aa490872b5e64",
+          "listed:0e2cde01c00204d38ae37632",
+          "listed:e73b9f51c2fae95ff1a23cd5",
+          "listed:f2357f1a0abeac4c75d211c2",
+          "listed:5834d0b2306b99040ddb3e83",
+          "listed:246760a97ab37487667bd360"
+        ],
+        "sourceRun": 53083201280,
+        "formulaArtifact": 18378949995,
+        "discoveryArtifact": 18379281357,
+        "treeChangedPaths": 18,
+        "registryCandidate": {
+          "verified": 695,
+          "sources": 375,
+          "proof": 239
+        },
+        "localReplay": {
+          "before": 576,
+          "after": 606,
+          "newIds": 30,
+          "changed": 0,
+          "lost": 0,
+          "archivePreserved": true,
+          "searchPreserved": true,
+          "approvalsPreserved": true
+        },
+        "runtimeBefore": 91,
+        "runtimeAfter": 91,
+        "node": 44,
+        "ci": [
+          53090899578,
+          53090899536,
+          53090899608,
+          53090899629,
+          53090899529,
+          53090899527,
+          53090899556,
+          53090899753
+        ],
+        "status": "Opened single serial PR for previously reviewed 30; no duplicate investigation, await full latest CI and replay; not main or production."
+      },
+      "quantitative": {
+        "run": 53083201280,
+        "artifact": 18379597268,
+        "rows": 89,
+        "exactHash9": true,
+        "amountsAlreadyPreserved": {
+          "products": 8,
+          "hints": 39
+        },
+        "nonNumericPhOnly": [
+          "listed:77ea9bfb9f41f9efec8b17a0"
+        ],
+        "identityFormulaRequired": 80,
+        "standaloneVerified": 0
+      },
+      "newFormulaSourceReviews": 0,
+      "newMainFormulaEntries": 2,
+      "newProductionFormulaEntries": 0,
+      "productionDeploymentRequested": false,
+      "approvalModified": false,
+      "photoModified": false,
+      "searchModified": false,
+      "userRecordsModified": false,
+      "followup": "#1450 descriptive CALM format independent; #1458 already includes exact 17 ingredient SKU; test null assumption handoff comment 8273414030. #1458 exact latest CI and publication guard required. Roundlab 36 duplicate canonical numeric 59: keep exact existing ID/hash, no blind duplicate. Verify actual production deployment by designated brand role."
     }
   }
 }
