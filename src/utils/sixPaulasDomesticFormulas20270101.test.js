@@ -67,11 +67,10 @@ const reviewed = [
 ];
 const hash = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
 
-test.each(reviewed)("preserves the exact domestic ordered formula and lookup identity for $id", ({id, category, volume, count, formulaHash, ingredientHash, checkedAt}) => {
+const disputedId = "listed:2b284ea5085328917b1903a8";
+
+function expectExactFormulaAndLookup({id, category, volume, count, formulaHash, ingredientHash, checkedAt}, formula) {
   const product = getRoutineLookupProduct(id);
-  const disputed = id === "listed:2b284ea5085328917b1903a8";
-  const held = archive.products[id];
-  const formula = disputed ? held.versions[held.latestRecheck.previousEvidenceHash].previousVerified : formulas[id];
   const source = sources[id];
   const now = Date.parse(checkedAt);
   expect(product).toMatchObject({ id, category, volume, listingOnly: true, formulaVerified: false, officialUrl: source.officialUrl, sourceProductId: source.sourceProductId });
@@ -82,19 +81,10 @@ test.each(reviewed)("preserves the exact domestic ordered formula and lookup ide
   expect(formula.ingredients).toHaveLength(count);
   expect(hash(formula.ingredients)).toBe(ingredientHash);
   expect(hash([formula.name, formula.category, formula.volume, formula.sourceUrl, formula.ingredients])).toBe(formulaHash);
-  if (disputed) {
-    expect(held.eligibility).toBe("review_only");
-    expect(held.currentlyActive).toBe(false);
-    expect(held.latestRecheck.failureReason).toBe("ingredient_declarations_conflicting");
-    expect(held.latestRecheck.attemptedAt).toBe("2027-01-01T06:49:00Z");
-    expect(held.latestRecheck.previousEvidenceHash).toBe(hash(formula));
-    expect(held.reviewEvidence.alternateDisclosureUrl).toBe("https://www.ssg.com/item/itemView.ssg?itemId=1000602499830");
-    expect(Object.hasOwn(formulas, id)).toBe(false);
-    expect(readOfficialFormula(null, product, now)).toBeNull();
-    expect(readOfficialFormula(null, product, Date.parse(held.latestRecheck.attemptedAt))).toBeNull();
-  } else {
-    expect(readOfficialFormula(null, product, now)).toEqual(formula);
-  }
+  return { product, now };
+}
+
+function expectRestrictedLookupPaths({id, category}, product, now) {
   expect(readOfficialFormula(null, product, now - 300_001)).toBeNull();
   expect(readOfficialFormula(null, {...product, volume: "999ml"}, now)).toBeNull();
   expect(readOfficialFormula(null, {...product, sourceMarket: "US"}, now)).toBeNull();
@@ -102,5 +92,32 @@ test.each(reviewed)("preserves the exact domestic ordered formula and lookup ide
   for (const level of [1, 5, 10]) expect(getRankedProductCandidates(slot, level).some(p => p.id === id)).toBe(false);
   expect(JSON.stringify(basicApprovals)).not.toContain(id);
   expect(JSON.stringify(generalApprovals)).not.toContain(id);
-});
+}
 
+test.each(reviewed.filter(({id}) => id !== disputedId))(
+  "preserves the exact domestic ordered formula and lookup identity for $id",
+  review => {
+    const formula = formulas[review.id];
+    const { product, now } = expectExactFormulaAndLookup(review, formula);
+    expect(readOfficialFormula(null, product, now)).toEqual(formula);
+    expectRestrictedLookupPaths(review, product, now);
+  }
+);
+
+test("preserves the disputed toner lookup identity and the exact archived formula", () => {
+  const review = reviewed.find(({id}) => id === disputedId);
+  const { id } = review;
+  const held = archive.products[id];
+  const formula = held.versions[held.latestRecheck.previousEvidenceHash].previousVerified;
+  const { product, now } = expectExactFormulaAndLookup(review, formula);
+  expect(held.eligibility).toBe("review_only");
+  expect(held.currentlyActive).toBe(false);
+  expect(held.latestRecheck.failureReason).toBe("ingredient_declarations_conflicting");
+  expect(held.latestRecheck.attemptedAt).toBe("2027-01-01T06:49:00Z");
+  expect(held.latestRecheck.previousEvidenceHash).toBe(hash(formula));
+  expect(held.reviewEvidence.alternateDisclosureUrl).toBe("https://www.ssg.com/item/itemView.ssg?itemId=1000602499830");
+  expect(Object.hasOwn(formulas, id)).toBe(false);
+  expect(readOfficialFormula(null, product, now)).toBeNull();
+  expect(readOfficialFormula(null, product, Date.parse(held.latestRecheck.attemptedAt))).toBeNull();
+  expectRestrictedLookupPaths(review, product, now);
+});
