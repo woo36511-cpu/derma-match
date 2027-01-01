@@ -71,6 +71,12 @@ test("connects only the verified Korean CALM toner 118ml formula", () => {
   expect(readOfficialFormula(null, { ...product, sourceMarket: "US" }, formulaCheckedAt)).toBeNull();
 });
 
-test.each(reviewedOffers.slice(1))("keeps unreviewed toner $id without a formula", offer => {
-  expect(readOfficialFormula(null, getRoutineLookupProduct(offer.id), formulaCheckedAt)).toBeNull();
+test("connects the verified Korean skin recovery toner without reviving any pre-review formula", () => {
+  expect(readOfficialFormula(null, getRoutineLookupProduct(reviewedOffers[1].id), Date.parse("2026-12-31T21:50:36Z"))).toBeNull();
+  expect(readOfficialFormula(null, getRoutineLookupProduct(reviewedOffers[1].id), Date.parse("2026-12-31T23:45:50Z"))).toEqual(publishedFormulas[reviewedOffers[1].id]);
+});
+test("connects the independently verified current RESIST dry-skin toner", () => {
+  const product = getRoutineLookupProduct(reviewedOffers[2].id);
+  expect(readOfficialFormula(null, product, Date.parse("2026-12-31T21:50:36Z"))).toEqual(publishedFormulas[reviewedOffers[2].id]);
+  expect(readOfficialFormula(null, product, formulaCheckedAt)).toBeNull();
 });
