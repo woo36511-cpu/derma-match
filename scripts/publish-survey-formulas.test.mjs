@@ -564,3 +564,5 @@ test("eight current domestic Bioderma cleanser toner serum and cream disclosures
     assert.deepEqual(await publish({},reviews),{});
   } finally { await rm(dir,{recursive:true,force:true}); }
 });
+
+import "./legacy-direct-formula-publication.test.mjs";
