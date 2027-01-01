@@ -29,6 +29,8 @@ const lashListings = new Set([
 module.exports = function getAdultFacialScopeIssue(product) {
   const name = String(product?.name ?? "").normalize("NFKC");
   const scope = product?.usageArea;
+  // The Korean official SKU 2685 is a two-product 2+2 eye-cream promotion.
+  if (product?.id === "lookup:drmelaxin:2685") return "여러 제품이 포함된 기획 구성";
   // The Korean importer lists Clubman SKU 31 as eau de toilette, not a facial toner.
   if (product?.id === "listed:712fd3285cc831717ef3ac05") return "향수 제외 범위";
   // Exact Korean 200 ml SKU 1463 matches the manufacturer’s 23-ingredient

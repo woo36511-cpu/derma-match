@@ -1005,6 +1005,9 @@ test("publication preserves registered Graymelin search identities and defers th
         { id: "lookup:aromatica:2477", brand: "아로마티카", name: "아로마티카 프랑킨센스 유스 리뉴얼 세럼",
           category: "serum", volume: "50ml", officialUrl: "https://www.aromatica.co.kr/product/detail.html?product_no=2477" },
         { ...pos, id: "lookup:wellage:1943" },
+        { id: "lookup:drmelaxin:2685", brand: "닥터멜락신",
+          name: "닥터멜락신 배스트셀러 22 아이팔트 레티놀 아이백 크림", category: "moisturizer",
+          officialUrl: "https://melaxin.com/product/detail.html?product_no=2685" },
         pos,
       ],
     }));
@@ -1012,7 +1015,7 @@ test("publication preserves registered Graymelin search identities and defers th
     const result = JSON.parse(await readFile(output, "utf8"));
     assert.deepEqual(result.products.filter(row => ids.includes(row.id)), saved);
     assert.ok(result.products.some(row => row.id === pos.id));
-    assert.ok(!result.products.some(row => ["lookup:aromatica:2477", "lookup:wellage:1943"].includes(row.id)));
+    assert.ok(!result.products.some(row => ["lookup:aromatica:2477", "lookup:wellage:1943", "lookup:drmelaxin:2685"].includes(row.id)));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
