@@ -16,7 +16,7 @@ const reviewed = [
     "count": 50,
     "formulaHash": "3ddf6492240ab17c6c8a7cb81ddd561bb74de0be516d7b4b749f3939ab0e91d5",
     "ingredientHash": "4bae1c416e8baf8666dee0982c6e3a598c6f89091f7e64c5d4608f6d48566e03",
-    "checkedAt": "2026-12-30T17:56:00Z"
+    "checkedAt": "2027-01-01T09:50:38Z"
   },
   {
     "id": "listed:2b62882fc63c04dbcc79bd05",
@@ -25,7 +25,7 @@ const reviewed = [
     "count": 17,
     "formulaHash": "dc0ef2c8b48c092099c5cdef04a1b0cfb55c4809bf8de9f970fcb53e906f0d47",
     "ingredientHash": "050cbded62708c133342b1a836c39de74afa3ab7efb6c801d8fb85aab50ff4c5",
-    "checkedAt": "2026-12-30T17:56:00Z"
+    "checkedAt": "2027-01-01T09:50:38Z"
   },
   {
     "id": "listed:c7fa8bd286012d5700efd9a4",
@@ -34,7 +34,7 @@ const reviewed = [
     "count": 38,
     "formulaHash": "3a54ac98524affb030eda9f86e52c8029ca65876a717aee2dd93650bb1eabee6",
     "ingredientHash": "9f97f0b51a5982c6dd08c507d9b633cd1c05d25d336095f01521d3cbb9db25d4",
-    "checkedAt": "2026-12-30T19:56:42Z"
+    "checkedAt": "2027-01-01T09:50:38Z"
   }
 ];
 const hash = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
