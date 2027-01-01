@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:51:19Z",
+  "updatedAt": "2027-01-01T01:47:02Z",
   "baseCommit": "b665fb2f2e1f1f79c60696c5739ae4bda7720a15",
   "queue": [
     {
@@ -96039,7 +96039,7 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
-          "prHead": "9f902bf3e23664169a7366dfc2a7ad98d9332ab6",
+          "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
           "registration": "search_pr_ci_pending",
           "stockStatus": "sold_out_no_discontinuation_signal",
           "officialPriceKRW": 56000,
@@ -96072,7 +96072,7 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
-          "prHead": "9f902bf3e23664169a7366dfc2a7ad98d9332ab6",
+          "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
           "registration": "search_pr_ci_pending",
           "stockStatus": "in_stock_controls_visible",
           "officialPriceKRW": 70000,
@@ -96102,7 +96102,7 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
-          "prHead": "9f902bf3e23664169a7366dfc2a7ad98d9332ab6",
+          "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
           "registration": "search_pr_ci_pending",
           "stockStatus": "in_stock_controls_visible",
           "officialPriceKRW": 198000,
@@ -96135,7 +96135,7 @@
           "formulaVerified": false,
           "checkedAt": "2026-12-31T19:46:50Z",
           "pr": 1451,
-          "prHead": "9f902bf3e23664169a7366dfc2a7ad98d9332ab6",
+          "prHead": "653901069dfc94d8e9c8590bdcb8e932b714de61",
           "registration": "search_pr_ci_pending",
           "stockStatus": "in_stock_controls_visible",
           "officialPriceKRW": 138000,
@@ -112867,6 +112867,147 @@
         "status": "local observation and proposed fix only; awaiting all CI and live regular publication"
       },
       "next": "Verify actual current slot start from schedule or recovery, then exact success commit and READY alias after eligible Vercel request. Continue #1451 and #1452 head CI/main and five-status guard, avoiding a replay of the completed previous failed slot."
+    },
+    "latestBrandAudit20270101_1047": {
+      "checkedAt": "2027-01-01T01:47:02Z",
+      "main": "c3c059247c643d321f8b95507e694b66abf20ecd",
+      "mainAppCI": {
+        "run": 53068761721,
+        "result": "in_progress"
+      },
+      "production": {
+        "sha": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "deploymentId": "dpl_ou6GVsYYRMnniSHKMoQ6L2cZpaP1",
+        "alias": "dearsince.vercel.app",
+        "readyState": "READY",
+        "requestedAt": "2027-01-01T03:43:17.946+09:00",
+        "readyAt": "2027-01-01T03:43:55.974+09:00",
+        "nextEarliestKST": "2027-01-01T09:43:17.946+09:00",
+        "requestsTodayKST": 1,
+        "httpBundle": "main.831f348b.js",
+        "newProductionRequested": false,
+        "productionCatalogCountLastUI": 9482,
+        "newProductionRows": 0,
+        "pendingMainMergePr": 1389,
+        "newSaveOrRecommendationUiVerified": false,
+        "mainFormulaCount": 663,
+        "productionFormulaCount": 662,
+        "photoMapCount": 998,
+        "mainExpansionCount": 4515,
+        "mainRetailCount": 5031
+      },
+      "regularPublication": {
+        "slotKST": "2027-01-01 10:15",
+        "runId": null,
+        "previousRunId": 53033870866,
+        "previousRunStatus": "cancelled at 145-minute job timeout; no publication commit",
+        "startKST": "07:47:13",
+        "endKST": "10:12:29",
+        "noDuplicateRerun": true,
+        "latestRecoveryRunId": 53065456092,
+        "recoveryStatus": "09:55 KST prior window no dispatch; next scheduled/recovery eligible 10:45"
+      },
+      "watch": {
+        "run": 53064094375,
+        "artifact": 18370614903,
+        "registeredCatalogEvidenceBatchRun": 52990679632,
+        "registrationArtifact": 18339693604,
+        "rows": 4394,
+        "brandsWithCoverage": 177,
+        "newIdsAgainstPrevious": 0,
+        "changedRowsAgainstPrevious": 0
+      },
+      "searchRegistration": {
+        "pr": 1451,
+        "head": "653901069dfc94d8e9c8590bdcb8e932b714de61",
+        "ids": [
+          "listed:afd041766cf533131b5897f7",
+          "listed:c97cb3a6b6e72f9761e10a64",
+          "listed:158b7dca28624aae42f760e2",
+          "listed:06923a37be6e7b8985413728"
+        ],
+        "categoryCount": {
+          "cleanser": 1,
+          "toner": 1,
+          "serum": 1,
+          "moisturizer": 1
+        },
+        "newResearchQualified": 0,
+        "alreadyMergedThisRun": 0,
+        "remoteAppRun": 53070896305,
+        "localAppChecks": 5,
+        "photoIntakeCommit": "db729c86ae4121bbef8d4fb765effc8487e8d1f0",
+        "formulaIntakeCommit": "fcc035955e7c76725578d32840c91d2f4a50f790",
+        "sellerResearch": {
+          "official": "Four verified exact SKUs (387,112,492,105); 387 sold out and 105 is a 100ml offer distinct from existing 30ml.",
+          "oliveYoung": {
+            "distinctClues": 2,
+            "reusedExisting": 2,
+            "newRegistration": 0
+          },
+          "hwahae": {
+            "distinctClues": 2,
+            "reusedExisting": 2,
+            "newRegistration": 0
+          },
+          "glowpick": {
+            "distinctClues": 2,
+            "reusedExisting": 1,
+            "newRegistration": 0,
+            "unconfirmed": 1
+          }
+        },
+        "status": "Prior full CI passed; refreshed non-force to latest main with exactly two changed files; latest head app in progress, three other CI success."
+      },
+      "discoveryScope": {
+        "pr": 1452,
+        "head": "c000f4382a5232b361d26e097a143bf4b53e7db5",
+        "remoteAppRun": 53070897454,
+        "excludedId": "lookup:drmelaxin:2685",
+        "sourceUrl": "https://melaxin.com/product/detail.html?product_no=2685",
+        "reason": "Same official SKU exposes a two-product 2+2 eye cream mix that loses plus signs in the listing title.",
+        "localScopeChecks": 82,
+        "beforeMainRows": 4515,
+        "beforeScopeCorrectionCandidateCount": 3,
+        "afterAppendOnlyReplayRows": 4517,
+        "priorRowsPreserved": 4515,
+        "newIds": [
+          "lookup:roundlab:278",
+          "lookup:roundlab:36"
+        ],
+        "newPhotoIntakeCommit": "c7c9b0ad65c086d79b1cac92fc5f08c2832e64bb",
+        "newFormulaIntakeCommit": "c52b06f3935dad205d697687dbe7af82d10677fb",
+        "reusedExistingHandoffs": [
+          "lookup:roundlab:278"
+        ],
+        "status": "Prior full CI passed; refreshed non-force to latest main with exactly two changed files; latest head app in progress, three other CI success."
+      },
+      "publicationRecovery": {
+        "pr": 1455,
+        "head": "f5fe83c30c2459c12251478f95a482e1b4750436",
+        "run": 53033870866,
+        "job": 164272285655,
+        "combinedFailures": [
+          {
+            "durationSeconds": 2930.875,
+            "failedTests": 87,
+            "failedSuites": 44
+          },
+          {
+            "durationSeconds": 3071.195,
+            "failedTests": 87,
+            "failedSuites": 44
+          }
+        ],
+        "firstFailureSeconds": 46.6,
+        "searchOnly": "started but cancelled at timeout",
+        "fix": "Jest --bail=1 for failed candidate only. Passing candidates run full unchanged regression, no test skipped; search-only independent recovery retains all gates.",
+        "localTestsPassed": 43,
+        "appCI": 53071196547,
+        "replayCI": 53071196542,
+        "status": "latest head CI pending; not merged or deployed"
+      },
+      "next": "Check latest main CI and current scheduled publication; verify no duplicate deployment, then continue verified PRs and existing slot with 5-state guard."
     }
   },
   "queueExclusions": {
