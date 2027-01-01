@@ -49,8 +49,8 @@ test.each([
   expect(searchRoutineProducts(name+" "+volume, 100, false, [category]).matches.some(x => x.id === id)).toBe(true);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(row))).toBe(row);
   const reviewedIds = new Set(["listed:c2ebf155cfa0c63265fbaa4e","listed:500dda5982b7e6ee7871950a","listed:771e2b39166b3ddb9d44f827","listed:cff466d57bd5e5096b51697d"]);
-  if (reviewedIds.has(id)) expect(readOfficialFormula(null,row,Date.parse("2026-12-31T09:48:00Z"))).toEqual(publishedFormulas[id]);
-  else expect(readOfficialFormula(null,row)).toBeNull();
+  const expectedFormula = reviewedIds.has(id) ? publishedFormulas[id] : null;
+  expect(readOfficialFormula(null,row,Date.parse("2026-12-31T09:48:00Z"))).toEqual(expectedFormula);
   expect(getRankedProductCandidates(category,100).some(x => x.id===id)).toBe(false);
 });
 test("keeps the existing 30ml retail ID distinct from the official 50ml product", () => {
