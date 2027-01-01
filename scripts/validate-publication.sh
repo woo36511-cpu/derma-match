@@ -6,8 +6,6 @@ npm run test:db
 npm run test:auth
 # Reject a failed candidate immediately so independent lanes retain time to run.
 # With no failures Jest still runs the complete suite; no test filters are used.
-# CRA 5 passes this flag to Jest 27, which parses bail as a boolean.
-# Use the bare flag so a failing candidate stops after the first failed suite.
 npm test -- --watchAll=false --runInBand --bail
 npx eslint src --max-warnings 0
 npm run build
