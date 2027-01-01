@@ -1400,18 +1400,28 @@
     "lookup:beplain:139": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:15:45.215Z",
-      "unresolvedSince": "2026-12-31T18:45:57.560Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "비플레인 시카테롤 토너",
       "volume": "200ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=139",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:142": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -13200,10 +13210,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "헤이미쉬 워터멜론 모이스처 수딩 젤크림",
       "volume": "110ml",
       "officialUrl": "https://eheimish.com/product/detail.html?product_no=26",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -42869,10 +42893,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "상세페이지 참조"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "토리든 셀메이징 비타C 브라이트닝 토너",
       "volume": "200ml",
       "officialUrl": "https://torriden.com/goods/goods_view.php?goodsNo=2293",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -45750,10 +45790,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "제트 큐어 크림 80ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "닥터플리너스 제트 큐어 크림",
       "volume": "80ml",
       "officialUrl": "https://drplinus.com/product/%EC%A0%9C%ED%8A%B8-%ED%81%90%EC%96%B4-%ED%81%AC%EB%A6%BC-80ml/35/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -45999,11 +46055,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T09:57:08.794Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[07. PURIFYING] 큐어코드 아다피노이드 퓨리파잉 세럼 30ml | 저자극 | 모공 | 트러블성 피부ᅵ"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T15:59:31.038Z",
       "name": "큐어코드 아다피노이드 퓨리파잉 세럼 저자극 모공 트러블성 피부",
       "volume": "30ml",
       "officialUrl": "https://curecode.co.kr/product/code-07-%ED%81%90%EC%96%B4%EC%BD%94%EB%93%9C-%EC%95%84%EB%8B%A4%ED%94%BC%EB%85%B8%EC%9D%B4%EB%93%9C-%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9E%89-%EC%84%B8%EB%9F%BC-30ml-%EC%A0%80%EC%9E%90%EA%B7%B9-%EB%AA%A8%EA%B3%B5-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%84%B1-%ED%94%BC%EB%B6%80%E3%85%A3/82/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -46335,10 +46407,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "썬코타 필터라이저 02 히트 캄 필터 SPF50+ PA++++ 45ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "디웨더 썬코타 필터라이저 02 히트 캄 필터 SPF50+ PA++++",
       "volume": "45ml",
       "officialUrl": "https://dweather.kr/product/detail.html?product_no=31",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -47751,10 +47839,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "해달씨 이노시톨 진정 쿨링크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "해달씨 이노시톨 진정 쿨링크림",
       "volume": "50ml",
       "officialUrl": "https://haedals.com/product/%ED%95%B4%EB%8B%AC%EC%94%A8-%EC%9D%B4%EB%85%B8%EC%8B%9C%ED%86%A8-%EC%A7%84%EC%A0%95-%EC%BF%A8%EB%A7%81%ED%81%AC%EB%A6%BC-50ml/36/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -61334,10 +61438,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "프레쥬 어성초 블레미쉬 클렌징 젤 밤 100ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "프레쥬 어성초 블레미쉬 클렌징 젤 밤",
       "volume": "100ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%96%B4%EC%84%B1%EC%B4%88-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4-%EB%B0%A4-100ml/214/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -63712,10 +63832,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "f802470429186451df7aceb547cc6d1dea55b6473ee74a345031e5785f25f400",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "아티초크 바이옴 진정 앰플 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "에필로우 아티초크 바이옴 진정 앰플",
       "volume": "50ml",
       "officialUrl": "https://efilow.com/product/%EC%95%84%ED%8B%B0%EC%B4%88%ED%81%AC-%EB%B0%94%EC%9D%B4%EC%98%B4-%EC%A7%84%EC%A0%95-%EC%95%B0%ED%94%8C-50ml/35/",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -66896,7 +67032,7 @@
       "name": "구달 비건라이스 밀크 팩 클렌저",
       "volume": "150ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000004739",
-      "attemptedAt": "2027-01-01T12:58:56.057Z",
+      "attemptedAt": "2027-01-01T15:59:31.038Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "1bd438cefd384f29661f934993ce0e3fca9a39286f4d1fdd16ed70b64adbcf14",
       "formulaChanged": false
@@ -111737,7 +111873,6 @@
       "lookup:tyf:212",
       "lookup:tyf:27",
       "lookup:tyf:28",
-      "lookup:beplain:139",
       "lookup:skinfood:10322169",
       "lookup:skinfood:10322172",
       "lookup:skinfood:10322201",
@@ -111747,7 +111882,6 @@
       "lookup:skinfood:10323363",
       "lookup:skinfood:1982",
       "lookup:skinfood:676",
-      "lookup:torriden:2293",
       "lookup:torriden:2295",
       "lookup:torriden:230",
       "lookup:torriden:2324",
@@ -111757,7 +111891,6 @@
       "lookup:torriden:462",
       "lookup:torriden:463",
       "lookup:torriden:467",
-      "lookup:curecode:82",
       "lookup:curest:33",
       "lookup:curest:34",
       "lookup:curest:35",
@@ -111767,16 +111900,12 @@
       "lookup:curest:87",
       "lookup:curest:89",
       "lookup:curest:90",
-      "lookup:drplinus:35",
       "lookup:drplinus:38",
       "lookup:drplinus:68",
       "lookup:drplinus:97",
       "lookup:drplinus:98",
-      "lookup:dweather:31",
-      "lookup:efilow:35",
       "lookup:efilow:36",
       "lookup:efilow:40",
-      "lookup:fraijour:214",
       "lookup:fraijour:219",
       "lookup:fraijour:220",
       "lookup:fraijour:221",
@@ -111786,10 +111915,8 @@
       "lookup:fraijour:40",
       "lookup:fraijour:42",
       "lookup:fraijour:43",
-      "lookup:haedals:36",
       "lookup:haedals:37",
       "lookup:haedals:48",
-      "lookup:heimish:26",
       "lookup:heimish:27",
       "lookup:heimish:30",
       "lookup:heimish:38",
@@ -111976,7 +112103,6 @@
       "lookup:carenology:365",
       "lookup:carenology:431",
       "lookup:nomadia:11",
-      "listed:24b8ad8eb05d84963ede4719",
       "listed:f62774af9a9c25e4b97cf307",
       "listed:96eed3b55a31a67bba645dc3",
       "listed:c594f1a43f619bb391feb1c4",
