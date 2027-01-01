@@ -52518,12 +52518,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T02:16:07.753Z",
+      "lastAttemptAt": "2027-01-01T11:29:17.017Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-20T16:46:07.602Z",
       "name": "로지컬리스킨 B12 배리어핏 크림",
       "volume": "80g",
       "officialUrl": "https://logicallyskin.com/product/b12-%EB%B0%B0%EB%A6%AC%EC%96%B4%ED%95%8F-%ED%81%AC%EB%A6%BC/225/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1
     },
     "lookup:logicallyskin:24": {
@@ -94912,11 +94919,30 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
-      "unresolvedSince": "2027-01-01T06:45:57.093Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "히알시카 토탈 모이스처 10D 토너",
+            "테라로직 히알시카 토탈 모이스처 10D 토너"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "500ml (16.9 fl.oz.)"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T11:29:17.017Z",
       "name": "테라로직 히알시카 토탈 모이스처 10D 토너",
       "volume": "500ml",
       "officialUrl": "https://www.theralogic.co.kr/product/%ED%9E%88%EC%95%8C%EC%8B%9C%EC%B9%B4-%ED%86%A0%ED%83%88-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-10d-%ED%86%A0%EB%84%88/184/category/95/display/1/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
       "formulaChanged": false
@@ -98637,7 +98663,7 @@
       "name": "파넬 나이아신아마이드 20.35 라이스 브라이트닝 세럼",
       "volume": "30ml",
       "officialUrl": "https://parnell.kr/products/124157778",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "79dbe305151bf29e9f4ef88df9dcd2a80a9d93f4decb9d8d9f4798fa734cffa8",
       "formulaChanged": false
     },
@@ -98648,7 +98674,7 @@
       "name": "파넬 판테놀 3.89 어성초 카밍 캡슐 크림",
       "volume": "50ml",
       "officialUrl": "https://parnell.kr/products/124157802",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "08ec1fb32e8aa34c2bc31ed85c12bd6dd935fa82d82a08d1560c9623338ba9ee",
       "formulaChanged": false
     },
@@ -98659,7 +98685,7 @@
       "name": "파넬 시카마누 세럼 미스트",
       "volume": "100g",
       "officialUrl": "https://parnell.kr/products/133793019",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "0a52f1b6e34ba7149b5e253f778b5d42911ec9559f2de3eb2ff19a343c44fba0",
       "formulaChanged": false
     },
@@ -98774,7 +98800,7 @@
       "name": "파넬 스쿠알란 15.13 미네랄 워터 모이스처 크림",
       "volume": "50ml",
       "officialUrl": "https://parnell.kr/products/124157796",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "2fffef4f724717c9adf11b199dcdb11e1937d813ab33333987366ee773593a63",
       "formulaChanged": false
     },
@@ -98785,7 +98811,7 @@
       "name": "파넬 바쿠치올 레티놀 참마 2.12 퍼밍 세럼",
       "volume": "30ml",
       "officialUrl": "https://parnell.kr/products/124157768",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "151299e4d2062c5a0adf1e955e1468e93158500e775cec44c2847d8445faaa29",
       "formulaChanged": false
     },
@@ -98796,7 +98822,7 @@
       "name": "파넬 바쿠치올 레티놀 참마 퍼밍 크림",
       "volume": "50ml",
       "officialUrl": "https://parnell.kr/products/124157770",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "f8212a47a38f59e1a285b84bea0709235f403c9cef3c45d4e63c4a2f73ae25ef",
       "formulaChanged": false
     },
@@ -98807,7 +98833,7 @@
       "name": "파넬 나이아신아마이드 라이스 브라이트닝 패드",
       "volume": "160g",
       "officialUrl": "https://parnell.kr/products/124157791",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "553fc5d795f5b0924e440f063c48f0b9c5af333391f8af15afde2d24a9513d79",
       "formulaChanged": false
     },
@@ -98853,7 +98879,7 @@
       "name": "파넬 판테놀 3.28 어성초 카밍 토너",
       "volume": "200ml",
       "officialUrl": "https://parnell.kr/products/124157805",
-      "attemptedAt": "2027-01-01T08:15:45.215Z",
+      "attemptedAt": "2027-01-01T11:29:17.017Z",
       "lastFormulaHash": "b40c00082000c98ec2d8215a20fd19b347aed6dddf95703e4243298517750155",
       "formulaChanged": false
     },
@@ -99842,7 +99868,6 @@
       "lookup:klavuu:806",
       "lookup:klavuu:807",
       "lookup:klavuu:888",
-      "lookup:logicallyskin:225",
       "lookup:logicallyskin:24",
       "lookup:logicallyskin:28",
       "lookup:logicallyskin:31",
@@ -99866,7 +99891,6 @@
       "listed:ec9bd1abb64129783da015cc",
       "listed:ad6a9dc97bb5f6f6a1364c94",
       "listed:7dc0cac04711c06231fd0f74",
-      "listed:f92be308990d0679829b53cb",
       "listed:1a9fb476853f6f9991255a05",
       "listed:3191805423f4918f76813c1b",
       "listed:1c018ea0abcc29a014de0233",
@@ -99886,18 +99910,10 @@
       "listed:036844a126de0025d97b2625",
       "listed:2b2df789210f0bd5c2bc3c6c",
       "listed:1ac9dab10af34061ab9ad184",
-      "listed:7b046cc3c37aa490872b5e64",
-      "listed:60d4d58633fd1b1dd2a6131e",
-      "listed:246760a97ab37487667bd360",
       "listed:c2ebf155cfa0c63265fbaa4e",
       "listed:500dda5982b7e6ee7871950a",
       "listed:771e2b39166b3ddb9d44f827",
       "listed:cff466d57bd5e5096b51697d",
-      "listed:0e2cde01c00204d38ae37632",
-      "listed:e73b9f51c2fae95ff1a23cd5",
-      "listed:f2357f1a0abeac4c75d211c2",
-      "listed:5834d0b2306b99040ddb3e83",
-      "listed:2df4966a3984a2a4b556b794",
       "listed:b3361f590a4a3facf0caa3c7"
     ]
   }
