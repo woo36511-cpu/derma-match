@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T10:51:39Z",
+  "updatedAt": "2027-01-01T11:46:54Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -2385,7 +2385,7 @@
     }
   ],
   "unnamedSearchRows": 489,
-  "nextBrandKey": "폰즈",
+  "nextBrandKey": "피부미",
   "counts": {
     "queue": 476,
     "brandsChecked": 476,
@@ -114733,6 +114733,84 @@
         "photoBinaryReviewed": 0,
         "formulaApprovedByBrand": 0,
         "recommendationApprovedByBrand": 0
+      }
+    },
+    "latestBrandAudit20270101_2046": {
+      "checkedAt": "2027-01-01T11:46:54Z",
+      "main": "4aa40b4ec302d13171a28f9eb8e4220447b5347b",
+      "searchRegistration": {
+        "pr1464": {
+          "head": "4c60968b8d8829e66d0804aa1326e600652edfb0",
+          "merge": "4aa40b4ec302d13171a28f9eb8e4220447b5347b",
+          "existingRowsPreserved": 5046,
+          "new": 3,
+          "ci": [
+            53127572189,
+            53127572244,
+            53127572222,
+            53127572202
+          ],
+          "publicationFiveStatesClear": true
+        },
+        "pr1466": {
+          "head": "fc8c3d89396bf63e9635c95f69a553e3736a3c0e",
+          "newSearchCandidates": 1,
+          "existingRowsPreserved": 5049,
+          "sourceIntakeReused": true
+        }
+      },
+      "watch": {
+        "run": 53131361704,
+        "artifact": 18398541497,
+        "comparedWith": 18394557641,
+        "uniqueIds": 4393,
+        "new": 0,
+        "removed": 0,
+        "imageOnlyChanges": 6
+      },
+      "bail": {
+        "pr": 1465,
+        "head": "cd1c77b4fbeb9e5ce134ab79a4e501bfd9985fe5",
+        "oldCiFailures": [
+          53127828500,
+          53127828544
+        ],
+        "specificCause": "Existing shell mock equality required obsolete --bail=1; update only expected command and add real installed CRA --showConfig assertion bail == 1; all other tests unchanged.",
+        "localSubsetTests": "20/20",
+        "ci": [
+          53133539222,
+          53133539249
+        ]
+      },
+      "newResearch": {
+        "pondsMugwort200": {
+          "source": "https://www.ssg.com/item/itemView.ssg?itemId=1000518627984",
+          "crossCheck": "https://price.enuri.com/catalog/72409666",
+          "observed": "국내 메가코스/유니레버코리아 고시, 200ml. SSG 판매옵션 없음 및 영업점 미취급; 가격비교 일시품절로 독립 현행 유통 확인 전 보류."
+        },
+        "pibumi": [
+          {
+            "sku": "181",
+            "source": "https://www.pibumi.com/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%ED%8C%A8%EB%93%9C-80%EB%A7%A4170ml/181/category/133/display/1/",
+            "observed": "공식 80매/170ml 단품 20500원, 기존 원장 얼굴사용 보류 상세 영상/텍스트 불충분; 재조사 필요."
+          },
+          {
+            "sku": "182",
+            "source": "https://www.pibumi.com/product/%EC%84%BC%ED%85%94%EB%A3%A8%EC%85%98-%EB%82%98%EB%85%B8%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%ED%86%A0%EB%84%88%EB%AF%B8%EC%8A%A4-200ml/182/category/133/display/1/",
+            "crossCheck": "https://www.hwahae.co.kr/products/2129901",
+            "observed": "공식 200ml 23400원 품절, 화해 동일명·용량 식별만. 정확 얼굴용 원문 별도 확인 필요."
+          }
+        ]
+      },
+      "production": {
+        "deployment": "dpl_ou6GVsYYRMnniSHKMoQ6L2cZpaP1",
+        "sha": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "state": "READY",
+        "lastRequestKst": "2027-01-01T03:43:17.946+09:00",
+        "requestsToday": 1,
+        "mainCi": 53133259742,
+        "requested": false,
+        "reason": "Latest main CI in progress, regular publication slot preferred."
       }
     }
   },
