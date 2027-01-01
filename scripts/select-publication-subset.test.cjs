@@ -143,7 +143,7 @@ test('publication stops a rejected React candidate early but retains all gates f
     assert.match(passed.calls[0],/^node --test scripts\/publish-survey-formulas\.test\.mjs /);
     assert.equal(passed.calls[1],'npm run test:db');
     assert.equal(passed.calls[2],'npm run test:auth');
-    assert.equal(passed.calls[3],'npm test -- --watchAll=false --runInBand --bail=1');
+    assert.equal(passed.calls[3],'npm test -- --watchAll=false --runInBand --bail');
     assert.equal(passed.calls[4],'npx eslint src --max-warnings 0');
     assert.equal(passed.calls[5],'npm run build');
   } finally {
