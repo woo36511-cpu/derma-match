@@ -139382,7 +139382,7 @@
       },
       "newExactReview": {
         "pr": 1467,
-        "head": "aacd821461fd15dca5938add84cd40ee287d492c",
+        "head": "3e8c4c0548d74c90155887633d6fefb246203e70",
         "reviewCheckedAt": "2027-01-01T11:54:53Z",
         "records": [
           {
@@ -139446,7 +139446,13 @@
             "review": "Korean official full sequence compared exactly against existing record, no change to ingredients; post-latest-attempt recheck, no recommendation approval."
           }
         ],
-        "status": "CI pending; do not merge until exact latest checks and guard."
+        "status": "Updated branch, complete fresh head CI and actual compatibility pending. No old-head rerun or production claim.",
+        "initialHead": "aacd821461fd15dca5938add84cd40ee287d492c",
+        "initialFailedCI": {
+          "run": 53134990015,
+          "job": 164539728955,
+          "reason": "historical Dec22 exact approval replay expects original COSNORI 518 checkedAt; same exact formula hash unchanged; existing historical/live test proof map extended by one exact ID. No test assertion or approval removed/changed."
+        }
       },
       "qualificationHandoff": {
         "records": [
