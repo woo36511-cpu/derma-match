@@ -5610,19 +5610,29 @@
     "lookup:avene:3282770144130": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T08:33:01.282Z",
-      "unresolvedSince": "2027-01-01T00:52:22.644Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아벤느 이드랑스 아쿠아 크림-인-젤 EX",
       "volume": "50ml",
       "officialUrl": "https://www.eau-thermale-avene.co.kr/p/ideurangseu-akua-keurim-in-jel-ex-3282770144130-dc3af3fd",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "8a5e61ae4be0ca20ed4e33dcf727fcfdfc55b2345b1b30b0f062ed8338606323"
+      "lastFormulaHash": "8a5e61ae4be0ca20ed4e33dcf727fcfdfc55b2345b1b30b0f062ed8338606323",
+      "formulaChanged": false
     },
     "lookup:avene:3282770146394": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -13748,12 +13758,34 @@
       "name": "이즈앤트리 히아루론산 토너 대용량",
       "volume": "400ml",
       "officialUrl": "https://isntree.com/product/%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-400ml-%EB%8C%80%EC%9A%A9%EB%9F%89/167/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T02:16:07.753Z"
+      "lastAttemptAt": "2027-01-01T12:58:56.057Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 1,
+            "values": [
+              "히아루론산 토너 400ml 대용량"
+            ],
+            "truncated": false,
+            "allMatchExpected": true
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:isntree:173": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -24557,11 +24589,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T02:16:07.753Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "더마틱 시카 토너 150ml [사용기한:27.08.04]"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-01T12:58:56.057Z",
       "name": "나인위시스 더마틱 시카 토너",
       "volume": "150ml",
       "officialUrl": "https://www.9wishes.shop/product/%EB%8D%94%EB%A7%88%ED%8B%B1-%EC%8B%9C%EC%B9%B4-%ED%86%A0%EB%84%88-150ml-%EC%82%AC%EC%9A%A9%EA%B8%B0%ED%95%9C270804/161/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -28966,10 +29014,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "약산성 클렌징 워터 290ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "편강율 약산성 클렌징 워터",
       "volume": "290ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%95%BD%EC%82%B0%EC%84%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0-290ml/187/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -30458,11 +30522,30 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T03:45:52.462Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "리프레싱 에멀전 45mL",
+            "리쥬란 힐러 리프레싱 에멀전"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "45mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T12:58:56.057Z",
       "name": "리쥬란 코스메틱 리프레싱 에멀전",
       "volume": "45ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%B1-%EC%97%90%EB%A9%80%EC%A0%84-45ml/45/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35134,10 +35217,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "마다가스카르 센텔라 히알루-시카 실키핏 선 스틱 20g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "스킨1004 마다가스카르 센텔라 히알루 시카 실키핏 선 스틱",
       "volume": "20g",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%9E%88%EC%95%8C%EB%A3%A8-%EC%8B%9C%EC%B9%B4-%EC%8B%A4%ED%82%A4%ED%95%8F-%EC%84%A0-%EC%8A%A4%ED%8B%B1-20g/343/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38799,10 +38898,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "선 프로젝트 쉬머 선 에센스 40ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "땡큐파머 선 프로젝트 쉬머 선 에센스",
       "volume": "40ml",
       "officialUrl": "https://tyfmall.co.kr/product/%EC%84%A0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%89%AC%EB%A8%B8-%EC%84%A0-%EC%97%90%EC%84%BC%EC%8A%A4-40ml/59/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -42017,10 +42132,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[좁쌀요철케어] 9배 고농축 어성초 토너 대용량 300ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "블랑네이처 좁쌀요철케어 9배 고농축 어성초 토너 대용량",
       "volume": "300ml",
       "officialUrl": "https://www.blancnature.co.kr/product/%EC%A2%81%EC%8C%80%EC%9A%94%EC%B2%A0%EC%BC%80%EC%96%B4-9%EB%B0%B0-%EA%B3%A0%EB%86%8D%EC%B6%95-%EC%96%B4%EC%84%B1%EC%B4%88-%ED%86%A0%EB%84%88-%EB%8C%80%EC%9A%A9%EB%9F%89-300ml/175/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -48932,10 +49063,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "비플레인 레몬씨 글루타치온 톤업 선크림",
       "volume": "50ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739278",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -55238,10 +55383,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "더 퍼펙트 레몬진저 버블 클렌저 180ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아리얼 더 퍼펙트 레몬진저 버블 클렌저",
       "volume": "180ml",
       "officialUrl": "https://ariul.co.kr/product/%EB%8D%94-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EB%A0%88%EB%AA%AC%EC%A7%84%EC%A0%80-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80-180ml/518/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -102051,7 +102212,6 @@
       "lookup:fraijour:143",
       "lookup:fraijour:97",
       "lookup:fraijour:98",
-      "lookup:isntree:167",
       "lookup:isntree:173",
       "lookup:isntree:208",
       "lookup:isntree:324",
@@ -102067,12 +102227,10 @@
       "lookup:neogen:1090",
       "lookup:neogen:1099",
       "lookup:neogen:1100",
-      "lookup:ninewishes:161",
       "lookup:ninewishes:162",
       "lookup:ninewishes:163",
       "lookup:ninewishes:164",
       "lookup:ninewishes:172",
-      "lookup:pyunkangyul:187",
       "lookup:pyunkangyul:189",
       "lookup:pyunkangyul:195",
       "lookup:pyunkangyul:203",
@@ -102096,7 +102254,6 @@
       "lookup:primera:77",
       "lookup:primera:79",
       "lookup:primera:80",
-      "lookup:rejuran:45",
       "lookup:rejuran:46",
       "lookup:rejuran:688",
       "lookup:rejuran:721",
@@ -102109,11 +102266,9 @@
       "lookup:sebamed:405",
       "lookup:sebamed:406",
       "lookup:sebamed:410",
-      "lookup:skin1004:343",
       "lookup:skin1004:345",
       "lookup:skin1004:346",
       "lookup:skin1004:349",
-      "lookup:tyf:59",
       "lookup:tyf:60",
       "lookup:tyf:63",
       "lookup:tyf:64",
@@ -102124,12 +102279,10 @@
       "lookup:tyf:84",
       "lookup:tyf:85",
       "lookup:aprilskin:957",
-      "lookup:ariul:518",
       "lookup:ariul:522",
       "lookup:ariul:525",
       "lookup:ariul:579",
       "lookup:ariul:586",
-      "lookup:beplain:10739278",
       "lookup:beplain:10739376",
       "lookup:beplain:10739377",
       "lookup:beplain:10739383",
@@ -102139,7 +102292,6 @@
       "lookup:beplain:142",
       "lookup:beplain:144",
       "lookup:beplain:15",
-      "lookup:blancnature:175",
       "lookup:blancnature:262",
       "lookup:blancnature:269",
       "lookup:christina:108",
@@ -102232,7 +102384,6 @@
       "listed:76fe4d590a9e8e6eb61f5f60",
       "listed:372740c483915226c81fc5f2",
       "listed:a79a87d840fa03eba99a6073",
-      "lookup:avene:3282770144130",
       "lookup:avene:3282770146394",
       "lookup:avene:3282770148763",
       "lookup:avene:3282779003131",
