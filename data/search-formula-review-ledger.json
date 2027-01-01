@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:58:32Z",
+  "updatedAt": "2027-01-01T15:50:27Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -144148,6 +144148,94 @@
       },
       "next": "Latest head full CI + actual replay + current main and five-state guard before merge. Need source-scoped collector repairs for duplicate title/statutory names and multirow ingredients; raw HTML not verified to date, no speculative parser change. 50 remaining prior active exclusions and 87 original failed assertions not resolved; continue actual distinct evidence. Recommendation team: 10 ids and hashes for qualification input only; no approval changes.",
       "deployment": "No further deployment from formula role; 23:41 KST actual production unchanged."
+    },
+    "latestReplay20270102_0050": {
+      "checkedAt": "2027-01-01T15:50:27Z",
+      "main": "f9ef145a37247a5fb144c19e7cbe6a94c54cf212",
+      "source": {
+        "run": 53151137579,
+        "artifact": 18407260409,
+        "reportProducts": 9445,
+        "latestSuccessfulWatchReconfirmed": true,
+        "actualFailedPublication": 53150386366,
+        "diagnosticArtifact": 18405289447
+      },
+      "pr1472": {
+        "oldHead": "5e1a59f664e33dbc5d04df5fcddd86f98d2c0547",
+        "newHead": "74d422831363b145fd18fd0f10443a34516221aa",
+        "oldAppRun": 53155188323,
+        "oldReplayRun": 53155188324,
+        "oldReplayReactTestsPassed": 3875,
+        "oldReplayReactSuitesPassed": 466,
+        "failure": "same ESLint jest/no-conditional-expect at basicCareQualificationProposal.test.js:109, not 3875 failed tests; historical immutable record and live date checks retained by moving conditional to prefiltered loop",
+        "oldReplayScope": "read-only candidate replay; not actual successful staged publication",
+        "newApp": 53160504650,
+        "newReplay": 53160504543,
+        "otherSixSuccess": [
+          53160504589,
+          53160504628,
+          53160504540,
+          53160504538,
+          53160504576,
+          53160504595
+        ],
+        "exactTenFormulaRecordsUnchanged": true,
+        "merged": false
+      },
+      "newCollectorPr": {
+        "pr": 1474,
+        "head": "68f71edc183cf9b300a02cd1ce93debe045a284e",
+        "base": "f9ef145a37247a5fb144c19e7cbe6a94c54cf212",
+        "status": "local_30_of_30_tests_pass_full_ci_pending",
+        "app": 53161199014,
+        "replay": 53161199023,
+        "ids": [
+          {
+            "id": "listed:bd2ef031a94051945279f3db",
+            "sku": "518",
+            "volume": "120ml",
+            "ingredientHash": "f7121b901428ab338f0c891f1538c04322dece780a521c23de3335a92286d670",
+            "sourceUrl": "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
+            "observedNames": [
+              "피디알엔 리페어 에센셜 플루이드",
+              "코스노리 피디알엔 리페어 에센셜 플루이드"
+            ],
+            "sourceEvidence": "same complete 41 ordered ingredients in official current public representation; previous report hash matches saved; only duplicate names"
+          },
+          {
+            "id": "listed:f92be308990d0679829b53cb",
+            "sku": "184",
+            "volume": "500ml",
+            "ingredientHash": "09a968809231591dbd46c1613553348077746434e7f582302c5fb4ac6f273306",
+            "sourceUrl": "https://theralogic.co.kr/product/detail.html?product_no=184",
+            "observedNames": [
+              "히알시카 토탈 모이스처 10D 토너",
+              "테라로직 히알시카 토탈 모이스처 10D 토너"
+            ],
+            "observedSize": "500ml (16.9 fl.oz.)",
+            "sourceEvidence": "same complete 31 ordered ingredients; explicit alternate unit label, no inferred unit conversion"
+          }
+        ],
+        "scope": "Two known exact official IDs only; unchanged formula dates/data/approval/holds. Source-field fixture derived from actual diagnostic artifact + reviewed order, not raw HTML. Actual current collector and full staged publication not verified. Old hard hold remains; no activation."
+      },
+      "candidateReplay": {
+        "main": 694,
+        "priorBaseline": 638,
+        "existingPr1472LocalCandidate": 648,
+        "previousActiveExcluded": 50,
+        "addedNew": 4,
+        "oldOutputChanged": 0,
+        "oldOutputLoss": 0,
+        "archiveOriginal": 220,
+        "archiveLost": 0
+      },
+      "otherReview": {
+        "vdl": "KR52703302 collector equal ingredient hash, official alternative page last-week cache but disclosure truncated; no fresh exact full source, retain hold",
+        "ssal": "GS Shop 50ml exact 37 candidate, cache older than Jan 1 hold, robots source restriction observed earlier; Hwahae identity reference only, no new evidence approval",
+        "onul31": "two exact SKU search and all three public platforms yielded no new source; keep holds",
+        "kopher": "Latest report repeats explicit dual units and ingredient declaration absent; current public pages expose full disclosure for part of group but not raw structure. Separate actual source repair needed; reuse previous reviewed hashes, not newly counted."
+      },
+      "next": "Latest CI and actual report before either merge; inspect actual comparator and guard all five statuses immediately before main write; two PRs touch distinct files. Existing 87 regression resolution remains unfinished. No approval or production deployment."
     }
   }
 }
