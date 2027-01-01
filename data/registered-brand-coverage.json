@@ -93080,7 +93080,11 @@
           "oliveYoungNew": 0
         },
         "pendingReason": "PR #1457의 동일 retail 원장 직렬 병합 이후 5건의 증분 PR 생성. 별도 검수/사진 승인 불필요; 실제 등록과 게시 미완료.",
-        "next": "108 눈가 전용 여부 확인; 나머지 공식/국내 경로 미처리 후보로 이동."
+        "next": "108 눈가 전용 여부 확인; 나머지 공식/국내 경로 미처리 후보로 이동.",
+        "stagedBranch": "dearsince/paulas-choice-five-serums-20270101",
+        "stagedHead": "d062635577c3d541ef6e2a5dc1c3b36765c12e2f",
+        "photoIntakeCommit": "ade1232909001807f741e782ae01218433298735",
+        "formulaIntakeCommit": "baa0042900c6981ee13039c20ca4c484553f9de0"
       }
     },
     "풀리": {
@@ -113818,7 +113822,18 @@
           "listed:1401a4d508f9030a04fafd96",
           "listed:aac2800f208166b6302cf806",
           "listed:f9b8e96c76a1c3374a15ccfb"
-        ]
+        ],
+        "newStage": {
+          "branch": "dearsince/paulas-choice-five-serums-20270101",
+          "head": "d062635577c3d541ef6e2a5dc1c3b36765c12e2f",
+          "intendedPredecessor": "2a9d8d4694cd385b5dec4669bf71a7cab73cbb60",
+          "newRows": 5,
+          "retailCount": 5045,
+          "localChecks": 15,
+          "photoIntake": "ade1232909001807f741e782ae01218433298735",
+          "formulaIntake": "baa0042900c6981ee13039c20ca4c484553f9de0",
+          "prOpened": false
+        }
       },
       "production": {
         "alias": "dearsince.vercel.app",
