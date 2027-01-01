@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
-import { safetyReason } from "./formula-review-safety.mjs";
+import { safetyReason, formulaHash, retainHardHold, identityFieldDiagnostics, latestAttemptEvidence } from "./formula-review-safety.mjs";
 
 test("reads IOPE SKU 52 only for the matching official 150ml product and single declaration", () => {
   const product = {
@@ -789,4 +789,40 @@ test("Purito exact three reviewed Korean cleanser/cream IDs preserve hashes and 
     assert.equal(analyzeOfficialFormula(html + "<table>" + row("전성분", altered) + "</table>", p).failureReason, "ingredient_declarations_conflicting");
     assert.equal(safetyReason(analyzeOfficialFormula(html.replaceAll(c.formula, altered), p), { ingredients: result.ingredients }), "formula_hash_changed");
   }
+});
+
+test("held formula records preserve latest independently verified candidate hash without clearing safety hold", () => {
+  const identity = { name: "테스트 크림", volume: "50ml", officialUrl: "https://example.com/50" };
+  const ingredients = ["정제수", "글리세린", "판테놀", "부틸렌글라이콜", "세라마이드엔피"];
+  const hash = formulaHash(ingredients);
+  const saved = { ingredients, checkedAt: "2026-12-01T00:00:00Z" };
+  const previous = { ...identity, status: "full_formula_or_identity_unconfirmed", failureReason: "identity_fields_mismatch", attemptedAt: "2026-12-02T00:00:00Z" };
+  const candidate = { status: "formula_analysis_ready_for_review", ingredients, hash, declarationState: "single", observedIngredientHash: hash };
+  const held = retainHardHold(previous, candidate, identity, "2026-12-03T00:00:00Z", saved);
+  assert.equal(held.failureReason, previous.failureReason);
+  assert.equal(held.ingredients, undefined);
+  assert.equal(held.hash, undefined);
+  assert.equal(held.lastAttemptEvidence.verifiedCandidateHash, hash);
+  assert.equal(held.lastAttemptEvidence.formulaChanged, false);
+  const unavailable = retainHardHold(held, {status:"official_source_unavailable"}, identity, "2026-12-04T00:00:00Z", saved);
+  assert.equal(unavailable.lastAttemptEvidence.verifiedCandidateHash, null);
+  assert.equal(unavailable.failureReason, previous.failureReason);
+});
+test("identity diagnostic distinguishes formatting duplicates and genuinely conflicting volume, without accepting either", () => {
+  const product = {name:"테스트 크림",volume:"50ml"};
+  const fields = new Map([["제품명",new Set(["테스트 크림","테스트크림"])],["용량",new Set(["50ml","100ml"])]]);
+  const diagnostic = identityFieldDiagnostics(fields,product,s=>s.replace(/\s+/gu,""),s=>s);
+  assert.equal(diagnostic.names.count,2);
+  assert.equal(diagnostic.names.allMatchExpected,true);
+  assert.equal(diagnostic.volumes.allMatchExpected,false);
+  assert.deepEqual(diagnostic.volumes.values,["50ml","100ml"]);
+});
+
+test("changed or conflicting declarations are never classified as verified review candidates", () => {
+  const ingredients = ["정제수", "글리세린", "판테놀", "부틸렌글라이콜", "세라마이드엔피"];
+  const hash = formulaHash(ingredients);
+  const candidate = { status: "formula_analysis_ready_for_review", ingredients, hash, declarationState:"single", observedIngredientHash:hash };
+  assert.equal(latestAttemptEvidence({...candidate,formulaChanged:true}).lastAttemptEvidence.verifiedCandidateHash,null);
+  assert.equal(latestAttemptEvidence({...candidate,observedIngredientHash:"different"}).lastAttemptEvidence.verifiedCandidateHash,null);
+  assert.equal(latestAttemptEvidence({...candidate,declarationState:"conflicting"}).lastAttemptEvidence.verifiedCandidateHash,null);
 });
