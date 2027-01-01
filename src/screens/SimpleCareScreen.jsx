@@ -3,7 +3,7 @@ import { getRoutineCombinationRisk } from "../utils/routineCombination";
 import { useApprovedExperienceFit } from "../hooks/useApprovedExperienceFit";
 import { ProvisionalCareCandidates } from "../components/ProvisionalCareCandidates";
 import { getRecordedRoutineCards, getRoutineSlot, getRoutineSlotReviews, RoutinePlan } from "../components/RoutinePlan";
-import { applyRequestedRoutine } from "../utils/requestedRoutine";
+import { applyRequestedRoutine, isReviewedSunscreenAllowed } from "../utils/requestedRoutine";
 import { requestedRoutineSlots } from "../data/routineSurveyContext";
 import { getIngredientFamilies, hasIntensiveActives } from "../utils/ingredientCompatibility";
 import { RoutineAnswerFollowUp, RoutineReactionFollowUp } from "../components/RoutineResultRecovery";
@@ -491,9 +491,11 @@ export function SimpleCareScreen({ comparisonFlow, routineReview, profile, surve
       const families = getReactionIngredientClues(ingredients).map(clue => clue.family);
       const knownFamilies = getIngredientFamilies(catalog);
       if (slot === "sunscreen") {
-        if (isProductAvailable(reviewedSunscreen) && product.id !== reviewedSunscreen.id && product.name !== reviewedSunscreen.name &&
+        if (product.id !== reviewedSunscreen.id && product.name !== reviewedSunscreen.name &&
             !activeRoutineEntries.some(entry => getCurrentRoutineProduct(entry)?.id === reviewedSunscreen.id) &&
-            !reviewedSunscreen.formulaFamilies.some(family => knownFamilies.includes(family))) reactionAlternatives[product.id] = reviewedSunscreen;
+            isReviewedSunscreenAllowed({ ...currentRoutine, personalProductFeedback,
+              reactionProductId: reactionContext.reactionProductId,
+              reactionIngredientFamilies: knownFamilies })) reactionAlternatives[product.id] = reviewedSunscreen;
         continue;
       }
       if (!["cleanser", "toner", "serum", "cream"].includes(slot)) continue;
