@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:54:30Z",
+  "updatedAt": "2027-01-01T06:57:00Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -136445,7 +136445,32 @@
           53103310338,
           53103310345
         ],
-        "status": "CI pending; do not approve this ID; other 29 independent. Prior transfer intermediate corrected non-force, latest head only."
+        "status": "CI pending; do not approve this ID; other 29 independent. Prior transfer intermediate corrected non-force, latest head only.",
+        "localActualReplay": {
+          "sourceRun": 53101594822,
+          "formulaArtifact": 18386557766,
+          "discoveryArtifact": 18387116773,
+          "before": 694,
+          "after": 605,
+          "missingArchivedExact": 93,
+          "changedActive": 0,
+          "addedExistingReviewedCellinshot": 4,
+          "otherNew29Preserved": 29,
+          "disputedAbsent": true,
+          "disputedArchiveUnchanged": true
+        },
+        "actualQualificationPreview": {
+          "run": 53103310364,
+          "artifact": 18386648002,
+          "success": true,
+          "verified": 694,
+          "allOtherRowsExact": 694,
+          "removedOnly": "listed:2b284ea5085328917b1903a8",
+          "newIndependentReadyBasic": 15,
+          "overallReadyBasic": 39,
+          "previewOnly": true
+        },
+        "brandHandoff1457Comment": 8275373399
       },
       "latestWatch": {
         "run": 53101594822,
@@ -136463,7 +136488,16 @@
           "lookup:cellinshot:23",
           "lookup:cellinshot:111"
         ],
-        "reusePriorPr": "Do not re-scrape; existing #1330 dirty, exact verified old rows and current artifact match; follow after #1459 or independent publication. Not counted as genuinely newly reviewed."
+        "reusePriorPr": "Do not re-scrape; existing #1330 dirty, exact verified old rows and current artifact match; follow after #1459 or independent publication. Not counted as genuinely newly reviewed.",
+        "quantitative": {
+          "count": 76,
+          "identityOrFormulaRequired": 76,
+          "exactFormulaHashCount": 0,
+          "newVerified": 0,
+          "priorRows": 72,
+          "materialDelta": 74,
+          "notCopiedToApproval": true
+        }
       },
       "productionDeploymentRequested": false,
       "mainCI": {
@@ -136474,7 +136508,15 @@
       "approvalModified": false,
       "photoModified": false,
       "searchModified": false,
-      "userRecordsModified": false
+      "userRecordsModified": false,
+      "latestObservedProduction": {
+        "sha": "53028bd7ec2ce36e35ba02897982fc5f580ab4bc",
+        "deployment": "dpl_ou6GVsYYRMnniSHKMoQ6L2cZpaP1",
+        "ready": true,
+        "alias": "dearsince.vercel.app",
+        "includes1458": false,
+        "includes1459": false
+      }
     }
   }
 }
