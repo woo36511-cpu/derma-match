@@ -972,3 +972,45 @@ test("exact COSNORI 518 and Theralogic 184 reconcile only observed duplicate ide
     assert.equal(result.lastAttemptEvidence.verifiedCandidateHash,exact.hash);
   }
 });
+
+
+// Field-level replay of the real 18414966945 report: exact UIQ SKU 834
+// legal name/sales title and volume, same complete ordered manufacturer label.
+// This is not a remote HTML capture, and must not resolve a historical hold.
+test("UIQ 834 reconciles only the observed dual-unit exact Korean 30ml identity", () => {
+  const product = {"id": "listed:d21eb8d8b6b46cc9deaffa0c", "name": "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml", "brand": "유이크", "category": "serum", "sourceProductId": "834", "volume": "30ml", "officialUrl": "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834"};
+  const ingredients = ["정제수", "글리세린", "세틸에틸헥사노에이트", "카프릴릭/카프릭트라이글리세라이드", "다이프로필렌글라이콜", "부틸렌글라이콜", "나이아신아마이드", "1,2-헥산다이올", "펜타에리스리틸테트라에틸헥사노에이트", "에틸헥실팔미테이트", "스핑고모나스발효추출물 (500ppm)", "우유엑소좀", "폴리글리세릴-3다이스테아레이트", "옥틸도데칸올", "다이아이소스테아릴말레이트", "C12-14알케스-12", "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머", "트로메타민", "에틸헥실글리세린", "글리세릴스테아레이트시트레이트", "글리세릴스테아레이트", "아데노신", "다이소듐이디티에이", "락토바실러스/레몬껍질발효추출물", "센티드제라늄추출물", "바닐라열매추출물", "커먼자스민꽃수", "살구추출물", "다마스크장미꽃수", "에스에이치-올리고펩타이드-1", "펜틸렌글라이콜", "잔탄검", "구아검", "프룩토올리고사카라이드", "파이틱애씨드", "바이오플라보노이드", "글라이코프로테인", "카퍼트라이펩타이드-1"];
+  const hash = "065c0a26ba4f73f54cc1afec137acf966b6c240ed093ea426b989c16491f0795";
+  const formula = ingredients.join(", ");
+  const row = (key,value) => `<tr><th>${key}</th><td>${value}</td></tr>`;
+  const sales = "리쥬바이옴 이엑스 리프팅 앰플 30ml";
+  const legal = "유이크 리쥬바이옴 이엑스 리프팅 앰플";
+  const size = "30 mL / 1.01 fl.oz.";
+  const html = `<table>${row("상품명",legal)}${row("제품명",sales)}${row("용량 또는 중량",size)}${row("전성분",formula)}</table>`;
+  const exact = analyzeOfficialFormula(html,product);
+  assert.equal(formulaHash(ingredients),hash);
+  assert.deepEqual(exact.ingredients,ingredients);
+  assert.equal(exact.hash,hash);
+  for (const wrong of [
+    {...product,id:"listed:other"}, {...product,sourceProductId:"835"},
+    {...product,officialUrl:"https://theuiq.com/product/detail.html?product_no=835"},
+    {...product,volume:"50ml"}, {...product,name:"유이크 리쥬바이옴 이엑스 리프팅 앰플 50ml"},
+    {...product,category:"moisturizer"}
+  ]) assert.equal(analyzeOfficialFormula(html,wrong).ingredients,undefined);
+  for (const changed of [
+    html.replace(size,"30 mL / 2.01 fl.oz."),
+    html.replace(size,"30 mL / 10 mL"),
+    html.replace(sales,"리쥬바이옴 이엑스 크림 30ml"),
+    html + `<table>${row("용량","50ml")}</table>`,
+    html.replace(formula,"주요성분 정제수")
+  ]) assert.equal(analyzeOfficialFormula(changed,product).ingredients,undefined);
+  assert.equal(analyzeOfficialFormula(html + `<table>${row("전성분",formula.replace("정제수","스쿠알란"))}</table>`,product).failureReason,"ingredient_declarations_conflicting");
+  const changed = analyzeOfficialFormula(html.replace(formula,formula.replace("정제수","스쿠알란")),product);
+  assert.equal(safetyReason(changed,{ingredients}),"formula_hash_changed");
+  const saved={name:product.name,volume:product.volume,category:product.category,sourceUrl:product.officialUrl,checkedAt:"2027-01-01T13:45:04Z",ingredients};
+  const prior={status:"full_formula_or_identity_unconfirmed",failureReason:"identity_fields_conflicting",name:product.name,volume:product.volume,officialUrl:product.officialUrl,attemptedAt:"2027-01-01T17:29:08.619Z"};
+  const held=retainHardHold(prior,exact,{name:product.name,volume:product.volume,officialUrl:product.officialUrl},"2027-01-02T00:00:00Z",saved);
+  assert.equal(held.failureReason,"identity_fields_conflicting");
+  assert.equal(held.ingredients,undefined);
+  assert.equal(held.lastAttemptEvidence.verifiedCandidateHash,hash);
+});

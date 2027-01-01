@@ -612,9 +612,9 @@ function puritoReviewedFields(html, product, standardFields) {
   return { fields };
 }
 
-// The latest real Korean collector report contains two exact previously reviewed
+// The latest real Korean collector report contains exact previously reviewed
 // SKUs whose sales title and legal product name differ only by the brand prefix.
-// Theralogic also prints its same 500ml volume with a secondary fl.oz. label.
+// Theralogic and UIQ also print the same metric volume with a secondary fl.oz. label.
 // Reconcile only these observed representations; other names, packs, metric
 // sizes, declaration conflicts and formula changes must retain their guards.
 const reviewedDuplicateIdentity = new Map([
@@ -623,6 +623,13 @@ const reviewedDuplicateIdentity = new Map([
     url: "https://m.cosnori.com/product/detail.html?cate_no=43&display_group=3&product_no=518",
     names: ["피디알엔 리페어 에센셜 플루이드", "코스노리 피디알엔 리페어 에센셜 플루이드"],
     sizes: ["120ml"]
+  }],
+  ["listed:d21eb8d8b6b46cc9deaffa0c", {
+    brand: "유이크", sku: "834", category: "serum", volume: "30ml",
+    url: "https://theuiq.com/product/detail.html?cate_no=272&display_group=1&product_no=834",
+    names: ["유이크 리쥬바이옴 이엑스 리프팅 앰플", "리쥬바이옴 이엑스 리프팅 앰플 30ml"],
+    name: "유이크 리쥬바이옴 이엑스 리프팅 앰플 30ml",
+    sizes: ["30 mL / 1.01 fl.oz."]
   }],
   ["listed:f92be308990d0679829b53cb", {
     brand: "테라로직", sku: "184", category: "toner", volume: "500ml",
@@ -635,7 +642,7 @@ function reviewedDuplicateIdentityFields(product, fields, identity) {
   const rule = reviewedDuplicateIdentity.get(product.id);
   if (!rule || product.brand !== rule.brand || product.sourceProductId !== rule.sku ||
       product.category !== rule.category || product.volume !== rule.volume ||
-      product.officialUrl !== rule.url || product.name !== rule.names[1] ||
+      product.officialUrl !== rule.url || product.name !== (rule.name ?? rule.names[1]) ||
       declarationEvidence(fields).declarationState !== "single") return fields;
   const nameLabel = /^(제품명|상품명)$/u;
   const sizeLabel = /^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u;

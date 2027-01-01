@@ -2,7 +2,7 @@ import { createHash } from "crypto";
 import formulas from "../data/verifiedRoutineFormulas.json";
 import archive from "../data/formulaRecheckArchive.json";
 import sources from "../data/listedFormulaSources.json";
-import basicApprovals from "../data/basicCareRecommendationApprovals.json";
+import { expectExactBasicCareTransition } from "./domesticFormulaApprovalTransitionTestHelper";
 import generalApprovals from "../data/catalogRecommendationApprovals.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getRoutineLookupProduct, exactRoutineLookupProducts, searchRoutineProducts } from "./routineLookup";
@@ -84,27 +84,27 @@ function expectExactFormulaAndLookup({id, category, volume, count, formulaHash, 
   return { product, now };
 }
 
-function expectRestrictedLookupPaths({id, category}, product, now) {
+async function expectRestrictedLookupPaths({id, category}, product, now) {
   expect(readOfficialFormula(null, product, now - 300_001)).toBeNull();
   expect(readOfficialFormula(null, {...product, volume: "999ml"}, now)).toBeNull();
   expect(readOfficialFormula(null, {...product, sourceMarket: "US"}, now)).toBeNull();
   const slot = category === "moisturizer" ? "cream" : category;
   for (const level of [1, 5, 10]) expect(getRankedProductCandidates(slot, level).some(p => p.id === id)).toBe(false);
-  expect(JSON.stringify(basicApprovals)).not.toContain(id);
+  await expectExactBasicCareTransition(id, slot, formulas[id]);
   expect(JSON.stringify(generalApprovals)).not.toContain(id);
 }
 
 test.each(reviewed.filter(({id}) => id !== disputedId))(
   "preserves the exact domestic ordered formula and lookup identity for $id",
-  review => {
+  async review => {
     const formula = formulas[review.id];
     const { product, now } = expectExactFormulaAndLookup(review, formula);
     expect(readOfficialFormula(null, product, now)).toEqual(formula);
-    expectRestrictedLookupPaths(review, product, now);
+    await expectRestrictedLookupPaths(review, product, now);
   }
 );
 
-test("preserves the disputed toner lookup identity and the exact archived formula", () => {
+test("preserves the disputed toner lookup identity and the exact archived formula", async () => {
   const review = reviewed.find(({id}) => id === disputedId);
   const { id } = review;
   const held = archive.products[id];
@@ -119,5 +119,5 @@ test("preserves the disputed toner lookup identity and the exact archived formul
   expect(Object.hasOwn(formulas, id)).toBe(false);
   expect(readOfficialFormula(null, product, now)).toBeNull();
   expect(readOfficialFormula(null, product, Date.parse(held.latestRecheck.attemptedAt))).toBeNull();
-  expectRestrictedLookupPaths(review, product, now);
+  await expectRestrictedLookupPaths(review, product, now);
 });
