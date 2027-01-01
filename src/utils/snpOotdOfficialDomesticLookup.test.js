@@ -271,10 +271,34 @@ test.each(listings)("searches, filters, and restores $name", listing => {
   expect(searchRoutineProducts(query, 20, false, [category]).matches).toContain(item);
   expect(searchRoutineProducts(query, 20, false, [otherCategory]).matches).not.toContain(item);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(item))).toBe(item);
-  expect(readOfficialFormula(null, item)).toBeNull();
   expect(products.some(candidate => candidate.id === item.id)).toBe(false);
   expect(getRankedProductCandidates(category, 30).map(candidate => candidate.id)).not.toContain(item.id);
 });
+
+test("links only the exact 220ml SNP domestic disclosure without approving recommendations", () => {
+  const item = getRoutineLookupProduct("listed:1ac9dab10af34061ab9ad184");
+  const reviewedAt = Date.parse("2026-12-29T01:00:00Z");
+  const formula = readOfficialFormula(null, item, reviewedAt);
+  expect(formula).toMatchObject({
+    name: "SNP 프렙 살리로닉 토너", category: "toner", volume: "220ml",
+    checkedAt: "2026-12-29T00:50:21Z",
+    sourceUrl: "https://www.snpmall.net/product/%ED%94%84%EB%A0%99-%EC%82%B4%EB%A6%AC%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-220ml/3456/category/562/display/1/",
+  });
+  expect(formula.ingredients).toHaveLength(33);
+  expect(createHash("sha256").update(JSON.stringify([
+    item.name, item.category, item.volume, formula.sourceUrl, formula.ingredients,
+  ])).digest("hex")).toBe("4beec78029a5e1f2109e86f4711fcc04413e1bd6c6df1dc8057c4170276647cd");
+  expect(readOfficialFormula(null, { ...item, volume: "999ml" }, reviewedAt)).toBeNull();
+});
+
+test.each(listings.filter(listing => ![
+  "listed:1ac9dab10af34061ab9ad184",
+  "listed:f628d1866fdc62d7ce9d758f",
+  "listed:9aef4f4ba8dace20dfb6d741",
+].includes(listing.id)))(
+  "keeps the unverified formula unavailable for $name",
+  listing => expect(readOfficialFormula(null, getRoutineLookupProduct(listing.id))).toBeNull(),
+);
 
 test("retains existing OOTD and SNP retail identities", () => {
   expect(getRoutineLookupProduct("listed:17ca6421228c396136bbca23")).toMatchObject({ brand: "OOTD" });

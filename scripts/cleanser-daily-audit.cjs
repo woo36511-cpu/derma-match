@@ -125,6 +125,32 @@ function summarizeReviewedBasicCare(s,u){
  const combined=s.runtimeReviewedComparisons===undefined?null:new Set([...s.runtimeReviewedComparisons,...comparisons].map(key)).size;
  return {basis:'real reviewed basic-care selector, synthetic healthy adult levels 1-10, empty routine; separate from strict ranking; not live production or universal eligibility',selectedProducts:ids.size,distinctSelectedFormulaIdentities:formulas.size,withReviewedDirections:reviewed.runtimeProducts,bySubtype,reviewed,combinedDistinctReviewedFormulaIdentities:combined};
 }
+// Count reviewed exact formula identities across both existing recommendation paths.
+// A reviewed direction on an unconnected formula is not an eligible recommendation.
+function summarizeLedgerStageCoverage(s,u){
+  if(s.runtimeComparisonStageVersion!==1||!Array.isArray(s.runtimeReviewedComparisons)||!Array.isArray(s.reviewedBasicCareCandidates))return null;
+  const stages=['firstCleanse','secondCleanse','standalone'];
+  const conditional=['standaloneSunscreenOnly','secondCleanseAfterMakeup'];
+  const hasConditional=s.runtimeComparisonConditionalStageVersion===1;
+  const key=p=>JSON.stringify([p.lookupId,p.formulaHash]);
+  const connected=new Set([...s.runtimeReviewedComparisons,...s.reviewedBasicCareCandidates.flatMap(p=>p.comparison?[p.comparison]:[])].map(key));
+  const bucket=()=>({formulas:0,byStage:{firstCleanse:0,secondCleanse:0,standalone:0,unknown:0},byConditionalStage:hasConditional?{standaloneSunscreenOnly:0,secondCleanseAfterMakeup:0}:null});
+  const result={basis:'reviewed exact formula IDs and hashes; union of strict and reviewed basic-care diagnostic paths only; no new approvals',linked:bucket(),unlinked:bucket()};
+  const validFlags=(o,keys)=>o&&Object.keys(o).length===keys.length&&keys.every(k=>Object.hasOwn(o,k)&&[true,null].includes(o[k]));
+  const ledger=new Set();
+  for(const p of u.profiles){
+    if(typeof p.lookupId!=='string'||!p.lookupId||!(/^[a-f0-9]{64}$/.test(p.formulaHash??''))||!validFlags(p.stage,stages)||stages.filter(k=>p.stage[k]===true).length>1)throw Error('invalid reviewed ledger stage evidence');
+    if(hasConditional&&(!validFlags(p.conditionalStage,conditional)||(stages.some(k=>p.stage[k]===true)&&conditional.some(k=>p.conditionalStage[k]===true))))throw Error('invalid reviewed ledger conditional evidence');
+    const id=key(p);
+    ledger.add(id);
+    const row=connected.has(id)?result.linked:result.unlinked;
+    row.formulas++;
+    row.byStage[stages.find(k=>p.stage[k]===true)??'unknown']++;
+    if(hasConditional)for(const k of conditional)if(p.conditionalStage[k]===true)row.byConditionalStage[k]++;
+  }
+  if([...connected].some(id=>!ledger.has(id)))throw Error('linked stage evidence missing ledger identity');
+  return result;
+}
 function summarizeCleanserAudit(s,u){
   if(s?.schemaVersion!==2||!s.rows?.unknown||!Array.isArray(s.unknownQueue)||!Array.isArray(s.excludedBalmEntries)||!Array.isArray(u?.profiles)||!Array.isArray(u.holds))throw Error('missing cleanser audit inputs');
   const basisFields=['nameCandidates','officialReviewed','legacyCategory','conflicts','unconfirmed'];
@@ -152,12 +178,12 @@ function summarizeCleanserAudit(s,u){
   }
   if(queueBasis.unconfirmed!==s.rows.unknown.unconfirmed||queueBasis.conflict!==s.rows.unknown.conflicts)throw Error('unknown queue classification count mismatch');
   if(u.verifiedDirectionProfiles!==u.profiles.length||new Set(u.profiles.map(p=>p.lookupId)).size!==u.profiles.length)throw Error('usage profile count mismatch');
-  return {status:'available',reportedAt:s.reportedAt,basis:'canonical runtime search index; not live deployment',searchIds:total,classifiedOrCandidate:total-s.rows.unknown.searchIds,unknown:s.rows.unknown.searchIds,excludedBalms:s.excludedBalmCount,bySubtype:s.rows,classificationBasisTotals,formulaMetric:'published resolver or reviewed flags; not independently verified current hash',recommendationMetric:'engine evidence eligibility; not strict production approval',usageMetric:'separate exact current formula lookup IDs, not additive to search counts',verifiedDirectionProfiles:u.profiles.length,usageHolds:u.holds.length,runtimeComparisons:summarizeRuntimeComparisons(s,u),directionCoverage:summarizeDirectionCoverage(s,u),reviewedBasicCareComparisons:summarizeReviewedBasicCare(s,u)};
+  return {status:'available',reportedAt:s.reportedAt,basis:'canonical runtime search index; not live deployment',searchIds:total,classifiedOrCandidate:total-s.rows.unknown.searchIds,unknown:s.rows.unknown.searchIds,excludedBalms:s.excludedBalmCount,bySubtype:s.rows,classificationBasisTotals,formulaMetric:'published resolver or reviewed flags; not independently verified current hash',recommendationMetric:'engine evidence eligibility; not strict production approval',usageMetric:'separate exact current formula lookup IDs, not additive to search counts',verifiedDirectionProfiles:u.profiles.length,usageHolds:u.holds.length,runtimeComparisons:summarizeRuntimeComparisons(s,u),directionCoverage:summarizeDirectionCoverage(s,u),reviewedBasicCareComparisons:summarizeReviewedBasicCare(s,u),ledgerStageCoverage:summarizeLedgerStageCoverage(s,u)};
 }
 function readCleanserAudit(root,run=execFileSync){
   try{
     const load=name=>JSON.parse(run(process.execPath,[path.join(root,'scripts',name)],{cwd:root,encoding:'utf8',timeout:120000,maxBuffer:16*1024*1024}));
     return summarizeCleanserAudit(load('report-cleanser-subtypes.cjs'),load('report-cleanser-usage.mjs'));
-  }catch(e){return {status:'unavailable',reason:String(e.message).split('\n')[0].slice(0,200),searchIds:null,classifiedOrCandidate:null,unknown:null,excludedBalms:null,bySubtype:null,classificationBasisTotals:null,verifiedDirectionProfiles:null,usageHolds:null,runtimeComparisons:null,directionCoverage:null,reviewedBasicCareComparisons:null};}
+  }catch(e){return {status:'unavailable',reason:String(e.message).split('\n')[0].slice(0,200),searchIds:null,classifiedOrCandidate:null,unknown:null,excludedBalms:null,bySubtype:null,classificationBasisTotals:null,verifiedDirectionProfiles:null,usageHolds:null,runtimeComparisons:null,directionCoverage:null,reviewedBasicCareComparisons:null,ledgerStageCoverage:null};}
 }
 module.exports={summarizeCleanserAudit,readCleanserAudit};
