@@ -20,6 +20,7 @@ env:
     (.workflow_runs | length == 0)
   QUALIFICATION_PUBLICATION_DIFF_FILTER: >-
     any(.files[]; .filename == "src/data/routineLookupExpansion.json" or
+      .filename == "src/data/retailRoutineLookup.json" or
       .filename == "src/data/verifiedRoutineFormulas.json" or
       .filename == "src/data/formulaRecheckArchive.json")
 jobs:
@@ -51,7 +52,7 @@ jobs:
           if eligible 17101; then exit 1; fi
           if eligible 26100; then exit 1; fi
           # Only publication paths affecting qualification trigger recovery.
-          for path in src/data/routineLookupExpansion.json src/data/verifiedRoutineFormulas.json src/data/formulaRecheckArchive.json; do
+          for path in src/data/routineLookupExpansion.json src/data/retailRoutineLookup.json src/data/verifiedRoutineFormulas.json src/data/formulaRecheckArchive.json; do
             jq -n --arg path "$path" '{files:[{filename:$path}]}' | jq -e "$QUALIFICATION_PUBLICATION_DIFF_FILTER" >/dev/null
           done
           for fixture in '{"files":[]}' '{"files":[{"filename":"src/data/officialProductPhotos.json"},{"filename":"src/data/productPhotoSources.json"}]}'; do

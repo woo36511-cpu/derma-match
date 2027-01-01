@@ -29,6 +29,7 @@ NODE
   fi
   mkdir -p "$2"
   mv "$tmp/$1.json" "$2/$1.json"
+  if [[ -n "${GITHUB_OUTPUT:-}" ]]; then printf 'run=%s\n' "$id" >> "$GITHUB_OUTPUT"; fi
   echo "Restored $1 from $id ($updated)"
   exit 0
 done <<< "$runs"
