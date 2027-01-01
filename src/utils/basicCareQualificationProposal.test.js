@@ -136,6 +136,7 @@ test("actual catalog: append-only basic proposals pass real runtime and exact ex
  // The historical approval snapshot must remain immutable even after an
  // exact same-formula recheck. Check both historical and live proposals.
  const recheckedDec22={
+  "listed:bd2ef031a94051945279f3db":{checkedAt:"2026-12-21T03:43:20Z",recheckedAt:"2027-01-01T11:54:53Z",formulaHash:"49ed1b69b5f48a500813a27922195829ddb9b6779edafe54a2769783fbc55bbb"},
   "listed:26dcabf5db4dd8d196f5c1a5":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"388a16dcd3c9bfbf736a91ec11eff63b9d090cfbea658496c692ff64a2a977af"},
   "listed:c5fbfbab9ee2b2819a452f7d":{checkedAt:"2026-12-21T15:49:34.000Z",recheckedAt:"2026-12-28T09:45:36Z",formulaHash:"d28e946961918241625f31ef167bae0d89d90380818c5c191049f2847915e63a"}
  };
