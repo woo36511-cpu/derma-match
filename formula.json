@@ -5731,19 +5731,29 @@
     "lookup:avene:3282779003131": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T08:33:01.282Z",
-      "unresolvedSince": "2027-01-01T00:52:22.644Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아벤느 오 떼르말",
       "volume": "150ml",
       "officialUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
-      "lastFormulaHash": "4080932d14f46902c375739bb82f129245278a40c23e10d2e123054f1cbc001e"
+      "lastFormulaHash": "4080932d14f46902c375739bb82f129245278a40c23e10d2e123054f1cbc001e",
+      "formulaChanged": false
     },
     "lookup:avene:3282779402903": {
       "name": "아벤느 선 레 앙팡SPF 50+/ PA+++",
@@ -28924,10 +28934,28 @@
       "failureReason": "complete_ingredient_text_missing",
       "retryAction": "inspect_official_label_or_authorized_source",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "오가니언스 베리어 리페어 하이드레이션 크림 에멀젼"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "160ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "프리메라 오가니언스 베리어 리페어 하이드레이션 크림 에멀젼",
       "volume": "160ml",
       "officialUrl": "https://prmrbeauty.com/product/%EC%98%A4%EA%B0%80%EB%8B%88%EC%96%B8%EC%8A%A4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%EC%85%98-%ED%81%AC%EB%A6%BC-%EC%97%90%EB%A9%80%EC%A0%BC/75/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -29432,10 +29460,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "진정 약산성 포밍 클렌저 150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "편강율 진정 약산성 포밍 클렌저",
       "volume": "150ml",
       "officialUrl": "https://pyunkangyul.com/product/%EC%A7%84%EC%A0%95-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%8F%AC%EB%B0%8D-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/203/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -31158,11 +31202,30 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T03:45:52.462Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "액티브 크림 인핸스드 50mL",
+            "리쥬란 액티브 크림 인핸스드"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "50mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-01T12:58:56.057Z",
       "name": "리쥬란 코스메틱 액티브 크림 인핸스드",
       "volume": "50ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C-50ml/721/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35753,10 +35816,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "마다가스카르 센텔라 프로바이오시카 글로우 선 앰플 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "스킨1004 마다가스카르 센텔라 프로바이오시카 글로우 선 앰플",
       "volume": "50ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4%C2%A0%EC%84%BC%ED%85%94%EB%9D%BC%C2%A0%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EC%B9%B4%C2%A0%EA%B8%80%EB%A1%9C%EC%9A%B0%C2%A0%EC%84%A0%C2%A0%EC%95%B0%ED%94%8C%C2%A050ml/349/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -39466,10 +39545,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "피토 릴리풀TM 시카 크림 80ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "땡큐파머 피토 릴리풀TM 시카 크림",
       "volume": "80ml",
       "officialUrl": "https://tyfmall.co.kr/product/%ED%94%BC%ED%86%A0-%EB%A6%B4%EB%A6%AC%ED%92%80-%EC%8B%9C%EC%B9%B4-%ED%81%AC%EB%A6%BC-80ml/64/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -50673,10 +50768,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "초저분자 히아루론산 징크 수분 크림 80ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "이즈앤트리 초저분자 히아루론산 징크 수분 크림",
       "volume": "80ml",
       "officialUrl": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%A7%95%ED%81%AC-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-80ml/324/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -56147,10 +56258,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "더 퍼펙트 호박 클레이 팩 클렌저 200g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아리얼 더 퍼펙트 호박 클레이 팩 클렌저",
       "volume": "200g",
       "officialUrl": "https://ariul.co.kr/product/%EB%8D%94-%ED%8D%BC%ED%8E%99%ED%8A%B8-%ED%98%B8%EB%B0%95-%ED%81%B4%EB%A0%88%EC%9D%B4-%ED%8C%A9-%ED%81%B4%EB%A0%8C%EC%A0%80-200g/579/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "039b520c1064a31c6ec374b0b3059b620a51042574fcab42f3f365cb6614c1a8",
       "formulaChanged": false
@@ -56675,10 +56802,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "클래식 클렌징 바 100g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "세바메드 클래식 클렌징 바",
       "volume": "100g",
       "officialUrl": "https://www.isebamed.com/product/%ED%81%B4%EB%9E%98%EC%8B%9D-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%94-100g/406/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -90555,12 +90698,19 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T06:45:57.093Z",
+      "lastAttemptAt": "2027-01-01T12:58:56.057Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
       "unresolvedSince": "2026-12-09T22:00:45.723Z",
       "name": "블랑네이처 2026어워즈48h타임세일 스네일 모이스처 라이징 크림",
       "volume": "60ml",
       "officialUrl": "https://www.blancnature.co.kr/product/2026%EC%96%B4%EC%9B%8C%EC%A6%8848h%ED%83%80%EC%9E%84%EC%84%B8%EC%9D%BC-%EC%8A%A4%EB%84%A4%EC%9D%BC-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%EB%9D%BC%EC%9D%B4%EC%A7%95-%ED%81%AC%EB%A6%BC-60ml/270/",
-      "attemptedAt": "2027-01-01T06:45:57.093Z",
+      "attemptedAt": "2027-01-01T12:58:56.057Z",
       "formulaGuardVersion": 1
     },
     "lookup:celimax:168": {
@@ -102969,7 +103119,6 @@
       "lookup:fraijour:143",
       "lookup:fraijour:97",
       "lookup:fraijour:98",
-      "lookup:isntree:324",
       "lookup:isntree:415",
       "lookup:isntree:424",
       "lookup:jmsolution:3340",
@@ -102980,7 +103129,6 @@
       "lookup:neogen:1099",
       "lookup:neogen:1100",
       "lookup:ninewishes:172",
-      "lookup:pyunkangyul:203",
       "lookup:pyunkangyul:204",
       "lookup:pyunkangyul:260",
       "lookup:pyunkangyul:268",
@@ -102990,28 +103138,22 @@
       "lookup:miguhara:558",
       "lookup:miguhara:668",
       "lookup:miguhara:670",
-      "lookup:primera:75",
       "lookup:primera:76",
       "lookup:primera:77",
       "lookup:primera:79",
       "lookup:primera:80",
-      "lookup:rejuran:721",
       "lookup:rejuran:742",
       "lookup:rejuran:763",
       "lookup:rejuran:954",
       "lookup:rejuran:997",
       "lookup:rejuran:999",
-      "lookup:sebamed:406",
       "lookup:sebamed:410",
-      "lookup:skin1004:349",
-      "lookup:tyf:64",
       "lookup:tyf:65",
       "lookup:tyf:70",
       "lookup:tyf:74",
       "lookup:tyf:75",
       "lookup:tyf:84",
       "lookup:tyf:85",
-      "lookup:ariul:579",
       "lookup:ariul:586",
       "lookup:beplain:10739383",
       "lookup:beplain:10739385",
@@ -103054,7 +103196,6 @@
       "lookup:soonding:26",
       "lookup:soonding:27",
       "lookup:sungboon:2026",
-      "lookup:blancnature:270",
       "lookup:blancnature:271",
       "lookup:blancnature:277",
       "lookup:christina:138",
@@ -103104,7 +103245,6 @@
       "listed:76fe4d590a9e8e6eb61f5f60",
       "listed:372740c483915226c81fc5f2",
       "listed:a79a87d840fa03eba99a6073",
-      "lookup:avene:3282779003131",
       "listed:f62774af9a9c25e4b97cf307",
       "listed:96eed3b55a31a67bba645dc3",
       "listed:c594f1a43f619bb391feb1c4",
