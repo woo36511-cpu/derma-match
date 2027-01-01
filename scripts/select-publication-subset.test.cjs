@@ -100,3 +100,42 @@ test('a late full-suite search failure still allows validated additions',()=>{
   assert.equal(tree.get(files.search[0]),'search-additions');
   assert.deepEqual(checks,['photos+search+formulas','photos+search+formulas']);
 });
+
+test('publication stops a rejected React candidate early but retains all gates for a passing candidate', () => {
+  const { mkdtempSync, writeFileSync, chmodSync, readFileSync, rmSync } = require('node:fs');
+  const { tmpdir } = require('node:os');
+  const { join } = require('node:path');
+  const { spawnSync } = require('node:child_process');
+  const dir = mkdtempSync(join(tmpdir(), 'publication-gates-'));
+  try {
+    const log = join(dir, 'calls');
+    for (const cmd of ['node', 'npm', 'npx']) {
+      const path = join(dir, cmd);
+      writeFileSync(path, '#!/usr/bin/env bash\nprintf "%s %s\\n" "${0##*/}" "$*" >> "$GATE_LOG"\nif [[ "${0##*/}" == npm && "${1:-}" == test && "${REJECT_REACT:-}" == 1 ]]; then exit 1; fi\n');
+      chmodSync(path, 0o755);
+    }
+    const run = reject => {
+      writeFileSync(log, '');
+      const result = spawnSync('bash', [join(__dirname, 'validate-publication.sh')], {
+        env: {...process.env, PATH: dir + ':' + process.env.PATH, GATE_LOG:log, REJECT_REACT:reject ? '1' : '0'},
+        encoding:'utf8'
+      });
+      return {status:result.status, calls:readFileSync(log,'utf8').trim().split('\n')};
+    };
+    const rejected = run(true);
+    const passed = run(false);
+    assert.equal(rejected.status, 1);
+    assert.equal(passed.status, 0);
+    assert.equal(rejected.calls.length, 4);
+    assert.equal(passed.calls.length, 6);
+    assert.deepEqual(rejected.calls,passed.calls.slice(0,4));
+    assert.match(passed.calls[0],/^node --test scripts\/publish-survey-formulas\.test\.mjs /);
+    assert.equal(passed.calls[1],'npm run test:db');
+    assert.equal(passed.calls[2],'npm run test:auth');
+    assert.equal(passed.calls[3],'npm test -- --watchAll=false --runInBand --bail=1');
+    assert.equal(passed.calls[4],'npx eslint src --max-warnings 0');
+    assert.equal(passed.calls[5],'npm run build');
+  } finally {
+    rmSync(dir,{recursive:true,force:true});
+  }
+});

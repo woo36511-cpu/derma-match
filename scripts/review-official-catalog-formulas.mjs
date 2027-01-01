@@ -510,33 +510,54 @@ function papaRecipeReviewedFields(product, identity, fields) {
   return reconciled;
 }
 
-// Purito Seoul's two reviewed Korean 200ml listings use a shorter legal brand
-// name and a bullet in the statutory declaration. The first page lists two
-// sizes, but these exact retailer IDs were verified as the 200ml product.
+// Reviewed Korean Purito Seoul listings use a shorter legal brand name and
+// a bullet in the statutory declaration. Some pages list multiple sizes;
+// only the exact independently reviewed retailer ID/size is mapped.
 // Never generalize the option/name mapping to other IDs.
-const puritoReviewedToners = new Map([
+const puritoReviewedProducts = new Map([
   ["listed:086400a1745c1b1811423eeb", {
-    sku: "5100002008716", name: "원더 릴리프 센텔라 토너 언센티드",
+    sku: "5100002008716", category: "toner", volume: "200ml", listingUrl: "https://m.chicor.com/goods/5100002008716", name: "원더 릴리프 센텔라 토너 언센티드",
     path: "/ko/product/원더-릴리프-센텔라-토너-언센티드/", search: "",
     declaredVolume: "200 mL / 30 mL", manufacturer: "옥시젠디벨롭먼트(주)",
   }],
   ["listed:8664c330f89ee9f6ac14078e", {
-    sku: "5100002003610", name: "오트 피디알엔 젠틀 리파이닝 토너",
+    sku: "5100002003610", category: "toner", volume: "200ml", listingUrl: "https://m.chicor.com/goods/5100002003610", name: "오트 피디알엔 젠틀 리파이닝 토너",
     path: "/ko/product/오트-pdrn-젠틀-리파이닝-토너/", search: "?sort=toner-essence",
     declaredVolume: "200 mL", manufacturer: "나우코스(주)",
+  }],
+  ["listed:6ecd42abffa6a7ad7fc98a7d", {
+    sku: "F746151191", category: "cleanser", volume: "150ml",
+    listingUrl: "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F746151191",
+    name: "오트 인 젠틀 익스폴레이팅 페이스 클렌저",
+    path: "/ko/product/오트-인-젠틀-익스폴레이팅-페이스-클렌저/", search: "",
+    declaredVolume: "150 mL", manufacturer: "한국콜마(주)",
+  }],
+  ["listed:2b62882fc63c04dbcc79bd05", {
+    sku: "5100002003611", category: "moisturizer", volume: "100ml",
+    listingUrl: "https://chicor.com/goods/5100002003611",
+    name: "오트 인 카밍 젤 크림",
+    path: "/ko/product/new-오트-인-카밍-젤-크림/", search: "",
+    declaredVolume: "100 mL", manufacturer: "(주)엠엘에스",
+  }],
+  ["listed:c7fa8bd286012d5700efd9a4", {
+    sku: "5100002008717", category: "moisturizer", volume: "50ml",
+    listingUrl: "https://chicor.com/goods/5100002008717",
+    name: "원더 릴리프 센텔라 크림 언센티드",
+    path: "/ko/product/원더-릴리프-센텔라-크림-언센티드/", search: "?sort=centella-asiatica",
+    declaredVolume: "50 mL / 15 mL", manufacturer: "옥시젠디벨롭먼트(주)",
   }],
 ]);
 
 function puritoReviewedFields(html, product, standardFields) {
-  const item = puritoReviewedToners.get(product.id);
+  const item = puritoReviewedProducts.get(product.id);
   if (!item) return null;
   const url = URL.canParse(product.officialUrl) ? new URL(product.officialUrl) : null;
   if (!url || url.origin !== "https://purito.com" || url.username || url.password || url.hash ||
       url.pathname !== encodeURI(item.path) || url.search !== item.search ||
       product.brand !== "퓨리토 서울" || product.name !== `퓨리토 서울 ${item.name}` ||
-      product.category !== "toner" || product.volume !== "200ml" ||
+      product.category !== item.category || product.volume !== item.volume ||
       product.sourceProductId !== item.sku || product.sourceMarket !== "KR" ||
-      product.listingUrl !== `https://m.chicor.com/goods/${item.sku}`) return null;
+      product.listingUrl !== item.listingUrl) return null;
   const nodes = [...descendants(parse5.parse(html))];
   const hasClass = (node, cls) => node.attrs?.find(a => a.name === "class")?.value.split(/\s+/u).includes(cls);
   const txt = node => [...descendants(node)].map(n => n.nodeName === "#text" ? n.value : n.nodeName === "br" ? " " : "")
@@ -579,7 +600,7 @@ function puritoReviewedFields(html, product, standardFields) {
   }
   for (const [key, vals] of standardFields) {
     if (nameLabel.test(key) && [...vals].some(v => v !== legalName && v !== product.name)) return null;
-    if (sizeLabel.test(key) && [...vals].some(v => v !== item.declaredVolume && normalizeOfficialOfferVolume(v) !== "200ml")) return null;
+    if (sizeLabel.test(key) && [...vals].some(v => v !== item.declaredVolume && normalizeOfficialOfferVolume(v) !== item.volume)) return null;
     if (ingredientLabel.test(key) && [...vals].some(v => v !== full)) return { conflict: true };
   }
   const fields = new Map(standardFields);
@@ -602,7 +623,7 @@ export function analyzeOfficialFormula(html, product) {
   const standardFields = readOfficialProductFields(html);
   const purito = puritoReviewedFields(html, product, standardFields);
   if (purito?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
-  if (puritoReviewedToners.has(product.id) && !purito?.fields)
+  if (puritoReviewedProducts.has(product.id) && !purito?.fields)
     return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields) };
   const toun28 = toun28ReviewedFields(html, product, standardFields);
   if (toun28?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
