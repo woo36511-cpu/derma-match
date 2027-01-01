@@ -1,3 +1,4 @@
+import publishedFormulas from '../data/verifiedRoutineFormulas.json';
 import { createHash } from "crypto";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
@@ -193,7 +194,11 @@ test.each(listings)("exact domestic Parnell search-only identity: $sourceProduct
   expect(product.id).toBe("listed:" + createHash("sha256").update(listing.listingUrl).digest("hex").slice(0, 24));
   expect(searchRoutineProducts(listing.name, 30, false, [listing.category]).matches).toContain(product);
   expect(getCurrentRoutineProduct(makeCurrentRoutineEntry(product))).toBe(product);
-  expect(readOfficialFormula(null, product)).toBeNull();
+  if (["listed:2df4966a3984a2a4b556b794", "listed:60d4d58633fd1b1dd2a6131e", "listed:7b046cc3c37aa490872b5e64", "listed:0e2cde01c00204d38ae37632"].includes(listing.id)) {
+    expect(readOfficialFormula(null, product, Date.parse("2027-01-01T00:48:02Z"))).toEqual(publishedFormulas[listing.id]);
+  } else {
+    expect(readOfficialFormula(null, product)).toBeNull();
+  }
   expect(getRankedProductCandidates(listing.category, 100).some(x => x.id === listing.id)).toBe(false);
 });
 
