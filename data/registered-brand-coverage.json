@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T09:46:04Z",
+  "updatedAt": "2027-01-02T12:52:17Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -115989,6 +115989,155 @@
         "conclusion": "failure"
       },
       "next": "Reconcile current heads and actual 5-state publication guard before any main write. Keep this category correction independent from formula review and prior ISOI PR; neither change is published yet."
+    },
+    "latestBrandAudit20270102_2144": {
+      "checkedAt": "2027-01-02T12:52:17Z",
+      "main": "28bdca57d9e3149d55b8ca6e9bba498d53636f3c",
+      "officialDiscovery": {
+        "run": 53296712768,
+        "discoveryArtifact": 18465526240,
+        "discoveryZipSha256": "52ca7bf9544e5d26f44d16252cbe2ecfc86c79d913d12c98b6fa381f00efd30c",
+        "comparisonRun": 53287145119,
+        "uniqueIdsBefore": 4393,
+        "uniqueIdsAfter": 4393,
+        "newIds": 0,
+        "removedIds": 0,
+        "changedRows": 49,
+        "configuredBrands": 177,
+        "completedCoverageBefore": 113,
+        "completedCoverage": 6,
+        "partialCoverage": 8,
+        "robotsUnconfirmedBefore": 4,
+        "robotsUnconfirmed": 163,
+        "cooldownHostsBefore": 7,
+        "cooldownHosts": 158,
+        "sourceNote": "Many new expiry times are exactly 24 hours after the run, consistent with the existing HTTP 403 branch. Existing records preserved and public manual research continued. No robots or cooldown bypass.",
+        "searchReplay": {
+          "before": 4518,
+          "after": 4518,
+          "added": 0,
+          "removed": 0,
+          "changedVtMetadata": 19,
+          "knownShadowIds": [
+            "lookup:aromatica:2477",
+            "lookup:goodal:0000005076"
+          ]
+        }
+      },
+      "regularPublication": {
+        "latestObserved": 53267894392,
+        "status": "failure",
+        "diagnosticArtifact": 18452729119,
+        "reason": "Four Kopher assertions failed in formula lane. Search and photo had no publishable delta in that run.",
+        "latestRecovery": 53298153430,
+        "outcome": "Outside the recovery window. No duplicate dispatch.",
+        "newWorkflowTimeKst": "2027-01-02 22:15"
+      },
+      "newSearch": {
+        "pr": 1489,
+        "head": "93e173851584f45d8c0d6cc7c39e539fe22ad35e",
+        "rows": [
+          {
+            "id": "listed:18ecb42b946ea30324525f52",
+            "name": "아이소이 브라이트닝 클렌징 오일",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "cleanser",
+            "volume": "150ml",
+            "sourceProductId": "4524959238",
+            "listingUrl": "https://item.gmarket.co.kr/Item?goodsCode=4524959238",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:ca42ef88c5021f917c1c0fb7",
+            "name": "아이소이 모이스춰 닥터 클렌징 밀크",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "cleanser",
+            "volume": "150ml",
+            "sourceProductId": "129565",
+            "listingUrl": "https://www.oasis.co.kr/product/detail/129565",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:3042b3b7498384a7848147f6",
+            "name": "아이소이 포 맨 모이스춰 닥터 올인원 (보습올인원)",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "moisturizer",
+            "volume": "100ml",
+            "sourceProductId": "1000279383285",
+            "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000279383285",
+            "listingOnly": true,
+            "formulaVerified": false
+          }
+        ],
+        "mainRegistrations": 0,
+        "productionVerified": 0,
+        "focusedTests": "4/4 exact head",
+        "pending": "Full head CI, latest-main compatibility, mergeable, publication guard",
+        "manualPublicSources": {
+          "oliveYoung": {
+            "newUniquelyAttributableRegistrations": 0,
+            "comparator": "100ml all-in-one with 15ml gift",
+            "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000195699"
+          },
+          "Hwahae": {
+            "candidateLeads": 2,
+            "accepted": 0,
+            "notes": "150ml legacy intensive cleansing oil distinguished from brightening oil. No exact current standalone original for the 145ml cleansing water-oil checked here."
+          },
+          "Glowpick": {
+            "candidateLeads": 3,
+            "acceptedAsIndependentCorroboration": 1,
+            "notes": "Brightening oil 150ml corroborated. Existing brightening pack foam; historical Factman gel needs a current exact original."
+          },
+          "standaloneOriginalsConfirmed": 3
+        }
+      },
+      "sourceIntake": {
+        "photoCommit": "b0b50215d40152ffa72f2e92c0d9cd8676a47379",
+        "formulaCommit": "98123b92479a77c247b06541dfeaea9b5139ffea",
+        "photoIntakes": 3,
+        "photoReferences": 2,
+        "formulaIntakes": 3,
+        "fullFormulaDisclosureLocationConfirmed": 1
+      },
+      "existingPrs": [
+        {
+          "pr": 1485,
+          "head": "f91912a71a0e0540f4ab0215bf8e68434d2a5f75",
+          "base": "36815e1703918df997d356a06fb8fe1a315784af",
+          "update": {
+            "success": true
+          },
+          "focusedLatestBase": "76 node + 46 React passed across #1485/#1487; CI on synced heads running",
+          "status": "open"
+        },
+        {
+          "pr": 1487,
+          "head": "fa9b8a6541a63dea957fcc18312eb3698c199085",
+          "base": "36815e1703918df997d356a06fb8fe1a315784af",
+          "update": {
+            "success": true
+          },
+          "focusedLatestBase": "76 node + 46 React passed across #1485/#1487; CI on synced heads running",
+          "status": "open"
+        }
+      ],
+      "production": {
+        "id": "dpl_7CtVQ928c3Z5P4zJetX7u8Nyaf1h",
+        "sha": "43582120512acf800f5d3d959a20417407ff3cf0",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "lastRequestAt": "2027-01-02T08:47:48.726Z",
+        "nextSixHourMinimum": "2027-01-02T14:47:48.726Z",
+        "todayKstRequests": 2,
+        "newRequest": false
+      },
+      "next": "Check the 22:15 KST scheduled publication and current main CI. Serialize the ISOI PRs because both append to the same search ledger. Track source cooldown expiry before relying on a new scan, with existing lawful public sources for confirmed gaps."
     }
   },
   "queueExclusions": {
