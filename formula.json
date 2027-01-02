@@ -7032,11 +7032,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2026-12-31T22:01:22.246Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "APLB 글루타치온 나이아신아마이드 토너 패드"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 토너 패드",
       "volume": "100ml",
       "officialUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C/262/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "eaf3b630152a815c62872373494775d666686e8760ae6935c5457ff24cbce835",
       "formulaChanged": false
@@ -9537,10 +9553,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "쿨링 젤 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "셀퓨전씨 쿨링 젤 크림",
       "volume": "50ml",
       "officialUrl": "https://cellfusionc.co.kr/product/%EC%BF%A8%EB%A7%81-%EC%A0%A4-%ED%81%AC%EB%A6%BC-50ml/558/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -20711,12 +20743,19 @@
       "name": "클레어스 메이플 에너지 인퓨징 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.klairs.co.kr/product/%EB%A9%94%EC%9D%B4%ED%94%8C-%EC%97%90%EB%84%88%EC%A7%80-%EC%9D%B8%ED%93%A8%EC%A7%95-%EC%84%B8%EB%9F%BC-30ml/263/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      }
     },
     "lookup:klairs:273": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -36197,11 +36236,30 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "859230ad00903b10a9586f779541e215da6a5517d6989a062a2d03e9ca1d8491",
-      "unresolvedSince": "2026-12-31T23:31:06.741Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "리얼 센텔라 시카 수딩 토너 150ml",
+            "파파레서피 리얼 센텔라 시카 수딩 토너"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "파파레서피 리얼 센텔라 시카 수딩 토너",
       "volume": "150ml",
       "officialUrl": "https://www.paparecipe.com/product/%EB%A6%AC%EC%96%BC-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%8B%9C%EC%B9%B4-%EC%88%98%EB%94%A9-%ED%86%A0%EB%84%88-150ml/1678/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -40692,10 +40750,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "라운드랩 1025 독도 필링젤",
       "volume": "120ml",
       "officialUrl": "https://roundlab.co.kr/product/1025-%EB%8F%85%EB%8F%84-%ED%95%84%EB%A7%81%EC%A0%A4-120ml/181/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -56900,10 +56972,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "5a043674b6d6bbd87f6ae1c1e74b8f222c92be620bc3f1a5c6b75240ec83bfce",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "청귤 비타 클리어링 세럼 30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "야다 청귤 비타 클리어링 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.yadah.co.kr/product/%EC%B2%AD%EA%B7%A4-%EB%B9%84%ED%83%80-%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81-%EC%84%B8%EB%9F%BC-30ml/493/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -72278,12 +72366,32 @@
       "name": "메디필 레드 락토 콜라겐 클리어 폼 클렌저 2.0",
       "volume": "15ml",
       "officialUrl": "https://www.medipeel.co.kr/product/detail.html?product_no=2289",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:medipeel:4224": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -73758,10 +73866,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "100ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "브이티 글루카뮨 크림",
       "volume": "100ml",
       "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1685",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -82121,7 +82245,7 @@
       "name": "AHC 바이탈 골든 콜라겐 크림, 50g, 1개",
       "volume": "50g",
       "officialUrl": "https://www.coupang.com/vp/products/6145211823",
-      "attemptedAt": "2026-12-31T09:00:57.051Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "lastFormulaHash": "4abd86caa0ca69c578a60738cc97f87afe62dc9d4469cecbfefe5c1f1b8cfc3b",
       "formulaChanged": false
     },
@@ -84011,11 +84135,29 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "4321af2f34ac139f9c5aeb5e4e83188a02f4fb50309f69fed5a438ef8f817c1b",
-      "unresolvedSince": "2026-12-31T23:31:06.741Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "5번 글루타치온C 비타수액 에센셜 토너 200ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "200ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "넘버즈인 5번 글루타치온씨 비타수액 에센셜 토너",
       "volume": "200ml",
       "officialUrl": "https://numbuzin.com/product/5%EB%B2%88-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EB%B9%84%ED%83%80%EC%88%98%EC%95%A1-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-200ml/49/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -129013,21 +129155,17 @@
     "item.gmarket.co.kr": 1798955137027,
     "drjart.co.kr": 1798968249081,
     "kiehls.co.kr": 1798968254761,
-    "laroche-posay.us": 1798968304943
+    "laroche-posay.us": 1798968304943,
+    "coupang.com": 1798974132257
   },
   "resume": {
     "remaining": [
-      "lookup:vt:1685",
       "lookup:somebymi:74",
-      "lookup:aplb:262",
       "lookup:benton:926",
-      "lookup:cellfusionc:558",
       "lookup:jumiso:25",
       "lookup:jumiso:26",
       "lookup:jumiso:29",
-      "lookup:roundlab:181",
       "lookup:theskinhouse:37",
-      "lookup:yadah:493",
       "lookup:yadah:512",
       "lookup:yadah:564",
       "lookup:yadah:576",
@@ -129036,10 +129174,8 @@
       "lookup:aestura:1104",
       "lookup:aestura:1150",
       "lookup:aestura:1151",
-      "lookup:klairs:263",
       "lookup:klairs:273",
       "lookup:klairs:310",
-      "lookup:medipeel:2289",
       "lookup:medipeel:2290",
       "lookup:medipeel:3949",
       "lookup:mixsoon:255",
@@ -129055,7 +129191,6 @@
       "lookup:nacific:761",
       "lookup:nacific:808",
       "lookup:nacific:834",
-      "lookup:paparecipe:1678",
       "lookup:paparecipe:1679",
       "lookup:paparecipe:1680",
       "lookup:paparecipe:1681",
@@ -129065,7 +129200,6 @@
       "lookup:paparecipe:1878",
       "lookup:phymongshe:1334",
       "lookup:phymongshe:1340",
-      "listed:d1599f5d827a93f47071776a",
       "listed:7731c78578ddfa83e32f0a1e",
       "listed:3ef3fb9090c48e210873e669",
       "lookup:comfortzone:14",
@@ -129096,7 +129230,6 @@
       "lookup:phymongshe:774",
       "lookup:phymongshe:862",
       "lookup:phymongshe:906",
-      "listed:974cfbc4e0164f94d9014cd4",
       "lookup:avca:308",
       "lookup:avca:309",
       "lookup:avca:310",
