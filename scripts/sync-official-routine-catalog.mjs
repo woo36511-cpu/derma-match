@@ -577,6 +577,8 @@ export function normalizeOfficialListingTitle(id, name) {
 export function officialCategoryOverride(id, name) {
   // Korean statutory disclosure for the pharmacy RX SKU identifies UV protection.
   if (id === "lookup:vt:1632" && /피디알엔 모이스트 톤업 선 에센스 rx/iu.test(name)) return "sunscreen";
+  // The domestic 10 g sun pact is labeled SPF50+/PA+++ by VT.
+  if (id === "lookup:vt:1313" && /피디알엔 에센스 글로우 선 팩트/u.test(name)) return "sunscreen";
   return null;
 }
 

@@ -960,6 +960,16 @@ test("VT pharmacy RX 1632 is a sunscreen without reclassifying other essences", 
   ]);
 });
 
+test("VT domestic 1313 UV pact has a sunscreen category without relabeling other essences", () => {
+  const row = (id, title) => `<a class="name" href="/product/detail.html?product_no=${id}">${title}</a>`;
+  const html = row(1313, "피디알엔 에센스 글로우 선 팩트 10g") +
+    row(1730, "피디알엔 모이스트 에센스 60ml");
+  assert.deepEqual(extractOfficialListings(html, "vt", stores.vt).map(({ id, category, volume }) => [id, category, volume]), [
+    ["lookup:vt:1313", "sunscreen", "10g"],
+    ["lookup:vt:1730", "serum", "60ml"],
+  ]);
+});
+
 test("Wellage catalog keeps the public 1942 cleanser and excludes the employee 1943 SKU", () => {
   const title = "리얼 히알루로닉 크림 클렌징 폼 150ml";
   const card = (id, label, slug) =>
