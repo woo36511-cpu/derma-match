@@ -18,6 +18,8 @@ export const holds = Object.freeze({
   'listed:5b6ec1f79a0bfefcede8c27c': '#1226',
   'listed:1c018ea0abcc29a014de0233': '#1283/#1297',
   'listed:df805afc6b4097e389cdd187': '#1283/#1297',
+  // #1432: conflicting domestic SKU 45 disclosures and exfoliating use; exact label recheck required.
+  'listed:3ece0d2bd67c03c9c2e2818a': '#1432',
 });
 
 export const digest = text => createHash('sha256').update(text).digest('hex');
