@@ -189,10 +189,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "에스트라 아토베리어 잇칭 크림 MD",
       "volume": "160g",
       "officialUrl": "https://www.aestura.com/web/product/view.do?prdSeq=1104",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -3168,10 +3182,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "바이오더마 세비엄 H2O",
       "volume": "500ml",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1368",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "668f935f7544648c5b24568d2f1bba63bcdddef90703e8c730fc8519916e4726",
       "formulaChanged": false
@@ -12228,11 +12256,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T00:52:22.644Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "닥터엘시아 프리미엄 퀵 스텝 세범 클렌저",
       "volume": "100ml",
       "officialUrl": "https://www.doctoralthea.co.kr/product/%EB%8B%A5%ED%84%B0%EC%97%98%EC%8B%9C%EC%95%84-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%ED%80%B5-%EC%8A%A4%ED%85%9D-%EC%84%B8%EB%B2%94-%ED%81%B4%EB%A0%8C%EC%A0%80-100ml/354/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -20113,10 +20157,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "워터풀 히알루론산 크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "주미소 워터풀 히알루론산 크림",
       "volume": "50ml",
       "officialUrl": "https://jumiso.co.kr/product/%EC%9B%8C%ED%84%B0%ED%92%80-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%81%AC%EB%A6%BC-50ml/26/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -27016,12 +27076,32 @@
       "name": "메디필 아쿠아 물톡스 스파클링 에센스",
       "volume": "100ml",
       "officialUrl": "https://www.medipeel.co.kr/product/%EC%95%84%EC%BF%A0%EC%95%84-%EB%AC%BC%ED%86%A1%EC%8A%A4-%EC%8A%A4%ED%8C%8C%ED%81%B4%EB%A7%81-%EC%97%90%EC%84%BC%EC%8A%A4-100ml/3949/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:medipeel:4056": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -29339,10 +29419,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "우유 크림 앰플 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "네시픽 우유 크림 앰플",
       "volume": "50ml",
       "officialUrl": "https://nacific.com/product/%EC%9A%B0%EC%9C%A0-%ED%81%AC%EB%A6%BC-%EC%95%B0%ED%94%8C-50ml/1295/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -80403,10 +80499,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "컴포트존 스킨 레지멘 엘엑스 나이트 리뉴어 크림",
       "volume": "50ml",
       "officialUrl": "https://comfortzone.kr/product/%EC%8A%A4%ED%82%A8-%EB%A0%88%EC%A7%80%EB%A9%98-%EC%97%98%EC%97%91%EC%8A%A4-%EB%82%98%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EB%89%B4%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml/146/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -117289,10 +117399,28 @@
       "failureReason": "complete_ingredient_text_missing",
       "retryAction": "inspect_official_label_or_authorized_source",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "펩타이드11 보툴리눔 멀티 리커버리 앰플"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "아포테 펩타이드11 보툴리눔 멀티 리커버리 앰플",
       "volume": "30ml",
       "officialUrl": "https://apothe.kr/product/detail.html?cate_no=24&display_group=1&product_no=42",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "0e2fd94a49a189963be0770cb5ec98f2e190723951c18f8d7bc2d224f591a480",
       "formulaChanged": false
@@ -118733,10 +118861,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "라이스 엑소좀 미백 토너 200ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "오브베이스 라이스 엑소좀 미백 토너 200ml",
       "volume": "200ml",
       "officialUrl": "https://www.ofbase.co.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EC%97%91%EC%86%8C%EC%A2%80-%EB%AF%B8%EB%B0%B1-%ED%86%A0%EB%84%88-200ml/9/category/55/display/1/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "8813e1d60697133693563d49338eccc3ed2644056051e9d5e8a65b9652835135",
       "formulaChanged": false
@@ -120165,7 +120309,7 @@
       "name": "유리피부 그란떼 데일리 약산성 클렌징 폼 160ml",
       "volume": "160ml",
       "officialUrl": "https://www.yuripibu.com/product/detail.html?product_no=67",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "0484be077d8aecc72f9270e97fb6f4506cdce4fd73ba719684406375a05836d1",
       "formulaChanged": false
@@ -129405,20 +129549,16 @@
   },
   "resume": {
     "remaining": [
-      "lookup:jumiso:26",
       "lookup:jumiso:29",
       "lookup:yadah:564",
       "lookup:yadah:576",
       "lookup:yadah:590",
-      "lookup:aestura:1104",
       "lookup:aestura:1150",
       "lookup:aestura:1151",
       "lookup:klairs:310",
-      "lookup:medipeel:3949",
       "lookup:mixsoon:279",
       "lookup:mixsoon:282",
       "lookup:mixsoon:304",
-      "lookup:nacific:1295",
       "lookup:nacific:28",
       "lookup:nacific:29",
       "lookup:nacific:597",
@@ -129434,7 +129574,6 @@
       "lookup:paparecipe:1878",
       "listed:7731c78578ddfa83e32f0a1e",
       "listed:3ef3fb9090c48e210873e669",
-      "lookup:comfortzone:146",
       "lookup:comfortzone:147",
       "lookup:comfortzone:148",
       "lookup:comfortzone:15",
@@ -129444,7 +129583,6 @@
       "lookup:comfortzone:153",
       "lookup:comfortzone:79",
       "lookup:comfortzone:85",
-      "lookup:doctoralthea:354",
       "lookup:doctoralthea:372",
       "lookup:doctoralthea:401",
       "lookup:doctoralthea:427",
@@ -129471,7 +129609,6 @@
       "lookup:avca:131",
       "lookup:avca:236",
       "lookup:avca:240",
-      "lookup:bioderma:1368",
       "lookup:bioderma:1391",
       "lookup:bioderma:1398",
       "lookup:bioderma:1400",
@@ -129492,13 +129629,10 @@
       "lookup:mediheal:1861",
       "listed:d6a21a885bf1a5395139b818",
       "listed:ab7ff63cd86264a7901deee7",
-      "listed:c797807ce4eeb8fa6db157be",
       "listed:443c76e3bb38912458bf695f",
       "listed:f7912b74e7f3f08356d69687",
       "listed:be4d8c3855e159c1e28c9cde",
       "listed:60d1d3a10d17056978f92c34",
-      "listed:6989ab6b8ef655581ea8709f",
-      "listed:77ea9bfb9f41f9efec8b17a0",
       "listed:5907dbd77f3cfe7dcc4c0d6f",
       "lookup:bioderma:1204",
       "lookup:bioderma:1257",
