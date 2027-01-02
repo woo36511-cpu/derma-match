@@ -600,3 +600,18 @@ test('new discovery cannot shadow active listed formula; conflicts and unrelated
  const discontinued=protectedListedDiscoveryKeys([listing],[],[{id}],{[id]:sources[id]},{[id]:formula},scopeCheck);
  assert.equal(shadowsVerifiedListed(ready,discontinued),false);
 });
+
+test('Nature Republic reviewed SKU reaches strict collector only from exact source when retailer SKU is absent',()=>{
+  for(const id of ['listed:c5fbfbab9ee2b2819a452f7d','listed:26dcabf5db4dd8d196f5c1a5','listed:362e13595101911d2e2eb6e0']){
+    const p=retail.find(row=>row.id===id), s=sources[id];
+    const original=structuredClone(p);
+    assert.equal(p.sourceProductId,undefined);
+    assert.equal(run([p],[],[],{[id]:s}).ready[0].sourceProductId,s.sourceProductId);
+    assert.deepEqual(p,original);
+    for(const changed of [{...s,sourceProductId:'999'},{...s,identityReference:'https://www.naturerepublic.com/goods/goods/view?no=999'},{...s,sourceProductId:undefined}]){
+      assert.equal(run([p],[],[],{[id]:changed}).ready[0].sourceProductId,undefined);
+    }
+    assert.equal(run([{...p,sourceProductId:'999'}],[],[],{[id]:s}).ready[0].sourceProductId,'999');
+    assert.equal(run([{...p,volume:'999ml'}],[],[],{[id]:s}).ready.length,0);
+  }
+});
