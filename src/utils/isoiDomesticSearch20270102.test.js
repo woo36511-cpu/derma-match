@@ -88,6 +88,42 @@ const products = [
     "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2672",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:560d1b3e345485d0df2ca4e4",
+    "name": "아이소이 네버드라잉 얼티미트 크림 (블랙라벨크림)",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "moisturizer",
+    "volume": "50ml",
+    "sourceProductId": "1325",
+    "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1325",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:9db467f21168c0ccd85ee8ec",
+    "name": "아이소이 모이스춰라이ZIP 크림앰플",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "serum",
+    "volume": "70ml",
+    "sourceProductId": "1000038678150",
+    "listingUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000038678150&salestrNo=6005&siteNo=6001",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:07cd07ce138a1d02506dd38e",
+    "name": "아이소이 모이스춰라이ZIP 크림 (고강력압축보습제)",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "moisturizer",
+    "volume": "45g",
+    "sourceProductId": "1000014713511",
+    "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000014713511&salestrNo=6005&siteNo=6004",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 
