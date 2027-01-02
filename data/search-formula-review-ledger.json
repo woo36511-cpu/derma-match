@@ -149448,6 +149448,409 @@
         "remoteWrite": false
       },
       "next": "Use exact post-hold Kohper official rows to update existing #1481 after latest main/hold check and run actual staged regression. Preserve six renewed conflicts; investigate and route with evidence. #1486 extraction refactor is independent. No recommendation approval or production changes."
+    },
+    "latestReplay20270102_1942": {
+      "checkedAt": "2027-01-02T10:43:14Z",
+      "main": "d9db89ffd3a0136c4ac242321e181b718ae840c0",
+      "watchRun": 53277815062,
+      "formulaArtifact": 18458375672,
+      "formulaArtifactSha256": "fa64c63f02e8c9ea75d36a836fc389018893c06b078448a74d0f5847a7d64ad4",
+      "discoveryArtifact": 18458036583,
+      "discoveryArtifactSha256": "93886f7e321e5371fc45bc7eeeb77f3860e14f2243fc95dbb4ba65f3935c633d",
+      "formulaReportGeneratedAt": "2027-01-02T09:30:59.798Z",
+      "baselineMainActive": 698,
+      "previousStaged": 659,
+      "combinedReplayActive": 665,
+      "newlyReviewed": 6,
+      "orderedIngredientsCompared": 233,
+      "newlyAdded": 0,
+      "reviewOnly": 33,
+      "archiveRecords": 253,
+      "changedRecheckDatesOnly": [
+        "lookup:nomadia:11",
+        "listed:cc745f54161376ec7e4d8b8a",
+        "listed:3e939419099ca5435bc38420",
+        "listed:ca5b02576eb692158cf96d56",
+        "listed:f43f0f24c13dc2fd3def5313",
+        "listed:448902b325999e9466252262",
+        "listed:a6d543b36c3f02cd26ae2f41",
+        "listed:af79771b62531b11cf43fa2f",
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd"
+      ],
+      "reviewRecords": [
+        {
+          "id": "listed:477cf58d2ccb29bbbe7ccf0e",
+          "name": "피몽쉐 순수 비타민 C 23.5% 바이탈 엘릭서",
+          "volume": "8g",
+          "sourceUrl": "https://m.phymongshe.co.kr/product/20-%EC%88%9C%EC%88%98-%EB%B9%84%ED%83%80%EB%AF%BC-c-235-%EB%B0%94%EC%9D%B4%ED%83%88-%EC%97%98%EB%A6%AD%EC%84%9C-8g/1637/category/181/display/1/",
+          "checkedAt": "2027-01-02T10:43:14Z",
+          "ingredients": 31,
+          "orderedIngredientsCompared": 31,
+          "formulaHash": "fd33aabac188579d6bd6fdb3ce07c03f29dee9ae31257bd514dd7b57887c9dae",
+          "ingredientHash": "3d748883496b30ff5553295cdbca6faef4c8a31e561dd326882c03aae1d0226e",
+          "category": "serum",
+          "rawHtmlSha256": "95f5169a0ebc8dbb989f806da97c953476fa90668fbffa0d1ecc58d49f874d38",
+          "sourceIdentity": "Official SKU 1637, 8g, Korean statutory name and seller (주)이디케이 스파 솔루션; full 31 ingredients.",
+          "latestHoldAt": "2027-01-02T09:30:59.798Z",
+          "exactHistoricalFormulaMatch": true,
+          "verificationLevel": "direct official domestic complete ordered public declaration; exact SKU; independently confirmed current post-hold; no change in ingredients, source, name or volume",
+          "status": "recheck date only on PR #1481, awaiting actual combined full regression and CI"
+        },
+        {
+          "id": "listed:b27c2cb1153503caf8be7048",
+          "name": "피몽쉐 더 퍼스트 하이드로 엘릭서",
+          "volume": "30ml",
+          "sourceUrl": "https://m.phymongshe.co.kr/product/%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%EC%84%B8%EC%9D%BC%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%98%EB%A6%AD%EC%84%9C-30ml-1228%EC%9B%94-%EC%98%88%EC%95%BD-%EB%B0%B0%EC%86%A1/1619/category/181/display/1/",
+          "checkedAt": "2027-01-02T10:43:14Z",
+          "ingredients": 46,
+          "orderedIngredientsCompared": 46,
+          "formulaHash": "1656bb0b4d040d4fe258f143c216e446888cc856a0ce7926d2b0e5d9cf09c842",
+          "ingredientHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
+          "category": "serum",
+          "rawHtmlSha256": "a33870d6ffe4b55f9cba4ea80eab3bc709c8932280f6d442b38654f66a1f9e3f",
+          "sourceIdentity": "Official SKU 1619, 30ml, exact Korean statutory name/seller; sale title is holiday offer, not a different formula. All 46 ingredients.",
+          "latestHoldAt": "2027-01-02T09:30:59.798Z",
+          "exactHistoricalFormulaMatch": true,
+          "verificationLevel": "direct official domestic complete ordered public declaration; exact SKU; independently confirmed current post-hold; no change in ingredients, source, name or volume",
+          "status": "recheck date only on PR #1481, awaiting actual combined full regression and CI"
+        },
+        {
+          "id": "listed:3e0917474de60fe72ab46812",
+          "name": "피몽쉐 더 퍼스트 하이드로 엘릭서",
+          "volume": "8ml",
+          "sourceUrl": "https://m.phymongshe.co.kr/product/20-%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%97%98%EB%A6%AD%EC%84%9C-8ml/1638/category/181/display/1/",
+          "checkedAt": "2027-01-02T10:43:14Z",
+          "ingredients": 46,
+          "orderedIngredientsCompared": 46,
+          "formulaHash": "80d9f5693802032d894bf17809b212f8a471586817f217a63a7ba9d8db2f0c55",
+          "ingredientHash": "cfd9bb1ea1424fb13e9c5a9d5183272477e766ddf9eb61634d04bf4aafa5d9b1",
+          "category": "serum",
+          "rawHtmlSha256": "6bf16bba6160329cf7566b0fc5351911f1ed0f91e12bf9f8a793635195a35e5b",
+          "sourceIdentity": "Official SKU 1638, 8ml, exact Korean statutory name/seller; all 46 ingredients independently matched SKU 1619; distinct ID and formula fingerprint retained.",
+          "latestHoldAt": "2027-01-02T09:30:59.798Z",
+          "exactHistoricalFormulaMatch": true,
+          "verificationLevel": "direct official domestic complete ordered public declaration; exact SKU; independently confirmed current post-hold; no change in ingredients, source, name or volume",
+          "status": "recheck date only on PR #1481, awaiting actual combined full regression and CI"
+        },
+        {
+          "id": "listed:e5194f8ade0337eaa5c163dd",
+          "name": "피몽쉐 하이드로 피에이치 밸런스 젤",
+          "volume": "500ml",
+          "sourceUrl": "https://www.phymongshe.co.kr/product/20-new-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%ED%94%BC%EC%97%90%EC%9D%B4%EC%B9%98-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%A0%A4-500ml/1636/category/559/display/1/",
+          "checkedAt": "2027-01-02T10:43:14Z",
+          "ingredients": 27,
+          "orderedIngredientsCompared": 27,
+          "formulaHash": "b0a59b622389e7983ced7f6239614366bc7dfe53b0836afdb374cd692d3f761e",
+          "ingredientHash": "2c1f4dee2a8c26811418f03c1aa9128f8a3ad3613e8bbd2ce535e513291128a4",
+          "category": "moisturizer",
+          "rawHtmlSha256": "b0442f9d333c306b9f0843f9383e4d673e11658070bc6c5adaf4d521bcfa0895",
+          "sourceIdentity": "Official SKU 1636, explicit 500ml title and only 500ml selection; shared statutory 100ml/500ml declaration, full 27 ingredients including literal *리모넨. Manual-only, no inferred 100ml ID or automatic acceptance.",
+          "latestHoldAt": "2027-01-02T09:30:59.798Z",
+          "exactHistoricalFormulaMatch": true,
+          "verificationLevel": "direct official domestic complete ordered public declaration; exact SKU; independently confirmed current post-hold; no change in ingredients, source, name or volume",
+          "status": "recheck date only on PR #1481, awaiting actual combined full regression and CI"
+        },
+        {
+          "id": "listed:3e939419099ca5435bc38420",
+          "name": "웰라쥬 리얼 시카 카밍 95 크림 80ml",
+          "volume": "80ml",
+          "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-95-%ED%81%AC%EB%A6%BC-80ml-20ml-%EC%B6%94%EA%B0%80-%EC%A6%9D%EC%A0%95/1785/",
+          "checkedAt": "2027-01-02T10:43:14Z",
+          "ingredients": 49,
+          "orderedIngredientsCompared": 49,
+          "formulaHash": "dd5933acf1667c72f652faca3fd198e0618aea57a244fb7b436d29eb61fb05e6",
+          "ingredientHash": "30f34adfba8a176feaf8e46abc5021c22404744acf5cbd2d2df926c3ff321734",
+          "category": "moisturizer",
+          "rawHtmlSha256": "f23f4e6bb3a49a6ed9ba54744f9e39a005f7bfef7db924c6dac25916490f9f1f",
+          "sourceIdentity": "Official SKU 1785, main 80ml cream, separate 20ml gift excluded. Korean legal name/seller 휴젤(주), full two statutory panels identical, 49 ingredients.",
+          "latestHoldAt": "2027-01-02T09:30:59.798Z",
+          "exactHistoricalFormulaMatch": true,
+          "verificationLevel": "direct official domestic complete ordered public declaration; exact SKU; independently confirmed current post-hold; no change in ingredients, source, name or volume",
+          "status": "recheck date only on PR #1481, awaiting actual combined full regression and CI"
+        },
+        {
+          "id": "listed:ca5b02576eb692158cf96d56",
+          "name": "웰라쥬 리얼 히알루로닉 100 토너 300ml",
+          "volume": "300ml",
+          "sourceUrl": "https://wellage.co.kr/product/%EB%A6%AC%EC%96%BC-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%ED%86%A0%EB%84%88-300ml-%ED%99%94%EC%9E%A5%EC%86%9C-60%EB%A7%A4-%ED%8F%AC%ED%95%A8/1789/",
+          "checkedAt": "2027-01-02T10:43:14Z",
+          "ingredients": 34,
+          "orderedIngredientsCompared": 34,
+          "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1",
+          "ingredientHash": "c521345c494571f71fb1a0bd226f9932fe4c8ade40a2364e0111e1e198fafae5",
+          "category": "toner",
+          "rawHtmlSha256": "e13b0833796c6d5bc794c00693ce32cc6a712e60c25f730e9ea01e3f57151fb4",
+          "sourceIdentity": "Official SKU 1789, main 300ml toner, cotton pads not a product counted. Korean statutory name/seller 휴젤(주), both full blocks identical, 34 ingredients.",
+          "latestHoldAt": "2027-01-02T09:30:59.798Z",
+          "exactHistoricalFormulaMatch": true,
+          "verificationLevel": "direct official domestic complete ordered public declaration; exact SKU; independently confirmed current post-hold; no change in ingredients, source, name or volume",
+          "status": "recheck date only on PR #1481, awaiting actual combined full regression and CI"
+        }
+      ],
+      "remaining": [
+        {
+          "id": "lookup:aplb:259",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 클렌징 오일",
+          "category": "cleanser",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "lookup:aplb:261",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 클렌징 워터",
+          "category": "cleanser",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "lookup:bioderma:1237",
+          "name": "바이오더마 세비엄 포어 리파이너",
+          "category": "moisturizer",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "lookup:carenology:193",
+          "name": "케어놀로지 리블루 밸런싱 크림 인 미스트",
+          "category": "toner",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "lookup:avene:3282770138801",
+          "name": "아벤느 컨트롤 크림",
+          "category": "moisturizer",
+          "reason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "lookup:banila:680",
+          "name": "바닐라코 클린 잇 제로 카밍 폼 클렌저",
+          "category": "cleanser",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:20d005cb1e8a190fd238db7b",
+          "name": "살사랑 라이스 토닝 앰플",
+          "category": "serum",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:99eefd5f35e5bc35eae3180f",
+          "name": "[수분광채] VT 피디알엔 에센스 100 30ml",
+          "category": "serum",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "lookup:vt:1914",
+          "name": "브이티 피디알엔 리들샷 아이 리프터",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:d84db7c04be7db1a8e42a267",
+          "name": "[애니PICK/단독기획] VT 피디알엔 리들샷 아이 리프터 15ml 리필기획",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:1e66621dba1ec620f7fe8f94",
+          "name": "[1등미세진동디바이스] VT 피디알엔 리들샷 아이 리프터 15ml",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:2779877fadfe95df22580931",
+          "name": "[볼륨탄력] VT 피디알엔 리들샷 부스터 샷 100 15ml",
+          "category": "serum",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:b00adf5ae2a30682015702e6",
+          "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
+          "category": "toner",
+          "reason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:ab5cbe89e0d5832b5b4bc7ea",
+          "name": "[피지쏙/온열딥클렌징] 가히 히트 딥 아보카도 클렌징오일 200ml",
+          "category": "cleanser",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:32e407ede07ca376cd49260e",
+          "name": "[촉촉광채/올인원멀티케어] 가히 멀티밤 9g",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+          "name": "그레이멜린 그린라이트 클렌징 오일 400ml",
+          "category": "cleanser",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:c1e54cca762389abef5fe1e7",
+          "name": "그레이멜린 센텔라 크레이지 폼 클렌저 500ml",
+          "category": "cleanser",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:894049aca7f92501fffa9e10",
+          "name": "그레이멜린 아스타잔틴 크레이지 폼 클렌저 500ml",
+          "category": "cleanser",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:cd405caeca03cffbd67fe2ce",
+          "name": "그레이멜린 차콜 크레이지폼 클렌저 500ml",
+          "category": "cleanser",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:9c0206d2226002549ec42933",
+          "name": "에이트루 오리진 카밍 릴리프 크림",
+          "category": "moisturizer",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:3337e54aefb40d4316e58b80",
+          "name": "넘버즈인 2번 로즈 PDRN 콜라겐 플럼핑 세럼 투엑스 30ml",
+          "category": "serum",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:0f1cfd6ebed9a5b4de9562a8",
+          "name": "네오젠 리얼 비타민C 세럼, 32g, 1개",
+          "category": "serum",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:8ce896215126c9495f2751ee",
+          "name": "오늘31 피노시안 멜트 앤 클리어 오일 클렌저 200ml",
+          "category": "cleanser",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:9de348ba55c90ee466d93f41",
+          "name": "오늘31 피노시안 포어 리파인 세럼 30ml",
+          "category": "serum",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:6f51763e793703577259a336",
+          "name": "유리피부 라이스 크리미 수분 로션 210ml",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:80a778ed0ecd05501506e24c",
+          "name": "차앤박 인비져블 필링 부스터 에센스",
+          "category": "toner",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:0a9391af33fdf048e5452860",
+          "name": "네이처리퍼블릭 더마솔루션 레타민 링클 크림, 70ml, 1개",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:0f1a9e7a250d849ada080372",
+          "name": "네이처리퍼블릭 쉐어버터 프레시 스팀 크림 지복합성용, 100ml, 1개",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:2d1f8c45a44a9aea119fbd23",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 컴비네이션 복합성용 수분크림, 120ml, 1개",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:669e0a165326ad49e99ff7e1",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 프레시 지성용 수분크림, 80ml, 1개",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:2b2df789210f0bd5c2bc3c6c",
+          "name": "톤28 히알시카 크림",
+          "category": "moisturizer",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:b51be60b5e4adce3143e95f0",
+          "name": "트러블레스 마일드 젤 클렌저",
+          "category": "cleanser",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        },
+        {
+          "id": "listed:3abf6bc434665da1d3be5cd5",
+          "name": "포맨트 시그니처 올인원 에센스 모이스처 플러스",
+          "category": "moisturizer",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z"
+        }
+      ],
+      "pr1481": {
+        "head": "6a0c81787b69f5351fbdda73f7170453eca94010",
+        "files": [
+          "src/data/verifiedRoutineFormulas.json",
+          "src/utils/cnpDomesticLookup.test.js"
+        ],
+        "remoteWrite": true,
+        "localExactReplay": true,
+        "focusedStageTests": {
+          "total": 624,
+          "passed": 593,
+          "failed": 31,
+          "failedSuites": 20,
+          "passedSuites": 8
+        },
+        "fullActualStageVerified": false
+      },
+      "parserFollowup": {
+        "pr": 1488,
+        "head": "829ea35d4d2e23d06bd80d93756574ef6e0d7f4e",
+        "verifiedSourcePages": 5,
+        "localAdapterRegression": "54/54",
+        "localFourScriptNode": "101/101",
+        "manualOnlyExcluded": "listed:e5194f8ade0337eaa5c163dd",
+        "scope": "source-bound reusable offer readers and exact registry only; existing hold/approval unchanged; no data or production modification",
+        "freshCollectionRequired": true
+      },
+      "publication": "not deployed or merged; full actual staged regression not passed. Continue 33 remaining holds, prioritize exact current domestic evidence without redoing completed rows. New source adapters must not bypass historical hold and need actual fresh artifacts. Handoff to recommendation evaluation only after valid verified inputs. No production request."
     }
   }
 }
