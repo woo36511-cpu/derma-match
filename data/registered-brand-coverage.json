@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T08:52:08Z",
+  "updatedAt": "2027-01-02T09:46:04Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -115917,6 +115917,78 @@
         ]
       },
       "next": "Check current head CI and main publication guard before search PR merge. Existing exact formula replay and active holds remain owned by formula review. Next production request observes 6-hour minimum and standard slot."
+    },
+    "latestBrandAudit20270102_1843": {
+      "checkedAt": "2027-01-02T09:46:04Z",
+      "main": "0b32d233d1fb9a1a9a4f2a591029d43f30eb412e",
+      "latestOfficialDiscovery": {
+        "run": 53277815062,
+        "artifact": 18458036583,
+        "sha256": "93886f7e321e5371fc45bc7eeeb77f3860e14f2243fc95dbb4ba65f3935c633d",
+        "uniqueIds": 4393,
+        "added": 0,
+        "removed": 0,
+        "metadataDifferences": 44,
+        "coveredRows": 177,
+        "notExhausted": 64,
+        "previouslyNotExhausted": 109,
+        "exactSearchPublisher": {
+          "recordsBefore": 4518,
+          "recordsAfter": 4518,
+          "changed": 19,
+          "allBrand": "VT",
+          "fieldChanges": {
+            "officialUrl": 19,
+            "name": 5
+          },
+          "protectedListedShadows": [
+            "lookup:aromatica:2477",
+            "lookup:goodal:0000005076"
+          ],
+          "searchOnlyReplayFullyVerified": false
+        }
+      },
+      "searchPR": {
+        "number": 1485,
+        "priorHead": "ea89de4e9590db08083ad6b5423b0413cf856a09",
+        "priorSuccesses": 4,
+        "head": "94522b24bcf6f654c565832d6a489656bf9b9d73",
+        "status": "nonforce current-main sync; exact same two search/test blobs; full head CI pending",
+        "prChanges": [
+          "src/data/retailRoutineLookup.json",
+          "src/utils/isoiDomesticSearch20270102.test.js"
+        ],
+        "newlyRegisteredMain": 0
+      },
+      "scope": {
+        "pr": 1487,
+        "head": "413c395c5d2d1a5036bc937bccd634eeb2c0bc82",
+        "id": "lookup:vt:1313",
+        "volume": "10g",
+        "observedBefore": "serum",
+        "proposedAfter": "sunscreen",
+        "officialSource": "https://www.vt-cosmetics.com/product/detail.html?cate_no=1&display_group=22&product_no=1313",
+        "officialDeclaredSpfPa": "SPF50+/PA+++",
+        "publicCrossCheck": "https://www.glowpick.com/products/173020/details",
+        "retailCrossChecks": "Olive Young and Hwahae exact searches yielded no independently usable exact detail in this check",
+        "nodeTests": "76/76",
+        "reactTests": "36/36",
+        "availableAsRecommendation": false,
+        "approvalChanged": false,
+        "operatingVerified": false
+      },
+      "previousProduction": {
+        "id": "dpl_7CtVQ928c3Z5P4zJetX7u8Nyaf1h",
+        "alias": "dearsince.vercel.app",
+        "sha": "43582120512acf800f5d3d959a20417407ff3cf0",
+        "minimumNextAt": "2027-01-02T14:47:48.726Z",
+        "deploymentRequested": false
+      },
+      "latestKnownRegularPublication": {
+        "run": 53267894392,
+        "conclusion": "failure"
+      },
+      "next": "Reconcile current heads and actual 5-state publication guard before any main write. Keep this category correction independent from formula review and prior ISOI PR; neither change is published yet."
     }
   },
   "queueExclusions": {
