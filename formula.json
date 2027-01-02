@@ -1166,6 +1166,8 @@
     "lookup:beplain:10739150": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1180,25 +1182,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 레몬씨 글루타치온 미백 앰플",
       "volume": "30ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739150",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:10739155": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -8702,7 +8691,7 @@
       "name": "달바 화이트 트러플 퓨리파잉 앤 카밍 세럼",
       "volume": "160ml",
       "officialUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000811",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35032,7 +35021,7 @@
       "name": "리쥬란 코스메틱 g 유스 포뮬러 크림",
       "volume": "50ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/g-%EC%9C%A0%EC%8A%A4-%ED%8F%AC%EB%AE%AC%EB%9F%AC-%ED%81%AC%EB%A6%BC-50ml/1014/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36580,7 +36569,7 @@
       "name": "로벡틴 첫구매 고객 9900원 아쿠아 히알루로닉 에센스",
       "volume": "100ml",
       "officialUrl": "https://rovectin.co.kr/product/%EC%B2%AB%EA%B5%AC%EB%A7%A4-%EA%B3%A0%EA%B0%9D-9900%EC%9B%90-%EC%95%84%EC%BF%A0%EC%95%84-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%9C%EB%8B%89-%EC%97%90%EC%84%BC%EC%8A%A4-100ml/1151/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38158,18 +38147,30 @@
     "lookup:sidmool:76885": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:33:01.282Z",
-      "unresolvedSince": "2026-12-31T11:13:20.928Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "500ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 노버블 여린피부 클렌져",
       "volume": "500ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76885",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:76892": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -44696,7 +44697,7 @@
       "name": "스킨푸드 베리 수분 선크림",
       "volume": "50ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323501",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -51407,11 +51408,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-01T23:49:59.994Z",
+      "unresolvedSince": "2027-01-02T05:44:15.925Z",
       "name": "큐어코드 수딩 릴리프 젤 수분 크림",
       "volume": "80ml",
       "officialUrl": "https://curecode.co.kr/product/code-02-%ED%81%90%EC%96%B4%EC%BD%94%EB%93%9C-%EC%88%98%EB%94%A9-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%A0%A4-%EC%88%98%EB%B6%84-%ED%81%AC%EB%A6%BC-80ml-l-%EB%AF%BC%EA%B0%90-%ED%94%BC%EB%B6%80-l-%EC%A7%84%EC%A0%95-l-%EC%88%98%EB%B6%84-%EA%B3%B5%EA%B8%89-l-%EC%A0%80%EC%9E%90%EA%B7%B9-l-%EC%A0%A4-%ED%81%AC%EB%A6%BC-l-%ED%94%BC/35/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -52606,7 +52607,7 @@
       "name": "제이엠솔루션 🌿여름진정🌿 어성초 88 수딩 세럼",
       "volume": "30ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3518",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -58018,7 +58019,7 @@
       "name": "케어놀로지 리본 시카 컴포팅 클렌징 밀크",
       "volume": "195ml",
       "officialUrl": "https://carenology95.com/product/new%EB%A6%AC%EB%B3%B8-%EC%8B%9C%EC%B9%B4-%EC%BB%B4%ED%8F%AC%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-195ml/457/",
-      "attemptedAt": "2027-01-02T02:44:17.276Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "93427a6c36e9a7f743a3a3b93d320ef893e36e6f82cdef300c3a918cd53f4dff",
       "formulaChanged": false
@@ -75501,7 +75502,7 @@
       "name": "구달 청귤 비타C E TXA 세럼",
       "volume": "30ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000007178",
-      "attemptedAt": "2027-01-02T02:44:17.276Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "7d63d00cf0df7f9c2cc4c0f17d0855a3e61ad57099046bf22a1bb67f2c531ead",
       "formulaChanged": false
@@ -120183,19 +120184,16 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76885",
       "lookup:sidmool:76892",
       "lookup:sidmool:77086",
       "lookup:sidmool:77089",
       "lookup:sidmool:77090",
-      "lookup:jmsolution:3518",
       "lookup:jmsolution:3712",
       "lookup:jmsolution:997",
       "lookup:neogen:528",
       "lookup:neogen:539",
       "lookup:skin1004:421",
       "lookup:skin1004:423",
-      "lookup:skinfood:10323501",
       "lookup:skinfood:10323653",
       "lookup:skinfood:10323704",
       "lookup:skinfood:1526",
@@ -120205,7 +120203,6 @@
       "lookup:torriden:2468",
       "lookup:torriden:2469",
       "lookup:zipiderm:56",
-      "lookup:beplain:10739150",
       "lookup:beplain:10739398",
       "lookup:beplain:165",
       "lookup:beplain:34",
@@ -120219,10 +120216,8 @@
       "lookup:christina:66",
       "lookup:christina:67",
       "lookup:christina:79",
-      "lookup:curecode:35",
       "lookup:curecode:37",
       "lookup:curecode:41",
-      "lookup:dalba:1000000811",
       "lookup:dalba:1000000814",
       "lookup:dalba:1000000859",
       "lookup:easydew:2270",
@@ -120296,11 +120291,9 @@
       "lookup:pyunkangyul:187",
       "lookup:pyunkangyul:189",
       "lookup:pyunkangyul:195",
-      "lookup:rejuran:1014",
       "lookup:rejuran:1015",
       "lookup:rejuran:1017",
       "lookup:rejuran:1019",
-      "lookup:rovectin:1151",
       "lookup:rovectin:136",
       "lookup:rovectin:215",
       "lookup:rovectin:309",
@@ -120366,14 +120359,12 @@
       "listed:ce642fff3f251d21694e96fa",
       "lookup:aprilskin:1531",
       "lookup:blancnature:261",
-      "lookup:carenology:457",
       "lookup:carenology:470",
       "lookup:cellinshot:111",
       "lookup:cellinshot:21",
       "lookup:cellinshot:23",
       "lookup:cellinshot:266",
       "listed:1710ae0a3c0394b8dbc010e3",
-      "listed:c411faa51d37bcf1e5e2e388",
       "listed:80a778ed0ecd05501506e24c",
       "listed:5ab78c0973bbb47da4e10560",
       "listed:04e414bd4bd8cd3eb1e85eb2",
