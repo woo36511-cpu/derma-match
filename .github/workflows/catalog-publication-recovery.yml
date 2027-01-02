@@ -3,7 +3,7 @@ on:
   pull_request:
     paths: ['.github/workflows/catalog-publication-recovery.yml']
   workflow_run:
-    workflows: ['Product and app regression checks', 'Brand catalog discovery watch', 'Catalog discovery watchdog', 'Catalog evidence batch']
+    workflows: ['Product and app regression checks', 'Brand catalog discovery watch', 'Catalog discovery watchdog', 'Catalog evidence batch', 'Six-hour catalog publication']
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -18,6 +18,11 @@ env:
     (.total_count == 0) and
     (.workflow_runs | type == "array") and
     (.workflow_runs | length == 0)
+  QUALIFICATION_PUBLICATION_DIFF_FILTER: >-
+    any(.files[]; .filename == "src/data/routineLookupExpansion.json" or
+      .filename == "src/data/retailRoutineLookup.json" or
+      .filename == "src/data/verifiedRoutineFormulas.json" or
+      .filename == "src/data/formulaRecheckArchive.json")
 jobs:
   test:
     if: github.event_name == 'pull_request'
@@ -46,6 +51,13 @@ jobs:
           if eligible 6299; then exit 1; fi
           if eligible 17101; then exit 1; fi
           if eligible 26100; then exit 1; fi
+          # Only publication paths affecting qualification trigger recovery.
+          for path in src/data/routineLookupExpansion.json src/data/retailRoutineLookup.json src/data/verifiedRoutineFormulas.json src/data/formulaRecheckArchive.json; do
+            jq -n --arg path "$path" '{files:[{filename:$path}]}' | jq -e "$QUALIFICATION_PUBLICATION_DIFF_FILTER" >/dev/null
+          done
+          for fixture in '{"files":[]}' '{"files":[{"filename":"src/data/officialProductPhotos.json"},{"filename":"src/data/productPhotoSources.json"}]}'; do
+            if jq -e "$QUALIFICATION_PUBLICATION_DIFF_FILTER" <<< "$fixture"; then exit 1; fi
+          done
           echo 'Recovery decision fixtures passed; no dispatch performed.'
   recover:
     if: >-
@@ -66,7 +78,47 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Recover missing qualification evaluation after relevant publication
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/qualification-approval-proposal.yml"
+          test "$(gh api "$endpoint" --jq .state)" = active || { echo 'Qualification inactive; no dispatch.'; exit 0; }
+          head=$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)
+          [[ "$head" =~ ^[0-9a-f]{40}$ ]]
+          # Never use PR previews or other event types as main evaluations.
+          main_runs='[.workflow_runs[] | select(.head_branch == "main" and (.event == "push" or .event == "schedule" or .event == "workflow_dispatch"))]'
+          same_sha_runs() {
+            gh api --method GET "$endpoint/runs" -f branch=main -f head_sha="$head" -F per_page=100
+          }
+          runs=$(same_sha_runs)
+          jq -e '(.total_count|type == "number") and (.workflow_runs|type == "array") and (.total_count == (.workflow_runs|length))' <<< "$runs" >/dev/null
+          if jq -e "$main_runs | length > 0" <<< "$runs" >/dev/null; then
+            echo "Qualification already attempted for $head; reuse or review existing result."
+            exit 0
+          fi
+          successes=$(gh api --method GET "$endpoint/runs" -f branch=main -f status=success -F per_page=100)
+          prior=$(jq -er "$main_runs | map(select(.status == \"completed\" and .conclusion == \"success\")) | sort_by(.created_at) | last | .head_sha" <<< "$successes")
+          [[ "$prior" =~ ^[0-9a-f]{40}$ ]]
+          test "$prior" != "$head" || exit 0
+          # Compare against the most recent actual main evaluation, not the
+          # publication run's starting SHA. Photo-only/no-op publications skip.
+          diff=$(gh api "repos/$GITHUB_REPOSITORY/compare/$prior...$head")
+          jq -e --arg prior "$prior" '.status == "ahead" and .merge_base_commit.sha == $prior and (.files | type == "array") and (.files | length < 300)' <<< "$diff" >/dev/null
+          if ! jq -e "$QUALIFICATION_PUBLICATION_DIFF_FILTER" <<< "$diff" >/dev/null; then
+            echo 'No publication-related qualification input changed; no dispatch.'
+            exit 0
+          fi
+          # Serialize with this existing recovery workflow, and recheck exact
+          # current head and any attempt immediately before the request.
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)" = "$head" || { echo 'Main moved; no dispatch.'; exit 0; }
+          runs=$(same_sha_runs)
+          jq -e '(.total_count|type == "number") and (.workflow_runs|type == "array") and (.total_count == (.workflow_runs|length))' <<< "$runs" >/dev/null
+          if jq -e "$main_runs | length > 0" <<< "$runs" >/dev/null; then exit 0; fi
+          gh workflow run qualification-approval-proposal.yml --repo "$GITHUB_REPOSITORY" --ref main
+          echo "Qualification requested for $head; verify the actual run SHA and artifacts independently."
       - name: Recover missing current publication slot only
+        if: ${{ !cancelled() }}
         shell: bash
         run: |
           set -euo pipefail
