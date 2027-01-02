@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:49:00Z",
+  "updatedAt": "2027-01-02T06:56:52Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -148478,6 +148478,162 @@
       "actualStagedFullAppVerified": false,
       "productionRequested": false,
       "nextAction": "Verify domestic current exact VDL product and full ordered declaration against the prior hash, and preserve held historical fixtures and recommendation ineligibility until exact review. Latest head checks do not replace full exact staged regression."
+    },
+    "latestReplay20270102_1557": {
+      "checkedAt": "2027-01-02T06:56:52Z",
+      "main": "bb1a0f4850b9ebeeb95787650746be11a74b63bc",
+      "watchRun": 53260478411,
+      "formulaArtifact": 18450479226,
+      "formulaArtifactSha256": "62d67a4402c044603ffd3a8e7be8f43a93b0b33cc3a261c6d45d570c8f592b87",
+      "discoveryArtifact": 18450094827,
+      "discoveryArtifactSha256": "e5909d6111c2892263d11d2cdcba00d85024a5ea50d7d905a3d705532974b84f",
+      "reportGeneratedAt": "2027-01-02T06:38:12.499Z",
+      "reportIds": 9456,
+      "activeMain": 698,
+      "baselineStaged": 659,
+      "postRecheckStaged": 664,
+      "baselineStagedRowsLost": 0,
+      "baselineStagedRowsChanged": 0,
+      "additionalRetainedPreviouslyVerified": 5,
+      "newFormulas": 0,
+      "remainingActiveHolds": 34,
+      "holdReasons": {
+        "identity_fields_mismatch": 22,
+        "identity_fields_conflicting": 7,
+        "formula_hash_changed": 3,
+        "identity_fields_missing_or_unparseable": 2
+      },
+      "changedSignals": 5,
+      "originalArchiveVersionsPreserved": 230,
+      "originalArchiveVersionLoss": 0,
+      "priorPr": 1481,
+      "previousHead": "f8968cef77b44a0761f73fb525a85482a1460750",
+      "head": "0cae284a2d2966dcea0cd97353fac0779617d3fe",
+      "branch": "dearsince/formula-kopher-current-recheck-20270102",
+      "change": "Nonforce current-main merge + checkedAt only for exact domestic VDL; four already-reviewed Kopher dates retained, all 698 IDs/other fields unchanged.",
+      "headCi": [
+        {
+          "id": 53262650428,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53262650453,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53262650363,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53262650394,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53262650357,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53262650367,
+          "name": "Serial evidence three batches verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53262650407,
+          "name": "Serial Manyo evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53262650506,
+          "name": "Qualification approval proposal",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "actualStagedNodeRegression": {
+        "pass": 192,
+        "fail": 0
+      },
+      "actualStagedReact": {
+        "status": "in_progress",
+        "previousFailureResolved": "src/utils/publishedRoutineFormula.test.js passed",
+        "confirmedSuites": [
+          "publishedRoutineFormula.test.js",
+          "App.simple.test.js",
+          "basicCareQualificationProposal.test.js"
+        ],
+        "fullAppVerified": false
+      },
+      "reviewRecords": [
+        {
+          "id": "listed:cc745f54161376ec7e4d8b8a",
+          "name": "[1+1/블랙헤드제거] VDL 퓨어스테인 포어 컨트롤 클렌징오일 200ml (단품/기획)",
+          "sourceUrl": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+          "officialProductName": "VDL 퓨어 스테인 포어 컨트롤 클렌징 오일",
+          "sku": "KR52703302",
+          "volume": "200ml",
+          "market": "KR",
+          "manufacturer": "㈜엘지생활건강",
+          "responsibleSeller": "㈜엘지생활건강",
+          "checkedAt": "2027-01-02T06:50:28Z",
+          "previousCheckedAt": "2027-01-01T20:52:55.619Z",
+          "sourceHoldObservedAt": "2027-01-02T06:38:12.499Z",
+          "holdReason": "identity_fields_mismatch",
+          "sourceType": "official_domestic_product_page",
+          "verification": "Exact product name and volume and official current entire label; retailer promotional title variants only. All 26 ingredients same ordered bytes when split on comma-space with numeric locant preserved; matches current observed and last ingredient hash.",
+          "count": 26,
+          "ingredientHash": "e0ee3be5d31a3628a6216a18d740ac2fb63de24d2edd55749a154903dd6107a5",
+          "formulaHash": "124299547026db5af683b979aee247643dfa9789d3212eadc5f8ff0daf272a86",
+          "qualificationStatus": "handoff_for_evaluation_only",
+          "status": "pending current head checks and complete actual staged regression",
+          "publicQuantitativeInformation": null
+        }
+      ],
+      "nextReviewCandidate": {
+        "id": "lookup:nomadia:11",
+        "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+        "officialSku": "11",
+        "volume": "190ml",
+        "observedAt": "2027-01-02T06:54:20Z",
+        "holdAttemptedAt": "2027-01-02T06:38:12.499Z",
+        "count": 46,
+        "verification": "Official domestic product page displays complete list. All 46 ordered ingredient names and amount are identical after trimming 45 leading delimit-space characters in existing record; original stored hash differs solely due to those preserved spaces. Do not modify hash or count as published. Exact review can be applied dates-only after checking existing history/CI, no duplicate PR.",
+        "ingredientHashPreserved": "92f9e76e06704442bc60086a34a4c353dd085ea90e95ca9badda00f039fec6c8",
+        "trimmedDeclarationHash": "02511cbe4cc9ebe9cc4b435fc580fc0ec2566522ad0c94b7022802ff519931f6",
+        "formulaHash": "2c966589d2ed7a4782edcbfeee5eb6caa28fe7b975be97613c25fcc48556a9b5",
+        "publicIngredientAmount": "판테놀(10,000ppm), already in the existing exact ingredient field; pH number unconfirmed; low-acid descriptor only",
+        "status": "reviewed evidence for next serial patch, not staged on current PR"
+      },
+      "additionalHoldsChecked": [
+        {
+          "ids": [
+            "listed:0a9391af33fdf048e5452860",
+            "listed:0f1a9e7a250d849ada080372",
+            "listed:2d1f8c45a44a9aea119fbd23",
+            "listed:669e0a165326ad49e99ff7e1"
+          ],
+          "result": "official exact SKU product information readable but public web rendering only shows '전성분 상세보기' and no ordered list; keep held until original full declaration actually read"
+        }
+      ],
+      "zeroid325": {
+        "status": "existing verified domestic 240ml and 17 ingredients, main and review ledger confirmed, no duplicate review",
+        "formulaHash": "1203c496c1a6af68b8e4af6161777edcaafa5950128ec50c90ff346861843979"
+      },
+      "nextAction": "Continue actual staged React then identify any first failure. Do not merge until complete actual staged checks and current-head whole CI; check 5 publication statuses again just before main write. Reuse Nomadia exact post-hold source and preserve prior hash, and keep true changed formulas held pending current declaration assessment. No duplicate CI or deployment.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "productionDeploymentRequested": false
     }
   }
 }
