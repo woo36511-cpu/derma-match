@@ -1114,6 +1114,8 @@
     "lookup:beplain:10738992": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1128,25 +1130,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 녹두 모공 클렌징 밀크밤",
       "volume": "100ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10738992",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:10739052": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -1769,7 +1758,7 @@
       "name": "바이오던스 하이드로 세라놀 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.biodance.co.kr/product/%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%84%B8%EB%9D%BC%EB%86%80-%EC%84%B8%EB%9F%BC-30ml/490/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -2759,7 +2748,7 @@
       "name": "더랩바이블랑두 비타민c 나이아신 딥 토닝 앰플",
       "volume": "50ml",
       "officialUrl": "https://blancdoux.com/product/%EB%B9%84%ED%83%80%EB%AF%BCc-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0-%EB%94%A5-%ED%86%A0%EB%8B%9D-%EC%95%B0%ED%94%8C-50ml/225/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36520,7 +36509,7 @@
       "name": "로벡틴 톤업무기자차 비타 톤업 선크림 spf50pa",
       "volume": "50ml",
       "officialUrl": "https://rovectin.co.kr/product/%ED%86%A4%EC%97%85%EB%AC%B4%EA%B8%B0%EC%9E%90%EC%B0%A8-%EB%B9%84%ED%83%80-%ED%86%A4%EC%97%85-%EC%84%A0%ED%81%AC%EB%A6%BC-spf50pa-50ml/107/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38096,18 +38085,30 @@
     "lookup:sidmool:76266": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:33:01.282Z",
-      "unresolvedSince": "2026-12-31T11:13:20.928Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "60g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 효소 파우더 클렌져",
       "volume": "60g",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76266",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:76777": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -44146,7 +44147,7 @@
       "name": "스킨푸드 라이스 브라이트닝 크림",
       "volume": "60ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322412",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -45653,7 +45654,7 @@
       "name": "에스네이처 아쿠아 스쿠알란 미스트",
       "volume": "100ml",
       "officialUrl": "https://www.snature.co.kr/product/detail.html?product_no=108",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -55048,7 +55049,7 @@
       "name": "지피덤 egf 스킨 베리어 하이드로 앰플",
       "volume": "30ml",
       "officialUrl": "https://zipiderm.co.kr/product/egf-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%95%B0%ED%94%8C-30ml/36/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -57466,7 +57467,7 @@
       "name": "케어놀로지 비파인 더 아크 카밍 모이스처라이저",
       "volume": "55g",
       "officialUrl": "https://carenology95.com/product/%EB%B9%84%ED%8C%8C%EC%9D%B8-%EB%8D%94-%EC%95%84%ED%81%AC-%EC%B9%B4%EB%B0%8D-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A0%80-55g/326/",
-      "attemptedAt": "2027-01-02T02:44:17.276Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "1f7051bf1c5492003a0eb6f7cdd4e82cfd1b99f94bf68cb0dd3a494588afb43f",
       "formulaChanged": false
@@ -75411,7 +75412,7 @@
       "name": "구달 라이스 밀크 보습 크림, 70ml, 15개",
       "volume": "70ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000003284",
-      "attemptedAt": "2027-01-02T02:44:17.276Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "e2dd6cc4e9464f8c4ef4f8016e503aae7dc8525f36ed9a66a077ef7e7a9af719",
       "formulaChanged": false
@@ -120180,7 +120181,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76266",
       "lookup:sidmool:76777",
       "lookup:sidmool:76884",
       "lookup:sidmool:76885",
@@ -120205,7 +120205,6 @@
       "lookup:skin1004:418",
       "lookup:skin1004:421",
       "lookup:skin1004:423",
-      "lookup:skinfood:10322412",
       "lookup:skinfood:10322504",
       "lookup:skinfood:10323364",
       "lookup:skinfood:10323501",
@@ -120220,12 +120219,10 @@
       "lookup:torriden:2468",
       "lookup:torriden:2469",
       "lookup:tyf:53",
-      "lookup:zipiderm:36",
       "lookup:zipiderm:37",
       "lookup:zipiderm:54",
       "lookup:zipiderm:55",
       "lookup:zipiderm:56",
-      "lookup:beplain:10738992",
       "lookup:beplain:10739022",
       "lookup:beplain:10739052",
       "lookup:beplain:10739150",
@@ -120233,9 +120230,7 @@
       "lookup:beplain:165",
       "lookup:beplain:34",
       "lookup:beplain:89",
-      "lookup:biodance:490",
       "lookup:biodance:570",
-      "lookup:blancdoux:225",
       "lookup:blancdoux:234",
       "lookup:blancdoux:250",
       "lookup:blancdoux:29",
@@ -120343,7 +120338,6 @@
       "lookup:rejuran:1015",
       "lookup:rejuran:1017",
       "lookup:rejuran:1019",
-      "lookup:rovectin:107",
       "lookup:rovectin:1138",
       "lookup:rovectin:1149",
       "lookup:rovectin:1151",
@@ -120380,7 +120374,6 @@
       "lookup:skinrxlab:68",
       "lookup:skinrxlab:76",
       "lookup:skinrxlab:92",
-      "lookup:snature:108",
       "lookup:snature:150",
       "listed:42c3ecd18e299590047f2104",
       "listed:f70e1e15d20ef1f46ee85d13",
@@ -120417,7 +120410,6 @@
       "listed:ce642fff3f251d21694e96fa",
       "lookup:aprilskin:1531",
       "lookup:blancnature:261",
-      "lookup:carenology:326",
       "lookup:carenology:358",
       "lookup:carenology:446",
       "lookup:carenology:457",
@@ -120427,7 +120419,6 @@
       "lookup:cellinshot:23",
       "lookup:cellinshot:266",
       "listed:1710ae0a3c0394b8dbc010e3",
-      "listed:34c02b8700ed394b0d17c66a",
       "listed:664a5bbeb3648aa85508aa91",
       "listed:dc8b8ff0f503b0788e269dd7",
       "listed:c411faa51d37bcf1e5e2e388",
