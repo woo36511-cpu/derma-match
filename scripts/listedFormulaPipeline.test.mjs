@@ -99,6 +99,12 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
       ['listed:ed135ebf4001a0c2321dc758','(주)코스메카코리아'],
       ['listed:ef724275c097013ff9dd05af','(주)에코먼트'],
     ]);
+    const kopherLayouts=new Map([
+      ['listed:448902b325999e9466252262',{name:'코페르 글로우 케어 B3 토너',metric:'200mL',dual:'200mL / 6.76 FL. OZ.',label:'용량 및 중량'}],
+      ['listed:a6d543b36c3f02cd26ae2f41',{name:'코페르 루미너스 듀이 세럼',metric:'29g',dual:'29g / 1.02 oz.',label:'용량 및 중량'}],
+      ['listed:af79771b62531b11cf43fa2f',{name:'코페르 큐리페어 밸런스 에멀전',metric:'200mL',dual:'200mL / 6.76 FL. OZ.',label:'용량 및 중량'}],
+      ['listed:f43f0f24c13dc2fd3def5313',{name:'코페르 큐리페어 하이드레이팅 클렌징 밀크',metric:'200mL',dual:'200 mL / 6.76 fl. oz.',label:'용량 또는 중량'}],
+    ]);
     for(const p of parserReady){
       const generic='<table><tr><th>제품명</th><td>'+p.name+'</td></tr><tr><th>용량</th><td>'+p.volume+'</td></tr><tr><th>전성분</th><td>정제수, 글리세린, 판테놀, 알란토인, 베타인</td></tr></table>';
       const exact=puritoFixtures.get(p.id);
@@ -111,6 +117,7 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
         row(label,exact.ingredients.join(', '))+'</table>':generic;
       const manufacturer=tirtirLayouts.get(p.id);
       const ultraV=p.id==='listed:ad2c21b50aca72b095d2b402';
+      const kopher=kopherLayouts.get(p.id);
       const originalIngredients=savedFormulas[p.id]?.ingredients;
       if(manufacturer){
         const canonical=new URL(p.officialUrl).pathname.replace(/category\/\d+\/display\/1\/$/u,'');
@@ -130,15 +137,22 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
           <tr><th>전성분</th><td colspan="3">${originalIngredients.slice(0,29).join(', ')}</td></tr>
           <tr><th></th><td colspan="3">${originalIngredients.slice(29).join(', ')}</td></tr></table>`;
       }
-      if(exact||manufacturer||ultraV) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
+      if(kopher){
+        const canonical=p.officialUrl.replace(/category\/\d+\/display\/1\/$/u,'');
+        html=`<meta property="og:url" content="${canonical}"><table>${row('용량',kopher.metric)}</table>
+          <table>${row('제품명',kopher.name)}${row(kopher.label,kopher.dual)}
+          ${row('화장품책임판매업자','(주)베스트이노베이션')}
+          <tr><td colspan="2" class="kp-ing"><h3>전성분</h3><p>${originalIngredients.join(', ')}</p></td></tr></table>`;
+      }
+      if(exact||manufacturer||ultraV||kopher) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
       const result=analyzeOfficialFormula(html,p);
       assert.equal(result.status,'formula_analysis_ready_for_review',p.id);
       if(exact) assert.deepEqual(result.ingredients,exact.ingredients,p.id);
-      if(manufacturer||ultraV){
+      if(manufacturer||ultraV||kopher){
         assert.deepEqual(result.ingredients,originalIngredients,p.id);
         assert.equal(result.hash,formulaHash(originalIngredients),p.id);
       }
-      for(const bad of [html.replace('<td>'+declaredSize+'</td>','<td>999ml</td>'),html.replace(label,'주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed',p.id);
+      for(const bad of [html.replace('<td>'+(kopher?.metric??declaredSize)+'</td>','<td>999ml</td>'),html.replace(label,'주요성분')])assert.equal(analyzeOfficialFormula(bad,p).status,'full_formula_or_identity_unconfirmed',p.id);
       rows[p.id]={...result,name:p.name,volume:p.volume,officialUrl:p.officialUrl,attemptedAt:checkedAt};
     }
     assert.ok(parserReady.length>=7);
