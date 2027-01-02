@@ -1571,3 +1571,50 @@ test("exact Kopher domestic statutory one-cell disclosures resolve four SKU iden
     assert.equal(safetyReason(changed,saved[id]),"formula_hash_changed");
   }
 });
+
+
+test("exact Korean Nature Republic Root Barrier three popup declarations, with strict identity and conflict guards", async () => {
+  const sources = JSON.parse(await readFile("src/data/listedFormulaSources.json", "utf8"));
+  const saved = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+  const cases = [
+    ["listed:c5fbfbab9ee2b2819a452f7d", "루트베리어 하이드로 토너", "용량/사이즈", "b"],
+    ["listed:26dcabf5db4dd8d196f5c1a5", "루트베리어 리페어 세럼", "용량 또는 중량", "p"],
+    ["listed:362e13595101911d2e2eb6e0", "루트베리어 컴포트 크림", "용량/사이즈", "b"],
+  ];
+  const row = (key,value) => `<tr><th><p>${key}</p></th><td><p>${value}</p></td></tr>`;
+  for (const [id,name,sizeLabel,tag] of cases) {
+    const product={id,...sources[id]}, formula=saved[id];
+    const title=product.sourceProductId==="15350"?"[NEW] "+name:name;
+    const full=formula.ingredients.join(",");
+    const popup=`<div class="popup-window popup-product-compose"><div class="popup-content"><p class="title">${title}</p><div class="product-compose"><${tag}>${full}</${tag}></div></div></div>`;
+    const button='<a href="javascript:void(0)" onclick="NR.openPop(\'.popup-product-compose\')">전성분 상세보기</a>';
+    const page=`<meta property="og:url" content="${product.officialUrl}"><meta property="og:title" content="${title}">
+      <table class="product-table">${row("용량/사이즈",product.volume)}</table>
+      <div class="product-detail-noticeinfo"><table class="deliverinfo-table">
+      ${row("상품명",name)}${row("제조국","한국")}${row("화장품제조업자","코스맥스")}${row("화장품책임판매업자","네이처리퍼블릭")}
+      ${row(sizeLabel,product.volume)}${row("전성분",button)}</table></div>${popup}`;
+    const parsed=analyzeOfficialFormula(page,product);
+    assert.equal(parsed.status,"formula_analysis_ready_for_review",id);
+    assert.deepEqual(parsed.ingredients,formula.ingredients,id);
+    assert.equal(parsed.hash,formulaHash(formula.ingredients));
+    const reversed=formula.ingredients.slice().reverse().join(",");
+    for(const bad of [
+      page.replace(product.officialUrl,product.officialUrl.replace(/no=\d+/u,"no=999")),
+      page.replace(row("상품명",name),row("상품명","다른 제품")),
+      page.replace(row(sizeLabel,product.volume),row(sizeLabel,"900ml")),
+      page.replace(row("제조국","한국"),row("제조국","일본")),
+      page.replace(row("화장품책임판매업자","네이처리퍼블릭"),row("화장품책임판매업자","다른 판매업자")),
+      page.replace(button,"전성분 상세보기"),
+      page.replace(popup,""),
+      page.replace(popup,popup+popup),
+      page.replace('<p class="title">'+title,'<p class="title">다른 제품'),
+      page.replace(full,"주요성분, 정제수, 글리세린"),
+      page+ "<table>"+row("용량","900ml")+"</table>",
+      page+ "<table>"+row("전성분",reversed)+"</table>",
+    ]) assert.notEqual(analyzeOfficialFormula(bad,product).status,"formula_analysis_ready_for_review",id);
+    assert.notEqual(analyzeOfficialFormula(page,{...product,sourceProductId:"999"}).status,"formula_analysis_ready_for_review",id);
+    const changed=analyzeOfficialFormula(page.replace(full,reversed),product);
+    assert.equal(changed.status,"formula_analysis_ready_for_review");
+    assert.equal(safetyReason(changed,formula),"formula_hash_changed");
+  }
+});
