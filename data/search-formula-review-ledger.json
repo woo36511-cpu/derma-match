@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:56:52Z",
+  "updatedAt": "2027-01-02T06:59:35Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -148566,13 +148566,24 @@
         "fail": 0
       },
       "actualStagedReact": {
-        "status": "in_progress",
+        "status": "failure",
         "previousFailureResolved": "src/utils/publishedRoutineFormula.test.js passed",
-        "confirmedSuites": [
-          "publishedRoutineFormula.test.js",
-          "App.simple.test.js",
-          "basicCareQualificationProposal.test.js"
-        ],
+        "passedSuites": 8,
+        "failedSuites": 1,
+        "totalSuites": 471,
+        "passBeforeBail": 643,
+        "failBeforeBail": 1,
+        "firstFailure": {
+          "file": "src/utils/cnpDomesticLookup.test.js",
+          "line": 432,
+          "id": "listed:80a778ed0ecd05501506e24c",
+          "sku": "1995",
+          "reason": "existing active formula absent during staged hold; historical test expects 36 ingredients",
+          "holdAttemptedAt": "2027-01-02T05:44:15.925Z",
+          "holdReason": "identity_fields_mismatch",
+          "lastAttemptStatus": "official_source_unavailable",
+          "lastAttemptFailureReason": "official_page_request_or_processing_failed"
+        },
         "fullAppVerified": false
       },
       "reviewRecords": [
@@ -148613,7 +148624,7 @@
         "trimmedDeclarationHash": "02511cbe4cc9ebe9cc4b435fc580fc0ec2566522ad0c94b7022802ff519931f6",
         "formulaHash": "2c966589d2ed7a4782edcbfeee5eb6caa28fe7b975be97613c25fcc48556a9b5",
         "publicIngredientAmount": "판테놀(10,000ppm), already in the existing exact ingredient field; pH number unconfirmed; low-acid descriptor only",
-        "status": "reviewed evidence for next serial patch, not staged on current PR"
+        "status": "exact evidence retained for next serial patch; pending staged verification"
       },
       "additionalHoldsChecked": [
         {
@@ -148630,10 +148641,22 @@
         "status": "existing verified domestic 240ml and 17 ingredients, main and review ledger confirmed, no duplicate review",
         "formulaHash": "1203c496c1a6af68b8e4af6161777edcaafa5950128ec50c90ff346861843979"
       },
-      "nextAction": "Continue actual staged React then identify any first failure. Do not merge until complete actual staged checks and current-head whole CI; check 5 publication statuses again just before main write. Reuse Nomadia exact post-hold source and preserve prior hash, and keep true changed formulas held pending current declaration assessment. No duplicate CI or deployment.",
+      "nextAction": "Latest actual staged failure now CNP1995; exact current domestic label/continued distribution confirmation required or correct historical vs current regression with full safety/preservation. VDL suite passed. Reuse Nomadia post-hold exact ordered declaration, no duplicate CI reruns. Main and deploy remain untouched.",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
-      "productionDeploymentRequested": false
+      "productionDeploymentRequested": false,
+      "cnp1995Review": {
+        "observedAt": "2027-01-02T06:59:35Z",
+        "source": "https://m.cnpmall.com/product/detail.html?product_no=1995",
+        "sourceLabel": "older crawl 2 months; full ordered 36 ingredient declaration matches prior label, domestic exact SKU and 100ml, not enough to prove current",
+        "alternateSource": "https://www.cnpmall.com/product/detail.html?product_no=909",
+        "alternateLabel": "older crawl 3 weeks; exact 100ml ordered 36 declared; same formula clue but different offer SKU, displayed manufacture date 2022-03-29 and sold-out",
+        "currentSource": "https://m.cnpmall.com/product/%EA%B5%BF%EB%B0%94%EC%9D%B4-%EC%84%B8%EC%9D%BC-%EC%9D%B8%EB%B9%84%EC%A0%B8%EB%B8%94-%ED%95%84%EB%A7%81-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%97%90%EC%84%BC%EC%8A%A4-100ml/1995/category/1/display/7/?icid=MAIN.product_listmain_6",
+        "currentSourceResult": "search snippet last week shows goodbye sale, direct open inaccessible; discontinuation not proved; current product or current local stock/label must be independently verified, no forced reactivation",
+        "priorIngredientHash": "ac803d22665742bb2b6b65ee92a06660ff4cb15131ff88cd3cdc031ca8d42517",
+        "status": "hold",
+        "recommendationApproval": false
+      }
     }
   }
 }
