@@ -547,8 +547,27 @@
     },
     "drhauschka": {
       "name": "닥터하우쉬카",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 10,
+      "usefulPages": 9,
+      "emptyPages": [
+        "/category/all/23/?page=4"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [
+        "/category/skin-care/46/",
+        "/category/all/23/",
+        "/category/skin-care/46/?page=1",
+        "/category/skin-care/46/?page=2",
+        "/category/all/23/?page=1",
+        "/category/all/23/?page=2",
+        "/category/all/23/?page=3",
+        "/category/all/23/?page=4",
+        "/category/all/23/?page=5"
+      ],
+      "deferredPaths": [],
+      "fetchedListings": 16,
+      "listedPathsExhausted": false
     },
     "drjart": {
       "name": "닥터자르트",
@@ -683,8 +702,15 @@
     },
     "fation": {
       "name": "파티온",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 9,
+      "usefulPages": 9,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 34,
+      "listedPathsExhausted": true
     },
     "fleef": {
       "name": "플리프",
@@ -1032,8 +1058,18 @@
     },
     "kiehls": {
       "name": "키엘",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 0,
+      "usefulPages": 0,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [
+        "/kr/view-all-skincare/cream",
+        "/kr/face-collection/face-ultra-facial"
+      ],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 0,
+      "listedPathsExhausted": false
     },
     "kioskin": {
       "name": "키오스킨",
@@ -2390,7 +2426,7 @@
     },
     "drhauschka": {
       "name": "닥터하우쉬카",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "usefulPages": 9,
       "fetchedListings": 16
     },
@@ -2456,7 +2492,7 @@
     },
     "fation": {
       "name": "파티온",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "usefulPages": 9,
       "fetchedListings": 34
     },
@@ -45279,7 +45315,8 @@
     "makeprem.com": 1798933534621,
     "lottemartzetta.com": 1798933864119,
     "item.gmarket.co.kr": 1798955137027,
-    "drjart.co.kr": 1798968249081
+    "drjart.co.kr": 1798968249081,
+    "kiehls.co.kr": 1798968254761
   },
   "resume": {
     "incomplete": true,
@@ -45343,7 +45380,17 @@
       "christina",
       "curest",
       "sebamed",
-      "drjart"
+      "drjart",
+      "fleef",
+      "fation",
+      "kiehls",
+      "lemieux",
+      "isoi",
+      "centellian24",
+      "labcle",
+      "fraijour",
+      "drhauschka",
+      "tyf"
     ]
   }
 }
