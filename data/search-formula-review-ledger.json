@@ -148439,6 +148439,45 @@
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
       "productionDeploymentRequested": false
+    },
+    "brandPublicationPreflightHandoff20270102_1448": {
+      "observedAt": "2027-01-02T05:48:57Z",
+      "publicationFailureRun": 53236434636,
+      "publicationDiagnostics": 18440467527,
+      "actualFormulaReviewRun": 53255101994,
+      "actualFormulaArtifact": 18449220468,
+      "actualFormulaArtifactSha256": "9e438bcbd6a1b7755d5d99b807bc1aeac5e5c43e14f699fefb140755462fa423",
+      "actualDiscoveryArtifact": 18447289935,
+      "formulaReviewCheckedAt": "2027-01-02T05:44:15.925Z",
+      "pr": 1481,
+      "head": "f8968cef77b44a0761f73fb525a85482a1460750",
+      "fullHeadCi": 8,
+      "remoteReplay": 53249949763,
+      "stagedCountWithPr": 663,
+      "stagedSearchDelta": 0,
+      "stagedFormulaRowChangesAgainstPrevious663": 0,
+      "stagedFormulaBytesIdenticalToFocusedTestInput": true,
+      "currentNodeRegression": {
+        "pass": 69,
+        "fail": 0
+      },
+      "currentReactFirstFailure": {
+        "file": "src/utils/publishedRoutineFormula.test.js",
+        "id": "listed:cc745f54161376ec7e4d8b8a",
+        "source": "https://www.vdlcosmetics.com/product/detail.jsp?pid=KR52703302",
+        "attemptedAt": "2027-01-02T04:12:04.602Z",
+        "reason": "identity_fields_mismatch",
+        "observedOfficialName": "VDL 퓨어 스테인 포어 컨트롤 클렌징 오일",
+        "observedVolume": "200ml",
+        "volumeMatched": true,
+        "activeReadError": "checkedAt on undefined",
+        "passBeforeBail": 351,
+        "failBeforeBail": 1
+      },
+      "holdsStillInStage": 35,
+      "actualStagedFullAppVerified": false,
+      "productionRequested": false,
+      "nextAction": "Verify domestic current exact VDL product and full ordered declaration against the prior hash, and preserve held historical fixtures and recommendation ineligibility until exact review. Latest head checks do not replace full exact staged regression."
     }
   }
 }
