@@ -147939,6 +147939,78 @@
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
       "productionDeploymentRequested": false
+    },
+    "latestReplay20270102_1245": {
+      "mainBefore": "f37875a3a3c8686253897978193f3086b6d94952",
+      "merge": "eb79bd458f4974f28160aa93ee06bb081770fa38",
+      "pullRequest": 1480,
+      "head": "4fee8dfbc39fb22c2f288e1b6408499ee7ebea3b",
+      "headCi": [
+        53237716795,
+        53237716726,
+        53237716716,
+        53237716698,
+        53237716697,
+        53237716696,
+        53237716690,
+        53237716686
+      ],
+      "compatibility": "Concurrent main delta was limited to .github/workflows/catalog-publication-recovery.yml (#1437), outside seven PR files. Latest main app CI 53237828543 and recovery 53242712522 passed. GitHub mergeability clean.",
+      "guard": {
+        "in_progress": 0,
+        "queued": 0,
+        "waiting": 0,
+        "requested": 0,
+        "pending": 0
+      },
+      "replay": {
+        "run": 53237716716,
+        "inputRun": 53236807179,
+        "sourceArtifact": 18440657919,
+        "archiveArtifact": 18443181467,
+        "before": 698,
+        "after": 658,
+        "archive": 260,
+        "holds": 40,
+        "holdReasons": {
+          "identity_fields_mismatch": 23,
+          "formula_hash_changed": 3,
+          "identity_fields_missing_or_unparseable": 2,
+          "identity_fields_conflicting": 12
+        },
+        "fullAppTestsOnRestoredCheckout": 3889,
+        "actualStagedFullAppVerified": false
+      },
+      "qualificationHandoff": [
+        {
+          "id": "listed:c5fbfbab9ee2b2819a452f7d",
+          "sku": "15065",
+          "checkedAt": "2027-01-02T01:41:05Z",
+          "formulaHash": "85341b6f831ba22e6232ce84227dc25460886233ef63f892166e52a071535d22",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15065",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        },
+        {
+          "id": "listed:26dcabf5db4dd8d196f5c1a5",
+          "sku": "15066",
+          "checkedAt": "2027-01-02T01:41:15Z",
+          "formulaHash": "dd1ce55b1a3508f54bc6f2d3cbdd985eb7046cca36ed72b5c204a83e424c9d74",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15066",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        },
+        {
+          "id": "listed:362e13595101911d2e2eb6e0",
+          "sku": "15350",
+          "checkedAt": "2027-01-02T01:41:24Z",
+          "formulaHash": "81aa75cde75d260b5c9251f82ae203bac021b2aa342680a3a18a4ebf8abf8d74",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15350",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        }
+      ],
+      "productionHandoff": "Use existing coordinated slot after actual staged publication succeeds. Before claiming production, verify READY, domain alias SHA and three actual product lookups, and pass qualification evidence to recommendation owner.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "productionDeploymentRequested": false
     }
   }
 }
