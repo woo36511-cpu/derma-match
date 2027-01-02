@@ -1269,8 +1269,6 @@
     "lookup:beplain:10739155": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1285,12 +1283,25 @@
           "allMatchExpected": false
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-02T04:12:04.602Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T23:29:23.202Z",
       "name": "비플레인 녹두 쿨링 수분 선크림",
       "volume": "50ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739155",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
+      "formulaGuardVersion": 1
     },
     "lookup:beplain:10739186": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -6137,11 +6148,11 @@
       "declarationState": "single",
       "observedIngredientHash": "7d7d0f1e9ca913e3fa63309c4df6c3f1caf89663ac62245af0b73b34e0b5e87d",
       "formulaChanged": true,
-      "unresolvedSince": "2027-01-01T23:29:23.202Z",
+      "unresolvedSince": "2027-01-02T04:12:04.602Z",
       "name": "에이프릴스킨 카렌둘라 모공 타이트닝 패드",
       "volume": "140g",
       "officialUrl": "https://www.aprilskin.com/product/detail.html?product_no=837",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "7e1658f6920c0a9a87a7474986e45fcd5fdeb3bfa4d6036b43a072dd3298deb0"
     },
@@ -6339,7 +6350,7 @@
       "name": "아벤느 오 떼르말",
       "volume": "150ml",
       "officialUrl": "https://www.eau-thermale-avene.co.kr/p/o-ddereumal-3282779003131-dc3af3fd",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "4080932d14f46902c375739bb82f129245278a40c23e10d2e123054f1cbc001e",
       "formulaChanged": false
@@ -32990,7 +33001,7 @@
       "name": "편강율 모이스처 크림",
       "volume": "100ml",
       "officialUrl": "https://pyunkangyul.com/product/%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%81%AC%EB%A6%BC-100ml/102/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35626,11 +35637,11 @@
           "allMatchExpected": true
         }
       },
-      "unresolvedSince": "2027-01-01T21:59:18.999Z",
+      "unresolvedSince": "2027-01-02T04:12:04.602Z",
       "name": "리쥬란 코스메틱 듀얼 이펙트 앰플 3ea",
       "volume": "30ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EB%93%80%EC%96%BC-%EC%9D%B4%ED%8E%99%ED%8A%B8-%EC%95%B0%ED%94%8C-30ml-3ea/669/",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36907,7 +36918,7 @@
       "name": "로벡틴 강력레티놀 레티노신 딥 인텐스 세럼",
       "volume": "20ml",
       "officialUrl": "https://rovectin.co.kr/product/%EA%B0%95%EB%A0%A5%EB%A0%88%ED%8B%B0%EB%86%80-%EB%A0%88%ED%8B%B0%EB%85%B8%EC%8B%A0-%EB%94%A5-%EC%9D%B8%ED%85%90%EC%8A%A4-%EC%84%B8%EB%9F%BC-20ml/744/",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -48603,7 +48614,7 @@
       "name": "땡큐파머 미라클 에이지 리페어 에멀전",
       "volume": "130ml",
       "officialUrl": "https://tyfmall.co.kr/product/%EB%AF%B8%EB%9D%BC%ED%81%B4-%EC%97%90%EC%9D%B4%EC%A7%80-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%97%90%EB%A9%80%EC%A0%84-130ml/20/",
-      "attemptedAt": "2027-01-01T21:59:18.999Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -66480,7 +66491,7 @@
       "name": "블랑네이처 피지연화클렌징 아크네 클렌징오일 젤 클렌저",
       "volume": "120ml",
       "officialUrl": "https://www.blancnature.co.kr/product/%ED%94%BC%EC%A7%80%EC%97%B0%ED%99%94%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/244/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -68785,7 +68796,7 @@
       "name": "아리얼 콤부차 퍼밍 앰플",
       "volume": "50ml",
       "officialUrl": "https://ariul.co.kr/product/%EC%BD%A4%EB%B6%80%EC%B0%A8-%ED%8D%BC%EB%B0%8D-%EC%95%B0%ED%94%8C-50-ml/525/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ebd04fec9f11bd7ab537a82aac79e1a80ee299051c240423e7613bc0d0542a18",
       "formulaChanged": false
@@ -115693,7 +115704,7 @@
       "name": "큐어레스트 에어리 핏 선스틱",
       "volume": "16g",
       "officialUrl": "https://www.curest.co.kr/product/%ED%81%90%EC%96%B4%EB%A0%88%EC%8A%A4%ED%8A%B8-%EC%97%90%EC%96%B4%EB%A6%AC-%ED%95%8F-%EC%84%A0%EC%8A%A4%ED%8B%B1-16g/122/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T04:12:04.602Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -119377,9 +119388,7 @@
       "lookup:neogen:295",
       "lookup:neogen:319",
       "lookup:neogen:32",
-      "lookup:rejuran:669",
       "lookup:rejuran:675",
-      "lookup:rovectin:744",
       "lookup:rovectin:773",
       "lookup:rovectin:829",
       "lookup:rovectin:94",
@@ -119405,7 +119414,6 @@
       "lookup:torriden:462",
       "lookup:torriden:463",
       "lookup:torriden:467",
-      "lookup:tyf:20",
       "lookup:tyf:206",
       "lookup:tyf:21",
       "lookup:tyf:210",
@@ -119413,14 +119421,11 @@
       "lookup:tyf:212",
       "lookup:tyf:27",
       "lookup:tyf:28",
-      "lookup:aprilskin:837",
       "lookup:aprilskin:957",
-      "lookup:ariul:525",
       "lookup:ariul:579",
       "lookup:ariul:586",
       "lookup:ariul:587",
       "lookup:ariul:605",
-      "lookup:beplain:10739155",
       "lookup:beplain:10739186",
       "lookup:beplain:10739278",
       "lookup:beplain:10739376",
@@ -119432,7 +119437,6 @@
       "lookup:beplain:142",
       "lookup:beplain:144",
       "lookup:beplain:15",
-      "lookup:blancnature:244",
       "lookup:blancnature:262",
       "lookup:blancnature:269",
       "lookup:blancnature:27",
@@ -119446,7 +119450,6 @@
       "lookup:christina:143",
       "lookup:christina:159",
       "lookup:christina:53",
-      "lookup:curest:122",
       "lookup:dalba:1000000044",
       "lookup:dalba:1000000057",
       "lookup:dalba:1000000069",
@@ -119553,7 +119556,6 @@
       "lookup:primera:77",
       "lookup:primera:79",
       "lookup:primera:80",
-      "lookup:pyunkangyul:102",
       "lookup:pyunkangyul:130",
       "lookup:pyunkangyul:134",
       "lookup:pyunkangyul:542",
@@ -119595,7 +119597,6 @@
       "listed:a79a87d840fa03eba99a6073",
       "listed:1f5f4c1dfe1b43d1a9f4df5e",
       "listed:7ba65e5973275463bb77dc0a",
-      "lookup:avene:3282779003131",
       "lookup:carenology:182",
       "lookup:carenology:183",
       "lookup:carenology:188",
