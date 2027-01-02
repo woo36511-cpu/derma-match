@@ -797,6 +797,28 @@ test("a previous sunscreen reaction offers a verified alternative only after the
   expect(sunscreen.getByRole("article", { name: alternative })).toBeVisible();
 });
 
+test("a stopped sunscreen reaction never offers the replacement already avoided in personal history", () => {
+  const original = "라운드랩 자작나무 수분 선크림";
+  const alternative = /히알루-시카 워터핏 선 세럼/;
+  const profile = analyzeSkinSurvey(values, skinSurveyQuestions);
+  const saved = buildSimpleSkinRecord(values, profile, buildDynamicRoutine(profile.hydrationLevel), buildSimpleCarePlan({ concern: "none" }));
+  saved.actualProductUsage = [{ productId: "lookup:skin1004:322", category: "sunscreen",
+    actualUsage: { status: "stopped", stopReason: "irritation" } }];
+  localStorage.setItem(JOURNEY_HISTORY_KEY, JSON.stringify([saved]));
+  render(<App />);
+  baseSurvey({}, { setup: () => {
+    fireEvent.change(screen.getByRole("searchbox", { name: "브랜드나 제품명" }), { target: { value: original } });
+    click(original + " 내 루틴에 담기");
+    fireEvent.change(screen.getByRole("combobox", { name: original + " 사용 반응" }), { target: { value: "irritation" } });
+  } });
+  extraCare({ concern: "none" });
+  const recovery = within(screen.getByRole("region", { name: "현재 제품 반응 다시 확인" }));
+  fireEvent.change(recovery.getByRole("combobox", { name: original + " 지금 상태" }), { target: { value: "stopped" } });
+  const sunscreen = within(screen.getByRole("region", { name: "선크림 단계" }));
+  expect(sunscreen.getByText(original)).toBeVisible();
+  expect(sunscreen.queryByRole("article", { name: alternative })).not.toBeInTheDocument();
+});
+
 test("product-specific stinging shows a same-stage basic alternative and no new acne medicine", () => {
   render(<App />);
   baseSurvey();
