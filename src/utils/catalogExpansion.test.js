@@ -43,6 +43,19 @@ test.each([24, 76, 97, 119])("rechecked product %i keeps its search ID and stays
   }
 });
 
+test("the exact VT 1313 sun pact keeps its lookup ID and source without entering serum or recommendations", () => {
+  const id = "lookup:vt:1313";
+  const product = getRoutineLookupProduct(id);
+  expect(product).toMatchObject({ id, category: "sunscreen", volume: "10g", listingOnly: true, formulaVerified: false });
+  const source = new URL(product.officialUrl);
+  expect(source.hostname).toBe("www.vt-cosmetics.com");
+  expect(source.searchParams.get("product_no") ?? source.pathname.match(/\/(\d+)\/$/u)?.[1]).toBe("1313");
+  expect(searchRoutineProducts(product.name, 20, false, ["sunscreen"]).matches).toContain(product);
+  expect(searchRoutineProducts(product.name, 20, false, ["serum"]).matches).not.toContain(product);
+  expect(getProductEvidenceStatus(product).eligible).toBe(false);
+  expect(getRankedProductCandidates("sunscreen", 20).map(row => row.id)).not.toContain(id);
+});
+
 test("the existing Etude 50 mL sunscreen retains its verified protection without unverified care scores", () => {
   const product = products.find(row => row.id === 141);
   expect(product.sunProtection).toEqual({ spf: "50+", pa: "++++" });
