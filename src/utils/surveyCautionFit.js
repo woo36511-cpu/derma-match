@@ -22,6 +22,7 @@ export const CAUTION_FAMILIES = [
   { id: 'terpineol', pattern: /^(4-터피네올|terpinen-4-ol)$/iu, goal: null, review: 'individual_review_pending', sources: [] },
   { id: 'succinic', pattern: /^(석시닉애씨드|succinic acid)$/iu, goal: null, review: 'individual_review_pending', sources: [] },
   { id: 'spicule', pattern: /^(하이드롤라이즈드해면|스피큘|spicule|hydrolyzed sponge)$/iu, goal: null, review: 'individual_review_pending', sources: [] },
+  { id: 'propolis', pattern: /^(?:프로폴리스(?:추출물)?|propolis(?: extract)?)(?:\s*\([\d,.\s]+%\s*,\s*국내산\))?$/iu, goal: null, review: 'individual_review_pending', sources: ['https://pubmed.ncbi.nlm.nih.gov/41346028/','https://pubmed.ncbi.nlm.nih.gov/19878244/','https://pubmed.ncbi.nlm.nih.gov/41663074/','https://dermnetnz.org/topics/contact-allergy-to-propolis'], researchNote: '접촉알레르기 가능성은 확인되나 패치시험 재료의 기원과 향료 교차·유사교차반응, 선택 환자군에 따라 결과가 달라짐. 확인된 프로폴리스 알레르기는 회피 대상이며 봉독 알레르기와 동일하지 않음. 밀랍·꿀·모든 허브 또는 일반 사용자의 위험으로 일괄 확대 금지. 제품별 내약성·효능 및 개인 확률은 미확인.' },
   { id: 'tert_butyl_alcohol', pattern: /^(t-부틸알코올|tert-butyl alcohol)$/iu, goal: null, review: 'individual_review_pending', sources: [] },
 ];
 
