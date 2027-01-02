@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:00:06.209Z",
+  "updatedAt": "2027-01-02T01:49:00Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -147602,6 +147602,233 @@
         "glowpick": "search combined exact targeted Graymelin/Wellage, no separate complete disclosure relied on"
       },
       "next": "Latest #1478 full head CI and actual replay first, then verify compatibility and five-state publication guard; 43 still excluded in latest combined local stage. Do not restore conflicts without exact new evidence; 87/87 staged app regression and production confirmation pending. Brand coordinator to include merged #1477 and future validated #1478 in existing six-hour deployment; no separate deploy.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "productionDeploymentRequested": false
+    },
+    "latestReplay20270102_1049": {
+      "checkedAt": "2027-01-02T01:49:00Z",
+      "main": "bdde42e0e22c380d8723fec3178569a03d95bb5f",
+      "merged1478": {
+        "pr": 1478,
+        "head": "4bb76ac308966c55e9d6853f669e8c3589a58528",
+        "merge": "bdde42e0e22c380d8723fec3178569a03d95bb5f",
+        "ci": [
+          {
+            "id": 53225741115,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741109,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741092,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741022,
+            "name": "Serial Manyo evidence verification",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741066,
+            "name": "Qualification approval proposal",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741029,
+            "name": "Serial evidence three batches verification",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741065,
+            "name": "Product and app regression checks",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          },
+          {
+            "id": 53225741145,
+            "name": "Formula publication replay (read only)",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+          }
+        ],
+        "actualReplay": {
+          "run": 53225741145,
+          "artifact": 18439030741,
+          "digest": "sha256:8a9a054f7a4ad9cfe5730f0f34ff3ca96ece220c4eaa3f44a57b4a59b58a668c",
+          "before": 698,
+          "after": 655,
+          "reviewOnly": 43,
+          "archiveProducts": 260,
+          "fullAppRegressionTests": 3889,
+          "fullAppRegressionSuites": 470,
+          "completed": true
+        },
+        "mergeGuard": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0,
+          "headPinned": true,
+          "base": "5e37cf432abfbc9fa5f6fdafd1fb27cf4b892362"
+        },
+        "deployment": "handoff_brand_coordinator_existing_slot_only"
+      },
+      "newPR": {
+        "pr": 1480,
+        "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42",
+        "base": "5e37cf432abfbc9fa5f6fdafd1fb27cf4b892362",
+        "formulaIds": [
+          {
+            "id": "listed:c5fbfbab9ee2b2819a452f7d",
+            "sku": "15065",
+            "category": "toner",
+            "volume": "500ml",
+            "checkedAt": "2027-01-02T01:41:05Z",
+            "ingredientCount": 58,
+            "observedIngredientHash": "85341b6f831ba22e6232ce84227dc25460886233ef63f892166e52a071535d22",
+            "rawHtmlSha256": "125000d5d233ec8de578f46dd787792bfa9bd23eb1a5dda30c2c1a72820cbc42",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15065",
+            "status": "exact_current_domestic_disclosure_reverified_pr_pending",
+            "previousCheckedAt": "2027-01-01T09:54:42Z"
+          },
+          {
+            "id": "listed:26dcabf5db4dd8d196f5c1a5",
+            "sku": "15066",
+            "category": "serum",
+            "volume": "50ml",
+            "checkedAt": "2027-01-02T01:41:15Z",
+            "ingredientCount": 84,
+            "observedIngredientHash": "dd1ce55b1a3508f54bc6f2d3cbdd985eb7046cca36ed72b5c204a83e424c9d74",
+            "rawHtmlSha256": "f585b0f61fda03f1c5e65b61a82966a98d47d2b5b5117d232a0cc30b325e9680",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15066",
+            "status": "exact_current_domestic_disclosure_reverified_pr_pending",
+            "previousCheckedAt": "2027-01-01T09:54:42Z"
+          },
+          {
+            "id": "listed:362e13595101911d2e2eb6e0",
+            "sku": "15350",
+            "category": "moisturizer",
+            "volume": "80g",
+            "checkedAt": "2027-01-02T01:41:24Z",
+            "ingredientCount": 80,
+            "observedIngredientHash": "81aa75cde75d260b5c9251f82ae203bac021b2aa342680a3a18a4ebf8abf8d74",
+            "rawHtmlSha256": "03be11aa7c92696b7bf5cf019406675c9fa6e9d5a1e99cd78bb3d8c64109c114",
+            "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=15350",
+            "status": "exact_current_domestic_disclosure_reverified_pr_pending",
+            "previousCheckedAt": "2027-01-01T09:54:42Z"
+          }
+        ],
+        "reason": "Latest new attempt 2027-01-02T01:14:18.104Z missed statutory 용량/사이즈 and complete dedicated popup; fresh exact official SKU and full ordered declaration unchanged. Strict targeted parser; otherwise hold. No recommendation approval or hash changes.",
+        "localCollectorTests": 35,
+        "actualHtmlExactReady": 3,
+        "remoteCi": [
+          {
+            "id": 53231639099,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null,
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639069,
+            "name": "Serial Manyo evidence verification",
+            "status": "in_progress",
+            "conclusion": null,
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639097,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null,
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639158,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null,
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639089,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639106,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null,
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639198,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          },
+          {
+            "id": 53231639098,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null,
+            "head": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42"
+          }
+        ]
+      },
+      "latestActualReport": {
+        "run": 53227237222,
+        "artifact": 18437361891,
+        "sha256": "e6b19ef1efff46b4bcbbe236971981772734bee35ffcdcde357639e50e96959a",
+        "priorMainStageBefore": 650,
+        "withThreeOnly": 653,
+        "merged1478LocalStage": 655,
+        "combinedWith1480LocalStage": 658,
+        "unchangedExistingStageRows": true,
+        "originalArchivedVersionsLostOrModified": 0,
+        "remainingAfter1480LocalStage": 40,
+        "notProduction": true,
+        "remainingOnMerged1478Stage": 43,
+        "causeBreakdownBefore1480": {
+          "identityMismatch": 23,
+          "conflict": 12,
+          "missing": 4,
+          "hashChanged": 3,
+          "parserRejected": 1
+        }
+      },
+      "supplementarySources": {
+        "official": "Exact Korea product statutory popup directly inspected 3/3",
+        "oliveyoung": "80g cream identity search result, not relied on for formula",
+        "hwahae": "No exact supplement found",
+        "glowpick": "No exact supplement found"
+      },
+      "next": "Do not recreate #1478 or #1480 or retry existing CI. #1478 independently merged, brand coordinator to include verified main in existing slot after main CI. #1480 requires current-main integration, full head CI, actual replay and guard before SHA-pinned merge; retain genuine conflicts. Previous staged 87 failures not yet proven 87/87 in actual publication, no claims of live formula count. Distinguish stale unattempted Kopher/Theralogic rows from genuinely newly attempted unresolved reports.",
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
       "productionDeploymentRequested": false
