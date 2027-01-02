@@ -91,7 +91,18 @@ function buildListedBridge(retail, legacy, discontinued, sources, scopeCheck=()=
     else if(!exactSource(p,s)||(s.formulaLookupId&&!reviewedAlias)) status='official_source_needs_review';
     const hint=status==='exact_volume_needs_review'&&!String(original.volume??'').trim()?titleVolumeHint(original.name):null;
     rows.push({id:p.id,name:p.name,volume:p.volume,category:p.category,listingUrl:p.listingUrl,status,...(hint?{volumeHint:hint,volumeHintStatus:'unverified_listing_title'}:{})});
-    if(status==='ready') ready.push({...p,officialUrl:u.href,sourceMarket:'KR',...(reviewedAlias&&{formulaLookupId:s.formulaLookupId})});
+    if(status==='ready') {
+      // The reviewed Korean Nature Republic source registry supplies the SKU even
+      // when the retailer listing does not carry it. Pass the exact canonical
+      // identity through to the strict popup parser; never replace a conflicting SKU.
+      const sourceSku=String(s.sourceProductId??'');
+      const natureRepublicSku=p.brand==='네이처리퍼블릭' &&
+        /^\d+$/u.test(sourceSku) && s.officialUrl===s.identityReference &&
+        u.href===`https://www.naturerepublic.com/goods/goods/view?no=${sourceSku}` &&
+        (p.sourceProductId===undefined || p.sourceProductId===null);
+      ready.push({...p,officialUrl:u.href,sourceMarket:'KR',
+        ...(natureRepublicSku&&{sourceProductId:sourceSku}),...(reviewedAlias&&{formulaLookupId:s.formulaLookupId})});
+    }
   }
   return {ready,rows};
 }

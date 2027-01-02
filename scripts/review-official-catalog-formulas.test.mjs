@@ -1537,7 +1537,7 @@ test("Ultra V exact 1000000043 reads both adjacent statutory rows and keeps chan
 
 test("exact Kopher domestic statutory one-cell disclosures resolve four SKU identities without accepting conflicting evidence", async () => {
   const sources = JSON.parse(await readFile("src/data/listedFormulaSources.json", "utf8"));
-  const saved = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+  const saved = JSON.parse(await readFile("scripts/fixtures/exact-reviewed-formula-declarations.json", "utf8")).products;
   const cases = [
     ["448902b325999e9466252262", "코페르 글로우 케어 B3 토너", "200mL", "200mL / 6.76 FL. OZ.", "용량 및 중량"],
     ["a6d543b36c3f02cd26ae2f41", "코페르 루미너스 듀이 세럼", "29g", "29g / 1.02 oz.", "용량 및 중량"],
@@ -1548,6 +1548,9 @@ test("exact Kopher domestic statutory one-cell disclosures resolve four SKU iden
   for (const [suffix, name, metric, dual, sizeLabel] of cases) {
     const id = "listed:" + suffix, product = {id, ...sources[id]};
     const canonical = product.officialUrl.replace(/category\/\d+\/display\/1\/$/u, "");
+    assert.equal(saved[id].sourceUrl,product.officialUrl,id);
+    assert.equal(saved[id].volume,product.volume,id);
+    assert.equal(formulaHash(saved[id].ingredients),saved[id].ingredientHash,id);
     const declaration = saved[id].ingredients.join(", ");
     const ingredients = `<tr><td colspan="2" class="kp-ing"><h3>전성분</h3><p>${declaration}</p></td></tr>`;
     const page = `<meta property="og:url" content="${canonical}"><table>${row("용량",metric)}${row("핵심성분","판테놀, 글리세린")}</table><table>${row("제품명",name)}${row(sizeLabel,dual)}${row("화장품책임판매업자","(주)베스트이노베이션")}${ingredients}</table>`;
@@ -1575,7 +1578,7 @@ test("exact Kopher domestic statutory one-cell disclosures resolve four SKU iden
 
 test("exact Korean Nature Republic Root Barrier three popup declarations, with strict identity and conflict guards", async () => {
   const sources = JSON.parse(await readFile("src/data/listedFormulaSources.json", "utf8"));
-  const saved = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+  const saved = JSON.parse(await readFile("scripts/fixtures/exact-reviewed-formula-declarations.json", "utf8")).products;
   const cases = [
     ["listed:c5fbfbab9ee2b2819a452f7d", "루트베리어 하이드로 토너", "용량/사이즈", "b"],
     ["listed:26dcabf5db4dd8d196f5c1a5", "루트베리어 리페어 세럼", "용량 또는 중량", "p"],
@@ -1584,6 +1587,9 @@ test("exact Korean Nature Republic Root Barrier three popup declarations, with s
   const row = (key,value) => `<tr><th><p>${key}</p></th><td><p>${value}</p></td></tr>`;
   for (const [id,name,sizeLabel,tag] of cases) {
     const product={id,...sources[id]}, formula=saved[id];
+    assert.equal(formula.sourceUrl,product.officialUrl,id);
+    assert.equal(formula.volume,product.volume,id);
+    assert.equal(formulaHash(formula.ingredients),formula.ingredientHash,id);
     const title=product.sourceProductId==="15350"?"[NEW] "+name:name;
     const full=formula.ingredients.join(",");
     const popup=`<div class="popup-window popup-product-compose"><div class="popup-content"><p class="title">${title}</p><div class="product-compose"><${tag}>${full}</${tag}></div></div></div>`;
