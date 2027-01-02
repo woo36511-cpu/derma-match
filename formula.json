@@ -4822,11 +4822,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2026-12-31T20:30:41.939Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "APLB 콜라겐 EGF 펩타이드 앰플 세럼"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-02T09:30:59.798Z",
       "name": "에이피엘비 aplb 콜라겐 egf 펩타이드 앰플 세럼",
       "volume": "40ml",
       "officialUrl": "https://aplb.co.kr/product/aplb-%EC%BD%9C%EB%9D%BC%EA%B2%90-egf-%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C-%EC%95%B0%ED%94%8C-%EC%84%B8%EB%9F%BC/214/",
-      "attemptedAt": "2026-12-31T20:30:41.939Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "d8299790f7979fc93f52ce9f166492c4c27d72a2601b0cd81ff209f00161236b",
       "formulaChanged": false
@@ -8496,10 +8512,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "코스알엑스 알로에 542 아쿠아 톤업 선스크린",
       "volume": "50ml",
       "officialUrl": "https://www.cosrx.co.kr/product/%EC%95%8C%EB%A1%9C%EC%97%90-542-%EC%95%84%EC%BF%A0%EC%95%84-%ED%86%A4%EC%97%85-%EC%84%A0%EC%8A%A4%ED%81%AC%EB%A6%B0-50ml/716/",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -9824,10 +9854,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "듀이트리 하이 아미노 올 클렌징 밀크",
       "volume": "400ml",
       "officialUrl": "https://www.dewytree.com/product/detail.html?product_no=963",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36166,11 +36210,30 @@
       "failureReason": "identity_fields_conflicting",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2026-12-31T20:30:41.939Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "리얼베리어 시카 칼라민 퀵 카밍 크림 30ml",
+            "리얼베리어 시카 칼라민 퀵 카밍 크림"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-02T09:30:59.798Z",
       "name": "리얼베리어 시카 칼라민 퀵 카밍 크림",
       "volume": "30ml",
       "officialUrl": "https://myrealbarrier.co.kr/product/detail.html?product_no=67",
-      "attemptedAt": "2026-12-31T20:30:41.939Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -51910,10 +51973,32 @@
       "formulaChanged": false
     },
     "lookup:vt:1669": {
+      "status": "full_formula_or_identity_unconfirmed",
+      "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "1.01 fl. oz. / 30 mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "브이티 S4 스쿠알란 모이스처 앰플",
-      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1669",
       "volume": "30ml",
-      "status": "queued_for_formula_review"
+      "officialUrl": "https://www.vt-cosmetics.com/product/detail.html?product_no=1669",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:vt:1684": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -52634,10 +52719,26 @@
       "retryAction": "inspect_official_identity",
       "declarationState": "single",
       "observedIngredientHash": "3a1409c4041681aefee3ab25de196a3e700c54d1125d2367c2b59f03c195db2a",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "선인장 수분 보습크림 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "야다 선인장 수분 보습크림",
       "volume": "50ml",
       "officialUrl": "https://www.yadah.co.kr/product/%EC%84%A0%EC%9D%B8%EC%9E%A5-%EC%88%98%EB%B6%84-%EB%B3%B4%EC%8A%B5%ED%81%AC%EB%A6%BC-50ml/131/",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -58240,10 +58341,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "아쿠아 피토플렉스 크림 인 젤 100mL"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아이레시피 아쿠아 피토플렉스 크림 인 젤",
       "volume": "100ml",
       "officialUrl": "https://www.irecipe.com/product/detail.html?product_no=89",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -67633,10 +67750,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "갈락토미세스 발효여과물 토너 150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "원씽 갈락토미세스 발효여과물 토너",
       "volume": "150ml",
       "officialUrl": "https://www.onething.kr/product/%EA%B0%88%EB%9D%BD%ED%86%A0%EB%AF%B8%EC%84%B8%EC%8A%A4-%EB%B0%9C%ED%9A%A8%EC%97%AC%EA%B3%BC%EB%AC%BC-%ED%86%A0%EB%84%88-150ml/234/",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -71931,10 +72064,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "클리어 컨트롤 모이스쳐라이저 50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "페보니아 클리어 컨트롤 모이스쳐라이저",
       "volume": "50ml",
       "officialUrl": "https://pevoniahomecare.com/product/%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B3%90%EB%9D%BC%EC%9D%B4%EC%A0%80-50ml/463/",
-      "attemptedAt": "2026-12-31T18:58:51.893Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -75106,10 +75255,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "컴포트존 레미디 토너",
       "volume": "200ml",
       "officialUrl": "https://comfortzone.kr/product/%EB%A0%88%EB%AF%B8%EB%94%94-%ED%86%A0%EB%84%88-200ml/70/",
-      "attemptedAt": "2026-12-31T20:30:41.939Z",
+      "attemptedAt": "2027-01-02T09:30:59.798Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -122927,20 +123090,15 @@
   },
   "resume": {
     "remaining": [
-      "lookup:vt:1669",
       "lookup:vt:1688",
       "lookup:vt:1690",
       "lookup:cellfusionc:464",
       "lookup:cellfusionc:471",
-      "lookup:cosrx:716",
       "lookup:cosrx:744",
-      "lookup:dewytree:963",
       "lookup:graymelin:443",
-      "lookup:irecipe:89",
       "lookup:lagom:454",
       "lookup:lagom:484",
       "lookup:lagom:685",
-      "lookup:onething:234",
       "lookup:onething:332",
       "lookup:onething:345",
       "lookup:onething:438",
@@ -122948,7 +123106,6 @@
       "lookup:onething:494",
       "lookup:onething:496",
       "lookup:onething:502",
-      "lookup:pevonia:463",
       "lookup:pevonia:727",
       "lookup:theskinhouse:566",
       "lookup:theskinhouse:573",
@@ -122960,7 +123117,6 @@
       "lookup:theskinhouse:623",
       "lookup:theskinhouse:625",
       "lookup:theskinhouse:626",
-      "lookup:yadah:131",
       "lookup:yadah:15",
       "lookup:yadah:300",
       "lookup:yadah:427",
@@ -122970,7 +123126,6 @@
       "lookup:yadah:572",
       "lookup:yadah:575",
       "lookup:yadah:610",
-      "lookup:aplb:214",
       "lookup:aplb:215",
       "lookup:aplb:216",
       "lookup:aplb:217",
@@ -122998,7 +123153,6 @@
       "lookup:bioturm:950",
       "lookup:bioturm:951",
       "lookup:cellfusionc:244",
-      "lookup:comfortzone:70",
       "lookup:cosrx:175",
       "lookup:dewytree:1072",
       "lookup:dewytree:1073",
@@ -123035,7 +123189,6 @@
       "lookup:physiogel:401",
       "lookup:physiogel:502",
       "lookup:physiogel:634",
-      "lookup:realbarrier:67",
       "lookup:realbarrier:70",
       "lookup:realbarrier:71",
       "lookup:realbarrier:73",
