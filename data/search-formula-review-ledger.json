@@ -148033,6 +148033,370 @@
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
       "productionDeploymentRequested": false
+    },
+    "latestReplay20270102_1345": {
+      "main": "eb79bd458f4974f28160aa93ee06bb081770fa38",
+      "mainCi": [
+        53243806344,
+        53243806367
+      ],
+      "watchRun": 53246040421,
+      "formulaArtifact": 18445675257,
+      "formulaArtifactSha256": "8126c38689f8d4c02195b821a69fdd73ec84ef75c8ce35e2ecded1c8f9950fab",
+      "discoveryArtifact": 18444317728,
+      "discoveryArtifactSha256": "7728053b8555c597aac0554061e3df066a204d127ad635027091307717be666a",
+      "reportGeneratedAt": "2027-01-02T04:12:04.602Z",
+      "reportIds": 9452,
+      "activeMain": 698,
+      "baselineStaged": 659,
+      "postRecheckStaged": 663,
+      "originalActiveChanged": 0,
+      "baselineStagedRowsLost": 0,
+      "baselineStagedRowsChanged": 0,
+      "remainingActiveHolds": 35,
+      "holdReasons": {
+        "identity_fields_mismatch": 23,
+        "identity_fields_conflicting": 7,
+        "formula_hash_changed": 3,
+        "identity_fields_missing_or_unparseable": 2
+      },
+      "archiveBefore": 220,
+      "archiveBaselineStaged": 259,
+      "archiveAfter": 255,
+      "originalArchiveLost": 0,
+      "originalArchiveChanged": 0,
+      "remainingIds": [
+        {
+          "id": "lookup:aplb:259",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "lookup:aplb:261",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "lookup:bioderma:1237",
+          "reason": "formula_hash_changed",
+          "lastAttemptReason": "full_formula_or_identity_unconfirmed",
+          "changed": true
+        },
+        {
+          "id": "lookup:carenology:193",
+          "reason": "formula_hash_changed",
+          "lastAttemptReason": null,
+          "changed": true
+        },
+        {
+          "id": "lookup:avene:3282770138801",
+          "reason": "identity_fields_missing_or_unparseable",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "lookup:banila:680",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": "full_formula_or_identity_unconfirmed",
+          "changed": false
+        },
+        {
+          "id": "listed:20d005cb1e8a190fd238db7b",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:cc745f54161376ec7e4d8b8a",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:99eefd5f35e5bc35eae3180f",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "lookup:vt:1914",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:d84db7c04be7db1a8e42a267",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:1e66621dba1ec620f7fe8f94",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:2779877fadfe95df22580931",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:b00adf5ae2a30682015702e6",
+          "reason": "identity_fields_missing_or_unparseable",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:ab5cbe89e0d5832b5b4bc7ea",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:32e407ede07ca376cd49260e",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:c1e54cca762389abef5fe1e7",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:894049aca7f92501fffa9e10",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:cd405caeca03cffbd67fe2ce",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:9c0206d2226002549ec42933",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:3337e54aefb40d4316e58b80",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:0f1cfd6ebed9a5b4de9562a8",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:8ce896215126c9495f2751ee",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:9de348ba55c90ee466d93f41",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:6f51763e793703577259a336",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": "official_source_unavailable",
+          "changed": true
+        },
+        {
+          "id": "listed:80a778ed0ecd05501506e24c",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": "official_source_unavailable",
+          "changed": false
+        },
+        {
+          "id": "listed:0a9391af33fdf048e5452860",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:0f1a9e7a250d849ada080372",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:2d1f8c45a44a9aea119fbd23",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:669e0a165326ad49e99ff7e1",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "lookup:nomadia:11",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        },
+        {
+          "id": "listed:2b2df789210f0bd5c2bc3c6c",
+          "reason": "identity_fields_mismatch",
+          "lastAttemptReason": "official_source_unavailable",
+          "changed": true
+        },
+        {
+          "id": "listed:b51be60b5e4adce3143e95f0",
+          "reason": "formula_hash_changed",
+          "lastAttemptReason": null,
+          "changed": true
+        },
+        {
+          "id": "listed:3abf6bc434665da1d3be5cd5",
+          "reason": "identity_fields_conflicting",
+          "lastAttemptReason": null,
+          "changed": false
+        }
+      ],
+      "pullRequest": 1481,
+      "head": "f8968cef77b44a0761f73fb525a85482a1460750",
+      "headCi": [
+        {
+          "id": 53249949775,
+          "name": "Serial Manyo evidence verification",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 53249949780,
+          "name": "Serial Bioderma evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53249949888,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53249949761,
+          "name": "Qualification evidence dry run",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53249949823,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53249949763,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53249949815,
+          "name": "Basic care approval contract review",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53249949912,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "actualStagedFullAppVerified": false,
+      "reviewRecords": [
+        {
+          "id": "listed:f43f0f24c13dc2fd3def5313",
+          "name": "코페르 큐리페어 하이드레이팅 클렌징 밀크",
+          "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/236/category/152/display/1/",
+          "previousCheckedAt": "2027-01-01T22:55:21Z",
+          "checkedAt": "2027-01-02T04:42:49Z",
+          "sourceType": "official_domestic_product_page",
+          "verification": "exact domestic SKU and legal product name/volume matched; entire ordered ingredient list manually read from public source and compared to existing row and current artifact, identical",
+          "sourceHoldObservedAt": "2027-01-02T04:12:04.602Z",
+          "count": 60,
+          "ingredientHash": "448b0e4c87f96de86ceee02b661f56ef42ed0966ab084a1063133be9b0453eaf",
+          "formulaHash": "69fb77034996f0e0791cb49aa98472ef3bce04e5deb9026f5825eee9cee8c10e",
+          "status": "pending full CI and safe staged publication",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        },
+        {
+          "id": "listed:a6d543b36c3f02cd26ae2f41",
+          "name": "코페르 루미너스 듀이 세럼",
+          "sourceUrl": "https://kopher.co.kr/product/%EB%A3%A8%EB%AF%B8%EB%84%88%EC%8A%A4-%EB%93%80%EC%9D%B4-%EC%84%B8%EB%9F%BC-29g/247/category/152/display/1/",
+          "previousCheckedAt": "2027-01-01T22:55:21Z",
+          "checkedAt": "2027-01-02T04:42:49Z",
+          "sourceType": "official_domestic_product_page",
+          "verification": "exact domestic SKU and legal product name/volume matched; entire ordered ingredient list manually read from public source and compared to existing row and current artifact, identical",
+          "sourceHoldObservedAt": "2027-01-02T04:12:04.602Z",
+          "count": 58,
+          "ingredientHash": "6ed993d6d6d22a06fa8bfe4d75cc877f4cafa39d76291feb567342d572bc0832",
+          "formulaHash": "3716445305998e52732d7cc77158ad9baaa54be2c36caafa8506c8789eecf557",
+          "status": "pending full CI and safe staged publication",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        },
+        {
+          "id": "listed:af79771b62531b11cf43fa2f",
+          "name": "코페르 큐리페어 밸런스 에멀젼",
+          "sourceUrl": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%97%90%EB%A9%80%EC%A0%BC-200ml/139/category/152/display/1/",
+          "previousCheckedAt": "2027-01-01T22:55:21Z",
+          "checkedAt": "2027-01-02T04:42:49Z",
+          "sourceType": "official_domestic_product_page",
+          "verification": "exact domestic SKU and legal product name/volume matched; entire ordered ingredient list manually read from public source and compared to existing row and current artifact, identical",
+          "sourceHoldObservedAt": "2027-01-02T04:12:04.602Z",
+          "count": 85,
+          "ingredientHash": "4cf7bd7c945d92857531d223bb63b9776b58937989ce01517499f409689df542",
+          "formulaHash": "11c732a48f03d880ec97c5b5eaa7447e5d98084748c46b6cd3c207d16390788f",
+          "status": "pending full CI and safe staged publication",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        },
+        {
+          "id": "listed:448902b325999e9466252262",
+          "name": "코페르 글로우케어 B3 토너",
+          "sourceUrl": "https://kopher.co.kr/product/%EA%B8%80%EB%A1%9C%EC%9A%B0%EC%BC%80%EC%96%B4-b3-%ED%86%A0%EB%84%88-200ml/203/category/152/display/1/",
+          "previousCheckedAt": "2027-01-01T22:55:21Z",
+          "checkedAt": "2027-01-02T04:42:49Z",
+          "sourceType": "official_domestic_product_page",
+          "verification": "exact domestic SKU and legal product name/volume matched; entire ordered ingredient list manually read from public source and compared to existing row and current artifact, identical",
+          "sourceHoldObservedAt": "2027-01-02T04:12:04.602Z",
+          "count": 40,
+          "ingredientHash": "0039d07e1bb84867b2a966cbbd70761b1c9a746768e622a55b0c41fecf097ab9",
+          "formulaHash": "bf92b5d90a6215f8c12a81bf717ccc28502a385a0d3b8b99f9c489a20620cb1a",
+          "status": "pending full CI and safe staged publication",
+          "qualificationStatus": "handoff_for_evaluation_only"
+        }
+      ],
+      "supplementarySources": "Public Olive Young, Hwahae, Glowpick discovery search used for cross-checking; no separate exact SKU203 primary evidence obtained. Official exact disclosure is sufficient. SKU203 niacinamide 30,000ppm / 3% remains in original line, ingredient purity not interpreted as final product percentage.",
+      "nextAction": "Await existing #1481 checks without reruns. Confirm latest main compatibility, actual staged full regression and publication five-state guard before pinned merge. Remaining holds are independent; prioritize current VDL/Nomadia identity diagnostics and actual conflicts, no stale reactivation. No separate deployment. After successful publication hand off exact IDs/hash to recommendation and brand deployment owners.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "productionDeploymentRequested": false
     }
   }
 }
