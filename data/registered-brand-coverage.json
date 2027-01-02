@@ -115429,6 +115429,174 @@
         "remainingReviewOnly": 40,
         "liveVerificationPending": true
       }
+    },
+    "latestBrandAudit20270102_1448": {
+      "checkedAt": "2027-01-02T05:48:14Z",
+      "main": "de57587401b960eb362337ee71889ef8dad1868e",
+      "discovery": {
+        "run": 53255101994,
+        "artifact": 18447289935,
+        "artifactSha256": "dab0b9859ed31ab8d54aac5c1199193f3cc7ba0ea8731c36a4acbb8e1a9bd46b",
+        "status": "artifact hash verified and diff replayed on local current publisher",
+        "sourceHead": "f80e8ec3816b32e5621b2d773045510c55e52370",
+        "unique": 4393,
+        "added": 0,
+        "removed": 0,
+        "metadataRowsChanged": 3,
+        "mainSearchPublisherDelta": 0,
+        "coverageIncomplete": 109,
+        "configuredBrandReports": 177,
+        "protectedListedShadows": [
+          "lookup:aromatica:2477",
+          "lookup:goodal:0000005076"
+        ],
+        "oliveYoungNew": 0,
+        "isoiPath": {
+          "url": "https://www.isoi.co.kr/product/goods_list?ct=118",
+          "collectorResult": "0 listings, not exhausted",
+          "alternative": "official exact PDPs and Glowpick public identity clue"
+        }
+      },
+      "mergedSearch": {
+        "pr": 1476,
+        "head": "bee2d9a0d2fb6b00b44e35da2b12aea7b17d1bf3",
+        "merge": "de57587401b960eb362337ee71889ef8dad1868e",
+        "retailBefore": 5057,
+        "retailAfter": 5061,
+        "preserved": 5057,
+        "lookupIds": [
+          "listed:e1bb2bf5e95bfdc7703774ab",
+          "listed:cef86f6d82570f97da5af713",
+          "listed:140eb662d3f503a0e18cd813",
+          "listed:6a31458b332c4d8a7eff7160"
+        ],
+        "localTests": "4/4",
+        "headCi": [
+          53244167121,
+          53244167122,
+          53244167123,
+          53244167153
+        ],
+        "guard": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "formulaIntakes": 4,
+        "photoIntakes": 4,
+        "operatingVerified": 0,
+        "mainCi": 53255607608
+      },
+      "stagedSearch": {
+        "pr": 1482,
+        "head": "1b3c01f10b467edec9c4450e2294367f394abdb6",
+        "rows": [
+          {
+            "id": "listed:e31ca07032004beb348f2b5d",
+            "name": "아이소이 센시티브 안티 더스트 클렌징폼",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "cleanser",
+            "volume": "100ml",
+            "sourceProductId": "1814",
+            "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1814",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:fbd34e2c165b47c440d1c758",
+            "name": "아이소이 파하 퍼스트 토너 (과즙파하토너)",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "toner",
+            "volume": "210ml",
+            "sourceProductId": "2672",
+            "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2672",
+            "listingOnly": true,
+            "formulaVerified": false
+          }
+        ],
+        "officialSources": [
+          {
+            "sku": "1814",
+            "name": "아이소이 센시티브 안티 더스트 클렌징폼",
+            "category": "cleanser",
+            "volume": "100ml",
+            "image": "https://cfront.isoi.co.kr/img_isoi/product/thumb/1814_20261116000421.png",
+            "detail": "https://www.isoi.co.kr/product/goods_detail?ct=108&goods_no=1814"
+          },
+          {
+            "sku": "2672",
+            "name": "아이소이 파하 퍼스트 토너 (과즙파하토너)",
+            "category": "toner",
+            "volume": "210ml",
+            "image": "https://cfront.isoi.co.kr/img_isoi/product/thumb/2672_20261001141257.png",
+            "detail": "https://www.isoi.co.kr/product/goods_detail?ct=47&goods_no=2672",
+            "clue": "https://www.glowpick.com/products/122910"
+          }
+        ],
+        "formulaIntake": "397551c7279256ef23fefd6eb9481841433996c7",
+        "photoIntake": "5b506f403c31181a84c676e3f427ea1ad13db1cd",
+        "tests": "7/7",
+        "counts": {
+          "officialExactNew": 2,
+          "glowpickCorroborated": 1,
+          "oliveYoungNew": 0,
+          "hwahaeNew": 0,
+          "duplicateNewIds": 0,
+          "notYetMerged": 2,
+          "photoIntake": 2,
+          "formulaIntake": 2
+        }
+      },
+      "formulaHandoff": {
+        "latestPublicationFailureRun": 53236434636,
+        "previousFirstFailures": [
+          "listedFormulaPipeline.test.mjs (Kopher fixture)",
+          "review-official-catalog-formulas.test.mjs (Kopher fixture)"
+        ],
+        "latestOfficialFormulaArtifact": 18449220468,
+        "pr": 1481,
+        "fullHeadCi": 8,
+        "actualStagedCurrentReplayActive": 663,
+        "baselineMainActive": 698,
+        "remainingHeld": 35,
+        "localActualNodeRegression": "69/69",
+        "localActualReactRegression": {
+          "firstFailure": "publishedRoutineFormula.test.js",
+          "id": "listed:cc745f54161376ec7e4d8b8a",
+          "reason": "VDL existing search ID is on identity_fields_mismatch hold and lacks an active formula in the staged candidate; test unconditionally reads its checkedAt",
+          "passBeforeBail": 351,
+          "failBeforeBail": 1,
+          "original87AllPassed": false
+        },
+        "status": "formula owner to verify current exact VDL product/label and reconcile hold and preserved historical regression without weakening safety"
+      },
+      "production": {
+        "alias": "dearsince.vercel.app",
+        "id": "dpl_3HDxRnCiWGWVPZLBGKnC7MnkM2dA",
+        "sha": "b81674d0dea0072959b76cde7978a19068b364b5",
+        "state": "READY",
+        "target": "production",
+        "lastRequestAt": "2027-01-01T21:43:52.504Z",
+        "elapsedSixHoursAt": "2027-01-02T03:43:52.504Z",
+        "requestsOnKstDate": 1,
+        "verifiedIsoiPr1475": 5,
+        "verifiedIsoiIds": [
+          "listed:b9e5196368671cb7224620c1",
+          "listed:648dac299b46d4f7fad565b5",
+          "listed:d2428a59867caa9eb7570762",
+          "listed:7dad7b796897939810c53b02",
+          "listed:ddd1917b01490bf8cdd98229"
+        ],
+        "observedPibumi181": "not on current alias",
+        "userRecordWrites": 0,
+        "requestMade": false,
+        "blocking": "main app regression pending and existing regular slot preferred; inspect next result and SHA before requesting verified deploy"
+      },
+      "remainingSearch": "Official event-only PIBUMI 190 remains held. Two-pack retailer mirror for PIBUMI 4EGF 80ml exists but exact standalone domestic offer and relation to existing 3-pack still unconfirmed. Continue scoped unexhausted ISOI subcategories."
     }
   },
   "queueExclusions": {
