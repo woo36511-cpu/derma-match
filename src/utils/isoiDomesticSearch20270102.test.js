@@ -64,6 +64,30 @@ const products = [
     "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=505",
     "listingOnly": true,
     "formulaVerified": false
+  },
+  {
+    "id": "listed:e31ca07032004beb348f2b5d",
+    "name": "아이소이 센시티브 안티 더스트 클렌징폼",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "cleanser",
+    "volume": "100ml",
+    "sourceProductId": "1814",
+    "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1814",
+    "listingOnly": true,
+    "formulaVerified": false
+  },
+  {
+    "id": "listed:fbd34e2c165b47c440d1c758",
+    "name": "아이소이 파하 퍼스트 토너 (과즙파하토너)",
+    "brand": "아이소이",
+    "brandAlias": "ISOI",
+    "category": "toner",
+    "volume": "210ml",
+    "sourceProductId": "2672",
+    "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=2672",
+    "listingOnly": true,
+    "formulaVerified": false
   }
 ];
 
