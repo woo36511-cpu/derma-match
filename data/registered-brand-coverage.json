@@ -115360,6 +115360,75 @@
         "next": "Formula reviewer to reconcile precise variant and version; retain ID and current hold."
       },
       "next": "Complete latest main CI and deployment guard before regular slot deployment; verify new search products on actual alias. PR 1476 complete head CI, compatibility and 5-status gate, then search-only merge. Pibumi next exact standalone pure bubble cleanser and spot cream; isolate 80ml ampoule duplicate."
+    },
+    "latestBrandAudit20270102_1251": {
+      "checkedAt": "2027-01-02T03:49:19.846Z",
+      "main": "eb79bd458f4974f28160aa93ee06bb081770fa38",
+      "searchPr": 1476,
+      "searchPrHead": "bee2d9a0d2fb6b00b44e35da2b12aea7b17d1bf3",
+      "searchPrStatus": "latest_head_ci_running",
+      "verifiedSearchCandidate": {
+        "id": "listed:6a31458b332c4d8a7eff7160",
+        "name": "피부미 약산성 AHA 퓨어 버블 폼 클렌저",
+        "brand": "피부미",
+        "brandAlias": "pibumi",
+        "category": "cleanser",
+        "volume": "160ml",
+        "sourceProductId": "35",
+        "listingUrl": "https://www.pibumi.com/product/%EC%95%BD%EC%82%B0%EC%84%B1-aha-%ED%93%A8%EC%96%B4-%EB%B2%84%EB%B8%94-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-160ml/35/category/1/display/3/",
+        "listingOnly": true,
+        "formulaVerified": false
+      },
+      "officialEvidence": {
+        "page": "https://www.pibumi.com/product/%EC%95%BD%EC%82%B0%EC%84%B1-aha-%ED%93%A8%EC%96%B4-%EB%B2%84%EB%B8%94-%ED%8F%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-160ml/35/category/1/display/3/",
+        "imageReference": "https://www.pibumi.com/web/product/big/202509/14bc4e0e3e0095c16a7c674f1c22abc9.jpg",
+        "option": "single 160mL",
+        "availability": "official sold out, mobile restock control reported in existing evidence",
+        "brand": "피부미",
+        "category": "cleanser",
+        "crossChecks": {
+          "hwahae": "https://www.hwahae.co.kr/products/2049917",
+          "glowpick": "https://www.glowpick.com/products/113942"
+        }
+      },
+      "sourceCounts": {
+        "officialExactNew": 1,
+        "hwahaeCorroborated": 1,
+        "glowpickCorroborated": 1,
+        "oliveYoungNew": 0,
+        "uniqueAfterDeduplication": 1,
+        "searchRegisteredMain": 0,
+        "productionVerified": 0,
+        "photoIntake": 1,
+        "formulaIntake": 1
+      },
+      "intake": {
+        "photo": "b404bf9d2d61abede27e51b84d5a84e22ef97da5",
+        "formula": "6ffdc6bf3b611cda37e9f65cd0fa1581bdbd735e",
+        "previousThreeIntakesReused": true
+      },
+      "brandFollowup": "SKU 190 promotional item with possible discontinuation remains out of new search. Check the remaining standalone 80mL ampoule for exact identity versus the existing 3-pack before registering.",
+      "production": {
+        "alias": "dearsince.vercel.app",
+        "id": "dpl_3HDxRnCiWGWVPZLBGKnC7MnkM2dA",
+        "sha": "b81674d0dea0072959b76cde7978a19068b364b5",
+        "state": "READY",
+        "lastRequestAt": "2027-01-01T21:43:52.504Z",
+        "elapsedSixHoursAt": "2027-01-02T03:43:52.504Z",
+        "mainCiRun": 53243806344,
+        "mainCiConclusion": "in_progress",
+        "lastActualPublication": 53236434636,
+        "lastActualPublicationConclusion": "failure",
+        "requestMade": false
+      },
+      "formulaHandoff": {
+        "merge": "eb79bd458f4974f28160aa93ee06bb081770fa38",
+        "pr": 1480,
+        "latestReadOnlyReplay": 53237716716,
+        "latestReadOnlyReplayFormulas": 658,
+        "remainingReviewOnly": 40,
+        "liveVerificationPending": true
+      }
     }
   },
   "queueExclusions": {
