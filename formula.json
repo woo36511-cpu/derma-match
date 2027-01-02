@@ -10909,6 +10909,8 @@
     "lookup:dalba:1000000044": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -10923,25 +10925,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-02T12:24:04.749Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-02T04:12:04.602Z",
       "name": "달바 워터풀 에센스 선크림",
       "volume": "50ml",
       "officialUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000044",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:dalba:1000000057": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -16714,7 +16703,7 @@
       "name": "구달 피오니 펩타이드 주름 흔적 앰플 (26AD)",
       "volume": "50ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000007678",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -59692,7 +59681,7 @@
       "name": "마일드랩 에어베리어 무기자차 선크림",
       "volume": "50ml",
       "officialUrl": "https://mildlab.co.kr/product/%EC%97%90%EC%96%B4%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%AC%B4%EA%B8%B0%EC%9E%90%EC%B0%A8-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/1529/",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -86648,7 +86637,7 @@
       "name": "네이처리퍼블릭 루트 베리어 컴포트 크림 80g",
       "volume": "80g",
       "officialUrl": "https://www.naturerepublic.com/goods/goods/view?no=15350",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "81aa75cde75d260b5c9251f82ae203bac021b2aa342680a3a18a4ebf8abf8d74",
       "formulaChanged": false
@@ -113744,7 +113733,7 @@
       "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
       "volume": "200ml",
       "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "2d21bdd8b8d5fd2ce55fa82f10b72a21618fad5d602ba2bfa9a0b0353274afc4",
       "formulaChanged": false
@@ -119548,7 +119537,7 @@
       "name": "앰플엔 퓨리파잉샷 크림 클렌저",
       "volume": "150ml",
       "officialUrl": "https://coreanamall.com/products/view/FCXG060102",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "536c4b2c659c369f2f5e3d244c860d2b2b1787054fd9e4d50247674f1d0dc091",
       "formulaChanged": false
@@ -122515,7 +122504,7 @@
       "name": "이자녹스 에이지 포커스 바이탈 콜라겐 스킨",
       "volume": "160ml",
       "officialUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000594599214",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "lastFormulaHash": "9ae27ee7c5507035454b4b05ad6fbc3eedcd05f0a49004572ff474283fa830ed",
       "formulaChanged": false
     },
@@ -122533,7 +122522,7 @@
       "name": "이자녹스 녹스랩 비타맥스 트라마이드 7% 크림 50ml",
       "volume": "50ml",
       "officialUrl": "https://www.hddfs.com/shop/gd/dtl/goos.do?onlnGoosCd=56220250099101",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "lastFormulaHash": "96ae67c3715e02dcdb2d7401a7536a63905854c67ea78d7068c24a14cb6b67da",
       "formulaChanged": false
     },
@@ -123653,23 +123642,23 @@
     },
     "listed:2b74172f45bac1e023875d31": {
       "status": "official_source_unavailable",
-      "failureReason": "robots_unavailable_or_invalid",
-      "retryAction": "retry_official_source",
+      "failureReason": "robots_path_disallowed",
+      "retryAction": "inspect_permitted_alternative_source",
       "name": "체이싱래빗 애플잼 스크럽 비건 클렌징 폼",
       "volume": "120ml",
       "officialUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000002335",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "lastFormulaHash": "746996f974538c168cacf95211d7da71625d9468edd8b56e591f2287e939d4c6",
       "formulaChanged": false
     },
     "listed:4ff3d86885951aea7849cd0d": {
       "status": "official_source_unavailable",
-      "failureReason": "robots_unavailable_or_invalid",
-      "retryAction": "retry_official_source",
+      "failureReason": "robots_path_disallowed",
+      "retryAction": "inspect_permitted_alternative_source",
       "name": "체이싱래빗 매직뷰티슈룸 에센스",
       "volume": "200ml",
       "officialUrl": "https://www.itsskin.com/goods/goods_view.php?goodsNo=1000001841",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "lastFormulaHash": "43bc1effebb465a6b47c464f748c1f0200c29b2fc9541ee404d264f0d050c466",
       "formulaChanged": false
     },
@@ -131940,7 +131929,6 @@
       "lookup:christina:105",
       "lookup:christina:107",
       "lookup:christina:108",
-      "lookup:dalba:1000000044",
       "lookup:dalba:1000000057",
       "lookup:dalba:1000000069",
       "lookup:dalba:1000000072",
@@ -131948,9 +131936,7 @@
       "lookup:dalba:1000000387",
       "lookup:dalba:1000000521",
       "lookup:dalba:1000000581",
-      "lookup:goodal:0000007678",
       "lookup:goodal:0000007839",
-      "lookup:mildlab:1529",
       "lookup:mildlab:1530",
       "lookup:mildlab:1542",
       "lookup:mildlab:1917",
@@ -131970,7 +131956,6 @@
       "listed:7ba65e5973275463bb77dc0a",
       "lookup:avene:3282779003131",
       "listed:1e4c6f9ae53cc6a64492c126",
-      "listed:362e13595101911d2e2eb6e0",
       "listed:0f1a9e7a250d849ada080372",
       "listed:2d1f8c45a44a9aea119fbd23",
       "listed:669e0a165326ad49e99ff7e1",
@@ -131980,19 +131965,13 @@
       "listed:6f2763773eb3d933255ed3d0",
       "listed:d1dd1f9dc0b488f1c4eaca61",
       "listed:12597ebfb39bbde23df2ac81",
-      "listed:b00adf5ae2a30682015702e6",
       "listed:1d11ff4480bee443637721f3",
       "listed:110beb90b8263bbb27ab4687",
-      "listed:461e3f24c6aace7e913c7704",
       "listed:8ecacb528b7f5c153590a7c1",
       "listed:95aa1206c43797bfb25cdf77",
       "listed:ad2c21b50aca72b095d2b402",
       "listed:96a74609f927382bc12610fc",
       "listed:53ee1b28a1d0d8c0d9adc864",
-      "listed:9c3f7ab3818bb0f10c0969ea",
-      "listed:75c8cd0ba596ef6af72ed554",
-      "listed:2b74172f45bac1e023875d31",
-      "listed:4ff3d86885951aea7849cd0d",
       "listed:c961cc1dbbecdf627795aeef",
       "listed:d5f4582fb7a454fd9419efb3",
       "listed:d535a0e52a853fdd4622c8fe",
