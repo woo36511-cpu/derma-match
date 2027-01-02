@@ -13821,11 +13821,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-02T01:14:18.104Z",
+      "unresolvedSince": "2027-01-02T06:38:12.499Z",
       "name": "헉슬리 리바운싱 토너 하이드로 쉐이드",
       "volume": "200ml",
       "officialUrl": "https://huxley.co.kr/product/%EB%A6%AC%EB%B0%94%EC%9A%B4%EC%8B%B1-%ED%86%A0%EB%84%88-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C-%EC%89%90%EC%9D%B4%EB%93%9C-200ml/317/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -14033,7 +14033,7 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-02T01:14:18.104Z",
+      "lastAttemptAt": "2027-01-02T06:38:12.499Z",
       "lastAttemptEvidence": {
         "declarationState": null,
         "observedIngredientHash": null,
@@ -14045,7 +14045,7 @@
       "name": "일리윤 세라마이드 아토 로션",
       "volume": "350ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EB%A1%9C%EC%85%98-350ml/163/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1
     },
     "lookup:illiyoon:165": {
@@ -15903,12 +15903,12 @@
       "name": "제이엠솔루션 더 이펙트 센텔라 세럼",
       "volume": "30ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3263",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptAt": "2027-01-02T06:38:12.499Z",
       "lastAttemptEvidence": {
         "declarationState": "absent",
         "observedIngredientHash": null,
@@ -39798,18 +39798,30 @@
     "lookup:sidmool:77107": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
-      "unresolvedSince": "2026-12-31T11:13:20.928Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "60ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 닥터트럽 바이오 리페어 썬크림 SPF40 PA++",
       "volume": "60ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77107",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:77112": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -43500,7 +43512,7 @@
       "name": "스킨1004 마다가스카르 센텔라 매트릭실 10 부스팅샷 앰플",
       "volume": "30ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8B%A4-10-%EB%B6%80%EC%8A%A4%ED%8C%85%EC%83%B7-%EC%95%B0%ED%94%8C-30ml/363/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44816,6 +44828,8 @@
     "lookup:skinfood:12248": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -44832,25 +44846,12 @@
           "allMatchExpected": true
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T17:39:17.772Z",
       "name": "스킨푸드 로열허니 프로폴리스 인리치 크림 미스트",
       "volume": "120ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=12248",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:skinfood:12305": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -51871,7 +51872,7 @@
       "name": "인요에 베타인 하이드로지 사과 오일 세럼",
       "volume": "30ml",
       "officialUrl": "https://inyoe.co.kr/product/%EC%9D%B8%EC%9A%94%EC%97%90-%EB%B2%A0%ED%83%80%EC%9D%B8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C%EC%A7%80-%EC%82%AC%EA%B3%BC-%EC%98%A4%EC%9D%BC-%EC%84%B8%EB%9F%BC-30ml/13/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -54250,7 +54251,7 @@
       "name": "메노킨 30초 버블 클렌저 포어 클리어",
       "volume": "150ml",
       "officialUrl": "https://menokin.co.kr/product/%EB%A9%94%EB%85%B8%ED%82%A8-30%EC%B4%88-%EB%B2%84%EB%B8%94-%ED%81%B4%EB%A0%8C%EC%A0%80-%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A6%AC%EC%96%B4150ml/158/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -62040,7 +62041,7 @@
       "name": "이즈앤트리 그린티 프레쉬 세럼",
       "volume": "50ml",
       "officialUrl": "https://isntree.com/product/%EA%B7%B8%EB%A6%B0%ED%8B%B0-%ED%94%84%EB%A0%88%EC%89%AC-%EC%84%B8%EB%9F%BC-50ml/127/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -68211,7 +68212,7 @@
       "name": "프레쥬 알케믹 오리자 모찌 클렌저",
       "volume": "150ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%95%8C%EC%BC%80%EB%AF%B9-%EC%98%A4%EB%A6%AC%EC%9E%90-%EB%AA%A8%EC%B0%8C-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/220/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -120214,17 +120215,13 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:77107",
       "lookup:sidmool:77112",
       "lookup:sidmool:77113",
       "lookup:sidmool:77117",
-      "lookup:jmsolution:3263",
       "lookup:jmsolution:3264",
       "lookup:neogen:78",
       "lookup:neogen:83",
-      "lookup:skin1004:363",
       "lookup:skin1004:367",
-      "lookup:skinfood:12248",
       "lookup:skinfood:12305",
       "lookup:skinfood:1528",
       "lookup:skinfood:817",
@@ -120233,7 +120230,6 @@
       "lookup:curest:87",
       "lookup:curest:89",
       "lookup:curest:90",
-      "lookup:fraijour:220",
       "lookup:fraijour:221",
       "lookup:fraijour:224",
       "lookup:fraijour:225",
@@ -120246,11 +120242,9 @@
       "lookup:heimish:70",
       "lookup:heimish:71",
       "lookup:heimish:72",
-      "lookup:huxley:317",
       "lookup:huxley:318",
       "lookup:huxley:319",
       "lookup:huxley:337",
-      "lookup:illiyoon:163",
       "lookup:illiyoon:165",
       "lookup:illiyoon:167",
       "lookup:illiyoon:168",
@@ -120259,11 +120253,9 @@
       "lookup:illiyoon:171",
       "lookup:illiyoon:174",
       "lookup:illiyoon:175",
-      "lookup:inyoe:13",
       "lookup:inyoe:14",
       "lookup:inyoe:15",
       "lookup:inyoe:16",
-      "lookup:isntree:127",
       "lookup:isntree:144",
       "lookup:isntree:146",
       "lookup:isntree:148",
@@ -120284,7 +120276,6 @@
       "lookup:kaine:26",
       "lookup:kaine:30",
       "lookup:kaine:36",
-      "lookup:menokin:158",
       "lookup:menokin:159",
       "lookup:menokin:160",
       "lookup:menokin:170",
