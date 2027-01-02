@@ -88,7 +88,9 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
     ["listed:2b62882fc63c04dbcc79bd05", {"name":"퓨리토 오트 인 카밍 젤 크림","heading":"오트 인 카밍 젤 크림","volume":"100 mL","manufacturer":"(주)엠엘에스","ingredients":["귀리씨수(77%)","부틸렌글라이콜","글리세린","2,3-부탄다이올","1,2-헥산다이올","정제수","암모늄아크릴로일다이메틸타우레이트/브이피코폴리머","스쿠알란","하이드록시아세토페논","카보머","다이포타슘글리시리제이트","판테놀","트로메타민","에틸헥실글리세린","이눌린라우릴카바메이트","소듐서팩틴","베타-글루칸"]}],
     ["listed:c7fa8bd286012d5700efd9a4", {"name":"퓨리토 원더 릴리프 센텔라 크림 언센티드","heading":"원더 릴리프 센텔라 크림 언센티드","volume":"50 mL / 15 mL","manufacturer":"옥시젠디벨롭먼트(주)","ingredients":["정제수","카프릴릭/카프릭트라이글리세라이드","마카다미아씨오일","스쿠알란","부틸렌글라이콜","세테아릴알코올","글리세린","병풀추출물(29,891 ppm)","나이아신아마이드","1,2-헥산다이올","포타슘세틸포스페이트","세라마이드엔피","마데카식애씨드","아시아티코사이드","아시아틱애씨드","베헤닉애씨드","베타인","트로메타민","시어버터","하이드로제네이티드레시틴","팔미틱애씨드","스테아릭애씨드","카프릴릴글라이콜","칸디다 봄비콜라/글루코오스/메틸레이프씨데이트발효물","카보머","잔탄검","하이드록시에틸셀룰로오스","쌀배아오일","코코넛야자오일","소듐카보머","아데노신","피토스핑고신","미리스틱애씨드","아라키딕애씨드","흰목이버섯추출물","들깨추출물","소듐하이알루로네이트","베타-글루칸"]}],
     ]);
-    const savedFormulas=await read('src/data/verifiedRoutineFormulas.json');
+    // Historical exact-layout test data is independent of the staged active registry.
+    // Held IDs must still exercise parser and publisher safety without being reactivated.
+    const savedFormulas=(await read('scripts/fixtures/exact-reviewed-formula-declarations.json')).products;
     // These exact domestic SKUs expose their full lists outside the generic
     // three-row disclosure. Exercise the observed markup in the publisher test.
     const tirtirLayouts=new Map([
@@ -118,7 +120,20 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
       const manufacturer=tirtirLayouts.get(p.id);
       const ultraV=p.id==='listed:ad2c21b50aca72b095d2b402';
       const kopher=kopherLayouts.get(p.id);
-      const originalIngredients=savedFormulas[p.id]?.ingredients;
+      const natureLayouts=new Map([
+        ['listed:c5fbfbab9ee2b2819a452f7d',['루트베리어 하이드로 토너','용량/사이즈','b']],
+        ['listed:26dcabf5db4dd8d196f5c1a5',['루트베리어 리페어 세럼','용량 또는 중량','p']],
+        ['listed:362e13595101911d2e2eb6e0',['루트베리어 컴포트 크림','용량/사이즈','b']],
+      ]);
+      const nature=natureLayouts.get(p.id);
+      const original=savedFormulas[p.id];
+      const originalIngredients=original?.ingredients;
+      if(manufacturer||ultraV||kopher||nature){
+        assert.ok(original,p.id);
+        assert.equal(original.sourceUrl,p.officialUrl,p.id);
+        assert.equal(original.volume,p.volume,p.id);
+        assert.equal(formulaHash(originalIngredients),original.ingredientHash,p.id);
+      }
       if(manufacturer){
         const canonical=new URL(p.officialUrl).pathname.replace(/category\/\d+\/display\/1\/$/u,'');
         const salesName=p.sourceProductId==='2032'
@@ -144,11 +159,24 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
           ${row('화장품책임판매업자','(주)베스트이노베이션')}
           <tr><td colspan="2" class="kp-ing"><h3>전성분</h3><p>${originalIngredients.join(', ')}</p></td></tr></table>`;
       }
-      if(exact||manufacturer||ultraV||kopher) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
+      if(nature){
+        const [name,sizeLabel,tag]=nature;
+        assert.equal(p.sourceProductId,sources[p.id].sourceProductId,p.id);
+        const title=p.sourceProductId==='15350'?'[NEW] '+name:name;
+        const button='<a href="javascript:void(0)" onclick="NR.openPop(\'.popup-product-compose\')">전성분 상세보기</a>';
+        html=`<meta property="og:url" content="${p.officialUrl}"><meta property="og:title" content="${title}">
+          <table class="product-table">${row('용량/사이즈',p.volume)}</table>
+          <div class="product-detail-noticeinfo"><table class="deliverinfo-table">
+          ${row('상품명',name)}${row('제조국','한국')}${row('화장품제조업자','코스맥스')}${row('화장품책임판매업자','네이처리퍼블릭')}
+          ${row(sizeLabel,p.volume)}${row('전성분',button)}</table></div>
+          <div class="popup-window popup-product-compose"><div class="popup-content"><p class="title">${title}</p>
+          <div class="product-compose"><${tag}>${originalIngredients.join(',')}</${tag}></div></div></div>`;
+      }
+      if(exact||manufacturer||ultraV||kopher||nature) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
       const result=analyzeOfficialFormula(html,p);
       assert.equal(result.status,'formula_analysis_ready_for_review',p.id);
       if(exact) assert.deepEqual(result.ingredients,exact.ingredients,p.id);
-      if(manufacturer||ultraV||kopher){
+      if(manufacturer||ultraV||kopher||nature){
         assert.deepEqual(result.ingredients,originalIngredients,p.id);
         assert.equal(result.hash,formulaHash(originalIngredients),p.id);
       }
