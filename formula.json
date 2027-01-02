@@ -3141,10 +3141,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "바이오더마 센시비오 H2O",
       "volume": "250ml",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1365",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "371926934fc9944fac715d14a5d88826bc7d275e0c73a948504b07c886cb5368",
       "formulaChanged": false
@@ -20824,11 +20838,29 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2026-12-31T23:31:06.741Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "50g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "클레어스 미드나잇 블루 클리어링 워터 크림",
       "volume": "50g",
       "officialUrl": "https://www.klairs.co.kr/product/%EB%AF%B8%EB%93%9C%EB%82%98%EC%9E%87-%EB%B8%94%EB%A3%A8-%ED%81%B4%EB%A6%AC%EC%96%B4%EB%A7%81-%EC%9B%8C%ED%84%B0-%ED%81%AC%EB%A6%BC-50g/273/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -25682,12 +25714,32 @@
       "name": "메디필 바이오 인텐스 글루타치온 화이트 크림",
       "volume": "50g",
       "officialUrl": "https://www.medipeel.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%9D%B8%ED%85%90%EC%8A%A4-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%81%AC%EB%A6%BC-50g/2290/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": "absent",
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": {
+          "names": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          },
+          "volumes": {
+            "count": 0,
+            "values": [],
+            "truncated": false,
+            "allMatchExpected": false
+          }
+        }
+      }
     },
     "lookup:medipeel:2291": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -33109,7 +33161,7 @@
       "name": "넘버즈인 3번 보들보들 모공결 클렌징오일",
       "volume": "200ml",
       "officialUrl": "https://numbuzin.com/product/3%EB%B2%88-%EB%B3%B4%EB%93%A4%EB%B3%B4%EB%93%A4-%EB%AA%A8%EA%B3%B5%EA%B2%B0-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-200ml/178/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "6748abf986d2ff5071936f26f0d88dcff4681aa191a36f38eac1e1c1379993c6",
       "formulaChanged": false
@@ -36365,12 +36417,19 @@
       "name": "파파레서피 리얼 센텔라 시카 카밍 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.paparecipe.com/product/%EB%A6%AC%EC%96%BC-%EC%84%BC%ED%85%94%EB%9D%BC-%EC%8B%9C%EC%B9%B4-%EC%B9%B4%EB%B0%8D-%EC%84%B8%EB%9F%BC-30ml/1679/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      }
     },
     "lookup:paparecipe:1680": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -57130,11 +57189,27 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "17fa5bacdf2800ee1099c7fa2ecf7cc278b10f67d4b760fd0a741de70baf1ae8",
-      "unresolvedSince": "2026-12-31T22:01:22.246Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "[윈터빅세일] 콜라겐 하이드라 코어 크림 50g 미백 주름개선 탄력 보습"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "야다 콜라겐 하이드라 코어 크림",
       "volume": "50ml",
       "officialUrl": "https://www.yadah.co.kr/product/%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%95%98%EC%9D%B4%EB%93%9C%EB%9D%BC-%EC%BD%94%EC%96%B4-%ED%81%AC%EB%A6%BC-50ml-%EB%AF%B8%EB%B0%B1-%EC%A3%BC%EB%A6%84%EA%B0%9C%EC%84%A0-%ED%83%84%EB%A0%A5-%EB%B3%B4%EC%8A%B5/512/",
-      "attemptedAt": "2026-12-31T22:01:22.246Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -60051,10 +60126,28 @@
       "failureReason": "complete_ingredient_text_missing",
       "retryAction": "inspect_official_label_or_authorized_source",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "아브카 우레아 50000 가려움 케어 장벽 리페어 크림 100ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "100ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "아브카 우레아 50000 가려움 케어 장벽 리페어 크림",
       "volume": "100ml",
       "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%EC%9A%B0%EB%A0%88%EC%95%84-50000-%EA%B0%80%EB%A0%A4%EC%9B%80-%EC%BC%80%EC%96%B4-%EC%9E%A5%EB%B2%BD-%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%81%AC%EB%A6%BC-100ml/308/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "70370a306e5a92159b25d407a5dea2b479ccf5065ec28009d71f944564323473",
       "formulaChanged": false
@@ -67090,12 +67183,19 @@
       "name": "피몽쉐 올리브 피오리 에센셜 토너",
       "volume": "150ml",
       "officialUrl": "https://www.phymongshe.co.kr/product/%EC%98%AC%EB%A6%AC%EB%B8%8C-%ED%94%BC%EC%98%A4%EB%A6%AC-%EC%97%90%EC%84%BC%EC%85%9C-%ED%86%A0%EB%84%88-150ml/1340/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2026-12-31T23:31:06.741Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      }
     },
     "lookup:phymongshe:1399": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -71746,7 +71846,7 @@
       "name": "메디힐 더마 앰플 비타민 잡티 미백",
       "volume": "50ml",
       "officialUrl": "https://www.medihealshop.com/product/%EB%8D%94%EB%A7%88-%EC%95%B0%ED%94%8C-%EB%B9%84%ED%83%80%EB%AF%BC-%EC%9E%A1%ED%8B%B0-%EB%AF%B8%EB%B0%B1-50ml/1031/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "e8f2563459b21de695c663e8ae2aca9c3b1de26b43ceb491403c427c0ce2a6bf",
       "formulaChanged": false
@@ -84301,11 +84401,29 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "unparseable",
-      "unresolvedSince": "2027-01-01T03:45:52.462Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "32g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "네오젠 리얼 비타민C 세럼, 32g, 1개",
       "volume": "32g",
       "officialUrl": "https://neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%B8%EB%9F%BC-30ml/527/",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "8ec3733ffc0b16d84ccb50f82408ae8cb715a4d9cea4c5faf3e0d253582d3da0",
       "formulaChanged": false
@@ -129289,16 +129407,13 @@
     "remaining": [
       "lookup:jumiso:26",
       "lookup:jumiso:29",
-      "lookup:yadah:512",
       "lookup:yadah:564",
       "lookup:yadah:576",
       "lookup:yadah:590",
       "lookup:aestura:1104",
       "lookup:aestura:1150",
       "lookup:aestura:1151",
-      "lookup:klairs:273",
       "lookup:klairs:310",
-      "lookup:medipeel:2290",
       "lookup:medipeel:3949",
       "lookup:mixsoon:279",
       "lookup:mixsoon:282",
@@ -129311,14 +129426,12 @@
       "lookup:nacific:761",
       "lookup:nacific:808",
       "lookup:nacific:834",
-      "lookup:paparecipe:1679",
       "lookup:paparecipe:1680",
       "lookup:paparecipe:1681",
       "lookup:paparecipe:1737",
       "lookup:paparecipe:1872",
       "lookup:paparecipe:1877",
       "lookup:paparecipe:1878",
-      "lookup:phymongshe:1340",
       "listed:7731c78578ddfa83e32f0a1e",
       "listed:3ef3fb9090c48e210873e669",
       "lookup:comfortzone:146",
@@ -129347,7 +129460,6 @@
       "lookup:phymongshe:774",
       "lookup:phymongshe:862",
       "lookup:phymongshe:906",
-      "lookup:avca:308",
       "lookup:avca:309",
       "lookup:avca:310",
       "lookup:avca:311",
@@ -129359,7 +129471,6 @@
       "lookup:avca:131",
       "lookup:avca:236",
       "lookup:avca:240",
-      "lookup:bioderma:1365",
       "lookup:bioderma:1368",
       "lookup:bioderma:1391",
       "lookup:bioderma:1398",
@@ -129368,7 +129479,6 @@
       "lookup:bioderma:1406",
       "lookup:bioderma:1410",
       "lookup:bioderma:1422",
-      "lookup:mediheal:1031",
       "lookup:mediheal:1032",
       "lookup:mediheal:1157",
       "lookup:mediheal:1496",
@@ -129380,7 +129490,6 @@
       "lookup:mediheal:1854",
       "lookup:mediheal:1855",
       "lookup:mediheal:1861",
-      "listed:0f1cfd6ebed9a5b4de9562a8",
       "listed:d6a21a885bf1a5395139b818",
       "listed:ab7ff63cd86264a7901deee7",
       "listed:c797807ce4eeb8fa6db157be",
@@ -129394,7 +129503,6 @@
       "lookup:bioderma:1204",
       "lookup:bioderma:1257",
       "lookup:bioderma:1262",
-      "lookup:numbuzin:178",
       "lookup:numbuzin:179",
       "lookup:numbuzin:183",
       "lookup:numbuzin:20",
