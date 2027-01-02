@@ -15759,12 +15759,12 @@
       "name": "제이엠솔루션 더 이펙트 PDRN 세럼",
       "volume": "30ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3259",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptAt": "2027-01-02T06:38:12.499Z",
       "lastAttemptEvidence": {
         "declarationState": "absent",
         "observedIngredientHash": null,
@@ -35226,7 +35226,7 @@
       "name": "리쥬란 코스메틱 워터 캡슐 선세럼",
       "volume": "40ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EC%9B%8C%ED%84%B0-%EC%BA%A1%EC%8A%90-%EC%84%A0%EC%84%B8%EB%9F%BC-40ml/231/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38194,18 +38194,30 @@
     "lookup:sidmool:76901": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
-      "unresolvedSince": "2026-12-31T12:46:03.894Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "100ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 사카로 광채 앰플",
       "volume": "100ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76901",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:76906": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -43340,7 +43352,7 @@
       "name": "스킨1004 마다가스카르 센텔라 티트리카 스팟 크림",
       "volume": "20ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%8B%B0%ED%8A%B8%EB%A6%AC%EC%B9%B4-%EC%8A%A4%ED%8C%9F-%ED%81%AC%EB%A6%BC-20ml/345/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44354,6 +44366,8 @@
     "lookup:skinfood:10322666": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -44370,25 +44384,12 @@
           "allMatchExpected": true
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T17:39:17.772Z",
       "name": "스킨푸드 캐롯 에어리 보송 선스틱",
       "volume": "18.5g",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322666",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:skinfood:10322994": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -52039,7 +52040,7 @@
       "name": "디웨더 썬코타 필터라이저 02 히트 캄 필터 SPF50+ PA++++",
       "volume": "45ml",
       "officialUrl": "https://dweather.kr/product/detail.html?product_no=31",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -54019,7 +54020,7 @@
       "name": "비그린 라이스 데일리 모이스처 포어 클렌징 오일",
       "volume": "150ml",
       "officialUrl": "https://vegreen.co.kr/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-150ml/34/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -68095,7 +68096,7 @@
       "name": "프레쥬 어성초 블레미쉬 리뉴 앰플",
       "volume": "50ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%96%B4%EC%84%B1%EC%B4%88-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%A6%AC%EB%89%B4-%EC%95%B0%ED%94%8C-50ml/201/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -71698,7 +71699,7 @@
       "name": "플리프 시카 알로에 앰플 토너",
       "volume": "200ml",
       "officialUrl": "https://fleef.co.kr/product/%ED%94%8C%EB%A6%AC%ED%94%84-%EC%8B%9C%EC%B9%B4-%EC%95%8C%EB%A1%9C%EC%97%90-%EC%95%B0%ED%94%8C-%ED%86%A0%EB%84%88-200ml/14/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -71782,7 +71783,7 @@
       "name": "프롬리에 비건 egf 시카 워터 선앰플",
       "volume": "56ml",
       "officialUrl": "https://fromrier.com/product/%EB%B9%84%EA%B1%B4-egf-%EC%8B%9C%EC%B9%B4-%EC%9B%8C%ED%84%B0-%EC%84%A0%EC%95%B0%ED%94%8C-56ml/22/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -120210,7 +120211,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76901",
       "lookup:sidmool:76906",
       "lookup:sidmool:76912",
       "lookup:sidmool:76915",
@@ -120218,7 +120218,6 @@
       "lookup:sidmool:77112",
       "lookup:sidmool:77113",
       "lookup:sidmool:77117",
-      "lookup:jmsolution:3259",
       "lookup:jmsolution:3260",
       "lookup:jmsolution:3261",
       "lookup:jmsolution:3262",
@@ -120230,15 +120229,12 @@
       "lookup:neogen:76",
       "lookup:neogen:78",
       "lookup:neogen:83",
-      "lookup:rejuran:231",
       "lookup:rejuran:244",
-      "lookup:skin1004:345",
       "lookup:skin1004:346",
       "lookup:skin1004:349",
       "lookup:skin1004:352",
       "lookup:skin1004:363",
       "lookup:skin1004:367",
-      "lookup:skinfood:10322666",
       "lookup:skinfood:10322994",
       "lookup:skinfood:10323037",
       "lookup:skinfood:12128",
@@ -120253,7 +120249,6 @@
       "lookup:swanicoco:270",
       "lookup:varihope:328",
       "lookup:varihope:329",
-      "lookup:vegreen:34",
       "lookup:curest:33",
       "lookup:curest:34",
       "lookup:curest:35",
@@ -120267,13 +120262,10 @@
       "lookup:drplinus:68",
       "lookup:drplinus:97",
       "lookup:drplinus:98",
-      "lookup:dweather:31",
       "lookup:efilow:34",
       "lookup:efilow:35",
       "lookup:efilow:36",
       "lookup:efilow:40",
-      "lookup:fleef:14",
-      "lookup:fraijour:201",
       "lookup:fraijour:202",
       "lookup:fraijour:214",
       "lookup:fraijour:219",
@@ -120281,7 +120273,6 @@
       "lookup:fraijour:221",
       "lookup:fraijour:224",
       "lookup:fraijour:225",
-      "lookup:fromrier:22",
       "lookup:haedals:35",
       "lookup:haedals:36",
       "lookup:haedals:37",
