@@ -147832,6 +147832,113 @@
       "userRecordsModified": false,
       "recommendationEligibilityModified": false,
       "productionDeploymentRequested": false
+    },
+    "latestReplay20270102_1146": {
+      "checkedAt": "2027-01-02T02:46:00Z",
+      "main": "bdde42e0e22c380d8723fec3178569a03d95bb5f",
+      "mainCi": [
+        53231744866,
+        53231744911
+      ],
+      "publication": {
+        "run": 53236434636,
+        "artifact": 18440467527,
+        "checkout": "bdde42e0e22c380d8723fec3178569a03d95bb5f",
+        "conclusion": "failure",
+        "searchTests": "72/72 pass, unchanged",
+        "formulaCandidate": 655,
+        "formulaCurrentMain": 698,
+        "reviewOnly": 43,
+        "qualificationTests": "52/52 pass",
+        "nodeTests": "188 pass, 2 fail",
+        "blockers": [
+          "scripts/listedFormulaPipeline.test.mjs:145 historical exact Kopher declaration was read from staged active registry",
+          "scripts/review-official-catalog-formulas.test.mjs:1551 same active-registry dependency"
+        ],
+        "noFormulaPublication": true
+      },
+      "pr1480": {
+        "previousHead": "4f99b8887b5d8d6786eab7b1c7525bf5adf88b42",
+        "head": "4fee8dfbc39fb22c2f288e1b6408499ee7ebea3b",
+        "base": "bdde42e0e22c380d8723fec3178569a03d95bb5f",
+        "oldFailedCi": [
+          53231639099,
+          53231639158
+        ],
+        "cause": "Strict Nature Republic parser uses reviewed SKU, but the real bridge dropped sourceProductId when the retailer listing lacked it; generic fixture also did not represent legal popup. Actual three historical exact reads already established; no repeated collection.",
+        "fix": "Preserve exact canonical Nature Republic source SKU only from reviewed matching URL identity without replacing a conflicting existing SKU; integration fixture uses strict real markup. Pin test-only 14 historical declarations from main with exact source, date, full ordered ingredients and hash; fixtures no longer depend on active status. All changed product rows verified to differ only in three real checkedAt fields; no new approval or hash changes.",
+        "changedPaths": [
+          "scripts/listedFormulaPipeline.test.mjs",
+          "scripts/review-official-catalog-formulas.test.mjs",
+          "scripts/listedFormulaBridge.test.cjs",
+          "scripts/fixtures/exact-reviewed-formula-declarations.json",
+          "src/utils/listedFormulaBridge.js",
+          "src/data/verifiedRoutineFormulas.json",
+          "scripts/review-official-catalog-formulas.mjs"
+        ],
+        "localRegression": {
+          "main698": "68/68 before added single bridge negative test",
+          "staged655": "69/69 pass",
+          "staged658": "69/69 pass",
+          "sourceFixtureRows": 14,
+          "provenanceMatchesMain": 14
+        },
+        "ci": [
+          {
+            "id": 53237716696,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53237716690,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53237716795,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53237716726,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53237716698,
+            "name": "Serial Manyo evidence verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53237716697,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53237716716,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53237716686,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "fullActualStagedPublicationNotYetPassed": true
+      },
+      "next": "Do not rerun failed old heads or recreate PR. Check latest head full CI and read-only replay; after exact five publication states and main compatibility, SHA-pinned merge. Verify actual regular publication through full staged app tests, then brand coordinator existing slot only. 40 outstanding in latest proposed stage; safety holds remain. Continue review by confirmed current unresolved ID. No duplicate investigation of three Nature Republic IDs.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "productionDeploymentRequested": false
     }
   }
 }
