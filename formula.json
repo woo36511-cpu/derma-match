@@ -1010,6 +1010,8 @@
     "lookup:beplain:1": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1024,25 +1026,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 시카풀 앰플",
       "volume": "30ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=1",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:10738943": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -1701,7 +1690,7 @@
       "name": "바이오던스 스킨 글로우 바이탈 앰플",
       "volume": "30ml",
       "officialUrl": "https://www.biodance.co.kr/product/%EC%8A%A4%ED%82%A8-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%B0%94%EC%9D%B4%ED%83%88-%EC%95%B0%ED%94%8C-30ml/138/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -35795,11 +35784,11 @@
           "allMatchExpected": true
         }
       },
-      "unresolvedSince": "2027-01-01T23:29:23.202Z",
+      "unresolvedSince": "2027-01-02T05:44:15.925Z",
       "name": "리쥬란 코스메틱 액티브 크림 인핸스드",
       "volume": "50ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%81%AC%EB%A6%BC-%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C-50ml/721/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -37124,7 +37113,7 @@
       "name": "로벡틴 약산성각질 아쿠아 젠틀 클렌징 젤 대용량",
       "volume": "175ml",
       "officialUrl": "https://rovectin.co.kr/product/%EC%95%BD%EC%82%B0%EC%84%B1%EA%B0%81%EC%A7%88-%EC%95%84%EC%BF%A0%EC%95%84-%EC%A0%A0%ED%8B%80-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%A0%A4-175ml-%EB%8C%80%EC%9A%A9%EB%9F%89/98/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -42923,7 +42912,7 @@
       "name": "스킨1004 마다가스카르 센텔라 포어마이징 프레쉬 앰플",
       "volume": "100ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%8F%AC%EC%96%B4%EB%A7%88%EC%9D%B4%EC%A7%95-%ED%94%84%EB%A0%88%EC%89%AC-%EC%95%B0%ED%94%8C-100ml/313/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -54860,7 +54849,7 @@
       "name": "지피덤 egf 스킨 베리어 선크림",
       "volume": "40ml",
       "officialUrl": "https://zipiderm.co.kr/product/egf-%EC%8A%A4%ED%82%A8-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EC%84%A0%ED%81%AC%EB%A6%BC-40ml/16/",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -67308,7 +67297,7 @@
       "name": "토리든 밸런스풀 포맨 시카 오일프리 로션",
       "volume": "200ml",
       "officialUrl": "https://torriden.com/goods/goods_view.php?goodsNo=2328",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -68823,7 +68812,7 @@
       "name": "아리얼 애플 사이다 pH 약산성 밸런싱 클렌징 폼",
       "volume": "150ml",
       "officialUrl": "https://ariul.co.kr/product/%EC%95%A0%ED%94%8C-%EC%82%AC%EC%9D%B4%EB%8B%A4-ph-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150ml/331/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "795b396206db98f2a1a99fd1e71067428b2f22a03931f03f56671c8d9e2de390",
       "formulaChanged": false
@@ -105131,11 +105120,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-01T23:29:23.202Z",
+      "unresolvedSince": "2027-01-02T05:44:15.925Z",
       "name": "스와니코코 PDRN 리쥬비네이팅 리페어 크림",
       "volume": "10ml",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=2127",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -117869,7 +117858,7 @@
       "name": "구달 청귤 비타C 27 잡티케어 앰플",
       "volume": "16g",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000005076",
-      "attemptedAt": "2027-01-02T04:12:04.602Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -120188,7 +120177,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:goodal:0000005076",
       "lookup:sidmool:77076",
       "lookup:sidmool:77085",
       "lookup:sidmool:99",
@@ -120223,14 +120211,11 @@
       "lookup:pyunkangyul:699",
       "lookup:pyunkangyul:700",
       "lookup:pyunkangyul:701",
-      "lookup:rejuran:721",
       "lookup:rejuran:742",
       "lookup:rejuran:763",
       "lookup:rejuran:954",
       "lookup:rejuran:997",
       "lookup:rejuran:999",
-      "lookup:rovectin:98",
-      "lookup:skin1004:313",
       "lookup:skin1004:314",
       "lookup:skin1004:315",
       "lookup:skin1004:323",
@@ -120251,9 +120236,7 @@
       "lookup:skinfood:10323704",
       "lookup:skinfood:1526",
       "lookup:skinfood:1527",
-      "lookup:swanicoco:2127",
       "lookup:swanicoco:2128",
-      "lookup:torriden:2328",
       "lookup:torriden:2329",
       "lookup:torriden:2362",
       "lookup:torriden:2363",
@@ -120269,7 +120252,6 @@
       "lookup:tyf:45",
       "lookup:tyf:47",
       "lookup:tyf:53",
-      "lookup:zipiderm:16",
       "lookup:zipiderm:20",
       "lookup:zipiderm:31",
       "lookup:zipiderm:32",
@@ -120278,10 +120260,8 @@
       "lookup:zipiderm:54",
       "lookup:zipiderm:55",
       "lookup:zipiderm:56",
-      "lookup:ariul:331",
       "lookup:ariul:332",
       "lookup:ariul:349",
-      "lookup:beplain:1",
       "lookup:beplain:10738943",
       "lookup:beplain:10738967",
       "lookup:beplain:10738991",
@@ -120293,7 +120273,6 @@
       "lookup:beplain:165",
       "lookup:beplain:34",
       "lookup:beplain:89",
-      "lookup:biodance:138",
       "lookup:biodance:410",
       "lookup:biodance:453",
       "lookup:biodance:454",
