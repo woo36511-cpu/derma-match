@@ -3,6 +3,8 @@ import { normalizeOfficialOfferVolume } from "../watch-roundlab-catalog.mjs";
 
 // Only evidence can be supplied by rows. No JS, selectors, fallback flags or approval fields.
 const schema = {
+  phymongsheOffer: "sku name legal offer volume category url seller",
+  wellageOffer: "sku name legal offer volume category url seller",
   kopher: "sku name legal volume category url sizes",
   natureRepublic: "sku name legal volume category allowNew",
   purito: "sku category volume listingUrl name path search declaredVolume manufacturer",
@@ -60,6 +62,12 @@ function validate(row) {
     const hosts = adapter === "kopher" ? ["kopher.co.kr"] : ["tirtir.co.kr", "www.tirtir.co.kr"];
     if (!hosts.includes(u.hostname) || u.search ||
         /^\/product\/[^/]+\/(\d+)\/category\/\d+\/display\/1\/$/u.exec(u.pathname)?.[1] !== sku) reject();
+  }
+  if (["phymongsheOffer", "wellageOffer"].includes(adapter)) {
+    const u = new URL(row.url);
+    const host = adapter === "phymongsheOffer" ? "phymongshe.co.kr" : "wellage.co.kr";
+    if (![host, "m."+host, "www."+host].includes(u.hostname) || u.search ||
+        /^\/product\/[^/]+\/(\d+)(?:\/category\/\d+\/display\/1)?\/$/u.exec(u.pathname)?.[1] !== sku) reject();
   }
   if (adapter === "kopher") {
     const [metric, dual] = row.sizes;

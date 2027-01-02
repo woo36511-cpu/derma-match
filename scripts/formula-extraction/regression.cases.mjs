@@ -135,3 +135,40 @@ for (const r of rows.filter(r => ["natureRepublic", "kopher"].includes(r.adapter
     assert.equal(held.lastAttemptEvidence.verifiedCandidateHash, saved.ingredientHash);
   });
 }
+
+for (const rule of rows.filter(r => ["phymongsheOffer","wellageOffer"].includes(r.adapter))) {
+  test(`reviewed Korean sale labels: ${rule.sku} keeps exact identity and live ordered declaration`, () => {
+    const product = { id:rule.id, ...sources[rule.id] };
+    const canonical = rule.url.replace(/category\/\d+\/display\/1\/$/u,"").replace("https://m.","https://").replace("https://www.","https://");
+    const full = basic.join(", ");
+    const phy = rule.adapter === "phymongsheOffer";
+    const panel = (v,tag="p") => `<div class="prod_info_wrap"><h1>전성분</h1><${tag} class="prod_ingredient">${v}</${tag}></div>`;
+    const html = `<meta property="og:url" content="${canonical}">` + (phy ? "" : '<meta property="og:url" content="http://www.wellage.co.kr">') +
+      `<table>${tr("상품명",rule.offer)}${tr("제품명",rule.legal)}${tr("용량",rule.volume)}${tr("제조국","한국")}${tr(phy?"화장품책임판매업자":"책임판매업자",rule.seller)}${phy ? tr("전성분",full) : tr("상품간략설명",full)}</table>` +
+      (phy ? "" : panel(full,"div")+panel(full));
+    const found = analyzeOfficialFormula(html,product);
+    assert.deepEqual(found.ingredients,basic);
+    assert.equal(found.hash,formulaHash(basic));
+    assert.equal(safetyReason(found,{ingredients:basic}),null);
+    const changed = basic.map(x=>x==="알란토인"?"스쿠알란":x);
+    const changedPage=html.replaceAll(full,changed.join(", "));
+    const current = analyzeOfficialFormula(changedPage,product);
+    assert.deepEqual(current.ingredients,changed);
+    assert.equal(safetyReason(current,{ingredients:basic}),"formula_hash_changed");
+    for (const altered of [html.replace(canonical,canonical.replace(`/${rule.sku}/`,"/999999/")),
+      html.replace(rule.legal,"다른 제품"),html.replace(`>${rule.volume}</td>`,">999ml</td>"),
+      html.replace(rule.seller,"다른 판매업자"),html.replace("한국","미국"),
+      html.replace(rule.offer,"다른 판매 상품")]) assert.equal(analyzeOfficialFormula(altered,product).ingredients,undefined);
+    for(const bad of [{sourceProductId:"999999"},{officialUrl:rule.url+"?other=1"},{volume:"999ml"},{brand:"다른 브랜드"},{category:rule.category==="toner"?"serum":"toner"}])
+      assert.equal(analyzeOfficialFormula(html,{...product,...bad}).ingredients,undefined);
+    const conflict = phy ? html+`<table>${tr("전성분",changed.join(", "))}</table>` : html.replace(panel(full),panel(changed.join(", ")));
+    assert.equal(analyzeOfficialFormula(conflict,product).failureReason,"ingredient_declarations_conflicting");
+    if (!phy) {
+      const inconsistent=html.replace(panel(full),panel(changed.join(", ")));
+      assert.equal(analyzeOfficialFormula(inconsistent,product).failureReason,"ingredient_declarations_conflicting");
+      const noPanel=html.replace(panel(full,"div"),"").replace(panel(full),"");
+      assert.equal(analyzeOfficialFormula(noPanel,product).ingredients,undefined);
+    }
+    assert.throws(()=>indexReviewedProducts([{...rule,url:rule.url.replace(/\/(\d+)\//u,"/999999/")}]),/Invalid/);
+  });
+}

@@ -90,7 +90,12 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
     ]);
     // Historical exact-layout test data is independent of the staged active registry.
     // Held IDs must still exercise parser and publisher safety without being reactivated.
-    const savedFormulas=(await read('scripts/fixtures/exact-reviewed-formula-declarations.json')).products;
+    const savedFormulas={
+      ...(await read('scripts/fixtures/exact-reviewed-formula-declarations.json')).products,
+      ...(await read('scripts/fixtures/exact-offer-formula-declarations.json')).products,
+    };
+    const offerLayouts=new Map((await read('scripts/formula-extraction/reviewed-products.json'))
+      .filter(rule=>['phymongsheOffer','wellageOffer'].includes(rule.adapter)).map(rule=>[rule.id,rule]));
     // These exact domestic SKUs expose their full lists outside the generic
     // three-row disclosure. Exercise the observed markup in the publisher test.
     const tirtirLayouts=new Map([
@@ -126,9 +131,10 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
         ['listed:362e13595101911d2e2eb6e0',['루트베리어 컴포트 크림','용량/사이즈','b']],
       ]);
       const nature=natureLayouts.get(p.id);
+      const offer=offerLayouts.get(p.id);
       const original=savedFormulas[p.id];
       const originalIngredients=original?.ingredients;
-      if(manufacturer||ultraV||kopher||nature){
+      if(manufacturer||ultraV||kopher||nature||offer){
         assert.ok(original,p.id);
         assert.equal(original.sourceUrl,p.officialUrl,p.id);
         assert.equal(original.volume,p.volume,p.id);
@@ -172,11 +178,22 @@ test('reviewed products with disclosed size traverse exact parser, real publishe
           <div class="popup-window popup-product-compose"><div class="popup-content"><p class="title">${title}</p>
           <div class="product-compose"><${tag}>${originalIngredients.join(',')}</${tag}></div></div></div>`;
       }
-      if(exact||manufacturer||ultraV||kopher||nature) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
+      if(offer){
+        const canonical=offer.url.replace(/category\/\d+\/display\/1\/$/u,'')
+          .replace('https://m.','https://').replace('https://www.','https://');
+        const phy=offer.adapter==='phymongsheOffer';
+        const full=originalIngredients.join(', ');
+        html=`<meta property="og:url" content="${canonical}"><table>
+          ${row('상품명',offer.offer)}${row('제품명',offer.legal)}${row('용량',p.volume)}
+          ${row('제조국','한국')}${row(phy?'화장품책임판매업자':'책임판매업자',offer.seller)}
+          ${phy?row(label,full):row('상품간략설명',full)}</table>`+
+          (phy?'':`<div class="prod_info_wrap"><h1>전성분</h1><p>${full}</p></div>`);
+      }
+      if(exact||manufacturer||ultraV||kopher||nature||offer) assert.equal(analyzeOfficialFormula(generic,p).status,'full_formula_or_identity_unconfirmed',p.id);
       const result=analyzeOfficialFormula(html,p);
       assert.equal(result.status,'formula_analysis_ready_for_review',p.id);
       if(exact) assert.deepEqual(result.ingredients,exact.ingredients,p.id);
-      if(manufacturer||ultraV||kopher||nature){
+      if(manufacturer||ultraV||kopher||nature||offer){
         assert.deepEqual(result.ingredients,originalIngredients,p.id);
         assert.equal(result.hash,formulaHash(originalIngredients),p.id);
       }
