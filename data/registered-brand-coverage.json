@@ -115597,6 +115597,136 @@
         "blocking": "main app regression pending and existing regular slot preferred; inspect next result and SHA before requesting verified deploy"
       },
       "remainingSearch": "Official event-only PIBUMI 190 remains held. Two-pack retailer mirror for PIBUMI 4EGF 80ml exists but exact standalone domestic offer and relation to existing 3-pack still unconfirmed. Continue scoped unexhausted ISOI subcategories."
+    },
+    "latestBrandAudit20270102_1546": {
+      "checkedAt": "2027-01-02T06:46:00Z",
+      "main": "bb1a0f4850b9ebeeb95787650746be11a74b63bc",
+      "discovery": {
+        "run": 53260478411,
+        "artifact": 18450094827,
+        "artifactSha256": "e5909d6111c2892263d11d2cdcba00d85024a5ea50d7d905a3d705532974b84f",
+        "sourceHead": "de57587401b960eb362337ee71889ef8dad1868e",
+        "unique": 4393,
+        "added": 0,
+        "removed": 0,
+        "metadataRowsChanged": 3,
+        "coverageIncomplete": 109,
+        "configuredBrandReports": 177
+      },
+      "mergedSearch": {
+        "pr": 1482,
+        "head": "1b3c01f10b467edec9c4450e2294367f394abdb6",
+        "merge": "bb1a0f4850b9ebeeb95787650746be11a74b63bc",
+        "retailBefore": 5061,
+        "retailAfter": 5063,
+        "headCi": [
+          53256039207,
+          53256039216,
+          53256039244,
+          53256039243
+        ],
+        "guard": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "existingFormulaIntake": 2,
+        "existingPhotoIntake": 2,
+        "operatingVerified": 0
+      },
+      "stagedSearch": {
+        "status": "local exact identity reviewed and tested; not registered or PR-created; next brand owner reuses after current main/open PR dedupe",
+        "rows": [
+          {
+            "id": "listed:560d1b3e345485d0df2ca4e4",
+            "name": "아이소이 네버드라잉 얼티미트 크림 (블랙라벨크림)",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "moisturizer",
+            "volume": "50ml",
+            "sourceProductId": "1325",
+            "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1325",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:9db467f21168c0ccd85ee8ec",
+            "name": "아이소이 모이스춰라이ZIP 크림앰플",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "serum",
+            "volume": "70ml",
+            "sourceProductId": "1000038678150",
+            "listingUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000038678150&salestrNo=6005&siteNo=6001",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:07cd07ce138a1d02506dd38e",
+            "name": "아이소이 모이스춰라이ZIP 크림 (고강력압축보습제)",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "moisturizer",
+            "volume": "45g",
+            "sourceProductId": "1000014713511",
+            "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000014713511&salestrNo=6005&siteNo=6004",
+            "listingOnly": true,
+            "formulaVerified": false
+          }
+        ],
+        "retailBefore": 5063,
+        "retailAfterProposed": 5066,
+        "localTests": "10/10",
+        "officialSources": [
+          {
+            "sku": "1325",
+            "id": "listed:560d1b3e345485d0df2ca4e4",
+            "detail": "https://www.isoi.co.kr/product/goods_detail?ct=40&goods_no=1325",
+            "corroboration": "https://mall.shinsegae.com/item/itemView.ssg?itemId=1000883284795&salestrNo=6005&siteNo=6004",
+            "fullFormulaDisclosed": true,
+            "imageCandidate": "https://cfront.isoi.co.kr/img_isoi/product/thumb/1325_20261001141222.png"
+          },
+          {
+            "sku": "1000038678150",
+            "id": "listed:9db467f21168c0ccd85ee8ec",
+            "detail": "https://emart.ssg.com/item/itemView.ssg?itemId=1000038678150&salestrNo=6005&siteNo=6001",
+            "corroboration": "https://www.glowpick.com/products/128450/details",
+            "fullFormulaDisclosed": false,
+            "imageCandidate": "https://sitem.ssgcdn.com/50/81/67/item/1000038678150_i1_1200.jpg",
+            "imageAccess": "not verified",
+            "responsibleSeller": "자연인",
+            "manufacturer": "다비드화장품"
+          },
+          {
+            "sku": "1000014713511",
+            "id": "listed:07cd07ce138a1d02506dd38e",
+            "detail": "https://www.ssg.com/item/itemView.ssg?itemId=1000014713511&salestrNo=6005&siteNo=6004",
+            "fullFormulaDisclosed": false,
+            "imageCandidate": "https://sitem.ssgcdn.com/11/35/71/item/1000014713511_i1_1200.jpg",
+            "imageAccess": "not verified",
+            "responsibleSeller": "자연인",
+            "manufacturer": "다비드화장품"
+          }
+        ],
+        "formulaIntakes": 0,
+        "photoIntakes": 0,
+        "operatingVerified": 0
+      },
+      "production": {
+        "alias": "dearsince.vercel.app",
+        "id": "dpl_3HDxRnCiWGWVPZLBGKnC7MnkM2dA",
+        "sha": "b81674d0dea0072959b76cde7978a19068b364b5",
+        "state": "READY",
+        "lastRequestAt": "2027-01-01T21:43:52.504Z",
+        "requestMade": false,
+        "mainPibumiCiSuccess": [
+          53255607608,
+          53255607559
+        ],
+        "next": "Use regular publication slot; current main verified before requesting; no duplicate."
+      }
     }
   },
   "queueExclusions": {
