@@ -13729,11 +13729,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-02T01:14:18.104Z",
+      "unresolvedSince": "2027-01-02T06:38:12.499Z",
       "name": "헉슬리 바이오시스 360 앰플",
       "volume": "30ml",
       "officialUrl": "https://huxley.co.kr/product/%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EC%8A%A4-360-%EC%95%B0%ED%94%8C-30ml/249/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -13976,7 +13976,7 @@
       "name": "일리윤 세라마이드 아토 집중 크림",
       "volume": "230ml",
       "officialUrl": "https://www.illiyoon.com/product/%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EC%A7%91%EC%A4%91-%ED%81%AC%EB%A6%BC-230ml/105/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaChanged": false
     },
     "lookup:illiyoon:106": {
@@ -35254,7 +35254,7 @@
       "name": "리쥬란 코스메틱 유스 포뮬러 앰플",
       "volume": "30ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/%EC%9C%A0%EC%8A%A4-%ED%8F%AC%EB%AE%AC%EB%9F%AC-%EC%95%B0%ED%94%8C-30ml/244/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38222,18 +38222,30 @@
     "lookup:sidmool:76906": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T09:57:08.794Z",
-      "unresolvedSince": "2026-12-31T12:46:03.894Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "60ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 포어 실키 에너지 수분젤",
       "volume": "60ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76906",
-      "attemptedAt": "2027-01-01T09:57:08.794Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:76912": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -43380,7 +43392,7 @@
       "name": "스킨1004 마다가스카르 센텔라 히알루 시카 클라우디 미스트",
       "volume": "120ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%9E%88%EC%95%8C%EB%A3%A8-%EC%8B%9C%EC%B9%B4-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%94%94-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/346/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44394,6 +44406,8 @@
     "lookup:skinfood:10322994": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -44410,25 +44424,12 @@
           "allMatchExpected": true
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T17:39:17.772Z",
       "name": "스킨푸드 바질 티트리시닉 쿨링 토너",
       "volume": "200ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10322994",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:skinfood:10323037": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -51319,7 +51320,7 @@
       "name": "닥터플리너스 제트 아크네 클렌저",
       "volume": "150ml",
       "officialUrl": "https://drplinus.com/product/%EC%A0%9C%ED%8A%B8-%EC%95%84%ED%81%AC%EB%84%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-150ml/68/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -61970,7 +61971,7 @@
       "name": "이즈앤트리 어니언 뉴페어 에센스 토너",
       "volume": "200ml",
       "officialUrl": "https://isntree.com/product/%EC%96%B4%EB%8B%88%EC%96%B8-%EB%89%B4%ED%8E%98%EC%96%B4-%EC%97%90%EC%84%BC%EC%8A%A4-%ED%86%A0%EB%84%88-200ml/124/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -68124,7 +68125,7 @@
       "name": "프레쥬 유주허니 올리고 써지 앰플",
       "volume": "50ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%9C%A0%EC%A3%BC%ED%97%88%EB%8B%88-%EC%98%AC%EB%A6%AC%EA%B3%A0-%EC%8D%A8%EC%A7%80-%EC%95%B0%ED%94%8C-50ml/202/",
-      "attemptedAt": "2027-01-02T01:14:18.104Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -73255,11 +73256,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-01T23:49:59.994Z",
+      "unresolvedSince": "2027-01-02T06:38:12.499Z",
       "name": "스와니코코 FGF 10PPM 앰플",
       "volume": "30ml",
       "officialUrl": "https://swanicoco.co.kr/product/detail.html?product_no=270",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T06:38:12.499Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -120211,7 +120212,6 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76906",
       "lookup:sidmool:76912",
       "lookup:sidmool:76915",
       "lookup:sidmool:77107",
@@ -120228,13 +120228,10 @@
       "lookup:neogen:76",
       "lookup:neogen:78",
       "lookup:neogen:83",
-      "lookup:rejuran:244",
-      "lookup:skin1004:346",
       "lookup:skin1004:349",
       "lookup:skin1004:352",
       "lookup:skin1004:363",
       "lookup:skin1004:367",
-      "lookup:skinfood:10322994",
       "lookup:skinfood:10323037",
       "lookup:skinfood:12128",
       "lookup:skinfood:12248",
@@ -120243,7 +120240,6 @@
       "lookup:skinfood:817",
       "lookup:snature:227",
       "lookup:snature:229",
-      "lookup:swanicoco:270",
       "lookup:varihope:329",
       "lookup:curest:34",
       "lookup:curest:35",
@@ -120253,13 +120249,11 @@
       "lookup:curest:87",
       "lookup:curest:89",
       "lookup:curest:90",
-      "lookup:drplinus:68",
       "lookup:drplinus:97",
       "lookup:drplinus:98",
       "lookup:efilow:35",
       "lookup:efilow:36",
       "lookup:efilow:40",
-      "lookup:fraijour:202",
       "lookup:fraijour:214",
       "lookup:fraijour:219",
       "lookup:fraijour:220",
@@ -120280,14 +120274,12 @@
       "lookup:heimish:70",
       "lookup:heimish:71",
       "lookup:heimish:72",
-      "lookup:huxley:249",
       "lookup:huxley:250",
       "lookup:huxley:258",
       "lookup:huxley:317",
       "lookup:huxley:318",
       "lookup:huxley:319",
       "lookup:huxley:337",
-      "lookup:illiyoon:105",
       "lookup:illiyoon:106",
       "lookup:illiyoon:127",
       "lookup:illiyoon:163",
@@ -120305,7 +120297,6 @@
       "lookup:inyoe:14",
       "lookup:inyoe:15",
       "lookup:inyoe:16",
-      "lookup:isntree:124",
       "lookup:isntree:126",
       "lookup:isntree:127",
       "lookup:isntree:144",
