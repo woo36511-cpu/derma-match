@@ -64,9 +64,15 @@ test("optional skin target without verified texture does not delay safe daily el
 test("verified exfoliating cleanser requires special-use review rather than ordinary category inference",()=>{
  const actualId="listed:6ecd42abffa6a7ad7fc98a7d";
  const formula=verifiedFormulas[actualId];
- const actualNow=Date.parse("2026-12-31T15:47:12+09:00");
+ // The reviewed formula may be reverified after this test was authored.
+ // Anchor to its actual verification timestamp; preserve the future-date veto.
+ const checkedAt=Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(formula.checkedAt)?formula.checkedAt+"T00:00:00+09:00":formula.checkedAt);
+ expect(Number.isFinite(checkedAt)).toBe(true);
+ const actualNow=checkedAt+1;
  const listing={id:actualId,name:formula.name,brand:"퓨리토 서울",category:formula.category,officialUrl:formula.sourceUrl,volume:formula.volume,sourceMarket:"KR"};
  expect(fingerprint(formula)).toBe("3ddf6492240ab17c6c8a7cb81ddd561bb74de0be516d7b4b749f3939ab0e91d5");
+ expect(daily.assess({id:actualId,listing,formula,hash:fingerprint(formula),now:checkedAt-1})).toMatchObject({review:null,reason:"daily_current_formula_review"});
+ expect(practical.assess({id:actualId,formula,hash:fingerprint(formula),now:checkedAt-1})).toMatchObject({review:null,reason:"formula_or_category_invalid"});
  expect(daily.assess({id:actualId,listing,formula,hash:fingerprint(formula),now:actualNow})).toMatchObject({review:null,reason:"special_use_outside_daily_scope"});
  expect(practical.assess({id:actualId,formula,hash:fingerprint(formula),now:actualNow})).toMatchObject({review:null,reason:"special_use_review"});
  const simple={...f,category:"cleanser",name:"Ordinary gel cleanser",ingredients:["정제수","글리세린","소듐코코일이세티오네이트"]};
