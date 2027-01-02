@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T07:51:35Z",
+  "updatedAt": "2027-01-02T11:59:44Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -149851,6 +149851,537 @@
         "freshCollectionRequired": true
       },
       "publication": "not deployed or merged; full actual staged regression not passed. Continue 33 remaining holds, prioritize exact current domestic evidence without redoing completed rows. New source adapters must not bypass historical hold and need actual fresh artifacts. Handoff to recommendation evaluation only after valid verified inputs. No production request."
+    },
+    "latestReplay20270102_2042": {
+      "checkedAt": "2027-01-02T11:59:44Z",
+      "main": "36815e1703918df997d356a06fb8fe1a315784af",
+      "watchRun": 53287145119,
+      "formulaArtifact": 18461512838,
+      "formulaArtifactSha256": "eb12401edf0ea193eac0745f51b33753bbc47811de636b4d8b9b537a81ee5b45",
+      "discoveryArtifact": 18460898563,
+      "discoveryArtifactSha256": "d51c4ac8abff758752aa05257675ee4ac9d58f6857cbf175422c069efd9a4b6d",
+      "formulaReportGeneratedAt": "2027-01-02T11:00:50.404Z",
+      "reportProducts": 9458,
+      "reportReady": 141,
+      "quantitativeArtifact": 18461443012,
+      "quantitativeArtifactSha256": "521dc19eb4594d2256e65922e171a01efeef89496bfed84fdb80ee550db1ca32",
+      "quantitativeRawCandidates": 89,
+      "quantitativeNewlyApproved": 0,
+      "baselineMainActive": 698,
+      "baselineActualStaged": 647,
+      "combinedReplayActive": 663,
+      "newlyReviewed": 4,
+      "orderedIngredientsCompared": 256,
+      "newlyAdded": 0,
+      "reviewOnly": 35,
+      "archiveRecords": 255,
+      "priorArchiveRows": 220,
+      "previousArchiveRowChanges": 0,
+      "all35ExcludedExactOriginalArchived": true,
+      "baselineReplayLost": 0,
+      "baselineReplayChanged": 0,
+      "changedRecheckDatesOnly": [
+        "listed:477cf58d2ccb29bbbe7ccf0e",
+        "listed:b27c2cb1153503caf8be7048",
+        "listed:3e0917474de60fe72ab46812",
+        "listed:e5194f8ade0337eaa5c163dd",
+        "listed:cc745f54161376ec7e4d8b8a",
+        "listed:3e939419099ca5435bc38420",
+        "listed:ca5b02576eb692158cf96d56",
+        "listed:0a9391af33fdf048e5452860",
+        "listed:0f1a9e7a250d849ada080372",
+        "listed:2d1f8c45a44a9aea119fbd23",
+        "listed:669e0a165326ad49e99ff7e1",
+        "lookup:nomadia:11",
+        "listed:f43f0f24c13dc2fd3def5313",
+        "listed:448902b325999e9466252262",
+        "listed:a6d543b36c3f02cd26ae2f41",
+        "listed:af79771b62531b11cf43fa2f"
+      ],
+      "reviewRecords": [
+        {
+          "id": "listed:0a9391af33fdf048e5452860",
+          "name": "네이처리퍼블릭 더마솔루션 레타민 링클 크림, 70ml, 1개",
+          "category": "moisturizer",
+          "volume": "70ml",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14789",
+          "checkedAt": "2027-01-02T11:55:35Z",
+          "ingredients": 63,
+          "formulaHash": "bcbe3a3af3beab6e2ba7eebfa222c3a7ff58a8c4cea5d8eb29626185864c1e19",
+          "ingredientHash": "9e606b7ca840b670b1012211c715eae47868ef92863ee83dc0a7602ba7ca8df5",
+          "rawHtmlSha256": "73ff22ccad8f55ce97c11fa948f05976920c0d89516974f297398342fa3d9654",
+          "latestHoldAt": "2027-01-02T06:38:12.499Z",
+          "sourceIdentity": "14789: 70ml in sales and statutory tables; statutory label 더마솔루션 레타민 링클 크림(모공케어), one linked complete popup, 코스맥스(주), 네이처리퍼블릭, 한국.",
+          "verificationLevel": "direct official domestic full ordered ingredient declaration; exact current SKU; post-hold",
+          "exactHistoricalFormulaMatch": true,
+          "status": "PR #1481 date-only; no operational publication"
+        },
+        {
+          "id": "listed:0f1a9e7a250d849ada080372",
+          "name": "네이처리퍼블릭 쉐어버터 프레시 스팀 크림 지복합성용, 100ml, 1개",
+          "category": "moisturizer",
+          "volume": "100ml",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10554",
+          "checkedAt": "2027-01-02T11:55:35Z",
+          "ingredients": 48,
+          "formulaHash": "2dd0e44e3e30a2273141e70685c3e17930d035e791eeef1373533a8c16b41a43",
+          "ingredientHash": "64a532065cc08d5bdc24086cc0e437df79b3ef4d33c623431f09f6a367e1f8bb",
+          "rawHtmlSha256": "e87cd77591f276ef698cc2d8da52c14895428498cb4d0e54f4dfce69727630fa",
+          "latestHoldAt": "2027-01-02T06:38:12.499Z",
+          "sourceIdentity": "10554: 100ml; actual variant 5263 프레시 [지·복합성 피부], shared popup separated into three explicitly titled formulations; only 프레시 matched 48 in exact order, 코스맥스(주), 네이처리퍼블릭, 한국.",
+          "verificationLevel": "direct official domestic full ordered ingredient declaration; exact current SKU; post-hold",
+          "exactHistoricalFormulaMatch": true,
+          "status": "PR #1481 date-only; no operational publication"
+        },
+        {
+          "id": "listed:2d1f8c45a44a9aea119fbd23",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 컴비네이션 복합성용 수분크림, 120ml, 1개",
+          "category": "moisturizer",
+          "volume": "120ml",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13556",
+          "checkedAt": "2027-01-02T11:55:35Z",
+          "ingredients": 77,
+          "formulaHash": "cca20ba6e6218aad7f90d05a85508354651bdf7431f4b25d2ffd131054cb20d1",
+          "ingredientHash": "ee6877b1d80d3f8c89ddb998e380f6947dae32baf7f3201f228572e9f5bffd58",
+          "rawHtmlSha256": "ea50d6c1df37f57444b928b6e9f51e787afbc68beb8bdc4a043d24e631cd1a0f",
+          "latestHoldAt": "2027-01-02T06:38:12.499Z",
+          "sourceIdentity": "13556: main size 120ml, legal (대용량) 슈퍼 아쿠아 맥스 컴비네이션 수분 크림 [복합성용], one linked complete popup, 한국콜마(주), 네이처리퍼블릭, 한국.",
+          "verificationLevel": "direct official domestic full ordered ingredient declaration; exact current SKU; post-hold",
+          "exactHistoricalFormulaMatch": true,
+          "status": "PR #1481 date-only; no operational publication"
+        },
+        {
+          "id": "listed:669e0a165326ad49e99ff7e1",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 프레시 지성용 수분크림, 80ml, 1개",
+          "category": "moisturizer",
+          "volume": "80ml",
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13545",
+          "checkedAt": "2027-01-02T11:55:35Z",
+          "ingredients": 68,
+          "formulaHash": "4ac4d451bc8f643cf3a3642762951843dda19df703c073fc92a1c372aa7bd2ed",
+          "ingredientHash": "a78da467dc7767fa4a0cfea13768ccb7c8b2b45842699ed7279e53f45650c123",
+          "rawHtmlSha256": "c1529b576295119766387c4bc1e7664fec340f4b3bfffbaaa63bfc50575349d2",
+          "latestHoldAt": "2027-01-02T06:38:12.499Z",
+          "sourceIdentity": "13545: main size 80ml, legal 슈퍼 아쿠아 맥스 프레시 수분크림 [지성용], one linked complete popup, 한국콜마(주), 네이처리퍼블릭, 한국. Literal CRLF splits inside existing ingredient words (not ingredient separators); only those line wraps joined, exact 68-item order and names.",
+          "verificationLevel": "direct official domestic full ordered ingredient declaration; exact current SKU; post-hold",
+          "exactHistoricalFormulaMatch": true,
+          "status": "PR #1481 date-only; no operational publication"
+        }
+      ],
+      "crossCheck": {
+        "glowpick": "https://www.glowpick.com/products/21185",
+        "hwahae": "https://www.hwahae.co.kr/goods/33163",
+        "scope": "Fresh 100ml identity corroboration only. Formula from original official label."
+      },
+      "remaining": [
+        {
+          "id": "listed:5907dbd77f3cfe7dcc4c0d6f",
+          "name": "피몽쉐 내추럴 폼 워시",
+          "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+          "volume": "200ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:259",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 클렌징 오일",
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC/259/",
+          "volume": "105ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:aplb:261",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 클렌징 워터",
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0/261/",
+          "volume": "160ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T02:16:07.753Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:bioderma:1237",
+          "name": "바이오더마 세비엄 포어 리파이너",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1237",
+          "volume": "30ml",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T09:30:59.798Z",
+          "formulaChanged": true
+        },
+        {
+          "id": "lookup:carenology:193",
+          "name": "케어놀로지 리블루 밸런싱 크림 인 미스트",
+          "sourceUrl": "https://carenology95.com/product/%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%AC%EB%A6%BC-%EC%9D%B8-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/193/",
+          "volume": "120ml",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "formulaChanged": true
+        },
+        {
+          "id": "lookup:avene:3282770138801",
+          "name": "아벤느 컨트롤 크림",
+          "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/ddolrerangseu-keonteurol-keurim-3282770138801-dc3af3fd",
+          "volume": "40ml",
+          "reason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:banila:680",
+          "name": "바닐라코 클린 잇 제로 카밍 폼 클렌저",
+          "sourceUrl": "https://www.banila.com/product/detail.html?product_no=680",
+          "volume": "150ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:20d005cb1e8a190fd238db7b",
+          "name": "살사랑 라이스 토닝 앰플",
+          "sourceUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+          "volume": "50ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T09:30:59.798Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:99eefd5f35e5bc35eae3180f",
+          "name": "[수분광채] VT 피디알엔 에센스 100 30ml",
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1038",
+          "volume": "30ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T14:15:43.528Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "lookup:vt:1914",
+          "name": "브이티 피디알엔 리들샷 아이 리프터",
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "volume": "15ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T11:16:04.322Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:d84db7c04be7db1a8e42a267",
+          "name": "[애니PICK/단독기획] VT 피디알엔 리들샷 아이 리프터 15ml 리필기획",
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "volume": "15ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T14:15:43.528Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:1e66621dba1ec620f7fe8f94",
+          "name": "[1등미세진동디바이스] VT 피디알엔 리들샷 아이 리프터 15ml",
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "volume": "15ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T12:46:20.413Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:2779877fadfe95df22580931",
+          "name": "[볼륨탄력] VT 피디알엔 리들샷 부스터 샷 100 15ml",
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+          "volume": "15ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T14:15:43.528Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:b00adf5ae2a30682015702e6",
+          "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
+          "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "volume": "200ml",
+          "reason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:770acc5977d3969eab1f6e7c",
+          "name": "아로셀 슈퍼 콜라겐 92% 원액 에센스",
+          "sourceUrl": "https://www.arocell.co.kr/product/detail.html?product_no=2186",
+          "volume": "150ml",
+          "reason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:bd9f7ed77d92959182ad41e3",
+          "name": "아로마티카 글로우 비타 파우더 워시 오렌지&네롤리",
+          "sourceUrl": "https://www.aromatica.co/product/detail.html?cate_no=1516&display_group=1&product_no=2371",
+          "volume": "60g",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:ab5cbe89e0d5832b5b4bc7ea",
+          "name": "[피지쏙/온열딥클렌징] 가히 히트 딥 아보카도 클렌징오일 200ml",
+          "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%ED%9E%88%ED%8A%B8-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/215/category/72/display/1/",
+          "volume": "200ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:32e407ede07ca376cd49260e",
+          "name": "[촉촉광채/올인원멀티케어] 가히 멀티밤 9g",
+          "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EB%A9%80%ED%8B%B0%EB%B0%A4-9g/11/",
+          "volume": "9g",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+          "name": "그레이멜린 그린라이트 클렌징 오일 400ml",
+          "sourceUrl": "https://www.graymelin.com/product/%EA%B7%B8%EB%A6%B0%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-400ml-%EC%82%B0%EB%9C%BB%EC%A7%84%EC%A0%95/400/category/4/display/1/",
+          "volume": "400ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T09:30:59.798Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:c1e54cca762389abef5fe1e7",
+          "name": "그레이멜린 센텔라 크레이지 폼 클렌저 500ml",
+          "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+          "volume": "500ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:894049aca7f92501fffa9e10",
+          "name": "그레이멜린 아스타잔틴 크레이지 폼 클렌저 500ml",
+          "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+          "volume": "500ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:cd405caeca03cffbd67fe2ce",
+          "name": "그레이멜린 차콜 크레이지폼 클렌저 500ml",
+          "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+          "volume": "500ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:9c0206d2226002549ec42933",
+          "name": "에이트루 오리진 카밍 릴리프 크림",
+          "sourceUrl": "https://atrue.co.kr/product/detail.html?cate_no=63&display_group=1&product_no=66",
+          "volume": "80g",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T07:59:07.417Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:3337e54aefb40d4316e58b80",
+          "name": "넘버즈인 2번 로즈 PDRN 콜라겐 플럼핑 세럼 투엑스 30ml",
+          "sourceUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
+          "volume": "30ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:0f1cfd6ebed9a5b4de9562a8",
+          "name": "네오젠 리얼 비타민C 세럼, 32g, 1개",
+          "sourceUrl": "https://neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%B8%EB%9F%BC-30ml/527/",
+          "volume": "32g",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:8ce896215126c9495f2751ee",
+          "name": "오늘31 피노시안 멜트 앤 클리어 오일 클렌저 200ml",
+          "sourceUrl": "https://www.onul31.co.kr/product/new-%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%EB%A9%9C%ED%8A%B8-%EC%95%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/46/",
+          "volume": "200ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T07:59:07.417Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:9de348ba55c90ee466d93f41",
+          "name": "오늘31 피노시안 포어 리파인 세럼 30ml",
+          "sourceUrl": "https://www.onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5%EC%84%B8%EB%9F%BC/44/",
+          "volume": "30ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T07:59:07.417Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:e03084c1667ab31b2b32d5b6",
+          "name": "유리피부 비피다 딥 클렌징 오일 300ml",
+          "sourceUrl": "https://www.yuripibu.com/product/detail.html?product_no=85",
+          "volume": "300ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:6f51763e793703577259a336",
+          "name": "유리피부 라이스 크리미 수분 로션 210ml",
+          "sourceUrl": "https://www.yuripibu.com/product/2ea-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%AC%EB%AF%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98-210ml/119/category/92/display/1/",
+          "volume": "210ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T08:33:01.282Z",
+          "formulaChanged": true
+        },
+        {
+          "id": "listed:80a778ed0ecd05501506e24c",
+          "name": "차앤박 인비져블 필링 부스터 에센스",
+          "sourceUrl": "https://www.cnpmall.com/product/%EA%B5%BF%EB%B0%94%EC%9D%B4-%EC%84%B8%EC%9D%BC-%EC%9D%B8%EB%B9%84%EC%A0%B8%EB%B8%94-%ED%95%84%EB%A7%81-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%97%90%EC%84%BC%EC%8A%A4-100ml/1995/category/61/display/1/",
+          "volume": "100ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T07:59:07.417Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:d6a21a885bf1a5395139b818",
+          "name": "[NEW/씻을수록광채/딥클리어] 네오젠 리얼 나이아신아마이드 모공 버블 클렌징폼 150ml",
+          "sourceUrl": "https://neogenlab.co.kr/product/detail.html?product_no=1234",
+          "volume": "150ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:ab7ff63cd86264a7901deee7",
+          "name": "[약산성/딥클렌징] 네오젠 카밍 시카&티트리 클렌징폼 200ml",
+          "sourceUrl": "https://neogenlab.co.kr/product/%EC%B9%B4%EB%B0%8D-%EC%8B%9C%EC%B9%B4%ED%8A%B8%EB%A6%AC-%EB%AF%B8%EC%85%80%EB%9D%BC-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-200ml/848/",
+          "volume": "200ml",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T11:00:50.404Z",
+          "formulaChanged": false
+        },
+        {
+          "id": "listed:2b2df789210f0bd5c2bc3c6c",
+          "name": "톤28 히알시카 크림",
+          "sourceUrl": "https://www.toun28.com/renew/product/1271",
+          "volume": "50g",
+          "reason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "formulaChanged": true
+        },
+        {
+          "id": "listed:b51be60b5e4adce3143e95f0",
+          "name": "트러블레스 마일드 젤 클렌저",
+          "sourceUrl": "https://www.troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/32/category/42/display/1/",
+          "volume": "120ml",
+          "reason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "formulaChanged": true
+        },
+        {
+          "id": "listed:3abf6bc434665da1d3be5cd5",
+          "name": "포맨트 시그니처 올인원 에센스 모이스처 플러스",
+          "sourceUrl": "https://theforment.com/product/detail.html?product_no=113",
+          "volume": "150ml",
+          "reason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "formulaChanged": false
+        }
+      ],
+      "additionalExactReviewPendingSerialUpdate": {
+        "id": "listed:5907dbd77f3cfe7dcc4c0d6f",
+        "checkedAt": "2027-01-02T11:59:44Z",
+        "latestHoldAt": "2027-01-02T11:00:50.404Z",
+        "sourceUrl": "https://www.phymongshe.co.kr/product/20-%EB%82%B4%EC%B6%94%EB%9F%B4-%ED%8F%BC-%EC%9B%8C%EC%8B%9C-200ml/1629/category/321/display/1/",
+        "volume": "200ml",
+        "ingredientHash": "6bff825379938506e704400872d9bf140badac614f8f4749abbc702624f0f1a7",
+        "formulaHash": "13972160ebf3959fcb9eefd00be19856878891b4aa4e0e2f86042f4a286fda0a",
+        "count": 20,
+        "sourceIdentity": "Direct official product page (live open, legal disclosure lines 160–170): SKU 1629 sale label [20%] 내추럴 폼 워시 200ml, statutory 내추럴 폼 워시, 200ml, KR, (주)이디케이 스파 솔루션; all 20 ordered ingredients exactly match original. Not yet on PR head; next serial update after ongoing latest CI, reuse already-reviewed evidence; add exact offer registry row if confirmed raw structural inputs."
+      },
+      "mediheal1855": {
+        "status": "hold",
+        "reason": "Existing explicit publisher exclusion: 100ml bottle says squalane, full statutory declaration lacks it. Current direct source confirms 40-ingredient declaration but does not resolve conflict. Olive Young and Glowpick 40ml; Hwahae 40ml+40ml not exact 100ml.",
+        "officialUrl": "https://www.medihealshop.com/product/%EB%8C%80%EC%9A%A9%EB%9F%89-%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%88%98%EB%B6%84-%EB%B0%80%EB%8F%84-%EC%84%B8%EB%9F%BC-100ml/1855/",
+        "ingredientHash": "1de860e6f828d90f9fadcbf5fa86d46cb233e35cb88fa8a7ef28a445e7293585"
+      },
+      "pr1488": {
+        "head": "829ea35d4d2e23d06bd80d93756574ef6e0d7f4e",
+        "merged": "36815e1703918df997d356a06fb8fe1a315784af",
+        "ci": [
+          53287656864,
+          53287656828
+        ],
+        "allCiSuccess": true,
+        "latestMainBeforeMerge": "d9db89ffd3a0136c4ac242321e181b718ae840c0",
+        "publicationGuard": "All five states checked immediately; no active Six-hour publication",
+        "scope": "collector only, five exact layouts; no approvals or production publication"
+      },
+      "pr1481": {
+        "head": "ad0072db8cc7b0af7089f8516b04086a9c342a42",
+        "previousHead": "6a0c81787b69f5351fbdda73f7170453eca94010",
+        "ci": [
+          {
+            "id": 53293906363,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53293906443,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53293906388,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53293906361,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53293906413,
+            "name": "Serial Manyo evidence verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53293906358,
+            "name": "Serial Bioderma evidence verification",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53293906406,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53293906449,
+            "name": "Qualification evidence dry run",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "changedFiles": [
+          "src/data/verifiedRoutineFormulas.json",
+          "src/utils/cnpDomesticLookup.test.js"
+        ],
+        "focusedStage": "12/12 CNP passed",
+        "fullStagedRegression": "running locally; no merge until full staged checks pass",
+        "merged": false
+      },
+      "publication": "No requested deployment. Actual combined full staged suite still required; brand owner coordinates approved slots.",
+      "nextAction": "Reuse this snapshot and exact Nature Republic raw proof; add Phymongshe 1629 exact offer evidence serially; inspect remaining 35 current exclusion IDs, prioritize six renewed holds and current SKU/label. No hard-hold bypass; no duplicate reruns."
     }
   }
 }
