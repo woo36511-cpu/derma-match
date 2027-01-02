@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:52:17Z",
+  "updatedAt": "2027-01-02T13:42:24Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -116138,6 +116138,116 @@
         "newRequest": false
       },
       "next": "Check the 22:15 KST scheduled publication and current main CI. Serialize the ISOI PRs because both append to the same search ledger. Track source cooldown expiry before relying on a new scan, with existing lawful public sources for confirmed gaps."
+    },
+    "latestBrandAudit20270102_2240": {
+      "checkedAt": "2027-01-02T13:42:24Z",
+      "main": "8f423aa7dbb60ed718320fcefd2b72f5de729bf0",
+      "search": {
+        "pr": 1489,
+        "head": "93e173851584f45d8c0d6cc7c39e539fe22ad35e",
+        "merge": "8f423aa7dbb60ed718320fcefd2b72f5de729bf0",
+        "registeredOnMain": 3,
+        "retailRowsBefore": 5063,
+        "retailRowsAfter": 5066,
+        "priorRowsPreserved": 5063,
+        "duplicateIds": 0,
+        "allHeadCiSuccess": [
+          53299677245,
+          53299677264,
+          53299677195,
+          53299677184
+        ],
+        "focusedCompatibilityPass": 52,
+        "guardObserved": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "products": [
+          {
+            "id": "listed:18ecb42b946ea30324525f52",
+            "sku": "4524959238",
+            "name": "아이소이 브라이트닝 클렌징 오일",
+            "category": "cleanser",
+            "volume": "150ml",
+            "source": "https://item.gmarket.co.kr/Item?goodsCode=4524959238"
+          },
+          {
+            "id": "listed:ca42ef88c5021f917c1c0fb7",
+            "sku": "129565",
+            "name": "아이소이 모이스춰 닥터 클렌징 밀크",
+            "category": "cleanser",
+            "volume": "150ml",
+            "source": "https://www.oasis.co.kr/product/detail/129565"
+          },
+          {
+            "id": "listed:3042b3b7498384a7848147f6",
+            "sku": "1000279383285",
+            "name": "아이소이 포 맨 모이스춰 닥터 올인원 (보습올인원)",
+            "category": "moisturizer",
+            "volume": "100ml",
+            "source": "https://www.ssg.com/item/itemView.ssg?itemId=1000279383285"
+          }
+        ],
+        "productionSearchVerified": 0,
+        "photoSourceIntakeCommit": "b0b50215d40152ffa72f2e92c0d9cd8676a47379",
+        "formulaIntakeCommit": "98123b92479a77c247b06541dfeaea9b5139ffea"
+      },
+      "relatedSearchPrs": [
+        {
+          "pr": 1485,
+          "head": "543bf28c1987b3a3954541146b948c70757b294a",
+          "ok": true,
+          "newBase": "8f423aa7dbb60ed718320fcefd2b72f5de729bf0",
+          "status": "latest-main CI pending"
+        },
+        {
+          "pr": 1487,
+          "head": "d70156927ea8b51307fe9327ee58f68f66596715",
+          "ok": true,
+          "newBase": "8f423aa7dbb60ed718320fcefd2b72f5de729bf0",
+          "status": "latest-main CI pending"
+        }
+      ],
+      "discovery": {
+        "lastRun": 53296712768,
+        "artifact": 18465526240,
+        "noNewSuccessfulSnapshot": true,
+        "previouslyReportedBottleneckNotRepeated": true
+      },
+      "leadFollowups": {
+        "brand": "아이소이",
+        "newRegistrations": 0,
+        "notes": [
+          "마데카 흔적진정 토너와 요철흔적 결세럼의 현재 공식 행사/세트 참조. 정확한 단품 판매 ID 및 용량 확인 전 병합 대기.",
+          "팩트맨 젤 150ml 공개 제품정보 확인. 현재 제조사 또는 공식 판매 단품 연결 미확인."
+        ],
+        "publicReferences": [
+          "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?chlDtlNo=703&chlNo=13&onlBrndCd=A000730",
+          "https://www.glowpick.com/products/141609/details",
+          "https://stores.auction.co.kr/isoi"
+        ]
+      },
+      "publication": {
+        "currentSlotKst": "2027-01-02 22:15",
+        "actualRunObserved": false,
+        "lastRecordedPublication": 53267894392,
+        "lastRecovery": 53303221916,
+        "lastRecoveryOutcome": "22:22 KST outside recovery window",
+        "mainCI": 53305275348
+      },
+      "production": {
+        "id": "dpl_7CtVQ928c3Z5P4zJetX7u8Nyaf1h",
+        "state": "READY",
+        "alias": "dearsince.vercel.app",
+        "sha": "43582120512acf800f5d3d959a20417407ff3cf0",
+        "dayRequests": 2,
+        "minNextAt": "2027-01-02T14:47:48.726Z",
+        "requested": false,
+        "reason": "Last Vercel production request 17:47:48 KST. Waiting for six-hour gap, current main full CI and regular publication."
+      }
     }
   },
   "queueExclusions": {
