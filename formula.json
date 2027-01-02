@@ -1140,6 +1140,8 @@
     "lookup:beplain:10739052": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1154,25 +1156,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 녹두 모공 클리어링 라하 토너",
       "volume": "265ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739052",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:10739150": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -2774,7 +2763,7 @@
       "name": "더랩바이블랑두 올리고 히알루론산 딥 글로우 세럼",
       "volume": "85ml",
       "officialUrl": "https://blancdoux.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%94%A5-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EC%84%B8%EB%9F%BC-85ml/234/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -34991,7 +34980,7 @@
       "name": "리쥬란 코스메틱 g 리쥬란 포어 타이트닝 크림",
       "volume": "50ml",
       "officialUrl": "https://rejurancosmetics.co.kr/product/g-%EB%A6%AC%EC%A5%AC%EB%9E%80-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%ED%81%AC%EB%A6%BC-50ml/1010/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36565,7 +36554,7 @@
       "name": "로벡틴 신상품 앤티 이리턴트 배리어 리페어 울트라 크림 플러스",
       "volume": "60ml",
       "officialUrl": "https://rovectin.co.kr/product/%EC%8B%A0%EC%83%81%ED%92%88-%EC%95%A4%ED%8B%B0-%EC%9D%B4%EB%A6%AC%ED%84%B4%ED%8A%B8-%EB%B0%B0%EB%A6%AC%EC%96%B4-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%ED%81%AC%EB%A6%BC-%ED%94%8C%EB%9F%AC%EC%8A%A4-60ml/1149/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -38141,18 +38130,30 @@
     "lookup:sidmool:76884": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:33:01.282Z",
-      "unresolvedSince": "2026-12-31T11:13:20.928Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "33ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 퓨어 비피다 95 앰플",
       "volume": "33ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76884",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:76885": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -44667,7 +44668,7 @@
       "name": "스킨푸드 레드빈 트라넥사믹애씨드 크림",
       "volume": "55ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323364",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -51377,11 +51378,11 @@
           "allMatchExpected": false
         }
       },
-      "unresolvedSince": "2027-01-01T23:49:59.994Z",
+      "unresolvedSince": "2027-01-02T05:44:15.925Z",
       "name": "큐어코드 더블 베리어 크림",
       "volume": "80ml",
       "officialUrl": "https://curecode.co.kr/product/code-03-%ED%81%90%EC%96%B4%EC%BD%94%EB%93%9C-%EB%8D%94%EB%B8%94-%EB%B2%A0%EB%A6%AC%EC%96%B4-%ED%81%AC%EB%A6%BC-80ml-l-%EB%89%B4%EB%A1%9C%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%95%A8%EC%9C%A0-l-%ED%94%BC%EB%B6%80-%EC%9E%A5%EB%B2%BD-%EA%B0%95%ED%99%94-l-%EC%A0%80%EC%9E%90%EA%B7%B9-l-%EC%88%98%EB%B6%84-%EC%A7%84%EC%A0%95-l-%EB%B3%B4%EC%8A%B5%ED%81%AC%EB%A6%BC/32/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -63584,12 +63585,12 @@
       "name": "제이엠솔루션 더마 케어 세라마이드 클렌징 워터 클리어",
       "volume": "500ml",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=3003",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T23:29:23.202Z",
+      "lastAttemptAt": "2027-01-02T05:44:15.925Z",
       "lastAttemptEvidence": {
         "declarationState": "absent",
         "observedIngredientHash": null,
@@ -71548,7 +71549,7 @@
       "name": "크리스티나 언스트레스 프로바이오틱 데이 크림",
       "volume": "50ml",
       "officialUrl": "https://baquerohouse.com/product/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EB%82%98-%EC%96%B8%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%94%84%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8B%B1-%EB%8D%B0%EC%9D%B4-%ED%81%AC%EB%A6%BC-50-ml/64/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -75471,7 +75472,7 @@
       "name": "구달 어성초 징크 히알루론 레드 수딩 세럼",
       "volume": "30ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000007478",
-      "attemptedAt": "2027-01-02T02:44:17.276Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "532e2dbf72aee4e82a58bd2b03d217bdb01a2c2fd92bf4b8d1141e076bc673d4",
       "formulaChanged": false
@@ -120182,13 +120183,11 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76884",
       "lookup:sidmool:76885",
       "lookup:sidmool:76892",
       "lookup:sidmool:77086",
       "lookup:sidmool:77089",
       "lookup:sidmool:77090",
-      "lookup:jmsolution:3003",
       "lookup:jmsolution:3518",
       "lookup:jmsolution:3712",
       "lookup:jmsolution:997",
@@ -120198,7 +120197,6 @@
       "lookup:skin1004:418",
       "lookup:skin1004:421",
       "lookup:skin1004:423",
-      "lookup:skinfood:10323364",
       "lookup:skinfood:10323501",
       "lookup:skinfood:10323653",
       "lookup:skinfood:10323704",
@@ -120211,26 +120209,22 @@
       "lookup:torriden:2469",
       "lookup:zipiderm:55",
       "lookup:zipiderm:56",
-      "lookup:beplain:10739052",
       "lookup:beplain:10739150",
       "lookup:beplain:10739398",
       "lookup:beplain:165",
       "lookup:beplain:34",
       "lookup:beplain:89",
-      "lookup:blancdoux:234",
       "lookup:blancdoux:250",
       "lookup:blancdoux:29",
       "lookup:blancdoux:34",
       "lookup:blancdoux:37",
       "lookup:blancdoux:41",
       "lookup:blancdoux:47",
-      "lookup:christina:64",
       "lookup:christina:65",
       "lookup:christina:66",
       "lookup:christina:67",
       "lookup:christina:79",
       "lookup:cosnori:529",
-      "lookup:curecode:32",
       "lookup:curecode:35",
       "lookup:curecode:37",
       "lookup:curecode:41",
@@ -120311,12 +120305,10 @@
       "lookup:pyunkangyul:187",
       "lookup:pyunkangyul:189",
       "lookup:pyunkangyul:195",
-      "lookup:rejuran:1010",
       "lookup:rejuran:1014",
       "lookup:rejuran:1015",
       "lookup:rejuran:1017",
       "lookup:rejuran:1019",
-      "lookup:rovectin:1149",
       "lookup:rovectin:1151",
       "lookup:rovectin:136",
       "lookup:rovectin:215",
@@ -120391,7 +120383,6 @@
       "lookup:cellinshot:23",
       "lookup:cellinshot:266",
       "listed:1710ae0a3c0394b8dbc010e3",
-      "listed:dc8b8ff0f503b0788e269dd7",
       "listed:c411faa51d37bcf1e5e2e388",
       "listed:80a778ed0ecd05501506e24c",
       "listed:5ab78c0973bbb47da4e10560",
