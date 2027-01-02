@@ -3879,6 +3879,46 @@
       "productionUrl": "https://dearsince.vercel.app",
       "lastServedCommit": "f641ae2d418330d279b6c7405695dfbcf9ed58dd",
       "nextCheck": "다음 일괄 배포가 기존 대기 커밋과 #389를 포함하는지 확인한 뒤 라운드랩 3종 단품 구매 및 기존 사진 점검."
+    },
+    {
+      "checkedAt": "2027-01-02T23:51:00+09:00",
+      "pullRequest": "https://github.com/woo36511-cpu/derma-match/pull/1489",
+      "mergedCommit": "8f423aa7dbb60ed718320fcefd2b72f5de729bf0",
+      "affectedLookupIds": [
+        "listed:18ecb42b946ea30324525f52",
+        "listed:ca42ef88c5021f917c1c0fb7",
+        "listed:3042b3b7498384a7848147f6"
+      ],
+      "status": "production_ready_search_verified",
+      "reason": "Six-hour run 53306954143 validated the exact photo and search subset (474 suites, 3904 tests and production build). The production alias has the publication SHA. All three new ISOI products and both new Phytomer image elements were observed in production search cards. Image decoding and exact source URL still require the dedicated per-card audit. The formula candidate was held after a regression.",
+      "productionUrl": "https://dearsince.vercel.app",
+      "lastServedCommit": "894b7010923dac06b7a512d15c93a197bf274901",
+      "deploymentId": "dpl_9f8zWM2opL8cudKSSfPDYBQxqnA8",
+      "requestedAt": "2027-01-02T23:48:20.334+09:00",
+      "requestCountKST": 3,
+      "nextEarliestRequestAt": "2027-01-03T05:48:20.334+09:00",
+      "previousRuntimeSearchCount": 9515,
+      "runtimeSearchCount": 9518,
+      "rawUniqueLookupCount": 9584,
+      "actualNewSearchCards": 3,
+      "officialPhotoCount": 1000,
+      "priorOfficialPhotoCount": 998,
+      "photoVerification": {
+        "newIds": [
+          "listed:573ed9e991e40eddaafea92b",
+          "listed:e1b58a4361cf4836c3c4b524"
+        ],
+        "productionImageElementsObserved": 2,
+        "decodedImageAudit": "pending"
+      },
+      "formulas": {
+        "previousRegistry": 698,
+        "currentRegistry": 698,
+        "hold": "aromaticaDomesticFormulas2.test.js",
+        "diagnosticArtifact": 18470564501
+      },
+      "workflow": "https://github.com/woo36511-cpu/derma-match/actions/runs/53306954143",
+      "nextCheck": "Record exact source URL and decoded image dimensions for both changed cards. Confirm controlled local save/reopen without using customer records."
     }
   ]
 }
