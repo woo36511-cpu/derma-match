@@ -1,6 +1,4 @@
 import { readFile, writeFile } from 'node:fs/promises';
-import { loadCatalogStores } from './official-brand-directory.mjs';
-import { stores } from './sync-official-routine-catalog.mjs';
 
 const read = async path => JSON.parse(await readFile(path, 'utf8'));
 const write = (path, value) => writeFile(path, JSON.stringify(value, null, 2) + '\n');
@@ -25,6 +23,11 @@ function isPublicHttps(value) {
 }
 
 async function prepareBrands() {
+  // Only the brand crawl requires the external parser dependencies. The
+  // experience/registration paths are local JSON transformations.
+  const [{ loadCatalogStores }, { stores }] = await Promise.all([
+    import('./official-brand-directory.mjs'), import('./sync-official-routine-catalog.mjs'),
+  ]);
   const [requests, domestic, imports] = await Promise.all(
     ['requests', 'domestic', 'imports'].map(readHandoff),
   );

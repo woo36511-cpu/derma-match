@@ -73,8 +73,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: npm
-      - run: npm ci
+      # The exact JSON join uses Node built-ins only; no dependency install.
       - name: Join product identities with earlier review evidence
         run: |
           git fetch --no-tags --depth=1 origin refs/heads/dearsince/evidence-experience
