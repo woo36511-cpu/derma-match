@@ -28,6 +28,8 @@ test('TIRTIR domestic 2032 190ml reviewed format and directions remain descripti
   expect(classifyCleanser({...exact,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');
   const hash = cleanserFormulaFingerprint(formula);
   expect(hash).toBe(evidence.formulaHash);
+  expect(hash).toBe('50401304d3c6b9ae1ac409956f3af48e453ea46430a0947c9d5d83df73b0797a');
+  expect(cleanserFormulaFingerprint({...formula,sourceUrl:formula.sourceUrl.replace('%EC%B9%98','')})).not.toBe(hash);
   const now = Math.max(Date.parse(formula.checkedAt), Date.parse(evidence.facts.useDirections.checkedAt));
   const input = {lookupId:id,formula,evidence,hash,now};
   const profile = usage.readUsageProfile(input);
@@ -36,6 +38,7 @@ test('TIRTIR domestic 2032 190ml reviewed format and directions remain descripti
   expect(Object.values(profile.conditionalStage).every(x=>x===null)).toBe(true);
   expect(Object.values(profile.performance).every(x=>x===null)).toBe(true);
   expect(usage.readUsageProfile({...input,hash:'mismatch'})).toBeNull();
+  expect(usage.readUsageProfile({...input,evidence:{...evidence,formulaHash:'ea5b2342e0035679598d19da0ecfcabbc35f9250c7c9b28a4df53c26cb5cad0f'}})).toBeNull();
   expect(usage.readUsageProfile({...input,formula:{...formula,sourceUrl:'https://example.com/other'}})).toBeNull();
   expect(usage.readUsageProfile({...input,now:now+91*86400000})).toBeNull();
   expect(getCleanserReviewedComparison(p,{eligible:false},{cleanserStagePreference:'standalone'},formulas,ledger,now)).toBeNull();
