@@ -44,7 +44,7 @@ function assess({id,formula:f,hash,evidence:e,resolved,functionalReviewRecord,no
  const func=functional.classifyFunctional({id,hash,evidence:e,reviewRecord:functionalReviewRecord});
  if(!ordinaryFunctional(func))return hold('functional_review');
  const claims=[f.name,o.officialClaim,o.officialFormat,o.officialCaution,o.officialCautionQuote,o.internalCaution,o.caution,o.ingredientCaution,o.existingFormulaCaution,...functional.functionalClaimText(o),facts.role?.quote,dir?.quote,dir?.value].filter(x=>typeof x==='string').join(' ');
- if(special.test(claims))return hold('special_use_review');
+ if(special.test(claims)||(cleanser&&/익스폴(?:레|리)이팅|익스폴리에이팅|\bexfoliating\b/iu.test(f.name)))return hold('special_use_review');
  // Apply the same format/composition checks before asking for additional facts.
  let format;
  if(cleanser){
