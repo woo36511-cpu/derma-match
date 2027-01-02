@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:59:35Z",
+  "updatedAt": "2027-01-02T07:51:35Z",
   "catalogCommit": "c41d44772525a7230339ee053a9e9bc448aeaf33",
   "previousVerifiedFormulaRecords": 620,
   "lastCheckedLookupId": "listed:e0bec4e6c4ce4e3d64618ec7",
@@ -148657,6 +148657,634 @@
         "status": "hold",
         "recommendationApproval": false
       }
+    },
+    "latestReplay20270102_1651": {
+      "checkedAt": "2027-01-02T07:51:35Z",
+      "main": "bb1a0f4850b9ebeeb95787650746be11a74b63bc",
+      "watchRun": 53260478411,
+      "formulaArtifact": 18450479226,
+      "formulaArtifactSha256": "62d67a4402c044603ffd3a8e7be8f43a93b0b33cc3a261c6d45d570c8f592b87",
+      "discoveryArtifact": 18450094827,
+      "discoveryArtifactSha256": "e5909d6111c2892263d11d2cdcba00d85024a5ea50d7d905a3d705532974b84f",
+      "reportGeneratedAt": "2027-01-02T06:38:12.499Z",
+      "activeMain": 698,
+      "baselineStaged": 659,
+      "postRecheckStaged": 665,
+      "baselineStagedRowsLost": 0,
+      "baselineStagedRowsChanged": 0,
+      "additionalRetainedPreviouslyVerified": 6,
+      "newFormulas": 0,
+      "remainingActiveHolds": 33,
+      "holdReasons": {
+        "identity_fields_mismatch": 22,
+        "identity_fields_conflicting": 6,
+        "formula_hash_changed": 3,
+        "identity_fields_missing_or_unparseable": 2
+      },
+      "changedSignals": 5,
+      "originalArchiveVersionsPreserved": 230,
+      "originalArchiveVersionLoss": 0,
+      "priorPr": 1481,
+      "previousHead": "0cae284a2d2966dcea0cd97353fac0779617d3fe",
+      "previousHeadFullCiAndReplay": "8/8 success; Formula replay restores checkout before app tests and is not proof actual staged app passes",
+      "head": "d2883af4cc0d197c81f35b9fb42f9974a39978ed",
+      "headCi": [
+        {
+          "id": 53268272607,
+          "name": "Qualification evidence dry run",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53268272641,
+          "name": "Product and app regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53268272948,
+          "name": "Qualification approval proposal",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53268272619,
+          "name": "Basic care approval contract review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53268272729,
+          "name": "Serial Bioderma evidence verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53268272651,
+          "name": "Serial Manyo evidence verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53268272593,
+          "name": "Serial evidence three batches verification",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53268272758,
+          "name": "Formula publication replay (read only)",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "diff": "Six exact checkedAt fields and CNP historical hold test only; no production code or existing test assertion deleted, no unsafe activation",
+      "combinedReplay": {
+        "discovery": "unchanged; two shadowing IDs deferred",
+        "formula": "665 retained, 33 held, 0 new, no changed retained vs checked patch",
+        "retainedBaselineRowsUnchanged": 659
+      },
+      "reviewRecords": [
+        {
+          "id": "lookup:nomadia:11",
+          "sourceUrl": "https://nomadiaskin.kr/product/%EB%B8%94%EB%A3%A8-%EC%88%9C%EB%91%A5%EC%9D%B4-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-%EB%B8%94%EB%A3%A8-%EC%A7%84%EC%A0%95-%ED%8C%90%ED%85%8C%EB%86%80-1-%ED%81%B4%EB%A0%8C%EC%A7%95%EB%B0%80%ED%81%AC-190ml-%EC%95%BD%EC%82%B0%EC%84%B1-%EB%AC%B4%ED%96%A5/11/",
+          "officialSku": "11",
+          "volume": "190ml",
+          "observedAt": "2027-01-02T06:54:20Z",
+          "holdAttemptedAt": "2027-01-02T06:38:12.499Z",
+          "count": 46,
+          "verification": "Official domestic product page displays complete list. All 46 ordered ingredient names and amount are identical after trimming 45 leading delimit-space characters in existing record; original stored hash differs solely due to those preserved spaces. Do not modify hash or count as published. Exact review can be applied dates-only after checking existing history/CI, no duplicate PR.",
+          "ingredientHashPreserved": "92f9e76e06704442bc60086a34a4c353dd085ea90e95ca9badda00f039fec6c8",
+          "trimmedDeclarationHash": "02511cbe4cc9ebe9cc4b435fc580fc0ec2566522ad0c94b7022802ff519931f6",
+          "formulaHash": "2c966589d2ed7a4782edcbfeee5eb6caa28fe7b975be97613c25fcc48556a9b5",
+          "publicIngredientAmount": "판테놀(10,000ppm), already in the existing exact ingredient field; pH number unconfirmed; low-acid descriptor only",
+          "status": "verified post-hold exact source and checkedAt-only update included in PR 1481; recommendation evaluation handoff conditional on merge, not approval; no operational publication"
+        }
+      ],
+      "cnp1995": {
+        "id": "listed:80a778ed0ecd05501506e24c",
+        "status": "review_only; no current domestic full-label evidence; keep current hold",
+        "holdReason": "identity_fields_mismatch",
+        "holdAttemptedAt": "2027-01-02T06:38:12.499Z",
+        "evidenceHash": "4d8b2a772c9795d90b5cfd8c7d4ba8474ea29b29f903cc297687ca9fa20ed6b1",
+        "test": "Pin archive evidence and date/source, preserve 36 ordered ingredients; test-only archived replay with finally restore; assert live null and existing nonrecommendation. CNP + Nomadia on 698 un-staged and 665 actual staged both 16/16, scoped lint pass."
+      },
+      "actualCombinedReactTargeted": {
+        "suites": 28,
+        "suitesPassed": 8,
+        "suitesFailed": 20,
+        "tests": 624,
+        "passed": 593,
+        "failed": 31,
+        "selection": "all test files directly mentioning 33 remaining held IDs, distinct from previous full staged bail (471 total suites) and not a full run",
+        "failures": [
+          {
+            "file": "src/utils/quantitativeEvidence.test.js",
+            "tests": [
+              "real observations remain descriptions and limited summaries, never a target, test result or eligibility grant"
+            ]
+          },
+          {
+            "file": "src/utils/goodalDomesticFormulaBatch.test.js",
+            "tests": [
+              "Graymelin domestic cleansing oil formula review › preserves the search identity and exact six-ingredient domestic disclosure",
+              "Graymelin current domestic cleanser formula batch › listed:c1e54cca762389abef5fe1e7 keeps search identity and the exact current domestic disclosure",
+              "Graymelin current domestic cleanser formula batch › listed:894049aca7f92501fffa9e10 keeps search identity and the exact current domestic disclosure",
+              "Graymelin current domestic cleanser formula batch › listed:cd405caeca03cffbd67fe2ce keeps search identity and the exact current domestic disclosure"
+            ]
+          },
+          {
+            "file": "src/utils/natureRepublicMoisturizerDomesticFormulas.test.js",
+            "tests": [
+              "connects the exact domestic formula for listed:0f1a9e7a250d849ada080372",
+              "connects the exact domestic formula for listed:2d1f8c45a44a9aea119fbd23",
+              "connects the exact domestic formula for listed:669e0a165326ad49e99ff7e1"
+            ]
+          },
+          {
+            "file": "src/utils/publicProductComparison.test.js",
+            "tests": [
+              "real approved Avene formula: reviewed optional texture changes preference comparison without changing approved membership"
+            ]
+          },
+          {
+            "file": "src/utils/vtListedFormulaLookup.test.js",
+            "tests": [
+              "publishes the exact domestic VT disclosure for listed:99eefd5f35e5bc35eae3180f without recommendation approval",
+              "publishes the exact domestic VT cleanser or moisturizer disclosure for listed:1e66621dba1ec620f7fe8f94",
+              "reuses reviewed domestic catalog formula for listed VT promotion listed:d84db7c04be7db1a8e42a267 without changing its experience ID",
+              "reuses reviewed domestic catalog formula for listed VT promotion listed:c5cf5aa908dfd2bf055fafdf without changing its experience ID"
+            ]
+          },
+          {
+            "file": "src/utils/kahiDomesticFormulas.test.js",
+            "tests": [
+              "publishes the exact domestic KAHI formula for [피지쏙/온열딥클렌징] 가히 히트 딥 아보카도 클렌징오일 200ml without recommendation approval"
+            ]
+          },
+          {
+            "file": "src/utils/numbuzinNewDomesticFormula.test.js",
+            "tests": [
+              "publishes the reviewed domestic formula under listed:3337e54aefb40d4316e58b80 without granting recommendation eligibility"
+            ]
+          },
+          {
+            "file": "src/utils/kahiGoodalDomesticFormulas.test.js",
+            "tests": [
+              "KAHI and Goodal domestic listed formulas › listed:32e407ede07ca376cd49260e preserves identity and exact domestic formula order"
+            ]
+          },
+          {
+            "file": "src/utils/natureRepublicRetaminDomesticFormula.test.js",
+            "tests": [
+              "connects the exact domestic formula for listed:0a9391af33fdf048e5452860"
+            ]
+          },
+          {
+            "file": "src/utils/onul31DomesticLookup.test.js",
+            "tests": [
+              "publishes the source-verified Onul31 formula listed:8ce896215126c9495f2751ee without enabling recommendations",
+              "publishes the source-verified Onul31 formula listed:9de348ba55c90ee466d93f41 without enabling recommendations"
+            ]
+          },
+          {
+            "file": "src/utils/numbuzinNutserineNeogenFormula.test.js",
+            "tests": [
+              "publishes the reviewed Korean formula for listed:0f1cfd6ebed9a5b4de9562a8 without granting recommendation eligibility"
+            ]
+          },
+          {
+            "file": "src/utils/yuripibuDomesticLookup.test.js",
+            "tests": [
+              "keeps Yuripibu listing listed:6f51763e793703577259a336 searchable and available to saved routines"
+            ]
+          },
+          {
+            "file": "src/utils/yuripibuUiqDomesticFormula.test.js",
+            "tests": [
+              "publishes the exact domestic formula for listed:6f51763e793703577259a336 without changing recommendation eligibility"
+            ]
+          },
+          {
+            "file": "src/utils/formentDomesticLookup.test.js",
+            "tests": [
+              "preserves the exact Forment domestic search and routine ID with its separately verified formula"
+            ]
+          },
+          {
+            "file": "src/utils/oganacellOnul31DomesticFormula.test.js",
+            "tests": [
+              "connects the exact Oganacell or Onul31 domestic formula to listed:8ce896215126c9495f2751ee",
+              "connects the exact Oganacell or Onul31 domestic formula to listed:9de348ba55c90ee466d93f41"
+            ]
+          },
+          {
+            "file": "src/utils/onul31FormulaLookup.test.js",
+            "tests": [
+              "publishes the exact domestic Onul31 formula for listed:8ce896215126c9495f2751ee without recommendation eligibility",
+              "publishes the exact domestic Onul31 formula for listed:9de348ba55c90ee466d93f41 without recommendation eligibility"
+            ]
+          },
+          {
+            "file": "src/utils/atrueRetailCoverage.test.js",
+            "tests": [
+              "keeps ATRUE listing listed:9c0206d2226002549ec42933 searchable without changing recommendation eligibility"
+            ]
+          },
+          {
+            "file": "src/utils/troublessMildGelDomesticFormula.test.js",
+            "tests": [
+              "connects the Korean 120ml Troubless gel cleanser to its existing lookup using its exact full-size set component"
+            ]
+          },
+          {
+            "file": "src/utils/atrueDomesticFormula.test.js",
+            "tests": [
+              "publishes the 80g domestic ATRUE cream under its existing search ID"
+            ]
+          },
+          {
+            "file": "src/utils/toun28HyalcicaCreamFormula.test.js",
+            "tests": [
+              "connects the domestic TOUN28 50g cream to its existing lookup"
+            ]
+          }
+        ],
+        "fullAppVerified": false
+      },
+      "remaining": [
+        {
+          "id": "listed:0a9391af33fdf048e5452860",
+          "name": "네이처리퍼블릭 더마솔루션 레타민 링클 크림, 70ml, 1개",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=14789",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "b1d7699623f9089a8d39543d73d8b93c4627552060a496c6d4cc199ceed00964"
+        },
+        {
+          "id": "listed:0f1a9e7a250d849ada080372",
+          "name": "네이처리퍼블릭 쉐어버터 프레시 스팀 크림 지복합성용, 100ml, 1개",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=10554",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "c21bc6cdf9f0e9829b551d68dfe7db2980c176148b0774ad6097196cbb40c2a0"
+        },
+        {
+          "id": "listed:0f1cfd6ebed9a5b4de9562a8",
+          "name": "네오젠 리얼 비타민C 세럼, 32g, 1개",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T03:45:52.462Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://neogenlab.co.kr/product/%EB%A6%AC%EC%96%BC-%EB%B9%84%ED%83%80%EB%AF%BCc-%EC%84%B8%EB%9F%BC-30ml/527/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "b8b8cb15e29cbf1c2981559824889aa28dc2a50f745cb337d998af4dc9137ec4"
+        },
+        {
+          "id": "listed:1e66621dba1ec620f7fe8f94",
+          "name": "[1등미세진동디바이스] VT 피디알엔 리들샷 아이 리프터 15ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T12:46:20.413Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "f7467a064b00ad26c206010202b38f6487de894626f43881f34dc9cf659ee57e"
+        },
+        {
+          "id": "listed:20d005cb1e8a190fd238db7b",
+          "name": "살사랑 라이스 토닝 앰플",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T00:52:22.644Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://jmer.co.kr/product/detail.html?cate_no=31&display_group=1&product_no=16",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "89f2d2af875d2a8815e1b5222988bc659b6d40537a0ada611ff345c3501babe4"
+        },
+        {
+          "id": "listed:2779877fadfe95df22580931",
+          "name": "[볼륨탄력] VT 피디알엔 리들샷 부스터 샷 100 15ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T14:15:43.528Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=218&display_group=1&product_no=1280",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "a8121500205a27baedfac294db3ef953e1b5b1f61c8f8e95a3ac34e24d9d0515"
+        },
+        {
+          "id": "listed:2b2df789210f0bd5c2bc3c6c",
+          "name": "톤28 히알시카 크림",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": "official_source_unavailable",
+          "sourceUrl": "https://www.toun28.com/renew/product/1271",
+          "formulaChanged": true,
+          "archiveEvidenceHash": "8b6c8fbcb494610c0e3c93d23f61caad94c75aa931c0d669dcedcda7e4bc22b4"
+        },
+        {
+          "id": "listed:2d1f8c45a44a9aea119fbd23",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 컴비네이션 복합성용 수분크림, 120ml, 1개",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13556",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "f1dedbfd4b4e7eafaa4d16b3eb3a5010a9e01d7bc88149a85de6082c451db79e"
+        },
+        {
+          "id": "listed:32e407ede07ca376cd49260e",
+          "name": "[촉촉광채/올인원멀티케어] 가히 멀티밤 9g",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%EB%A9%80%ED%8B%B0%EB%B0%A4-9g/11/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "6a589e1f49726da139810bc74bfe2848476b751fe00705d0e1df1e3a6e794b17"
+        },
+        {
+          "id": "listed:3337e54aefb40d4316e58b80",
+          "name": "넘버즈인 2번 로즈 PDRN 콜라겐 플럼핑 세럼 투엑스 30ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.numbuzin.com/product/2%EB%B2%88-2x-%EB%A1%9C%EC%A6%88-pdrn-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%94%8C%EB%9F%8D%ED%95%91-%EC%84%B8%EB%9F%BC-30ml/143/category/56/display/1/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "36b6ee3b2df8d196bd8e54be35b85169fdd2d4a91820209100a159a6c3082638"
+        },
+        {
+          "id": "listed:3abf6bc434665da1d3be5cd5",
+          "name": "포맨트 시그니처 올인원 에센스 모이스처 플러스",
+          "failureReason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://theforment.com/product/detail.html?product_no=113",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "74ec697937c7479cfcb53f46ec026c4e05521de152ffec74b253341855af8823"
+        },
+        {
+          "id": "listed:669e0a165326ad49e99ff7e1",
+          "name": "네이처리퍼블릭 슈퍼 아쿠아 맥스 프레시 지성용 수분크림, 80ml, 1개",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.naturerepublic.com/goods/goods/view?no=13545",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "d365dd22e4da852c09204034bc9ea96956c8f54178aefe56b4d665fd6bd8eeaf"
+        },
+        {
+          "id": "listed:6f51763e793703577259a336",
+          "name": "유리피부 라이스 크리미 수분 로션 210ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T08:33:01.282Z",
+          "lastAttemptStatus": "official_source_unavailable",
+          "sourceUrl": "https://www.yuripibu.com/product/2ea-%EB%9D%BC%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%AC%EB%AF%B8-%EC%88%98%EB%B6%84-%EB%A1%9C%EC%85%98-210ml/119/category/92/display/1/",
+          "formulaChanged": true,
+          "archiveEvidenceHash": "2c70191dce7cc84c5a78152abaecd25ad7334f4325b0ca3432d5806644a358ec"
+        },
+        {
+          "id": "listed:80a778ed0ecd05501506e24c",
+          "name": "차앤박 인비져블 필링 부스터 에센스",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": "official_source_unavailable",
+          "sourceUrl": "https://www.cnpmall.com/product/%EA%B5%BF%EB%B0%94%EC%9D%B4-%EC%84%B8%EC%9D%BC-%EC%9D%B8%EB%B9%84%EC%A0%B8%EB%B8%94-%ED%95%84%EB%A7%81-%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%97%90%EC%84%BC%EC%8A%A4-100ml/1995/category/61/display/1/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "4d8b2a772c9795d90b5cfd8c7d4ba8474ea29b29f903cc297687ca9fa20ed6b1"
+        },
+        {
+          "id": "listed:894049aca7f92501fffa9e10",
+          "name": "그레이멜린 아스타잔틴 크레이지 폼 클렌저 500ml",
+          "failureReason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-01T00:52:22.644Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "6849bcd0b929bc25b0fbc770a6725a43016336a446e1df1b1a3f6117935081c2"
+        },
+        {
+          "id": "listed:8ce896215126c9495f2751ee",
+          "name": "오늘31 피노시안 멜트 앤 클리어 오일 클렌저 200ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.onul31.co.kr/product/new-%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%EB%A9%9C%ED%8A%B8-%EC%95%A4-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%98%A4%EC%9D%BC-%ED%81%B4%EB%A0%8C%EC%A0%80-200ml-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC/46/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "b32163d4925a6377a1be42c163db4c8cfb414379ba6422a364d061ded89c9f55"
+        },
+        {
+          "id": "listed:99eefd5f35e5bc35eae3180f",
+          "name": "[수분광채] VT 피디알엔 에센스 100 30ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T14:15:43.528Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=119&display_group=1&product_no=1038",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "ea85be7108bc73da782b2af2ad0ea3efbf1911436b5fc1a7ecfd6ba9640cd0d9"
+        },
+        {
+          "id": "listed:9c0206d2226002549ec42933",
+          "name": "에이트루 오리진 카밍 릴리프 크림",
+          "failureReason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://atrue.co.kr/product/detail.html?cate_no=63&display_group=1&product_no=66",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "9bba4b940b7cfb30854a8508863381e7d550e98756b7b8efd0077eb4f72d4b7e"
+        },
+        {
+          "id": "listed:9de348ba55c90ee466d93f41",
+          "name": "오늘31 피노시안 포어 리파인 세럼 30ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.onul31.co.kr/product/%EC%98%A4%EB%8A%9831-%ED%94%BC%EB%85%B8%EC%8B%9C%EC%95%88-%ED%8F%AC%EC%96%B4-%EB%A6%AC%ED%8C%8C%EC%9D%B8-%EC%84%B8%EB%9F%BC-30ml-%EB%AA%A8%EA%B3%B5%EC%84%B8%EB%9F%BC/44/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "1c3bb5cb77a4cfba9477453f5d1995a9ab114e72b639bc52f1b3ea1135a462c7"
+        },
+        {
+          "id": "listed:ab5cbe89e0d5832b5b4bc7ea",
+          "name": "[피지쏙/온열딥클렌징] 가히 히트 딥 아보카도 클렌징오일 200ml",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://kahicosmetics.co.kr/product/%EA%B0%80%ED%9E%88-%ED%9E%88%ED%8A%B8-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-200ml/215/category/72/display/1/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "578c9d87461e8b02c1948987bef18daf73e69af4e67b749efc4d01d402a410ac"
+        },
+        {
+          "id": "listed:b00adf5ae2a30682015702e6",
+          "name": "미샤 수퍼 아쿠아 울트라 히알론 스킨 에센스",
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112031",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "579cf61ddb52950cf68114847740310f48b9c0c4324eca55ae34a23799b41057"
+        },
+        {
+          "id": "listed:b51be60b5e4adce3143e95f0",
+          "name": "트러블레스 마일드 젤 클렌저",
+          "failureReason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T05:44:15.925Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.troubless.kr/product/%ED%8A%B8%EB%9F%AC%EB%B8%94%EB%A0%88%EC%8A%A4-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%A0%A4-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/32/category/42/display/1/",
+          "formulaChanged": true,
+          "archiveEvidenceHash": "5b1b4b8cb70e83f0b4e95e4fc354b293937987b379197f3f06c1aec47bdf89c8"
+        },
+        {
+          "id": "listed:bb90ded0ef08ce5e52a6a4e0",
+          "name": "그레이멜린 그린라이트 클렌징 오일 400ml",
+          "failureReason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-01T00:52:22.644Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.graymelin.com/product/%EA%B7%B8%EB%A6%B0%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%81%B4%EB%A0%8C%EC%A7%95%EC%98%A4%EC%9D%BC-400ml-%EC%82%B0%EB%9C%BB%EC%A7%84%EC%A0%95/400/category/4/display/1/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "06d757997580ff79f8c35c1e085bab8941d76972876913ca88f930380a23cf31"
+        },
+        {
+          "id": "listed:c1e54cca762389abef5fe1e7",
+          "name": "그레이멜린 센텔라 크레이지 폼 클렌저 500ml",
+          "failureReason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-01T00:52:22.644Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "e315071257e426be86f7c9ba9b0b0ff8dee25adf967da732f1b5cd7cf1ce4714"
+        },
+        {
+          "id": "listed:cd405caeca03cffbd67fe2ce",
+          "name": "그레이멜린 차콜 크레이지폼 클렌저 500ml",
+          "failureReason": "identity_fields_conflicting",
+          "attemptedAt": "2027-01-01T06:45:57.093Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.graymelin.com/product/11-%ED%81%AC%EB%A0%88%EC%9D%B4%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8F%BC%ED%81%B4%EB%A0%8C%EC%A7%95-500ml/420/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "641faf940bb283221044abe884b94af816f17fca8595a54f0200eeb50815d114"
+        },
+        {
+          "id": "listed:d84db7c04be7db1a8e42a267",
+          "name": "[애니PICK/단독기획] VT 피디알엔 리들샷 아이 리프터 15ml 리필기획",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T14:15:43.528Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "5a8ce06b589a2b4655783be44f193ceaadb2b8132b5acccc2ae521bd7b6081ea"
+        },
+        {
+          "id": "lookup:aplb:259",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 클렌징 오일",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T02:16:07.753Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC/259/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "733b224ef3d615294798ef33efcd56a13bdf1d618d0ec39fc492bb4bda9eb7ed"
+        },
+        {
+          "id": "lookup:aplb:261",
+          "name": "에이피엘비 aplb 글루타치온 나이아신아마이드 클렌징 워터",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T02:16:07.753Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://aplb.co.kr/product/aplb-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%82%98%EC%9D%B4%EC%95%84%EC%8B%A0%EC%95%84%EB%A7%88%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%9B%8C%ED%84%B0/261/",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "63bd4fe1fb016a415d870f43bacd6cc58784e62dde5fec1095c84342f05bd813"
+        },
+        {
+          "id": "lookup:avene:3282770138801",
+          "name": "아벤느 컨트롤 크림",
+          "failureReason": "identity_fields_missing_or_unparseable",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://www.eau-thermale-avene.co.kr/p/ddolrerangseu-keonteurol-keurim-3282770138801-dc3af3fd",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "31920e7fc1cab4d7852f2753474dce2270f0bdbb881ba401975ca2a86b2451bc"
+        },
+        {
+          "id": "lookup:banila:680",
+          "name": "바닐라코 클린 잇 제로 카밍 폼 클렌저",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2027-01-01T02:16:07.753Z",
+          "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
+          "sourceUrl": "https://www.banila.com/product/detail.html?product_no=680",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "a192063dd8093b5914ab0917c046716fd48ddae286f86d73936968cd579ded74"
+        },
+        {
+          "id": "lookup:bioderma:1237",
+          "name": "바이오더마 세비엄 포어 리파이너",
+          "failureReason": "formula_hash_changed",
+          "attemptedAt": "2027-01-01T02:16:07.753Z",
+          "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
+          "sourceUrl": "https://naosmall.kr/product/detail.html?product_no=1237",
+          "formulaChanged": true,
+          "archiveEvidenceHash": "37d596810880261ce83d06327ef8a42cd84d4e0d3e6ccfe81b8f5ca26bb575cb"
+        },
+        {
+          "id": "lookup:carenology:193",
+          "name": "케어놀로지 리블루 밸런싱 크림 인 미스트",
+          "failureReason": "formula_hash_changed",
+          "attemptedAt": "2027-01-02T06:38:12.499Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://carenology95.com/product/%EB%A6%AC%EB%B8%94%EB%A3%A8-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%ED%81%AC%EB%A6%BC-%EC%9D%B8-%EB%AF%B8%EC%8A%A4%ED%8A%B8-120ml/193/",
+          "formulaChanged": true,
+          "archiveEvidenceHash": "2137e5cdd1ce868efdeee69a149122d3bbf406f0820e11c7bef23d8f71f0c407"
+        },
+        {
+          "id": "lookup:vt:1914",
+          "name": "브이티 피디알엔 리들샷 아이 리프터",
+          "failureReason": "identity_fields_mismatch",
+          "attemptedAt": "2026-12-29T11:16:04.322Z",
+          "lastAttemptStatus": null,
+          "sourceUrl": "https://m.vt-cosmetics.com/product/detail.html?cate_no=326&display_group=1&product_no=1914",
+          "formulaChanged": false,
+          "archiveEvidenceHash": "8fb58c388f66f218fc3b668896bfe7688eedb7d3987061411bbffd67c924a195"
+        }
+      ],
+      "aveneObservation": {
+        "id": "lookup:avene:3282770138801",
+        "observedAt": "2027-01-02T07:45:40Z",
+        "officialSku": "3282770138801",
+        "volume": "40ml",
+        "officialUrl": "https://www.eau-thermale-avene.co.kr/p/ddolrerangseu-keonteurol-keurim-3282770138801-dc3af3fd",
+        "currentOfficial": "today-crawled Korean page shows same EAN URL, 40ml, ongoing sale, adult use, no complete label",
+        "authorizedRetailerDisclosure": "https://m.shinsegaetvshopping.com/display/detail/91645249",
+        "retailerLabel": "today-crawled complete Korean 15 ingredients, exact name/40ml domestic responsible seller Pierre Fabre Dermo-Cosmetique Korea",
+        "domesticLabelSource": "https://www.kurly.com/goods/5100620",
+        "domesticLabelImage": "https://img-cf.kurly.com/hdims/resize/%3E1010x/quality/90/src/shop/data/goodsview/20211213/gv10000257261_1.jpg",
+        "domesticLabelVerification": "Actually opened legible domestic Korean label image with 40ml, named cream, responsible seller and exact same ordered 15 translated ingredient names; old image alone not current proof, cross-confirmed by current retail disclosure and official SKU.",
+        "koreanOrderedLabel": [
+          "아벤느온천수(아쿠아)",
+          "카프릴릭/카프릭트라이글리세라이드",
+          "에틸헥실팔미테이트",
+          "글리세린",
+          "세테아릴알코올",
+          "스쿠알란",
+          "세테아릴글루코사이드",
+          "세틸에스터",
+          "아쿠아필루스 돌로미아이추출여과물",
+          "알지닌",
+          "비즈왁스",
+          "시트릭애씨드",
+          "트로메타민",
+          "정제수",
+          "잔탄검"
+        ],
+        "priorIngredientHash": "6ae56f56889c3a0f263205497d9cecc254a85327fcca9e083358ad65f93d5a37",
+        "priorFormulaHash": "0bcb59aa4b134706cdcc34c3fc3a746e286b25dc9606cca7f8dee9c84e62f7a0",
+        "priorEvidenceUrl": "https://kz.eau-thermale-avene.com/p/vosstanavlivayuschij-uspokaivayuschij-krem-tolerance-control-sterile-cosmetics-r-3282770138801-3897ea8e",
+        "foreignVariantExcluded": "https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000628314349&salestrNo=6005&siteNo=6004 specifies direct overseas shipping and different ordered formula with shea butter instead of ethylhexyl palmitate; not domestic SKU evidence",
+        "hwahae": "https://www.hwahae.co.kr/products/아벤느-똘레랑스-컨트롤-크림/1968251: page found but detailed ingredient access not available; no copying",
+        "glowpick": "https://www.glowpick.com/products/154641: identity/40ml corroborated only",
+        "status": "candidate exact domestic alternative disclosure; do not modify active or approval yet. Need source-bound historical test with fixed historical dates; preserve old evidence and hash; avoid date-only change when current evidence URL no longer represents actual check. Confirm current independent domestic label, then re-review and update in next serial patch (do not restart new head CI)."
+      },
+      "nextAction": "Remain blocked from formula publication on actual staged React. Reuse targeted failure list; separate strict current holds from historical assertions in test-only paths and/or exact source rechecks, never skip original tests. Investigate Graymelin 4 already recorded discrepancies (3 spelling vs current official, 1 500 vs 400); Nature Republic 3 missing ordered label; Avene domestic label and fixed-date regressions; more remaining. No merge until current full actual publication replay/app and 5-state guard.",
+      "userRecordsModified": false,
+      "recommendationEligibilityModified": false,
+      "productionDeploymentRequested": false
     }
   }
 }
