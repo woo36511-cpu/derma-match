@@ -785,6 +785,214 @@ function ultraVRenewdermFields(html, product, standardFields) {
   return {fields};
 }
 
+// Four individually reviewed Kopher domestic pages place the statutory list in
+// a one-cell table row. The legal name, both size renderings and official SKU
+// must agree. Never select a marketing ingredient summary or a conflicting list.
+const kopherReviewedProducts = new Map([
+  [
+    "listed:448902b325999e9466252262",
+    {
+      "sku": "203",
+      "name": "코페르 글로우케어 B3 토너",
+      "legal": "코페르 글로우 케어 B3 토너",
+      "volume": "200ml",
+      "category": "toner",
+      "url": "https://kopher.co.kr/product/%EA%B8%80%EB%A1%9C%EC%9A%B0%EC%BC%80%EC%96%B4-b3-%ED%86%A0%EB%84%88-200ml/203/category/152/display/1/",
+      "sizes": [
+        "200mL",
+        "200mL / 6.76 FL. OZ."
+      ]
+    }
+  ],
+  [
+    "listed:a6d543b36c3f02cd26ae2f41",
+    {
+      "sku": "247",
+      "name": "코페르 루미너스 듀이 세럼",
+      "legal": "코페르 루미너스 듀이 세럼",
+      "volume": "29g",
+      "category": "serum",
+      "url": "https://kopher.co.kr/product/%EB%A3%A8%EB%AF%B8%EB%84%88%EC%8A%A4-%EB%93%80%EC%9D%B4-%EC%84%B8%EB%9F%BC-29g/247/category/152/display/1/",
+      "sizes": [
+        "29g",
+        "29g / 1.02 oz."
+      ]
+    }
+  ],
+  [
+    "listed:af79771b62531b11cf43fa2f",
+    {
+      "sku": "139",
+      "name": "코페르 큐리페어 밸런스 에멀젼",
+      "legal": "코페르 큐리페어 밸런스 에멀전",
+      "volume": "200ml",
+      "category": "moisturizer",
+      "url": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%97%90%EB%A9%80%EC%A0%BC-200ml/139/category/152/display/1/",
+      "sizes": [
+        "200mL",
+        "200mL / 6.76 FL. OZ."
+      ]
+    }
+  ],
+  [
+    "listed:f43f0f24c13dc2fd3def5313",
+    {
+      "sku": "236",
+      "name": "코페르 큐리페어 하이드레이팅 클렌징 밀크",
+      "legal": "코페르 큐리페어 하이드레이팅 클렌징 밀크",
+      "volume": "200ml",
+      "category": "cleanser",
+      "url": "https://kopher.co.kr/product/%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EB%B0%80%ED%81%AC-200ml/236/category/152/display/1/",
+      "sizes": [
+        "200mL",
+        "200 mL / 6.76 fl. oz."
+      ]
+    }
+  ]
+]);
+
+function kopherReviewedFields(html, product, standardFields) {
+  const rule = kopherReviewedProducts.get(product.id);
+  if (!rule || product.brand !== "코페르" || product.name !== rule.name ||
+      product.sourceProductId !== rule.sku || product.category !== rule.category ||
+      product.volume !== rule.volume || product.officialUrl !== rule.url) return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(a => a.name === key)?.value;
+  const cls = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
+  const txt = node => [...descendants(node)].map(n => n.nodeName === "#text" ? n.value : n.nodeName === "br" ? " " : "")
+    .join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const canonicals = nodes.filter(n => n.nodeName === "meta" && attr(n, "property") === "og:url");
+  const canonical = attr(canonicals[0] ?? {}, "content");
+  if (canonicals.length !== 1 || !URL.canParse(canonical)) return null;
+  const actual = new URL(canonical), expected = new URL(rule.url);
+  if (actual.origin !== expected.origin || actual.username || actual.password || actual.search || actual.hash ||
+      actual.pathname !== expected.pathname.replace(/category\/\d+\/display\/1\/$/u, "")) return null;
+  const cells = nodes.filter(n => n.nodeName === "td" && cls(n, "kp-ing"));
+  if (cells.length > 1) return { conflict: true };
+  if (cells.length !== 1 || attr(cells[0], "colspan") !== "2" || cells[0].parentNode?.nodeName !== "tr") return null;
+  const cell = cells[0];
+  const table = cell.parentNode?.parentNode?.parentNode;
+  if (table?.nodeName !== "table") return null;
+  const elements = cell.childNodes.filter(n => n.tagName);
+  if (elements.length !== 2 || elements[0].nodeName !== "h3" || txt(elements[0]) !== "전성분" ||
+      elements[1].nodeName !== "p" || [...descendants(elements[1])].some(n =>
+      ["script", "style", "template", "noscript", "img", "iframe"].includes(n.nodeName))) return null;
+  const nameLabel = /^(제품명|상품명)$/u, sizeLabel = /^(내용물의)?(용량|중량|용량또는중량|용량및중량)$/u;
+  const key = s => s.replace(/\s+/gu, "");
+  const tablePairs = [...descendants(table)].filter(n => n.nodeName === "tr").flatMap(row => {
+    const cells = row.childNodes.filter(n => ["th","td"].includes(n.nodeName));
+    return cells.length === 2 && cells[0].nodeName === "th" && cells[1].nodeName === "td" ?
+      [[key(txt(cells[0])), txt(cells[1])]] : [];
+  });
+  const legalNames = tablePairs.filter(([k]) => k === "제품명").map(([,v]) => v);
+  const legalSizes = tablePairs.filter(([k]) => sizeLabel.test(k)).map(([,v]) => v);
+  const sellers = tablePairs.filter(([k]) => k === "화장품책임판매업자").map(([,v]) => key(v));
+  if (legalNames.length !== 1 || legalNames[0] !== rule.legal || legalSizes.length !== 1 ||
+      !rule.sizes.includes(legalSizes[0]) || sellers.length !== 1 || sellers[0] !== "(주)베스트이노베이션") return null;
+  for (const [k, values] of standardFields) {
+    if (nameLabel.test(k) && [...values].some(v => v !== rule.name && v !== rule.legal)) return null;
+    if (sizeLabel.test(k) && [...values].some(v => !rule.sizes.includes(v))) return null;
+  }
+  const allowedSizes = new Set(rule.sizes);
+  const sizes = [...standardFields].filter(([k]) => sizeLabel.test(k)).flatMap(([,v]) => [...v]);
+  if (!rule.sizes.every(v => sizes.includes(v)) || sizes.some(v => !allowedSizes.has(v))) return null;
+  const declaration = txt(elements[1]);
+  const extracted = declarationEvidence(new Map([["전성분", new Set([declaration])]]));
+  const standard = declarationEvidence(standardFields);
+  if (extracted.declarationState !== "single") return null;
+  if (standard.declarationState !== "absent" &&
+      (standard.declarationState !== "single" || standard.observedIngredientHash !== extracted.observedIngredientHash))
+    return { conflict: true };
+  const ingredientLabel = /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u;
+  const fields = new Map([...standardFields].filter(([k]) => !nameLabel.test(k) && !sizeLabel.test(k) && !ingredientLabel.test(k)));
+  fields.set("제품명", new Set([product.name]));
+  fields.set("용량", new Set([product.volume]));
+  fields.set("전성분", new Set([declaration]));
+  return { fields };
+}
+
+// These three Korean Nature Republic SKUs expose their statutory declaration in
+// the product-compose popup, while the legal table contains only its opener.
+// Bind the popup and both size displays to the exact domestic SKU before reading it.
+const natureRepublicPopupProducts = new Map([
+  ["listed:c5fbfbab9ee2b2819a452f7d", ["15065", "루트베리어 하이드로 토너", "500ml", "toner"]],
+  ["listed:26dcabf5db4dd8d196f5c1a5", ["15066", "루트베리어 리페어 세럼", "50ml", "serum"]],
+  ["listed:362e13595101911d2e2eb6e0", ["15350", "루트베리어 컴포트 크림", "80g", "moisturizer"]],
+]);
+function natureRepublicPopupFields(html, product, standardFields) {
+  const rule = natureRepublicPopupProducts.get(product.id);
+  if (!rule) return null;
+  const [sku, name, volume, category] = rule;
+  const official = `https://www.naturerepublic.com/goods/goods/view?no=${sku}`;
+  if (product.brand !== "네이처리퍼블릭" || product.sourceProductId !== sku ||
+      product.name !== `네이처리퍼블릭 ${name.replace(/^루트베리어/u, "루트 베리어")} ${volume}` ||
+      product.volume !== volume || product.category !== category || product.officialUrl !== official) return null;
+  const nodes = [...descendants(parse5.parse(html))];
+  const attr = (node, key) => node.attrs?.find(item => item.name === key)?.value;
+  const cls = (node, name) => attr(node, "class")?.split(/\s+/u).includes(name);
+  const txt = node => [...descendants(node)].filter(child => child.nodeName === "#text")
+    .map(child => child.value).join("").normalize("NFKC").replace(/\s+/gu, " ").trim();
+  const meta = key => nodes.filter(n => n.nodeName === "meta" && attr(n, "property") === key)
+    .map(n => attr(n, "content"));
+  const titleMatches = value => value === name || (sku === "15350" && value === "[NEW] " + name);
+  const urls = meta("og:url"), titles = meta("og:title");
+  if (urls.length !== 1 || urls[0] !== official || titles.length !== 1 || !titleMatches(titles[0])) return null;
+  const popups = nodes.filter(n => cls(n, "popup-product-compose"));
+  const bodies = nodes.filter(n => cls(n, "product-compose"));
+  if (popups.length > 1 || bodies.length > 1) return { conflict: true };
+  if (popups.length !== 1 || bodies.length !== 1) return null;
+  const body = bodies[0], parent = body.parentNode;
+  if (!cls(parent, "popup-content") || ![...descendants(popups[0])].includes(body)) return null;
+  const bodyTitles = parent.childNodes.filter(n => n.nodeName === "p" && cls(n, "title"));
+  const bodyElements = body.childNodes.filter(n => n.tagName);
+  if (bodyTitles.length !== 1 || !titleMatches(txt(bodyTitles[0])) || bodyElements.length !== 1 ||
+      !["p", "b"].includes(bodyElements[0].nodeName) ||
+      [...descendants(body)].some(n => n.tagName && !["div", "p", "b", "span"].includes(n.nodeName))) return null;
+  const tableRows = table => [...descendants(table)].filter(n => n.nodeName === "tr").flatMap(row => {
+    const cells = row.childNodes.filter(n => ["th", "td"].includes(n.nodeName));
+    return cells.length === 2 && cells[0].nodeName === "th" && cells[1].nodeName === "td"
+      ? [[txt(cells[0]).replace(/\s+/gu, ""), txt(cells[1]), cells[1]]] : [];
+  });
+  const tables = nodes.filter(n => n.nodeName === "table" && cls(n, "deliverinfo-table"))
+    .map(tableRows).filter(rows => rows.some(([k]) => k === "전성분"));
+  if (tables.length !== 1) return null;
+  const rows = tables[0];
+  const one = key => rows.filter(([k]) => k === key).map(([,v]) => v);
+  const names = one("상품명"), countries = one("제조국"), sellers = one("화장품책임판매업자"), makers = one("화장품제조업자");
+  const sizeLabel = /^(?:용량\/사이즈|(?:내용물의)?(?:용량|중량|용량또는중량|용량및중량))$/u;
+  const ruleSizes = rows.filter(([k]) => sizeLabel.test(k)).map(([,v]) => v);
+  const link = rows.filter(([k]) => k === "전성분").flatMap(([,v,cell]) =>
+    [...descendants(cell)].filter(n => n.nodeName === "a" && v === "전성분 상세보기" &&
+      attr(n, "onclick") === "NR.openPop('.popup-product-compose')"));
+  if (names.length !== 1 || names[0] !== name || countries.length !== 1 || countries[0] !== "한국" ||
+      sellers.length !== 1 || sellers[0] !== "네이처리퍼블릭" || makers.length !== 1 ||
+      !["코스맥스", "코스맥스(주)"].includes(makers[0]) || ruleSizes.length !== 1 ||
+      normalizeOfficialOfferVolume(ruleSizes[0]) !== volume || link.length !== 1) return null;
+  const nameLabel = /^(제품명|상품명)$/u;
+  const ingredientLabel = /^(전성분|화장품법에따라기재[·ㆍ]?표시하여야하는모든성분|화장품법에따라기재해야하는모든성분)$/u;
+  for (const [k, values] of standardFields) {
+    if (nameLabel.test(k) && [...values].some(v => v !== name && v !== product.name)) return null;
+    if (sizeLabel.test(k) && [...values].some(v => normalizeOfficialOfferVolume(v) !== volume)) return null;
+  }
+  const observedSizes = standardFields.get("용량/사이즈") ?? new Set();
+  if (observedSizes.size !== 1 || normalizeOfficialOfferVolume([...observedSizes][0]) !== volume) return null;
+  const declaration = txt(bodyElements[0]);
+  const actual = declarationEvidence(new Map([["전성분", new Set([declaration])]]));
+  if (actual.declarationState !== "single") return null;
+  // Only the exact opener label is replaced. Any separate real declaration must agree.
+  const competing = new Map([...standardFields].filter(([k]) => ingredientLabel.test(k))
+    .map(([k,vals]) => [k, new Set([...vals].filter(v => k !== "전성분" || v !== "전성분 상세보기"))])
+    .filter(([,vals]) => vals.size));
+  const other = declarationEvidence(competing);
+  if (other.declarationState !== "absent" &&
+      (other.declarationState !== "single" || other.observedIngredientHash !== actual.observedIngredientHash)) return { conflict: true };
+  const fields = new Map([...standardFields].filter(([k]) => !nameLabel.test(k) && !sizeLabel.test(k) && !ingredientLabel.test(k)));
+  fields.set("제품명", new Set([product.name]));
+  fields.set("용량", new Set([volume]));
+  fields.set("전성분", new Set([declaration]));
+  return { fields };
+}
+
 export function analyzeOfficialFormula(html, product) {
   const prefixes = [product.brand, product.brandAlias].filter(Boolean).map(normalize)
     .filter(Boolean).sort((a, b) => b.length - a.length);
@@ -812,10 +1020,20 @@ export function analyzeOfficialFormula(html, product) {
   if (product.id === "listed:ad2c21b50aca72b095d2b402" && !ultraV?.fields && declarationEvidence(standardFields).declarationState !== "conflicting")
     return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields),
       identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
-  const standardEvidence = declarationEvidence(purito?.fields ?? toun28?.fields ?? tirtir?.fields ?? ultraV?.fields ?? standardFields);
+  const kopher = kopherReviewedFields(html, product, standardFields);
+  if (kopher?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
+  if (kopherReviewedProducts.has(product.id) && !kopher?.fields && declarationEvidence(standardFields).declarationState !== "conflicting")
+    return { ...unresolvedFormula("identity_fields_mismatch", "reverify_current_label"), ...declarationEvidence(standardFields),
+      identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
+  const natureRepublic = natureRepublicPopupFields(html, product, standardFields);
+  if (natureRepublic?.conflict) return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), declarationState: "conflicting" };
+  if (natureRepublicPopupProducts.has(product.id) && !natureRepublic?.fields)
+    return { ...unresolvedFormula("brand_specific_identity_or_disclosure_unresolved", "inspect_brand_parser_and_exact_sku"), ...declarationEvidence(standardFields),
+      identityDiagnostic: identityFieldDiagnostics(standardFields, product, identity, normalizeOfficialOfferVolume) };
+  const standardEvidence = declarationEvidence(purito?.fields ?? toun28?.fields ?? tirtir?.fields ?? ultraV?.fields ?? kopher?.fields ?? natureRepublic?.fields ?? standardFields);
   if (standardEvidence.declarationState === "conflicting")
     return { ...unresolvedFormula("ingredient_declarations_conflicting", "compare_official_declarations"), ...standardEvidence };
-  let fields = purito?.fields ?? toun28?.fields ?? tirtir?.fields ?? ultraV?.fields ?? standardFields;
+  let fields = purito?.fields ?? toun28?.fields ?? tirtir?.fields ?? ultraV?.fields ?? kopher?.fields ?? natureRepublic?.fields ?? standardFields;
   fields = reviewedDuplicateIdentityFields(product, fields, identity);
   if (product.brand === "파파레서피") fields = papaRecipeReviewedFields(product, identity, fields);
   if (product.brand === "아이레시피") fields = irecipeCeraCreamFields(html, product, standardFields);

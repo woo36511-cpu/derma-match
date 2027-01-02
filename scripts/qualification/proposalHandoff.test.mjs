@@ -8,7 +8,8 @@ import {recover} from './recoverProposal.mjs';
 const f={name:'test',category:'toner',volume:'50ml',sourceUrl:'https://example.org',ingredients:['water']};
 const hash=digest(JSON.stringify([f.name,f.category,f.volume,f.sourceUrl,f.ingredients]));
 const row={lookupId:'eligible',formulaHash:hash,status:'reviewed_basic'};
-const held=Object.keys(holds).map(lookupId=>({...row,lookupId}));
+const axisId='listed:3ece0d2bd67c03c9c2e2818a';
+const held=Object.keys(holds).filter(id=>id!==axisId).map(lookupId=>({...row,lookupId}));
 const base={records:[{lookupId:'prior'}],version:1};
 const proposal=added=>({added,registry:{...base,records:[...base.records,...added]}});
 const select=p=>selectProposal('basic',p,base,{eligible:f});
@@ -17,6 +18,18 @@ test('the 15 unresolved rows stay held including changed fingerprints',()=>{
   assert.equal(Object.values(holds).filter(x=>x==='#1254').length,7);
   const result=select(proposal(held));
   assert.equal(result.held.length,15); assert.deepEqual(result.added,[]);assert.deepEqual(result.registry,base);
+});
+test('AXIS-Y SKU 45 stays independently held even after a changed fingerprint',()=>{
+  assert.equal(Object.keys(holds).length,16);
+  assert.equal(holds[axisId],'#1432');
+  const disputed={...row,lookupId:axisId,formulaHash:'f'.repeat(64)};
+  const input=proposal([disputed,row]);
+  const before=JSON.stringify(input);
+  const result=select(input);
+  assert.deepEqual(result.held,[{lookupId:axisId,reason:'#1432'}]);
+  assert.deepEqual(result.added,[row]);
+  assert.deepEqual(result.registry,proposal([row]).registry);
+  assert.equal(JSON.stringify(input),before);
 });
 test('mixed 26 rows retain only 11 planner rows unchanged in order',()=>{
   const rows=Array.from({length:11},(_,i)=>({...row,lookupId:'product:'+i}));
