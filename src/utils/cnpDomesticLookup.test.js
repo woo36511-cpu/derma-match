@@ -1,3 +1,6 @@
+import { createHash } from "crypto";
+import publishedFormulas from "../data/verifiedRoutineFormulas.json";
+import recheckArchive from "../data/formulaRecheckArchive.json";
 import { readOfficialFormula } from "../services/officialCosmetics";
 import { getCurrentRoutineProduct, makeCurrentRoutineEntry } from "./currentRoutineReview";
 import { exactRoutineLookupProducts, getRoutineLookupProduct, searchRoutineProducts } from "./routineLookup";
@@ -414,6 +417,44 @@ const expectedListings = [
   }
 ];
 
+// A fresh identity hold must not publish the prior declaration. Preserve and
+// replay the exact historical assertion separately, as for other archive holds.
+function assertCnp1995HistoricalHold(product, expectedFormula) {
+  const id = "listed:80a778ed0ecd05501506e24c";
+  const evidenceHash = "4d8b2a772c9795d90b5cfd8c7d4ba8474ea29b29f903cc297687ca9fa20ed6b1";
+  const archived = recheckArchive.products[id];
+  expect(product).toMatchObject({ id, sourceProductId: "1995", category: "toner", volume: "100ml" });
+  expect(archived).toMatchObject({ eligibility: "review_only", currentlyActive: false });
+  expect(archived.latestRecheck).toMatchObject({
+    reason: "full_formula_or_identity_unconfirmed",
+    failureReason: "identity_fields_mismatch",
+    retryAction: "reverify_current_label",
+    previousEvidenceHash: evidenceHash,
+    sourceUrl: product.listingUrl,
+  });
+  expect(Date.parse(archived.latestRecheck.attemptedAt)).toBeGreaterThanOrEqual(Date.parse("2027-01-02T06:38:12.499Z"));
+  const historical = archived.versions[evidenceHash].previousVerified;
+  expect(historical).toMatchObject({
+    name: product.name, category: "toner", volume: "100ml", sourceUrl: product.listingUrl,
+    evidenceUrl: product.listingUrl, checkedAt: "2026-12-20T19:47:00Z", hydrationSignal: true,
+  });
+  expect(historical.ingredients).toHaveLength(36);
+  expect(createHash("sha256").update(JSON.stringify(historical)).digest("hex")).toBe(evidenceHash);
+  expect(Object.hasOwn(publishedFormulas, id)).toBe(false);
+  expect(readOfficialFormula(null, product)).toBeNull();
+  publishedFormulas[id] = historical;
+  let replayed;
+  try {
+    replayed = readOfficialFormula(null, product, Date.parse(historical.checkedAt));
+  } finally {
+    delete publishedFormulas[id];
+  }
+  expect(replayed).toBe(historical);
+  expect(replayed).toEqual(expectedFormula);
+  expect(readOfficialFormula(null, product)).toBeNull();
+  return null;
+}
+
 test.each(expectedListings)("keeps CNP SKU $sourceProductId searchable without recommendation approval", ({ id, category, volume, sourceProductId }) => {
   const product = getRoutineLookupProduct(id);
   const query = `${product.name} ${volume}`;
@@ -429,7 +470,10 @@ test.each(expectedListings)("keeps CNP SKU $sourceProductId searchable without r
     ? expect.objectContaining({ category, volume, sourceUrl: product.listingUrl, ingredients: expectedIngredients })
     : null;
 
-  expect(formula).toEqual(expectedFormula);
+  const publicationExpectation = id === "listed:80a778ed0ecd05501506e24c" && formula === null
+    ? assertCnp1995HistoricalHold(product, expectedFormula)
+    : expectedFormula;
+  expect(formula).toEqual(publicationExpectation);
   expect(getRankedProductCandidates(category, 20).map(candidate => candidate.id)).not.toContain(id);
 });
 
