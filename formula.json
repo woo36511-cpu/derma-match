@@ -1555,6 +1555,8 @@
     "lookup:beplain:165": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -1569,25 +1571,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T18:59:20.447Z",
       "name": "비플레인 녹두 밀크 필링 젤",
       "volume": "120ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=165",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:biodance:138": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -2819,7 +2808,7 @@
       "name": "더랩바이블랑두 올리고 히알루론산 부스팅 앰플",
       "volume": "30ml",
       "officialUrl": "https://blancdoux.com/product/%EC%98%AC%EB%A6%AC%EA%B3%A0-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%B6%80%EC%8A%A4%ED%8C%85-%EC%95%B0%ED%94%8C-30ml/34/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -15189,12 +15178,12 @@
       "name": "이즈앤트리 체스트넛 바하 09 클리어 토너",
       "volume": "200ml",
       "officialUrl": "https://isntree.com/product/%EC%B2%B4%EC%8A%A4%ED%8A%B8%EB%84%9B-%EB%B0%94%ED%95%98-09-%ED%81%B4%EB%A6%AC%EC%96%B4-%ED%86%A0%EB%84%88-200ml/179/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T23:49:59.994Z",
+      "lastAttemptAt": "2027-01-02T05:44:15.925Z",
       "lastAttemptEvidence": {
         "declarationState": "absent",
         "observedIngredientHash": null,
@@ -33231,7 +33220,7 @@
       "name": "편강율 딥 클렌징 오일",
       "volume": "290ml",
       "officialUrl": "https://pyunkangyul.com/product/%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-290ml/189/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -36614,7 +36603,7 @@
       "name": "로벡틴 진정재생 카밍 연꽃수 크림",
       "volume": "60ml",
       "officialUrl": "https://rovectin.co.kr/product/%EC%A7%84%EC%A0%95%EC%9E%AC%EC%83%9D-%EC%B9%B4%EB%B0%8D-%EC%97%B0%EA%BD%83%EC%88%98-%ED%81%AC%EB%A6%BC-60ml/215/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -39565,18 +39554,30 @@
     "lookup:sidmool:77086": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "declarationState": "absent",
-      "formulaChanged": false,
       "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-01T08:33:01.282Z",
-      "unresolvedSince": "2026-12-31T10:31:02.729Z",
+      "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "32g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "시드물 닥터트럽 레티놀 1.1 세럼",
       "volume": "32g",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77086",
-      "attemptedAt": "2027-01-01T08:33:01.282Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:sidmool:77089": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -42645,7 +42646,7 @@
       "name": "스킨1004 마다가스카르 센텔라 토닝 토너",
       "volume": "210ml",
       "officialUrl": "https://www.skin1004korea.com/product/%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%8B%9D-%ED%86%A0%EB%84%88-210ml/271/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -44754,7 +44755,7 @@
       "name": "스킨푸드 감자 마데카소사이드 흔적 진정 세럼",
       "volume": "50ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=10323704",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -63623,12 +63624,12 @@
       "name": "제이엠솔루션 윤광 플라워 선 스틱 로즈",
       "volume": "21g",
       "officialUrl": "https://jmsolution.com/product/detail.html?product_no=997",
-      "attemptedAt": "2027-01-01T23:29:23.202Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "full_formula_or_identity_unconfirmed",
       "lastAttemptFailureReason": "identity_fields_missing_or_unparseable",
-      "lastAttemptAt": "2027-01-01T23:29:23.202Z",
+      "lastAttemptAt": "2027-01-02T05:44:15.925Z",
       "lastAttemptEvidence": {
         "declarationState": "absent",
         "observedIngredientHash": null,
@@ -67976,7 +67977,7 @@
       "name": "프레쥬 어성초 포어 멜팅 클렌징 오일",
       "volume": "210ml",
       "officialUrl": "https://fraijour.co.kr/product/%ED%94%84%EB%A0%88%EC%A5%AC-%EC%96%B4%EC%84%B1%EC%B4%88-%ED%8F%AC%EC%96%B4-%EB%A9%9C%ED%8C%85-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-210ml/190/",
-      "attemptedAt": "2027-01-01T23:49:59.994Z",
+      "attemptedAt": "2027-01-02T05:44:15.925Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -120185,19 +120186,14 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:77086",
       "lookup:sidmool:77089",
       "lookup:sidmool:77090",
-      "lookup:jmsolution:997",
-      "lookup:skinfood:10323704",
       "lookup:skinfood:1526",
       "lookup:skinfood:1527",
       "lookup:torriden:2468",
       "lookup:torriden:2469",
-      "lookup:beplain:165",
       "lookup:beplain:34",
       "lookup:beplain:89",
-      "lookup:blancdoux:34",
       "lookup:blancdoux:37",
       "lookup:blancdoux:41",
       "lookup:blancdoux:47",
@@ -120214,10 +120210,8 @@
       "lookup:easydew:2843",
       "lookup:easydew:2877",
       "lookup:embryolisse:30",
-      "lookup:fraijour:190",
       "lookup:fraijour:195",
       "lookup:haedals:65",
-      "lookup:isntree:179",
       "lookup:isntree:19",
       "lookup:isntree:241",
       "lookup:isntree:25",
@@ -120266,10 +120260,8 @@
       "lookup:neogen:1099",
       "lookup:neogen:1100",
       "lookup:primera:85",
-      "lookup:pyunkangyul:189",
       "lookup:pyunkangyul:195",
       "lookup:rejuran:1019",
-      "lookup:rovectin:215",
       "lookup:rovectin:309",
       "lookup:rovectin:326",
       "lookup:rovectin:367",
@@ -120288,7 +120280,6 @@
       "lookup:sioris:55",
       "lookup:sioris:56",
       "lookup:sioris:87",
-      "lookup:skin1004:271",
       "lookup:skin1004:331",
       "lookup:skinnlab:66",
       "lookup:skinnlab:67",
