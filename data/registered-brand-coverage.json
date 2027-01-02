@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:13:42Z",
+  "updatedAt": "2027-01-02T08:52:08Z",
   "baseCommit": "6848964fb4898837c90deb9ab59cf99d9ab56a6e",
   "queue": [
     {
@@ -115727,6 +115727,162 @@
         ],
         "next": "Use regular publication slot; current main verified before requesting; no duplicate."
       }
+    },
+    "latestBrandAudit20270102_1751": {
+      "checkedAt": "2027-01-02T08:52:08Z",
+      "main": "43582120512acf800f5d3d959a20417407ff3cf0",
+      "brandDiscovery": {
+        "run": 53268610595,
+        "artifact": 18453737714,
+        "zipSha256": "0149a48deb1764207510f62b8ef1e8b600a2cc8009e2acd2703d20069996b645",
+        "priorArtifact": 18450094827,
+        "productIds": 4393,
+        "added": 0,
+        "removed": 0,
+        "changedProductRows": 0,
+        "configuredCoverage": 177
+      },
+      "regularPublication": {
+        "run": 53267894392,
+        "actualCheckout": "bb1a0f4850b9ebeeb95787650746be11a74b63bc",
+        "conclusion": "failure",
+        "diagnosticArtifact": 18452729119,
+        "sourceRun": 53260478411,
+        "searchChecks": "72/72; no changes",
+        "photoChecks": "18/18; no changes",
+        "formulaCandidate": {
+          "activeBefore": 698,
+          "staged": 659,
+          "held": 39,
+          "firstFailure": "src/utils/kopherDomesticFormula.test.js",
+          "failBeforeBail": 4,
+          "passBeforeBail": 275,
+          "suitesPassedBeforeBail": 22
+        },
+        "rerunRequested": false
+      },
+      "production": {
+        "id": "dpl_7CtVQ928c3Z5P4zJetX7u8Nyaf1h",
+        "sha": "43582120512acf800f5d3d959a20417407ff3cf0",
+        "alias": "dearsince.vercel.app",
+        "readyState": "READY",
+        "requestAt": "2027-01-02T08:47:48.726Z",
+        "readyAt": "2027-01-02T08:48:31.729Z",
+        "priorRequestAt": "2027-01-01T21:43:52.504Z",
+        "kstRequestsToday": 2,
+        "minimumWaitSeconds": 21600,
+        "nextEligibleAt": "2027-01-02T14:47:48.726Z",
+        "guard": {
+          "in_progress": 0,
+          "queued": 0,
+          "waiting": 0,
+          "requested": 0,
+          "pending": 0
+        },
+        "appCi": 53268730051,
+        "qualificationCi": [
+          53268730028,
+          53273692803
+        ],
+        "newMigrations": 0,
+        "visibleSearchBefore": 9509,
+        "visibleSearchAfter": 9515,
+        "verifiedExactSearchIds": [
+          "listed:e1bb2bf5e95bfdc7703774ab",
+          "listed:cef86f6d82570f97da5af713",
+          "listed:140eb662d3f503a0e18cd813",
+          "listed:6a31458b332c4d8a7eff7160",
+          "listed:e31ca07032004beb348f2b5d",
+          "listed:fbd34e2c165b47c440d1c758"
+        ],
+        "verifiedAddButtons": 6,
+        "storedDataReadWrite": "public search only; existing browser profile showed prior records, no personal state writes",
+        "fullNewFeatureCoverage": false
+      },
+      "searchNext": {
+        "status": "open, pending current head CI",
+        "rows": [
+          {
+            "id": "listed:560d1b3e345485d0df2ca4e4",
+            "name": "아이소이 네버드라잉 얼티미트 크림 (블랙라벨크림)",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "moisturizer",
+            "volume": "50ml",
+            "sourceProductId": "1325",
+            "listingUrl": "https://www.isoi.co.kr/product/goods_detail?goods_no=1325",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:9db467f21168c0ccd85ee8ec",
+            "name": "아이소이 모이스춰라이ZIP 크림앰플",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "serum",
+            "volume": "70ml",
+            "sourceProductId": "1000038678150",
+            "listingUrl": "https://emart.ssg.com/item/itemView.ssg?itemId=1000038678150&salestrNo=6005&siteNo=6001",
+            "listingOnly": true,
+            "formulaVerified": false
+          },
+          {
+            "id": "listed:07cd07ce138a1d02506dd38e",
+            "name": "아이소이 모이스춰라이ZIP 크림 (고강력압축보습제)",
+            "brand": "아이소이",
+            "brandAlias": "ISOI",
+            "category": "moisturizer",
+            "volume": "45g",
+            "sourceProductId": "1000014713511",
+            "listingUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000014713511&salestrNo=6005&siteNo=6004",
+            "listingOnly": true,
+            "formulaVerified": false
+          }
+        ],
+        "retailBefore": 5063,
+        "retailAfterProposed": 5066,
+        "localTests": "10/10 exact same two blobs",
+        "officialSources": [
+          {
+            "sku": "1325",
+            "id": "listed:560d1b3e345485d0df2ca4e4",
+            "detail": "https://www.isoi.co.kr/product/goods_detail?ct=40&goods_no=1325",
+            "corroboration": "https://mall.shinsegae.com/item/itemView.ssg?itemId=1000883284795&salestrNo=6005&siteNo=6004",
+            "fullFormulaDisclosed": true,
+            "imageCandidate": "https://cfront.isoi.co.kr/img_isoi/product/thumb/1325_20261001141222.png"
+          },
+          {
+            "sku": "1000038678150",
+            "id": "listed:9db467f21168c0ccd85ee8ec",
+            "detail": "https://emart.ssg.com/item/itemView.ssg?itemId=1000038678150&salestrNo=6005&siteNo=6001",
+            "corroboration": "https://www.glowpick.com/products/128450/details",
+            "fullFormulaDisclosed": false,
+            "imageCandidate": "https://sitem.ssgcdn.com/50/81/67/item/1000038678150_i1_1200.jpg",
+            "imageAccess": "not verified",
+            "responsibleSeller": "자연인",
+            "manufacturer": "다비드화장품"
+          },
+          {
+            "sku": "1000014713511",
+            "id": "listed:07cd07ce138a1d02506dd38e",
+            "detail": "https://www.ssg.com/item/itemView.ssg?itemId=1000014713511&salestrNo=6005&siteNo=6004",
+            "fullFormulaDisclosed": false,
+            "imageCandidate": "https://sitem.ssgcdn.com/11/35/71/item/1000014713511_i1_1200.jpg",
+            "imageAccess": "not verified",
+            "responsibleSeller": "자연인",
+            "manufacturer": "다비드화장품"
+          }
+        ],
+        "formulaIntakes": 3,
+        "photoIntakes": 3,
+        "operatingVerified": 0,
+        "pr": 1485,
+        "head": "ea89de4e9590db08083ad6b5423b0413cf856a09",
+        "base": "43582120512acf800f5d3d959a20417407ff3cf0",
+        "photoIntakeCommit": "7d9010357b7b50e521629b28daa6a82a5053a434",
+        "formulaIntakeCommit": "3c180ab808dcbf5bac80af509cb28a3f24f0ab54"
+      },
+      "next": "Check current head CI and main publication guard before search PR merge. Existing exact formula replay and active holds remain owned by formula review. Next production request observes 6-hour minimum and standard slot."
     }
   },
   "queueExclusions": {
