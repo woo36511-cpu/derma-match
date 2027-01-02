@@ -39,8 +39,13 @@ function getDetailImages(html) {
 }
 
 export function readOfficialProductFields(html) {
+  return readOfficialProductFieldsFromDocument(parse5.parse(html));
+}
+
+// Share the same document with the brand adapter without changing the HTML API.
+export function readOfficialProductFieldsFromDocument(document) {
   const fields = new Map();
-  for (const row of walk(parse5.parse(html))) {
+  for (const row of walk(document)) {
     const [label, value, extra] = (row.childNodes ?? []).filter(node =>
       row.nodeName === "tr" ? ["th", "td"].includes(node.nodeName) : row.nodeName === "dl" && ["dt", "dd"].includes(node.nodeName));
     if (!label || !value || extra) continue;
