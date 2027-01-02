@@ -2,6 +2,7 @@ import { declarationEvidence, identityFieldDiagnostics } from "../formula-review
 import { normalizeOfficialOfferVolume } from "../watch-roundlab-catalog.mjs";
 import { extractOfficialFormula } from "../../server/officialCosmetics.mjs";
 import { descendants } from "./dom.mjs";
+import { reviewedOfficialOfferFields } from "./officialOffer.mjs";
 import { kopherReviewedFields } from "./kopher.mjs";
 import { natureRepublicPopupFields } from "./natureRepublic.mjs";
 import { puritoReviewedFields, toun28ReviewedFields, tirtirReviewedFields } from "./statutory.mjs";
@@ -16,6 +17,7 @@ export function unresolvedFormula(reason, retryAction) {
 // Preserve the existing order of diagnostic precedence. Only TOUN28 used the
 // normal table fallback after a failed reviewed-panel match.
 const readers = new Map([
+  ["phymongsheOffer", reviewedOfficialOfferFields], ["wellageOffer", reviewedOfficialOfferFields],
   ["kopher", kopherReviewedFields], ["natureRepublic", natureRepublicPopupFields],
   ["purito", puritoReviewedFields], ["toun28", toun28ReviewedFields],
   ["tirtir", tirtirReviewedFields], ["ultraV", ultraVFields],
