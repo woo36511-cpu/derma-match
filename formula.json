@@ -11054,6 +11054,8 @@
     "lookup:dalba:1000000069": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -11068,25 +11070,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-02T12:24:04.749Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-02T04:12:04.602Z",
       "name": "달바 워터풀 마일드 선크림",
       "volume": "50ml",
       "officialUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000069",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:dalba:1000000072": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -44860,8 +44849,6 @@
     "lookup:sidmool:76971": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -44878,12 +44865,25 @@
           "allMatchExpected": true
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-02T13:54:36.712Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T14:29:39.691Z",
       "name": "시드물 디 라인 소프트 크림",
       "volume": "200ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=76971",
-      "attemptedAt": "2027-01-01T14:29:39.691Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
+      "formulaGuardVersion": 1
     },
     "lookup:sidmool:76974": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -46726,8 +46726,6 @@
     "lookup:sidmool:77165": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
-      "retryAction": "inspect_official_identity",
-      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -46744,12 +46742,25 @@
           "allMatchExpected": true
         }
       },
+      "declarationState": "absent",
+      "formulaChanged": false,
+      "retryAction": "inspect_official_identity",
+      "lastAttemptStatus": "official_source_unavailable",
+      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
+      "lastAttemptAt": "2027-01-02T13:54:36.712Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      },
+      "unresolvedSince": "2027-01-01T14:29:39.691Z",
       "name": "시드물 스킨소스 베타-글루칸 앰플",
       "volume": "12ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77165",
-      "attemptedAt": "2027-01-01T14:29:39.691Z",
-      "formulaGuardVersion": 1,
-      "formulaChanged": false
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
+      "formulaGuardVersion": 1
     },
     "lookup:sidmool:77166": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -53441,7 +53452,7 @@
       "retryAction": "inspect_official_identity",
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-02T12:24:04.749Z",
+      "lastAttemptAt": "2027-01-02T13:54:36.712Z",
       "lastAttemptEvidence": {
         "declarationState": null,
         "observedIngredientHash": null,
@@ -53453,7 +53464,7 @@
       "name": "쏘내추럴 레드 필 팅글 세럼",
       "volume": "11ml",
       "officialUrl": "https://www.sonatural.co.kr/shop/shopdetail.html?branduid=2172454",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1
     },
     "lookup:sonatural:2172465": {
@@ -54624,7 +54635,7 @@
       "name": "토리든 더메이징 NAD 세럼",
       "volume": "30ml",
       "officialUrl": "https://torriden.com/goods/goods_view.php?goodsNo=2324",
-      "attemptedAt": "2027-01-02T04:12:04.602Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -84749,7 +84760,7 @@
       "name": "[비타민B3]SVR 하이드라 B3 앰플 30ml [기획/단품]",
       "volume": "30ml",
       "officialUrl": "https://m.shinsegaev.com/goods/initDetailGoods.siv?goods_no=2505704287&partnerNm=SVGG0001",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "lastFormulaHash": "6468978b691d4e7dc6e839c801882ff2c26086f8314cc3c229332ae153d3bdbb",
       "formulaChanged": false
     },
@@ -113992,7 +114003,7 @@
       "name": "미샤 타임 레볼루션 프라임스템100 리프팅 세럼",
       "volume": "50ml",
       "officialUrl": "https://www.ableshop.kr/product/goods/view-goods?goodsId=BO00112473",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ff951d8fa293e329bd390a833fa257ae4f537e62641ad71742c3c82c1c7bd942",
       "formulaChanged": false
@@ -125106,7 +125117,7 @@
       "name": "토니모리 그린티 수분 크림",
       "volume": "60ml",
       "officialUrl": "https://tonymoly.com/products/green-tea-moisturizing-cream.do?i_sProductcd=TM20250917000151430",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "d3a0419f4fc079793a1054fdbf70fefb42bf053bfb9ae3ec6d4a2207b8a84e24",
       "formulaChanged": false
@@ -125354,7 +125365,7 @@
       "name": "톤28 시카 PDRN 미셀라 클렌징 워터",
       "volume": "300ml",
       "officialUrl": "https://www.toun28.com/renew/product/1499",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "b00fe765eb469096a31fb1d3087e39e0853e3c0db86816dd19f1070c0e0f20ad",
       "formulaChanged": false
@@ -130718,7 +130729,7 @@
       "name": "퓨리토 서울 원더 릴리프 센텔라 토너 언센티드",
       "volume": "200ml",
       "officialUrl": "https://purito.com/ko/product/%EC%9B%90%EB%8D%94-%EB%A6%B4%EB%A6%AC%ED%94%84-%EC%84%BC%ED%85%94%EB%9D%BC-%ED%86%A0%EB%84%88-%EC%96%B8%EC%84%BC%ED%8B%B0%EB%93%9C/",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T13:54:36.712Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "281746ff464722f1e2193867a6855768cae8673762cb5a729901f602d1229acc",
       "formulaChanged": false
@@ -132197,11 +132208,8 @@
   },
   "resume": {
     "remaining": [
-      "lookup:sidmool:76971",
-      "lookup:sidmool:77165",
       "lookup:sidmool:77166",
       "lookup:sidmool:77168",
-      "lookup:torriden:2324",
       "lookup:torriden:2325",
       "lookup:torriden:416",
       "lookup:torriden:449",
@@ -132220,7 +132228,6 @@
       "lookup:christina:105",
       "lookup:christina:107",
       "lookup:christina:108",
-      "lookup:dalba:1000000069",
       "lookup:dalba:1000000072",
       "lookup:dalba:1000000312",
       "lookup:dalba:1000000387",
@@ -132232,14 +132239,12 @@
       "lookup:mildlab:401",
       "lookup:mildlab:674",
       "lookup:mildlab:675",
-      "lookup:sonatural:2172454",
       "listed:c97c4dc1ac4ece929f92c8b1",
       "listed:91007ce1c961607b18de17d6",
       "listed:70b05d484274b6a91e8a767e",
       "listed:34c02b8700ed394b0d17c66a",
       "listed:664a5bbeb3648aa85508aa91",
       "listed:dc8b8ff0f503b0788e269dd7",
-      "listed:1e4c6f9ae53cc6a64492c126",
       "listed:2d1f8c45a44a9aea119fbd23",
       "listed:669e0a165326ad49e99ff7e1",
       "listed:c5fbfbab9ee2b2819a452f7d",
@@ -132248,18 +132253,14 @@
       "listed:6f2763773eb3d933255ed3d0",
       "listed:d1dd1f9dc0b488f1c4eaca61",
       "listed:12597ebfb39bbde23df2ac81",
-      "listed:1d11ff4480bee443637721f3",
       "listed:110beb90b8263bbb27ab4687",
       "listed:96a74609f927382bc12610fc",
       "listed:53ee1b28a1d0d8c0d9adc864",
-      "listed:c961cc1dbbecdf627795aeef",
       "listed:d5f4582fb7a454fd9419efb3",
-      "listed:d535a0e52a853fdd4622c8fe",
       "listed:f468f4efc2fa24627c330286",
       "listed:036844a126de0025d97b2625",
       "listed:2b2df789210f0bd5c2bc3c6c",
       "listed:b8f77560d2abd8a00fb349e8",
-      "listed:086400a1745c1b1811423eeb",
       "listed:8664c330f89ee9f6ac14078e",
       "listed:6ecd42abffa6a7ad7fc98a7d",
       "listed:2b62882fc63c04dbcc79bd05",
