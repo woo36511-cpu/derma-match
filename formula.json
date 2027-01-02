@@ -2254,6 +2254,8 @@
     "lookup:beplain:10739403": {
       "status": "full_formula_or_identity_unconfirmed",
       "failureReason": "identity_fields_missing_or_unparseable",
+      "retryAction": "inspect_official_identity",
+      "declarationState": "absent",
       "identityDiagnostic": {
         "names": {
           "count": 0,
@@ -2268,25 +2270,12 @@
           "allMatchExpected": false
         }
       },
-      "declarationState": "absent",
-      "formulaChanged": false,
-      "retryAction": "inspect_official_identity",
-      "lastAttemptStatus": "official_source_unavailable",
-      "lastAttemptFailureReason": "robots_unavailable_or_invalid",
-      "lastAttemptAt": "2027-01-02T12:24:04.749Z",
-      "lastAttemptEvidence": {
-        "declarationState": null,
-        "observedIngredientHash": null,
-        "verifiedCandidateHash": null,
-        "formulaChanged": false,
-        "identityDiagnostic": null
-      },
-      "unresolvedSince": "2027-01-01T23:29:23.202Z",
       "name": "비플레인 시카테롤 히알루로닉 딥 클렌징 폼",
       "volume": "120ml",
       "officialUrl": "https://beplain.co.kr/shop/shopdetail.html?branduid=10739403",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
-      "formulaGuardVersion": 1
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
+      "formulaGuardVersion": 1,
+      "formulaChanged": false
     },
     "lookup:beplain:10739438": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -11244,7 +11233,7 @@
       "name": "달바 비타 토닝 세럼 토너 나이아신아마이드 5퍼센트",
       "volume": "180ml",
       "officialUrl": "https://www.dalba.co.kr/goods/goods_view.php?goodsNo=1000000581",
-      "attemptedAt": "2027-01-02T13:54:36.712Z",
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -46889,7 +46878,7 @@
       "name": "시드물 노니 수분 에센셜",
       "volume": "165ml",
       "officialUrl": "https://www.sidmool.com/shop/shopdetail.html?branduid=77184",
-      "attemptedAt": "2027-01-01T15:59:31.038Z",
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -51239,7 +51228,7 @@
       "name": "스킨푸드 블랙슈가 퍼펙트 첫세럼 더 에센셜 부스터",
       "volume": "150ml",
       "officialUrl": "https://www.theskinfood.com/shop/shopdetail.html?branduid=12305",
-      "attemptedAt": "2027-01-02T06:38:12.499Z",
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -84219,7 +84208,7 @@
       "name": "구달 피오니 펩타이드 주름 흔적 에센스 미스트",
       "volume": "50ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/0000005789",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "2854b9a8ee031d44be42dd3730f83df9cad7bb1ad32affcb78185c7a4d0137df",
       "formulaChanged": false
@@ -85475,7 +85464,7 @@
       "name": "[주름개선] 구달 청귤 비타C 나이아신아마이드 10 흔적 앰플 30ml",
       "volume": "30ml",
       "officialUrl": "https://clubclio.co.kr/shop/goodsView/6241",
-      "attemptedAt": "2027-01-02T12:24:04.749Z",
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "d91d10ef691611f483ad47c2edb27d3ceee256d06f85cf2edf9d895b39ed8047",
       "formulaChanged": false
@@ -124980,93 +124969,13 @@
       "formulaChanged": false
     },
     "listed:d5f4582fb7a454fd9419efb3": {
-      "status": "formula_analysis_ready_for_review",
-      "ingredients": [
-        "정제수",
-        "다이프로필렌글라이콜",
-        "글리세린",
-        "펜타에리스리틸테트라아이소스테아레이트",
-        "프로판다이올",
-        "폴리글리세린-3",
-        "마카다미아씨오일",
-        "하이드록시아세토페논",
-        "하이드록시에틸아크릴레이트/소듐아크릴로일다이메틸타우레이트코폴리머",
-        "하이드로제네이티드폴리(C6-14올레핀)",
-        "하이드로제네이티드폴리데센",
-        "에틸헥실글리세린",
-        "알란토인",
-        "스타이렌/브이피코폴리머",
-        "판테놀",
-        "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
-        "트로메타민",
-        "리모넨",
-        "소듐파이테이트",
-        "리날룰",
-        "폴리솔베이트60",
-        "솔비탄아이소스테아레이트",
-        "라반딘오일",
-        "센티드제라늄꽃오일",
-        "멕시칸주니퍼오일",
-        "아이소펜틸다이올",
-        "라벤더오일",
-        "부틸렌글라이콜",
-        "병풀추출물",
-        "레몬껍질오일",
-        "폴리글리세릴-4올리에이트",
-        "세라마이드엔피(5,000 ppb)",
-        "수크로오스팔미테이트",
-        "1,2-헥산다이올"
-      ],
-      "hash": "06cecdb8bac83d473df3125e0e353b06f4c8f675e534431222841b8c3395990c",
-      "declarationState": "single",
-      "observedIngredientHash": "06cecdb8bac83d473df3125e0e353b06f4c8f675e534431222841b8c3395990c",
-      "ingredientSignals": [
-        {
-          "ingredient": "판테놀",
-          "concerns": [
-            "민감",
-            "건조",
-            "진정"
-          ],
-          "possibleFit": "피부가 쉽게 붉어지거나 예민하고 건조함도 함께 느끼는 편",
-          "caution": "강한 트러블 개선 성분은 아니라서 주된 목적이 피지 관리면 다른 성분과 함께 보는 게 좋음"
-        }
-      ],
-      "productFitReview": {
-        "texture": {
-          "status": "unconfirmed",
-          "description": null
-        },
-        "hydration": {
-          "humectants": [
-            "글리세린",
-            "판테놀",
-            "부틸렌글라이콜"
-          ],
-          "emollients": [],
-          "perceivedLevel": "unconfirmed"
-        },
-        "irritation": {
-          "markers": [
-            {
-              "group": "fragrance",
-              "ingredients": [
-                "리모넨",
-                "리날룰"
-              ]
-            }
-          ],
-          "sensitiveSkinFit": "unconfirmed"
-        },
-        "activeIngredients": {
-          "concentrations": [],
-          "concentrationStatus": "unconfirmed"
-        }
-      },
+      "status": "official_source_unavailable",
+      "failureReason": "official_page_request_or_processing_failed",
+      "retryAction": "retry_official_source",
       "name": "토니모리 세라마이드 모찌 토너",
       "volume": "100ml",
       "officialUrl": "https://tonymoly.com/products/ceramide-mochi-toner-100ml.do?i_sProductcd=TM20260407000152858",
-      "attemptedAt": "2027-01-02T13:54:36.712Z",
+      "attemptedAt": "2027-01-02T14:40:56.166Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "06cecdb8bac83d473df3125e0e353b06f4c8f675e534431222841b8c3395990c",
       "formulaChanged": false
@@ -132064,14 +131973,6 @@
     "e-giverny.com": 1798979100915
   },
   "resume": {
-    "remaining": [
-      "lookup:sidmool:77184",
-      "lookup:skinfood:12305",
-      "lookup:beplain:10739403",
-      "lookup:dalba:1000000581",
-      "listed:96eed3b55a31a67bba645dc3",
-      "listed:d525733d04b3493172fc9b22",
-      "listed:d5f4582fb7a454fd9419efb3"
-    ]
+    "remaining": []
   }
 }
