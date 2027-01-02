@@ -147353,7 +147353,7 @@
         "productionVerification": "not yet deployed"
       },
       "pr1478": {
-        "status": "updated existing PR following #1477 merge; latest 8 CI running, no merge yet",
+        "status": "13 evidence rows unchanged; historical approval replay fixture extended for two verified Wellage IDs; new full head CI pending; no merge",
         "oldHead": "5b620da43520a610284452731b971fb90bdc6ee7",
         "oldEightCi": "success",
         "oldReplayRun": 53218644731,
@@ -147363,7 +147363,7 @@
           "after": 649,
           "pending": 49
         },
-        "head": "37d00740282c9e81b4a1e021cc199c9906a41f8f",
+        "head": "4bb76ac308966c55e9d6853f669e8c3589a58528",
         "base": "5e37cf432abfbc9fa5f6fdafd1fb27cf4b892362",
         "newlyReverifiedFive": [
           {
@@ -147486,6 +147486,79 @@
             "name": "Serial Bioderma evidence verification",
             "status": "completed",
             "conclusion": "success"
+          }
+        ],
+        "historicalReplayCorrection": {
+          "previousHead": "37d00740282c9e81b4a1e021cc199c9906a41f8f",
+          "failedRun": 53225265066,
+          "failedJob": 164825269475,
+          "cause": "Immutable Dec21 222-record historical replay expected approval-time checkedAt for two exact same-fingerprint current Wellage rechecks; actual live timestamp intentionally updated. Registry indices 38 and 110 match the exact original dates and formula hashes.",
+          "fixturePath": "src/utils/basicCareQualificationProposal.test.js",
+          "proof": [
+            {
+              "id": "listed:3e939419099ca5435bc38420",
+              "checkedAt": "2026-12-16T13:41:17.075Z",
+              "recheckedAt": "2027-01-02T00:43:43Z",
+              "formulaHash": "dd5933acf1667c72f652faca3fd198e0618aea57a244fb7b436d29eb61fb05e6"
+            },
+            {
+              "id": "listed:ca5b02576eb692158cf96d56",
+              "checkedAt": "2026-12-16T13:41:17.075Z",
+              "recheckedAt": "2027-01-02T00:43:47Z",
+              "formulaHash": "32bc3025026246dc13ca45d7034c42541b6589f1755b1e25dba96a403ab764b1"
+            }
+          ],
+          "validation": "Exact full historical equality and original fingerprint/date checks retained; live proposal must carry new true checkedAt, no approval data or test removal.",
+          "newHead": "4bb76ac308966c55e9d6853f669e8c3589a58528"
+        },
+        "newCi": [
+          {
+            "id": 53225741109,
+            "name": "Qualification evidence dry run",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53225741066,
+            "name": "Qualification approval proposal",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53225741022,
+            "name": "Serial Manyo evidence verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53225741065,
+            "name": "Product and app regression checks",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53225741115,
+            "name": "Basic care approval contract review",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53225741145,
+            "name": "Formula publication replay (read only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53225741029,
+            "name": "Serial evidence three batches verification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53225741092,
+            "name": "Serial Bioderma evidence verification",
+            "status": "in_progress",
+            "conclusion": null
           }
         ]
       },
