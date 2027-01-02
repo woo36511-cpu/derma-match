@@ -3318,10 +3318,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "바이오더마 세비엄 젤 무쌍",
       "volume": "400ml",
       "officialUrl": "https://naosmall.kr/product/detail.html?product_no=1401",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "2f32af61015df20c26950802c4f86e582d75d589d5f426c7e0100514b874c5ea",
       "formulaChanged": false
@@ -12442,11 +12456,27 @@
       "failureReason": "identity_fields_mismatch",
       "retryAction": "reverify_current_label",
       "declarationState": "absent",
-      "unresolvedSince": "2027-01-01T00:52:22.644Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "상품수"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "닥터엘시아 젠틀 비타민 c 세럼",
       "volume": "30ml",
       "officialUrl": "https://www.doctoralthea.co.kr/product/%EB%8B%A5%ED%84%B0%EC%97%98%EC%8B%9C%EC%95%84-%EC%A0%A0%ED%8B%80-%EB%B9%84%ED%83%80%EB%AF%BC-c-%EC%84%B8%EB%9F%BC-30ml/483/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -29942,10 +29972,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "리얼 플로럴 카렌둘라 에센스 50g"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "네시픽 리얼 플로럴 카렌둘라 에센스",
       "volume": "50g",
       "officialUrl": "https://nacific.com/product/%EB%A6%AC%EC%96%BC-%ED%94%8C%EB%A1%9C%EB%9F%B4-%EC%B9%B4%EB%A0%8C%EB%91%98%EB%9D%BC-%EC%97%90%EC%84%BC%EC%8A%A4-50g/755/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -33876,7 +33922,7 @@
       "name": "넘버즈인 1번 진정 맑게담은 청초토너",
       "volume": "300ml",
       "officialUrl": "https://numbuzin.com/product/1%EB%B2%88-%EC%A7%84%EC%A0%95-%EB%A7%91%EA%B2%8C%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%B4%88%ED%86%A0%EB%84%88-300ml/24/",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "3d01116b7656fd537b6b320d325b2df016d2db5c034ffab2931728ec1644d313",
       "formulaChanged": false
@@ -36891,11 +36937,30 @@
       "retryAction": "reverify_current_label",
       "declarationState": "single",
       "observedIngredientHash": "8e1aedb93a07a089759c356ccd13b3ec890ed96902e583f0b71111170319b75f",
-      "unresolvedSince": "2026-12-31T23:31:06.741Z",
+      "identityDiagnostic": {
+        "names": {
+          "count": 2,
+          "values": [
+            "라이스 블레미쉬 딥 모이스트 선크림 50ml",
+            "파파레서피 라이스 블레미쉬 딥 모이스트 선 크림"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "50ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
+      "unresolvedSince": "2027-01-02T11:00:50.404Z",
       "name": "파파레서피 라이스 블레미쉬 딥 모이스트 선크림",
       "volume": "50ml",
       "officialUrl": "https://www.paparecipe.com/product/%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%A0%88%EB%AF%B8%EC%89%AC-%EB%94%A5-%EB%AA%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8-%EC%84%A0%ED%81%AC%EB%A6%BC-50ml/1872/",
-      "attemptedAt": "2026-12-31T23:31:06.741Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -60735,10 +60800,28 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "아브카 포어 타이트닝 저분자 히알루론산 모공 토너 패드 150ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "150ml (60매)"
+          ],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아브카 포어 타이트닝 저분자 히알루론산 모공 토너 패드",
       "volume": "150ml",
       "officialUrl": "https://avca.kr/product/%EC%95%84%EB%B8%8C%EC%B9%B4-%ED%8F%AC%EC%96%B4-%ED%83%80%EC%9D%B4%ED%8A%B8%EB%8B%9D-%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%8C%EB%A3%A8%EB%A1%A0%EC%82%B0-%EB%AA%A8%EA%B3%B5-%ED%86%A0%EB%84%88-%ED%8C%A8%EB%93%9C-150ml/318/",
-      "attemptedAt": "2027-01-01T02:16:07.753Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "204a12c39fb0b49b7c3dd1b01323c00eff90b2f6aa84d1ff880373498282002f",
       "formulaChanged": false
@@ -67839,12 +67922,19 @@
       "name": "피몽쉐 너리시 리뉴잉 세럼",
       "volume": "70ml",
       "officialUrl": "https://www.phymongshe.co.kr/product/%EB%84%88%EB%A6%AC%EC%8B%9C-%EB%A6%AC%EB%89%B4%EC%9E%89-%EC%84%B8%EB%9F%BC-70ml/862/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false,
       "lastAttemptStatus": "official_source_unavailable",
       "lastAttemptFailureReason": "official_page_request_or_processing_failed",
-      "lastAttemptAt": "2027-01-01T00:52:22.644Z"
+      "lastAttemptAt": "2027-01-02T11:00:50.404Z",
+      "lastAttemptEvidence": {
+        "declarationState": null,
+        "observedIngredientHash": null,
+        "verifiedCandidateHash": null,
+        "formulaChanged": false,
+        "identityDiagnostic": null
+      }
     },
     "lookup:phymongshe:906": {
       "status": "full_formula_or_identity_unconfirmed",
@@ -81074,10 +81164,24 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "컴포트존 스킨 레지멘 엘엑스 ha 젤리 세럼",
       "volume": "30ml",
       "officialUrl": "https://comfortzone.kr/product/%EC%8A%A4%ED%82%A8-%EB%A0%88%EC%A7%80%EB%A9%98-%EC%97%98%EC%97%91%EC%8A%A4-ha-%EC%A0%A4%EB%A6%AC-%EC%84%B8%EB%9F%BC-30ml/150/",
-      "attemptedAt": "2027-01-01T00:52:22.644Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "formulaChanged": false
     },
@@ -116920,10 +117024,26 @@
       "failureReason": "identity_fields_missing_or_unparseable",
       "retryAction": "inspect_official_identity",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "히알 B5 수딩 젤 클렌저"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 0,
+          "values": [],
+          "truncated": false,
+          "allMatchExpected": false
+        }
+      },
       "name": "아로셀 히알 B5 수딩 젤 클렌저",
       "volume": "120ml",
       "officialUrl": "https://www.arocell.co.kr/product/detail.html?product_no=1219",
-      "attemptedAt": "2027-01-01T05:16:00.378Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "ca663359cfde46a3ded1231f9293530bd8650daa9e017a9f2b5dfd53f91f46ec",
       "formulaChanged": false
@@ -118161,10 +118281,28 @@
       "failureReason": "complete_ingredient_text_missing",
       "retryAction": "inspect_official_label_or_authorized_source",
       "declarationState": "absent",
+      "identityDiagnostic": {
+        "names": {
+          "count": 1,
+          "values": [
+            "튤립 베리어 비건 앰플"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        },
+        "volumes": {
+          "count": 1,
+          "values": [
+            "30ml"
+          ],
+          "truncated": false,
+          "allMatchExpected": true
+        }
+      },
       "name": "아포테 튤립 베리어 비건 앰플",
       "volume": "30ml",
       "officialUrl": "https://apothe.kr/product/detail.html?cate_no=29&display_group=1&product_no=35",
-      "attemptedAt": "2027-01-01T03:45:52.462Z",
+      "attemptedAt": "2027-01-02T11:00:50.404Z",
       "formulaGuardVersion": 1,
       "lastFormulaHash": "b2f6f843db8196f004d90bd32c4bfb45a260fa64638a97c0d70610d2bf6c9004",
       "formulaChanged": false
@@ -130305,30 +130443,24 @@
   },
   "resume": {
     "remaining": [
-      "lookup:nacific:755",
       "lookup:nacific:761",
       "lookup:nacific:808",
       "lookup:nacific:834",
-      "lookup:paparecipe:1872",
       "lookup:paparecipe:1877",
       "lookup:paparecipe:1878",
       "listed:7731c78578ddfa83e32f0a1e",
       "listed:3ef3fb9090c48e210873e669",
-      "lookup:comfortzone:150",
       "lookup:comfortzone:151",
       "lookup:comfortzone:152",
       "lookup:comfortzone:153",
       "lookup:comfortzone:79",
       "lookup:comfortzone:85",
-      "lookup:doctoralthea:483",
       "lookup:doctoralthea:492",
       "lookup:doctoralthea:499",
       "lookup:doctoralthea:500",
       "lookup:doctoralthea:541",
       "lookup:doctoralthea:542",
-      "lookup:phymongshe:862",
       "lookup:phymongshe:906",
-      "lookup:avca:318",
       "lookup:avca:326",
       "lookup:avca:327",
       "lookup:avca:329",
@@ -130336,7 +130468,6 @@
       "lookup:avca:131",
       "lookup:avca:236",
       "lookup:avca:240",
-      "lookup:bioderma:1401",
       "lookup:bioderma:1406",
       "lookup:bioderma:1410",
       "lookup:bioderma:1422",
@@ -130347,12 +130478,10 @@
       "lookup:mediheal:1854",
       "lookup:mediheal:1855",
       "lookup:mediheal:1861",
-      "listed:60d1d3a10d17056978f92c34",
       "listed:5907dbd77f3cfe7dcc4c0d6f",
       "lookup:bioderma:1204",
       "lookup:bioderma:1257",
       "lookup:bioderma:1262",
-      "lookup:numbuzin:24",
       "lookup:numbuzin:25",
       "lookup:numbuzin:26",
       "lookup:numbuzin:28",
@@ -130365,7 +130494,6 @@
       "lookup:rdrd:41",
       "listed:bd9f7ed77d92959182ad41e3",
       "listed:d46ef7a644b5daeba85056c9",
-      "listed:e29d00addafadadedcbfcde1",
       "listed:007484994c7226d4d52a1fb0",
       "listed:a44014cb994fe52571fc8b96",
       "listed:6d8a525fed0968f759a04ed3"
