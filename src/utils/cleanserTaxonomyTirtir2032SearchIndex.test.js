@@ -15,11 +15,14 @@ test('TIRTIR domestic 2032 190ml reviewed format and directions remain descripti
   expect(formula).toMatchObject({name:row.name, category:'cleanser', volume:row.volume, sourceUrl:row.sourceUrl});
   expect(formula.ingredients).toHaveLength(51);
   expect(row.approvalEffect).toBe('none');
+  expect(row.sourceUrl).toBe(formula.sourceUrl);
+  expect(evidence.facts.useDirections.sourceUrl).toBe(formula.sourceUrl);
+  expect(evidence.observations.sourceUrl).toBe(formula.sourceUrl);
   const matches = getSearchableCleanserEntries().filter(x => x.id === getCanonicalRoutineProductId(id));
   expect(matches).toHaveLength(1);
   expect(matches[0].cleanserClassification).toEqual({subCategory:'oil_to_foam', classificationBasis:'official_format_reviewed'});
   const exact = {id, name:row.name, volume:row.volume, listingUrl:row.sourceUrl, category:'cleanser'};
-  for (const change of [{id:'listed:other'}, {volume:'30ml'}, {name:'다른 클렌저'}, {listingUrl:'https://example.com/other'}]) {
+  for (const change of [{id:'listed:other'}, {volume:'30ml'}, {name:'다른 클렌저'}, {listingUrl:'https://example.com/other'}, {listingUrl:row.sourceUrl.replace('%EC%B9%98','')}]) {
     expect(classifyCleanser({...exact,...change}).classificationBasis).not.toBe('official_format_reviewed');
   }
   expect(classifyCleanser({...exact,category:'cleansing_balm'}).subCategory).toBe('excluded_balm');

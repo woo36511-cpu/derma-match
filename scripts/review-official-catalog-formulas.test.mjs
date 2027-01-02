@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
+import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 import { analyzeOfficialFormula, reviewOfficialFormulaPage, selectFormulaReviewBatch, retainUnresolvedHold } from "./review-official-catalog-formulas.mjs";
 import { safetyReason, formulaHash, retainHardHold, identityFieldDiagnostics, latestAttemptEvidence } from "./formula-review-safety.mjs";
@@ -1532,4 +1533,41 @@ test("Ultra V exact 1000000043 reads both adjacent statutory rows and keeps chan
   const held=retainHardHold(prior,exact,{name:product.name,volume:product.volume,officialUrl:product.officialUrl},"2027-01-01T17:48:00Z",saved);
   assert.equal(held.failureReason,"formula_hash_changed");assert.equal(held.ingredients,undefined);
   assert.equal(held.lastAttemptEvidence.verifiedCandidateHash,exact.hash);
+});
+
+test("exact Kopher domestic statutory one-cell disclosures resolve four SKU identities without accepting conflicting evidence", async () => {
+  const sources = JSON.parse(await readFile("src/data/listedFormulaSources.json", "utf8"));
+  const saved = JSON.parse(await readFile("src/data/verifiedRoutineFormulas.json", "utf8"));
+  const cases = [
+    ["448902b325999e9466252262", "코페르 글로우 케어 B3 토너", "200mL", "200mL / 6.76 FL. OZ.", "용량 및 중량"],
+    ["a6d543b36c3f02cd26ae2f41", "코페르 루미너스 듀이 세럼", "29g", "29g / 1.02 oz.", "용량 및 중량"],
+    ["af79771b62531b11cf43fa2f", "코페르 큐리페어 밸런스 에멀전", "200mL", "200mL / 6.76 FL. OZ.", "용량 및 중량"],
+    ["f43f0f24c13dc2fd3def5313", "코페르 큐리페어 하이드레이팅 클렌징 밀크", "200mL", "200 mL / 6.76 fl. oz.", "용량 또는 중량"],
+  ];
+  const row = (k,v) => `<tr><th>${k}</th><td>${v}</td></tr>`;
+  for (const [suffix, name, metric, dual, sizeLabel] of cases) {
+    const id = "listed:" + suffix, product = {id, ...sources[id]};
+    const canonical = product.officialUrl.replace(/category\/\d+\/display\/1\/$/u, "");
+    const declaration = saved[id].ingredients.join(", ");
+    const ingredients = `<tr><td colspan="2" class="kp-ing"><h3>전성분</h3><p>${declaration}</p></td></tr>`;
+    const page = `<meta property="og:url" content="${canonical}"><table>${row("용량",metric)}${row("핵심성분","판테놀, 글리세린")}</table><table>${row("제품명",name)}${row(sizeLabel,dual)}${row("화장품책임판매업자","(주)베스트이노베이션")}${ingredients}</table>`;
+    const parsed = analyzeOfficialFormula(page, product);
+    assert.equal(parsed.status,"formula_analysis_ready_for_review",id);
+    assert.deepEqual(parsed.ingredients,saved[id].ingredients,id);
+    assert.equal(parsed.hash,formulaHash(saved[id].ingredients));
+    for (const bad of [
+      page.replace(canonical,canonical.replace(/\/\d+\/$/u,"/999/")),
+      page.replace(name,"다른 상품"),
+      page.replace(dual,"400mL / 13.5 FL. OZ."),
+      page.replace("(주)베스트이노베이션","다른 책임판매업자"),
+      page.replace(ingredients,""),
+      page.replace(ingredients,ingredients+ingredients),
+      page.replace(ingredients,ingredients+row("전성분",saved[id].ingredients.slice().reverse().join(", "))),
+      page.replace("<h3>전성분</h3>","<h3>주요성분</h3>"),
+    ]) assert.notEqual(analyzeOfficialFormula(bad,product).status,"formula_analysis_ready_for_review",id);
+    assert.notEqual(analyzeOfficialFormula(page,{...product,sourceProductId:"999"}).status,"formula_analysis_ready_for_review");
+    const changed = analyzeOfficialFormula(page.replace(declaration,saved[id].ingredients.slice().reverse().join(", ")),product);
+    assert.equal(changed.status,"formula_analysis_ready_for_review");
+    assert.equal(safetyReason(changed,saved[id]),"formula_hash_changed");
+  }
 });
