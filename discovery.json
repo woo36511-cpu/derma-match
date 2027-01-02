@@ -837,8 +837,15 @@
     },
     "ilso": {
       "name": "일소",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 6,
+      "usefulPages": 6,
+      "emptyPages": [],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [],
+      "deferredPaths": [],
+      "fetchedListings": 18,
+      "listedPathsExhausted": true
     },
     "imfrom": {
       "name": "아임프롬",
@@ -1429,8 +1436,20 @@
     },
     "rdrd": {
       "name": "알디알디",
-      "listedPathsExhausted": false,
-      "reason": "robots_unavailable_or_unrecognized"
+      "checkedPages": 3,
+      "usefulPages": 2,
+      "emptyPages": [
+        "/sitemap.xml"
+      ],
+      "blockedPaths": [],
+      "unavailablePaths": [],
+      "unsupportedPaths": [
+        "/product/list.html?cate_no=48",
+        "/product/list.html?cate_no=48&page=1"
+      ],
+      "deferredPaths": [],
+      "fetchedListings": 8,
+      "listedPathsExhausted": false
     },
     "realbarrier": {
       "name": "리얼베리어",
@@ -2446,7 +2465,7 @@
     },
     "ilso": {
       "name": "일소",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "usefulPages": 6,
       "fetchedListings": 18
     },
@@ -2770,7 +2789,7 @@
     },
     "rdrd": {
       "name": "알디알디",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "usefulPages": 2,
       "fetchedListings": 8
     },
@@ -45188,7 +45207,17 @@
       "inyoe",
       "cellinshot",
       "rejuvenil",
-      "curecode"
+      "curecode",
+      "hera",
+      "rdrd",
+      "lubelle",
+      "dweather",
+      "celladix",
+      "narinfla",
+      "mildlab",
+      "hidiff",
+      "ilso",
+      "haedals"
     ]
   }
 }
