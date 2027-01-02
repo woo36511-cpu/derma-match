@@ -115797,7 +115797,15 @@
         ],
         "verifiedAddButtons": 6,
         "storedDataReadWrite": "public search only; existing browser profile showed prior records, no personal state writes",
-        "fullNewFeatureCoverage": false
+        "fullNewFeatureCoverage": false,
+        "publicRecommendationSmoke": {
+          "profile": "건성",
+          "visibleProductSlots": 4,
+          "sourceDetailSample": "토리든 다이브인 저분자 히알루론산 토너",
+          "formulaRendered": true,
+          "officialSourceLinked": true
+        },
+        "accountSaveAndRetest": "unverified in this cycle; pre-existing session records left untouched"
       },
       "searchNext": {
         "status": "open, pending current head CI",
@@ -115880,7 +115888,33 @@
         "head": "ea89de4e9590db08083ad6b5423b0413cf856a09",
         "base": "43582120512acf800f5d3d959a20417407ff3cf0",
         "photoIntakeCommit": "7d9010357b7b50e521629b28daa6a82a5053a434",
-        "formulaIntakeCommit": "3c180ab808dcbf5bac80af509cb28a3f24f0ab54"
+        "formulaIntakeCommit": "3c180ab808dcbf5bac80af509cb28a3f24f0ab54",
+        "ci": [
+          [
+            53274527651,
+            "Qualification evidence dry run",
+            "completed",
+            "success"
+          ],
+          [
+            53274527595,
+            "Basic care approval contract review",
+            "completed",
+            "success"
+          ],
+          [
+            53274527621,
+            "Qualification approval proposal",
+            "in_progress",
+            null
+          ],
+          [
+            53274527652,
+            "Product and app regression checks",
+            "in_progress",
+            null
+          ]
+        ]
       },
       "next": "Check current head CI and main publication guard before search PR merge. Existing exact formula replay and active holds remain owned by formula review. Next production request observes 6-hour minimum and standard slot."
     }
