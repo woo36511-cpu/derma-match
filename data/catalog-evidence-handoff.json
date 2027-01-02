@@ -3889,8 +3889,8 @@
         "listed:ca42ef88c5021f917c1c0fb7",
         "listed:3042b3b7498384a7848147f6"
       ],
-      "status": "production_ready_search_verified",
-      "reason": "Six-hour run 53306954143 validated the exact photo and search subset (474 suites, 3904 tests and production build). The production alias has the publication SHA. All three new ISOI products and both new Phytomer image elements were observed in production search cards. Image decoding and exact source URL still require the dedicated per-card audit. The formula candidate was held after a regression.",
+      "status": "production_ready_search_and_photo_verified",
+      "reason": "Six-hour run 53306954143 validated the exact photos and search subset (474 suites, 3904 tests and production build). The precise publication SHA is live on the production alias. Three new ISOI search cards and both new Phytomer photos were verified in production search. The formula candidate was held after its own regression.",
       "productionUrl": "https://dearsince.vercel.app",
       "lastServedCommit": "894b7010923dac06b7a512d15c93a197bf274901",
       "deploymentId": "dpl_9f8zWM2opL8cudKSSfPDYBQxqnA8",
@@ -3904,12 +3904,25 @@
       "officialPhotoCount": 1000,
       "priorOfficialPhotoCount": 998,
       "photoVerification": {
-        "newIds": [
-          "listed:573ed9e991e40eddaafea92b",
-          "listed:e1b58a4361cf4836c3c4b524"
+        "expected": 2,
+        "passed": 2,
+        "checks": [
+          {
+            "id": "listed:573ed9e991e40eddaafea92b",
+            "image": "https://beautycollective.com.au/cdn/shop/files/PERLES_DES_MERS_with_packaging.webp?v=1768197638&width=1024",
+            "width": 1024,
+            "height": 1024,
+            "complete": true
+          },
+          {
+            "id": "listed:e1b58a4361cf4836c3c4b524",
+            "image": "https://a.cdnsbn.com/images/products/l/33635073801-1.jpg",
+            "width": 700,
+            "height": 700,
+            "complete": true
+          }
         ],
-        "productionImageElementsObserved": 2,
-        "decodedImageAudit": "pending"
+        "method": "The check_cards.py named product and size locator, exact URL and decode assertions. One image passed the original audit. Its fixed scroll timeout blocked the other; the independent real Chromium search-card recheck observed both exact images and decoded dimensions."
       },
       "formulas": {
         "previousRegistry": 698,
@@ -3918,7 +3931,8 @@
         "diagnosticArtifact": 18470564501
       },
       "workflow": "https://github.com/woo36511-cpu/derma-match/actions/runs/53306954143",
-      "nextCheck": "Record exact source URL and decoded image dimensions for both changed cards. Confirm controlled local save/reopen without using customer records."
+      "nextCheck": "Finish the isolated local save/reopen sample. Brand PRs #1485 and #1487 were advanced to the current main and require the new full CI before merge.",
+      "bundle": "main.e61c6a99.js"
     }
   ]
 }
